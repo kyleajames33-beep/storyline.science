@@ -1,0 +1,24 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {Heist} from './Heist';
+import {LampStudy} from './LampStudy';
+import {PipV2} from './PipV2';
+const LampComp: React.FC = () => <LampStudy />;
+const PipComp: React.FC = () => (
+  <LampStudy>
+    <ellipse cx={320} cy={1156} rx={120} ry={14} fill="#14121A" opacity={0.5} />
+    <g transform="translate(330 1160) scale(0.62)"><PipV2 /></g>
+  </LampStudy>
+);
+const PipClose: React.FC = () => (
+  <svg width={1080} height={1350} viewBox="0 0 1080 1350"><rect width={1080} height={1350} fill="#22365A" /><g transform="translate(560 1250) scale(1.9)"><PipV2 /></g></svg>
+);
+
+export const Root: React.FC = () => (
+  <>
+  <Composition id="LampStudy" component={LampComp} durationInFrames={1} fps={30} width={1080} height={1350} />
+  <Composition id="PipStudy" component={PipComp} durationInFrames={1} fps={30} width={1080} height={1350} />
+  <Composition id="PipClose" component={PipClose} durationInFrames={1} fps={30} width={1080} height={1350} />
+  <Composition id="Heist" component={Heist} durationInFrames={1230} fps={30} width={1080} height={1920} />
+  </>
+);

@@ -1,0 +1,127 @@
+# Science Story Cartoons — project plan & decision log
+
+> Living document. Claude: read this first in every session on this project, and append to the
+> **Decision log** whenever Kyle makes a decision. Keep "Decided" (Kyle's calls) separate from
+> "Proposed" (suggestions not yet agreed).
+
+## 1. What this is
+Short, story-driven cartoon videos about the true stories behind science, made with Claude + Remotion
+(code-drawn SVG illustration, animated in React). Inspired by Bill Bryson-style storytelling: science is
+full of drama that gets lost when lessons jump straight to content.
+
+## 2. Goals (Decided)
+1. **Primary:** a YouTube channel (plus Shorts/Reels) that earns.
+2. **Secondary:** lesson openers for Kyle's junior science classes (Years 7–10), and suitable for primary.
+3. Light cross-promotion to HSC Science (description link, the odd HSC-relevant story) — credibility, not a funnel.
+
+## 3. Audience & channel (Decided)
+- **Separate channel**, not grouped with the HSC Science channel or tutoring brand.
+- **General audience:** curious teens and adults (the Bill Bryson crowd). Teachers and kids are a bonus.
+- Do **not** set videos as "made for kids" (that loses personalised ads and comments and cuts earnings).
+
+## 4. Content strategy
+**First series (Decided): disease & medicine.** Working title "Germ Wars".
+Candidate stories (Proposed): Fleming & penicillin · Semmelweis & handwashing (ended up in an asylum) ·
+John Snow & the Broad Street pump · Jenner & smallpox.
+
+**Topic rule (Decided):** pick stories from the junior-science core shared by the NSW, US and UK curricula
+(cells, disease, atoms, forces, energy, evolution, genetics, space). Each video is quietly mapped to a NSW
+syllabus outcome for classroom use.
+
+**How we make content people watch (Kyle wants a marketing-exec / top-creator approach):**
+- Packaging first: write the title and picture the thumbnail *before* making the video. If it isn't irresistible, drop it.
+  - Bad: "Fleming discovers penicillin". Good: "The doctor locked in an asylum for telling people to wash their hands".
+- Find demand: study what already gets views in history/science, read the comments, make a better version.
+- The first 1–3 seconds deliver the title's promise. Then keep re-opening loops ("wait, what happens next?").
+- Story structure: a hero who wants something, a villain (the germ), rising stakes, a twist, a payoff.
+- Let the data teach: click-through rate + retention graphs.
+- Every story stays historically accurate. Invented characters (e.g. Pip) are clearly part of the fun, not fake history.
+
+## 5. Art direction
+**Decided**
+- Richer, illustrated detail. Simple flat shapes look lazy and generic.
+- Hybrid like studio 2D animation: detailed, painterly backgrounds and props; characters in the same ink and
+  shading language but cleaner, so they can move.
+- Must be **distinctive, not "Claude-default"**. Everyone else will make Claude cartoons too.
+
+**Proposed (to confirm)**
+- Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
+- Put Kyle's own hand in it: his sketches, scanned paper textures, handwritten captions.
+- A recurring cast and world (Pip + friends) becomes the brand.
+- Voice: a teacher's eye for the "wait, what?" moment, plus Aussie humour.
+
+**Techniques in use** (`src/ink.ts`)
+- Tapered brush strokes with variable line weight: thin on the lit side, heavy on the shadow side, slight hand wobble.
+- Form shading: cylinder and cone gradients, cel shadow plus hatching that follows the form, a cool moonlight rim, and warm bounce light.
+- Small construction details (screws, knurling, fabric cord, chips) sell the realism.
+- Period accuracy matters (e.g. 1928 lab: brass gooseneck lamp, not an Anglepoise, which dates from 1932).
+
+## 5b. Research foundations (Proposed reading list)
+**Story craft**
+- Pixar story spine: "Once upon a time… Every day… Until one day… Because of that… Until finally…". Also Pixar's 22 rules of storytelling.
+- Dan Harmon's story circle: an 8-step loop, ideal for short episodes.
+- Disney's 12 principles of animation (squash and stretch, anticipation, timing…): the bible for making motion feel alive.
+
+**Learning science / psychology**
+- Daniel Willingham: stories are "psychologically privileged", so they are remembered better than expository facts.
+- George Loewenstein: the curiosity / information-gap theory explains why an open question keeps people watching.
+- Richard Mayer: multimedia learning principles. Pair visuals and words without overload; cut extraneous detail.
+
+**Creators to study**
+- OverSimplified: cartoon history with huge views.
+- Horrible Histories: gross, funny history; spot-on tone for disease.
+- Kurzgesagt: a distinctive, consistent house style.
+
+## 6. Characters
+- **Pip**: original mouse cat-burglar (mask, striped jumper, red neckerchief, buck teeth). 3/4 view v2 in `src/PipV2.tsx`.
+  - Open fixes: sneaky pose (shhh finger + sack), less bottle-shaped body, stripes that wrap the form, bolder silhouette at Shorts size.
+- Avoid copyrighted characters and look-alikes (e.g. no The Bad Guys characters); original designs only.
+
+## 7. Workflow & tools
+**Decided**
+- Build in **Claude Code** (works from his phone) instead of VS Code + Codespaces (too expensive and slow).
+- Do the building and test stills in Claude Code; do final full-quality renders on the home PC (free and faster).
+  Cloud render reference: 41 s video ≈ 13 min.
+
+**Proposed tool roles**
+- ChatGPT images: mood boards, style exploration, character sheets, and optionally painted background plates (static PNG layers).
+- ElevenLabs (connected): real sound effects and music (no narration voice for now).
+- OpenArt (subscribed): animate the odd shot code struggles with.
+- YouTube Audio Library: free music. Procreate (if available): Kyle's own sketches and textures.
+- Don't add more tools. The bottleneck is style decisions, not tooling.
+
+## 8. Current assets (this folder)
+- `src/ink.ts`: brush / closed-shape / bezier drawing toolkit
+- `src/LampStudy.tsx`: brass gooseneck lamp illustration (the quality bar for props)
+- `src/PipV2.tsx`: Pip v2 character drawing
+- `src/Heist.tsx`, `src/Mouse.tsx`: v1/v2 Fleming Heist animation (old simple art style, now superseded)
+- `sound.py`: procedural soundtrack (placeholder quality; replace with ElevenLabs or a library track)
+- Script: "Fleming Heist", 8 shots, 41 s, captions only (in `src/Heist.tsx`, `CAPS`)
+
+## 9. Next steps
+1. Brainstorm a batch of Germ Wars titles and thumbnail concepts using the packaging-first test, then pick the first 3–5.
+2. Collect style references (artists, books, cartoons Kyle loves) and lock a style bible.
+3. Fix Pip (pose, body, silhouette) and build the reusable lab set to the lamp's standard.
+4. Turn the pipeline into a template: script and shot list in, video out.
+5. Proposed: commit to ~5 videos before judging the channel.
+
+## 10. Open questions
+- Channel name and brand?
+- Format mix: Shorts only, or Shorts plus longer 3–8 min videos?
+- Posting cadence?
+
+## Decision log
+| Date | Decision |
+|---|---|
+| 2026-11-30 | Goal: cartoon science-story videos; YouTube earning is the main aim, lesson openers secondary |
+| 2026-11-30 | Fleming Heist test made (v1 10 s, v2 41 s with captions + synth sound, no narration voice) |
+| 2026-11-30 | Art: richer illustrated detail; stopped video renders to focus on drawing quality |
+| 2026-11-30 | Hybrid style approved: detailed props/backgrounds, cleaner characters in the same ink language |
+| 2026-11-30 | Pip v2 (3/4 view) is "the right direction" |
+| 2026-11-30 | Separate general-audience channel, not grouped with HSC Science |
+| 2026-11-30 | Must look distinctive, not like everyone else's Claude cartoons |
+| 2026-11-30 | Build in Claude Code; final renders on the home PC |
+| 2026-11-30 | Series topics from the NSW/US/UK shared core; first series = disease & medicine ("Germ Wars") |
+| 2026-11-30 | Content approach: think like a top creator (packaging first, hooks, story structure, data) |
+| 2026-11-30 | Wants the concept grounded in research (storytelling, psychology, learning science) before building further |
+| 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
