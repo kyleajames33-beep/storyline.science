@@ -86,13 +86,14 @@ syllabus outcome for classroom use.
   - Treats the bloke like an old dog treats a puppy (secretly fond); the alien thinks the wombat is a sage and records every grunt.
   - Real science: cube-shaped poo, armoured cartilage rump (a living door), ~40 km/h sprint, backward-facing pouch.
   - Look: solid, square, low silhouette; small sleepy knowing eyes; maybe one accessory hinting at a past.
+- **Kookaburra's name: Beryl.** An unflappable old-lady name on the most flappable member of the crew.
 - Animal 2: **the kookaburra**, the crew's nerves.
   - Bright and well-meaning, but laughs uncontrollably when things get tense (the worse it gets, the harder they laugh), and is mortified every time.
   - Humour lives in the small embarrassed reaction after the laugh, which keeps it subtle. Acts as the tension release that lets the show go dark (surgery without anaesthetic, etc.) and stay watchable.
   - Real science: the laugh is a territorial call; families laugh in chorus at dawn and dusk; kingfishers that bash snakes on branches.
   - Look: big head, huge beak, dark eye-stripe (looks permanently guilty), scruffy crest.
   - The laugh doubles as the channel's sound logo.
-- Crew so far (4): bloke, alien tourist, wombat, kookaburra.
+- **Crew (4): Des Pickering (bloke), Mate (alien), Craig (wombat), Beryl (kookaburra).** Cameo: sleepy koala.
 - **Pip is retired** (a mouse isn't Aussie). There will be a recurring cameo creature instead, an Aussie Easter egg hidden in every episode.
 - **Cameo: the sleepy koala**, dozing somewhere absurd in every era (a chandelier, a hat stand, a hospital curtain rail). A spot-it Easter egg; never wakes, never part of the plot.
 - **Origin / premise engine (Decided so far):**
@@ -211,4 +212,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Alien named "Mate" (misunderstanding nobody corrected) |
 | 2026-11-30 | Wombat is male, kookaburra is female |
 | 2026-11-30 | Wombat named Craig |
+| 2026-11-30 | Kookaburra named Beryl; crew names complete |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
