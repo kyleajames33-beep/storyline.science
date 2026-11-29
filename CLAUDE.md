@@ -59,7 +59,8 @@ syllabus outcome for classroom use.
 - Direction: **funky, attitude-filled characters living in rich, glowing, immersive worlds** (Coco/Raya-style light and atmosphere).
   These are references for feel only. Never copy their characters or signature designs.
 - **Aussie voices** (Bluey proves the world loves them). This replaces the earlier "no voice" choice.
-- Next fork pending: cast type (animals / germs as characters / caricatured scientists / a mix).
+- Cast: **a mix**: animal heroes, germ villains, real scientists as supporting cast.
+- Next fork pending: shape of the animal hero side (solo / duo / rotating local / crew).
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -146,4 +147,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Production system defined as 12 'dream team' roles; see docs/team-playbook.md |
 | 2026-11-30 | Aussie voices for narration/characters |
 | 2026-11-30 | Art: funky attitude characters + immersive glowing worlds (refs: Bad Guys books, Hilda, Coco, Raya); rejected etching/cut-paper/chalk |
+| 2026-11-30 | Cast = mix: animal heroes, germ villains, real scientists as supporting cast |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
