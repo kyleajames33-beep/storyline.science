@@ -96,8 +96,11 @@ syllabus outcome for classroom use.
   - The **alien's tour pod crash-lands** at the bloke's place, and for no particular reason it's treated as no big deal (helped out like a neighbour with a flat tyre).
   - **Running subtle gag:** that animals and an alien can talk is acknowledged as slightly abnormal, but not *that* abnormal. Never a big deal, just the odd deadpan aside.
   - **The bloke "fine-tunes" things** (the repaired pod/contraption), which is what sends them into history. Every success is accidental.
-  - Still open: how the wombat and kookaburra each join; the repaired pod / shed / old door details.
-- Next fork pending: how the wombat and kookaburra join, then (how and why they travel through time), names, then visual design.
+  - **Shared history:** the bloke, the wombat and the kookaburra have always known about each other (the wombat lives under the shed, the kookaburra nests on it) but have barely acknowledged each other for years. A nod across the yard counts as friendship.
+  - Working assumption: the alien mistakes the kookaburra for the local tour guide, and nobody corrects it because that would be awkward.
+  - Comedy built on **misunderstandings and awkwardness** = good Aussie humour. See `docs/humour-guide.md` (dos, don'ts, line test).
+  - Still open: the repaired pod / shed / old door details.
+- Next fork pending: (how and why they travel through time), names, then visual design.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -199,4 +202,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Pip retired; replaced by a recurring Aussie cameo creature (Easter egg) |
 | 2026-11-30 | Cameo creature = sleepy koala hidden in every episode |
 | 2026-11-30 | Origin: crew assembles over separate random events; alien crash-lands, treated as no big deal; talking-animals-is-a-bit-odd running gag; bloke 'fine-tunes' = time jumps |
+| 2026-11-30 | Wombat + kookaburra always lived at the bloke's place, barely acknowledged each other; misunderstandings/awkwardness as core humour; humour guide written |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |

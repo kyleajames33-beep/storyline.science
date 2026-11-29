@@ -1,0 +1,34 @@
+# Humour Guide: good Aussie humour, not forced Aussie humour
+
+Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, Russell Coight's *All Aussie Adventures*.
+
+## What it IS
+- **Understatement.** The bigger the disaster, the smaller the reaction. ("Bit of a rough day for him.")
+- **Deadpan sincerity.** Characters mean what they say and don't know they're funny.
+- **Awkwardness, left in.** Pauses that go on too long, a polite nod instead of an explanation, a misunderstanding nobody bothers to fix.
+- **Misunderstandings that stick.** Once something is wrongly assumed, everyone just rolls with it rather than have the awkward conversation.
+- **Undercutting the pompous.** Self-important experts and officials get gently, quietly deflated, never with a big zinger.
+- **Matter-of-fact about the absurd.** An alien crashed into the shed? Fixed it. Talking wombat? Fair enough.
+- **Affection shown sideways.** Mates never say they care. They just turn up, or quietly do the thing.
+- **Self-deprecation and gentle piss-taking**, never mean.
+- **Noticing small, odd details** (Carl Barron). The joke is in what someone chooses to care about.
+
+## What it is NOT (banned)
+- Tired clichés: shrimp on the barbie, "crikey", "strewth" as a catchphrase, beer-as-a-personality, kangaroos hopping down the street, "G'day mate" as the joke.
+- Accent or slang *as* the punchline. Slang is just how people talk, never the gag.
+- Big wacky reactions, mugging to camera, laugh-track energy.
+- Characters explaining or reacting to their own jokes.
+- Punching down. We deflate authority and pomposity, not victims, patients or the powerless.
+
+## How it applies to the crew
+- **The bloke:** sincere, confidently wrong, easily impressed by the wrong things; occasionally and accidentally right.
+- **The alien:** brilliant but gullible; records the bloke's nonsense as official fact; polite to a fault.
+- **The wombat:** silence, the slow blink, one dry line per episode.
+- **The kookaburra:** laughs at the worst moment, then the tiny mortified aftermath.
+- **Shared history:** they've all known each other for ages and barely acknowledged it. A nod across the yard counts as friendship.
+
+## The test for every line
+1. Would a real person say this, in this way, without trying to be funny?
+2. Is the humour coming from character or situation, not from a "joke"?
+3. Could you remove the slang and still have it be funny? If not, it's a cliché.
+4. Is it kind underneath?
