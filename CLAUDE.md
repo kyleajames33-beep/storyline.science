@@ -61,7 +61,8 @@ syllabus outcome for classroom use.
 - **Aussie voices** (Bluey proves the world loves them). This replaces the earlier "no voice" choice.
 - Cast: **a mix**: animal heroes, germ villains, real scientists as supporting cast.
 - Animal heroes: **a small crew with distinct roles** (Pip included). Must be clearly our own, not like other animal-gang cartoons.
-- Next fork pending: the crew's premise/identity.
+- Crew premise: **the Aussie crew** (e.g. quokka, bin chicken/ibis, wombat, platypus) who keep crash-landing in history, but **a mix of character types, not all animals**.
+- Next fork pending: which non-animal members join the crew.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -150,4 +151,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Art: funky attitude characters + immersive glowing worlds (refs: Bad Guys books, Hilda, Coco, Raya); rejected etching/cut-paper/chalk |
 | 2026-11-30 | Cast = mix: animal heroes, germ villains, real scientists as supporting cast |
 | 2026-11-30 | Animal heroes = small crew with distinct roles; premise must make it distinctly ours |
+| 2026-11-30 | Crew premise: Aussie crew crash-landing in history; mixed character types (animals + others) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
