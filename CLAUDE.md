@@ -68,7 +68,10 @@ syllabus outcome for classroom use.
 - Human: **a quirky outback bloke**. Humour flavour like Kath & Kim (Kel) and Russell Coight's All Aussie Adventures: daggy, earnest, overconfident. Flavour only; he must be an original character, not a copy.
 - **Crew-wide comedy tone:** The Castle + Carl Barron. Sincere characters who don't know they're funny, plus deadpan, rambling observation of odd everyday details. Applies to every crew member, each in their own way.
 - Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
-- Next fork pending: the alien / oddball being.
+- Bloke refined: **well-meaning but dumb** (blend of Russell Coight, Carl Barron, The Castle, Kath & Kim). Occasionally and accidentally right.
+- Alien: **the overkeen tourist**. An interdimensional visitor obsessed with Australia, **intelligent but gullible**, who learns everything from the bloke and earnestly believes all of it. Gets slang sincerely wrong; shapeshifting gets stuck halfway.
+- Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
+- Next fork pending: the Aussie animal members (and whether Pip stays).
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -162,4 +165,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Human = quirky outback bloke (Kath & Kim / Russell Coight-style daggy humour, original character) |
 | 2026-11-30 | Humour is central but must be subtle, character-driven, never forced |
 | 2026-11-30 | Comedy tone for the whole crew: The Castle + Carl Barron (sincere, deadpan, observational) |
+| 2026-11-30 | Alien = overkeen Australia-obsessed tourist, intelligent but gullible, learns from the well-meaning dumb bloke |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
