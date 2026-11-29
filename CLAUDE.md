@@ -62,7 +62,9 @@ syllabus outcome for classroom use.
 - Cast: **a mix**: animal heroes, germ villains, real scientists as supporting cast.
 - Animal heroes: **a small crew with distinct roles** (Pip included). Must be clearly our own, not like other animal-gang cartoons.
 - Crew premise: **the Aussie crew** (e.g. quokka, bin chicken/ibis, wombat, platypus) who keep crash-landing in history, but **a mix of character types, not all animals**.
-- Next fork pending: which non-animal members join the crew.
+- Non-animal members: **one human with exaggerated features** + **one non-cliché alien / random being** (no little green men, no grey big-eyed aliens).
+- Every character is funky and quirky, each with a clearly different personality.
+- Next fork pending: who the human is.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -152,4 +154,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Cast = mix: animal heroes, germ villains, real scientists as supporting cast |
 | 2026-11-30 | Animal heroes = small crew with distinct roles; premise must make it distinctly ours |
 | 2026-11-30 | Crew premise: Aussie crew crash-landing in history; mixed character types (animals + others) |
+| 2026-11-30 | Crew adds an exaggerated-feature human + a non-cliché alien/random being; all characters funky/quirky with distinct personalities |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
