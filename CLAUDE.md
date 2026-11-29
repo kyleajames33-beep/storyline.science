@@ -64,6 +64,7 @@ syllabus outcome for classroom use.
 - Crew premise: **the Aussie crew** (e.g. quokka, bin chicken/ibis, wombat, platypus) who keep crash-landing in history, but **a mix of character types, not all animals**.
 - Non-animal members: **one human with exaggerated features** + **one non-cliché alien / random being** (no little green men, no grey big-eyed aliens).
 - Every character is funky and quirky, each with a clearly different personality.
+- **Humour rule:** humour is a huge part of each character, but it must be subtle and come from personality and situation. Never forced gags or punchlines for their own sake.
 - Human: **a quirky outback bloke**. Humour flavour like Kath & Kim (Kel) and Russell Coight's All Aussie Adventures: daggy, earnest, overconfident. Flavour only; he must be an original character, not a copy.
 - Next fork pending: the bloke's comedy engine / defining quirk.
 
@@ -157,4 +158,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Crew premise: Aussie crew crash-landing in history; mixed character types (animals + others) |
 | 2026-11-30 | Crew adds an exaggerated-feature human + a non-cliché alien/random being; all characters funky/quirky with distinct personalities |
 | 2026-11-30 | Human = quirky outback bloke (Kath & Kim / Russell Coight-style daggy humour, original character) |
+| 2026-11-30 | Humour is central but must be subtle, character-driven, never forced |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
