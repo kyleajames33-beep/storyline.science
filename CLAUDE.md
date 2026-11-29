@@ -89,7 +89,8 @@ syllabus outcome for classroom use.
   - Look: big head, huge beak, dark eye-stripe (looks permanently guilty), scruffy crest.
   - The laugh doubles as the channel's sound logo.
 - Crew so far (4): bloke, alien tourist, wombat, kookaburra.
-- Next fork pending: Pip's fate (5th member / cameo / retire), then the premise engine (how and why they travel through time), names, then visual design.
+- **Pip is retired** (a mouse isn't Aussie). There will be a recurring cameo creature instead, an Aussie Easter egg hidden in every episode.
+- Next fork pending: the cameo creature, then the premise engine (how and why they travel through time), names, then visual design.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -188,4 +189,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | First animal = wombat (quiet, unbothered, the competent one) |
 | 2026-11-30 | Wombat speaks rarely (one dry line/episode); collects treasures; secretly the smartest scientist |
 | 2026-11-30 | Second animal = kookaburra (nervous laugher, mortified); crew now 4 |
+| 2026-11-30 | Pip retired; replaced by a recurring Aussie cameo creature (Easter egg) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
