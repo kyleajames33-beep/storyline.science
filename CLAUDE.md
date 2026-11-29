@@ -66,7 +66,7 @@ syllabus outcome for classroom use.
 - Every character is funky and quirky, each with a clearly different personality.
 - **Humour rule:** humour is a huge part of each character, but it must be subtle and come from personality and situation. Never forced gags or punchlines for their own sake.
 - Human: **a quirky outback bloke**. Humour flavour like Kath & Kim (Kel) and Russell Coight's All Aussie Adventures: daggy, earnest, overconfident. Flavour only; he must be an original character, not a copy.
-- **Crew-wide comedy tone:** The Castle + Carl Barron. Sincere characters who don't know they're funny, plus deadpan, rambling observation of odd everyday details. Applies to every crew member, each in their own way.
+- **Crew-wide comedy tone:** The Castle + Carl Barron (also Kath & Kim, Summer Heights High, Russell Coight). Sincere characters who don't know they're funny, plus deadpan, rambling observation of odd everyday details. Applies to every crew member, each in their own way.
 - Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
 - **Bloke's name: Des Pickering** ("Des"). The alien always calls him "Desmond", which nobody has called him since primary school.
 - Bloke refined: **well-meaning but dumb** (blend of Russell Coight, Carl Barron, The Castle, Kath & Kim). Occasionally and accidentally right.
@@ -81,6 +81,7 @@ syllabus outcome for classroom use.
   - Des: **the barrel**, a huge round chest and belly on short legs and little feet with a small head. Human-sized, so he dwarfs Craig; round vs Craig's square.
   - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
+  - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
   - Mate (alien): **lanky** (planned, to contrast with Des).
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
@@ -220,4 +221,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Kookaburra named Beryl; crew names complete |
 | 2026-11-30 | Des = barrel build; the alien will be the lanky one |
 | 2026-11-30 | Des: earnest gap-toothed grin + sun-faded weathered Akubra-style hat |
+| 2026-11-30 | Des's outfit: too-small club polo at home + over-pocketed fishing vest for trips; Summer Heights High added as tone reference |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |

@@ -1,6 +1,6 @@
 # Humour Guide: good Aussie humour, not forced Aussie humour
 
-Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, Russell Coight's *All Aussie Adventures*.
+Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights High*, Russell Coight's *All Aussie Adventures*.
 
 ## What it IS
 - **Understatement.** The bigger the disaster, the smaller the reaction. ("Bit of a rough day for him.")
