@@ -19,6 +19,15 @@ full of drama that gets lost when lessons jump straight to content.
 - **General audience:** curious teens and adults (the Bill Bryson crowd). Teachers and kids are a bonus.
 - Do **not** set videos as "made for kids" (that loses personalised ads and comments and cuts earnings).
 
+## 3b. Niche & audience (Decided)
+- **Niche:** the wildest true stories behind science, in cartoon form. Think OverSimplified meets Horrible Histories, for science.
+  Not a Kurzgesagt-style explainer channel, and not a pure-learning channel.
+- **Audience A:** curious 14–24, Shorts at night, loves drama, injustice, dark humour and gross facts with a wink; hates anything school-like.
+- **Audience B:** curious adults 25–45, Bryson readers and podcast listeners, want the human story.
+- **Bonus:** teachers and parents who share it.
+- Rule: it should never feel like a lesson.
+- Full role-by-role production system: `docs/team-playbook.md`.
+
 ## 4. Content strategy
 **First series (Decided): disease & medicine.** Working title "Germ Wars".
 Candidate stories (Proposed): Fleming & penicillin · Semmelweis & handwashing (ended up in an asylum) ·
@@ -124,4 +133,7 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Series topics from the NSW/US/UK shared core; first series = disease & medicine ("Germ Wars") |
 | 2026-11-30 | Content approach: think like a top creator (packaging first, hooks, story structure, data) |
 | 2026-11-30 | Wants the concept grounded in research (storytelling, psychology, learning science) before building further |
+| 2026-11-30 | Niche: wildest true stories behind science in cartoon form (not Kurzgesagt-style explainers) |
+| 2026-11-30 | Audience profile: curious 14–24 (core), curious adults 25–45, teachers/parents bonus |
+| 2026-11-30 | Production system defined as 12 'dream team' roles; see docs/team-playbook.md |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
