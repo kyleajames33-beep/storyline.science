@@ -82,7 +82,7 @@ syllabus outcome for classroom use.
   - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
   - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
-  - Mate (alien): **lanky** (planned, to contrast with Des).
+  - Mate (alien): **lanky sapling**. Tall, slim, plant-like (like a young gum tree that walks). Tiny flowers bloom when happy; droops when confused. Contrasts with round Des.
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
   - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
@@ -222,4 +222,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Des = barrel build; the alien will be the lanky one |
 | 2026-11-30 | Des: earnest gap-toothed grin + sun-faded weathered Akubra-style hat |
 | 2026-11-30 | Des's outfit: too-small club polo at home + over-pocketed fishing vest for trips; Summer Heights High added as tone reference |
+| 2026-11-30 | Mate's form = walking sapling (blooms when happy, droops when confused) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
