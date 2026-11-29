@@ -53,6 +53,14 @@ syllabus outcome for classroom use.
   shading language but cleaner, so they can move.
 - Must be **distinctive, not "Claude-default"**. Everyone else will make Claude cartoons too.
 
+**Art direction path so far (Decided, built fork by fork, "butterfly effect" style: each choice leads to the next question)**
+- Rejected: ink/etching (Ernest & Celestine, Doré), cut paper, chalk/blackboard. They don't feel immersive.
+- Liked references: Hilda (right direction), The Bad Guys book characters (funky, cool attitude), Coco, Raya and the Last Dragon (immersive, glowing worlds).
+- Direction: **funky, attitude-filled characters living in rich, glowing, immersive worlds** (Coco/Raya-style light and atmosphere).
+  These are references for feel only. Never copy their characters or signature designs.
+- **Aussie voices** (Bluey proves the world loves them). This replaces the earlier "no voice" choice.
+- Next fork pending: cast type (animals / germs as characters / caricatured scientists / a mix).
+
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
 - Put Kyle's own hand in it: his sketches, scanned paper textures, handwritten captions.
@@ -94,7 +102,7 @@ syllabus outcome for classroom use.
 
 **Proposed tool roles**
 - ChatGPT images: mood boards, style exploration, character sheets, and optionally painted background plates (static PNG layers).
-- ElevenLabs (connected): real sound effects and music (no narration voice for now).
+- ElevenLabs (connected): real sound effects and music, plus Aussie voices.
 - OpenArt (subscribed): animate the odd shot code struggles with.
 - YouTube Audio Library: free music. Procreate (if available): Kyle's own sketches and textures.
 - Don't add more tools. The bottleneck is style decisions, not tooling.
@@ -136,4 +144,6 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Niche: wildest true stories behind science in cartoon form (not Kurzgesagt-style explainers) |
 | 2026-11-30 | Audience profile: curious 14–24 (core), curious adults 25–45, teachers/parents bonus |
 | 2026-11-30 | Production system defined as 12 'dream team' roles; see docs/team-playbook.md |
+| 2026-11-30 | Aussie voices for narration/characters |
+| 2026-11-30 | Art: funky attitude characters + immersive glowing worlds (refs: Bad Guys books, Hilda, Coco, Raya); rejected etching/cut-paper/chalk |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
