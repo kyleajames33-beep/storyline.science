@@ -66,7 +66,9 @@ syllabus outcome for classroom use.
 - Every character is funky and quirky, each with a clearly different personality.
 - **Humour rule:** humour is a huge part of each character, but it must be subtle and come from personality and situation. Never forced gags or punchlines for their own sake.
 - Human: **a quirky outback bloke**. Humour flavour like Kath & Kim (Kel) and Russell Coight's All Aussie Adventures: daggy, earnest, overconfident. Flavour only; he must be an original character, not a copy.
-- Next fork pending: the bloke's comedy engine / defining quirk.
+- **Crew-wide comedy tone:** The Castle + Carl Barron. Sincere characters who don't know they're funny, plus deadpan, rambling observation of odd everyday details. Applies to every crew member, each in their own way.
+- Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
+- Next fork pending: the alien / oddball being.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -159,4 +161,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Crew adds an exaggerated-feature human + a non-cliché alien/random being; all characters funky/quirky with distinct personalities |
 | 2026-11-30 | Human = quirky outback bloke (Kath & Kim / Russell Coight-style daggy humour, original character) |
 | 2026-11-30 | Humour is central but must be subtle, character-driven, never forced |
+| 2026-11-30 | Comedy tone for the whole crew: The Castle + Carl Barron (sincere, deadpan, observational) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
