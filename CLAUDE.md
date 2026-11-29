@@ -70,6 +70,7 @@ syllabus outcome for classroom use.
 - Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
 - **Bloke's name: Des Pickering** ("Des"). The alien always calls him "Desmond", which nobody has called him since primary school.
 - Bloke refined: **well-meaning but dumb** (blend of Russell Coight, Carl Barron, The Castle, Kath & Kim). Occasionally and accidentally right.
+- **Alien's name: "Mate".** Its real name is unpronounceable, so Des just called it "mate"; it sincerely believes Mate is its official Earth name and introduces itself that way to everyone, Victorian surgeons included.
 - Alien: **the overkeen tourist**. An interdimensional visitor obsessed with Australia, **intelligent but gullible**, who learns everything from the bloke and earnestly believes all of it. Gets slang sincerely wrong; shapeshifting gets stuck halfway.
 - Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
 - **Aussie-ness rule:** the bloke (and the show) must not be over-the-top Aussie. No tired clichés (beer, shrimp on the barbie, crikey, etc.). The Australian feel should be natural and understated.
@@ -205,4 +206,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Origin: crew assembles over separate random events; alien crash-lands, treated as no big deal; talking-animals-is-a-bit-odd running gag; bloke 'fine-tunes' = time jumps |
 | 2026-11-30 | Wombat + kookaburra always lived at the bloke's place, barely acknowledged each other; misunderstandings/awkwardness as core humour; humour guide written |
 | 2026-11-30 | Bloke named Des Pickering |
+| 2026-11-30 | Alien named "Mate" (misunderstanding nobody corrected) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
