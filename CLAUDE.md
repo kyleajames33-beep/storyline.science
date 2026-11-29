@@ -79,6 +79,8 @@ syllabus outcome for classroom use.
 - **Wombat's name: Craig.** A completely ordinary modern name on an ancient, mysterious creature; the contrast does the work.
 - **Visual design (in progress):**
   - Des: **the barrel**, a huge round chest and belly on short legs and little feet with a small head. Human-sized, so he dwarfs Craig; round vs Craig's square.
+  - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
+  - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
   - Mate (alien): **lanky** (planned, to contrast with Des).
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
@@ -217,4 +219,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Wombat named Craig |
 | 2026-11-30 | Kookaburra named Beryl; crew names complete |
 | 2026-11-30 | Des = barrel build; the alien will be the lanky one |
+| 2026-11-30 | Des: earnest gap-toothed grin + sun-faded weathered Akubra-style hat |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
