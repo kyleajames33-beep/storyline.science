@@ -83,6 +83,7 @@ syllabus outcome for classroom use.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
   - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
   - Mate (alien): **lanky sapling**. Tall, slim, plant-like (like a young gum tree that walks). Tiny flowers bloom when happy; droops when confused. Contrasts with round Des.
+  - Mate's face: **undecided; to be chosen from visual examples** (candidates: seed-pod eyes / knot face / bloom face / bark-carving face). Use ChatGPT image exploration (concept sheets) before building in code.
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
   - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
