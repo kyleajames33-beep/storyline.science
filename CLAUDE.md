@@ -77,6 +77,9 @@ syllabus outcome for classroom use.
 - **Crew size: 4–5 total** (bloke + alien + 2–3 animals). Animals chosen one at a time.
 - Genders: **the wombat is male**; **the kookaburra is female**.
 - **Wombat's name: Craig.** A completely ordinary modern name on an ancient, mysterious creature; the contrast does the work.
+- **Visual design (in progress):**
+  - Des: **the barrel**, a huge round chest and belly on short legs and little feet with a small head. Human-sized, so he dwarfs Craig; round vs Craig's square.
+  - Mate (alien): **lanky** (planned, to contrast with Des).
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
   - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
@@ -213,4 +216,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Wombat is male, kookaburra is female |
 | 2026-11-30 | Wombat named Craig |
 | 2026-11-30 | Kookaburra named Beryl; crew names complete |
+| 2026-11-30 | Des = barrel build; the alien will be the lanky one |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
