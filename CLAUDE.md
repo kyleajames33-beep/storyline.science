@@ -73,8 +73,16 @@ syllabus outcome for classroom use.
 - Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
 - **Aussie-ness rule:** the bloke (and the show) must not be over-the-top Aussie. No tired clichés (beer, shrimp on the barbie, crikey, etc.). The Australian feel should be natural and understated.
 - **Crew size: 4–5 total** (bloke + alien + 2–3 animals). Animals chosen one at a time.
-- Animal 1: **the wombat**, the quiet one who is actually competent. Profile in progress.
-- Next fork pending: wombat depth (sub-choices), then animal 2, then whether Pip stays.
+- Animal 1: **the wombat**.
+  - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
+  - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
+  - **Speaks rarely: one dry line per episode.** Otherwise reactions (pause, slow blink).
+  - Hidden depth: **a soft side (collects a tiny treasure from every era)** and **secretly the smartest scientist of the lot, who can't be bothered proving it**.
+    The treasure can quietly connect to the episode's science (e.g. a bar of carbolic soap) as a closing beat.
+  - Treats the bloke like an old dog treats a puppy (secretly fond); the alien thinks the wombat is a sage and records every grunt.
+  - Real science: cube-shaped poo, armoured cartilage rump (a living door), ~40 km/h sprint, backward-facing pouch.
+  - Look: solid, square, low silhouette; small sleepy knowing eyes; maybe one accessory hinting at a past.
+- Next fork pending: animal 2 (optional), then whether Pip stays.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -171,4 +179,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Alien = overkeen Australia-obsessed tourist, intelligent but gullible, learns from the well-meaning dumb bloke |
 | 2026-11-30 | No over-the-top Aussie clichés; crew of 4–5; choose animals one at a time |
 | 2026-11-30 | First animal = wombat (quiet, unbothered, the competent one) |
+| 2026-11-30 | Wombat speaks rarely (one dry line/episode); collects treasures; secretly the smartest scientist |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
