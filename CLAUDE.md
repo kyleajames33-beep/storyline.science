@@ -68,6 +68,7 @@ syllabus outcome for classroom use.
 - Human: **a quirky outback bloke**. Humour flavour like Kath & Kim (Kel) and Russell Coight's All Aussie Adventures: daggy, earnest, overconfident. Flavour only; he must be an original character, not a copy.
 - **Crew-wide comedy tone:** The Castle + Carl Barron. Sincere characters who don't know they're funny, plus deadpan, rambling observation of odd everyday details. Applies to every crew member, each in their own way.
 - Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
+- **Bloke's name: Des Pickering** ("Des"). The alien always calls him "Desmond", which nobody has called him since primary school.
 - Bloke refined: **well-meaning but dumb** (blend of Russell Coight, Carl Barron, The Castle, Kath & Kim). Occasionally and accidentally right.
 - Alien: **the overkeen tourist**. An interdimensional visitor obsessed with Australia, **intelligent but gullible**, who learns everything from the bloke and earnestly believes all of it. Gets slang sincerely wrong; shapeshifting gets stuck halfway.
 - Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
@@ -203,4 +204,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Cameo creature = sleepy koala hidden in every episode |
 | 2026-11-30 | Origin: crew assembles over separate random events; alien crash-lands, treated as no big deal; talking-animals-is-a-bit-odd running gag; bloke 'fine-tunes' = time jumps |
 | 2026-11-30 | Wombat + kookaburra always lived at the bloke's place, barely acknowledged each other; misunderstandings/awkwardness as core humour; humour guide written |
+| 2026-11-30 | Bloke named Des Pickering |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
