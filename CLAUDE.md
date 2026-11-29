@@ -75,6 +75,7 @@ syllabus outcome for classroom use.
 - Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
 - **Aussie-ness rule:** the bloke (and the show) must not be over-the-top Aussie. No tired clichés (beer, shrimp on the barbie, crikey, etc.). The Australian feel should be natural and understated.
 - **Crew size: 4–5 total** (bloke + alien + 2–3 animals). Animals chosen one at a time.
+- Genders: **the wombat is male**; **the kookaburra is female**.
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
   - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
@@ -207,4 +208,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Wombat + kookaburra always lived at the bloke's place, barely acknowledged each other; misunderstandings/awkwardness as core humour; humour guide written |
 | 2026-11-30 | Bloke named Des Pickering |
 | 2026-11-30 | Alien named "Mate" (misunderstanding nobody corrected) |
+| 2026-11-30 | Wombat is male, kookaburra is female |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
