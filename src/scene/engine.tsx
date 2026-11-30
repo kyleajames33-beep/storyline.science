@@ -115,9 +115,14 @@ export const Camera: React.FC<{keys: CamKey[]; f: number; children: React.ReactN
   const fs = keys.map((k) => k.f);
   const opt = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)} as const;
   const one = keys.length === 1;
-  const x = one ? keys[0].x : interpolate(f, fs, keys.map((k) => k.x), opt);
-  const y = one ? keys[0].y : interpolate(f, fs, keys.map((k) => k.y), opt);
-  const z = one ? keys[0].z : interpolate(f, fs, keys.map((k) => k.z), opt);
+  const x0 = one ? keys[0].x : interpolate(f, fs, keys.map((k) => k.x), opt);
+  const y0 = one ? keys[0].y : interpolate(f, fs, keys.map((k) => k.y), opt);
+  const z0 = one ? keys[0].z : interpolate(f, fs, keys.map((k) => k.z), opt);
+  // never show past the edge of the set: keep the view inside the 1920 x 1080 world
+  const z = Math.max(1, z0);
+  const cx = Math.min(1920 - 960 / z, Math.max(960 / z, x0));
+  const cy = Math.min(1080 - 540 / z, Math.max(540 / z, y0));
+  const x = cx, y = cy;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `translate(960px, 540px) scale(${z}) translate(${-x}px, ${-y}px)`, transformOrigin: '0 0'}}>{children}</div>

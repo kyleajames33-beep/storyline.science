@@ -20,7 +20,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 3 | Science beat animations in code (no art sheets needed): Ep1 Streptococcus chains corpse → hands → wound → blood; chlorine wash killing them; Ep2 Vibrio cholerae in pump water → gut. Germs as on-screen villains | done | src/science/ |
 | 4 | GERM WARS title card + channel sting (animated logo, Beryl-laugh placeholder beat), episode title cards | done | |
 | 5 | Mate's report graphic: reusable "Report, entry N" notebook overlay with the blank RECOMMENDATION box | done | used at every episode end |
-| 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | todo | biggest single deliverable |
+| 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | done (render: docs/art/ep1-full-animatic.mp4) | biggest single deliverable |
 | 7 | Thumbnails: 3 thumbnail mock-ups for Ep1 and 2 for Ep2 from rigs + sets (packaging-first) | todo | out/thumbs |
 | 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | todo | |
 | 9 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → cue tracks the engine already reads (`cues`) | todo | test with locally synthesised speech |
