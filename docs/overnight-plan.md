@@ -23,7 +23,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | done (render: docs/art/ep1-full-animatic.mp4) | biggest single deliverable |
 | 7 | Thumbnails: 3 thumbnail mock-ups for Ep1 and 2 for Ep2 from rigs + sets (packaging-first) | done | src/brand/Thumbs.tsx → docs/art/thumbs/ (1280×720 + review.png with feed-size row) |
 | 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | done | src/shorts/ShortEp1Hands.tsx (≈48 s, 1080×1920) → docs/art/short-ep1-hands.mp4 (renders after Ep1Full) |
-| 9 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → cue tracks the engine already reads (`cues`) | todo | test with locally synthesised speech |
+| 9 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → cue tracks the engine already reads (`cues`) | done (own audio→cues script) | scripts/audio_cues.py + scripts/tts_espeak.py (placeholder voices) → src/TalkAudioTest.tsx → docs/art/talk-audio-test.mp4. Rhubarb's Linux binary was downloaded but NOT run: running a downloaded executable needs Kyle's OK (or run it on the home PC) |
 | 10 | Fix nits: faint extra jawline on 3/4 Des mouths; walk foot slide; tidy stale CLAUDE.md lines (old Des barrel/polo, Pip) | todo | |
 | 11 | Prompt pack for Kyle: exact ChatGPT prompts for everything Ep1 and Ep2 still need (painted set plates, Anna, Semmelweis, Kolletschka, doctors, midwives, John Snow, Whitehead, Lizzie, props, extra crew poses, koala cameo) | done | docs/prompts/ep1-ep2-prompt-pack.md |
 | 12 | Demand research: what science/history cartoon titles get views; competitor notes (OverSimplified, Horrible Histories, etc.); title/thumbnail lessons for Germ Wars | done | docs/research/demand.md |
@@ -36,6 +36,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | todo | always last |
 
 ## Assumptions made tonight
+- Lip-sync from audio: built our own loudness + text cue maker (no external binary) that outputs Rhubarb-style A–H/X codes, so Rhubarb can be swapped in later with no engine changes. Test voices are robotic espeak-ng placeholders, never for publishing.
 - Ep2 report: the one letter Mate writes then rubs out in RECOMMENDATION is 'Y' (script didn't say which letter; Y quietly hints 'Yes'). Easy to change in src/brand/Report.tsx.
 - Science beat captions kept deliberately general where exact numbers vary by source (e.g. 'they double, and double again' rather than a doubling time).
 - Craig is the approved ORANGE design (Kyle, 21:40); the grey redesign is retired. Craig rig built from Kyle's lip-sync sheet.
