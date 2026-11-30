@@ -4,7 +4,7 @@ import HS from '../hist-sizes.json';
 
 // Stand-in for a historical character whose sheet doesn't exist yet: a simple period silhouette with a name tag,
 // so the animatic reads clearly and nobody mistakes it for final art. Bobs a little while speaking.
-export type PH = {name: string; look: 'doctor' | 'senior' | 'student' | 'mother' | 'nurse' | 'teacher' | 'girl' | 'clergy' | 'worker' | 'official' | 'boy'; tone?: string; img?: string};
+export type PH = {name: string; look: 'doctor' | 'senior' | 'student' | 'mother' | 'nurse' | 'teacher' | 'girl' | 'clergy' | 'worker' | 'official' | 'boy'; tone?: string; img?: string; wideImg?: string};
 const LOOKS: Record<PH['look'], {coat: string; skin: string; hair: string; h: number; w: number}> = {
   doctor: {coat: '#2C2A30', skin: '#E3B48E', hair: '#3A2A20', h: 1, w: 1},
   senior: {coat: '#1E1C22', skin: '#DDB08C', hair: '#C9C4BA', h: 1.03, w: 1.12},
@@ -18,8 +18,9 @@ const LOOKS: Record<PH['look'], {coat: string; skin: string; hair: string; h: nu
   boy: {coat: '#C8B898', skin: '#EEC4A0', hair: '#7A4A22', h: 0.58, w: 0.7},
   official: {coat: '#4A4A50', skin: '#DDB08C', hair: '#9A948A', h: 1.0, w: 1.05},
 };
-export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number; f: number; speaking?: boolean; flip?: boolean; tag?: boolean}> = ({p, x, y, height, f, speaking, flip, tag = true}) => {
-  const art = p.img && (HS as Record<string, number[]>)[p.img];
+export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number; f: number; speaking?: boolean; flip?: boolean; tag?: boolean; close?: boolean}> = ({p, x, y, height, f, speaking, flip, tag = true, close}) => {
+  const key = !close && p.wideImg ? p.wideImg : p.img;
+  const art = key && (HS as Record<string, number[]>)[key];
   if (art) {
     // real character drawing from the ChatGPT sheets (public/scene/hist), bottom-anchored like the crew sprites
     const [w, h] = art, sc = height / h;
@@ -28,7 +29,7 @@ export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number;
     return (
       <div style={{position: 'absolute', left: x - (w * sc) / 2, top: y - h * sc + bob, width: w * sc, height: h * sc, transform: `scaleX(${flip ? -1 : 1}) scaleY(${sq})`, transformOrigin: '50% 100%'}}>
         <div style={{position: 'absolute', left: '10%', right: '10%', bottom: -h * sc * 0.02, height: h * sc * 0.05, borderRadius: '50%', background: 'radial-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0) 70%)'}} />
-        <Img src={staticFile(`scene/hist/${p.img}.png`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%'}} />
+        <Img src={staticFile(`scene/hist/${key}.png`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%'}} />
       </div>
     );
   }

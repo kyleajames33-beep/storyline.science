@@ -1,25 +1,40 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import PLATES from '../plates.json';
+import HS from '../hist-sizes.json';
+const KD = (HS as Record<string, number[]>)['koala-drape'];
+const KT = (HS as Record<string, number[]>)['koala-tophat'];
 
 // Painted background plates (ChatGPT, docs/prompts/backgrounds-v2.md) with code-driven life on top:
 // flickering light pools at each detected light source, drifting fog, dust motes in the light, rain, haze.
 // Add a plate with scripts/add_plate.py; scenes use setOr('<name>', CodeSet) and switch automatically.
 
 export type Light = {x: number; y: number; r: number; color: string; flicker?: number};
-export type PlateInfo = {src: string; lights?: Light[]; fx?: string[]; grade?: string};
+export type Match = {tint: number[]; rim: number[]; side: number; rimStrength: number};
+export type PlateInfo = {src: string; lights?: Light[]; fx?: string[]; grade?: string; match?: Match};
 const P = PLATES as Record<string, PlateInfo>;
 const rnd = (n: number) => { const x = Math.sin(n * 91.345 + 7.13) * 43758.5453; return x - Math.floor(x); };
 const noise = (f: number, s: number) => Math.sin(f / 3.1 + s) * 0.5 + Math.sin(f / 7.7 + s * 2) * 0.3 + Math.sin(f / 1.9 + s * 3) * 0.2;
 
 export const hasPlate = (name: string) => !!P[name];
+// the plate most recently drawn this frame (sets render before the cast layered on them)
+let CURRENT: string | null = null;
+export const markPlate = (name: string | null) => { CURRENT = name; };
 
+// The sleepy koala: one spot-it Easter egg per episode, painted into a plate (never wakes, never in the plot)
+const CAMEO: Record<string, {img: string; x: number; y: number; h: number; w: number; ih: number}> = {
+  grandroom: {img: 'koala-drape', x: 1590, y: 104, h: 104, w: KD[0], ih: KD[1]},
+  boardroom: {img: 'koala-tophat', x: 470, y: 716, h: 96, w: KT[0], ih: KT[1]},
+};
 export const Plate: React.FC<{name: string; f: number; extra?: React.ReactNode}> = ({name, f, extra}) => {
+  CURRENT = name;
   const p = P[name];
   const fx = new Set(p.fx ?? []);
   return (
     <AbsoluteFill>
       <Img src={staticFile(p.src)} style={{position: 'absolute', width: 1920, height: 1080}} />
+      {CAMEO[name] && (() => { const c = CAMEO[name]; const w = c.h * c.w / c.ih; const t = p.match ? (p.match.tint[0] + p.match.tint[1] + p.match.tint[2]) / 3 : 1;
+        return <Img src={staticFile(`scene/hist/${c.img}.png`)} style={{position: 'absolute', left: c.x - w / 2, top: c.y - c.h, width: w, height: c.h, filter: `brightness(${t}) saturate(0.9)`, transform: `scaleY(${1 + Math.sin(f / 40) * 0.01})`, transformOrigin: '50% 100%'}} />; })()}
       {/* light pools breathe and flicker (candles and gas lamps more, the sun hardly at all) */}
       <svg width={1920} height={1080} style={{position: 'absolute', mixBlendMode: 'screen'}}>
         <defs>
@@ -75,8 +90,43 @@ export const setOr = (name: string, Fallback: React.FC<{f: number}>): React.FC<{
 export function withPlate<T extends {f: number}>(pick: string | ((p: T) => string | null), Code: React.FC<T>, overlay?: (p: T) => React.ReactNode): React.FC<T> {
   const W: React.FC<T> = (props) => {
     const name = typeof pick === 'string' ? pick : pick(props);
+    CURRENT = name && hasPlate(name) ? name : null;
     if (!name || !hasPlate(name)) return <Code {...props} />;
     return <Plate name={name} f={props.f} extra={overlay?.(props)} />;
   };
+  (W as PlateSet<T>).plateName = (props: T) => { const n = typeof pick === 'string' ? pick : pick(props); return n && hasPlate(n) ? n : null; };
   return W;
 }
+export type PlateSet<T> = React.FC<T> & {plateName?: (p: T) => string | null};
+export const plateOf = (Set: unknown, props: {f: number}) => (Set as PlateSet<{f: number}>)?.plateName?.(props) ?? undefined;
+
+// Character light matching: tints the characters to the room's ambient light, adds a warm rim on the side the
+// room's key light comes from, and a soft occlusion at the feet, so the rigs sit *in* the plate rather than on it.
+export const LightMatch: React.FC<{name?: string | null; f?: number; children: React.ReactNode; rim?: boolean}> = ({name, f = 0, children, rim = true}) => {
+  const nm = name ?? CURRENT;
+  const m = nm ? P[nm]?.match : undefined;
+  if (!m) return <>{children}</>;
+  const id = `lm-${nm}`;
+  const [r, g, b] = m.tint;
+  const [rr, rg, rb] = m.rim.map((c) => c / 255);
+  const flick = 1 + Math.sin(f / 3.3) * 0.04 + Math.sin(f / 1.7) * 0.02;
+  const k = m.rimStrength * (rim ? 1 : 0) * flick;
+  const dx = m.side * 5;
+  return (
+    <AbsoluteFill>
+      <svg width={0} height={0} style={{position: 'absolute'}}>
+        <filter id={id} x="-5%" y="-5%" width="110%" height="110%" colorInterpolationFilters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="matrix" values={`${r} 0 0 0 0  0 ${g} 0 0 0  0 0 ${b} 0 0  0 0 0 1 0`} result="tinted" />
+          <feOffset in="SourceAlpha" dx={-dx} dy={2} result="off" />
+          <feComposite in="SourceAlpha" in2="off" operator="out" result="edge" />
+          <feGaussianBlur in="edge" stdDeviation={1.6} result="edgeb" />
+          <feFlood floodColor={`rgb(${rr * 255},${rg * 255},${rb * 255})`} floodOpacity={Math.min(1, k * 1.4)} />
+          <feComposite in2="edgeb" operator="in" result="rimc" />
+          <feComposite in="rimc" in2="SourceAlpha" operator="in" result="rimin" />
+          <feMerge><feMergeNode in="tinted" /><feMergeNode in="rimin" /></feMerge>
+        </filter>
+      </svg>
+      <AbsoluteFill style={{filter: `url(#${id})`}}>{children}</AbsoluteFill>
+    </AbsoluteFill>
+  );
+};

@@ -18,7 +18,7 @@ import SIZES from '../ep1-sprites.json';
 const NAMES = {des: 'DES', mate: 'MATE', jayden: 'JAYDEN', beryl: 'BERYL', craig: 'CRAIG', lizzie: 'LIZZIE', whitehead: 'REV. WHITEHEAD', snow: 'DR JOHN SNOW', member: 'BOARD MEMBER', chairman: 'CHAIRMAN', official: 'OFFICIAL'};
 const P: Record<string, PH> = {
   lizzie: {name: 'Lizzie', look: 'girl', img: 'lizzie'}, whitehead: {name: 'Rev. Whitehead', look: 'clergy', img: 'whitehead'}, snow: {name: 'John Snow', look: 'doctor', img: 'snow'},
-  member: {name: 'Board member', look: 'senior', img: 'member'}, chairman: {name: 'Chairman', look: 'senior', img: 'chairman'}, official: {name: 'Official', look: 'official', img: 'official'},
+  member: {name: 'Board member', look: 'senior', img: 'member'}, chairman: {name: 'Chairman', look: 'senior', img: 'chairman', wideImg: 'senior'}, official: {name: 'Official', look: 'official', img: 'official', wideImg: 'member'},
   worker: {name: 'Brewery worker', look: 'worker', img: 'workman'}, workman: {name: 'Workman', look: 'worker', img: 'workman'},
 };
 const base = (cast: CastMember[], set: SceneDef['set'], beats: SceneDef['beats']): SceneDef => ({set, cast, beats, spriteDir: 'ep1', sizes: SIZES, names: NAMES});

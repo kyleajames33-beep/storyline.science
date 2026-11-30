@@ -3,6 +3,7 @@ import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
 import {Camera, CamKey, Sprite, Talker, FPC, Line} from './engine';
 import {Placeholder, PH} from './Placeholder';
 import {RIGS} from './rigs';
+import {LightMatch, plateOf} from './Plate';
 
 // The auto-director: write a scene as a list of beats (lines, actions, captions, inserts), and it works out
 // timing and coverage. Crew lines cut to the speaker's talking-rig close-up; stand-in characters get a
@@ -97,12 +98,14 @@ export const makeScene = (def: SceneDef): {C: React.FC; dur: number} => {
     return (
       <Camera keys={[k]} f={f}>
         <Set f={f} />
+        <LightMatch name={plateOf(Set, {f})} f={f}>
         {cast.filter((c) => !c.hidden).sort((a, b) => a.y - b.y).map((c) => {
           if (c.ph) return <Placeholder key={c.id} p={c.ph} x={c.x} y={c.y} height={c.height} f={f} flip={c.flip} speaking={!!lines.find((l) => l.who === c.id && f >= l.start && f < l.end)} />;
           if (c.talker) return <Talker key={c.id} rig={c.talker} who={c.id} lines={lines} f={f} x={c.x} y={c.y} height={c.height} flip={c.flip} seed={c.id.length} />;
           if (c.sprite) { const s = def.sizes[c.sprite] ?? [500, 500]; return <Sprite key={c.id} src={img(c.sprite)} w={s[0]} h={s[1]} x={c.x} y={c.y} height={c.height} f={f} flip={c.flip} />; }
           return null;
         })}
+        </LightMatch>
       </Camera>
     );
   };
@@ -117,8 +120,10 @@ export const makeScene = (def: SceneDef): {C: React.FC; dur: number} => {
         <div style={{position: 'absolute', inset: 0, filter: 'blur(7px) brightness(0.92)'}}>
           <Camera keys={[{f: 0, x: bgx, y: bgy, z: 1.8}]} f={f}><Set f={f} /></Camera>
         </div>
+        <LightMatch name={plateOf(Set, {f})} f={f}>
         {C ? <Talker rig={C.rig} who={who} lines={lines} f={f} x={C.x} y={C.y} height={C.height} flip={flip} expr={exprs(who)} seed={who.length * 3} />
-          : m?.ph ? <Placeholder p={m.ph} x={960} y={1500} height={1450} f={f} flip={flip} speaking={!!lines.find((l) => l.who === who && f >= l.start && f < l.end)} /> : null}
+          : m?.ph ? <Placeholder close p={m.ph} x={960} y={1500} height={1450} f={f} flip={flip} speaking={!!lines.find((l) => l.who === who && f >= l.start && f < l.end)} /> : null}
+        </LightMatch>
       </AbsoluteFill>
     );
   };

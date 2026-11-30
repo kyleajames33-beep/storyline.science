@@ -5,7 +5,21 @@
   "fx": [
    "haze",
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rim": [
+    252,
+    221,
+    133
+   ],
+   "side": 1,
+   "rimStrength": 0.12
+  }
  },
  "corridor": {
   "src": "plates/corridor.jpg",
@@ -41,7 +55,21 @@
   ],
   "fx": [
    "fog"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.67,
+    0.691,
+    0.774
+   ],
+   "rim": [
+    242,
+    166,
+    60
+   ],
+   "side": -1,
+   "rimStrength": 0.6
+  }
  },
  "corridor-open": {
   "src": "plates/corridor-open.jpg",
@@ -77,7 +105,21 @@
   ],
   "fx": [
    "fog"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.67,
+    0.694,
+    0.791
+   ],
+   "rim": [
+    244,
+    169,
+    62
+   ],
+   "side": -1,
+   "rimStrength": 0.6
+  }
  },
  "ward": {
   "src": "plates/ward.jpg",
@@ -113,14 +155,42 @@
   ],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.749,
+    0.767,
+    0.877
+   ],
+   "rim": [
+    242,
+    160,
+    74
+   ],
+   "side": 1,
+   "rimStrength": 0.54
+  }
  },
  "ward-morning": {
   "src": "plates/ward-morning.jpg",
   "lights": [],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.869,
+    0.914,
+    0.968
+   ],
+   "rim": [
+    246,
+    211,
+    149
+   ],
+   "side": -1,
+   "rimStrength": 0.44
+  }
  },
  "morgue": {
   "src": "plates/morgue.jpg",
@@ -156,14 +226,42 @@
   ],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.718,
+    0.753,
+    0.809
+   ],
+   "rim": [
+    246,
+    188,
+    107
+   ],
+   "side": 1,
+   "rimStrength": 0.57
+  }
  },
  "grandroom": {
   "src": "plates/grandroom.jpg",
   "lights": [],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.721,
+    0.67,
+    0.704
+   ],
+   "rim": [
+    214,
+    210,
+    204
+   ],
+   "side": -1,
+   "rimStrength": 0.56
+  }
  },
  "gates": {
   "src": "plates/gates.jpg",
@@ -199,7 +297,21 @@
   ],
   "fx": [
    "rain"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.67,
+    0.735,
+    1.059
+   ],
+   "rim": [
+    156,
+    148,
+    139
+   ],
+   "side": -1,
+   "rimStrength": 0.54
+  }
  },
  "dunny": {
   "src": "plates/dunny.jpg",
@@ -207,7 +319,21 @@
   "fx": [
    "haze",
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.999,
+    1.007,
+    0.958
+   ],
+   "rim": [
+    251,
+    220,
+    129
+   ],
+   "side": 1,
+   "rimStrength": 0.27
+  }
  },
  "shed": {
   "src": "plates/shed.jpg",
@@ -215,7 +341,21 @@
   "fx": [
    "haze",
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.836,
+    0.808,
+    0.777
+   ],
+   "rim": [
+    247,
+    199,
+    100
+   ],
+   "side": -1,
+   "rimStrength": 0.47
+  }
  },
  "shed-open": {
   "src": "plates/shed-open.jpg",
@@ -223,7 +363,21 @@
   "fx": [
    "haze",
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.753,
+    0.792,
+    0.963
+   ],
+   "rim": [
+    225,
+    204,
+    130
+   ],
+   "side": 1,
+   "rimStrength": 0.5
+  }
  },
  "broadstreet": {
   "src": "plates/broadstreet.jpg",
@@ -259,7 +413,21 @@
   ],
   "fx": [
    "fog"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.785,
+    0.957,
+    0.801
+   ],
+   "rim": [
+    250,
+    206,
+    56
+   ],
+   "side": 1,
+   "rimStrength": 0.43
+  }
  },
  "broadstreet-nohandle": {
   "src": "plates/broadstreet-nohandle.jpg",
@@ -295,7 +463,21 @@
   ],
   "fx": [
    "fog"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.795,
+    0.945,
+    0.733
+   ],
+   "rim": [
+    250,
+    204,
+    49
+   ],
+   "side": 1,
+   "rimStrength": 0.44
+  }
  },
  "broadstreet-glow": {
   "src": "plates/broadstreet-glow.jpg",
@@ -331,7 +513,21 @@
   ],
   "fx": [
    "fog"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.767,
+    0.927,
+    0.761
+   ],
+   "rim": [
+    250,
+    208,
+    54
+   ],
+   "side": 1,
+   "rimStrength": 0.45
+  }
  },
  "snowroom": {
   "src": "plates/snowroom.jpg",
@@ -367,7 +563,21 @@
   ],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.67,
+    0.67,
+    0.67
+   ],
+   "rim": [
+    248,
+    174,
+    75
+   ],
+   "side": -1,
+   "rimStrength": 0.59
+  }
  },
  "brewery": {
   "src": "plates/brewery.jpg",
@@ -375,14 +585,42 @@
   "fx": [
    "haze",
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.887,
+    0.874,
+    0.857
+   ],
+   "rim": [
+    253,
+    196,
+    122
+   ],
+   "side": -1,
+   "rimStrength": 0.37
+  }
  },
  "boardroom": {
   "src": "plates/boardroom.jpg",
   "lights": [],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.688,
+    0.741,
+    0.885
+   ],
+   "rim": [
+    208,
+    197,
+    187
+   ],
+   "side": -1,
+   "rimStrength": 0.54
+  }
  },
  "sewers": {
   "src": "plates/sewers.jpg",
@@ -418,6 +656,20 @@
   ],
   "fx": [
    "motes"
-  ]
+  ],
+  "match": {
+   "tint": [
+    0.816,
+    0.795,
+    0.734
+   ],
+   "rim": [
+    244,
+    171,
+    61
+   ],
+   "side": -1,
+   "rimStrength": 0.5
+  }
  }
 }

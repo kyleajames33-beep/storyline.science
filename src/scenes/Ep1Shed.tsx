@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {Camera, Captions, Shots, Sprite, Talker, timeline, Shot} from '../scene/engine';
 import {GumbowieYard} from './sets/Gumbowie';
-import {Plate, hasPlate} from '../scene/Plate';
+import {Plate, hasPlate, LightMatch} from '../scene/Plate';
 import {Walker, WalkRig} from '../Walker';
 import CRAIG_WALK from '../rig-craig-walk.json';
 
@@ -57,6 +57,7 @@ const Yard: React.FC<{f: number; open?: number; glow?: number; showDoor?: boolea
 const Wide: React.FC<{f: number; desNode?: React.ReactNode; showDoor?: boolean; podGlow?: number; shake?: number; craig?: React.ReactNode; sealed?: boolean; open?: number}> = ({f, desNode, showDoor = true, podGlow = 0, shake = 0, craig, sealed, open = 0}) => (
   <div style={{position: 'absolute', inset: 0, transform: `translate(${Math.sin(f * 2.1) * shake}px, ${Math.cos(f * 2.7) * shake}px)`}}>
     <Yard f={f} showDoor={showDoor} glow={podGlow} sealed={sealed} open={open} />
+    <LightMatch f={f}>
     {PAINTED ? (<>
       <Sprite src="scene/ep1/beryl-perch.png" w={698} h={818} x={1000} y={232} height={125} f={f} breathe={0.01} />
       <Sprite src="scene/ep1/mate-stand.png" w={1082} h={1806} x={1130} y={900} height={470} f={f} sway={0.8} />
@@ -70,6 +71,7 @@ const Wide: React.FC<{f: number; desNode?: React.ReactNode; showDoor?: boolean; 
       {craig ?? <Sprite src="scene/ep1/craig-asleep.png" w={780} h={470} x={330} y={950} height={150} f={f} breathe={0.02} />}
       {desNode ?? <Talker rig="des-34" who="des" lines={L} f={f} x={1205} y={815} height={470} seed={3} />}
     </>)}
+    </LightMatch>
   </div>
 );
 
