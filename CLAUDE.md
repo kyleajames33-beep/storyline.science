@@ -268,3 +268,6 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Beryl code drawing in progress (`src/BerylV2.tsx`); latest comparison `docs/art/beryl-v4-vs-target.png`. Kyle: keep refining until it's right before moving on |
 | 2026-11-30 | Format: main episodes 6–10 min (full story), plus 45–60 s Shorts cut from each episode; a recurring crew is why people subscribe |
 | 2026-11-30 | Scripts get a 'table read' so Kyle can hear lines before judging them; Des's lines must be things a real sincere bloke would say, not writer jokes |
+| 2026-11-30 | Table reads are free voice-call reads for now; no ElevenLabs audio until a script is properly ready |
+| 2026-11-30 | Jayden's hype is bubbly and natural ("oh, that's sick", "bro… he actually did it"), not stadium cheering |
+| 2026-11-30 | Kyle flagged: the script hasn't been through the 12-role playbook yet, and the crew needs a reason/goal for being in history (pending decision) |

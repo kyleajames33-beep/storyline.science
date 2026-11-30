@@ -89,7 +89,8 @@
 ### ACT 4: THE BASINS (5:10–6:10)
 *Montage. Basins of chlorinated lime by every door of Clinic 1. A sign: WASH. Doctors grumbling, scrubbing, wincing at the smell. Semmelweis standing guard like a bouncer. The death column in the ledger shrinking, month after month.*
 
-**JAYDEN:** (losing his mind, like a grand final try) HE'S DONE IT! HAND WASHING! LET'S GOOO! (to a passing doctor) Bro, you're welcome!
+*The chalked death numbers on the ward board drop, month by month. Jayden watches them, grinning slowly.*
+**JAYDEN:** (quietly, to no one) Bro… he actually did it. (offers Craig a fist bump; Craig doesn't move; Jayden bumps the air near him anyway)
 **MATE:** (writing carefully) "Earth discovery: wash hands. Discovered by: Desmond."
 **DES:** (modest) Team effort, really.
 
