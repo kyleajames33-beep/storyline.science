@@ -11,7 +11,7 @@ const C = {
   brown: '#9A5A2C', brownDark: '#6B3A1C', brownLight: '#B9743C',
   blue: '#6F8E9C', rim: '#F6C25A',
   beakTop: '#5C524B', beakTopHi: '#7E736A', beakLow: '#F2B66A', beakLowShade: '#D9934A',
-  leg: '#B9A894', tailA: '#C9702C', tailB: '#5A3018',
+  leg: '#CFA182', tailA: '#C9702C', tailB: '#5A3018',
 };
 
 // head: big and round; crest region sits on the crown and sweeps back
@@ -167,7 +167,7 @@ export const BerylV2: React.FC = () => {
     })()}
 
     </g>
-    <g transform="translate(0 62) translate(-40 -420) scale(1.12) translate(40 420)">
+    <g transform="translate(0 70) translate(-40 -420) scale(1.2) translate(40 420)">
     <path d={ruff} fill={C.cream} />
     {/* crest tufts sit behind the head; only their swept tips show */}
     {TUFTS.map((tf, i) => {
@@ -202,7 +202,7 @@ export const BerylV2: React.FC = () => {
     <path d={headPath} fill="none" stroke={INK} strokeWidth={3.2} strokeLinejoin="round" mask="url(#bNoCrown)" />
 
     {/* near eye: big and keen, glancing forward, soft upper lid */}
-    <g>
+    <g transform="translate(34 -600) scale(1.32) translate(-34 600)">
       <clipPath id="bEyeClip"><ellipse cx={34} cy={-600} rx={42} ry={44} /></clipPath>
       <ellipse cx={34} cy={-600} rx={42} ry={44} fill="#FFF6E6" />
       <g clipPath="url(#bEyeClip)">
