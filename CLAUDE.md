@@ -107,7 +107,8 @@ syllabus outcome for classroom use.
   - Look: big head, huge beak, dark eye-stripe (looks permanently guilty), scruffy crest.
   - The laugh doubles as the channel's sound logo.
 - **Crew (4): Des Pickering (bloke), Mate (alien), Craig (wombat), Beryl (kookaburra).** Cameo: sleepy koala.
-- **Proposed 5th member: a young Tongan-Australian boy from Western Sydney** who loves sport. Sport is one trait, not his whole identity or his role (avoid the rugby-Islander stereotype). Get a Tongan community member (colleague, student family, friend) to sanity-check his design and voice; ideally cast a Tongan-Australian voice. Indigenous characters/knowledge are not being used for now, because there's no Indigenous consultant; revisit if one becomes available.
+- **5th member: a young boy from Western Sydney, the hype man.** Joyful, infectious, loyal energy inspired by the *energy* of players like Brian To'o (energy only: an original character with no resemblance, name or catchphrases borrowed). Genuinely impressed by everyone (Des included, which makes Des even more confident) and hypes up history's discoveries like a grand final try. Heritage to be chosen based on who can check it (Tongan / Samoan / Vietnamese etc.). Loves sport.
+- (Earlier note:) a young Tongan-Australian boy was considered; he loves sport. Sport is one trait, not his whole identity or his role (avoid the rugby-Islander stereotype). Get a Tongan community member (colleague, student family, friend) to sanity-check his design and voice; ideally cast a Tongan-Australian voice. Indigenous characters/knowledge are not being used for now, because there's no Indigenous consultant; revisit if one becomes available.
 - **Pip is retired** (a mouse isn't Aussie). There will be a recurring cameo creature instead, an Aussie Easter egg hidden in every episode.
 - **Cameo: the sleepy koala**, dozing somewhere absurd in every era (a chandelier, a hat stand, a hospital curtain rail). A spot-it Easter egg; never wakes, never part of the plot.
 - **Origin / premise engine (Decided so far):**
@@ -238,4 +239,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Beryl is young, named after her nan, no accessory |
 | 2026-11-30 | Mate is female |
 | 2026-11-30 | Indigenous character parked (no consultant available); considering a young Tongan-Australian boy from Western Sydney |
+| 2026-11-30 | 5th member = Western Sydney boy, the hype man (Brian To'o-style energy, original character); heritage TBD by who can check it |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
