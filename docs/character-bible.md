@@ -69,10 +69,11 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
     and moves on. She sits a little taller. No fuss, no speech.
 - **Family (Kyle, 2026-12-01):** big on family, as his Tongan-Australian family is; culture matters to him, shown
   naturally and specifically, **never as a stereotype**. Loves his footy. **No divorced-parents / rough-kid cliché.**
-- **Why he's in Gumbowie (open; options Proposed):** (1) dad's an electrician on a big solar farm being built outside
-  town, so the family's there for a couple of years; (2) **mum's a nurse who took a job at the little country
-  hospital** (Claude's lean: fits a disease series, and explains why he "just knows things" from hospital talk at the
-  dinner table); (3) school holidays with an aunty who married a local.
+- **Why he's in Gumbowie (Decided 2026-12-01, Kyle):** his **mum is a doctor**, the GP who took on the little
+  Gumbowie clinic (country towns are desperate for doctors), and his **dad is a sparky** (electrician), with plenty of
+  work out there (e.g. the solar farm going in). Kyle deliberately flipped the default "mum's a nurse" gender
+  stereotype. Mum is flat out and rarely home, so Jayden hasn't been *taught* things: he's absorbed them from
+  overheard phone calls and dinner-table talk, which is why he "just knows" medical stuff without trying.
 - Supersedes the earlier "hype man / stadium cheering" framing: his hype is natural and bubbly ("oh, that's sick",
   "bro... he actually did it"), and it comes from enjoying things, not performing.
 
