@@ -38,10 +38,11 @@ characters, historical accuracy, commit + push after every finished task.
 | 22 | Extra: Ep2 classroom pack | done | docs/classroom/ep2-snow-classroom.md |
 | 23 | Next if time allows: Ep2 vertical Short ("The beer drinkers who survived" or "She liked the taste") in the ShortEp1Hands format | done | src/shorts/ShortEp2Taste.tsx ("She liked the taste", ≈41 s) → docs/art/short-ep2-taste.mp4; shared Short pieces in src/shorts/kit.tsx |
 | 24 | Next if time allows: Ep2 sound cue sheet (same format as Ep1) | done | docs/sound/ep2-sound-plan.md (43 cues) |
-| 25 | Next if time allows: Ep3 animatic skeleton (Proposed; uses BeatsEp3 + stand-ins), only if Kyle hasn't said otherwise | todo | src/scenes/ep3/ |
+| 25 | Next if time allows: Ep3 animatic skeleton (Proposed; uses BeatsEp3 + stand-ins), only if Kyle hasn't said otherwise | done (Proposed) | src/scenes/ep3/Ep3Full.tsx (≈6:38 letter-timed; real voices will lengthen it) with code-drawn Berkeley sets (lane, Jenner's study, dairy + cow, print shop, world map) → docs/art/ep3-full-animatic.mp4 |
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | done | docs/morning-summary.md |
 
 ## Assumptions made tonight
+- Ep3 animatic built as Proposed (Kyle hadn't vetoed it); it's cheap to drop if he picks a different Ep3. Stand-in name tags made smaller (applies to future renders).
 - Lip-sync from audio: built our own loudness + text cue maker (no external binary) that outputs Rhubarb-style A–H/X codes, so Rhubarb can be swapped in later with no engine changes. Test voices are robotic espeak-ng placeholders, never for publishing.
 - Ep2 report: the one letter Mate writes then rubs out in RECOMMENDATION is 'Y' (script didn't say which letter; Y quietly hints 'Yes'). Easy to change in src/brand/Report.tsx.
 - Science beat captions kept deliberately general where exact numbers vary by source (e.g. 'they double, and double again' rather than a doubling time).

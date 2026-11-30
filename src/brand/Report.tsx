@@ -74,3 +74,9 @@ export const EP2_REPORT: ReportProps = {
 };
 export const ReportEp1: React.FC = () => <ReportPage {...EP1_REPORT} />;
 export const ReportEp2: React.FC = () => <ReportPage {...EP2_REPORT} />;
+// Ep3 (Proposed): she writes nothing in RECOMMENDATION; the underline on "the whole planet" is the hint
+export const EP3_REPORT: ReportProps = {
+  entry: 'entry three',
+  lines: ['A milkmaid knew. A farmer tried. A doctor wrote it down.', 'Two hundred years later, they cleaned a disease off the whole planet.', 'Together.'],
+};
+export const ReportEp3: React.FC = () => <ReportPage {...EP3_REPORT} />;

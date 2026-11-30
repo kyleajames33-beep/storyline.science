@@ -2,7 +2,7 @@ import React from 'react';
 
 // Stand-in for a historical character whose sheet doesn't exist yet: a simple period silhouette with a name tag,
 // so the animatic reads clearly and nobody mistakes it for final art. Bobs a little while speaking.
-export type PH = {name: string; look: 'doctor' | 'senior' | 'student' | 'mother' | 'nurse' | 'teacher' | 'girl' | 'clergy' | 'worker' | 'official'; tone?: string};
+export type PH = {name: string; look: 'doctor' | 'senior' | 'student' | 'mother' | 'nurse' | 'teacher' | 'girl' | 'clergy' | 'worker' | 'official' | 'boy'; tone?: string};
 const LOOKS: Record<PH['look'], {coat: string; skin: string; hair: string; h: number; w: number}> = {
   doctor: {coat: '#2C2A30', skin: '#E3B48E', hair: '#3A2A20', h: 1, w: 1},
   senior: {coat: '#1E1C22', skin: '#DDB08C', hair: '#C9C4BA', h: 1.03, w: 1.12},
@@ -13,6 +13,7 @@ const LOOKS: Record<PH['look'], {coat: string; skin: string; hair: string; h: nu
   girl: {coat: '#7A5236', skin: '#EEC4A0', hair: '#6A3E1E', h: 0.6, w: 0.72},
   clergy: {coat: '#16141A', skin: '#E6B892', hair: '#2A1E16', h: 0.98, w: 0.98},
   worker: {coat: '#5A4632', skin: '#D9A37C', hair: '#3A2A1C', h: 1.0, w: 1.15},
+  boy: {coat: '#C8B898', skin: '#EEC4A0', hair: '#7A4A22', h: 0.58, w: 0.7},
   official: {coat: '#4A4A50', skin: '#DDB08C', hair: '#9A948A', h: 1.0, w: 1.05},
 };
 export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number; f: number; speaking?: boolean; flip?: boolean; tag?: boolean}> = ({p, x, y, height, f, speaking, flip, tag = true}) => {
@@ -28,7 +29,7 @@ export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number;
         <path d={`M ${-W * 0.42} 0 C ${-W * 0.5} ${-H * 0.4} ${-W * 0.36} ${-H * 0.66} 0 ${-H * 0.7} C ${W * 0.36} ${-H * 0.66} ${W * 0.5} ${-H * 0.4} ${W * 0.42} 0 Z`} fill={L.coat} stroke="#0E0A08" strokeWidth={5} />
         {p.look === 'clergy' && <rect x={-14} y={-H * 0.7} width={28} height={12} fill="#F4F0E6" stroke="#0E0A08" strokeWidth={2} />}
         {p.look === 'worker' && <rect x={-W * 0.28} y={-H * 0.55} width={W * 0.56} height={H * 0.52} fill="#8A7A62" opacity={0.9} />}
-        {p.look !== 'mother' && p.look !== 'girl' && p.look !== 'clergy' && <path d={`M -10 ${-H * 0.68} L 0 ${-H * 0.5} L 10 ${-H * 0.68}`} fill="#E8E2D4" stroke="#0E0A08" strokeWidth={3} />}
+        {p.look !== 'mother' && p.look !== 'girl' && p.look !== 'clergy' && p.look !== 'boy' && <path d={`M -10 ${-H * 0.68} L 0 ${-H * 0.5} L 10 ${-H * 0.68}`} fill="#E8E2D4" stroke="#0E0A08" strokeWidth={3} />}
         {p.look === 'nurse' && <rect x={-W * 0.3} y={-H * 0.5} width={W * 0.6} height={H * 0.48} fill="#E8E4DA" opacity={0.85} />}
         {/* head */}
         <g transform={`rotate(${headTilt} 0 ${-H * 0.74})`}>
@@ -40,7 +41,7 @@ export const Placeholder: React.FC<{p: PH; x: number; y: number; height: number;
         </g>
       </svg>
       {tag && (
-        <div style={{position: 'absolute', left: '50%', bottom: -6, transform: `translateX(-50%) scaleX(${flip ? -1 : 1})`, fontFamily: 'Lora, Georgia, serif', fontSize: Math.max(14, 22 * s * 2.4), color: '#F3E6CF', background: 'rgba(20,14,10,0.7)', padding: '2px 10px', borderRadius: 6, whiteSpace: 'nowrap'}}>
+        <div style={{position: 'absolute', left: '50%', bottom: -6, transform: `translateX(-50%) scaleX(${flip ? -1 : 1})`, fontFamily: 'Lora, Georgia, serif', fontSize: Math.max(14, 22 * s * 1.5), color: '#F3E6CF', background: 'rgba(20,14,10,0.7)', padding: '2px 10px', borderRadius: 6, whiteSpace: 'nowrap'}}>
           {p.name} <span style={{opacity: 0.6, fontSize: '0.75em'}}>(stand-in)</span>
         </div>
       )}
