@@ -4,32 +4,13 @@ import {BeatScalpel, BeatRoute, BeatChlorine} from '../science/Beats';
 import {Ward} from '../scenes/sets/Vienna';
 import {Talker, timeline} from '../scene/engine';
 import {F, loadFonts} from '../brand/fonts';
+import {Panel, Big} from './kit';
 
 // Vertical Short (1080×1920) cut from Ep1: "What was on their hands" (Shorts list #4 in docs/episodes/ep1-semmelweis.md).
 // Hook → the scalpel beat → Des and Jayden → the route → the chlorine → the payoff → "full story" end card.
 // 16:9 material sits in the middle over a blurred, zoomed copy of itself (full-bleed), with big captions below.
 
 loadFonts();
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-
-// a 1920×1080 component shown in a vertical frame: blurred fill behind, sharp 16:9 panel in the middle
-const Panel: React.FC<{children: React.ReactNode; zoom?: number}> = ({children, zoom = 1}) => {
-  const s = (1080 / 1920) * zoom;
-  return (
-    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
-      <div style={{position: 'absolute', left: (1080 - 1920 * 1.9) / 2, top: (1920 - 1080 * 1.9) / 2, width: 1920, height: 1080, transform: 'scale(1.9)', transformOrigin: '0 0', filter: 'blur(28px) brightness(0.45) saturate(1.2)'}}>{children}</div>
-      <div style={{position: 'absolute', left: (1080 - 1920 * s) / 2, top: 700 - (1080 * s) / 2 + 60, width: 1920, height: 1080, transform: `scale(${s})`, transformOrigin: '0 0', boxShadow: '0 30px 80px rgba(0,0,0,0.7)', borderRadius: 18 / s, overflow: 'hidden'}}>{children}</div>
-    </AbsoluteFill>
-  );
-};
-
-const Big: React.FC<{text: string; f: number; at: number; to?: number; y?: number; size?: number; color?: string}> = ({text, f, at, to = 1e9, y = 1250, size = 76, color = '#FFF6E2'}) => {
-  const o = interpolate(f, [at, at + 8, to - 8, to], [0, 1, 1, 0], clamp);
-  const pop = interpolate(f, [at, at + 8], [0.9, 1], clamp);
-  return (
-    <div style={{position: 'absolute', left: 60, right: 60, top: y, textAlign: 'center', opacity: o, transform: `scale(${pop})`, fontFamily: F.title, fontSize: size, lineHeight: 1.05, color, WebkitTextStroke: '8px #120B06', paintOrder: 'stroke fill', textShadow: '0 8px 0 #120B06'}}>{text}</div>
-  );
-};
 
 const Hook: React.FC<{f: number}> = ({f}) => (
   <>
