@@ -30,6 +30,11 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **How it shows (Proposed):** never stated, never milked. Small things only: a framed photo in the shed; her cup still
   on its hook; he says "we" now and then out of habit; he waves at the empty highway. At most one quiet beat a season.
   Possible later tear-jerker episode if Kyle ever wants it. The comedy stays front and centre.
+- **The 1989 clipping (Decided 2026-12-01):** Des once found the town's mystery water leak by "listening to the pipes"
+  (pure luck). It made the local paper; the framed clipping hangs in his shed. He's quietly chased that feeling of
+  mattering ever since. It mirrors the show's theme: Des is celebrated for being right by accident, while Semmelweis,
+  Snow and co. are ignored for being right properly. Des never notices the irony; the audience does. Use sparingly
+  (e.g. he mentions it when a scientist is doubted; a shot of the clipping in the shed; maybe a season payoff).
 - **Still open:** his wife's name and what she was like; why they came to Gumbowie (her home town?).
 
 ## Mate (the alien)
