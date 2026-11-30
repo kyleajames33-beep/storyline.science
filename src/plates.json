@@ -1,1 +1,423 @@
-{}
+{
+ "gumbowie": {
+  "src": "plates/gumbowie.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "corridor": {
+  "src": "plates/corridor.jpg",
+  "lights": [
+   {
+    "x": 1414,
+    "y": 321,
+    "r": 240,
+    "color": "#D88720",
+    "flicker": 0.12
+   },
+   {
+    "x": 533,
+    "y": 161,
+    "r": 240,
+    "color": "#C07527",
+    "flicker": 0.12
+   },
+   {
+    "x": 860,
+    "y": 102,
+    "r": 240,
+    "color": "#E69A34",
+    "flicker": 0.12
+   },
+   {
+    "x": 849,
+    "y": 209,
+    "r": 240,
+    "color": "#BB7016",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "corridor-open": {
+  "src": "plates/corridor-open.jpg",
+  "lights": [
+   {
+    "x": 1387,
+    "y": 333,
+    "r": 240,
+    "color": "#D9861C",
+    "flicker": 0.12
+   },
+   {
+    "x": 540,
+    "y": 167,
+    "r": 240,
+    "color": "#CD7F2A",
+    "flicker": 0.12
+   },
+   {
+    "x": 861,
+    "y": 103,
+    "r": 240,
+    "color": "#E99F39",
+    "flicker": 0.12
+   },
+   {
+    "x": 855,
+    "y": 212,
+    "r": 240,
+    "color": "#CA7D1A",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "ward": {
+  "src": "plates/ward.jpg",
+  "lights": [
+   {
+    "x": 1672,
+    "y": 525,
+    "r": 240,
+    "color": "#DC7D23",
+    "flicker": 0.22
+   },
+   {
+    "x": 1635,
+    "y": 662,
+    "r": 240,
+    "color": "#D57D1D",
+    "flicker": 0.22
+   },
+   {
+    "x": 337,
+    "y": 530,
+    "r": 240,
+    "color": "#B96D28",
+    "flicker": 0.22
+   },
+   {
+    "x": 221,
+    "y": 305,
+    "r": 240,
+    "color": "#EB7F26",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-morning": {
+  "src": "plates/ward-morning.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "morgue": {
+  "src": "plates/morgue.jpg",
+  "lights": [
+   {
+    "x": 958,
+    "y": 481,
+    "r": 240,
+    "color": "#DF9843",
+    "flicker": 0.22
+   },
+   {
+    "x": 1696,
+    "y": 556,
+    "r": 240,
+    "color": "#C5771E",
+    "flicker": 0.22
+   },
+   {
+    "x": 896,
+    "y": 221,
+    "r": 229,
+    "color": "#E0902F",
+    "flicker": 0.22
+   },
+   {
+    "x": 303,
+    "y": 455,
+    "r": 205,
+    "color": "#5F4225",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "grandroom": {
+  "src": "plates/grandroom.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "gates": {
+  "src": "plates/gates.jpg",
+  "lights": [
+   {
+    "x": 383,
+    "y": 367,
+    "r": 240,
+    "color": "#CC7D24",
+    "flicker": 0.08
+   },
+   {
+    "x": 231,
+    "y": 752,
+    "r": 169,
+    "color": "#764815",
+    "flicker": 0.08
+   },
+   {
+    "x": 396,
+    "y": 716,
+    "r": 168,
+    "color": "#8A5119",
+    "flicker": 0.08
+   },
+   {
+    "x": 214,
+    "y": 695,
+    "r": 146,
+    "color": "#7E4C15",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "dunny": {
+  "src": "plates/dunny.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "shed": {
+  "src": "plates/shed.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "shed-open": {
+  "src": "plates/shed-open.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "broadstreet": {
+  "src": "plates/broadstreet.jpg",
+  "lights": [
+   {
+    "x": 1329,
+    "y": 104,
+    "r": 240,
+    "color": "#F9C52C",
+    "flicker": 0.12
+   },
+   {
+    "x": 1531,
+    "y": 166,
+    "r": 222,
+    "color": "#CF7F18",
+    "flicker": 0.12
+   },
+   {
+    "x": 1196,
+    "y": 595,
+    "r": 216,
+    "color": "#B08923",
+    "flicker": 0.12
+   },
+   {
+    "x": 1276,
+    "y": 382,
+    "r": 205,
+    "color": "#A5751A",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "broadstreet-nohandle": {
+  "src": "plates/broadstreet-nohandle.jpg",
+  "lights": [
+   {
+    "x": 1330,
+    "y": 103,
+    "r": 240,
+    "color": "#FBC628",
+    "flicker": 0.12
+   },
+   {
+    "x": 1530,
+    "y": 172,
+    "r": 230,
+    "color": "#CD7C17",
+    "flicker": 0.12
+   },
+   {
+    "x": 1193,
+    "y": 595,
+    "r": 220,
+    "color": "#B98C23",
+    "flicker": 0.12
+   },
+   {
+    "x": 1622,
+    "y": 130,
+    "r": 202,
+    "color": "#D18515",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "broadstreet-glow": {
+  "src": "plates/broadstreet-glow.jpg",
+  "lights": [
+   {
+    "x": 1327,
+    "y": 104,
+    "r": 240,
+    "color": "#F9C529",
+    "flicker": 0.12
+   },
+   {
+    "x": 1192,
+    "y": 595,
+    "r": 225,
+    "color": "#B7A026",
+    "flicker": 0.12
+   },
+   {
+    "x": 1530,
+    "y": 158,
+    "r": 216,
+    "color": "#D58119",
+    "flicker": 0.12
+   },
+   {
+    "x": 511,
+    "y": 433,
+    "r": 196,
+    "color": "#FBBE24",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "snowroom": {
+  "src": "plates/snowroom.jpg",
+  "lights": [
+   {
+    "x": 762,
+    "y": 519,
+    "r": 240,
+    "color": "#C37322",
+    "flicker": 0.22
+   },
+   {
+    "x": 755,
+    "y": 266,
+    "r": 240,
+    "color": "#EB8927",
+    "flicker": 0.22
+   },
+   {
+    "x": 1208,
+    "y": 504,
+    "r": 240,
+    "color": "#B4661D",
+    "flicker": 0.22
+   },
+   {
+    "x": 544,
+    "y": 483,
+    "r": 240,
+    "color": "#C7751F",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "brewery": {
+  "src": "plates/brewery.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "boardroom": {
+  "src": "plates/boardroom.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "sewers": {
+  "src": "plates/sewers.jpg",
+  "lights": [
+   {
+    "x": 1752,
+    "y": 484,
+    "r": 240,
+    "color": "#D6681D",
+    "flicker": 0.22
+   },
+   {
+    "x": 517,
+    "y": 245,
+    "r": 240,
+    "color": "#E4982A",
+    "flicker": 0.22
+   },
+   {
+    "x": 380,
+    "y": 635,
+    "r": 240,
+    "color": "#B95F13",
+    "flicker": 0.22
+   },
+   {
+    "x": 296,
+    "y": 657,
+    "r": 240,
+    "color": "#B45F17",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ }
+}

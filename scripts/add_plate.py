@@ -38,9 +38,10 @@ for i, sl in enumerate(ndimage.find_objects(lab)):
     if area < 150 or area > 1920 * 1080 * 0.04: continue
     ys, xs = np.nonzero(lab == i + 1)
     cx, cy = float(xs.mean()), float(ys.mean())
+    if cy > 780: continue  # floor reflections, not lamps
     r, g, b = a[ys, xs].mean(axis=0)
-    lights.append(dict(x=round(cx), y=round(cy), r=round(min(420, 90 + np.sqrt(area) * 6)), color='#%02X%02X%02X' % (int(min(255, r)), int(min(255, g * 0.92)), int(min(255, b * 0.7))), flicker=P['flicker'], area=int(area)))
-lights = sorted(lights, key=lambda l: -l['area'])[:6]
+    lights.append(dict(x=round(cx), y=round(cy), r=round(min(240, 70 + np.sqrt(area) * 3)), color='#%02X%02X%02X' % (int(min(255, r)), int(min(255, g * 0.92)), int(min(255, b * 0.7))), flicker=P['flicker'], area=int(area)))
+lights = [] if P['flicker'] <= 0.02 else sorted(lights, key=lambda l: -l['area'])[:4]
 for l in lights: l.pop('area')
 
 mf = 'src/plates.json'
