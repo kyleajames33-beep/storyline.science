@@ -26,19 +26,35 @@ const BODY: P[] = [
 ];
 
 export const BerylV2: React.FC = () => {
-  // crest: outer edge = long swept tufts over the crown and down the back; inner edge = short fringe over the face
-  const outer = fluffSeg(
-    [[96, -712], [40, -748], [-50, -760], [-140, -742], [-205, -700], [-238, -640], [-246, -585]],
-    {amp: (t) => 34 + 62 * Math.sin(Math.PI * Math.min(1, t * 1.15)), step: 60, seed: 511, side: 1, sweep: 0.7, jitter: 0.8},
-  );
-  const inner = fluffSeg([[-246, -585], [-205, -626], [-130, -664], [-30, -690], [60, -702], [96, -712]], {amp: 26, step: 40, seed: 512, side: 1, sweep: 0.2, jitter: 0.8});
-  const crest = `M ${outer.start[0]} ${outer.start[1]}${outer.d}${inner.d} Z`;
+  // crest: individual swept feather tufts rooted under the crown (drawn behind the head, so no hard cap edge)
+  // [rootX, rootY, angle (deg, -90 = up), length, width, curl]
+  const TUFTS: [number, number, number, number, number, number][] = [
+    // strands rise off the crown and curl back; the back ones sweep out and flick up (target: beryl-2d.png)
+    [-206, -600, 178, 116, 30, 0.9], [-196, -660, -162, 140, 34, 0.9], [-160, -708, -144, 160, 38, 0.75],
+    [-100, -738, -128, 170, 40, 0.6], [-36, -750, -116, 166, 38, 0.55], [30, -742, -106, 138, 34, 0.5],
+    [84, -720, -98, 96, 28, 0.45],
+    [-130, -726, -136, 124, 28, 0.8], [-64, -746, -122, 128, 28, 0.7], [0, -748, -110, 110, 26, 0.6], [-214, -548, 168, 84, 24, 0.9],
+  ];
+
+
+
+  // soft backing mass so the crest reads as one mop, not separate spikes
+  const crestMass = fluffClosed([[-40, -850], [60, -812], [112, -736], [60, -700], [-100, -640], [-215, -500], [-292, -556], [-306, -660], [-258, -770], [-160, -832]],
+    {amp: 34, step: 56, seed: 530, side: -1, sweep: 1.0, jitter: 0.8});
+  const tuftLine = ([x, y, ang, len, , curl]: (typeof TUFTS)[number]): P[] => {
+    const r = (ang * Math.PI) / 180;
+    const d: P = [Math.cos(r), Math.sin(r)];
+    // n = the side the tip curls toward (up for strands pointing back)
+    const n: P = [d[1], -d[0]];
+    const pt = (u: number, c: number): P => [x + d[0] * len * u + n[0] * curl * len * c, y + d[1] * len * u + n[1] * curl * len * c];
+    return [[x, y], pt(0.35, 0.02), pt(0.7, 0.14), pt(1, 0.5)];
+  };
   // t runs round HEAD from the crown clockwise: front (0-0.3) nearly smooth, cheeks/chin (0.35-0.75) fluffy, back fluffy
-  const headPath = fluffClosed(HEAD, {amp: (t) => (t < 0.3 ? 4 : t < 0.8 ? 26 : 18), step: 52, seed: 503, side: -1, sweep: 0.7, jitter: 0.6});
+  const headPath = fluffClosed(HEAD, {amp: (t) => (t < 0.3 ? 4 : t < 0.8 ? 18 : 14), step: 38, seed: 503, side: -1, sweep: 1.1, jitter: 0.7});
   // body mostly smooth; soft tufts only on the left (lit) side
-  const bodyPath = fluffClosed(BODY, {amp: (t) => (t > 0.62 ? 14 : 3), step: 46, seed: 504, side: -1, sweep: 0.5});
+  const bodyPath = fluffClosed(BODY, {amp: (t) => (t > 0.62 ? 11 : 3), step: 36, seed: 504, side: -1, sweep: 1.0});
   // chest ruff where the throat meets the head
-  const ruff = fluffClosed([[-150, -470], [-60, -456], [40, -462], [96, -440], [40, -386], [-60, -372], [-150, -392]], {amp: (t) => (t > 0.45 ? 26 : 2), step: 58, seed: 517, side: -1, sweep: 0.5, jitter: 0.7});
+  const ruff = fluffClosed([[-150, -470], [-60, -456], [40, -462], [96, -440], [40, -386], [-60, -372], [-150, -392]], {amp: (t) => (t > 0.45 ? 18 : 2), step: 40, seed: 517, side: -1, sweep: 1.0, jitter: 0.7});
   return (
   <g>
     <defs>
@@ -62,7 +78,8 @@ export const BerylV2: React.FC = () => {
       </filter>
       <clipPath id="bHeadClip"><path d={headPath} /></clipPath>
       <clipPath id="bBodyClip"><path d={bodyPath} /></clipPath>
-      <clipPath id="bCrestClip"><path d={crest} /></clipPath>
+      <mask id="bNoCrown"><rect x={-400} y={-1000} width={800} height={1000} fill="#fff" />
+        <path d="M -300 -548 L -236 -660 L -150 -742 L -40 -770 L 70 -756 L 118 -716 L 140 -900 L -300 -900 Z" fill="#000" /></mask>
     </defs>
 
     {/* ground shadow */}
@@ -71,12 +88,12 @@ export const BerylV2: React.FC = () => {
     {/* legs + feet: short, sturdy, scaly */}
     {[[-80, 1], [10, 2]].map(([x, k]) => (
       <g key={k}>
-        <path d={brush([[x, -134], [x - 3, -70], [x - 2, -12]], 26, {taper: 0.1, seed: k})} fill={C.leg} />
-        {[-110, -90, -70, -50, -30].map((y, j) => (
+        <path d={brush([[x, -104], [x - 3, -56], [x - 2, -12]], 26, {taper: 0.1, seed: k})} fill={C.leg} />
+        {[-88, -70, -52, -34].map((y, j) => (
           <path key={j} d={brush([[x - 10, y], [x + 8, y + 3]], 2.2, {seed: j + k})} fill={INK} opacity={0.55} />
         ))}
-        <path d={brush([[x + 12, -134], [x + 9, -70], [x + 10, -14]], 3.5, {taper: 0.4, seed: k + 30})} fill={INK} />
-        <path d={brush([[x - 14, -134], [x - 16, -70], [x - 14, -14]], 3, {taper: 0.4, seed: k + 31})} fill={INK} opacity={0.8} />
+        <path d={brush([[x + 12, -104], [x + 9, -56], [x + 10, -14]], 3.5, {taper: 0.4, seed: k + 30})} fill={INK} />
+        <path d={brush([[x - 14, -104], [x - 16, -56], [x - 14, -14]], 3, {taper: 0.4, seed: k + 31})} fill={INK} opacity={0.8} />
         {/* chunky toes in 3/4 perspective: three spread forward and down, one back */}
         {([[[x - 4, -14], [x - 20, 0], [x - 30, 14]], [[x + 2, -12], [x + 8, 4], [x + 12, 20]], [[x + 8, -14], [x + 28, -2], [x + 44, 12]], [[x - 6, -16], [x - 22, -14], [x - 34, -6]]] as P[][]).map((toe, t) => (
           <g key={t}>
@@ -88,7 +105,7 @@ export const BerylV2: React.FC = () => {
       </g>
     ))}
 
-    <g transform="translate(0 -40)">
+    <g transform="translate(0 -6)">
     {/* tail: barred, angled down-right from under the wing */}
     <g transform="translate(70 -150) rotate(-36)">
       <path d={closed([[-34, 0], [34, 0], [46, 150], [36, 240], [0, 262], [-36, 240], [-46, 150]], 6)} fill={C.tailA} />
@@ -152,12 +169,27 @@ export const BerylV2: React.FC = () => {
     </g>
     <g transform="translate(0 62) translate(-40 -420) scale(1.12) translate(40 420)">
     <path d={ruff} fill={C.cream} />
+    {/* crest tufts sit behind the head; only their swept tips show */}
+    {TUFTS.map((tf, i) => {
+      const L = tuftLine(tf);
+      return (
+        <g key={i}>
+          <path d={brush(L, tf[4] + 7, {taper: 1, bias: 0.22, seed: 600 + i})} fill={INK} />
+          <path d={brush(L, tf[4], {taper: 1, bias: 0.22, seed: 600 + i})} fill={i < 8 ? (i % 2 ? C.brown : C.brownDark) : (i % 2 ? C.brownLight : C.brown)} />
+          <path d={brush(L.map(([x, y], j) => [x + (j ? 4 : 0), y - (j ? 6 : 0)] as P), tf[4] * 0.22, {taper: 1, bias: 0.2, seed: 620 + i})} fill={C.rim} opacity={0.3} />
+          <path d={brush(L.map(([x, y], j) => [x - (j ? 3 : 0), y + (j ? 7 : 0)] as P), tf[4] * 0.2, {taper: 1, bias: 0.3, seed: 640 + i})} fill={C.brownDark} opacity={0.3} />
+        </g>
+      );
+    })}
     {/* head: the silhouette itself is fluffy, all the way round */}
     <path d={headPath} fill="url(#bHead)" />
     <g clipPath="url(#bHeadClip)">
       {/* under-jaw cel shadow with feathery edge */}
-      <path d={poly([...tufted([[-270, -500], [-130, -462], [20, -456], [200, -500]], 10, 22, 62, 1), [230, -380], [-270, -380]])} fill={C.creamShade} />
+      <path d={poly([...tufted([[-270, -500], [-130, -462], [20, -456], [200, -500]], 5, 30, 62, 1), [230, -380], [-270, -380]])} fill={C.creamShade} />
       {strokes(60, [-230, -700, 150, -440], C.creamShade, 63, 80, 15, 2.2, 0.45)}
+      {/* brown crown flowing down into the cream face with a feathery edge */}
+      <path d={poly([...tufted([[-270, -600], [-200, -668], [-110, -718], [-20, -738], [60, -738], [140, -722]], 12, 22, 66, 1), [180, -820], [-270, -820]])} fill={C.brown} />
+      {strokes(26, [-250, -800, 120, -690], C.brownDark, 67, 200, 34, 3, 0.5)}
       {[[-180, -660, -170, -630], [-110, -684, -104, -650], [-40, -700, -30, -672]].map(([x1, y1, x2, y2], i) => (
         <path key={i} d={brush([[x1, y1], [x2, y2]], 9, {taper: 0.9, bias: 0.2, seed: 520 + i})} fill={C.brown} opacity={0.7} />
       ))}
@@ -167,18 +199,7 @@ export const BerylV2: React.FC = () => {
     </g>
     {/* warm rim on the back of the head */}
     <path d={brush([[-238, -620], [-250, -560], [-236, -490], [-200, -450]], 8, {taper: 0.6, seed: 65})} fill={C.rim} opacity={0.75} />
-    <path d={headPath} fill="none" stroke={INK} strokeWidth={3.2} strokeLinejoin="round" />
-
-    {/* crest: a swept mass of feathers over the crown and down the back */}
-    <path d={crest} fill="url(#bCrest)" />
-    <g clipPath="url(#bCrestClip)">
-      {strokes(30, [-260, -860, 100, -640], C.brownDark, 505, 230, 40, 3, 0.45)}
-      <path d={brush([[-250, -640], [-210, -720], [-120, -780], [-20, -800]], 26, {taper: 0.6, seed: 506})} fill={C.rim} opacity={0.35} />
-      <path d={brush([[-160, -690], [-150, -740], [-170, -790]], 14, {taper: 0.9, seed: 507})} fill={C.brownDark} opacity={0.5} />
-      <path d={brush([[-60, -706], [-50, -760], [-60, -820]], 12, {taper: 0.9, seed: 508})} fill={C.brownDark} opacity={0.45} />
-      <rect x={-280} y={-880} width={400} height={300} filter="url(#bGrain)" opacity={0.3} />
-    </g>
-    <path d={crest} fill="none" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
+    <path d={headPath} fill="none" stroke={INK} strokeWidth={3.2} strokeLinejoin="round" mask="url(#bNoCrown)" />
 
     {/* near eye: big and keen, glancing forward, soft upper lid */}
     <g>
@@ -199,19 +220,19 @@ export const BerylV2: React.FC = () => {
       <path d={brush([[-14, -662], [16, -682], [60, -690], [94, -684]], 9, {taper: 0.85, bias: 0.45, seed: 94})} fill={C.brownDark} />
     </g>
 
-    {/* beak: from the lower front of the face, dark upper, pale lower, slight smile */}
+    {/* beak: big and deep at the base, dark upper with a slight hook, pale lower */}
     <g>
-      <path d={closed([[56, -560], [120, -584], [220, -566], [322, -532], [220, -518], [110, -516], [60, -524]], 6)} fill={C.beakTop} />
-      <path d={brush([[110, -562], [190, -556], [280, -540]], 7, {taper: 0.8, seed: 100})} fill={C.beakTopHi} opacity={0.8} />
-      <path d={closed([[60, -520], [120, -514], [220, -514], [312, -528], [236, -498], [150, -476], [90, -480], [62, -500]], 6)} fill={C.beakLow} />
-      <path d={closed([[110, -498], [180, -492], [246, -506], [160, -486]], 4)} fill={C.beakLowShade} opacity={0.6} />
-      {Array.from({length: 14}).map((_, i) => (
-        <circle key={i} cx={100 + rnd(i, 101) * 180} cy={-566 + rnd(i, 102) * 30} r={1.6} fill="#3A322C" opacity={0.5} />
+      <path d={closed([[48, -576], [130, -606], [236, -586], [336, -534], [328, -520], [230, -522], [120, -522], [52, -530]], 6)} fill={C.beakTop} />
+      <path d={brush([[110, -582], [200, -578], [300, -546]], 9, {taper: 0.8, seed: 100})} fill={C.beakTopHi} opacity={0.8} />
+      <path d={closed([[54, -526], [130, -518], [230, -520], [320, -526], [244, -490], [150, -464], [84, -466], [56, -492]], 6)} fill={C.beakLow} />
+      <path d={closed([[100, -490], [180, -484], [250, -500], [160, -474]], 4)} fill={C.beakLowShade} opacity={0.6} />
+      {Array.from({length: 16}).map((_, i) => (
+        <circle key={i} cx={100 + rnd(i, 101) * 190} cy={-584 + rnd(i, 102) * 40} r={1.7} fill="#3A322C" opacity={0.5} />
       ))}
-      <path d={brush([[44, -536], [62, -522], [140, -516], [220, -516], [318, -530]], 4.5, {taper: 0.4, seed: 103})} fill={INK} />
-      <path d={brush([[56, -560], [120, -584], [220, -566], [324, -532]], 5, {taper: 0.4, seed: 104})} fill={INK} />
-      <path d={brush([[312, -528], [236, -498], [150, -476], [90, -480], [62, -500]], 5, {taper: 0.4, seed: 105})} fill={INK} />
-      <path d={brush([[76, -526], [64, -514]], 4, {seed: 106})} fill={INK} />
+      <path d={brush([[40, -534], [60, -524], [140, -518], [230, -520], [326, -524]], 5, {taper: 0.4, seed: 103})} fill={INK} />
+      <path d={brush([[48, -576], [130, -606], [236, -586], [336, -534], [326, -518]], 5.5, {taper: 0.4, seed: 104})} fill={INK} />
+      <path d={brush([[320, -526], [244, -490], [150, -464], [84, -466], [56, -492]], 5.5, {taper: 0.4, seed: 105})} fill={INK} />
+      <path d={brush([[74, -528], [60, -512]], 4, {seed: 106})} fill={INK} />
     </g>
   </g>
   </g>
