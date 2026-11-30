@@ -1,0 +1,21 @@
+{
+ "w": 1428,
+ "h": 1305,
+ "scale": 3,
+ "eyes": [],
+ "names": [
+  "neutral",
+  "talkA",
+  "talkB",
+  "talkC",
+  "blinkHalf",
+  "blinkClosed",
+  "delighted",
+  "confused",
+  "alarmed",
+  "thinking",
+  "sad",
+  "listening"
+ ],
+ "lids": []
+}

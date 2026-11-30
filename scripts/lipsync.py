@@ -13,6 +13,14 @@ CONFIGS = {
   'jayden-front': dict(base='docs/concepts/jayden-lip-front/p00.png', crop=None,
       srcs=[f'docs/concepts/jayden-lip-front/p{k:02d}.png' for k in range(12)],
       hat_rows=300, src_hat_rows=300, stable=(75, 105, 185, 182), mouth=(128, 210, 50, 31), eyes=[(102, 148, 16), (157, 148, 16)]),
+  'jayden-34': dict(base='docs/concepts/jayden-lip-34/p00.png', crop=None,
+      srcs=[f'docs/concepts/jayden-lip-34/p{k:02d}.png' for k in range(12)],
+      hat_rows=300, src_hat_rows=300, stable=(120, 105, 225, 178), mouth=(194, 208, 46, 28), eyes=[(165, 148, 13), (210, 145, 10)]),
+  # Mate has no mouth: whole heads swap (leaves and blossoms change), lined up on her eyes and neck.
+  'mate': dict(base='docs/concepts/mate-act/p00.png', crop=None, whole=True, pad=70,
+      srcs=[f'docs/concepts/mate-act/p{k:02d}.png' for k in range(12)],
+      names=['neutral', 'talkA', 'talkB', 'talkC', 'blinkHalf', 'blinkClosed', 'delighted', 'confused', 'alarmed', 'thinking', 'sad', 'listening'],
+      stable=(140, 105, 280, 290), mouth=(0, 0, 1, 1), eyes=[]),
   # Beryl: only the beak and throat change. Second set = the mortified (half-lidded) head with its own openings.
   'beryl': dict(base='docs/concepts/beryl-lip/p00.png', crop=None,
       srcs=[f'docs/concepts/beryl-lip/p{k:02d}.png' for k in range(8)],
@@ -29,15 +37,35 @@ def load(p):
     return np.array(Image.open(p).convert('RGBA')).astype(np.float32)
 base = load(C['base'])
 if C['crop']: x0, y0, x1, y1 = C['crop']; base = base[y0:y1, x0:x1]
+PAD = C.get('pad', 0)
+if PAD:
+    base = np.pad(base, ((PAD, PAD), (PAD, PAD), (0, 0)))
+    sx0_, sy0_, sx1_, sy1_ = C['stable']; C['stable'] = (sx0_ + PAD, sy0_ + PAD, sx1_ + PAD, sy1_ + PAD)
 H, W = base.shape[:2]
 def gray(a):
     rgb = a[..., :3] * (a[..., 3:] / 255) + 250 * (1 - a[..., 3:] / 255)
     return cv2.cvtColor(rgb.astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32)
 def hatbox(a, rows):
     ys, xs = np.nonzero(a[:rows, :, 3] > 128); return xs.min(), xs.max(), ys.min()
-bx0, bx1, by0 = hatbox(base, C['hat_rows'])
+bx0, bx1, by0 = hatbox(base, C['hat_rows']) if 'hat_rows' in C else (0, 0, 0)
 stable = np.zeros((H, W), np.uint8); sx0, sy0, sx1, sy1 = C['stable']; stable[sy0:sy1, sx0:sx1] = 1
+def align_template(src):
+    # translation from matching the base's stable patch inside the drawing, then ECC refine
+    x0, y0, x1, y1 = C['stable']; tpl = gray(base)[y0:y1, x0:x1]
+    big = np.pad(src, ((H, H), (W, W), (0, 0)))
+    res = cv2.matchTemplate(gray(big), tpl, cv2.TM_CCOEFF_NORMED); _, _, _, (mx, my) = cv2.minMaxLoc(res)
+    warp = np.array([[1, 0, mx - x0 - W], [0, 1, my - y0 - H]], np.float32)
+    pre = cv2.warpAffine(src, warp, (W, H), flags=cv2.INTER_CUBIC + cv2.WARP_INVERSE_MAP, borderValue=0)
+    w2 = np.eye(2, 3, dtype=np.float32)
+    try:
+        cc, w2 = cv2.findTransformECC(gray(base), gray(pre), w2, cv2.MOTION_EUCLIDEAN,
+                                      (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 300, 1e-6), stable, 5)
+        print('  aligned, corr %.3f' % cc)
+        return cv2.warpAffine(pre, w2, (W, H), flags=cv2.INTER_CUBIC + cv2.WARP_INVERSE_MAP, borderValue=0)
+    except cv2.error:
+        print('  template fit only'); return pre
 def align(src):
+    if C.get('whole'): return align_template(src)
     rows = C['src_hat_rows']
     hx0, hx1, hy0 = hatbox(src, min(rows, src.shape[0]))
     s = (hx1 - hx0) / (bx1 - bx0)  # src pixels per base pixel
@@ -61,6 +89,8 @@ for k, p in enumerate(C['srcs']):
         src = base.copy()
     else:
         src = align(load(p))
+    if C.get('whole'):
+        Image.fromarray(src.clip(0, 255).astype(np.uint8), 'RGBA').resize((W * SC, H * SC), Image.LANCZOS).save(f'{out_dir}/{NAMES[k]}.png'); continue
     o = base.copy()
     w = M * (src[..., 3:] / 255)  # only take paint the mouth drawing actually has (its neck may end early)
     o[..., :3] = base[..., :3] * (1 - w) + src[..., :3] * w

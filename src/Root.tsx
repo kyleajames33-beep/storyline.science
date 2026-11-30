@@ -39,7 +39,7 @@ export const Root: React.FC = () => (
   <Composition id="DesV1" component={DesV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="DesRig" component={DesRig} durationInFrames={150} fps={30} width={1080} height={1350} />
   <Composition id="DesRig2" component={DesRig2} durationInFrames={150} fps={30} width={1080} height={1350} />
-  <Composition id="TalkTest" component={TalkTest} durationInFrames={430} fps={30} width={1920} height={1080} />
+  <Composition id="TalkTest" component={TalkTest} durationInFrames={675} fps={30} width={1920} height={1080} />
   <Composition id="DesTalk" component={DesTalk} durationInFrames={180} fps={30} width={1920} height={1080} />
   <Composition id="CrewWalk" component={CrewWalk} durationInFrames={240} fps={30} width={1920} height={1080} />
   <Composition id="DesWalk" component={DesWalk} durationInFrames={96} fps={30} width={1920} height={1080} />

@@ -4,6 +4,8 @@ import DF from './rig-des-front.json';
 import D34 from './rig-des-34.json';
 import BE from './rig-beryl.json';
 import JF from './rig-jayden-front.json';
+import J34 from './rig-jayden-34.json';
+import MA from './rig-mate.json';
 import {Arm} from './DesRig2';
 
 // Lip-sync test across three shots. Each talking head = one base drawing with only the mouth/beak area swapped
@@ -160,11 +162,58 @@ const Jayden: React.FC = () => {
   );
 };
 
+// Shot 5: Jayden, three-quarter view
+const Jayden34: React.FC = () => {
+  const f = useCurrentFrame();
+  const lines: Line[] = [{t: 8, text: "Oh, that's sick."}];
+  const a = active(lines, f);
+  const end = lines[0].t + lines[0].text.length * FPC;
+  const m = a ? desShape(a.l.text, a.i) : f > end ? 'smile' : 'rest';
+  const bob = Math.sin(f / 5) * (a ? 3 : 1);
+  return (
+    <AbsoluteFill>
+      <Yard />
+      <div style={{position: 'absolute', left: 960 - J34.w / 2, top: 80 + bob, width: J34.w, height: J34.h}}>
+        <Img src={staticFile(`rig/jayden-34/${m}.png`)} style={{position: 'absolute', width: J34.w, height: J34.h}} />
+        <Lids rig={J34 as Rig} amount={blinkAmt(f, [50])} />
+      </div>
+      <Cap text={caption(lines, f)} />
+    </AbsoluteFill>
+  );
+};
+
+// Shot 6: Mate. No mouth: while she speaks her leaves rustle (three leaf drawings in a cycle); blinks and
+// expressions are whole-head swaps lined up on her eyes.
+const Mate: React.FC = () => {
+  const f = useCurrentFrame();
+  const lines: Line[] = [{t: 10, text: 'Desmond.'}, {t: 40, text: 'Is that a normal amount of chlorine?'}];
+  const a = active(lines, f);
+  const end = lines[1].t + lines[1].text.length * FPC;
+  const rustle = ['talkA', 'talkB', 'talkC', 'talkB'][Math.floor(f / 3) % 4];
+  let head = 'neutral';
+  if (a && /[a-z]/i.test(a.l.text[a.i])) head = rustle;
+  if (f > 26 && f < 40) head = 'listening';
+  if (f >= 4 && f < 7) head = f === 5 ? 'blinkClosed' : 'blinkHalf';
+  if (f > end + 8) head = 'delighted';
+  const sc = 0.72; const sway = Math.sin(f / 18) * 2;
+  return (
+    <AbsoluteFill>
+      <Yard />
+      <div style={{position: 'absolute', left: 960 - MA.w / 2, top: 1190 - MA.h, width: MA.w, height: MA.h, transform: `scale(${sc}) rotate(${sway}deg)`, transformOrigin: `${MA.w / 2}px ${MA.h}px`}}>
+        <Img src={staticFile(`rig/mate/${head}.png`)} style={{position: 'absolute', width: MA.w, height: MA.h}} />
+      </div>
+      <Cap text={caption(lines, f)} />
+    </AbsoluteFill>
+  );
+};
+
 export const TalkTest: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Sequence durationInFrames={75}><DesFront /></Sequence>
     <Sequence from={75} durationInFrames={70}><Des34 /></Sequence>
     <Sequence from={145} durationInFrames={175}><Beryl /></Sequence>
     <Sequence from={320} durationInFrames={110}><Jayden /></Sequence>
+    <Sequence from={430} durationInFrames={75}><Jayden34 /></Sequence>
+    <Sequence from={505} durationInFrames={170}><Mate /></Sequence>
   </AbsoluteFill>
 );
