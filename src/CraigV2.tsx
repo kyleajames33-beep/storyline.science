@@ -7,13 +7,13 @@ const INK = '#3A2214';
 const F = {hi: '#EFA45C', light: '#DD853F', mid: '#C9702F', dark: '#A2551F', deep: '#7A3D16', rim: '#FFBE62'};
 const NOSE = {hi: '#A86A52', mid: '#7A4430', dark: '#4E2818'};
 
-const rnd = (i: number, s = 1) => {
+export const rnd = (i: number, s = 1) => {
   const x = Math.sin(i * 127.1 + s * 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
 
 // sample a Catmull-Rom curve through points into a dense polyline
-const sample = (pts: P[], per = 12): P[] => {
+export const sample = (pts: P[], per = 12): P[] => {
   const out: P[] = [];
   for (let i = 0; i < pts.length - 1; i++) {
     const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
@@ -30,7 +30,7 @@ const sample = (pts: P[], per = 12): P[] => {
 };
 
 // fur-tufted edge: replaces a smooth boundary with little pointed tufts (the key "fur" read in 2D cel shading)
-const tufted = (pts: P[], amp: number, step: number, seed: number, dir = 1): P[] => {
+export const tufted = (pts: P[], amp: number, step: number, seed: number, dir = 1): P[] => {
   const s = sample(pts, 20);
   const out: P[] = [];
   let acc = 0;
@@ -54,10 +54,10 @@ const tufted = (pts: P[], amp: number, step: number, seed: number, dir = 1): P[]
   return out;
 };
 
-const poly = (pts: P[]) => 'M ' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(' L ') + ' Z';
+export const poly = (pts: P[]) => 'M ' + pts.map((p) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(' L ') + ' Z';
 
 // short fur strokes scattered in an area
-const strokes = (n: number, box: [number, number, number, number], color: string, seed: number, angle: number, len: number, w: number, op: number) =>
+export const strokes = (n: number, box: [number, number, number, number], color: string, seed: number, angle: number, len: number, w: number, op: number) =>
   Array.from({length: n}).map((_, k) => {
     const x = box[0] + rnd(k, seed) * (box[2] - box[0]);
     const y = box[1] + rnd(k, seed + 1) * (box[3] - box[1]);
