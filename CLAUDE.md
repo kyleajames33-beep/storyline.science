@@ -60,7 +60,7 @@ syllabus outcome for classroom use.
   These are references for feel only. Never copy their characters or signature designs.
 - **Aussie voices** (Bluey proves the world loves them). This replaces the earlier "no voice" choice.
 - Cast: **a mix**: animal heroes, germ villains, real scientists as supporting cast.
-- Animal heroes: **a small crew with distinct roles** (Pip included). Must be clearly our own, not like other animal-gang cartoons.
+- Animal heroes: **a small crew with distinct roles** (Pip later retired). Must be clearly our own, not like other animal-gang cartoons.
 - Crew premise: **the Aussie crew** (e.g. quokka, bin chicken/ibis, wombat, platypus) who keep crash-landing in history, but **a mix of character types, not all animals**.
 - Non-animal members: **one human with exaggerated features** + **one non-cliché alien / random being** (no little green men, no grey big-eyed aliens).
 - Every character is funky and quirky, each with a clearly different personality.
@@ -82,11 +82,12 @@ syllabus outcome for classroom use.
   - Des: **REVISED: not fat.** Kyle pictured lean-to-average builds with over-the-top cartoon *features* (Incredibles-style shape exaggeration). Feel refs: Darryl Kerrigan (The Castle), Kel (Kath & Kim), Carl Barron, Paul Kelly: weathered, sincere, a bit daggy. Capture their essence only; Des must not look like any real person. Earlier barrel concepts are superseded.
   - **Des FINAL reference: `docs/concepts/des-turnaround.png`** (front, 3/4, side and back, plus proud/confused/delighted/worried expressions). **Outfit = faded short-sleeved work shirt with chest pockets + belted work shorts** (Kyle tested the alternatives; work shirt is best). The club polo and fishing vest are superseded.
   - **Des design PICK: panel A of `docs/concepts/des-blends-v3.png`** (long, kind, weathered face, big nose, soft bushy moustache, relaxed and lovable; the most Darryl) **with the skinny legs of panel 1 of `docs/concepts/des-features-v2.png`** (solid top, skinny legs). Moustache is back (supersedes the earlier no-moustache/grin-lead decision). Outfit in these sheets: weathered Akubra-style hat, faded short-sleeved work shirt, belted work shorts, grey socks, elastic-sided boots.
-  - Des status (earlier): concept rounds so far don't feel Aussie or daggy enough (they read as a generic animated dad or park ranger). Redesign in progress; see `docs/concepts/des-daggy-v1.png`.
-  - Des's proportions: **strong exaggeration** (very round barrel body on short legs). Ref: `docs/concepts/des-proportion-options.png` panels 2 and 4 (4 = with the fishing vest). His size is never the joke (no punching down).
-  - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
-  - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
+  - *Superseded Des notes (kept for history; the FINAL reference above wins: not fat, moustache, work shirt):*
+    - Des status (earlier): concept rounds so far don't feel Aussie or daggy enough (they read as a generic animated dad or park ranger). Redesign in progress; see `docs/concepts/des-daggy-v1.png`.
+    - Des's proportions: **strong exaggeration** (very round barrel body on short legs). Ref: `docs/concepts/des-proportion-options.png` panels 2 and 4 (4 = with the fishing vest). His size is never the joke (no punching down).
+    - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
+    - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
   - Jayden: proportions **panel 2 pushed slightly towards panel 3** (slightly bigger eyes and hands) to match Des's exaggeration level; ref `docs/concepts/jayden-proportion-options.png`. Wears **an old, faded, worn-out sky-blue NSW-style jersey in a 2003-era design** (generic, no real logos or trademarks) that he's worn for years. Since he was born around 2011, it's a hand-me-down (from his dad or an uncle), which adds a quiet bit of heart.
   - **Final turnaround references (approved):** `docs/concepts/des-turnaround.png`, `mate-turnaround.png`, `jayden-turnaround.png`, `craig-turnaround.png`, `beryl-turnaround.png` (+ `beryl-expressions.png`). Minor notes: Craig's side view reads a little capybara-like (wombat nose is broader and flatter); Jayden's expression heads look slightly younger than his body.
   - Mate (alien): **lanky sapling**. Tall, slim, plant-like (like a young gum tree that walks). Tiny flowers bloom when happy; droops when confused. Contrasts with round Des.
@@ -126,14 +127,14 @@ syllabus outcome for classroom use.
   - Working assumption: the alien mistakes the kookaburra for the local tour guide, and nobody corrects it because that would be awkward.
   - Comedy built on **misunderstandings and awkwardness** = good Aussie humour. See `docs/humour-guide.md` (dos, don'ts, line test).
   - Still open: the repaired pod / shed / old door details.
-- Next fork pending: (how and why they travel through time), names, then visual design.
+- (Done: names, visual design, travel engine = Des fine-tunes the pod door; series goal = Mate's report.)
 
 **Concept workflow (Decided):** explore designs with ChatGPT concept sheets, pick, then translate into our own 2D ink/shading style in code. ChatGPT renders are 3D-looking references for shape and character only, not the final look. Concept images live in `docs/concepts/`.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
 - Put Kyle's own hand in it: his sketches, scanned paper textures, handwritten captions.
-- A recurring cast and world (Pip + friends) becomes the brand.
+- A recurring cast and world (the crew) becomes the brand.
 - Voice: a teacher's eye for the "wait, what?" moment, plus Aussie humour.
 
 **Techniques in use** (`src/ink.ts`)
@@ -167,7 +168,7 @@ syllabus outcome for classroom use.
 - Method: ask ChatGPT for **2D style frames** of each character (flat-ish, shape-based, painterly 2D) as achievable targets, then iterate the code until it matches.
 
 ## 6. Characters
-- **Pip**: original mouse cat-burglar (mask, striped jumper, red neckerchief, buck teeth). 3/4 view v2 in `src/PipV2.tsx`.
+- **Pip (retired; replaced by the koala cameo)**: original mouse cat-burglar (mask, striped jumper, red neckerchief, buck teeth). 3/4 view v2 in `src/PipV2.tsx`.
   - Open fixes: sneaky pose (shhh finger + sack), less bottle-shaped body, stripes that wrap the form, bolder silhouette at Shorts size.
 - Avoid copyrighted characters and look-alikes (e.g. no The Bad Guys characters); original designs only.
 
@@ -185,6 +186,7 @@ syllabus outcome for classroom use.
 - Don't add more tools. The bottleneck is style decisions, not tooling.
 
 ## 8. Current assets (this folder)
+**Up to date: see `docs/pipeline.md` (how everything fits) and `docs/overnight-plan.md` (latest status).** The list below is the original test assets.
 - `src/ink.ts`: brush / closed-shape / bezier drawing toolkit
 - `src/LampStudy.tsx`: brass gooseneck lamp illustration (the quality bar for props)
 - `src/PipV2.tsx`: Pip v2 character drawing
@@ -200,7 +202,7 @@ syllabus outcome for classroom use.
 5. Proposed: commit to ~5 videos before judging the channel.
 
 ## 10. Open questions
-- Channel name and brand?
+- Channel name and brand? (Proposals: `docs/brand/channel-names.md`)
 - Posting cadence?
 
 ## Decision log
@@ -313,3 +315,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Overnight work started (Kyle asleep): scene engine `src/scene/` (talking rigs, posed sprites, walkers, camera, captions, shot list) and Ep1 Act 1 animatic `src/scenes/Ep1Shed.tsx` → `docs/art/ep1-shed-animatic.mp4`, with a code-drawn Gumbowie yard stand-in set (`src/scenes/sets/Gumbowie.tsx`). Plan + progress: `docs/overnight-plan.md` |
 | 2026-11-30 | Overnight: science beats in code (`src/science/Beats.tsx`: Ep1 scalpel, route + multiplying, chlorine; Ep2 Vibrio under the microscope, cesspit seepage), opened/closed through Mate's seed-pod eye; reel `docs/art/science-beats-reel.mp4`. Brand: GERM WARS title + episode card and Beryl laugh sting (`src/brand/TitleCard.tsx`), Mate's report page with the RECOMMENDATION box (`src/brand/Report.tsx`, Ep1 + Ep2 entries); fonts bundled in `public/fonts` (OFL) |
 | 2026-11-30 | Overnight: **Ep1 full-length animatic (≈8 min 14 s)** `src/scenes/ep1/Ep1Full.tsx` → `docs/art/ep1-full-animatic.mp4` (half resolution): sting, cold open, title, all acts, science beats, report, tag, stinger. Built with the new **auto-director** `src/scene/director.tsx` (scene = list of beats: lines, actions, captions, pose changes, inserts; crew lines cut to talking-rig close-ups automatically). Historical characters are labelled stand-ins (`src/scene/Placeholder.tsx`) until their sheets exist; code-drawn stand-in sets `src/scenes/sets/Vienna.tsx` (corridor, ward with deaths board, morgue, grand room, asylum gates, Gumbowie dunny). Timing is letter-driven until voices exist |
+| 2026-11-30 | Overnight (all Proposed, for Kyle to review): prompt pack for every Ep1/Ep2 sheet still needed (`docs/prompts/ep1-ep2-prompt-pack.md`); demand research (`docs/research/demand.md`: crew face + object thumbnails, Shorts for discovery / long-form for revenue); 18-card episode backlog with Barry Marshall ranked first (`docs/episodes/backlog.md`); Ep3 Jenner draft (`docs/episodes/ep3-jenner.md`, Jayden's episode, Craig's line = the Jesty twist, Ep4 tease = Marshall); Ep1 classroom pack; Ep1 sound cue sheet; pipeline README; channel-name options (lean: Storyline Science) |
+| 2026-11-30 | Overnight builds: 5 thumbnail mock-ups (`src/brand/Thumbs.tsx`, `docs/art/thumbs/`), vertical Short "What was on their hands" (`src/shorts/ShortEp1Hands.tsx`), audio-driven lip-sync without external tools (`scripts/audio_cues.py`, placeholder voices `scripts/tts_espeak.py`, `src/TalkAudioTest.tsx`). Rhubarb Lip Sync was downloaded but not run (running a downloaded binary needs Kyle's OK). Des 3/4 double-jawline fixed (`scripts/lipsync.py` keep_depth + body layer without the head) |

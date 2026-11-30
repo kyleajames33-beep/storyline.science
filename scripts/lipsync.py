@@ -9,7 +9,7 @@ CONFIGS = {
       hat_rows=160, src_hat_rows=160, stable=(110, 85, 225, 185), mouth=(165, 235, 78, 52), eyes=[(148, 138, 15), (193, 138, 15)]),
   'des-34': dict(base='docs/concepts/des-lip-34/body.png', crop=(0, 0, 303, 215),
       srcs=[f'docs/concepts/des-lip-34/h{k:02d}.png' for k in range(12)],
-      hat_rows=60, src_hat_rows=72, rest_is_base=True, stable=(95, 70, 245, 140), mouth=(188, 172, 62, 38), eyes=[(172, 106, 12)]),
+      hat_rows=60, src_hat_rows=72, rest_is_base=True, stable=(95, 70, 245, 140), mouth=(188, 172, 62, 38), eyes=[(172, 106, 12)], keep_depth=9),
   'jayden-front': dict(base='docs/concepts/jayden-lip-front/p00.png', crop=None,
       srcs=[f'docs/concepts/jayden-lip-front/p{k:02d}.png' for k in range(12)],
       hat_rows=300, src_hat_rows=300, stable=(75, 105, 185, 182), mouth=(128, 210, 50, 31), eyes=[(102, 148, 16), (157, 148, 16)]),
@@ -91,7 +91,10 @@ def align(src):
     return cv2.warpAffine(pre, w2, (W, H), flags=cv2.INTER_CUBIC + cv2.WARP_INVERSE_MAP, borderValue=0)
 cx, cy, rx, ry = C['mouth']
 M = np.zeros((H, W), np.float32); cv2.ellipse(M, (cx, cy), (rx, ry), 0, 0, 360, 1, -1); M = cv2.GaussianBlur(M, (0, 0), 3.5)[..., None]
-out_dir = f'public/rig/{name}'; os.makedirs(out_dir, exist_ok=True)
+out_dir = os.environ.get('LIPSYNC_OUT', f'public/rig/{name}'); os.makedirs(out_dir, exist_ok=True)
+# keep base paint where the mouth drawing is empty ONLY deep inside the base silhouette (e.g. a neck the drawing
+# cut off early); near the base's outline it must go, or the old jaw line shows beside the new one
+deep = cv2.distanceTransform((base[..., 3] > 128).astype(np.uint8), cv2.DIST_L2, 5)[..., None] > C.get('keep_depth', 0)
 SC = 3
 for k, p in enumerate(C['srcs']):
     if k == 0 and C.get('rest_is_base'):
@@ -104,7 +107,8 @@ for k, p in enumerate(C['srcs']):
     w = M * (src[..., 3:] / 255)  # only take paint the mouth drawing actually has (its neck may end early)
     o[..., :3] = base[..., :3] * (1 - w) + src[..., :3] * w
     only = (base[..., 3:] < 10) & (src[..., 3:] > 10); o[..., :3] = np.where(only, src[..., :3], o[..., :3])
-    o[..., 3:] = np.maximum(base[..., 3:] * (1 - M) + src[..., 3:] * M, base[..., 3:] * (src[..., 3:] < 128))
+    o[..., 3:] = np.maximum(base[..., 3:] * (1 - M) + src[..., 3:] * M, base[..., 3:] * ((src[..., 3:] < 128) & deep))
     Image.fromarray(o.clip(0, 255).astype(np.uint8), 'RGBA').resize((W * SC, H * SC), Image.LANCZOS).save(f'{out_dir}/{NAMES[k]}.png')
-json.dump({'w': W * SC, 'h': H * SC, 'scale': SC, 'eyes': [[x * SC, y * SC, r * SC] for x, y, r in C['eyes']], 'names': NAMES}, open(f'src/rig-{name}.json', 'w'), indent=1)
+jpath = os.environ.get('LIPSYNC_JSON', f'src/rig-{name}.json')
+json.dump({'w': W * SC, 'h': H * SC, 'scale': SC, 'eyes': [[x * SC, y * SC, r * SC] for x, y, r in C['eyes']], 'names': NAMES}, open(jpath, 'w'), indent=1)
 print(name, 'done', W * SC, H * SC)
