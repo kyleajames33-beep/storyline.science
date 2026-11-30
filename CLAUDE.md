@@ -93,7 +93,10 @@ syllabus outcome for classroom use.
     The treasure can quietly connect to the episode's science (e.g. a bar of carbolic soap) as a closing beat.
   - Treats the bloke like an old dog treats a puppy (secretly fond); the alien thinks the wombat is a sage and records every grunt.
   - Real science: cube-shaped poo, armoured cartilage rump (a living door), ~40 km/h sprint, backward-facing pouch.
-  - Look: solid, square, low silhouette; small sleepy knowing eyes; maybe one accessory hinting at a past.
+  - Look: solid, square, low silhouette; small sleepy knowing eyes.
+  - Hint at his past: **tiny wire-rimmed reading glasses pushed up on his head**, never seen in use.
+  - Treasures kept in **a small old tin** (vintage mint tin rather than tobacco, since teachers share these) that only appears when he adds something.
+  - Science note: male wombats have no pouch, so no pouch gags for Craig.
 - **Kookaburra's name: Beryl.** An unflappable old-lady name on the most flappable member of the crew.
 - Animal 2: **the kookaburra**, the crew's nerves.
   - Bright and well-meaning, but laughs uncontrollably when things get tense (the worse it gets, the harder they laugh), and is mortified every time.
@@ -228,4 +231,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Des's outfit: too-small club polo at home + over-pocketed fishing vest for trips; Summer Heights High added as tone reference |
 | 2026-11-30 | Mate's form = walking sapling (blooms when happy, droops when confused) |
 | 2026-11-30 | From concept sheets: Mate = seed-pod eyes; Des = strong barrel exaggeration (panel 2), vest version panel 4 |
+| 2026-11-30 | Craig: reading glasses on his head (unused); treasures in an old tin |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
