@@ -20,6 +20,11 @@ cost a lot of drawing; after the library fills up, new episodes are mostly assem
 5. **Scenes use it** (`src/scene/Action.tsx`): `<Action who="des" name="hat-tip" ... />`, with holds, speed, mirroring for
    the other direction, and mouths and blinks layered on top for talking.
 
+## Job folders (Kyle's workflow, Decided 2026-12-01)
+Every ChatGPT job is a self-contained Drive folder inside `4 · Motion library`, named `JOB NN – <what>`, holding
+`INSTRUCTIONS – ...` (the full prompt as a Doc) and `REFERENCE – ...` image copies. Kyle only pastes a short message
+telling ChatGPT to open that folder, read the instructions and use the references. Results go back into the same folder.
+
 ## File naming
 `<character>_<view>_<action>_<frames>f.png`, e.g. `des_34R_hat-tip_12f.png`
 - character: des, mate, jayden, craig, beryl, semmelweis, snow, anna, ...
