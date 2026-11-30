@@ -9,6 +9,8 @@ import {DesWalk} from './DesWalk';
 import {CrewWalk} from './CrewWalk';
 import {DesTalk} from './DesTalk';
 import {TalkTest} from './TalkTest';
+import {Ep1Shed, EP1_SHED_FRAMES} from './scenes/Ep1Shed';
+import {BEATS, ScienceReel} from './science/Beats';
 import {Heist} from './Heist';
 import {LampStudy} from './LampStudy';
 import {PipV2} from './PipV2';
@@ -39,6 +41,9 @@ export const Root: React.FC = () => (
   <Composition id="DesV1" component={DesV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="DesRig" component={DesRig} durationInFrames={150} fps={30} width={1080} height={1350} />
   <Composition id="DesRig2" component={DesRig2} durationInFrames={150} fps={30} width={1080} height={1350} />
+  <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
+  {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
+  <Composition id="Ep1Shed" component={Ep1Shed} durationInFrames={EP1_SHED_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="TalkTest" component={TalkTest} durationInFrames={675} fps={30} width={1920} height={1080} />
   <Composition id="DesTalk" component={DesTalk} durationInFrames={180} fps={30} width={1920} height={1080} />
   <Composition id="CrewWalk" component={CrewWalk} durationInFrames={240} fps={30} width={1920} height={1080} />

@@ -21,6 +21,15 @@ CONFIGS = {
       srcs=[f'docs/concepts/mate-act/p{k:02d}.png' for k in range(12)],
       names=['neutral', 'talkA', 'talkB', 'talkC', 'blinkHalf', 'blinkClosed', 'delighted', 'confused', 'alarmed', 'thinking', 'sad', 'listening'],
       stable=(140, 105, 280, 290), mouth=(0, 0, 1, 1), eyes=[]),
+  # Craig (the approved orange design, craig-2d-clean.png): mouths, then a second set that swaps only the eye area
+  'craig': dict(base='docs/concepts/craig-lip/p00.png', crop=None,
+      srcs=[f'docs/concepts/craig-lip/p{k:02d}.png' for k in range(8)],
+      names=['rest', 'mbp', 'small', 'medium', 'wide', 'o', 'u', 'halfsmile'],
+      hat_rows=297, src_hat_rows=297, stable=(160, 60, 330, 170), mouth=(278, 200, 52, 28), eyes=[(200, 100, 14), (312, 97, 10)]),
+  'craig-eyes': dict(base='docs/concepts/craig-lip/p00.png', crop=None,
+      srcs=[f'docs/concepts/craig-lip/p{k:02d}.png' for k in [0, 8, 9, 10, 11]],
+      names=['open', 'half', 'closed', 'oneeye', 'side'],
+      hat_rows=297, src_hat_rows=297, stable=(230, 110, 330, 230), mouth=(255, 98, 100, 30), eyes=[]),
   # Beryl: only the beak and throat change. Second set = the mortified (half-lidded) head with its own openings.
   'beryl': dict(base='docs/concepts/beryl-lip/p00.png', crop=None,
       srcs=[f'docs/concepts/beryl-lip/p{k:02d}.png' for k in range(8)],

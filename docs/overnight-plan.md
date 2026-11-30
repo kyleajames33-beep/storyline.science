@@ -1,25 +1,41 @@
 # Overnight plan (Kyle asleep, 2026-11-30 → 2026-12-01)
 
-Kyle's brief: do as much productive work as possible with the remaining weekly tokens; have a fail-safe if the
-5-hour usage limit hits. No questions to Kyle tonight: take the most reasonable reading and note assumptions here.
+Kyle's brief: do as much productive work as possible with the remaining weekly tokens (they reset tomorrow);
+have a fail-safe if the 5-hour usage limit hits. Kyle (21:38): "I don't think that's enough work, we need more
+planned", so the list below is deliberately long: keep going down it until the tokens run out.
+No questions to Kyle tonight: take the most reasonable reading and note assumptions below.
 Rules still in force: no ElevenLabs credits, no OpenArt generation (125 credits left), never copy copyrighted
-characters, commit + push after every finished task.
+characters, historical accuracy, commit + push after every finished task.
 
 ## Fail-safe
-- Every task ends with a commit + push, and this file's status table updated.
-- Scheduled resume messages are set for this session (≈02:55 and ≈08:15 Sydney time). If a session wakes up from one,
-  read this file, skip tasks marked done, continue from the first task not done.
+- Every task ends with a commit + push and this table updated, so a cut-off loses at most one task.
+- Scheduled resume messages for this session at ≈02:55 and ≈08:15 Sydney time. On waking from one: read this file,
+  skip tasks marked done, continue from the first unfinished task.
 
 ## Tasks (priority order)
 | # | Task | Status | Notes |
 |---|---|---|---|
-| 1 | Scene engine: data-driven scenes (characters, positions, walk-ons, lines, expressions, camera) on top of the rigs | todo | src/scene/ |
-| 2 | Ep1 shed scene animatic with the engine (all rigs, captions, simple Gumbowie set) | todo | |
-| 3 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → mouth timings for each rig's shape set | todo | test with locally synthesised speech |
-| 4 | Fix nits: faint extra jawline on 3/4 Des mouths; walk foot slide; tidy stale CLAUDE.md lines (old Des barrel/polo, Pip section) | todo | |
-| 5 | Prompt pack for Kyle: exact ChatGPT prompts for everything Ep1 still needs (sets/backgrounds, Anna, Semmelweis, Kolletschka, props, extra poses) | todo | docs/prompts/ep1-prompt-pack.md |
-| 6 | Ep3 Jenner & smallpox production file draft (Proposed; Kyle hasn't OK'd the teaser yet) | todo | docs/episodes/ep3-jenner.md |
-| 7 | Morning summary for Kyle (what's done, files to look at, decisions needed) | todo | |
+| 1 | Scene engine: data-driven scenes (talking rigs, posed sprites, walkers, camera, captions, shot list) | done | src/scene/engine.tsx, rigs.ts |
+| 2 | Ep1 Act 1 "The Shed" animatic (wide, hinge insert, close-ups, door opens on 1847, Craig walks through) | done | src/scenes/Ep1Shed.tsx, set src/scenes/sets/Gumbowie.tsx |
+| 3 | Science beat animations in code (no art sheets needed): Ep1 Streptococcus chains corpse → hands → wound → blood; chlorine wash killing them; Ep2 Vibrio cholerae in pump water → gut. Germs as on-screen villains | todo | src/science/ |
+| 4 | GERM WARS title card + channel sting (animated logo, Beryl-laugh placeholder beat), episode title cards | todo | |
+| 5 | Mate's report graphic: reusable "Report, entry N" notebook overlay with the blank RECOMMENDATION box | todo | used at every episode end |
+| 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | todo | biggest single deliverable |
+| 7 | Thumbnails: 3 thumbnail mock-ups for Ep1 and 2 for Ep2 from rigs + sets (packaging-first) | todo | out/thumbs |
+| 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | todo | |
+| 9 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → cue tracks the engine already reads (`cues`) | todo | test with locally synthesised speech |
+| 10 | Fix nits: faint extra jawline on 3/4 Des mouths; walk foot slide; tidy stale CLAUDE.md lines (old Des barrel/polo, Pip) | todo | |
+| 11 | Prompt pack for Kyle: exact ChatGPT prompts for everything Ep1 and Ep2 still need (painted set plates, Anna, Semmelweis, Kolletschka, doctors, midwives, John Snow, Whitehead, Lizzie, props, extra crew poses, koala cameo) | todo | docs/prompts/ |
+| 12 | Demand research: what science/history cartoon titles get views; competitor notes (OverSimplified, Horrible Histories, etc.); title/thumbnail lessons for Germ Wars | todo | web search |
+| 13 | Episode backlog: 15–20 future story cards (rest of Germ Wars + next series) scored with the packaging test | todo | docs/episodes/backlog.md |
+| 14 | Ep3 Jenner & smallpox production file draft (Proposed; Kyle hasn't OK'd the teaser yet) | todo | docs/episodes/ep3-jenner.md |
+| 15 | Classroom pack for Ep1: lesson-opener notes, questions, mapping to NSW Stage 4/5 outcomes, agar handprint prac link | todo | docs/classroom/ |
+| 16 | Sound plan: cue sheet of SFX/music per Ep1 scene (to generate later when credits are OK'd) | todo | |
+| 17 | Pipeline README: how to make a new scene / add a rig / cut a sheet, for future sessions | todo | docs/pipeline.md |
+| 18 | Channel name + brand options (open question) | todo | proposals only |
+| 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | todo | always last |
 
 ## Assumptions made tonight
-- (append here)
+- Craig is the approved ORANGE design (Kyle, 21:40); the grey redesign is retired. Craig rig built from Kyle's lip-sync sheet.
+- Posed drawings (e.g. Des at the hinge) have faces baked in, so dialogue cuts to the talking rigs; action uses poses.
+- The code-drawn Gumbowie yard is a stand-in until a painted background plate exists.
