@@ -17,9 +17,9 @@ characters, historical accuracy, commit + push after every finished task.
 |---|---|---|---|
 | 1 | Scene engine: data-driven scenes (talking rigs, posed sprites, walkers, camera, captions, shot list) | done | src/scene/engine.tsx, rigs.ts |
 | 2 | Ep1 Act 1 "The Shed" animatic (wide, hinge insert, close-ups, door opens on 1847, Craig walks through) | done | src/scenes/Ep1Shed.tsx, set src/scenes/sets/Gumbowie.tsx |
-| 3 | Science beat animations in code (no art sheets needed): Ep1 Streptococcus chains corpse → hands → wound → blood; chlorine wash killing them; Ep2 Vibrio cholerae in pump water → gut. Germs as on-screen villains | todo | src/science/ |
-| 4 | GERM WARS title card + channel sting (animated logo, Beryl-laugh placeholder beat), episode title cards | todo | |
-| 5 | Mate's report graphic: reusable "Report, entry N" notebook overlay with the blank RECOMMENDATION box | todo | used at every episode end |
+| 3 | Science beat animations in code (no art sheets needed): Ep1 Streptococcus chains corpse → hands → wound → blood; chlorine wash killing them; Ep2 Vibrio cholerae in pump water → gut. Germs as on-screen villains | done | src/science/ |
+| 4 | GERM WARS title card + channel sting (animated logo, Beryl-laugh placeholder beat), episode title cards | done | |
+| 5 | Mate's report graphic: reusable "Report, entry N" notebook overlay with the blank RECOMMENDATION box | done | used at every episode end |
 | 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | todo | biggest single deliverable |
 | 7 | Thumbnails: 3 thumbnail mock-ups for Ep1 and 2 for Ep2 from rigs + sets (packaging-first) | todo | out/thumbs |
 | 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | todo | |
@@ -36,6 +36,8 @@ characters, historical accuracy, commit + push after every finished task.
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | todo | always last |
 
 ## Assumptions made tonight
+- Ep2 report: the one letter Mate writes then rubs out in RECOMMENDATION is 'Y' (script didn't say which letter; Y quietly hints 'Yes'). Easy to change in src/brand/Report.tsx.
+- Science beat captions kept deliberately general where exact numbers vary by source (e.g. 'they double, and double again' rather than a doubling time).
 - Craig is the approved ORANGE design (Kyle, 21:40); the grey redesign is retired. Craig rig built from Kyle's lip-sync sheet.
 - Posed drawings (e.g. Des at the hinge) have faces baked in, so dialogue cuts to the talking rigs; action uses poses.
 - The code-drawn Gumbowie yard is a stand-in until a painted background plate exists.
