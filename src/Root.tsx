@@ -4,6 +4,7 @@ import {Heist} from './Heist';
 import {LampStudy} from './LampStudy';
 import {PipV2} from './PipV2';
 import {CraigStudy} from './CraigStudy';
+import {CraigV2Study} from './CraigV2';
 const LampComp: React.FC = () => <LampStudy />;
 const PipComp: React.FC = () => (
   <LampStudy>
@@ -21,6 +22,7 @@ export const Root: React.FC = () => (
   <Composition id="PipStudy" component={PipComp} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="PipClose" component={PipClose} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="CraigStudy" component={CraigStudy} durationInFrames={1} fps={30} width={1080} height={1080} />
+  <Composition id="CraigV2" component={CraigV2Study} durationInFrames={1} fps={30} width={1080} height={1080} />
   <Composition id="Heist" component={Heist} durationInFrames={1230} fps={30} width={1080} height={1920} />
   </>
 );
