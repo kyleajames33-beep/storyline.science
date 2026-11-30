@@ -28,7 +28,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 (hinted by the blank RECOMMENDATION box).
 - **Des Pickering:** quirky outback bloke, gold-hearted, well-meaning, confidently wrong and occasionally,
   accidentally right. Lean-to-average build with exaggerated features, long kind weathered face, big nose, bushy
-  moustache, sun-faded Akubra-style hat, faded short-sleeved blue work shirt, belted khaki shorts, skinny legs, grey
+  moustache, sun-faded Akubra-style hat, faded short-sleeved slate grey-blue work shirt, belted khaki shorts, skinny legs, grey
   socks, elastic-sided boots. Flavour refs (essence only, never copied): Darryl Kerrigan, Kel, Carl Barron, Russell Coight.
 - **Mate:** female alien, a walking sapling with gumnut seed-pod eyes and no mouth; acts with eyes, leaves and blossoms
   (bloom = happy, droop = confused). Overkeen Australia-obsessed tourist, intelligent but gullible; thinks "Mate" is her

@@ -14,7 +14,7 @@ SHARED RULES (every item):
 - Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
 - Lighting from the upper left, warm, the same in every frame.
 - Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
-- Des's shirt is FADED SKY-BLUE (not grey).
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
 
 ITEMS:
 

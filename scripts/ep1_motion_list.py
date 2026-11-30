@@ -190,7 +190,7 @@ RULES = """SHARED RULES (every item):
 - Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
 - Lighting from the upper left, warm, the same in every frame.
 - Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
-- Des's shirt is FADED SKY-BLUE (not grey)."""
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue)."""
 
 lines = [f"EPISODE 1 MOTION LIST: {len(items)} items. One ChatGPT image per item.",
          "Work down the list in order. Before starting, check which numbered files are already saved in this folder and continue from the first missing number.",
