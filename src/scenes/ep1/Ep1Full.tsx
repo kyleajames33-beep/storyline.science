@@ -208,17 +208,17 @@ const TAG_A = makeScene(base(
 
 const TAG_B = makeScene(base(
   [
-    {id: 'des', x: 1205, y: 815, height: 470, talker: 'des-34'}, {id: 'mate', x: 1010, y: 805, height: 470, sprite: 'mate-stand'},
-    {id: 'jayden', x: 760, y: 870, height: 430, sprite: 'jayden-relief'}, {id: 'beryl', x: 1072, y: 372, height: 150, sprite: 'beryl-perch'}, {id: 'craig', x: 330, y: 950, height: 150, sprite: 'craig-asleep'},
+    {id: 'des', x: 1420, y: 905, height: 450, talker: 'des-34'}, {id: 'mate', x: 1130, y: 900, height: 470, sprite: 'mate-stand'},
+    {id: 'jayden', x: 840, y: 930, height: 400, sprite: 'jayden-relief'}, {id: 'beryl', x: 1000, y: 232, height: 125, sprite: 'beryl-perch'}, {id: 'craig', x: 430, y: 800, height: 120, sprite: 'craig-asleep'},
   ],
-  ({f}) => <GumbowieYard f={f} />,
+  ({f}) => <GumbowieYard f={f} doorOpen={f > 575 ? Math.min(1, (f - 575) / 20) : 0} />,
   [
     {action: 'Back at the pod. The new hinge is on. The door hangs straight for the first time.', dur: 100},
     {insert: ReportEp1, dur: reportDuration(EP1_REPORT)},
     {action: 'Her pen hovers over the RECOMMENDATION box. A leaf droops. She leaves it blank.', close: 'mate', expr: 'sad', dur: 80},
     {who: 'mate', text: '"More research needed."', pause: 16},
     {who: 'des', text: 'Righto. Next one.', pause: 20},
-    {action: 'He fine-tunes. The door swings open onto fog, cobblestones and a crowd around a water pump. London, 1854.', dur: 120, cam: {x: 1395, y: 636, z: 2.4}},
+    {action: 'He fine-tunes. The door swings open onto fog, cobblestones and a crowd around a water pump. London, 1854.', dur: 120, cam: {x: 1628, y: 640, z: 2.0}, move: {des: {x: 1280}}},
     {who: 'jayden', text: "...That's not Gumbowie.", pause: 24},
     {action: 'Pull back: on a curtain rail in the empty ward, the koala is asleep. (Koala sheet still to come.)', dur: 90},
     {caption: 'Next time: the man who stopped an epidemic by taking the handle off a pump.', dur: 170, black: true},

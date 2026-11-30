@@ -116,5 +116,26 @@ const GumbowieYardCode: React.FC<{f: number; showDoor?: boolean; doorOpen?: numb
   );
 };
 
+
+// on the painted yard (K2) the pod door sits at (1628, 640); this draws it open onto a cold blue corridor, plus the porthole glow
+const DoorOverlay: React.FC<{f: number; open: number; glow: number}> = ({f, open, glow}) => {
+  const pulse = 0.75 + Math.sin(f / 4) * 0.25;
+  return (
+    <svg width={1920} height={1080} style={{position: 'absolute'}}>
+      <defs>
+        <radialGradient id="gpodg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#7FFFE8" stopOpacity={0.9} /><stop offset="1" stopColor="#3FC1B0" stopOpacity={0} /></radialGradient>
+        <linearGradient id="gcorr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0B1422" /><stop offset="0.7" stopColor="#1E3550" /><stop offset="1" stopColor="#4A78A8" /></linearGradient>
+        <radialGradient id="gspill" cx="0.5" cy="0" r="1"><stop offset="0" stopColor="#7FB8FF" stopOpacity={0.55} /><stop offset="1" stopColor="#7FB8FF" stopOpacity={0} /></radialGradient>
+      </defs>
+      {glow > 0 && <ellipse cx={1484} cy={556} rx={95} ry={95} fill="url(#gpodg)" opacity={glow * pulse} />}
+      {open > 0 && <g opacity={open}>
+        <path d="M 1548 752 L 1548 600 Q 1548 535 1628 532 Q 1708 535 1708 600 L 1708 752 Z" fill="url(#gcorr)" />
+        {[0, 1, 2].map((i) => <ellipse key={i} cx={1628} cy={610 + i * 26} rx={10 - i * 3} ry={8 - i * 2} fill="#FFD27A" opacity={0.9 - i * 0.25} />)}
+        <path d="M 1548 752 L 1398 1080 L 1858 1080 L 1708 752 Z" fill="url(#gspill)" opacity={0.8} />
+      </g>}
+    </svg>
+  );
+};
+
 // painted plates replace these stand-ins automatically once added (scripts/add_plate.py)
-export const GumbowieYard = withPlate<{f: number; showDoor?: boolean; doorOpen?: number; podGlow?: number; sealed?: boolean}>((p) => (p.doorOpen ?? 0) === 0 && !p.podGlow ? 'gumbowie' : null, GumbowieYardCode);
+export const GumbowieYard = withPlate<{f: number; showDoor?: boolean; doorOpen?: number; podGlow?: number; sealed?: boolean}>('gumbowie', GumbowieYardCode, (p) => <DoorOverlay f={p.f} open={p.doorOpen ?? 0} glow={p.podGlow ?? 0} />);

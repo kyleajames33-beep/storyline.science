@@ -178,17 +178,17 @@ const ACT7 = makeScene(base([], ({f}) => <WorldMap f={f} out={Math.min(1, Math.m
 
 const TAG = makeScene(base(
   [
-    {id: 'des', x: 1205, y: 815, height: 470, talker: 'des-34'}, {id: 'mate', x: 1010, y: 805, height: 470, sprite: 'mate-notebook'},
-    {id: 'jayden', x: 760, y: 870, height: 430, sprite: 'jayden-relief'}, {id: 'beryl', x: 1072, y: 372, height: 150, sprite: 'beryl-perch'}, {id: 'craig', x: 420, y: 950, height: 260, sprite: 'craig-tin-add'},
+    {id: 'des', x: 1420, y: 905, height: 450, talker: 'des-34'}, {id: 'mate', x: 1130, y: 900, height: 470, sprite: 'mate-stand'},
+    {id: 'jayden', x: 840, y: 930, height: 400, sprite: 'jayden-relief'}, {id: 'beryl', x: 1000, y: 232, height: 125, sprite: 'beryl-perch'}, {id: 'craig', x: 470, y: 860, height: 220, sprite: 'craig-tin-add'},
   ],
   ({f}) => <GumbowieYard f={f} />,
   [
-    {action: 'Back at the pod. Craig opens his mint tin and adds a small tuft of brown-and-white cow hair. Click.', dur: 100, cam: {x: 500, y: 760, z: 1.8}},
+    {action: 'Back at the pod. Craig opens his mint tin and adds a small tuft of brown-and-white cow hair. Click.', dur: 100, cam: {x: 480, y: 760, z: 1.8}},
     {insert: ReportEp3, dur: reportDuration(EP3_REPORT)},
     {action: 'She underlines "the whole planet" twice. Her pen hovers over RECOMMENDATION. A blossom opens, then closes. She writes nothing.', close: 'mate', expr: 'thinking', dur: 110},
     {who: 'jayden', text: 'He was braver than all of them, bro.', pause: 16},
     {who: 'des', text: 'You too, love.', pause: 20},
-    {action: '(Des is patting Blossom goodbye through the door.) He fine-tunes. The door opens onto a 1980s hospital corridor, harsh fluorescent light. A man in a white coat raises a glass of murky brown liquid, like a toast.', dur: 150, pose: {craig: 'craig-asleep'}, move: {craig: {height: 150, x: 330}}, cam: {x: 1395, y: 636, z: 2.4}},
+    {action: '(Des is patting Blossom goodbye through the door.) He fine-tunes. The door opens onto a 1980s hospital corridor, harsh fluorescent light. A man in a white coat raises a glass of murky brown liquid, like a toast.', dur: 150, pose: {craig: 'craig-asleep'}, move: {craig: {height: 120, x: 430, y: 800}}, cam: {x: 1628, y: 640, z: 2.0}, move: {des: {x: 1280}}},
     {who: 'jayden', text: '...Is that Perth?', pause: 24},
     {action: 'Pull back: in Jenner\'s study, the koala is asleep inside the cuckoo\'s glass case. (Koala sheet still to come.)', dur: 90, cam: {x: 960, y: 540, z: 1}},
     {caption: 'Next time: the Aussie doctor who drank bacteria to prove everyone wrong.', dur: 170, black: true},

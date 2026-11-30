@@ -53,8 +53,8 @@ const COLD_OPEN = makeScene(base(
 
 const ACT1 = makeScene(base(
   [
-    {id: 'des', x: 1205, y: 815, height: 470, talker: 'des-34'}, {id: 'mate', x: 1010, y: 805, height: 470, sprite: 'mate-notebook'},
-    {id: 'jayden', x: 760, y: 870, height: 430, sprite: 'jayden-worried'}, {id: 'beryl', x: 1072, y: 372, height: 150, sprite: 'beryl-perch'}, {id: 'craig', x: 330, y: 950, height: 150, sprite: 'craig-asleep'},
+    {id: 'des', x: 1420, y: 905, height: 450, talker: 'des-34'}, {id: 'mate', x: 1130, y: 900, height: 470, sprite: 'mate-stand'},
+    {id: 'jayden', x: 840, y: 930, height: 400, sprite: 'jayden-relief'}, {id: 'beryl', x: 1000, y: 232, height: 125, sprite: 'beryl-perch'}, {id: 'craig', x: 430, y: 800, height: 120, sprite: 'craig-asleep'},
   ],
   ({f}) => <GumbowieYard f={f} doorOpen={f > 300 ? 1 : 0} />,
   [
@@ -63,7 +63,7 @@ const ACT1 = makeScene(base(
     {who: 'jayden', text: "That's Craig.", pause: 14},
     {action: 'Craig opens one eye.', close: 'craig', expr: 'alt:oneeye', dur: 50},
     {who: 'mate', text: '"Report, entry two." Desmond, the door is still open.', pause: 16},
-    {action: 'They turn. Through the door: fog, cobblestones and that pump. The smell rolls in. Des actually staggers.', dur: 110, cam: {x: 1395, y: 636, z: 2.2}},
+    {action: 'They turn. Through the door: fog, cobblestones and that pump. The smell rolls in. Des actually staggers.', dur: 110, cam: {x: 1628, y: 640, z: 2.2}},
     {who: 'des', text: "Now that's a smell.", pause: 20, wide: true},
     {action: 'Craig walks straight through. The others follow.', dur: 70, pose: {craig: 'craig-stand'}, cam: {x: 960, y: 540, z: 1}},
   ],
@@ -240,18 +240,18 @@ const ACT7 = makeScene(base([], Sewers, [
 
 const TAG = makeScene(base(
   [
-    {id: 'des', x: 1205, y: 815, height: 470, talker: 'des-34'}, {id: 'mate', x: 1010, y: 805, height: 470, sprite: 'mate-notebook'},
-    {id: 'jayden', x: 760, y: 870, height: 430, sprite: 'jayden-relief'}, {id: 'beryl', x: 1072, y: 372, height: 150, sprite: 'beryl-perch'}, {id: 'craig', x: 420, y: 950, height: 260, sprite: 'craig-tin-add'},
+    {id: 'des', x: 1420, y: 905, height: 450, talker: 'des-34'}, {id: 'mate', x: 1130, y: 900, height: 470, sprite: 'mate-stand'},
+    {id: 'jayden', x: 840, y: 930, height: 400, sprite: 'jayden-relief'}, {id: 'beryl', x: 1000, y: 232, height: 125, sprite: 'beryl-perch'}, {id: 'craig', x: 470, y: 860, height: 220, sprite: 'craig-tin-add'},
   ],
   ({f}) => <GumbowieYard f={f} />,
   [
-    {action: 'The pod. Craig opens his mint tin and puts the little iron pin beside the nail brush. Click.', dur: 100, cam: {x: 500, y: 760, z: 1.8}},
+    {action: 'The pod. Craig opens his mint tin and puts the little iron pin beside the nail brush. Click.', dur: 100, cam: {x: 480, y: 760, z: 1.8}},
     {who: 'craig', text: "Should've kept the handle.", fpc: 3, pause: 30},
     {insert: ReportEp2, dur: reportDuration(EP2_REPORT)},
     {who: 'mate', text: '"More research needed."', pause: 16, close: 'mate', expr: 'sad'},
-    {action: 'Des sniffs the air of the pod. Pauses. Decides not to say anything.', dur: 80, pose: {craig: 'craig-asleep'}, move: {craig: {height: 150, x: 330}}, cam: {x: 960, y: 540, z: 1}},
+    {action: 'Des sniffs the air of the pod. Pauses. Decides not to say anything.', dur: 80, pose: {craig: 'craig-asleep'}, move: {craig: {height: 120, x: 430, y: 800}}, cam: {x: 960, y: 540, z: 1}},
     {who: 'des', text: 'Righto. Next one.', pause: 20},
-    {action: 'He fine-tunes. The door opens onto a country lane, a cow, and a man in a wig holding a small knife and a very worried boy.', dur: 130, cam: {x: 1395, y: 636, z: 2.4}},
+    {action: 'He fine-tunes. The door opens onto a country lane, a cow, and a man in a wig holding a small knife and a very worried boy.', dur: 130, cam: {x: 1628, y: 640, z: 2.0}, move: {des: {x: 1280}}},
     {who: 'jayden', text: '...Is that a cow?', pause: 24},
     {action: 'Pull back: in the empty Board room, the koala is asleep on top of the chairman\'s portrait. (Koala sheet still to come.)', dur: 90},
     {caption: 'Next time: the doctor who stopped smallpox with a milkmaid and a cow.', dur: 170, black: true},
