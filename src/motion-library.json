@@ -11,5 +11,31 @@
   "figureH": 480.0,
   "loop": false,
   "sheet": "des_34R_hat-tip_12f.png"
+ },
+ "des/idle-breathe": {
+  "who": "des",
+  "action": "idle-breathe",
+  "view": "34R",
+  "frames": 12,
+  "w": 184,
+  "h": 429,
+  "footX": 89.0,
+  "footY": 414.0,
+  "figureH": 384.0,
+  "loop": true,
+  "sheet": "001_des_34R_idle-breathe_12f.png"
+ },
+ "des/explain": {
+  "who": "des",
+  "action": "explain",
+  "view": "34R",
+  "frames": 12,
+  "w": 207,
+  "h": 442,
+  "footX": 115.0,
+  "footY": 427.0,
+  "figureH": 396.0,
+  "loop": false,
+  "sheet": "002_des_34R_explain_12f.png"
  }
 }
