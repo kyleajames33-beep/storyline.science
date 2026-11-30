@@ -33,6 +33,9 @@ characters, historical accuracy, commit + push after every finished task.
 | 16 | Sound plan: cue sheet of SFX/music per Ep1 scene (to generate later when credits are OK'd) | done | docs/sound/ep1-sound-plan.md (44 cues, sound identity, mix targets) |
 | 17 | Pipeline README: how to make a new scene / add a rig / cut a sheet, for future sessions | done | docs/pipeline.md |
 | 18 | Channel name + brand options (open question) | done | docs/brand/channel-names.md (Proposed: Storyline Science + "Through the Shed Door" motif) |
+| 20 | Extra: Ep2 full animatic (`src/scenes/ep2/Ep2Full.tsx`, London sets `src/scenes/sets/London.tsx`) | done | docs/art/ep2-full-animatic.mp4 |
+| 21 | Extra: Ep3 science beats in code (`src/science/BeatsEp3.tsx`) | done | Proposed (Ep3 not OK'd yet) |
+| 22 | Extra: Ep2 classroom pack | done | docs/classroom/ep2-snow-classroom.md |
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | todo | always last |
 
 ## Assumptions made tonight
