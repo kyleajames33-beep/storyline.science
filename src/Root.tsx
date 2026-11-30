@@ -2,6 +2,7 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {MateV1Study} from './MateV1';
 import {JaydenV1Study} from './JaydenV1';
+import {DesV1Study} from './DesV1';
 import {Heist} from './Heist';
 import {LampStudy} from './LampStudy';
 import {PipV2} from './PipV2';
@@ -29,6 +30,7 @@ export const Root: React.FC = () => (
   <Composition id="BerylV2" component={BerylV2Study} durationInFrames={1} fps={30} width={1080} height={1080} />
   <Composition id="MateV1" component={MateV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="JaydenV1" component={JaydenV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
+  <Composition id="DesV1" component={DesV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="Heist" component={Heist} durationInFrames={1230} fps={30} width={1080} height={1920} />
   </>
 );
