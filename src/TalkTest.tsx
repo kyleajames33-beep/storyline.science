@@ -3,6 +3,7 @@ import {AbsoluteFill, Img, Sequence, staticFile, useCurrentFrame} from 'remotion
 import DF from './rig-des-front.json';
 import D34 from './rig-des-34.json';
 import BE from './rig-beryl.json';
+import JF from './rig-jayden-front.json';
 import {Arm} from './DesRig2';
 
 // Lip-sync test across three shots. Each talking head = one base drawing with only the mouth/beak area swapped
@@ -139,10 +140,31 @@ const Beryl: React.FC = () => {
   );
 };
 
+// Shot 4: Jayden close-up (head and collar), front view
+const Jayden: React.FC = () => {
+  const f = useCurrentFrame();
+  const lines: Line[] = [{t: 10, text: 'Bro...'}, {t: 34, text: 'he actually did it.'}];
+  const a = active(lines, f);
+  const end = lines[1].t + lines[1].text.length * FPC;
+  const m = a ? desShape(a.l.text, a.i) : f > end ? 'laugh' : 'rest';
+  const sc = 1.0; const tilt = Math.sin(f / 15) * 2 + (f > end ? 3 : 0);
+  return (
+    <AbsoluteFill>
+      <Yard />
+      <div style={{position: 'absolute', left: 960 - (JF.w * sc) / 2, top: 90, width: JF.w, height: JF.h, transform: `scale(${sc}) rotate(${tilt}deg)`, transformOrigin: `${JF.w / 2}px ${JF.h}px`}}>
+        <Img src={staticFile(`rig/jayden-front/${m}.png`)} style={{position: 'absolute', width: JF.w, height: JF.h}} />
+        <Lids rig={JF as Rig} amount={blinkAmt(f, [26, 100])} />
+      </div>
+      <Cap text={caption(lines, f)} />
+    </AbsoluteFill>
+  );
+};
+
 export const TalkTest: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Sequence durationInFrames={75}><DesFront /></Sequence>
     <Sequence from={75} durationInFrames={70}><Des34 /></Sequence>
     <Sequence from={145} durationInFrames={175}><Beryl /></Sequence>
+    <Sequence from={320} durationInFrames={110}><Jayden /></Sequence>
   </AbsoluteFill>
 );

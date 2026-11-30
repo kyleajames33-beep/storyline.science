@@ -10,6 +10,9 @@ CONFIGS = {
   'des-34': dict(base='docs/concepts/des-lip-34/body.png', crop=(0, 0, 303, 215),
       srcs=[f'docs/concepts/des-lip-34/h{k:02d}.png' for k in range(12)],
       hat_rows=60, src_hat_rows=72, rest_is_base=True, stable=(95, 70, 245, 140), mouth=(188, 172, 62, 38), eyes=[(172, 106, 12)]),
+  'jayden-front': dict(base='docs/concepts/jayden-lip-front/p00.png', crop=None,
+      srcs=[f'docs/concepts/jayden-lip-front/p{k:02d}.png' for k in range(12)],
+      hat_rows=300, src_hat_rows=300, stable=(75, 105, 185, 182), mouth=(128, 210, 50, 31), eyes=[(102, 148, 16), (157, 148, 16)]),
   # Beryl: only the beak and throat change. Second set = the mortified (half-lidded) head with its own openings.
   'beryl': dict(base='docs/concepts/beryl-lip/p00.png', crop=None,
       srcs=[f'docs/concepts/beryl-lip/p{k:02d}.png' for k in range(8)],
