@@ -1,4 +1,4 @@
-# Motion library: Des core set (run only after the hat-tip test passes)
+# Motion library: Des core set (hat-tip test passed 2026-12-01)
 
 Attach **des-2d.png** from `1 · Crew references` to every one. Run each as its own image. Save to `4 · Motion library`
 with the file name shown. Every action starts and ends on Des's neutral pose (frame 1 of the hat tip), so any two can
@@ -13,6 +13,7 @@ One image, a 4 by 3 grid of 12 equal cells, read left to right, top row first, o
 Transparent background (if impossible: flat pure green #00FF00), no borders, no floor, no shadows, no text.
 Exactly the same character, size and proportions in every frame, as if traced on a light table. 3/4 view facing right.
 Feet planted in exactly the same spot in every cell unless the action says otherwise. Lighting from the upper left.
+His shirt is a FADED SKY-BLUE work shirt (not grey), exactly as in the reference. Use 12 drawings with small, even changes between them so the motion is smooth (no big jumps between neighbouring frames).
 Frame 1 and frame 12 are his relaxed neutral stance (arms at sides, friendly half-smile). Natural, slightly loose
 movement with overlapping action, like classic Disney-era hand-drawn animation, not stiff puppet poses.
 

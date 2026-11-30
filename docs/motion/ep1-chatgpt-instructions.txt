@@ -1,0 +1,162 @@
+EPISODE 1 MOTION LIST: 137 items. One ChatGPT image per item.
+Work down the list in order. Before starting, check which numbered files are already saved in this folder and continue from the first missing number.
+Save each finished image into this folder with exactly the file name shown.
+
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Des's shirt is FADED SKY-BLUE (not grey).
+
+ITEMS:
+
+== A. CREW CORE LIBRARY (reused in every episode) ==
+001. DES [LOOP]: Subtle standing idle: chest rises and falls once, one slow blink around frames 6-7. Tiny movement.  | Reference: REFERENCE – des-2d.png  | Save as: 001_des_34R_idle-breathe_12f.png
+002. DES: Explaining something he is sure about: right hand lifts palm-up to chest height, earnest forward lean, two little emphasis beats, settles.  | Reference: REFERENCE – des-2d.png  | Save as: 002_des_34R_explain_12f.png
+003. DES: Points off to the right: arm pulls back, swings out to a straight index-finger point with a slight overshoot, holds with a confident nod, drops.  | Reference: REFERENCE – des-2d.png  | Save as: 003_des_34R_point_12f.png
+004. DES: Big honest shrug: shoulders to his ears, palms up, eyebrows up, bottom lip out; holds; drops.  | Reference: REFERENCE – des-2d.png  | Save as: 004_des_34R_shrug_12f.png
+005. DES: Two slow sincere nods, eyes closed on the downbeats; the hat brim dips clearly with the head.  | Reference: REFERENCE – des-2d.png  | Save as: 005_des_34R_nod-yes_12f.png
+006. DES: Slow gentle head shake (left, right, left, centre), mouth pulled to one side: a polite "nah".  | Reference: REFERENCE – des-2d.png  | Save as: 006_des_34R_shake-no_12f.png
+007. DES: Glances right casually, back to front, then snaps back right with wide eyes and the hat brim lifted; holds; blinks and settles.  | Reference: REFERENCE – des-2d.png  | Save as: 007_des_34R_double-take_12f.png
+008. DES: Warm wheezy chuckle: shoulders bounce three times, eyes squeezed shut, moustache lifted by a grin, hand on belly.  | Reference: REFERENCE – des-2d.png  | Save as: 008_des_34R_laugh_12f.png
+009. DES: Sheepish: hand scratches the back of his neck under the hat twice, eyes look away, small embarrassed smile.  | Reference: REFERENCE – des-2d.png  | Save as: 009_des_34R_neck-scratch_12f.png
+010. DES: Hand to chin, two slow strokes of the moustache, eyes up to the side, small "hmm" nod, hand drops.  | Reference: REFERENCE – des-2d.png  | Save as: 010_des_34R_think_12f.png
+011. DES: Recoils slightly at something gross (squash), face scrunched, one hand half-raised; holds; recovers to a polite face.  | Reference: REFERENCE – des-2d.png  | Save as: 011_des_34R_wince_12f.png
+012. DES: Turns head and shoulders to look straight at the viewer, deadpan, one blink, turns back. Feet stay planted.  | Reference: REFERENCE – des-2d.png  | Save as: 012_des_34R_turn-to-camera_12f.png
+013. DES [LOOP]: Talking loop: relaxed chatty gestures with one hand at waist height, small head bobs. Mouth closed (mouths are added later).  | Reference: REFERENCE – des-2d.png  | Save as: 013_des_34R_talk-gesture-a_12f.png
+014. DES [LOOP]: Talking loop: both hands open in front of him, sincere, explaining a simple fact. Mouth closed.  | Reference: REFERENCE – des-2d.png  | Save as: 014_des_34R_talk-gesture-b_12f.png
+015. DES [LOOP]: Listening loop: weight shifts slightly, small nod, hands hooked in his belt. Mouth closed.  | Reference: REFERENCE – des-2d.png  | Save as: 015_des_34R_listen_12f.png
+016. DES (in-place cycle) [LOOP]: Walk cycle in place (treadmill): one full stride, frames 1-6 right foot steps forward, 7-12 left foot steps forward; easy unhurried country walk, arms swinging gently.  | Reference: REFERENCE – des-2d.png  | Save as: 016_des_34R-walk_walk_12f.png
+017. DES (turning): Turns from facing right to facing left in 12 drawings (3/4 right, profile, front, 3/4 left). Feet shuffle on the spot.  | Reference: REFERENCE – des-2d.png  | Save as: 017_des_turn_turn-around_12f.png
+018. DES (FRONT view, walking toward the viewer) [LOOP]: Walk cycle in place facing the viewer (front view), one full stride, relaxed.  | Reference: REFERENCE – des-2d.png  | Save as: 018_des_front-walk_walk-toward_12f.png
+019. MATE [LOOP]: Idle loop: gentle tree-like sway, leaves rustle, one slow blink of her seed-pod eyes.  | Reference: REFERENCE – mate-2d.png  | Save as: 019_mate_34R_idle-sway_12f.png
+020. MATE [LOOP]: Writing in her small notebook with a pencil, looks down, two short scribbles, small satisfied tilt.  | Reference: REFERENCE – mate-2d.png  | Save as: 020_mate_34R_writing_12f.png
+021. MATE: Looks up from her notebook with bright curious eyes, leaves perk up.  | Reference: REFERENCE – mate-2d.png  | Save as: 021_mate_34R_look-up_12f.png
+022. MATE: Delighted: eyes widen, tiny white gum blossoms open across her canopy, arms lift slightly.  | Reference: REFERENCE – mate-2d.png  | Save as: 022_mate_34R_bloom-happy_12f.png
+023. MATE: Confused: leaves droop one by one, eyes narrow and look at her notebook, slight head tilt.  | Reference: REFERENCE – mate-2d.png  | Save as: 023_mate_34R_droop-confused_12f.png
+024. MATE: Alarmed: leaves fluff out, eyes go wide, body straightens tall and stiff; holds; slowly relaxes.  | Reference: REFERENCE – mate-2d.png  | Save as: 024_mate_34R_alarmed_12f.png
+025. MATE: Leans in very close to look at something small (to the right), eyes narrowing into a focused squint; holds.  | Reference: REFERENCE – mate-2d.png  | Save as: 025_mate_34R_lean-close_12f.png
+026. MATE: Formal introduction: places one hand on her chest, small bow of her canopy ("I am Mate"), straightens proudly.  | Reference: REFERENCE – mate-2d.png  | Save as: 026_mate_34R_introduce_12f.png
+027. MATE: Crosses something out in her notebook with a firm line, pauses, writes a new line underneath.  | Reference: REFERENCE – mate-2d.png  | Save as: 027_mate_34R_cross-out_12f.png
+028. MATE [LOOP]: Talking loop: precise little hand gestures, canopy rustles in rhythm with speech (she has no mouth).  | Reference: REFERENCE – mate-2d.png  | Save as: 028_mate_34R_talk-gesture_12f.png
+029. MATE [LOOP]: Listening loop: attentive, eyes on the speaker, occasional leaf twitch, pencil ready.  | Reference: REFERENCE – mate-2d.png  | Save as: 029_mate_34R_listen_12f.png
+030. MATE (in-place cycle) [LOOP]: Walk cycle in place: long, careful, root-like steps, slight sway, one full stride over 12 drawings.  | Reference: REFERENCE – mate-2d.png  | Save as: 030_mate_34R-walk_walk_12f.png
+031. MATE (turning): Turns from facing right to facing left in 12 drawings. Roots shuffle on the spot.  | Reference: REFERENCE – mate-2d.png  | Save as: 031_mate_turn_turn-around_12f.png
+032. MATE: Turns a page in her notebook and smooths it flat, then looks at it.  | Reference: REFERENCE – mate-2d.png  | Save as: 032_mate_34R_turn-page_12f.png
+033. JAYDEN [LOOP]: Idle loop: relaxed weight shift, hands in shorts pockets, easy half-smile, one blink.  | Reference: REFERENCE – jayden-2d.png  | Save as: 033_jayden_34R_idle_12f.png
+034. JAYDEN [LOOP]: Scrolling his phone held low, thumb flicks twice, small amused smile.  | Reference: REFERENCE – jayden-2d.png  | Save as: 034_jayden_34R_phone-scroll_12f.png
+035. JAYDEN: Looks up from his phone, eyebrows up, lowers the phone.  | Reference: REFERENCE – jayden-2d.png  | Save as: 035_jayden_34R_look-up-phone_12f.png
+036. JAYDEN [LOOP]: Talking loop: casual, one hand gesturing loosely, friendly head movements. Mouth closed.  | Reference: REFERENCE – jayden-2d.png  | Save as: 036_jayden_34R_talk-gesture-a_12f.png
+037. JAYDEN [LOOP]: Talking loop: both hands up, palms out, playful disbelief ("bro"). Mouth closed.  | Reference: REFERENCE – jayden-2d.png  | Save as: 037_jayden_34R_talk-gesture-b_12f.png
+038. JAYDEN: Slow growing grin and a couple of small nods, genuinely impressed.  | Reference: REFERENCE – jayden-2d.png  | Save as: 038_jayden_34R_grin-nod_12f.png
+039. JAYDEN: Big warm laugh, head back a little, shoulders shaking, hand on his knee at the peak.  | Reference: REFERENCE – jayden-2d.png  | Save as: 039_jayden_34R_laugh_12f.png
+040. JAYDEN: Worried: both hands go up onto his curly head, eyes wide; holds; hands come down.  | Reference: REFERENCE – jayden-2d.png  | Save as: 040_jayden_34R_hands-on-head_12f.png
+041. JAYDEN: Points to the right casually, eyebrows up, quick nod.  | Reference: REFERENCE – jayden-2d.png  | Save as: 041_jayden_34R_point_12f.png
+042. JAYDEN: Easy shrug with a half-smile, palms up, unbothered.  | Reference: REFERENCE – jayden-2d.png  | Save as: 042_jayden_34R_shrug_12f.png
+043. JAYDEN: Offers a fist bump down to someone short in front of him (waist height), holds it out hopefully.  | Reference: REFERENCE – jayden-2d.png  | Save as: 043_jayden_34R_fist-bump-offer_12f.png
+044. JAYDEN [LOOP]: Listening loop: nods along, arms loosely folded, attentive and friendly. Mouth closed.  | Reference: REFERENCE – jayden-2d.png  | Save as: 044_jayden_34R_listen_12f.png
+045. JAYDEN (in-place cycle) [LOOP]: Walk cycle in place: relaxed teenage walk, slight bounce, arms swinging, one full stride.  | Reference: REFERENCE – jayden-2d.png  | Save as: 045_jayden_34R-walk_walk_12f.png
+046. JAYDEN (turning): Turns from facing right to facing left in 12 drawings.  | Reference: REFERENCE – jayden-2d.png  | Save as: 046_jayden_turn_turn-around_12f.png
+047. BERYL (perched) [LOOP]: Perched (on an unseen beam, feet gripping): feathers ruffle, head tilts, one blink.  | Reference: REFERENCE – beryl-2d.png  | Save as: 047_beryl_34R-perch_perch-idle_12f.png
+048. BERYL (perched): Tiny nervous titter: beak opens slightly, shoulders lift, eyes dart, quickly stops herself.  | Reference: REFERENCE – beryl-2d.png  | Save as: 048_beryl_34R-perch_nervous-titter_12f.png
+049. BERYL (perched): Mortified shrink: feathers flatten, head sinks into her body, eyes squeeze shut; holds.  | Reference: REFERENCE – beryl-2d.png  | Save as: 049_beryl_34R-perch_mortified_12f.png
+050. BERYL (perched): Full uncontrollable kookaburra cackle: head thrown back, beak wide, wings out, body shaking (peak frames 5-8), then freezes, horrified.  | Reference: REFERENCE – beryl-2d.png  | Save as: 050_beryl_34R-perch_cackle_12f.png
+051. BERYL (perched): Small warm chuckle: eyes crinkle, beak opens a little, cheeks puff, pleased.  | Reference: REFERENCE – beryl-2d.png  | Save as: 051_beryl_34R-perch_warm-chuckle_12f.png
+052. BERYL (perched): Curious head tilt one way, then the other, blinks.  | Reference: REFERENCE – beryl-2d.png  | Save as: 052_beryl_34R-perch_head-tilt_12f.png
+053. BERYL (perched) [LOOP]: Talking loop: beak opens and closes softly, small head movements, a little nervous.  | Reference: REFERENCE – beryl-2d.png  | Save as: 053_beryl_34R-perch_talk_12f.png
+054. BERYL (perched): Two small hops along the perch to the right, wings flick for balance.  | Reference: REFERENCE – beryl-2d.png  | Save as: 054_beryl_34R-perch_hop_12f.png
+055. BERYL (flying, in place) [LOOP]: Flight cycle: wings beating in place, body level, one full wingbeat over 12 drawings.  | Reference: REFERENCE – beryl-2d.png  | Save as: 055_beryl_34R-fly_fly_12f.png
+056. BERYL (perched): Leans in and whispers behind a wing, eyes darting.  | Reference: REFERENCE – beryl-2d.png  | Save as: 056_beryl_34R-perch_whisper_12f.png
+057. CRAIG [LOOP]: Asleep lying flat, slow breathing loop (body rises and falls once), tiny ear twitch.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 057_craig_34R_asleep_12f.png
+058. CRAIG: Asleep, then one eye slowly opens halfway, looks, and closes again.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 058_craig_34R_one-eye_12f.png
+059. CRAIG: Awake and standing on four legs: one very slow, knowing blink.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 059_craig_34R_slow-blink_12f.png
+060. CRAIG (in-place cycle) [LOOP]: Walk cycle in place: a slow, heavy wombat trundle on four legs, one full stride.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 060_craig_34R-walk_walk_12f.png
+061. CRAIG: Gets up from lying flat onto four legs, unhurried, a small shake.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 061_craig_34R_get-up_12f.png
+062. CRAIG: Sits back on his haunches to look at something, front paws resting on his belly.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 062_craig_34R_sit-up_12f.png
+063. CRAIG: Lowers his broad nose and sniffs the ground twice, then looks up.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 063_craig_34R_sniff_12f.png
+064. CRAIG [LOOP]: Sitting on his haunches, one dry line: mouth closed (added later), tiny head movement, very little else.  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 064_craig_34R_talk_12f.png
+
+== B. EPISODE 1 HISTORICAL CAST ==
+065. SEMMELWEIS [LOOP]: Standing idle loop: tired, intense, slight stoop, one blink, breathing.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 065_semmelweis_34R_idle-tired_12f.png
+066. SEMMELWEIS [LOOP]: Talking loop: precise, frustrated hand gestures at chest height. Mouth closed.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 066_semmelweis_34R_talk-gesture-a_12f.png
+067. SEMMELWEIS [LOOP]: Talking loop: tapping two fingers on an open ledger he holds, insistent. Mouth closed.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 067_semmelweis_34R_talk-gesture-b_12f.png
+068. SEMMELWEIS [LOOP]: Reading a ledger held in one hand, finger running down the page, frowning.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 068_semmelweis_34R_ledger-read_12f.png
+069. SEMMELWEIS: Closes the ledger slowly and lowers it, defeated.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 069_semmelweis_34R_ledger-close_12f.png
+070. SEMMELWEIS [LOOP]: Holding a letter, very still: only breathing and one slow blink. Grief.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 070_semmelweis_34R_letter-still_12f.png
+071. SEMMELWEIS: Slowly lifts his head, then looks down at his own open hands, horrified realisation.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 071_semmelweis_34R_realisation_12f.png
+072. SEMMELWEIS (in-place cycle) [LOOP]: Run cycle in place: urgent, coat tails flying, one full stride.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 072_semmelweis_34R-run_run_12f.png
+073. SEMMELWEIS: Stops and throws a hand out flat, shouting "STOP" (mouth open wide in this one), body leaning forward.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 073_semmelweis_34R_stop-shout_12f.png
+074. SEMMELWEIS: Points sharply down to his right at a basin, stern: "Wash."  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 074_semmelweis_34R_point-basin_12f.png
+075. SEMMELWEIS [LOOP]: Standing guard by a door, arms folded, watching people pass; a small stern nod.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 075_semmelweis_34R_guard_12f.png
+076. SEMMELWEIS: A rare warm smile breaking through, shoulders relax, a small laugh.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 076_semmelweis_34R_smile_12f.png
+077. SEMMELWEIS: Lays a sheet of numbers down on a table in front of him and spreads his hands over it, pleading.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 077_semmelweis_34R_present-numbers_12f.png
+078. SEMMELWEIS [LOOP]: Seated at a desk writing furiously, stabs the full stop, crumples a page.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 078_semmelweis_34R_angry-letter_12f.png
+079. SEMMELWEIS (in-place cycle) [LOOP]: Walk cycle in place: brisk and tense, one full stride.  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 079_semmelweis_34R-walk_walk_12f.png
+080. ANNA: Heavily pregnant, standing, grabs a nurse's arm (arm only partly in frame) and pleads, frightened.  | Reference: REFERENCE – C3 Anna.png  | Save as: 080_anna_34R_plead-arm_12f.png
+081. ANNA (in bed) [LOOP]: Lying in a hospital bed, pale, gripping the sheet, shallow breathing.  | Reference: REFERENCE – C3 Anna.png  | Save as: 081_anna_bed_bed-grip_12f.png
+082. ANNA (in bed) [LOOP]: Lying in bed, turns her head and talks softly. Mouth closed.  | Reference: REFERENCE – C3 Anna.png  | Save as: 082_anna_bed_bed-talk_12f.png
+083. ANNA (in bed): In bed, a tired half-smile appears.  | Reference: REFERENCE – C3 Anna.png  | Save as: 083_anna_bed_bed-half-smile_12f.png
+084. ANNA (in bed) [LOOP]: In bed with fever: restless, turns her head side to side, eyes closed.  | Reference: REFERENCE – C3 Anna.png  | Save as: 084_anna_bed_bed-fever_12f.png
+085. ANNA (in bed) [LOOP]: Sitting up in bed holding her newborn wrapped in a blanket, gently rocking, smiling down.  | Reference: REFERENCE – C3 Anna.png  | Save as: 085_anna_bed_baby-rock_12f.png
+086. ANNA (in bed): Sitting up with the baby, looks up gratefully to someone at her right ("You stayed").  | Reference: REFERENCE – C3 Anna.png  | Save as: 086_anna_bed_grateful_12f.png
+087. ANNA (in bed) [LOOP]: Asleep in bed, peaceful breathing.  | Reference: REFERENCE – C3 Anna.png  | Save as: 087_anna_bed_sleep_12f.png
+088. KOLLETSCHKA [LOOP]: Teaching loop, waist-up, sleeves rolled: warm, animated gestures, pointing down at an unseen table. No body shown.  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 088_kolletschka_34R_teach_12f.png
+089. KOLLETSCHKA: Big hearty laugh, head back, belly shaking.  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 089_kolletschka_34R_laugh_12f.png
+090. KOLLETSCHKA: Waves someone over to him, smiling: "Ignaz! Come here."  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 090_kolletschka_34R_wave-over_12f.png
+091. KOLLETSCHKA: Flinches at a tiny nick on his fingertip (one small red bead, no gore), shakes his hand, wipes the finger on his coat, cheerful.  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 091_kolletschka_34R_finger-nick_12f.png
+092. KOLLETSCHKA: Cheerful wave of the hand: "Carry on." Smiling.  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 092_kolletschka_34R_carry-on_12f.png
+093. KOLLETSCHKA [LOOP]: Talking loop: friendly, chatty. Mouth closed.  | Reference: REFERENCE – C4 Kolletschka.png (design only: use his standing figure; never draw the dissection)  | Save as: 093_kolletschka_34R_talk_12f.png
+094. DOCTOR (in-place cycle) [LOOP]: Walk cycle in place: hurrying, drying his hands on his coat as he goes.  | Reference: REFERENCE – C5 1847 cast.png (the young doctor in a waistcoat, 3rd figure top row)  | Save as: 094_doctor_34R-walk_hurry-drying_12f.png
+095. DOCTOR: Stops short, surprised, eyebrows up, looking down at someone.  | Reference: REFERENCE – C5 1847 cast.png (the young doctor in a waistcoat, 3rd figure top row)  | Save as: 095_doctor_34R_stop-surprised_12f.png
+096. DOCTOR [LOOP]: Confused, polite talking loop: "...Good evening, mate?" Mouth closed.  | Reference: REFERENCE – C5 1847 cast.png (the young doctor in a waistcoat, 3rd figure top row)  | Save as: 096_doctor_34R_confused-talk_12f.png
+097. DOCTOR: Grumbling while scrubbing his hands at a basin, rolling his eyes.  | Reference: REFERENCE – C5 1847 cast.png (the young doctor in a waistcoat, 3rd figure top row)  | Save as: 097_doctor_34R_complain_12f.png
+098. STUDENT: Nervous, holding a small scalpel; his hand slips and he gasps, hands up (no blood, no body shown).  | Reference: REFERENCE – C5 1847 cast.png (the nervous student, 2nd figure top row)  | Save as: 098_student_34R_scalpel-slip_12f.png
+099. STUDENT: Wipes his hands carelessly on his coat.  | Reference: REFERENCE – C5 1847 cast.png (the nervous student, 2nd figure top row)  | Save as: 099_student_34R_wipe-coat_12f.png
+100. STUDENT (in-place cycle) [LOOP]: Walking up stairs in place (one full stride climbing), casual.  | Reference: REFERENCE – C5 1847 cast.png (the nervous student, 2nd figure top row)  | Save as: 100_student_34R-walk_walk-stairs_12f.png
+101. STUDENT: Mid-step, freezes in fright, one foot raised, eyes wide.  | Reference: REFERENCE – C5 1847 cast.png (the nervous student, 2nd figure top row)  | Save as: 101_student_34R_freeze_12f.png
+102. STUDENT [LOOP]: Scrubs his hands in a basin, grimacing at the smell.  | Reference: REFERENCE – C5 1847 cast.png (the nervous student, 2nd figure top row)  | Save as: 102_student_34R_scrub-basin_12f.png
+103. SENIOR [LOOP]: Talking loop: smug, superior, one hand on his lapel. Mouth closed.  | Reference: REFERENCE – C5 1847 cast.png (the senior physician with the gold watch chain, 4th figure top row)  | Save as: 103_senior_34R_talk-smug_12f.png
+104. SENIOR: Polite, dismissive laugh, glancing at others.  | Reference: REFERENCE – C5 1847 cast.png (the senior physician with the gold watch chain, 4th figure top row)  | Save as: 104_senior_34R_polite-laugh_12f.png
+105. SENIOR: Waves a hand dismissively without looking at the papers.  | Reference: REFERENCE – C5 1847 cast.png (the senior physician with the gold watch chain, 4th figure top row)  | Save as: 105_senior_34R_dismiss_12f.png
+106. SENIOR: Leans down, peering over his spectacles: "And who is this boy?"  | Reference: REFERENCE – C5 1847 cast.png (the senior physician with the gold watch chain, 4th figure top row)  | Save as: 106_senior_34R_lean-who_12f.png
+107. MEMBER: Laughs behind his hand, shoulders shaking.  | Reference: REFERENCE – C5 1847 cast.png (the bald physician with spectacles, 1st figure bottom row)  | Save as: 107_member_34R_laugh_12f.png
+108. MEMBER: Leans to his right and whispers to a colleague, smirking.  | Reference: REFERENCE – C5 1847 cast.png (the bald physician with spectacles, 1st figure bottom row)  | Save as: 108_member_34R_whisper_12f.png
+109. NURSE (in-place cycle) [LOOP]: Walk cycle in place: brisk, practical.  | Reference: REFERENCE – C5 1847 cast.png (the nurse in the grey dress and apron, 2nd figure bottom row)  | Save as: 109_nurse_34R-walk_walk_12f.png
+110. NURSE: Guiding someone gently by the arm (other person not shown), kind but firm.  | Reference: REFERENCE – C5 1847 cast.png (the nurse in the grey dress and apron, 2nd figure bottom row)  | Save as: 110_nurse_34R_escort_12f.png
+111. PRIEST (in-place cycle) [LOOP]: Walk cycle in place, ringing a small hand bell solemnly.  | Reference: REFERENCE – C5 1847 cast.png (the priest with the bell, 4th figure bottom row)  | Save as: 111_priest_34R-walk_bell-walk_12f.png
+112. GROUP [LOOP]: Three 1847 medical students standing in a cluster watching something, small shifts and whispers.  | Reference: REFERENCE – C5 1847 cast.png (same 1847 style and costumes)  | Save as: 112_group_34R_students-watch_12f.png
+113. GROUP: Three senior physicians around a table laughing politely together.  | Reference: REFERENCE – C5 1847 cast.png (same 1847 style and costumes)  | Save as: 113_group_34R_physicians-laugh_12f.png
+114. GROUP (wide group) [LOOP]: A row of three hospital beds with women resting, gentle breathing.  | Reference: REFERENCE – C5 1847 cast.png (same 1847 style and costumes)  | Save as: 114_group_wide_patients-beds_12f.png
+
+== C. EPISODE 1 STORY MOMENTS (script order) ==
+115. DES: Crouched at a door hinge (door not drawn), screwdriver in hand, peering closely, gives it a little twist. (Act 1)  | Reference: REFERENCE – des-2d.png  | Save as: 115_des_34R_hinge-inspect_12f.png
+116. DES: Grips an unseen door handle and jiggles it with both hands, leaning back, then it gives. (Act 1)  | Reference: REFERENCE – des-2d.png  | Save as: 116_des_34R_jiggle-door_12f.png
+117. DES [LOOP]: Crouched, admiring a brass door handle (not drawn), runs a thumb over it lovingly, sighs. (Act 2)  | Reference: REFERENCE – des-2d.png  | Save as: 117_des_34R_admire-brass_12f.png
+118. BERYL (perched): After a cackle, mortified, she hops down and shuffles off to the right with her head lowered. (Act 3)  | Reference: REFERENCE – beryl-2d.png  | Save as: 118_beryl_34R-perch_cackle-exit_12f.png
+119. DES [LOOP]: Crouched, gently oiling a hinge with a small oil can, mostly to have something to do. (Act 4)  | Reference: REFERENCE – des-2d.png  | Save as: 119_des_34R_oil-hinge_12f.png
+120. JAYDEN: Slow realisation: smile fades, eyes widen, hand half-raised: "Wait..." (Act 4)  | Reference: REFERENCE – jayden-2d.png  | Save as: 120_jayden_34R_realisation_12f.png
+121. MATE: Turns sharply to her left, leaves bristling, one hand reaching out: "Desmond." (Act 4)  | Reference: REFERENCE – mate-2d.png  | Save as: 121_mate_34R_urgent_12f.png
+122. JAYDEN: Slow disbelieving grin spreads, shakes his head: "Bro... he actually did it." (Act 5)  | Reference: REFERENCE – jayden-2d.png  | Save as: 122_jayden_34R_actually-did-it_12f.png
+123. JAYDEN: Holds a fist bump down, gets no response, bumps the air near it anyway and grins. (Act 5)  | Reference: REFERENCE – jayden-2d.png  | Save as: 123_jayden_34R_air-bump_12f.png
+124. DES: Modest: waves the praise away with one hand, ducks his head: "Team effort." (Act 5)  | Reference: REFERENCE – des-2d.png  | Save as: 124_des_34R_team-effort_12f.png
+125. SEMMELWEIS: Nails a sign that says WASH onto a wall to his right with a few hammer taps. (Act 5)  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 125_semmelweis_34R_hang-sign_12f.png
+126. DOCTOR: Rolls his eyes and dunks his hands in a basin, grumbling. (Act 5)  | Reference: REFERENCE – C5 1847 cast.png (the young doctor in a waistcoat, 3rd figure top row)  | Save as: 126_doctor_34R_grudging-wash_12f.png
+127. JAYDEN: Steps forward holding up a paper chart with a falling line on it, earnest. (Act 6)  | Reference: REFERENCE – jayden-2d.png  | Save as: 127_jayden_34R_hold-chart_12f.png
+128. DES [LOOP]: Holds his hat against his chest with both hands, sincere, talking (mouth closed). (Act 6)  | Reference: REFERENCE – des-2d.png  | Save as: 128_des_34R_hat-in-hands_12f.png
+129. SEMMELWEIS: Turns away and walks off to the left, shoulders slumped, carrying a small case. (Act 6)  | Reference: REFERENCE – C1 Semmelweis.png  | Save as: 129_semmelweis_34R_leave_12f.png
+130. CRAIG: Sitting up, opens a small old mint tin, places a tiny nail brush inside, looks for a moment, closes it. (Tag)  | Reference: REFERENCE – craig-2d-clean.png  | Save as: 130_craig_34R_tin-brush_12f.png
+131. DES: Crouched, writes a small note on a scrap of paper against his knee, tucks it somewhere to his right. (Tag)  | Reference: REFERENCE – des-2d.png  | Save as: 131_des_34R_write-note_12f.png
+132. DES: Crouched at a door (not drawn), unscrews one hinge and screws in another, careful and pleased. (Tag)  | Reference: REFERENCE – des-2d.png  | Save as: 132_des_34R_swap-hinge_12f.png
+133. MATE: Pen hovers over her notebook page, unmoving; one leaf slowly droops; she writes a short line. (Tag)  | Reference: REFERENCE – mate-2d.png  | Save as: 133_mate_34R_pen-hovers_12f.png
+134. DES: Reaches out to an unseen door and gives it a small, confident adjustment: "Righto. Next one." (Tag)  | Reference: REFERENCE – des-2d.png  | Save as: 134_des_34R_fine-tune_12f.png
+135. DES: Steps out of an outhouse doorway (door not drawn) and stops, looking at something to his right. (Stinger)  | Reference: REFERENCE – des-2d.png  | Save as: 135_des_34R_dunny-exit_12f.png
+136. DES: Looks at a small tin sink, thinks about it, slowly reaches for the tap... (Stinger)  | Reference: REFERENCE – des-2d.png  | Save as: 136_des_34R_almost-washes_12f.png
+137. DES: Hears a squeak behind him, turns, pleased: "Hello." Crouches to look, wiping his hands on his shorts. (Stinger)  | Reference: REFERENCE – des-2d.png  | Save as: 137_des_34R_hello-hinge_12f.png

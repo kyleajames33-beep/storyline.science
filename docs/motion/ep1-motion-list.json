@@ -1,0 +1,1098 @@
+[
+ {
+  "n": 1,
+  "who": "des",
+  "action": "idle-breathe",
+  "view": "34R",
+  "loop": true,
+  "desc": "Subtle standing idle: chest rises and falls once, one slow blink around frames 6-7. Tiny movement."
+ },
+ {
+  "n": 2,
+  "who": "des",
+  "action": "explain",
+  "view": "34R",
+  "loop": false,
+  "desc": "Explaining something he is sure about: right hand lifts palm-up to chest height, earnest forward lean, two little emphasis beats, settles."
+ },
+ {
+  "n": 3,
+  "who": "des",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "Points off to the right: arm pulls back, swings out to a straight index-finger point with a slight overshoot, holds with a confident nod, drops."
+ },
+ {
+  "n": 4,
+  "who": "des",
+  "action": "shrug",
+  "view": "34R",
+  "loop": false,
+  "desc": "Big honest shrug: shoulders to his ears, palms up, eyebrows up, bottom lip out; holds; drops."
+ },
+ {
+  "n": 5,
+  "who": "des",
+  "action": "nod-yes",
+  "view": "34R",
+  "loop": false,
+  "desc": "Two slow sincere nods, eyes closed on the downbeats; the hat brim dips clearly with the head."
+ },
+ {
+  "n": 6,
+  "who": "des",
+  "action": "shake-no",
+  "view": "34R",
+  "loop": false,
+  "desc": "Slow gentle head shake (left, right, left, centre), mouth pulled to one side: a polite \"nah\"."
+ },
+ {
+  "n": 7,
+  "who": "des",
+  "action": "double-take",
+  "view": "34R",
+  "loop": false,
+  "desc": "Glances right casually, back to front, then snaps back right with wide eyes and the hat brim lifted; holds; blinks and settles."
+ },
+ {
+  "n": 8,
+  "who": "des",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Warm wheezy chuckle: shoulders bounce three times, eyes squeezed shut, moustache lifted by a grin, hand on belly."
+ },
+ {
+  "n": 9,
+  "who": "des",
+  "action": "neck-scratch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sheepish: hand scratches the back of his neck under the hat twice, eyes look away, small embarrassed smile."
+ },
+ {
+  "n": 10,
+  "who": "des",
+  "action": "think",
+  "view": "34R",
+  "loop": false,
+  "desc": "Hand to chin, two slow strokes of the moustache, eyes up to the side, small \"hmm\" nod, hand drops."
+ },
+ {
+  "n": 11,
+  "who": "des",
+  "action": "wince",
+  "view": "34R",
+  "loop": false,
+  "desc": "Recoils slightly at something gross (squash), face scrunched, one hand half-raised; holds; recovers to a polite face."
+ },
+ {
+  "n": 12,
+  "who": "des",
+  "action": "turn-to-camera",
+  "view": "34R",
+  "loop": false,
+  "desc": "Turns head and shoulders to look straight at the viewer, deadpan, one blink, turns back. Feet stay planted."
+ },
+ {
+  "n": 13,
+  "who": "des",
+  "action": "talk-gesture-a",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: relaxed chatty gestures with one hand at waist height, small head bobs. Mouth closed (mouths are added later)."
+ },
+ {
+  "n": 14,
+  "who": "des",
+  "action": "talk-gesture-b",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: both hands open in front of him, sincere, explaining a simple fact. Mouth closed."
+ },
+ {
+  "n": 15,
+  "who": "des",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: weight shifts slightly, small nod, hands hooked in his belt. Mouth closed."
+ },
+ {
+  "n": 16,
+  "who": "des",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place (treadmill): one full stride, frames 1-6 right foot steps forward, 7-12 left foot steps forward; easy unhurried country walk, arms swinging gently."
+ },
+ {
+  "n": 17,
+  "who": "des",
+  "action": "turn-around",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turns from facing right to facing left in 12 drawings (3/4 right, profile, front, 3/4 left). Feet shuffle on the spot."
+ },
+ {
+  "n": 18,
+  "who": "des",
+  "action": "walk-toward",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "Walk cycle in place facing the viewer (front view), one full stride, relaxed."
+ },
+ {
+  "n": 19,
+  "who": "mate",
+  "action": "idle-sway",
+  "view": "34R",
+  "loop": true,
+  "desc": "Idle loop: gentle tree-like sway, leaves rustle, one slow blink of her seed-pod eyes."
+ },
+ {
+  "n": 20,
+  "who": "mate",
+  "action": "writing",
+  "view": "34R",
+  "loop": true,
+  "desc": "Writing in her small notebook with a pencil, looks down, two short scribbles, small satisfied tilt."
+ },
+ {
+  "n": 21,
+  "who": "mate",
+  "action": "look-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Looks up from her notebook with bright curious eyes, leaves perk up."
+ },
+ {
+  "n": 22,
+  "who": "mate",
+  "action": "bloom-happy",
+  "view": "34R",
+  "loop": false,
+  "desc": "Delighted: eyes widen, tiny white gum blossoms open across her canopy, arms lift slightly."
+ },
+ {
+  "n": 23,
+  "who": "mate",
+  "action": "droop-confused",
+  "view": "34R",
+  "loop": false,
+  "desc": "Confused: leaves droop one by one, eyes narrow and look at her notebook, slight head tilt."
+ },
+ {
+  "n": 24,
+  "who": "mate",
+  "action": "alarmed",
+  "view": "34R",
+  "loop": false,
+  "desc": "Alarmed: leaves fluff out, eyes go wide, body straightens tall and stiff; holds; slowly relaxes."
+ },
+ {
+  "n": 25,
+  "who": "mate",
+  "action": "lean-close",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leans in very close to look at something small (to the right), eyes narrowing into a focused squint; holds."
+ },
+ {
+  "n": 26,
+  "who": "mate",
+  "action": "introduce",
+  "view": "34R",
+  "loop": false,
+  "desc": "Formal introduction: places one hand on her chest, small bow of her canopy (\"I am Mate\"), straightens proudly."
+ },
+ {
+  "n": 27,
+  "who": "mate",
+  "action": "cross-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Crosses something out in her notebook with a firm line, pauses, writes a new line underneath."
+ },
+ {
+  "n": 28,
+  "who": "mate",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: precise little hand gestures, canopy rustles in rhythm with speech (she has no mouth)."
+ },
+ {
+  "n": 29,
+  "who": "mate",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: attentive, eyes on the speaker, occasional leaf twitch, pencil ready."
+ },
+ {
+  "n": 30,
+  "who": "mate",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: long, careful, root-like steps, slight sway, one full stride over 12 drawings."
+ },
+ {
+  "n": 31,
+  "who": "mate",
+  "action": "turn-around",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turns from facing right to facing left in 12 drawings. Roots shuffle on the spot."
+ },
+ {
+  "n": 32,
+  "who": "mate",
+  "action": "turn-page",
+  "view": "34R",
+  "loop": false,
+  "desc": "Turns a page in her notebook and smooths it flat, then looks at it."
+ },
+ {
+  "n": 33,
+  "who": "jayden",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Idle loop: relaxed weight shift, hands in shorts pockets, easy half-smile, one blink."
+ },
+ {
+  "n": 34,
+  "who": "jayden",
+  "action": "phone-scroll",
+  "view": "34R",
+  "loop": true,
+  "desc": "Scrolling his phone held low, thumb flicks twice, small amused smile."
+ },
+ {
+  "n": 35,
+  "who": "jayden",
+  "action": "look-up-phone",
+  "view": "34R",
+  "loop": false,
+  "desc": "Looks up from his phone, eyebrows up, lowers the phone."
+ },
+ {
+  "n": 36,
+  "who": "jayden",
+  "action": "talk-gesture-a",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: casual, one hand gesturing loosely, friendly head movements. Mouth closed."
+ },
+ {
+  "n": 37,
+  "who": "jayden",
+  "action": "talk-gesture-b",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: both hands up, palms out, playful disbelief (\"bro\"). Mouth closed."
+ },
+ {
+  "n": 38,
+  "who": "jayden",
+  "action": "grin-nod",
+  "view": "34R",
+  "loop": false,
+  "desc": "Slow growing grin and a couple of small nods, genuinely impressed."
+ },
+ {
+  "n": 39,
+  "who": "jayden",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Big warm laugh, head back a little, shoulders shaking, hand on his knee at the peak."
+ },
+ {
+  "n": 40,
+  "who": "jayden",
+  "action": "hands-on-head",
+  "view": "34R",
+  "loop": false,
+  "desc": "Worried: both hands go up onto his curly head, eyes wide; holds; hands come down."
+ },
+ {
+  "n": 41,
+  "who": "jayden",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "Points to the right casually, eyebrows up, quick nod."
+ },
+ {
+  "n": 42,
+  "who": "jayden",
+  "action": "shrug",
+  "view": "34R",
+  "loop": false,
+  "desc": "Easy shrug with a half-smile, palms up, unbothered."
+ },
+ {
+  "n": 43,
+  "who": "jayden",
+  "action": "fist-bump-offer",
+  "view": "34R",
+  "loop": false,
+  "desc": "Offers a fist bump down to someone short in front of him (waist height), holds it out hopefully."
+ },
+ {
+  "n": 44,
+  "who": "jayden",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: nods along, arms loosely folded, attentive and friendly. Mouth closed."
+ },
+ {
+  "n": 45,
+  "who": "jayden",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: relaxed teenage walk, slight bounce, arms swinging, one full stride."
+ },
+ {
+  "n": 46,
+  "who": "jayden",
+  "action": "turn-around",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turns from facing right to facing left in 12 drawings."
+ },
+ {
+  "n": 47,
+  "who": "beryl",
+  "action": "perch-idle",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Perched (on an unseen beam, feet gripping): feathers ruffle, head tilts, one blink."
+ },
+ {
+  "n": 48,
+  "who": "beryl",
+  "action": "nervous-titter",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Tiny nervous titter: beak opens slightly, shoulders lift, eyes dart, quickly stops herself."
+ },
+ {
+  "n": 49,
+  "who": "beryl",
+  "action": "mortified",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Mortified shrink: feathers flatten, head sinks into her body, eyes squeeze shut; holds."
+ },
+ {
+  "n": 50,
+  "who": "beryl",
+  "action": "cackle",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Full uncontrollable kookaburra cackle: head thrown back, beak wide, wings out, body shaking (peak frames 5-8), then freezes, horrified."
+ },
+ {
+  "n": 51,
+  "who": "beryl",
+  "action": "warm-chuckle",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Small warm chuckle: eyes crinkle, beak opens a little, cheeks puff, pleased."
+ },
+ {
+  "n": 52,
+  "who": "beryl",
+  "action": "head-tilt",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Curious head tilt one way, then the other, blinks."
+ },
+ {
+  "n": 53,
+  "who": "beryl",
+  "action": "talk",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Talking loop: beak opens and closes softly, small head movements, a little nervous."
+ },
+ {
+  "n": 54,
+  "who": "beryl",
+  "action": "hop",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Two small hops along the perch to the right, wings flick for balance."
+ },
+ {
+  "n": 55,
+  "who": "beryl",
+  "action": "fly",
+  "view": "34R-fly",
+  "loop": true,
+  "desc": "Flight cycle: wings beating in place, body level, one full wingbeat over 12 drawings."
+ },
+ {
+  "n": 56,
+  "who": "beryl",
+  "action": "whisper",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Leans in and whispers behind a wing, eyes darting."
+ },
+ {
+  "n": 57,
+  "who": "craig",
+  "action": "asleep",
+  "view": "34R",
+  "loop": true,
+  "desc": "Asleep lying flat, slow breathing loop (body rises and falls once), tiny ear twitch."
+ },
+ {
+  "n": 58,
+  "who": "craig",
+  "action": "one-eye",
+  "view": "34R",
+  "loop": false,
+  "desc": "Asleep, then one eye slowly opens halfway, looks, and closes again."
+ },
+ {
+  "n": 59,
+  "who": "craig",
+  "action": "slow-blink",
+  "view": "34R",
+  "loop": false,
+  "desc": "Awake and standing on four legs: one very slow, knowing blink."
+ },
+ {
+  "n": 60,
+  "who": "craig",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: a slow, heavy wombat trundle on four legs, one full stride."
+ },
+ {
+  "n": 61,
+  "who": "craig",
+  "action": "get-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Gets up from lying flat onto four legs, unhurried, a small shake."
+ },
+ {
+  "n": 62,
+  "who": "craig",
+  "action": "sit-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sits back on his haunches to look at something, front paws resting on his belly."
+ },
+ {
+  "n": 63,
+  "who": "craig",
+  "action": "sniff",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lowers his broad nose and sniffs the ground twice, then looks up."
+ },
+ {
+  "n": 64,
+  "who": "craig",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Sitting on his haunches, one dry line: mouth closed (added later), tiny head movement, very little else."
+ },
+ {
+  "n": 65,
+  "who": "semmelweis",
+  "action": "idle-tired",
+  "view": "34R",
+  "loop": true,
+  "desc": "Standing idle loop: tired, intense, slight stoop, one blink, breathing."
+ },
+ {
+  "n": 66,
+  "who": "semmelweis",
+  "action": "talk-gesture-a",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: precise, frustrated hand gestures at chest height. Mouth closed."
+ },
+ {
+  "n": 67,
+  "who": "semmelweis",
+  "action": "talk-gesture-b",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: tapping two fingers on an open ledger he holds, insistent. Mouth closed."
+ },
+ {
+  "n": 68,
+  "who": "semmelweis",
+  "action": "ledger-read",
+  "view": "34R",
+  "loop": true,
+  "desc": "Reading a ledger held in one hand, finger running down the page, frowning."
+ },
+ {
+  "n": 69,
+  "who": "semmelweis",
+  "action": "ledger-close",
+  "view": "34R",
+  "loop": false,
+  "desc": "Closes the ledger slowly and lowers it, defeated."
+ },
+ {
+  "n": 70,
+  "who": "semmelweis",
+  "action": "letter-still",
+  "view": "34R",
+  "loop": true,
+  "desc": "Holding a letter, very still: only breathing and one slow blink. Grief."
+ },
+ {
+  "n": 71,
+  "who": "semmelweis",
+  "action": "realisation",
+  "view": "34R",
+  "loop": false,
+  "desc": "Slowly lifts his head, then looks down at his own open hands, horrified realisation."
+ },
+ {
+  "n": 72,
+  "who": "semmelweis",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Run cycle in place: urgent, coat tails flying, one full stride."
+ },
+ {
+  "n": 73,
+  "who": "semmelweis",
+  "action": "stop-shout",
+  "view": "34R",
+  "loop": false,
+  "desc": "Stops and throws a hand out flat, shouting \"STOP\" (mouth open wide in this one), body leaning forward."
+ },
+ {
+  "n": 74,
+  "who": "semmelweis",
+  "action": "point-basin",
+  "view": "34R",
+  "loop": false,
+  "desc": "Points sharply down to his right at a basin, stern: \"Wash.\""
+ },
+ {
+  "n": 75,
+  "who": "semmelweis",
+  "action": "guard",
+  "view": "34R",
+  "loop": true,
+  "desc": "Standing guard by a door, arms folded, watching people pass; a small stern nod."
+ },
+ {
+  "n": 76,
+  "who": "semmelweis",
+  "action": "smile",
+  "view": "34R",
+  "loop": false,
+  "desc": "A rare warm smile breaking through, shoulders relax, a small laugh."
+ },
+ {
+  "n": 77,
+  "who": "semmelweis",
+  "action": "present-numbers",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lays a sheet of numbers down on a table in front of him and spreads his hands over it, pleading."
+ },
+ {
+  "n": 78,
+  "who": "semmelweis",
+  "action": "angry-letter",
+  "view": "34R",
+  "loop": true,
+  "desc": "Seated at a desk writing furiously, stabs the full stop, crumples a page."
+ },
+ {
+  "n": 79,
+  "who": "semmelweis",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: brisk and tense, one full stride."
+ },
+ {
+  "n": 80,
+  "who": "anna",
+  "action": "plead-arm",
+  "view": "34R",
+  "loop": false,
+  "desc": "Heavily pregnant, standing, grabs a nurse's arm (arm only partly in frame) and pleads, frightened."
+ },
+ {
+  "n": 81,
+  "who": "anna",
+  "action": "bed-grip",
+  "view": "bed",
+  "loop": true,
+  "desc": "Lying in a hospital bed, pale, gripping the sheet, shallow breathing."
+ },
+ {
+  "n": 82,
+  "who": "anna",
+  "action": "bed-talk",
+  "view": "bed",
+  "loop": true,
+  "desc": "Lying in bed, turns her head and talks softly. Mouth closed."
+ },
+ {
+  "n": 83,
+  "who": "anna",
+  "action": "bed-half-smile",
+  "view": "bed",
+  "loop": false,
+  "desc": "In bed, a tired half-smile appears."
+ },
+ {
+  "n": 84,
+  "who": "anna",
+  "action": "bed-fever",
+  "view": "bed",
+  "loop": true,
+  "desc": "In bed with fever: restless, turns her head side to side, eyes closed."
+ },
+ {
+  "n": 85,
+  "who": "anna",
+  "action": "baby-rock",
+  "view": "bed",
+  "loop": true,
+  "desc": "Sitting up in bed holding her newborn wrapped in a blanket, gently rocking, smiling down."
+ },
+ {
+  "n": 86,
+  "who": "anna",
+  "action": "grateful",
+  "view": "bed",
+  "loop": false,
+  "desc": "Sitting up with the baby, looks up gratefully to someone at her right (\"You stayed\")."
+ },
+ {
+  "n": 87,
+  "who": "anna",
+  "action": "sleep",
+  "view": "bed",
+  "loop": true,
+  "desc": "Asleep in bed, peaceful breathing."
+ },
+ {
+  "n": 88,
+  "who": "kolletschka",
+  "action": "teach",
+  "view": "34R",
+  "loop": true,
+  "desc": "Teaching loop, waist-up, sleeves rolled: warm, animated gestures, pointing down at an unseen table. No body shown."
+ },
+ {
+  "n": 89,
+  "who": "kolletschka",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Big hearty laugh, head back, belly shaking."
+ },
+ {
+  "n": 90,
+  "who": "kolletschka",
+  "action": "wave-over",
+  "view": "34R",
+  "loop": false,
+  "desc": "Waves someone over to him, smiling: \"Ignaz! Come here.\""
+ },
+ {
+  "n": 91,
+  "who": "kolletschka",
+  "action": "finger-nick",
+  "view": "34R",
+  "loop": false,
+  "desc": "Flinches at a tiny nick on his fingertip (one small red bead, no gore), shakes his hand, wipes the finger on his coat, cheerful."
+ },
+ {
+  "n": 92,
+  "who": "kolletschka",
+  "action": "carry-on",
+  "view": "34R",
+  "loop": false,
+  "desc": "Cheerful wave of the hand: \"Carry on.\" Smiling."
+ },
+ {
+  "n": 93,
+  "who": "kolletschka",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: friendly, chatty. Mouth closed."
+ },
+ {
+  "n": 94,
+  "who": "doctor",
+  "action": "hurry-drying",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: hurrying, drying his hands on his coat as he goes."
+ },
+ {
+  "n": 95,
+  "who": "doctor",
+  "action": "stop-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "Stops short, surprised, eyebrows up, looking down at someone."
+ },
+ {
+  "n": 96,
+  "who": "doctor",
+  "action": "confused-talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Confused, polite talking loop: \"...Good evening, mate?\" Mouth closed."
+ },
+ {
+  "n": 97,
+  "who": "doctor",
+  "action": "complain",
+  "view": "34R",
+  "loop": false,
+  "desc": "Grumbling while scrubbing his hands at a basin, rolling his eyes."
+ },
+ {
+  "n": 98,
+  "who": "student",
+  "action": "scalpel-slip",
+  "view": "34R",
+  "loop": false,
+  "desc": "Nervous, holding a small scalpel; his hand slips and he gasps, hands up (no blood, no body shown)."
+ },
+ {
+  "n": 99,
+  "who": "student",
+  "action": "wipe-coat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Wipes his hands carelessly on his coat."
+ },
+ {
+  "n": 100,
+  "who": "student",
+  "action": "walk-stairs",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walking up stairs in place (one full stride climbing), casual."
+ },
+ {
+  "n": 101,
+  "who": "student",
+  "action": "freeze",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mid-step, freezes in fright, one foot raised, eyes wide."
+ },
+ {
+  "n": 102,
+  "who": "student",
+  "action": "scrub-basin",
+  "view": "34R",
+  "loop": true,
+  "desc": "Scrubs his hands in a basin, grimacing at the smell."
+ },
+ {
+  "n": 103,
+  "who": "senior",
+  "action": "talk-smug",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: smug, superior, one hand on his lapel. Mouth closed."
+ },
+ {
+  "n": 104,
+  "who": "senior",
+  "action": "polite-laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Polite, dismissive laugh, glancing at others."
+ },
+ {
+  "n": 105,
+  "who": "senior",
+  "action": "dismiss",
+  "view": "34R",
+  "loop": false,
+  "desc": "Waves a hand dismissively without looking at the papers."
+ },
+ {
+  "n": 106,
+  "who": "senior",
+  "action": "lean-who",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leans down, peering over his spectacles: \"And who is this boy?\""
+ },
+ {
+  "n": 107,
+  "who": "member",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Laughs behind his hand, shoulders shaking."
+ },
+ {
+  "n": 108,
+  "who": "member",
+  "action": "whisper",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leans to his right and whispers to a colleague, smirking."
+ },
+ {
+  "n": 109,
+  "who": "nurse",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: brisk, practical."
+ },
+ {
+  "n": 110,
+  "who": "nurse",
+  "action": "escort",
+  "view": "34R",
+  "loop": false,
+  "desc": "Guiding someone gently by the arm (other person not shown), kind but firm."
+ },
+ {
+  "n": 111,
+  "who": "priest",
+  "action": "bell-walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place, ringing a small hand bell solemnly."
+ },
+ {
+  "n": 112,
+  "who": "group",
+  "action": "students-watch",
+  "view": "34R",
+  "loop": true,
+  "desc": "Three 1847 medical students standing in a cluster watching something, small shifts and whispers."
+ },
+ {
+  "n": 113,
+  "who": "group",
+  "action": "physicians-laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Three senior physicians around a table laughing politely together."
+ },
+ {
+  "n": 114,
+  "who": "group",
+  "action": "patients-beds",
+  "view": "wide",
+  "loop": true,
+  "desc": "A row of three hospital beds with women resting, gentle breathing."
+ },
+ {
+  "n": 115,
+  "who": "des",
+  "action": "hinge-inspect",
+  "view": "34R",
+  "loop": false,
+  "desc": "Crouched at a door hinge (door not drawn), screwdriver in hand, peering closely, gives it a little twist. (Act 1)"
+ },
+ {
+  "n": 116,
+  "who": "des",
+  "action": "jiggle-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Grips an unseen door handle and jiggles it with both hands, leaning back, then it gives. (Act 1)"
+ },
+ {
+  "n": 117,
+  "who": "des",
+  "action": "admire-brass",
+  "view": "34R",
+  "loop": true,
+  "desc": "Crouched, admiring a brass door handle (not drawn), runs a thumb over it lovingly, sighs. (Act 2)"
+ },
+ {
+  "n": 118,
+  "who": "beryl",
+  "action": "cackle-exit",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "After a cackle, mortified, she hops down and shuffles off to the right with her head lowered. (Act 3)"
+ },
+ {
+  "n": 119,
+  "who": "des",
+  "action": "oil-hinge",
+  "view": "34R",
+  "loop": true,
+  "desc": "Crouched, gently oiling a hinge with a small oil can, mostly to have something to do. (Act 4)"
+ },
+ {
+  "n": 120,
+  "who": "jayden",
+  "action": "realisation",
+  "view": "34R",
+  "loop": false,
+  "desc": "Slow realisation: smile fades, eyes widen, hand half-raised: \"Wait...\" (Act 4)"
+ },
+ {
+  "n": 121,
+  "who": "mate",
+  "action": "urgent",
+  "view": "34R",
+  "loop": false,
+  "desc": "Turns sharply to her left, leaves bristling, one hand reaching out: \"Desmond.\" (Act 4)"
+ },
+ {
+  "n": 122,
+  "who": "jayden",
+  "action": "actually-did-it",
+  "view": "34R",
+  "loop": false,
+  "desc": "Slow disbelieving grin spreads, shakes his head: \"Bro... he actually did it.\" (Act 5)"
+ },
+ {
+  "n": 123,
+  "who": "jayden",
+  "action": "air-bump",
+  "view": "34R",
+  "loop": false,
+  "desc": "Holds a fist bump down, gets no response, bumps the air near it anyway and grins. (Act 5)"
+ },
+ {
+  "n": 124,
+  "who": "des",
+  "action": "team-effort",
+  "view": "34R",
+  "loop": false,
+  "desc": "Modest: waves the praise away with one hand, ducks his head: \"Team effort.\" (Act 5)"
+ },
+ {
+  "n": 125,
+  "who": "semmelweis",
+  "action": "hang-sign",
+  "view": "34R",
+  "loop": false,
+  "desc": "Nails a sign that says WASH onto a wall to his right with a few hammer taps. (Act 5)"
+ },
+ {
+  "n": 126,
+  "who": "doctor",
+  "action": "grudging-wash",
+  "view": "34R",
+  "loop": false,
+  "desc": "Rolls his eyes and dunks his hands in a basin, grumbling. (Act 5)"
+ },
+ {
+  "n": 127,
+  "who": "jayden",
+  "action": "hold-chart",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps forward holding up a paper chart with a falling line on it, earnest. (Act 6)"
+ },
+ {
+  "n": 128,
+  "who": "des",
+  "action": "hat-in-hands",
+  "view": "34R",
+  "loop": true,
+  "desc": "Holds his hat against his chest with both hands, sincere, talking (mouth closed). (Act 6)"
+ },
+ {
+  "n": 129,
+  "who": "semmelweis",
+  "action": "leave",
+  "view": "34R",
+  "loop": false,
+  "desc": "Turns away and walks off to the left, shoulders slumped, carrying a small case. (Act 6)"
+ },
+ {
+  "n": 130,
+  "who": "craig",
+  "action": "tin-brush",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting up, opens a small old mint tin, places a tiny nail brush inside, looks for a moment, closes it. (Tag)"
+ },
+ {
+  "n": 131,
+  "who": "des",
+  "action": "write-note",
+  "view": "34R",
+  "loop": false,
+  "desc": "Crouched, writes a small note on a scrap of paper against his knee, tucks it somewhere to his right. (Tag)"
+ },
+ {
+  "n": 132,
+  "who": "des",
+  "action": "swap-hinge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Crouched at a door (not drawn), unscrews one hinge and screws in another, careful and pleased. (Tag)"
+ },
+ {
+  "n": 133,
+  "who": "mate",
+  "action": "pen-hovers",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pen hovers over her notebook page, unmoving; one leaf slowly droops; she writes a short line. (Tag)"
+ },
+ {
+  "n": 134,
+  "who": "des",
+  "action": "fine-tune",
+  "view": "34R",
+  "loop": false,
+  "desc": "Reaches out to an unseen door and gives it a small, confident adjustment: \"Righto. Next one.\" (Tag)"
+ },
+ {
+  "n": 135,
+  "who": "des",
+  "action": "dunny-exit",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps out of an outhouse doorway (door not drawn) and stops, looking at something to his right. (Stinger)"
+ },
+ {
+  "n": 136,
+  "who": "des",
+  "action": "almost-washes",
+  "view": "34R",
+  "loop": false,
+  "desc": "Looks at a small tin sink, thinks about it, slowly reaches for the tap... (Stinger)"
+ },
+ {
+  "n": 137,
+  "who": "des",
+  "action": "hello-hinge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Hears a squeak behind him, turns, pleased: \"Hello.\" Crouches to look, wiping his hands on his shorts. (Stinger)"
+ }
+]
