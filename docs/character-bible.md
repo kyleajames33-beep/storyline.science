@@ -19,6 +19,18 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   Australian man in his fifties, friendly and chatty, unhurried, sincere".
 - Well-meaning but dumb, occasionally and accidentally right. Fixes things; "fine-tunes" the pod door. Admires doors.
 - Never knows he's funny. His lines must be things a real sincere bloke would say, not writer jokes.
+- **Backstory (Decided 2026-12-01, Kyle):** married and widowed. He and his wife couldn't have kids. She passed away,
+  and he's carried on loving people the way they did together: by turning up and helping. He moved to the country town
+  (Gumbowie) at some point (why: open, see below), and became its handyman for 30-odd years, fixing everyone's gates,
+  gutters and dodgy fridges, mostly for a cuppa and a thank-you.
+- **The town is fading:** the new highway **bypass** took the passing traffic, and people have been drifting away.
+  Main street is quieter every year. Des keeps fixing things anyway; quietly, that's him keeping the place alive.
+- **Why the pod door matters (Proposed reading of Kyle's backstory):** it's the best job he's ever had, because it
+  comes with company. The crew is his found family, the same thread as Beryl's.
+- **How it shows (Proposed):** never stated, never milked. Small things only: a framed photo in the shed; her cup still
+  on its hook; he says "we" now and then out of habit; he waves at the empty highway. At most one quiet beat a season.
+  Possible later tear-jerker episode if Kyle ever wants it. The comedy stays front and centre.
+- **Still open:** his wife's name and what she was like; why they came to Gumbowie (her home town?).
 
 ## Mate (the alien)
 - **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,
