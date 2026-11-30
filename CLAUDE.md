@@ -70,6 +70,7 @@ syllabus outcome for classroom use.
 - Bloke (working version, open to change): **the accidental genius**. Sincere and earnest, his offhand common-sense observations land on exactly what the experts missed (mirrors Semmelweis/Snow), then he wanders off to admire a door.
 - **Bloke's name: Des Pickering** ("Des"). The alien always calls him "Desmond", which nobody has called him since primary school.
 - Bloke refined: **well-meaning but dumb** (blend of Russell Coight, Carl Barron, The Castle, Kath & Kim). Occasionally and accidentally right.
+- **Mate is female** (she/her).
 - **Alien's name: "Mate".** Its real name is unpronounceable, so Des just called it "mate"; it sincerely believes Mate is its official Earth name and introduces itself that way to everyone, Victorian surgeons included.
 - Alien: **the overkeen tourist**. An interdimensional visitor obsessed with Australia, **intelligent but gullible**, who learns everything from the bloke and earnestly believes all of it. Gets slang sincerely wrong; shapeshifting gets stuck halfway.
 - Core comedy pair: the smart, gullible alien diligently learning from the confident, well-meaning, dumb bloke.
@@ -106,6 +107,7 @@ syllabus outcome for classroom use.
   - Look: big head, huge beak, dark eye-stripe (looks permanently guilty), scruffy crest.
   - The laugh doubles as the channel's sound logo.
 - **Crew (4): Des Pickering (bloke), Mate (alien), Craig (wombat), Beryl (kookaburra).** Cameo: sleepy koala.
+- **Proposed 5th member: a young Tongan-Australian boy from Western Sydney** who loves sport. Sport is one trait, not his whole identity or his role (avoid the rugby-Islander stereotype). Get a Tongan community member (colleague, student family, friend) to sanity-check his design and voice; ideally cast a Tongan-Australian voice. Indigenous characters/knowledge are not being used for now, because there's no Indigenous consultant; revisit if one becomes available.
 - **Pip is retired** (a mouse isn't Aussie). There will be a recurring cameo creature instead, an Aussie Easter egg hidden in every episode.
 - **Cameo: the sleepy koala**, dozing somewhere absurd in every era (a chandelier, a hat stand, a hospital curtain rail). A spot-it Easter egg; never wakes, never part of the plot.
 - **Origin / premise engine (Decided so far):**
@@ -234,4 +236,6 @@ syllabus outcome for classroom use.
 | 2026-11-30 | From concept sheets: Mate = seed-pod eyes; Des = strong barrel exaggeration (panel 2), vest version panel 4 |
 | 2026-11-30 | Craig: reading glasses on his head (unused); treasures in an old tin |
 | 2026-11-30 | Beryl is young, named after her nan, no accessory |
+| 2026-11-30 | Mate is female |
+| 2026-11-30 | Indigenous character parked (no consultant available); considering a young Tongan-Australian boy from Western Sydney |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
