@@ -4,6 +4,7 @@ import {MateV1Study} from './MateV1';
 import {JaydenV1Study} from './JaydenV1';
 import {DesV1Study} from './DesV1';
 import {DesRig} from './DesRig';
+import {DesRig2} from './DesRig2';
 import {Heist} from './Heist';
 import {LampStudy} from './LampStudy';
 import {PipV2} from './PipV2';
@@ -33,6 +34,7 @@ export const Root: React.FC = () => (
   <Composition id="JaydenV1" component={JaydenV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="DesV1" component={DesV1Study} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="DesRig" component={DesRig} durationInFrames={150} fps={30} width={1080} height={1350} />
+  <Composition id="DesRig2" component={DesRig2} durationInFrames={150} fps={30} width={1080} height={1350} />
   <Composition id="Heist" component={Heist} durationInFrames={1230} fps={30} width={1080} height={1920} />
   </>
 );
