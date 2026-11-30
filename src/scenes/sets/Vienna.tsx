@@ -1,4 +1,5 @@
 import React from 'react';
+import {withPlate} from '../../scene/Plate';
 
 // Vienna General Hospital, 1847, plus the 1865 asylum gates. Stand-in sets drawn in code until painted plates
 // exist. Lighting direction: history is darker and dramatic, with ONE strong motivated light per scene
@@ -36,7 +37,7 @@ const Door: React.FC<{x: number; y: number; w: number; h: number; label?: string
 );
 
 // Corridor with the two clinic doors, gas lamps between them
-export const Corridor: React.FC<{f: number}> = ({f}) => (
+const CorridorCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs>
       <linearGradient id="vwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3C4A48" /><stop offset="1" stopColor="#2A302C" /></linearGradient>
@@ -62,7 +63,7 @@ export const Corridor: React.FC<{f: number}> = ({f}) => (
 );
 
 // The Clinic 1 ward: a long row of beds receding, one lamp, a window of night
-export const Ward: React.FC<{f: number; deaths?: string}> = ({f, deaths}) => (
+const WardCode: React.FC<{f: number; deaths?: string}> = ({f, deaths}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#2D3330" />
     <rect y={700} width={1920} height={380} fill="#3A2E22" />
@@ -100,7 +101,7 @@ export const Ward: React.FC<{f: number; deaths?: string}> = ({f, deaths}) => (
 );
 
 // The morgue: stone, a slab under one hanging lamp, the morgue door with the good hinge
-export const Morgue: React.FC<{f: number}> = ({f}) => (
+const MorgueCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs><pattern id="stone" width="160" height="80" patternUnits="userSpaceOnUse"><rect width="160" height="80" fill="#3E3E3A" /><path d="M0 0 H160 M0 40 H160 M80 0 V40 M0 40 V80 M160 40 V80" stroke="#252522" strokeWidth={4} /></pattern></defs>
     <rect width={1920} height={1080} fill="url(#stone)" />
@@ -122,7 +123,7 @@ export const Morgue: React.FC<{f: number}> = ({f}) => (
 );
 
 // The grand room: senior physicians' long table, portraits, a window of grey daylight
-export const GrandRoom: React.FC<{f: number}> = () => (
+const GrandRoomCode: React.FC<{f: number}> = () => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#4A2E26" />
     <rect y={0} width={1920} height={120} fill="#3A221C" />
@@ -137,7 +138,7 @@ export const GrandRoom: React.FC<{f: number}> = () => (
 );
 
 // 1865: iron asylum gates in the rain (no music)
-export const AsylumGates: React.FC<{f: number; close?: number}> = ({f, close = 1}) => (
+const AsylumGatesCode: React.FC<{f: number; close?: number}> = ({f, close = 1}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#1E2428" />
     <rect y={700} width={1920} height={380} fill="#15191B" />
@@ -159,7 +160,7 @@ export const AsylumGates: React.FC<{f: number; close?: number}> = ({f, close = 1
 );
 
 // Gumbowie dunny (stinger): outdoor toilet with a creaky door, little tin sink beside it, late afternoon
-export const Dunny: React.FC<{f: number; doorOpen?: number}> = ({f, doorOpen = 0}) => (
+const DunnyCode: React.FC<{f: number; doorOpen?: number}> = ({f, doorOpen = 0}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#F0A65E" /><stop offset="1" stopColor="#F6D7A2" /></linearGradient></defs>
     <rect width={1920} height={1080} fill="url(#dsky)" />
@@ -186,4 +187,12 @@ export const Dunny: React.FC<{f: number; doorOpen?: number}> = ({f, doorOpen = 0
   </svg>
 );
 
+
+// painted plates replace these stand-ins automatically once added (scripts/add_plate.py)
+export const Corridor = withPlate<{f: number}>('corridor', CorridorCode);
+export const Ward = withPlate<{f: number; deaths?: string}>((p) => (p.f ?? 0) >= 0 ? 'ward' : null, WardCode, (p) => p.deaths ? <div style={{position: 'absolute', right: 140, top: 150, fontFamily: '"Lora Italic", Georgia, serif', fontSize: 40, color: '#F4F0E0', textShadow: '0 0 6px rgba(255,255,255,0.4)'}}>Deaths: {p.deaths}</div> : null);
+export const Morgue = withPlate<{f: number}>('morgue', MorgueCode);
+export const GrandRoom = withPlate<{f: number}>('grandroom', GrandRoomCode);
+export const AsylumGates = withPlate<{f: number; close?: number}>('gates', AsylumGatesCode);
+export const Dunny = withPlate<{f: number; doorOpen?: number}>('dunny', DunnyCode);
 export const SETS: Record<string, React.FC<{f: number}>> = {corridor: Corridor, ward: Ward, morgue: Morgue, grand: GrandRoom, gates: AsylumGates, dunny: Dunny};

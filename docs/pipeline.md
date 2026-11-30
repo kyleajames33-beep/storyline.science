@@ -93,6 +93,12 @@ in `src/Root.tsx` with the summed duration.
 - **Walkers:** `src/Walker.tsx` (`startX`, `midX`, `midFrame`, `hold`, `phase`).
 - **Placeholders:** `src/scene/Placeholder.tsx` (`looks`: doctor, senior, student, teacher, mother, nurse).
 
+## 5b. Painted background plates
+1. Kyle runs a prompt from `docs/prompts/backgrounds-v2.md` (style key K1 first) and sends the image.
+2. `python3 scripts/add_plate.py <image> <name> <preset>`: crops to 16:9, saves `public/plates/<name>.jpg`, finds the lamps/candles/windows, registers it in `src/plates.json`. Presets: candle, gaslamp, fog, sun, daylight, rain, none.
+3. Every code set is wrapped with `withPlate` (`src/scene/Plate.tsx`), so scenes switch to the plate automatically. Names: gumbowie, corridor, ward, morgue, grandroom, gates, dunny, broadstreet, broadstreet-nohandle, broadstreet-glow, snowroom, brewery, boardroom, sewers, lane, study, dairy, printshop.
+4. Code adds life on top: flickering light pools at the detected lights, drifting fog, dust motes, rain, heat haze.
+
 ## 6. Swapping a stand-in for a real character
 1. Kyle runs the turnaround + talking-heads prompt (prompt pack A1/A3/A4/C1/C2).
 2. `cut_parts.py` the sheet; pick the base head and mouths; add a `lipsync.py` config; build.

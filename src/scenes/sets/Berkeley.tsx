@@ -1,4 +1,5 @@
 import React from 'react';
+import {withPlate} from '../../scene/Plate';
 
 // Code-drawn stand-in sets for Ep3 (Proposed: Jenner, Berkeley, Gloucestershire, 1796). One motivated light each:
 // low May sun through morning mist; window light in Jenner's study; a lantern in the dairy.
@@ -28,7 +29,7 @@ export const Cow: React.FC<{x: number; y: number; s?: number; f: number; flip?: 
   );
 };
 
-export const Lane: React.FC<{f: number; cow?: boolean}> = ({f, cow = true}) => (
+const LaneCode: React.FC<{f: number; cow?: boolean}> = ({f, cow = true}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs>
       <linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#F4D8A8" /><stop offset="1" stopColor="#C9C8A0" /></linearGradient>
@@ -49,7 +50,7 @@ export const Lane: React.FC<{f: number; cow?: boolean}> = ({f, cow = true}) => (
   </svg>
 );
 
-export const Study: React.FC<{f: number}> = ({f}) => (
+const StudyCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs><linearGradient id="wbeam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#FFF0C8" stopOpacity={0.45} /><stop offset="1" stopColor="#FFF0C8" stopOpacity={0} /></linearGradient></defs>
     <rect width={1920} height={1080} fill="#3A2A1C" />
@@ -74,7 +75,7 @@ export const Study: React.FC<{f: number}> = ({f}) => (
   </svg>
 );
 
-export const Dairy: React.FC<{f: number}> = ({f}) => (
+const DairyCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <defs><radialGradient id="lant" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#FFD58A" stopOpacity={0.55} /><stop offset="1" stopColor="#FFD58A" stopOpacity={0} /></radialGradient></defs>
     <rect width={1920} height={1080} fill="#3A2C1C" />
@@ -91,7 +92,7 @@ export const Dairy: React.FC<{f: number}> = ({f}) => (
 );
 
 // a print-shop window with a satirical print in it (our own drawing, in the spirit of 1802 cartoons)
-export const PrintShop: React.FC<{f: number}> = ({f}) => (
+const PrintShopCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#2A2420" />
     <rect y={860} width={1920} height={220} fill="#3A342C" />
@@ -141,3 +142,9 @@ export const WorldMap: React.FC<{f: number; out?: number}> = ({out = 0}) => (
     })}
   </svg>
 );
+
+// painted plates replace these stand-ins automatically once added (scripts/add_plate.py)
+export const Lane = withPlate<{f: number; cow?: boolean}>('lane', LaneCode);
+export const Study = withPlate<{f: number}>('study', StudyCode);
+export const Dairy = withPlate<{f: number}>('dairy', DairyCode);
+export const PrintShop = withPlate<{f: number}>('printshop', PrintShopCode);

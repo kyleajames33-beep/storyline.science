@@ -1,4 +1,5 @@
 import React from 'react';
+import {withPlate} from '../../scene/Plate';
 
 // Gumbowie: Des's yard. Always sunny, dusty orange (background/lighting direction). Stand-in, code-drawn,
 // until a painted background plate replaces it. World units = 1920 x 1080 at camera zoom 1.
@@ -15,7 +16,7 @@ const Gum: React.FC<{x: number; y: number; s: number; tone?: string}> = ({x, y, 
   </g>
 );
 
-export const GumbowieYard: React.FC<{f: number; showDoor?: boolean; doorOpen?: number; podGlow?: number; sealed?: boolean}> = ({f, showDoor = true, doorOpen = 0, podGlow = 0, sealed = false}) => {
+const GumbowieYardCode: React.FC<{f: number; showDoor?: boolean; doorOpen?: number; podGlow?: number; sealed?: boolean}> = ({f, showDoor = true, doorOpen = 0, podGlow = 0, sealed = false}) => {
   const shimmer = Math.sin(f / 9) * 0.5 + 0.5;
   return (
     <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute', left: 0, top: 0}}>
@@ -114,3 +115,6 @@ export const GumbowieYard: React.FC<{f: number; showDoor?: boolean; doorOpen?: n
     </svg>
   );
 };
+
+// painted plates replace these stand-ins automatically once added (scripts/add_plate.py)
+export const GumbowieYard = withPlate<{f: number; showDoor?: boolean; doorOpen?: number; podGlow?: number; sealed?: boolean}>((p) => (p.doorOpen ?? 0) === 0 && !p.podGlow ? 'gumbowie' : null, GumbowieYardCode);

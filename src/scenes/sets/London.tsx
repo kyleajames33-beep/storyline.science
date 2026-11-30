@@ -1,4 +1,5 @@
 import React from 'react';
+import {withPlate} from '../../scene/Plate';
 
 // Code-drawn stand-in sets for Ep2 (London, 1854), in the same spirit as Vienna.tsx: one strong motivated light
 // per scene (gas lamps through yellow fog, Snow's candle). Painted plates replace these later (prompt pack C3).
@@ -40,7 +41,7 @@ export const Pump: React.FC<{x: number; y: number; s?: number; handle?: boolean;
 );
 
 // Broad Street: terraces in fog, chalk crosses, gas lamps, the pump centre-right
-export const BroadStreet: React.FC<{f: number; handle?: boolean; glow?: boolean}> = ({f, handle = true, glow}) => (
+const BroadStreetCode: React.FC<{f: number; handle?: boolean; glow?: boolean}> = ({f, handle = true, glow}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <Defs glow={glow ? '#8BFF6A' : '#F2D27A'} />
     <rect width={1920} height={1080} fill="url(#lsky)" />
@@ -73,7 +74,7 @@ export const BroadStreet: React.FC<{f: number; handle?: boolean; glow?: boolean}
 );
 
 // Snow's room: candle, a desk, the big street map whose death bars build up (`bars` 0–1)
-export const SnowRoom: React.FC<{f: number; bars?: number}> = ({f, bars = 1}) => {
+const SnowRoomCode: React.FC<{f: number; bars?: number}> = ({f, bars = 1}) => {
   const flick = 0.9 + Math.sin(f / 3) * 0.05 + Math.sin(f / 7.3) * 0.04;
   const pump = [1040, 470];
   return (
@@ -110,7 +111,7 @@ export const SnowRoom: React.FC<{f: number; bars?: number}> = ({f, bars = 1}) =>
 };
 
 // The Lion Brewery yard: barrels, a big gate, warm light
-export const Brewery: React.FC<{f: number}> = () => (
+const BreweryCode: React.FC<{f: number}> = () => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <Defs />
     <rect width={1920} height={1080} fill="#3A2C1C" />
@@ -131,7 +132,7 @@ export const Brewery: React.FC<{f: number}> = () => (
 );
 
 // Board of Guardians: green baize table, a clock, grey daylight
-export const BoardRoom: React.FC<{f: number}> = ({f}) => (
+const BoardRoomCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#3A2A1E" />
     {Array.from({length: 12}).map((_, i) => <rect key={i} x={i * 160} y={0} width={150} height={760} fill="#4A3424" stroke="#24180E" strokeWidth={6} />)}
@@ -148,7 +149,7 @@ export const BoardRoom: React.FC<{f: number}> = ({f}) => (
 );
 
 // 1858: the Great Stink and Bazalgette's tunnels
-export const Sewers: React.FC<{f: number}> = ({f}) => (
+const SewersCode: React.FC<{f: number}> = ({f}) => (
   <svg width={1920} height={1080} style={{position: 'absolute'}}>
     <rect width={1920} height={1080} fill="#2A1E16" />
     {Array.from({length: 7}).map((_, k) => {
@@ -160,3 +161,10 @@ export const Sewers: React.FC<{f: number}> = ({f}) => (
     <rect y={960 + Math.sin(f / 10) * 4} width={1920} height={10} fill="#5A6A5A" opacity={0.6} />
   </svg>
 );
+
+// painted plates replace these stand-ins automatically once added (scripts/add_plate.py)
+export const BroadStreet = withPlate<{f: number; handle?: boolean; glow?: boolean}>((p) => p.handle === false ? 'broadstreet-nohandle' : p.glow ? 'broadstreet-glow' : 'broadstreet', BroadStreetCode);
+export const SnowRoom = withPlate<{f: number; bars?: number}>('snowroom', SnowRoomCode);
+export const Brewery = withPlate<{f: number}>('brewery', BreweryCode);
+export const BoardRoom = withPlate<{f: number}>('boardroom', BoardRoomCode);
+export const Sewers = withPlate<{f: number}>('sewers', SewersCode);
