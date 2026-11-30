@@ -36,7 +36,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 20 | Extra: Ep2 full animatic (`src/scenes/ep2/Ep2Full.tsx`, London sets `src/scenes/sets/London.tsx`) | done | docs/art/ep2-full-animatic.mp4 |
 | 21 | Extra: Ep3 science beats in code (`src/science/BeatsEp3.tsx`) | done | Proposed (Ep3 not OK'd yet) |
 | 22 | Extra: Ep2 classroom pack | done | docs/classroom/ep2-snow-classroom.md |
-| 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | todo | always last |
+| 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | done | docs/morning-summary.md |
 
 ## Assumptions made tonight
 - Lip-sync from audio: built our own loudness + text cue maker (no external binary) that outputs Rhubarb-style A–H/X codes, so Rhubarb can be swapped in later with no engine changes. Test voices are robotic espeak-ng placeholders, never for publishing.
