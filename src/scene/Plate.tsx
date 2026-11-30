@@ -102,7 +102,7 @@ export const plateOf = (Set: unknown, props: {f: number}) => (Set as PlateSet<{f
 
 // Character light matching: tints the characters to the room's ambient light, adds a warm rim on the side the
 // room's key light comes from, and a soft occlusion at the feet, so the rigs sit *in* the plate rather than on it.
-export const LightMatch: React.FC<{name?: string | null; f?: number; children: React.ReactNode; rim?: boolean}> = ({name, f = 0, children, rim = true}) => {
+export const LightMatch: React.FC<{name?: string | null; f?: number; children: React.ReactNode; rim?: boolean}> = ({name, f = 0, children, rim = false}) => {
   const nm = name ?? CURRENT;
   const m = nm ? P[nm]?.match : undefined;
   if (!m) return <>{children}</>;

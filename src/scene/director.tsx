@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
+import {getInputProps} from 'remotion';
 import {Camera, CamKey, Sprite, Talker, FPC, Line} from './engine';
 import {Placeholder, PH} from './Placeholder';
 import {RIGS} from './rigs';
@@ -137,9 +138,11 @@ export const makeScene = (def: SceneDef): {C: React.FC; dur: number} => {
     else if (b.close) shot = <CloseUp f={f} who={b.close} />;
     else if (b.text && b.who && !b.wide && (CLOSE[b.who] || RIGS[b.who] || def.cast.find((c) => c.id === b.who)?.ph)) shot = <CloseUp f={f} who={b.who} />;
     else shot = <Wide f={f} focus={b.text ? b.who : undefined} />;
-    const line = lines.filter((l) => f >= l.start - 3 && f < l.end + 14).pop();
-    const act = T.find((q) => q.action && f >= q.start && f < q.end + 10);
-    const cap = T.find((q) => q.caption && f >= q.start && f < q.end);
+    // CLEAN=1 hides captions and stage notes (clean plates for AI-video tests and thumbnails)
+    const clean = !!(getInputProps() as {clean?: boolean}).clean;
+    const line = clean ? undefined : lines.filter((l) => f >= l.start - 3 && f < l.end + 14).pop();
+    const act = clean ? undefined : T.find((q) => q.action && f >= q.start && f < q.end + 10);
+    const cap = clean ? undefined : T.find((q) => q.caption && f >= q.start && f < q.end);
     return (
       <AbsoluteFill style={{background: '#000'}}>
         {shot}
