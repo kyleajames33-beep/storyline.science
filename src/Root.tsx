@@ -1,3 +1,4 @@
+import {THUMBS, ThumbSheet} from './brand/Thumbs';
 import React from 'react';
 import {Composition} from 'remotion';
 import {MateV1Study} from './MateV1';
@@ -48,6 +49,8 @@ export const Root: React.FC = () => (
   <Composition id="BerylSting" component={BerylSting} durationInFrames={60} fps={30} width={1920} height={1080} />
   <Composition id="ReportEp1" component={ReportEp1} durationInFrames={reportDuration(EP1_REPORT)} fps={30} width={1920} height={1080} />
   <Composition id="ReportEp2" component={ReportEp2} durationInFrames={reportDuration(EP2_REPORT)} fps={30} width={1920} height={1080} />
+  {THUMBS.map((t) => <Composition key={t.id} id={t.id} component={t.C} durationInFrames={1} fps={30} width={1920} height={1080} />)}
+  <Composition id="ThumbSheet" component={ThumbSheet} durationInFrames={1} fps={30} width={1920} height={760} />
   <Composition id="Ep1Full" component={Ep1Full} durationInFrames={EP1_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
   {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
