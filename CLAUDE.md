@@ -158,6 +158,10 @@ syllabus outcome for classroom use.
 - Horrible Histories: gross, funny history; spot-on tone for disease.
 - Kurzgesagt: a distinctive, consistent house style.
 
+## 5c. Code-drawing test result (2026-11-30)
+- Craig was built in code (`src/CraigStudy.tsx`) and compared with his concept reference (`docs/art/craig-code-test-vs-reference.png`). The code version falls well short of the reference's quality and charm (stiff limbs, flat fur, weak paw).
+- Implication: pure code-drawn characters can't reach the level of the approved concepts. Decision pending on the production approach (see the next decision in the log).
+
 ## 6. Characters
 - **Pip**: original mouse cat-burglar (mask, striped jumper, red neckerchief, buck teeth). 3/4 view v2 in `src/PipV2.tsx`.
   - Open fixes: sneaky pose (shhh finger + sack), less bottle-shaped body, stripes that wrap the form, bolder silhouette at Shorts size.
