@@ -160,7 +160,9 @@ syllabus outcome for classroom use.
 
 ## 5c. Code-drawing test result (2026-11-30)
 - Craig was built in code (`src/CraigStudy.tsx`) and compared with his concept reference (`docs/art/craig-code-test-vs-reference.png`). The code version falls well short of the reference's quality and charm (stiff limbs, flat fur, weak paw).
-- Implication: pure code-drawn characters can't reach the level of the approved concepts. Decision pending on the production approach (see the next decision in the log).
+- Claude suggested switching to AI-image cut-out animation; **Kyle decided against it**: real-looking images with unreal movement would look weird, and per-pose image generation would be slower. **Decision: characters stay code-drawn**, and we invest the time to perfect them.
+- Target clarified: not the 3D fur-render look of the concepts, but a **stylised 2D translation** of the same designs (Hilda / feature-2D quality), built as reusable rigs. Once a rig is built, every episode reuses it, so the time is a one-off per character.
+- Method: ask ChatGPT for **2D style frames** of each character (flat-ish, shape-based, painterly 2D) as achievable targets, then iterate the code until it matches.
 
 ## 6. Characters
 - **Pip**: original mouse cat-burglar (mask, striped jumper, red neckerchief, buck teeth). 3/4 view v2 in `src/PipV2.tsx`.
@@ -259,4 +261,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Des = blend panel A + skinny legs from features panel 1; moustache back |
 | 2026-11-30 | Des final: turnaround approved; work shirt outfit (polo/vest dropped) |
 | 2026-11-30 | All five crew turnarounds generated and saved as references |
+| 2026-11-30 | Production approach: code-drawn 2D characters (not AI-image cut-outs); perfect the drawings via 2D style-frame targets |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
