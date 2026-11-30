@@ -33,6 +33,9 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 - Semmelweis introduced handwashing with chlorinated lime (1847); deaths fell sharply.
 - Rejected by colleagues; his post wasn't renewed; he wrote furious open letters; committed to an asylum in 1865 and died about two weeks later of an infected wound.
 - Later work by Pasteur and Lister established germ theory.
+- **The science:** childbed fever was mostly caused by *Streptococcus pyogenes* (group A strep), bacteria that grow in chains. They entered through the wound left inside the womb after birth, multiplied in the blood and caused sepsis.
+- Semmelweis didn't know about bacteria; he called the cause "cadaverous particles". He chose chlorinated lime because it removed the corpse smell better than soap. Chlorine also kills bacteria by damaging their cells.
+- Clinic 1 deaths fell from roughly 1 in 10 (worse in some months) to around 1 in 100 after handwashing.
 - **Invented for the show:** all crew dialogue, the Senior Physician's line, the hinge, Mate's report.
 
 ---
@@ -83,7 +86,8 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 ## 4 · Science & Education Advisor: teacher note
 
 - **Link:** Year 9 Disease unit, Control and prevention (and Disease in context).
-- **Science:** pathogens can be transmitted on hands and instruments; hygiene breaks the chain of transmission; evidence (data) vs authority.
+- **Science:** a bacterium as a pathogen (shown visually: *Streptococcus* in chains); the transmission route (corpse → hands → wound → blood); infection and sepsis; how a disinfectant kills bacteria; hygiene breaks the chain of transmission; Clinic 1 vs Clinic 2 as a natural comparison (evidence vs authority).
+- **Pracs that pair with it:** agar plate handprints (unwashed vs water vs soap vs sanitiser) and the disease-spread simulation.
 - **Discussion questions:**
   1. Semmelweis had the data. Why didn't the doctors believe him?
   2. What did the difference between Clinic 1 and Clinic 2 tell him?
@@ -91,7 +95,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 
 ---
 
-## 5 · Script v2 (≈8 min) · for table read
+## 5 · Script v2.1 (≈9 min) · for table read
 
 ### COLD OPEN (0:00–0:30)
 *Vienna General Hospital, 1847. Night. A young mother is being wheeled toward a door marked CLINIC 1. She grabs the nurse's arm.*
@@ -135,7 +139,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 **SEMMELWEIS:** (closes the ledger) And they still died.
 *Mate looks at the Clinic 1 door. Her flowers close up.*
 
-### ACT 3 · THE MORGUE (3:30–5:10)
+### ACT 3 · THE MORGUE (3:30–5:40)
 *A messenger hands Semmelweis a note. He reads it and goes pale.*
 **SEMMELWEIS:** Kolletschka. My friend. A student nicked him with a scalpel during an autopsy. Now he's dead. (beat) Same fever. Same as the mothers.
 *He hurries downstairs. The crew follow: the morgue. Cold stone, sheets, students in coats. A professor teaching with his hands inside a body. Beryl looks. A laugh escapes her: one sharp, terrible cackle. Everyone turns. Silence.*
@@ -144,18 +148,30 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 *Out in the corridor, Des has found the morgue door. The best hinge yet. He crouches beside it, happy. From here he watches the students finish the lesson, wipe their hands on their coats and walk straight upstairs toward Clinic 1.*
 **DES:** (to himself, mild) Straight up to the mums, is it? (beat) I'd want a bit of a rinse first. Just out of manners.
 *He goes back to the hinge. Behind him, Semmelweis has stopped dead in the doorway. He looks at the students. At his own hands.*
-**SEMMELWEIS:** (barely a whisper) Something from the bodies. On our hands. We're carrying it to them.
-**JAYDEN:** (slowly) Wait. The doctors are what's killing them?
+**SEMMELWEIS:** (barely a whisper) Something from the bodies. Particles. On our hands. We're carrying it to them.
+**JAYDEN:** (slowly) Wait. The doctors are what's killing them? (beat) And the midwives next door…
+**SEMMELWEIS:** Never come down here.
 *Craig, at Semmelweis's feet, gives one slow blink.*
 
-### ACT 4 · THE BASINS (5:10–6:00)
-*Montage. Basins of chlorinated lime by every Clinic 1 door. A sign: WASH. Doctors scrubbing and complaining about the smell. Semmelweis standing guard. On the ward board, the chalked number of deaths drops, month after month.*
+*SCIENCE BEAT (≈25 s). A student brushes past. Mate leans in, and her seed-pod eyes narrow. The world zooms: his fingertip becomes a landscape of ridges and creases. Crawling across it, tiny round beads linked in chains.*
+**CAPTION (small):** Streptococcus. Bacteria. In 1847, nobody knew they existed.
+**JAYDEN:** (squinting at Mate's view) Are they… holding hands?
+**MATE:** (writing) "Small villains. Travel in chains. Very close family."
+*Upstairs, the same hand checks a mother who has just given birth. The chain slides off the fingertip, finds the raw wound that birth leaves inside the womb, and slips into her blood. There it splits: two, four, eight, sixteen. A fever line on her chart climbs.*
+**MATE:** (quietly) He cannot see them. So he cannot believe them.
+
+### ACT 4 · THE BASINS (5:40–6:40)
+*Montage. Basins of chlorinated lime by every Clinic 1 door. A sign: WASH. Doctors scrubbing and complaining about the smell. Semmelweis standing guard.*
+**SEMMELWEIS:** Soap doesn't take the smell of the dead off your hands. This does.
+*SCIENCE BEAT (≈10 s). Mate's zoom again: the chlorine water floods across the fingertip. The chain of beads splits apart, crumples and goes still.*
+**MATE:** (writing) "He chose it for the smell. It works for a reason he cannot see."
+*On the ward board, the chalked number of deaths drops, month after month: from about one mother in ten to about one in a hundred.*
 **JAYDEN:** (grinning slowly, almost to himself) Bro… he actually did it.
 *He offers Craig a fist bump. Craig doesn't move. Jayden bumps the air near him anyway.*
 **MATE:** (writing carefully) "Earth discovery: wash hands. Discovered by: Desmond."
 **DES:** (modestly) Team effort.
 
-### ACT 5 · NOBODY BELIEVES HIM (6:00–6:55)
+### ACT 5 · NOBODY BELIEVES HIM (6:40–7:30)
 *A grand room. Senior physicians in good coats. Semmelweis lays out his numbers. Nobody looks at them.*
 **SENIOR PHYSICIAN:** You're telling us that we, the physicians, are the cause? That a gentleman's hands are unclean?
 **SEMMELWEIS:** I'm telling you to wash them.
@@ -163,13 +179,13 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 **MATE:** (quietly) Desmond. He has the numbers. Why don't they believe him?
 **DES:** (thinks about it properly) Hard to hear you've been the problem. (beat) Took me two years to admit the shed roof was my fault.
 
-### ACT 6 · THE GATES (6:55–7:30)
+### ACT 6 · THE GATES (7:30–8:05)
 *1865. Rain. The iron gates of an asylum close. No music.*
 **CAPTION:** In 1865 Ignaz Semmelweis was committed to an asylum. Two weeks later he died, of an infected wound.
 *Hold. Then:*
 **CAPTION:** Within a few decades, Louis Pasteur and Joseph Lister proved germs were real. He'd been right all along.
 
-### TAG · THE HINGE (7:30–8:20)
+### TAG · THE HINGE (8:05–8:55)
 *The empty Clinic 1 at dawn. Basins by the door. Craig finds a small worn nail brush beside one, opens his old mint tin and places it inside. In the tin, for just a moment, we glimpse other small things: older things. He closes the lid.*
 **CRAIG:** He was right, you know.
 
@@ -190,6 +206,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 1. **"Door 1 or Door 2?"** (cold open + Act 2): hook = "Why women gave birth in the street instead of this hospital."
 2. **"Just out of manners"** (Act 3): the morgue, Beryl's laugh, Des's line, Semmelweis's realisation.
 3. **"Locked up for being right"** (Acts 5–6): hook = "They locked him up for telling doctors to wash their hands."
+4. **"What was on their hands"** (the two science beats): hook = "Doctors in 1847 had THIS on their hands." 
 
 ## 7 · Still to do (later stages)
 - Table read with Kyle (voice), then line edits against `docs/humour-guide.md`.
