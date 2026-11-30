@@ -270,4 +270,7 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Scripts get a 'table read' so Kyle can hear lines before judging them; Des's lines must be things a real sincere bloke would say, not writer jokes |
 | 2026-11-30 | Table reads are free voice-call reads for now; no ElevenLabs audio until a script is properly ready |
 | 2026-11-30 | Jayden's hype is bubbly and natural ("oh, that's sick", "bro… he actually did it"), not stadium cheering |
-| 2026-11-30 | Kyle flagged: the script hasn't been through the 12-role playbook yet, and the crew needs a reason/goal for being in history (pending decision) |
+| 2026-11-30 | Kyle flagged: the script hasn't been through the 12-role playbook yet, and the crew needs a reason/goal for being in history |
+| 2026-11-30 | **Series goal: get Mate home** (her half-working pod; every fine-tune tries to get her home and lands them in history). Hidden thread underneath (assumed): the door always opens onto someone right-but-ignored; Craig's tin is building to something |
+| 2026-11-30 | Series engine: home stays always just out of reach (each episode gets one part closer, e.g. Ep1's hinge, then lands somewhere new). Mate's quiet arc: wants home, slowly falls for Earth ("I would like to go home… but not yet"). A season finale can offer her the way home and make her choose |
+| 2026-11-30 | Ep1 Semmelweis run through the playbook: `docs/episodes/ep1-semmelweis.md` (story card 30/30, 10 titles, thumbnails, structure, teacher note, script v2 with the hinge goal) |

@@ -1,0 +1,194 @@
+# Germ Wars · Episode 1 · Semmelweis — production file
+
+Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, for a voice table read.
+
+**Series premise (Decided):**
+- **Series goal: get Mate home.** Her pod only half works since Des "fixed" it. Every fine-tune is an attempt to get her home that lands them in history instead.
+- **Hidden thread (assumed, to confirm):** the door always opens onto someone who was right but ignored. Craig's tin is slowly filling with something nobody understands yet.
+
+---
+
+## 1 · Head of Story Research: story card
+
+| Criterion (0–5) | Score | Why |
+|---|---|---|
+| Villain / injustice | 5 | A doctor proves he can save mothers, and the medical establishment destroys him |
+| Twist | 5 | The doctors themselves are killing the patients |
+| Gross / shocking (PG-13) | 5 | Hands straight from corpses to childbirth; women choosing the street over the hospital |
+| Underdog | 5 | One young doctor vs the whole establishment |
+| One-sentence pitch | 5 | "They locked him up for telling doctors to wash their hands." |
+| Curriculum link | 5 | NSW Year 9 Disease unit, **Control and prevention** section (transmission, hygiene, evidence) |
+| **Total** | **30/30** | Pass (threshold 20) |
+
+**"The story you were told is wrong" angle:** most people think handwashing was always common sense. It was so controversial it ended a career.
+
+**Jaw-drop facts:** women preferred giving birth in the street over Clinic 1 · his friend died from a single scalpel nick · deaths fell dramatically once doctors washed · he died two weeks after being committed, of an infected wound.
+
+**Fact sheet (Kyle to sign off):**
+- Vienna General Hospital, 1847. Clinic 1 (doctors and medical students, who also did autopsies) had far higher childbed (puerperal) fever deaths than Clinic 2 (midwives).
+- Women begged not to be admitted to Clinic 1; "street births" had lower death rates.
+- Semmelweis tried changing birthing positions and rerouting the priest's bell procession; neither helped.
+- Jakob Kolletschka died after a scalpel wound during an autopsy, with findings like childbed fever.
+- Semmelweis introduced handwashing with chlorinated lime (1847); deaths fell sharply.
+- Rejected by colleagues; his post wasn't renewed; he wrote furious open letters; committed to an asylum in 1865 and died about two weeks later of an infected wound.
+- Later work by Pasteur and Lister established germ theory.
+- **Invented for the show:** all crew dialogue, the Senior Physician's line, the hinge.
+
+---
+
+## 2 · Packaging Lead: title, thumbnail, hook (before the script)
+
+**10 title options**
+1. They Locked Him Up for Telling Doctors to Wash Their Hands ⭐
+2. The Doctor Who Was Right and Died for It
+3. Why Women Gave Birth in the Street Instead of This Hospital ⭐
+4. The Most Dangerous Room in 1847 Was a Maternity Ward
+5. Doctors Were Killing Mothers and Didn't Know It
+6. He Saved Thousands of Mothers. They Called Him Mad.
+7. The Deadliest Hands in Vienna
+8. How Washing Your Hands Got a Man Locked Up
+9. The Hospital Where Doctors Were the Disease
+10. Wash Your Hands (A True Horror Story)
+
+**Pick:** #1 for the main episode; #3 for the first Short (the curiosity gap is huge).
+
+**Thumbnail concepts** (one face, one object, three words max)
+- A: Semmelweis's horrified face, with grey hands raised. Text: "WASH YOUR HANDS?!"
+- B: Two hospital doors, one glowing red. Text: "DON'T PICK DOOR 1"
+- C: Beryl's mortified face in the foreground, a dark morgue behind her. Text: "THEY DIDN'T WASH"
+
+**Hook (first 3 seconds):** a mother begs at the Clinic 1 door: "Not that one. Please." Caption: "In 1847, women would rather give birth in the street."
+
+---
+
+## 3 · Head Writer: structure
+
+**Story circle (crew want + history collide)**
+1. **Comfort:** the shed; the crew is used to the half-working pod.
+2. **Want:** Mate is homesick. Des just needs a decent hinge for the pod door, and then it'll work. Definitely.
+3. **Unfamiliar situation:** the door opens into a Vienna hospital in 1847.
+4. **Adapt:** they meet Semmelweis, who is stuck on a mystery. Des hunts for hinges.
+5. **Find:** Des's hinge-hunting leads him to the morgue door, where he notices what nobody else has.
+6. **Price:** Semmelweis is right, and loses everything.
+7. **Return:** they leave with the hinge (fairly swapped).
+8. **Change:** Mate learns that being right isn't always enough; she still wants to go home, but not yet. The door doesn't take them home.
+
+**Re-opened loops:** Why is everyone scared of Clinic 1? → What's killing the mothers? → Will they believe him? → What happened to him? → Where does the door go next?
+
+**Running thread:** Des inspecting every hinge, which pays off when he's at the morgue door at exactly the right moment.
+
+---
+
+## 4 · Science & Education Advisor: teacher note
+
+- **Link:** Year 9 Disease unit, Control and prevention (and Disease in context).
+- **Science:** pathogens can be transmitted on hands and instruments; hygiene breaks the chain of transmission; evidence (data) vs authority.
+- **Discussion questions:**
+  1. Semmelweis had the data. Why didn't the doctors believe him?
+  2. What did the difference between Clinic 1 and Clinic 2 tell him?
+  3. Where else in your life do you break the chain of transmission without thinking about it?
+
+---
+
+## 5 · Script v2 (≈8 min) · for table read
+
+### COLD OPEN (0:00–0:30)
+*Vienna General Hospital, 1847. Night. A young mother is being wheeled toward a door marked CLINIC 1. She grabs the nurse's arm.*
+**MOTHER:** Not that one. Please. The other one.
+*The door closes.*
+**CAPTION:** In 1847, women would rather give birth in the street than in this ward.
+*Title card: GERM WARS — "Wash Your Hands"*
+
+### ACT 1 · THE SHED (0:30–1:40)
+*Des's shed, Gumbowie. The pod sits among paint tins, its old wooden door hanging crooked off one hinge. Mate is by the window looking at the sky, her leaves drooping a little. Jayden is watching a replay on his phone. Craig is asleep in a patch of sun. Beryl is up on a roof beam.*
+**DES:** (inspecting the door) That's your problem right there, Mate. Hinge.
+**MATE:** (writing) "Problem: hinge." (beat) Desmond, if you fix the hinge… I go home?
+**DES:** Should do. (beat) Probably.
+**JAYDEN:** You said that about the fridge.
+**DES:** The fridge works.
+**JAYDEN:** It makes everything warm.
+**DES:** It's a very consistent fridge.
+
+*Des jiggles the door to show how bad the hinge is. The pod hums. The door swings open on its own. Cold air. The smell of candle wax and something worse. A long gaslit corridor.*
+**BERYL:** (small) Oh, no.
+*Craig opens one eye, gets up and walks straight through. The others follow.*
+
+### ACT 2 · THE TWO CLINICS (1:40–3:30)
+*A hospital corridor. Two doors: CLINIC 1, CLINIC 2. A young doctor hurries past, still drying his hands on his coat. Mate steps in front of him.*
+**MATE:** Good evening. I am Mate.
+**DOCTOR:** (pause) …Good evening, mate?
+**MATE:** (to the others, thrilled) He knows me.
+
+*Des is already crouched at the Clinic 2 door, admiring the hinge.*
+**DES:** Look at this. Solid brass. They don't make them like this anymore.
+**JAYDEN:** Des, they literally do make them like this. It's 1847.
+
+*A tired, intense young man stands by a window, running a finger down a ledger. IGNAZ SEMMELWEIS.*
+**JAYDEN:** Why is everyone scared of that door?
+**SEMMELWEIS:** (not looking up) In Clinic 1, one mother in ten dies of childbed fever. Some months, worse. Next door, where the midwives work, far fewer. Same hospital. Same city. Same mothers.
+**JAYDEN:** So what's different?
+**SEMMELWEIS:** That's what I can't work out. I changed how the women lie when they give birth. Nothing. I thought the priest walking through the ward ringing a bell for the dying might be frightening them to death. So I had him take a different route.
+**JAYDEN:** You moved the priest.
+**SEMMELWEIS:** I moved the priest.
+**JAYDEN:** …And?
+**SEMMELWEIS:** (closes the ledger) And they still died.
+*Mate looks at the Clinic 1 door. Her flowers close up.*
+
+### ACT 3 · THE MORGUE (3:30–5:10)
+*A messenger hands Semmelweis a note. He reads it and goes pale.*
+**SEMMELWEIS:** Kolletschka. My friend. A student nicked him with a scalpel during an autopsy. Now he's dead. (beat) Same fever. Same as the mothers.
+*He hurries downstairs. The crew follow: the morgue. Cold stone, sheets, students in coats. A professor teaching with his hands inside a body. Beryl looks. A laugh escapes her: one sharp, terrible cackle. Everyone turns. Silence.*
+**BERYL:** (tiny) I'm going to wait outside.
+
+*Out in the corridor, Des has found the morgue door. The best hinge yet. He crouches beside it, happy. From here he watches the students finish the lesson, wipe their hands on their coats and walk straight upstairs toward Clinic 1.*
+**DES:** (to himself, mild) Straight up to the mums, is it? (beat) I'd want a bit of a rinse first. Just out of manners.
+*He goes back to the hinge. Behind him, Semmelweis has stopped dead in the doorway. He looks at the students. At his own hands.*
+**SEMMELWEIS:** (barely a whisper) Something from the bodies. On our hands. We're carrying it to them.
+**JAYDEN:** (slowly) Wait. The doctors are what's killing them?
+*Craig, at Semmelweis's feet, gives one slow blink.*
+
+### ACT 4 · THE BASINS (5:10–6:00)
+*Montage. Basins of chlorinated lime by every Clinic 1 door. A sign: WASH. Doctors scrubbing and complaining about the smell. Semmelweis standing guard. On the ward board, the chalked number of deaths drops, month after month.*
+**JAYDEN:** (grinning slowly, almost to himself) Bro… he actually did it.
+*He offers Craig a fist bump. Craig doesn't move. Jayden bumps the air near him anyway.*
+**MATE:** (writing carefully) "Earth discovery: wash hands. Discovered by: Desmond."
+**DES:** (modestly) Team effort.
+
+### ACT 5 · NOBODY BELIEVES HIM (6:00–6:55)
+*A grand room. Senior physicians in good coats. Semmelweis lays out his numbers. Nobody looks at them.*
+**SENIOR PHYSICIAN:** You're telling us that we, the physicians, are the cause? That a gentleman's hands are unclean?
+**SEMMELWEIS:** I'm telling you to wash them.
+*Polite laughter around the table. Semmelweis doesn't laugh. Quick shots: his post isn't renewed. He leaves Vienna. Letter after letter, angrier each time.*
+**MATE:** (quietly) Desmond. He has the numbers. Why don't they believe him?
+**DES:** (thinks about it properly) Hard to hear you've been the problem. (beat) Took me two years to admit the shed roof was my fault.
+
+### ACT 6 · THE GATES (6:55–7:30)
+*1865. Rain. The iron gates of an asylum close. No music.*
+**CAPTION:** In 1865 Ignaz Semmelweis was committed to an asylum. Two weeks later he died, of an infected wound.
+*Hold. Then:*
+**CAPTION:** Within a few decades, Louis Pasteur and Joseph Lister proved germs were real. He'd been right all along.
+
+### TAG · THE HINGE (7:30–8:20)
+*The empty Clinic 1 at dawn. Basins by the door. Craig finds a small worn nail brush beside one, opens his old mint tin and places it inside. In the tin, for just a moment, we glimpse other small things: older things. He closes the lid.*
+**CRAIG:** He was right, you know.
+
+*At the morgue door, Des has carefully swapped the brass hinge for his own old one, and left a neat handwritten note: "SORRY. NEEDED THIS. LEFT YOU A GOOD ONE. — D."*
+*Back at the pod, the new hinge is on. The door hangs straight for the first time.*
+**MATE:** (writing, quietly) "Today, a man was right and nobody listened." (pause) "I would like to go home." (longer pause; a single blossom opens) "But not yet."
+**DES:** Righto. Home time.
+*He fine-tunes. The door swings open onto fog, cobblestones and a crowd around a water pump. London, 1854.*
+**JAYDEN:** …That's not Gumbowie.
+*Pull back: on a curtain rail in the empty ward, the koala is asleep.*
+**CAPTION:** Next time: the man who stopped an epidemic by taking the handle off a pump.
+
+---
+
+## 6 · Shorts to cut (Editor)
+1. **"Door 1 or Door 2?"** (cold open + Act 2): hook = "Why women gave birth in the street instead of this hospital."
+2. **"Just out of manners"** (Act 3): the morgue, Beryl's laugh, Des's line, Semmelweis's realisation.
+3. **"Locked up for being right"** (Acts 5–6): hook = "They locked him up for telling doctors to wash their hands."
+
+## 7 · Still to do (later stages)
+- Table read with Kyle (voice), then line edits against `docs/humour-guide.md`.
+- Storyboard and shot list, sets (Vienna hospital corridor, morgue, grand room, asylum gates), new characters (Semmelweis, Senior Physician).
+- Sound and voices only once the script is locked.
