@@ -36,7 +36,9 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 - **The science:** childbed fever was mostly caused by *Streptococcus pyogenes* (group A strep), bacteria that grow in chains. They entered through the wound left inside the womb after birth, multiplied in the blood and caused sepsis.
 - Semmelweis didn't know about bacteria; he called the cause "cadaverous particles". He chose chlorinated lime because it removed the corpse smell better than soap. Chlorine also kills bacteria by damaging their cells.
 - Clinic 1 deaths fell from roughly 1 in 10 (worse in some months) to around 1 in 100 after handwashing.
-- **Invented for the show:** all crew dialogue, the Senior Physician's line, the hinge, Mate's report.
+- Kolletschka (professor of forensic medicine, Semmelweis's friend) was cut by a student's scalpel during an autopsy and died within days, in March 1847, with findings like childbed fever.
+- **Compressed for the show:** Semmelweis was away in Venice when Kolletschka was cut and died; he learned of it on his return. The basins came in May 1847, two months later, not straight away.
+- **Invented for the show:** Anna and her baby, all crew dialogue, Kolletschka's and the Senior Physician's lines, the student stopped at Anna's bed, the hinge, Mate's report.
 
 ---
 
@@ -77,7 +79,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 7. **Return:** they leave with the hinge (fairly swapped) and Mate's first entry.
 8. **Change:** Mate learns that humans can find the truth and then punish the person who found it. She can't decide what to write under RECOMMENDATION (a hint at the secret).
 
-**Re-opened loops:** Why is everyone scared of Clinic 1? → What's killing the mothers? → Will they believe him? → What happened to him? → Where does the door go next?
+**Re-opened loops (one roughly every minute):** Why is everyone scared of Clinic 1? → Will Anna survive? → What's killing the mothers? → Is Kolletschka going to be alright? → Can they stop the student before he reaches Anna? → Will the doctors believe him? → How did he end up locked up? → Where does the door go next?
 
 **Running thread:** Des inspecting every hinge, which pays off when he's at the morgue door at exactly the right moment.
 
@@ -95,40 +97,42 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 
 ---
 
-## 5 · Script v2.1 (≈9 min) · for table read
+## 5 · Script v3 (≈8 min) · for table read
+v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs through the whole episode as the person we worry about; Kolletschka met alive before his death, with the scalpel nick shown; new scene of the crew trying to win over the doctors.
 
 ### COLD OPEN (0:00–0:30)
-*Vienna General Hospital, 1847. Night. A young mother is being wheeled toward a door marked CLINIC 1. She grabs the nurse's arm.*
-**MOTHER:** Not that one. Please. The other one.
-*The door closes.*
+*Vienna General Hospital, 1847. Night. A young mother, ANNA, heavily pregnant, is being wheeled toward a door marked CLINIC 1. She grabs the nurse's arm.*
+**ANNA:** Not that one. Please. The other one.
+*The door closes behind her.*
 **CAPTION:** In 1847, women would rather give birth in the street than in this ward.
 *Title card: GERM WARS — "Wash Your Hands"*
 
-### ACT 1 · THE SHED (0:30–1:40)
-*Des's shed, Gumbowie. The pod sits among paint tins, its old wooden door hanging crooked off one hinge. Mate is by the window looking at the sky, her leaves drooping a little. Jayden is watching a replay on his phone. Craig is asleep in a patch of sun. Beryl is up on a roof beam.*
+### ACT 1 · THE SHED (0:30–1:00)
+*Des's shed. The pod's old wooden door hangs crooked off one hinge. Craig asleep in the sun, Beryl on a roof beam, Jayden on his phone.*
 **DES:** (inspecting the door) That's your problem right there, Mate. Hinge.
 **MATE:** (writing) "Problem: hinge." (beat) Desmond, if you fix the hinge, the pod will take me to humanity's greatest moment? For my report?
 **DES:** Should do. (beat) Probably.
 **JAYDEN:** You said that about the fridge.
-**DES:** The fridge works.
-**JAYDEN:** It makes everything warm.
 **DES:** It's a very consistent fridge.
-
-*Des jiggles the door to show how bad the hinge is. The pod hums. The door swings open on its own. Cold air. The smell of candle wax and something worse. A long gaslit corridor.*
+*Des jiggles the door. The pod hums. The door swings open onto a long gaslit corridor. Cold air, candle wax and something worse.*
 **BERYL:** (small) Oh, no.
-*Craig opens one eye, gets up and walks straight through. The others follow.*
+*Craig gets up and walks straight through. The others follow.*
 
-### ACT 2 · THE TWO CLINICS (1:40–3:30)
-*A hospital corridor. Two doors: CLINIC 1, CLINIC 2. A young doctor hurries past, still drying his hands on his coat. Mate steps in front of him.*
+### ACT 2 · CLINIC 1 (1:00–2:40)
+*A corridor with two doors: CLINIC 1, CLINIC 2. A young doctor hurries past, drying his hands on his coat. Mate steps in front of him.*
 **MATE:** Good evening. I am Mate.
 **DOCTOR:** (pause) …Good evening, mate?
 **MATE:** (to the others, thrilled) He knows me.
-
-*Des is already crouched at the Clinic 2 door, admiring the hinge.*
+*Des is already crouched at the Clinic 2 door.*
 **DES:** Look at this. Solid brass. They don't make them like this anymore.
 **JAYDEN:** Des, they literally do make them like this. It's 1847.
 
-*A tired, intense young man stands by a window, running a finger down a ledger. IGNAZ SEMMELWEIS.*
+*Through the Clinic 1 door: a long ward of beds. Anna is in one, pale, gripping the sheet. Mate drifts over and stands beside her bed.*
+**ANNA:** Are you a nurse?
+**MATE:** I am Mate.
+**ANNA:** (a tired half-smile) Then stay a bit, mate. (beat) They say not many leave this ward.
+
+*By the window, a tired, intense young man runs a finger down a ledger. IGNAZ SEMMELWEIS.*
 **JAYDEN:** Why is everyone scared of that door?
 **SEMMELWEIS:** (not looking up) In Clinic 1, one mother in ten dies of childbed fever. Some months, worse. Next door, where the midwives work, far fewer. Same hospital. Same city. Same mothers.
 **JAYDEN:** So what's different?
@@ -137,58 +141,78 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 **SEMMELWEIS:** I moved the priest.
 **JAYDEN:** …And?
 **SEMMELWEIS:** (closes the ledger) And they still died.
-*Mate looks at the Clinic 1 door. Her flowers close up.*
+*Mate looks back at Anna. Her flowers close up.*
 
-### ACT 3 · THE MORGUE (3:30–5:40)
-*A messenger hands Semmelweis a note. He reads it and goes pale.*
-**SEMMELWEIS:** Kolletschka. My friend. A student nicked him with a scalpel during an autopsy. Now he's dead. (beat) Same fever. Same as the mothers.
-*He hurries downstairs. The crew follow: the morgue. Cold stone, sheets, students in coats. A professor teaching with his hands inside a body. Beryl looks. A laugh escapes her: one sharp, terrible cackle. Everyone turns. Silence.*
+### ACT 3 · THE MORGUE (2:40–4:10)
+*Downstairs. Cold stone, sheets, students in coats. Teaching at the slab, sleeves rolled, is JAKOB KOLLETSCHKA: older, warm, the kind of teacher students actually like. He spots Des admiring the morgue door.*
+**KOLLETSCHKA:** You like the door?
+**DES:** Best hinge in the building.
+**KOLLETSCHKA:** (laughs) Then it's the only thing down here worth admiring. (to Semmelweis) Ignaz! Come and stop me boring them.
+**SEMMELWEIS:** (the first time we see him smile) Nobody can stop you, Jakob.
+
+*Kolletschka leans over the body to point something out. A nervous student's scalpel slips and nicks his finger. A bead of blood. He shakes it off and wipes it on his coat.*
+**KOLLETSCHKA:** (cheerfully) Occupational hazard. Carry on.
+*The tension is too much. A laugh escapes Beryl: one sharp, terrible cackle. Everyone turns. Silence.*
 **BERYL:** (tiny) I'm going to wait outside.
 
-*Out in the corridor, Des has found the morgue door. The best hinge yet. He crouches beside it, happy. From here he watches the students finish the lesson, wipe their hands on their coats and walk straight upstairs toward Clinic 1.*
-**DES:** (to himself, mild) Straight up to the mums, is it? (beat) I'd want a bit of a rinse first. Just out of manners.
-*He goes back to the hinge. Behind him, Semmelweis has stopped dead in the doorway. He looks at the students. At his own hands.*
-**SEMMELWEIS:** (barely a whisper) Something from the bodies. Particles. On our hands. We're carrying it to them.
-**JAYDEN:** (slowly) Wait. The doctors are what's killing them? (beat) And the midwives next door…
-**SEMMELWEIS:** Never come down here.
-*Craig, at Semmelweis's feet, gives one slow blink.*
-
-*SCIENCE BEAT (≈25 s). A student brushes past. Mate leans in, and her seed-pod eyes narrow. The world zooms: his fingertip becomes a landscape of ridges and creases. Crawling across it, tiny round beads linked in chains.*
+*SCIENCE BEAT (≈15 s). Mate leans close to the scalpel. Her seed-pod eyes narrow, and the world zooms: the blade's edge becomes a cliff, and clinging to it are tiny round beads linked in chains. They slide into the cut on his finger.*
 **CAPTION (small):** Streptococcus. Bacteria. In 1847, nobody knew they existed.
-**JAYDEN:** (squinting at Mate's view) Are they… holding hands?
-**MATE:** (writing) "Small villains. Travel in chains. Very close family."
-*Upstairs, the same hand checks a mother who has just given birth. The chain slides off the fingertip, finds the raw wound that birth leaves inside the womb, and slips into her blood. There it splits: two, four, eight, sixteen. A fever line on her chart climbs.*
-**MATE:** (quietly) He cannot see them. So he cannot believe them.
+**JAYDEN:** (quietly) He's gonna be alright, yeah?
+*Nobody answers. Craig slowly blinks.*
 
-### ACT 4 · THE BASINS (5:40–6:40)
-*Montage. Basins of chlorinated lime by every Clinic 1 door. A sign: WASH. Doctors scrubbing and complaining about the smell. Semmelweis standing guard.*
+### ACT 4 · THE FEVER (4:10–5:30)
+*Days later. The morgue door. Semmelweis stands holding a letter, very still.*
+**SEMMELWEIS:** Jakob is dead. (beat) Fever. The same fever as the mothers. The same findings, exactly.
+*Des is at the morgue door again, gently oiling the hinge, mostly to have something to do. From here he watches the students finish a lesson, wipe their hands on their coats and head straight upstairs toward Clinic 1.*
+**DES:** (to himself, mild) Straight up to the mums, is it? (beat) I'd want a bit of a rinse first. Just out of manners.
+*Behind him, Semmelweis lifts his head. He looks at the students. At the letter. At his own hands.*
+**SEMMELWEIS:** (barely a whisper) Something from the bodies. Particles. On our hands. Jakob got it from a blade. The mothers get it from us.
+**JAYDEN:** Wait. The doctors are what's killing them? (beat) And the midwives next door…
+**SEMMELWEIS:** Never come down here.
+
+*SCIENCE BEAT (≈15 s). Mate's zoom on a student's fingertip as he climbs the stairs: ridges and creases, and the chains crawling across them. A quick ghostly picture of where they go next: into the raw wound that birth leaves inside the womb, into the blood, splitting two, four, eight, sixteen.*
+**JAYDEN:** Are they… holding hands?
+**MATE:** (writing) "Small villains. Travel in chains. Very close family."
+*The student reaches the top of the stairs and heads down the ward. Toward Anna.*
+**MATE:** (urgently, for the first time) Desmond.
+*Semmelweis is already running.*
+**SEMMELWEIS:** STOP. (the student freezes at Anna's bed) Not one more step. Wash.
+
+### ACT 5 · THE BASINS (5:30–6:20)
+*A basin of chlorinated lime by the Clinic 1 door. The student scrubs, grimacing.*
 **SEMMELWEIS:** Soap doesn't take the smell of the dead off your hands. This does.
-*SCIENCE BEAT (≈10 s). Mate's zoom again: the chlorine water floods across the fingertip. The chain of beads splits apart, crumples and goes still.*
+*SCIENCE BEAT (≈10 s). Mate's zoom: the chlorine water floods across the fingertip. The chain splits apart, crumples and goes still.*
 **MATE:** (writing) "He chose it for the smell. It works for a reason he cannot see."
-*On the ward board, the chalked number of deaths drops, month after month: from about one mother in ten to about one in a hundred.*
+*Montage: basins by every door, a sign saying WASH, doctors complaining, Semmelweis standing guard. On the ward board the chalked deaths drop, month after month: from about one mother in ten to about one in a hundred.*
+*Night. Anna's bed. A newborn's cry. Morning: Anna sitting up, baby in her arms, alive. Mate beside her. A single flower opens on Mate's branch.*
+**ANNA:** (to Mate) You stayed.
 **JAYDEN:** (grinning slowly, almost to himself) Bro… he actually did it.
 *He offers Craig a fist bump. Craig doesn't move. Jayden bumps the air near him anyway.*
 **MATE:** (writing carefully) "Earth discovery: wash hands. Discovered by: Desmond."
 **DES:** (modestly) Team effort.
 
-### ACT 5 · NOBODY BELIEVES HIM (6:40–7:30)
+### ACT 6 · NOBODY BELIEVES HIM (6:20–7:20)
 *A grand room. Senior physicians in good coats. Semmelweis lays out his numbers. Nobody looks at them.*
 **SENIOR PHYSICIAN:** You're telling us that we, the physicians, are the cause? That a gentleman's hands are unclean?
 **SEMMELWEIS:** I'm telling you to wash them.
-*Polite laughter around the table. Semmelweis doesn't laugh. Quick shots: his post isn't renewed. He leaves Vienna. Letter after letter, angrier each time.*
+*Polite laughter. Jayden steps forward holding up the ward chart.*
+**JAYDEN:** Look at the numbers, but. They went down heaps.
+**SENIOR PHYSICIAN:** And who is this boy?
+*Des steps up beside him, hat in his hands, completely sincere.*
+**DES:** I'm not a doctor. I mostly do doors. (beat) But I've watched your blokes go from the dead ones straight up to the mums. (beat) Seems a bit rude.
+*A bigger laugh around the table. Semmelweis doesn't laugh. Quick shots: his post isn't renewed. He leaves Vienna. Letter after letter, angrier each time.*
 **MATE:** (quietly) Desmond. He has the numbers. Why don't they believe him?
 **DES:** (thinks about it properly) Hard to hear you've been the problem. (beat) Took me two years to admit the shed roof was my fault.
 
-### ACT 6 · THE GATES (7:30–8:05)
+### ACT 7 · THE GATES (7:20–7:50)
 *1865. Rain. The iron gates of an asylum close. No music.*
 **CAPTION:** In 1865 Ignaz Semmelweis was committed to an asylum. Two weeks later he died, of an infected wound.
 *Hold. Then:*
 **CAPTION:** Within a few decades, Louis Pasteur and Joseph Lister proved germs were real. He'd been right all along.
 
-### TAG · THE HINGE (8:05–8:55)
+### TAG · THE HINGE (7:50–8:40)
 *The empty Clinic 1 at dawn. Basins by the door. Craig finds a small worn nail brush beside one, opens his old mint tin and places it inside. In the tin, for just a moment, we glimpse other small things: older things. He closes the lid.*
 **CRAIG:** He was right, you know.
-
 *At the morgue door, Des has carefully swapped the brass hinge for his own old one, and left a neat handwritten note: "SORRY. NEEDED THIS. LEFT YOU A GOOD ONE. — D."*
 *Back at the pod, the new hinge is on. The door hangs straight for the first time.*
 **MATE:** (writing, quietly) "Report, entry one. Humans have discovered that hands should be washed." (pause) "Humans then locked up the man who discovered it."

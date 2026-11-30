@@ -277,3 +277,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Ep1 Semmelweis run through the playbook: `docs/episodes/ep1-semmelweis.md` (story card 30/30, 10 titles, thumbnails, structure, teacher note, script v2 with the hinge goal) |
 | 2026-11-30 | Kyle: the show must actually teach the science (here, disease), not just the history. **Every episode gets short visual science beats** showing what nobody at the time could see (Ep1: *Streptococcus* chains travelling corpse → hands → wound → blood, then chlorine killing them), with the germs as on-screen villains |
 | 2026-11-30 | Proposed: Mate's alien seed-pod eyes are the zoom device (fits her report; keeps Craig's reading glasses unused and mysterious) |
+| 2026-11-30 | Table read of Ep1 v2.1: Kyle found it "heaps funny"; Des and Jayden nailed. Gender mix confirmed fine (Mate and Beryl female; Des, Jayden, Craig male) |
+| 2026-11-30 | Ep1 v3 (≈8 min, mid-roll eligible, no padding): shed trimmed to ~30 s; Anna (invented mother) threads the episode and survives; Kolletschka met alive and the nick shown; crew tries to win over the doctors. Timeline compression flagged on the fact sheet |
