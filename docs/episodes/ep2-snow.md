@@ -170,14 +170,16 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v1, fo
 *A wood-panelled room. The parish Board of Guardians: comfortable men in comfortable chairs. Snow lays out his list.*
 **BOARD MEMBER:** You are asking us to disable a public pump. On the basis of… a list.
 **SNOW:** On the basis of where people are dying.
-*A long, tight silence. Everyone stares at Snow. The tension is unbearable.*
-*A laugh escapes Beryl, high in the rafters: one sharp, terrible cackle. Every head turns up.*
-**BERYL:** (tiny) Sorry. Pigeon.
+*A long, tight silence. Everyone stares at Snow.*
+**CHAIRMAN:** Those in favour of removing the handle?
+*Nobody moves. Then, high in the rafters, one small wing goes up. Every head turns.*
+**BERYL:** (tiny) Oh. Sorry. I thought… sorry. (she lowers it very slowly)
+*Beat. Then, slowly, one guardian at the end of the table raises his hand too. Then another.*
 
 *Outside, at the same moment: Lizzie, bucket in hand, heading back to the pump.*
 **JAYDEN:** (at the window) Oh no. Oh no, no, no.
 *Inside, the chairman sighs.*
-**CHAIRMAN:** …Very well. Remove the handle. For now.
+**CHAIRMAN:** (sighs) …Very well. Remove the handle. For now.
 *Cut to the street. A workman has the pump half dismantled. Des has, without being asked, handed him exactly the right spanner. It comes free. Lizzie arrives, pumps at the empty socket, frowns, and heads off to the next street's pump.*
 **JAYDEN:** (breathing out) Bro.
 *Craig picks up the tiny iron pin that held the handle on, inspects it, and keeps it.*
@@ -188,6 +190,8 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v1, fo
 ### ACT 6 · THE HANDLE GOES BACK ON (6:10–7:10)
 *Weeks later. Snow stands in front of an official committee. Pages of a report flutter onto a table.*
 **OFFICIAL:** After careful study, we find the outbreak was caused by… (reads) …an atmosphere of a peculiar character.
+**BERYL:** (automatically) Thank you.
+*Snow turns and looks at her. She shrinks into her feathers.*
 **MATE:** (to Des, whispering) The smell.
 **DES:** (to Mate, whispering, still in his peg) The smell.
 *Cut to the pump. A workman screws the handle back on. Snow watches from across the street.*

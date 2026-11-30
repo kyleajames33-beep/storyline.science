@@ -163,6 +163,9 @@ v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs th
 ### ACT 4 · THE FEVER (4:10–5:30)
 *Days later. The morgue door. Semmelweis stands holding a letter, very still.*
 **SEMMELWEIS:** Jakob is dead. (beat) Fever. The same fever as the mothers. The same findings, exactly.
+**BERYL:** (panicking) Oh no. He seemed so… nice.
+*Beat.*
+**BERYL:** (quietly) He was nice. Sorry. Obviously he was nice.
 *Des is at the morgue door again, gently oiling the hinge, mostly to have something to do. From here he watches the students finish a lesson, wipe their hands on their coats and head straight upstairs toward Clinic 1.*
 **DES:** (to himself, mild) Straight up to the mums, is it? (beat) I'd want a bit of a rinse first. Just out of manners.
 *Behind him, Semmelweis lifts his head. He looks at the students. At the letter. At his own hands.*

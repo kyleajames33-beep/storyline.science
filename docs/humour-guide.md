@@ -25,7 +25,7 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - **The bloke:** sincere, confidently wrong, easily impressed by the wrong things; occasionally and accidentally right.
 - **The alien:** brilliant but gullible; records the bloke's nonsense as official fact; polite to a fault.
 - **The wombat:** silence, the slow blink, one dry line per episode.
-- **The kookaburra:** laughs at the worst moment, then the tiny mortified aftermath.
+- **The kookaburra (Beryl):** desperate to be polite and liked; her nerves leak out as tiny, specific awkward moments (see below). The big laugh is rare.
 - **Shared history:** they've all known each other for ages and barely acknowledged it. A nod across the yard counts as friendship.
 
 ## The test for every line
@@ -39,3 +39,12 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - Specific and real beats generic. Details should come from, or be checked by, someone from that community.
 - Have one person from the community sanity-check the design, voice and scripts; cast voices from the community where possible.
 - Model done well: ABC's *Hardball* (Western Sydney kids, diverse cast, nobody's background is the joke).
+
+## Beryl's awkwardness (Decided with Kyle)
+Funny awkwardness comes from a character **trying hard to do the right thing**. Lazy awkwardness is just an uncomfortable silence put there to be cringe.
+- **The engine:** she's desperate to be polite and liked, and it misfires.
+- **Tiny and specific, never long.** One line or one gesture, then move on.
+- **Nobody points it out.** No "well, that was awkward."
+- **Recognisable from real life:** over-apologising, filling a silence with too much information, polite habits at the wrong moment (thanking someone who just insulted her friend, accidentally voting, agreeing with whoever spoke last).
+- **The laugh is rare:** maybe once every few episodes, saved for when it really kills. Used in Ep1 (the morgue, her introduction); not in Ep2.
+- **Never at the dead.** Her awkwardness can sit next to tragedy, but the joke is always on her nerves, never on the people who died.
