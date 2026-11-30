@@ -29,7 +29,7 @@ export const BerylV2: React.FC = () => {
   // crest: outer edge = long swept tufts over the crown and down the back; inner edge = short fringe over the face
   const outer = fluffSeg(
     [[96, -712], [40, -748], [-50, -760], [-140, -742], [-205, -700], [-238, -640], [-246, -585]],
-    {amp: (t) => 40 + 80 * Math.sin(Math.PI * Math.min(1, t * 1.15)), step: 64, seed: 511, side: 1, sweep: 0.55, jitter: 0.8},
+    {amp: (t) => 34 + 62 * Math.sin(Math.PI * Math.min(1, t * 1.15)), step: 60, seed: 511, side: 1, sweep: 0.7, jitter: 0.8},
   );
   const inner = fluffSeg([[-246, -585], [-205, -626], [-130, -664], [-30, -690], [60, -702], [96, -712]], {amp: 26, step: 40, seed: 512, side: 1, sweep: 0.2, jitter: 0.8});
   const crest = `M ${outer.start[0]} ${outer.start[1]}${outer.d}${inner.d} Z`;
@@ -38,7 +38,7 @@ export const BerylV2: React.FC = () => {
   // body mostly smooth; soft tufts only on the left (lit) side
   const bodyPath = fluffClosed(BODY, {amp: (t) => (t > 0.62 ? 14 : 3), step: 46, seed: 504, side: -1, sweep: 0.5});
   // chest ruff where the throat meets the head
-  const ruff = fluffClosed([[-150, -470], [-60, -456], [40, -462], [96, -440], [40, -386], [-60, -372], [-150, -392]], {amp: (t) => (t > 0.45 ? 20 : 2), step: 34, seed: 507, side: -1, sweep: 0.4});
+  const ruff = fluffClosed([[-150, -470], [-60, -456], [40, -462], [96, -440], [40, -386], [-60, -372], [-150, -392]], {amp: (t) => (t > 0.45 ? 26 : 2), step: 58, seed: 517, side: -1, sweep: 0.5, jitter: 0.7});
   return (
   <g>
     <defs>
@@ -150,9 +150,8 @@ export const BerylV2: React.FC = () => {
     })()}
 
     </g>
-    <g transform="translate(0 62)">
+    <g transform="translate(0 62) translate(-40 -420) scale(1.12) translate(40 420)">
     <path d={ruff} fill={C.cream} />
-    <path d={ruff} fill="none" stroke={INK} strokeWidth={2.6} strokeLinejoin="round" opacity={0.8} />
     {/* head: the silhouette itself is fluffy, all the way round */}
     <path d={headPath} fill="url(#bHead)" />
     <g clipPath="url(#bHeadClip)">
@@ -181,37 +180,37 @@ export const BerylV2: React.FC = () => {
     </g>
     <path d={crest} fill="none" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
 
-    {/* far eye peeking past the brow */}
-    <path d={`M 128 -622 Q 150 -616 152 -592 Q 138 -582 126 -596 Z`} fill="#FFF6E6" />
-    <circle cx={142} cy={-600} r={7} fill="#2A1608" />
-    <path d={brush([[122, -628], [146, -628], [156, -604]], 3.5, {seed: 90})} fill={INK} />
-
-    {/* near eye: big, bright, keen, looking forward */}
+    {/* near eye: big and keen, glancing forward, soft upper lid */}
     <g>
-      <ellipse cx={36} cy={-604} rx={44} ry={48} fill="#FFF6E6" />
-      <ellipse cx={52} cy={-600} rx={28} ry={32} fill="#7A4A26" />
-      <ellipse cx={57} cy={-598} rx={16} ry={19} fill="#24120A" />
-      <circle cx={48} cy={-612} r={8} fill="#FFFFFF" />
-      <circle cx={64} cy={-586} r={3.5} fill="#FFFFFF" opacity={0.8} />
-      <path d={brush([[-8, -612], [24, -650], [70, -650], [86, -630]], 7, {taper: 0.5, seed: 91})} fill={INK} />
-      <path d={brush([[-6, -594], [6, -566], [40, -556], [70, -566]], 3, {taper: 0.7, seed: 95})} fill={INK} opacity={0.6} />
-      <path d={brush([[80, -634], [98, -646]], 4, {seed: 92})} fill={INK} />
-      <path d={brush([[72, -642], [82, -660]], 3.5, {seed: 93})} fill={INK} />
-      <path d={brush([[-16, -668], [22, -706], [74, -704], [96, -686]], 12, {taper: 0.85, bias: 0.4, seed: 94})} fill={C.brownDark} />
+      <clipPath id="bEyeClip"><ellipse cx={34} cy={-600} rx={42} ry={44} /></clipPath>
+      <ellipse cx={34} cy={-600} rx={42} ry={44} fill="#FFF6E6" />
+      <g clipPath="url(#bEyeClip)">
+        <ellipse cx={58} cy={-594} rx={27} ry={31} fill="#7A4A26" />
+        <ellipse cx={62} cy={-592} rx={16} ry={19} fill="#24120A" />
+        <circle cx={53} cy={-606} r={8} fill="#FFFFFF" />
+        <circle cx={68} cy={-580} r={3.5} fill="#FFFFFF" opacity={0.8} />
+        {/* upper lid (skin-toned) gives the relaxed, keen look */}
+      </g>
+      <path d={brush([[-10, -612], [14, -638], [50, -648], [80, -640]], 7, {taper: 0.45, seed: 91})} fill={INK} />
+      <path d={brush([[-6, -590], [8, -566], [40, -556], [70, -568]], 3, {taper: 0.7, seed: 95})} fill={INK} opacity={0.55} />
+      <path d={brush([[80, -640], [98, -654]], 4, {seed: 92})} fill={INK} />
+      <path d={brush([[70, -646], [80, -664]], 3.5, {seed: 93})} fill={INK} />
+      {/* arched brow, raised = keen */}
+      <path d={brush([[-14, -662], [16, -682], [60, -690], [94, -684]], 9, {taper: 0.85, bias: 0.45, seed: 94})} fill={C.brownDark} />
     </g>
 
     {/* beak: from the lower front of the face, dark upper, pale lower, slight smile */}
     <g>
-      <path d={closed([[70, -562], [130, -576], [220, -560], [318, -534], [220, -522], [110, -520], [72, -526]], 6)} fill={C.beakTop} />
+      <path d={closed([[56, -560], [120, -584], [220, -566], [322, -532], [220, -518], [110, -516], [60, -524]], 6)} fill={C.beakTop} />
       <path d={brush([[110, -562], [190, -556], [280, -540]], 7, {taper: 0.8, seed: 100})} fill={C.beakTopHi} opacity={0.8} />
-      <path d={closed([[74, -522], [120, -518], [220, -518], [308, -530], [230, -504], [150, -488], [96, -494], [74, -508]], 6)} fill={C.beakLow} />
+      <path d={closed([[60, -520], [120, -514], [220, -514], [312, -528], [236, -498], [150, -476], [90, -480], [62, -500]], 6)} fill={C.beakLow} />
       <path d={closed([[110, -498], [180, -492], [246, -506], [160, -486]], 4)} fill={C.beakLowShade} opacity={0.6} />
       {Array.from({length: 14}).map((_, i) => (
         <circle key={i} cx={100 + rnd(i, 101) * 180} cy={-566 + rnd(i, 102) * 30} r={1.6} fill="#3A322C" opacity={0.5} />
       ))}
-      <path d={brush([[74, -522], [140, -518], [220, -520], [314, -534]], 4.5, {taper: 0.4, seed: 103})} fill={INK} />
-      <path d={brush([[70, -562], [130, -576], [220, -560], [320, -534]], 5, {taper: 0.4, seed: 104})} fill={INK} />
-      <path d={brush([[308, -530], [230, -504], [150, -488], [96, -494], [72, -510]], 5, {taper: 0.4, seed: 105})} fill={INK} />
+      <path d={brush([[44, -536], [62, -522], [140, -516], [220, -516], [318, -530]], 4.5, {taper: 0.4, seed: 103})} fill={INK} />
+      <path d={brush([[56, -560], [120, -584], [220, -566], [324, -532]], 5, {taper: 0.4, seed: 104})} fill={INK} />
+      <path d={brush([[312, -528], [236, -498], [150, -476], [90, -480], [62, -500]], 5, {taper: 0.4, seed: 105})} fill={INK} />
       <path d={brush([[76, -526], [64, -514]], 4, {seed: 106})} fill={INK} />
     </g>
   </g>

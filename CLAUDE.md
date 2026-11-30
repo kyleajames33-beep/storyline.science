@@ -201,7 +201,6 @@ syllabus outcome for classroom use.
 
 ## 10. Open questions
 - Channel name and brand?
-- Format mix: Shorts only, or Shorts plus longer 3–8 min videos?
 - Posting cadence?
 
 ## Decision log
@@ -266,4 +265,6 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Production approach: code-drawn 2D characters (not AI-image cut-outs); perfect the drawings via 2D style-frame targets |
 | 2026-11-30 | Craig v3 code drawing approved; its techniques become the crew's house drawing rules |
 | 2026-11-30 | Project gets its own GitHub repo: kyleajames33-beep/storyline.science (private), separate from lesson-video-generator |
-| 2026-11-30 | Beryl code drawing in progress (`src/BerylV2.tsx`); WIP comparison `docs/art/beryl-v2-wip-vs-target.png` |
+| 2026-11-30 | Beryl code drawing in progress (`src/BerylV2.tsx`); latest comparison `docs/art/beryl-v4-vs-target.png`. Kyle: keep refining until it's right before moving on |
+| 2026-11-30 | Format: main episodes 6–10 min (full story), plus 45–60 s Shorts cut from each episode; a recurring crew is why people subscribe |
+| 2026-11-30 | Scripts get a 'table read' so Kyle can hear lines before judging them; Des's lines must be things a real sincere bloke would say, not writer jokes |
