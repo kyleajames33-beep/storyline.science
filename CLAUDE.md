@@ -80,6 +80,7 @@ syllabus outcome for classroom use.
 - **Wombat's name: Craig.** A completely ordinary modern name on an ancient, mysterious creature; the contrast does the work.
 - **Visual design (in progress):**
   - Des: **REVISED: not fat.** Kyle pictured lean-to-average builds with over-the-top cartoon *features* (Incredibles-style shape exaggeration). Feel refs: Darryl Kerrigan (The Castle), Kel (Kath & Kim), Carl Barron, Paul Kelly: weathered, sincere, a bit daggy. Capture their essence only; Des must not look like any real person. Earlier barrel concepts are superseded.
+  - **Des FINAL reference: `docs/concepts/des-turnaround.png`** (front, 3/4, side and back, plus proud/confused/delighted/worried expressions). **Outfit = faded short-sleeved work shirt with chest pockets + belted work shorts** (Kyle tested the alternatives; work shirt is best). The club polo and fishing vest are superseded.
   - **Des design PICK: panel A of `docs/concepts/des-blends-v3.png`** (long, kind, weathered face, big nose, soft bushy moustache, relaxed and lovable; the most Darryl) **with the skinny legs of panel 1 of `docs/concepts/des-features-v2.png`** (solid top, skinny legs). Moustache is back (supersedes the earlier no-moustache/grin-lead decision). Outfit in these sheets: weathered Akubra-style hat, faded short-sleeved work shirt, belted work shorts, grey socks, elastic-sided boots.
   - Des status (earlier): concept rounds so far don't feel Aussie or daggy enough (they read as a generic animated dad or park ranger). Redesign in progress; see `docs/concepts/des-daggy-v1.png`.
   - Des's proportions: **strong exaggeration** (very round barrel body on short legs). Ref: `docs/concepts/des-proportion-options.png` panels 2 and 4 (4 = with the fishing vest). His size is never the joke (no punching down).
@@ -251,4 +252,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Beryl: panel 2 base design, panel 4 = laugh pose |
 | 2026-11-30 | Des redesign: not fat; average build with exaggerated cartoon features; refs Darryl Kerrigan, Kel, Carl Barron, Paul Kelly (essence only) |
 | 2026-11-30 | Des = blend panel A + skinny legs from features panel 1; moustache back |
+| 2026-11-30 | Des final: turnaround approved; work shirt outfit (polo/vest dropped) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
