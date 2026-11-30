@@ -1,1 +1,15 @@
-{}
+{
+ "des/hat-tip": {
+  "who": "des",
+  "action": "hat-tip",
+  "view": "34R",
+  "frames": 12,
+  "w": 261,
+  "h": 537,
+  "footX": 149.0,
+  "footY": 518.0,
+  "figureH": 480.0,
+  "loop": false,
+  "sheet": "des_34R_hat-tip_12f.png"
+ }
+}
