@@ -7,7 +7,9 @@ Everything is committed and pushed. Full task list and status: `docs/overnight-p
 2. **Ep2 full animatic**, about 7:40: `docs/art/ep2-full-animatic.mp4`. Same approach, with code-drawn London sets (foggy Broad Street, Snow's map room, the brewery, the Board room, the sewers).
 3. **Vertical Short**, 50 s: `docs/art/short-ep1-hands.mp4` ("What was on their hands").
 4. **Thumbnails** (3 for Ep1, 2 for Ep2): `docs/art/thumbs/review.png`. The bottom row shows them at real feed size.
-5. **Lip-sync from audio**: `docs/art/talk-audio-test.mp4`. The voices are robotic placeholders; the point is the mouths following real audio timing.
+5. **Second Short** (≈41 s): `docs/art/short-ep2-taste.mp4` ("She liked the taste").
+6. **Ep3 animatic (Proposed)**, ≈6:40: `docs/art/ep3-full-animatic.mp4`. Jenner draft as a watchable skeleton, with code-drawn Gloucestershire sets and the new immune-system science beats (cowpox → WANTED-poster memory cells → smallpox meets a ready body). Cheap to drop if you pick a different Ep3.
+7. **Lip-sync from audio**: `docs/art/talk-audio-test.mp4`. The voices are robotic placeholders; the point is the mouths following real audio timing.
 
 ## Read when you have a coffee
 - `docs/episodes/ep3-jenner.md`: **Ep3 draft** (Jenner and smallpox). It's Jayden's episode, Craig's one line is the twist (a farmer did it 22 years earlier), and it teases Ep4 = Barry Marshall. Ready for a table read.
@@ -15,7 +17,7 @@ Everything is committed and pushed. Full task list and status: `docs/overnight-p
 - `docs/research/demand.md`: what the comparable channels show. Shorts pay about 1/100th of long-form, so Shorts are for discovery; thumbnails = crew face + one object + 0–3 words.
 - `docs/classroom/ep1-…` and `ep2-…`: lesson openers with pause points, answers, a fact-or-fiction task, exit tickets and prac links.
 - `docs/brand/channel-names.md`: name options (lean: **Storyline Science**, with "Through the Shed Door" as the in-show motif).
-- `docs/sound/ep1-sound-plan.md`: 44-cue sound sheet. Nothing has been generated.
+- `docs/sound/ep1-sound-plan.md` and `ep2-sound-plan.md`: sound cue sheets (44 and 43 cues). Nothing has been generated.
 - `docs/pipeline.md`: how everything fits together (for you and for future sessions).
 
 ## Decisions I need from you
