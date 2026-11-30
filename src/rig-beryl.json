@@ -1,0 +1,31 @@
+{
+ "w": 999,
+ "h": 930,
+ "scale": 3,
+ "eyes": [
+  [
+   528,
+   366,
+   51
+  ],
+  [
+   738,
+   330,
+   33
+  ]
+ ],
+ "names": [
+  "closed",
+  "parted",
+  "small",
+  "medium",
+  "wide",
+  "tongue",
+  "shy",
+  "puffed"
+ ],
+ "lids": [
+  "#F1D3A6",
+  "#EFCFA0"
+ ]
+}
