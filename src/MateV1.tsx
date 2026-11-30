@@ -48,9 +48,10 @@ const Limb: React.FC<{pts: P[]; w: number; seed: number; taper?: number; bias?: 
 };
 
 /** A eucalyptus leaf: leaves the crown at an angle, arches over and droops at the tip. */
-const Leaf: React.FC<{x: number; y: number; ang: number; len: number; w: number; droop: number; fill: string; seed: number}> = ({x, y, ang, len, w, droop, fill, seed}) => {
+const Leaf: React.FC<{x: number; y: number; ang: number; len: number; w: number; droop: number; fill: string; seed: number; stem?: number}> = ({x: x0, y: y0, ang, len, w, droop, fill, seed, stem = 0}) => {
   const r = (ang * Math.PI) / 180;
   const d: P = [Math.cos(r), Math.sin(r)];
+  const x = x0 + d[0] * stem, y = y0 + d[1] * stem;
   const L: P[] = [
     [x, y],
     [x + d[0] * len * 0.4, y + d[1] * len * 0.4 - len * 0.16],
@@ -111,12 +112,15 @@ const PodEye: React.FC<{x: number; y: number; r: number; look: number; seed: num
 
 export const MateV1: React.FC = () => {
   // leaves: [angle, length, width, droop, colour]; a dome of broad leaves fanning out from the crown
+  // [angle, length, width, droop, colour]: separate scimitar leaves fanning out round the crown, sky showing between them
   const back: [number, number, number, number, string][] = [
-    [-176, 370, 84, 0.62, C.leafB], [-4, 370, 84, 0.62, C.leafB], [-158, 361, 87, 0.55, C.leafA], [-22, 361, 87, 0.55, C.leafA],
-    [-138, 310, 87, 0.45, C.leafB], [-42, 310, 87, 0.45, C.leafB], [-118, 232, 81, 0.32, C.leafC], [-62, 232, 81, 0.32, C.leafA],
+    [170, 240, 56, 0.35, C.leafB], [10, 240, 56, 0.35, C.leafB],
+    [-170, 340, 62, 0.8, C.leafA], [-10, 340, 62, 0.8, C.leafA],
+    [-148, 340, 64, 0.62, C.leafB], [-32, 340, 64, 0.62, C.leafB],
+    [-126, 300, 62, 0.48, C.leafA], [-54, 300, 62, 0.48, C.leafC], [-96, 220, 56, 0.05, C.leafB],
   ];
   const front: [number, number, number, number, string][] = [
-    [-180, 284, 78, 0.85, C.leafC], [0, 284, 78, 0.85, C.leafC], [-166, 258, 76, 0.75, C.leafA], [-14, 258, 76, 0.75, C.leafA],
+    [-162, 260, 54, 0.9, C.leafC], [-18, 260, 54, 0.9, C.leafC],
   ];
   const CX = 0, CY = -1035;
   return (
@@ -136,11 +140,11 @@ export const MateV1: React.FC = () => {
       <ellipse cx={0} cy={0} rx={260} ry={18} fill="#8A5A3A" opacity={0.35} />
 
       {/* crown twigs: the trunk splits into a little cluster above the eyes */}
-      {[[-60, -1100], [0, -1130], [60, -1100], [-30, -1120], [34, -1124]].map(([tx, ty], i) => (
-        <Limb key={i} pts={[[0, -980], [tx * 0.5, (ty - 980) / 2 - 10], [tx, ty]]} w={14} seed={980 + i} taper={0.8} />
+      {[[-70, -1060], [-40, -1090], [0, -1100], [40, -1090], [70, -1060]].map(([tx, ty], i) => (
+        <Limb key={i} pts={[[0, -990], [tx * 0.5, (ty + -990) / 2 - 6], [tx, ty]]} w={14} seed={980 + i} taper={0.8} />
       ))}
       {/* crown leaves behind the head */}
-      {back.map(([ang, len, w, droop, fill], i) => <Leaf key={i} x={CX} y={CY} ang={ang} len={len} w={w} droop={droop} fill={fill} seed={700 + i * 7} />)}
+      {back.map(([ang, len, w, droop, fill], i) => <Leaf key={i} x={CX} y={CY} ang={ang} len={len} w={w} droop={droop} fill={fill} seed={700 + i * 7} stem={40} />)}
 
       {/* root feet */}
       {([[-120, -40, -1], [110, -40, 1]] as const).map(([fx, fy, s], k) => (
@@ -151,29 +155,40 @@ export const MateV1: React.FC = () => {
         </g>
       ))}
       {/* legs: long and thin, a little knock-kneed */}
-      <Limb pts={[[-10, -520], [-44, -300], [-92, -150], [-122, -40]]} w={42} seed={810} />
-      <Limb pts={[[10, -520], [38, -300], [82, -150], [110, -40]]} w={42} seed={820} />
+      <Limb pts={[[-16, -520], [-40, -330], [-60, -170], [-122, -40]]} w={42} seed={810} />
+      <Limb pts={[[4, -520], [50, -330], [70, -170], [110, -40]]} w={42} seed={820} />
 
       {/* trunk: hips up to the neck, with a gentle twist */}
-      <Limb pts={[[0, -330], [-14, -520], [10, -700], [-6, -830], [0, -960]]} w={62} seed={830} taper={0.9} bias={0.62} />
+      <Limb pts={[[-6, -330], [-26, -500], [8, -690], [-14, -840], [0, -960]]} w={62} seed={830} taper={0.9} bias={0.62} />
 
       {/* arms: branches with twig fingers. Left hangs out, right gestures up */}
       <Limb pts={[[-12, -760], [-110, -690], [-200, -620], [-290, -600]]} w={20} seed={840} />
       <Limb pts={[[12, -760], [110, -730], [190, -760], [260, -850]]} w={20} seed={850} />
-      {[[-290, -600, [[-80, -34], [-88, -4], [-78, 26], [-54, 50], [-16, 58]]], [260, -850, [[-8, -80], [28, -82], [60, -64], [80, -34], [82, 4]]]].map(([hx, hy, fs], k) => (
-        <g key={k}>
-          {(fs as number[][]).map(([dx, dy], j) => (
-            <Limb key={j} pts={[[hx as number, hy as number], [(hx as number) + dx * 0.5, (hy as number) + dy * 0.5 + 2], [(hx as number) + dx, (hy as number) + dy]]} w={12} seed={860 + k * 10 + j} taper={0.7} />
-          ))}
-        </g>
-      ))}
-
+      {([[-290, -600, -1, 0.25], [260, -850, 1, -1.2]] as const).map(([hx, hy, side, rot], k) => {
+        // fingers fan from the palm; rot turns the whole hand (radians)
+        const fingers = [-0.75, -0.3, 0.12, 0.52].map((a, j) => {
+          const ang = rot + a + (side < 0 ? Math.PI : 0);
+          const len = [74, 88, 82, 64][j];
+          const c = Math.cos(ang), s2 = Math.sin(ang);
+          return [[hx + c * 14, hy + s2 * 14], [hx + c * len * 0.6 - s2 * 6 * side, hy + s2 * len * 0.6 + c * 6 * side], [hx + c * len - s2 * 14 * side, hy + s2 * len + c * 14 * side]] as P[];
+        });
+        const ta = rot + 1.25 + (side < 0 ? Math.PI : 0);
+        const thumb: P[] = [[hx, hy], [hx + Math.cos(ta) * 26, hy + Math.sin(ta) * 26], [hx + Math.cos(ta - 0.4 * side) * 46, hy + Math.sin(ta - 0.4 * side) * 46]];
+        return (
+          <g key={k}>
+            {fingers.map((f, j) => <Limb key={j} pts={f} w={11} seed={860 + k * 10 + j} taper={0.7} />)}
+            <Limb pts={thumb} w={14} seed={868 + k * 10} taper={0.55} />
+            <circle cx={hx} cy={hy} r={14} fill={INK} />
+            <circle cx={hx} cy={hy} r={10.5} fill={C.bark} />
+          </g>
+        );
+      })}
       {/* seed-pod eyes */}
       <PodEye x={-64} y={-942} r={70} look={0.3} seed={900} />
       <PodEye x={66} y={-948} r={70} look={0.3} seed={910} />
 
       {/* front leaves and blossoms */}
-      {front.map(([ang, len, w, droop, fill], i) => <Leaf key={i} x={CX} y={CY - 10} ang={ang} len={len} w={w} droop={droop} fill={fill} seed={760 + i * 7} />)}
+      {front.map(([ang, len, w, droop, fill], i) => <Leaf key={i} x={CX} y={CY - 6} ang={ang} len={len} w={w} droop={droop} fill={fill} seed={760 + i * 7} stem={30} />)}
       <Blossom x={-96} y={-1080} r={24} seed={950} />
       <Blossom x={8} y={-1120} r={26} seed={960} />
       <Blossom x={112} y={-1074} r={22} seed={970} />
