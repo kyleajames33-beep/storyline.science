@@ -36,6 +36,9 @@ characters, historical accuracy, commit + push after every finished task.
 | 20 | Extra: Ep2 full animatic (`src/scenes/ep2/Ep2Full.tsx`, London sets `src/scenes/sets/London.tsx`) | done | docs/art/ep2-full-animatic.mp4 |
 | 21 | Extra: Ep3 science beats in code (`src/science/BeatsEp3.tsx`) | done | Proposed (Ep3 not OK'd yet) |
 | 22 | Extra: Ep2 classroom pack | done | docs/classroom/ep2-snow-classroom.md |
+| 23 | Next if time allows: Ep2 vertical Short ("The beer drinkers who survived" or "She liked the taste") in the ShortEp1Hands format | todo | src/shorts/ |
+| 24 | Next if time allows: Ep2 sound cue sheet (same format as Ep1) | todo | docs/sound/ |
+| 25 | Next if time allows: Ep3 animatic skeleton (Proposed; uses BeatsEp3 + stand-ins), only if Kyle hasn't said otherwise | todo | src/scenes/ep3/ |
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | done | docs/morning-summary.md |
 
 ## Assumptions made tonight
