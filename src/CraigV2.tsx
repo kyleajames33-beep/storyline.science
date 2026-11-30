@@ -4,7 +4,7 @@ import {brush, closed, P} from './ink';
 // Craig v2: front view. Target: docs/concepts/craig-2d-clean.png (base shapes) + craig-2d-textured.png (tufts, texture).
 // Feet at y = 0. Warm key from the front-right, orange back-rim on the left edges.
 const INK = '#3A2214';
-const F = {hi: '#E8A46A', light: '#D78C52', mid: '#C47640', dark: '#A65E30', deep: '#7E4422', rim: '#F7B860'};
+const F = {hi: '#EFA45C', light: '#DD853F', mid: '#C9702F', dark: '#A2551F', deep: '#7A3D16', rim: '#FFBE62'};
 const NOSE = {hi: '#A86A52', mid: '#7A4430', dark: '#4E2818'};
 
 const rnd = (i: number, s = 1) => {
@@ -132,21 +132,6 @@ export const CraigV2: React.FC = () => (
     <Ear x={-176} />
     <Ear x={176} flip />
 
-    {/* fur breaking the silhouette on the left/top-left: spikes with an orange rim-lit tip */}
-    {(() => {
-      const edge = sample([[-130, -594], [-220, -572], [-268, -520], [-284, -420], [-288, -300], [-286, -180], [-272, -80]], 10);
-      return edge.filter((_, i) => i % 2 === 0).map(([x, y], i) => {
-        const nx = x < -250 ? -1 : -0.6;
-        const ny = y < -540 ? -0.8 : 0.15;
-        const L = 16 + rnd(i, 300) * 16;
-        return (
-          <g key={i}>
-            <path d={poly([[x + 2, y - 9], [x + nx * L, y + ny * L - 4], [x + 2, y + 9]])} fill={F.mid} />
-            <path d={poly([[x + nx * L * 0.45, y + ny * L * 0.45 - 6], [x + nx * L, y + ny * L - 4], [x + nx * L * 0.45, y + ny * L * 0.45 + 2]])} fill={F.rim} />
-          </g>
-        );
-      });
-    })()}
     <path d={closed(BODY)} fill="url(#c2Body)" />
 
     <g clipPath="url(#c2Clip)">
@@ -167,7 +152,22 @@ export const CraigV2: React.FC = () => (
       <rect x={-300} y={-620} width={600} height={620} filter="url(#c2Grain)" opacity={0.35} />
     </g>
 
-    <path d={brush([[-200, -585], [-264, -540], [-284, -420], [-288, -250], [-284, -110], [-262, -52], [-200, -36]], 5, {taper: 0.5, bias: 0.6, seed: 71})} fill={INK} />
+    {/* left silhouette: the outline itself is tufted, with a warm rim band just inside */}
+    {(() => {
+      const L: P[] = [[-140, -595], [-228, -570], [-270, -512], [-286, -420], [-290, -300], [-288, -180], [-276, -92], [-248, -44]];
+      const tf = tufted(L, 16, 34, 11, 1);
+      return (
+        <g>
+          <defs>
+            <filter id="c2Soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={6} /></filter>
+          </defs>
+          {/* only the tufts outside the smooth edge get filled, so there is no visible inner seam */}
+          <path d={closed([...tf, ...[...L].reverse()], 4)} fill={F.mid} />
+          <path d={brush(L.map(([x, y]) => [x + 14, y] as P), 22, {taper: 0.5, seed: 201})} fill={F.rim} opacity={0.55} filter="url(#c2Soft)" />
+          <path d={brush(tf, 3.5, {taper: 0.2, seed: 203, wobble: 0.3})} fill={INK} />
+        </g>
+      );
+    })()}
     <path d={brush([[-200, -585], [0, -598], [200, -585], [262, -540]], 4, {taper: 0.4, seed: 72})} fill={INK} />
     <path d={brush([[262, -540], [282, -420], [285, -250], [282, -110], [262, -52], [200, -36]], 7, {taper: 0.4, bias: 0.6, seed: 73})} fill={INK} />
     <path d={brush([[-200, -36], [0, -30], [200, -36]], 7, {taper: 0.3, seed: 74})} fill={INK} />
@@ -183,16 +183,17 @@ export const CraigV2: React.FC = () => (
       </g>
     ))}
 
+    <g transform="translate(0 24)">
     {/* eyes: half-lidded, unbothered */}
-    {[-112, 112].map((x, i) => (
+    {[-100, 100].map((x, i) => (
       <g key={i}>
         <path d={`M ${x - 40} -414 Q ${x} -398 ${x + 40} -414 Q ${x} -436 ${x - 40} -414 Z`} fill="#F3E3C6" />
         <ellipse cx={x + (i ? -4 : 4)} cy={-412} rx={14} ry={9} fill="#5A3018" />
         <ellipse cx={x + (i ? -4 : 4)} cy={-411} rx={7} ry={6} fill="#1E100A" />
         <circle cx={x + (i ? -1 : 7)} cy={-414} r={2.6} fill="#FFF4E0" />
         {/* heavy lid */}
-        <path d={`M ${x - 44} -416 Q ${x} -444 ${x + 44} -416 Q ${x} -424 ${x - 44} -416 Z`} fill={F.mid} />
-        <path d={brush([[x - 46, -414], [x - 10, -424], [x + 30, -422], [x + 46, -412]], 7, {taper: 0.5, seed: 100 + i})} fill={INK} />
+        <path d={`M ${x - 46} -414 Q ${x} -450 ${x + 46} -414 Q ${x} -418 ${x - 46} -414 Z`} fill={F.mid} />
+        <path d={brush([[x - 48, -412], [x - 10, -420], [x + 30, -419], [x + 48, -410]], 9, {taper: 0.45, seed: 100 + i})} fill={INK} />
         <path d={brush([[x - 30, -404], [x, -398], [x + 30, -404]], 2.5, {taper: 0.8, seed: 102 + i})} fill={INK} opacity={0.7} />
         <path d={brush([[x - 36, -452], [x, -458], [x + 34, -450]], 3, {taper: 0.9, seed: 104 + i})} fill={F.deep} opacity={0.8} />
         {/* under-eye bag */}
@@ -235,6 +236,7 @@ export const CraigV2: React.FC = () => (
       <path key={i} d={brush(w as P[], 2.5, {taper: 0.95, bias: 0.15, seed: 130 + i})} fill="#FBE7C8" opacity={0.85} />
     ))}
 
+    </g>
     {/* reading glasses on his head */}
     <g>
       {[-50, 50].map((x, i) => (
@@ -260,12 +262,19 @@ export const CraigV2: React.FC = () => (
       <path d={brush([[204, -196], [228, -244], [226, -296]], 4, {taper: 0.6, seed: 143})} fill={INK} opacity={0.8} />
 
       <g transform="translate(262 -382) rotate(-9)">
-        <rect x={-84} y={-58} width={168} height={112} rx={20} fill="#B38A2E" stroke={INK} strokeWidth={6} />
+        <rect x={-84} y={-58} width={168} height={112} rx={20} fill="#9C7424" stroke={INK} strokeWidth={6} />
+        <rect x={-84} y={-58} width={168} height={112} rx={20} fill="none" stroke="#E6C16A" strokeWidth={2} opacity={0.7} transform="translate(-2 -2)" />
         <rect x={-76} y={-52} width={152} height={98} rx={16} fill="url(#c2Tin)" />
         <rect x={-76} y={-52} width={152} height={98} rx={16} fill="none" stroke="#E7C462" strokeWidth={4} />
-        {[[-56, -36, 9], [52, 28, 12], [-50, 30, 7], [60, -34, 6], [10, 36, 5]].map(([x, y, r], i) => (
-          <circle key={i} cx={x} cy={y} r={r} fill="#B8662E" opacity={0.75} />
+        {/* rust patches, irregular */}
+        {[[-60, -38, 14], [56, 30, 17], [-56, 32, 10], [62, -36, 9], [14, 40, 7], [-20, -46, 6]].map(([x, y, r], i) => (
+          <path key={i} d={closed([[x - r, y], [x - r * 0.4, y - r * 0.9], [x + r * 0.5, y - r * 0.7], [x + r, y + r * 0.1], [x + r * 0.3, y + r * 0.9], [x - r * 0.6, y + r * 0.6]], 5)} fill={i % 2 ? '#A0521F' : '#C26B2C'} opacity={0.8} />
         ))}
+        {/* scratches + worn paint */}
+        {[[-40, -10, 30, -22], [20, -30, 60, -12], [-66, 10, -30, 22], [30, 20, 52, 34]].map(([x1, y1, x2, y2], i) => (
+          <path key={i} d={`M ${x1} ${y1} L ${x2} ${y2}`} stroke="#F4F7E4" strokeWidth={2} opacity={0.6} />
+        ))}
+        <path d="M 76 -52 q -6 10 0 22" stroke="#7A5A1E" strokeWidth={4} fill="none" />
         <path d="M -4 14 C -34 6 -30 -26 -6 -24 C -2 -10 -2 2 -4 14 Z" fill="#5E9A48" stroke="#2F5A26" strokeWidth={2.5} />
         <path d="M 2 14 C 30 8 30 -22 8 -24 C 4 -10 4 2 2 14 Z" fill="#6FAE55" stroke="#2F5A26" strokeWidth={2.5} />
         <path d="M -60 -40 L 30 -44" stroke="#FFFFFF" strokeWidth={4} opacity={0.6} strokeLinecap="round" />
