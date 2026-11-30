@@ -22,7 +22,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 5 | Mate's report graphic: reusable "Report, entry N" notebook overlay with the blank RECOMMENDATION box | done | used at every episode end |
 | 6 | Ep1 full-episode animatic skeleton: every scene in order with available rigs; historical characters as labelled placeholder cards until their sheets exist; captions for all lines; true running time | done (render: docs/art/ep1-full-animatic.mp4) | biggest single deliverable |
 | 7 | Thumbnails: 3 thumbnail mock-ups for Ep1 and 2 for Ep2 from rigs + sets (packaging-first) | done | src/brand/Thumbs.tsx → docs/art/thumbs/ (1280×720 + review.png with feed-size row) |
-| 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | todo | |
+| 8 | A vertical Short (9:16) cut from Ep1: hook + science beat + Des line, captions | done | src/shorts/ShortEp1Hands.tsx (≈48 s, 1080×1920) → docs/art/short-ep1-hands.mp4 (renders after Ep1Full) |
 | 9 | Lip-sync from real audio: Rhubarb Lip Sync (or fallback) → cue tracks the engine already reads (`cues`) | todo | test with locally synthesised speech |
 | 10 | Fix nits: faint extra jawline on 3/4 Des mouths; walk foot slide; tidy stale CLAUDE.md lines (old Des barrel/polo, Pip) | todo | |
 | 11 | Prompt pack for Kyle: exact ChatGPT prompts for everything Ep1 and Ep2 still need (painted set plates, Anna, Semmelweis, Kolletschka, doctors, midwives, John Snow, Whitehead, Lizzie, props, extra crew poses, koala cameo) | done | docs/prompts/ep1-ep2-prompt-pack.md |
