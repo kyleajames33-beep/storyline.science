@@ -79,11 +79,12 @@ syllabus outcome for classroom use.
 - **Wombat's name: Craig.** A completely ordinary modern name on an ancient, mysterious creature; the contrast does the work.
 - **Visual design (in progress):**
   - Des: **the barrel**, a huge round chest and belly on short legs and little feet with a small head. Human-sized, so he dwarfs Craig; round vs Craig's square.
+  - Des's proportions: **strong exaggeration** (very round barrel body on short legs). Ref: `docs/concepts/des-proportion-options.png` panels 2 and 4 (4 = with the fishing vest). His size is never the joke (no punching down).
   - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
   - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
   - Mate (alien): **lanky sapling**. Tall, slim, plant-like (like a young gum tree that walks). Tiny flowers bloom when happy; droops when confused. Contrasts with round Des.
-  - Mate's face: **undecided; to be chosen from visual examples** (candidates: seed-pod eyes / knot face / bloom face / bark-carving face). Use ChatGPT image exploration (concept sheets) before building in code.
+  - Mate's face: **seed-pod eyes** (two big glossy gumnut-like eyes, no visible mouth). Acting via eye shape, leaves and flowers; voice seems to come from the rustle of the leaves. Ref: `docs/concepts/mate-face-options.png` panel 1.
 - Animal 1: **the wombat**.
   - Role: the only competent one; quietly fixes things, finds exits, digs escape tunnels while the others talk.
   - Unhurried, unbothered, hard to read; sleeps through chaos and wakes at exactly the right moment.
@@ -113,6 +114,8 @@ syllabus outcome for classroom use.
   - Comedy built on **misunderstandings and awkwardness** = good Aussie humour. See `docs/humour-guide.md` (dos, don'ts, line test).
   - Still open: the repaired pod / shed / old door details.
 - Next fork pending: (how and why they travel through time), names, then visual design.
+
+**Concept workflow (Decided):** explore designs with ChatGPT concept sheets, pick, then translate into our own 2D ink/shading style in code. ChatGPT renders are 3D-looking references for shape and character only, not the final look. Concept images live in `docs/concepts/`.
 
 **Proposed (to confirm)**
 - Build a style bible from human artists, picture books and cartoons Kyle loves (next step: collect references).
@@ -224,4 +227,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Des: earnest gap-toothed grin + sun-faded weathered Akubra-style hat |
 | 2026-11-30 | Des's outfit: too-small club polo at home + over-pocketed fishing vest for trips; Summer Heights High added as tone reference |
 | 2026-11-30 | Mate's form = walking sapling (blooms when happy, droops when confused) |
+| 2026-11-30 | From concept sheets: Mate = seed-pod eyes; Des = strong barrel exaggeration (panel 2), vest version panel 4 |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
