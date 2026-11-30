@@ -163,6 +163,7 @@ syllabus outcome for classroom use.
 - Claude suggested switching to AI-image cut-out animation; **Kyle decided against it**: real-looking images with unreal movement would look weird, and per-pose image generation would be slower. **Decision: characters stay code-drawn**, and we invest the time to perfect them.
 - Target clarified: not the 3D fur-render look of the concepts, but a **stylised 2D translation** of the same designs (Hilda / feature-2D quality), built as reusable rigs. Once a rig is built, every episode reuses it, so the time is a one-off per character.
 - **Craig v3 in code approved as the direction** (`src/CraigV2.tsx`, `docs/art/craig-v3-vs-targets.png`). This sets the **house drawing rules for the whole crew**: clean bold base shapes (like `craig-2d-clean.png`) + tufted fur edges on the silhouette and cel-shadow boundaries + fur strokes in shadow areas + soft rim light + grain/mottle texture + hand-inked outlines with varied weight. Warm, rich palette.
+- **2D style-frame targets saved for the whole crew:** `docs/concepts/craig-2d-clean.png`, `craig-2d-textured.png`, `beryl-2d.png`, `mate-2d.png`, `jayden-2d.png`, `des-2d.png`. Next: build each in code to the house rules (order: Beryl, Mate, Jayden, Des).
 - Method: ask ChatGPT for **2D style frames** of each character (flat-ish, shape-based, painterly 2D) as achievable targets, then iterate the code until it matches.
 
 ## 6. Characters
