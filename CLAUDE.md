@@ -84,6 +84,7 @@ syllabus outcome for classroom use.
   - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
   - Des's outfit: **at home, a faded, slightly-too-small club polo** (sincere small-town club, e.g. "Gumbowie Bowls Club") neatly tucked into belted shorts, with long socks and work boots. **On trips he adds an over-pocketed fishing vest** (his "expedition gear") whose pockets hold oddly specific items (tide chart, zip ties, a spare washer). Putting the vest on signals an adventure starting. The humour is sincerity, not costume gags.
+  - Jayden: proportions **panel 2 pushed slightly towards panel 3** (slightly bigger eyes and hands) to match Des's exaggeration level; ref `docs/concepts/jayden-proportion-options.png`. Wears **an old, faded, worn-out sky-blue NSW-style jersey in a 2003-era design** (generic, no real logos or trademarks) that he's worn for years. Since he was born around 2011, it's a hand-me-down (from his dad or an uncle), which adds a quiet bit of heart.
   - Mate (alien): **lanky sapling**. Tall, slim, plant-like (like a young gum tree that walks). Tiny flowers bloom when happy; droops when confused. Contrasts with round Des.
   - Mate's face: **seed-pod eyes** (two big glossy gumnut-like eyes, no visible mouth). Acting via eye shape, leaves and flowers; voice seems to come from the rustle of the leaves. Ref: `docs/concepts/mate-face-options.png` panel 1.
 - Animal 1: **the wombat**.
@@ -242,4 +243,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | 5th member = Western Sydney boy, the hype man (Brian To'o-style energy, original character); heritage TBD by who can check it |
 | 2026-11-30 | Hype man: mixed Tongan-Vietnamese heritage, age 14–15 |
 | 2026-11-30 | Kid named Jayden Moala, Tongan-Australian; footy de-emphasised so he isn't a copy of any real player |
+| 2026-11-30 | Jayden: panel 2 nudged to 3; old worn 2003-style blue NSW-style jersey (hand-me-down) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
