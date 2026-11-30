@@ -98,6 +98,7 @@ syllabus outcome for classroom use.
   - Treasures kept in **a small old tin** (vintage mint tin rather than tobacco, since teachers share these) that only appears when he adds something.
   - Science note: male wombats have no pouch, so no pouch gags for Craig.
 - **Kookaburra's name: Beryl.** An unflappable old-lady name on the most flappable member of the crew.
+- **Beryl is young** (named after her nan): keen, slightly flustered, the youthful energy the crew needed and the character the 14–24 audience relates to most. **No accessory**; the eye-stripe, scruffy crest and mortified face carry her.
 - Animal 2: **the kookaburra**, the crew's nerves.
   - Bright and well-meaning, but laughs uncontrollably when things get tense (the worse it gets, the harder they laugh), and is mortified every time.
   - Humour lives in the small embarrassed reaction after the laugh, which keeps it subtle. Acts as the tension release that lets the show go dark (surgery without anaesthetic, etc.) and stay watchable.
@@ -232,4 +233,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Mate's form = walking sapling (blooms when happy, droops when confused) |
 | 2026-11-30 | From concept sheets: Mate = seed-pod eyes; Des = strong barrel exaggeration (panel 2), vest version panel 4 |
 | 2026-11-30 | Craig: reading glasses on his head (unused); treasures in an old tin |
+| 2026-11-30 | Beryl is young, named after her nan, no accessory |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
