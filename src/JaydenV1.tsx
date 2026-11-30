@@ -116,7 +116,9 @@ export const JaydenV1: React.FC = () => {
       {/* arms (behind the sleeves) and hands */}
       {[ARM_L, ARM_R].map((arm, k) => {
         const s = k ? 1 : -1;
-        const HAND: P[] = [[s * 130, -314], [s * 168, -312], [s * 174, -272], [s * 166, -236], [s * 150, -222], [s * 136, -228], [s * 130, -262]];
+        const HAND: P[] = [[s * 130, -314], [s * 168, -312], [s * 172, -284], [s * 168, -262], [s * 134, -262]];
+        // fingers curl in slightly, thumb sits forward
+        const FINGERS: P[][] = [0, 1, 2, 3].map((j) => [[s * (137 + j * 9), -270], [s * (138 + j * 9), -254 + Math.abs(j - 1.5) * 3], [s * (134 + j * 8.5), -244 + Math.abs(j - 1.5) * 5]] as P[]);
         return (
           <g key={k}>
             <Shape pts={arm} fill={C.skin} />
@@ -124,11 +126,15 @@ export const JaydenV1: React.FC = () => {
               <path d={brush([[s * 150, -550], [s * 134, -440], [s * 132, -300]], 24, {taper: 0.1, seed: 80 + k})} fill={C.skinShade} />
             </Inside>
             <path d={brush([[s * 202, -530], [s * 180, -420], [s * 168, -320]], 6, {taper: 0.7, seed: 82 + k})} fill={C.rim} opacity={k ? 0.3 : 0.85} />
-            <Shape pts={HAND} fill={C.skin} ink={3.6} />
-            {[0, 1, 2].map((j) => (
-              <path key={j} d={brush([[s * (134 + j * 11), -246], [s * (136 + j * 11), -230]], 2.6, {taper: 0.6, seed: 84 + j + k * 4})} fill={INK} opacity={0.7} />
+            {FINGERS.map((f, j) => (
+              <g key={j}>
+                <path d={brush(f, 16, {taper: 0.15, bias: 0.3, seed: 84 + j + k * 4})} fill={INK} />
+                <path d={brush(f, 11.5, {taper: 0.15, bias: 0.3, seed: 84 + j + k * 4})} fill={j === 3 ? C.skinShade : C.skin} />
+              </g>
             ))}
-            <path d={brush([[s * 130, -292], [s * 122, -272], [s * 130, -258]], 3.4, {taper: 0.5, seed: 90 + k})} fill={INK} />
+            <Shape pts={HAND} fill={C.skin} ink={3.6} />
+            <path d={brush([[s * 132, -300], [s * 124, -282], [s * 128, -262], [s * 136, -254]], 11, {taper: 0.4, seed: 90 + k})} fill={INK} />
+            <path d={brush([[s * 132, -300], [s * 124, -282], [s * 128, -262], [s * 136, -254]], 7, {taper: 0.4, seed: 90 + k})} fill={C.skin} />
           </g>
         );
       })}
@@ -148,6 +154,11 @@ export const JaydenV1: React.FC = () => {
           </g>
         ))}
         <path d={closed([[-200, -420], [200, -420], [200, -396], [-200, -396]], 2)} fill={C.shirtShade} opacity={0.6} />
+        {/* drape: folds from the armpits and a slack belly fold */}
+        {[[[-140, -600], [-110, -540], [-90, -470]], [[-128, -560], [-80, -520], [-40, -500]], [[140, -600], [110, -540], [96, -470]], [[-70, -450], [-20, -436], [40, -446], [90, -436]], [[160, -650], [150, -600]], [[-160, -650], [-150, -600]]].map((f, i) => (
+          <path key={`fd${i}`} d={brush(f as P[], 7, {taper: 0.9, bias: 0.4, seed: 112 + i})} fill={C.shirtShade} opacity={0.85} />
+        ))}
+        <path d={brush([[-100, -700], [-60, -690], [-30, -660]], 8, {taper: 0.9, seed: 118})} fill={C.shirtHi} opacity={0.6} />
         <rect x={-200} y={-800} width={400} height={420} filter="url(#jGrain)" opacity={0.3} />
       </Inside>
       <path d={brush([[-202, -640], [-214, -600], [-222, -568]], 6, {taper: 0.6, seed: 108})} fill={C.rim} opacity={0.85} />
@@ -163,7 +174,7 @@ export const JaydenV1: React.FC = () => {
       <Shape pts={mirror([[-66, -778], [-28, -770], [0, -716], [-40, -730], [-74, -746]])} fill={C.creamShade} ink={3.6} />
       <Shape pts={[[-10, -716], [10, -716], [8, -660], [-8, -660]]} fill={C.creamShade} ink={3} />
 
-      <g transform="translate(0 -776) scale(0.84) translate(0 776)">
+      <g transform="translate(0 -776) rotate(-4) scale(0.84) translate(0 776)">
       {/* ears */}
       {[-1, 1].map((s, k) => (
         <g key={k}>
@@ -184,25 +195,32 @@ export const JaydenV1: React.FC = () => {
       {/* eyes: big, warm, keen */}
       {[-1, 1].map((s, k) => (
         <g key={k}>
-          <ellipse cx={s * 29} cy={-886} rx={17} ry={20} fill="#FFF8EC" />
-          <ellipse cx={s * 29 + 1} cy={-883} rx={12} ry={14.5} fill="#5A3218" />
+          <ellipse cx={s * 29} cy={-884} rx={15} ry={17} fill="#FBEEDC" />
+          <ellipse cx={s * 29 + 1} cy={-882} rx={11.5} ry={13.5} fill="#5A3218" />
           <ellipse cx={s * 29 + 1} cy={-882} rx={7} ry={8.5} fill="#1C0E06" />
           <circle cx={s * 29 - 3} cy={-889} r={4} fill="#FFFFFF" />
-          <path d={brush([[s * 10, -888], [s * 18, -904], [s * 34, -908], [s * 48, -898]], 6, {taper: 0.5, bias: 0.6, seed: 126 + k})} fill={INK} />
+          <path d={brush([[s * 12, -884], [s * 18, -898], [s * 32, -902], [s * 46, -893]], 6.5, {taper: 0.5, bias: 0.6, seed: 126 + k})} fill={INK} />
           <path d={brush([[s * 14, -874], [s * 28, -866], [s * 42, -872]], 2.4, {taper: 0.7, seed: 128 + k})} fill={INK} opacity={0.6} />
           {/* thick brows */}
           <path d={brush([[s * 12, -920], [s * 30, -930], [s * 52, -924]], 10, {taper: 0.6, bias: 0.4, seed: 130 + k})} fill={C.hair} />
         </g>
       ))}
       {/* nose */}
-      <path d={brush([[-6, -868], [-10, -852], [-4, -846], [6, -846]], 3.4, {taper: 0.6, seed: 134})} fill={INK} opacity={0.8} />
-      {/* big open grin with teeth */}
-      <path d={closed([[-32, -830], [0, -826], [32, -830], [24, -812], [0, -806], [-24, -812]], 6)} fill="#5C1E14" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
-      <path d={closed([[-28, -828], [0, -824], [28, -828], [24, -819], [-24, -819]], 4)} fill="#FFFFFF" />
-      <path d={brush([[-16, -810], [0, -808], [16, -810]], 4, {taper: 0.6, seed: 136})} fill="#D9645A" opacity={0.8} />
-      <path d={brush([[-38, -834], [-32, -830]], 3, {seed: 137})} fill={INK} />
-      <path d={brush([[38, -834], [32, -830]], 3, {seed: 138})} fill={INK} />
-
+      <path d={brush([[-4, -872], [-12, -852], [-6, -844], [6, -844], [12, -850]], 3.4, {taper: 0.6, seed: 134})} fill={INK} opacity={0.75} />
+      <ellipse cx={2} cy={-858} rx={7} ry={5} fill={C.skinHi} opacity={0.6} />
+      {/* big warm grin: upturned corners, top teeth, cheeks pushing up */}
+      <path d={closed([[-38, -838], [-18, -828], [0, -826], [18, -828], [38, -838], [26, -814], [0, -804], [-26, -814]], 8)} fill="#5C1E14" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
+      <clipPath id="jMouth"><path d={closed([[-38, -838], [-18, -828], [0, -826], [18, -828], [38, -838], [26, -814], [0, -804], [-26, -814]], 8)} /></clipPath>
+      <g clipPath="url(#jMouth)">
+        <path d={closed([[-40, -842], [40, -842], [30, -822], [0, -818], [-30, -822]], 6)} fill="#FBF3E6" />
+        <ellipse cx={0} cy={-806} rx={18} ry={7} fill="#D9645A" />
+      </g>
+      {[-1, 1].map((s2, k) => (
+        <g key={`cr${k}`}>
+          <path d={brush([[s2 * 40, -846], [s2 * 46, -836], [s2 * 42, -826]], 3, {taper: 0.7, seed: 137 + k})} fill={INK} opacity={0.7} />
+          <path d={brush([[s2 * 18, -868], [s2 * 30, -864], [s2 * 42, -868]], 2.6, {taper: 0.7, seed: 139 + k})} fill={C.skinShade} />
+        </g>
+      ))}
       {/* curly hair: ink-backed curls first, then fills, then curl marks */}
       {curls.map(([x, y, r], i) => <circle key={`o${i}`} cx={x} cy={y} r={r + 4} fill={INK} />)}
       {curls.map(([x, y, r], i) => <circle key={`f${i}`} cx={x} cy={y} r={r} fill={C.hair} />)}
@@ -215,7 +233,7 @@ export const JaydenV1: React.FC = () => {
         </g>
       ))}
       {curls.map(([x, y, r], i) => (
-        <path key={`c${i}`} d={brush([[x - r * 0.45, y + r * 0.15], [x - r * 0.35, y - r * 0.35], [x + r * 0.15, y - r * 0.42], [x + r * 0.3, y - r * 0.05], [x, y + r * 0.1]], 3, {taper: 0.7, seed: 140 + i})} fill={i % 3 ? C.hairHi : C.hairRim} opacity={0.85} />
+        <path key={`c${i}`} d={brush([[x - r * 0.45, y + r * 0.15], [x - r * 0.35, y - r * 0.35], [x + r * 0.15, y - r * 0.42], [x + r * 0.3, y - r * 0.05], [x, y + r * 0.1]], 3, {taper: 0.7, seed: 140 + i})} fill={i % 4 ? C.hairHi : C.hairRim} opacity={0.55} />
       ))}
       </g>
     </g>
