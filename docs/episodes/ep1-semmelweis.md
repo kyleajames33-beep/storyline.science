@@ -3,7 +3,8 @@
 Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, for a voice table read.
 
 **Series premise (Decided):**
-- **Series goal: get Mate home.** Her pod only half works since Des "fixed" it. Every fine-tune is an attempt to get her home that lands them in history instead.
+- **Surface goal: Mate's report.** Mate is on Earth to write a report on humanity's greatest moments. Her tour pod (since Des "fine-tuned" it) opens onto those moments, and each episode ends with her writing an entry.
+- **Secret (Decided, revealed later):** it isn't really a tourist report. Mate's planet is dying, and she is quietly scouting whether Earth could take her people. In hindsight her notebook entries become heartbreaking, and the real question is whether humans are good enough to share with.
 - **Hidden thread (assumed, to confirm):** the door always opens onto someone who was right but ignored. Craig's tin is slowly filling with something nobody understands yet.
 
 ---
@@ -32,7 +33,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 - Semmelweis introduced handwashing with chlorinated lime (1847); deaths fell sharply.
 - Rejected by colleagues; his post wasn't renewed; he wrote furious open letters; committed to an asylum in 1865 and died about two weeks later of an infected wound.
 - Later work by Pasteur and Lister established germ theory.
-- **Invented for the show:** all crew dialogue, the Senior Physician's line, the hinge.
+- **Invented for the show:** all crew dialogue, the Senior Physician's line, the hinge, Mate's report.
 
 ---
 
@@ -65,13 +66,13 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 
 **Story circle (crew want + history collide)**
 1. **Comfort:** the shed; the crew is used to the half-working pod.
-2. **Want:** Mate is homesick. Des just needs a decent hinge for the pod door, and then it'll work. Definitely.
+2. **Want:** Mate needs her first report entry: humanity's greatest moment. Des just needs a decent hinge for the pod door, and then it'll go exactly where she wants. Definitely.
 3. **Unfamiliar situation:** the door opens into a Vienna hospital in 1847.
 4. **Adapt:** they meet Semmelweis, who is stuck on a mystery. Des hunts for hinges.
 5. **Find:** Des's hinge-hunting leads him to the morgue door, where he notices what nobody else has.
 6. **Price:** Semmelweis is right, and loses everything.
-7. **Return:** they leave with the hinge (fairly swapped).
-8. **Change:** Mate learns that being right isn't always enough; she still wants to go home, but not yet. The door doesn't take them home.
+7. **Return:** they leave with the hinge (fairly swapped) and Mate's first entry.
+8. **Change:** Mate learns that humans can find the truth and then punish the person who found it. She can't decide what to write under RECOMMENDATION (a hint at the secret).
 
 **Re-opened loops:** Why is everyone scared of Clinic 1? → What's killing the mothers? → Will they believe him? → What happened to him? → Where does the door go next?
 
@@ -102,7 +103,7 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 ### ACT 1 · THE SHED (0:30–1:40)
 *Des's shed, Gumbowie. The pod sits among paint tins, its old wooden door hanging crooked off one hinge. Mate is by the window looking at the sky, her leaves drooping a little. Jayden is watching a replay on his phone. Craig is asleep in a patch of sun. Beryl is up on a roof beam.*
 **DES:** (inspecting the door) That's your problem right there, Mate. Hinge.
-**MATE:** (writing) "Problem: hinge." (beat) Desmond, if you fix the hinge… I go home?
+**MATE:** (writing) "Problem: hinge." (beat) Desmond, if you fix the hinge, the pod will take me to humanity's greatest moment? For my report?
 **DES:** Should do. (beat) Probably.
 **JAYDEN:** You said that about the fridge.
 **DES:** The fridge works.
@@ -174,8 +175,10 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v2, fo
 
 *At the morgue door, Des has carefully swapped the brass hinge for his own old one, and left a neat handwritten note: "SORRY. NEEDED THIS. LEFT YOU A GOOD ONE. — D."*
 *Back at the pod, the new hinge is on. The door hangs straight for the first time.*
-**MATE:** (writing, quietly) "Today, a man was right and nobody listened." (pause) "I would like to go home." (longer pause; a single blossom opens) "But not yet."
-**DES:** Righto. Home time.
+**MATE:** (writing, quietly) "Report, entry one. Humans have discovered that hands should be washed." (pause) "Humans then locked up the man who discovered it."
+*Her pen hovers over a box at the bottom of the page: RECOMMENDATION. A leaf droops. She leaves it blank.*
+**MATE:** (writing) "More research needed."
+**DES:** Righto. Next one.
 *He fine-tunes. The door swings open onto fog, cobblestones and a crowd around a water pump. London, 1854.*
 **JAYDEN:** …That's not Gumbowie.
 *Pull back: on a curtain rail in the empty ward, the koala is asleep.*
