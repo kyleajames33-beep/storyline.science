@@ -7,6 +7,13 @@ import J34 from '../rig-jayden-34.json';
 import BE from '../rig-beryl.json';
 import MA from '../rig-mate.json';
 import CR from '../rig-craig.json';
+import H_SEMMELWEIS from '../rig-semmelweis.json';
+import H_SNOW from '../rig-snow.json';
+import H_ANNA from '../rig-anna.json';
+import H_KOLLETSCHKA from '../rig-kolletschka.json';
+import H_WHITEHEAD from '../rig-whitehead.json';
+import H_LIZZIE from '../rig-lizzie.json';
+
 
 export type ShapeKind = 'human' | 'beak' | 'leaves' | 'wombat';
 export type RigInfo = {dir: string; w: number; h: number; eyes: number[][]; lids: string[]; kind: ShapeKind; rest: string; alt?: string; body?: {src: string; w: number; h: number}};
@@ -20,6 +27,13 @@ export const RIGS: Record<string, RigInfo> = {
   beryl: {dir: 'beryl', w: BE.w, h: BE.h, eyes: BE.eyes, lids: BE.lids, kind: 'beak', rest: 'closed'},
   // Craig: approved orange design; `alt:` expressions (half, closed, oneeye, side) swap only his eye area
   craig: {dir: 'craig', w: CR.w, h: CR.h, eyes: CR.eyes, lids: CR.lids, kind: 'wombat', rest: 'rest', alt: 'craig-eyes'},
+  // historical cast, auto-built from ChatGPT sheets (scripts/lipsync_auto.py)
+  semmelweis: {dir: 'semmelweis', w: H_SEMMELWEIS.w, h: H_SEMMELWEIS.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
+  snow: {dir: 'snow', w: H_SNOW.w, h: H_SNOW.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
+  anna: {dir: 'anna', w: H_ANNA.w, h: H_ANNA.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
+  kolletschka: {dir: 'kolletschka', w: H_KOLLETSCHKA.w, h: H_KOLLETSCHKA.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
+  whitehead: {dir: 'whitehead', w: H_WHITEHEAD.w, h: H_WHITEHEAD.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
+  lizzie: {dir: 'lizzie', w: H_LIZZIE.w, h: H_LIZZIE.h, eyes: [], lids: [], kind: 'human', rest: 'rest'},
   mate: {dir: 'mate', w: MA.w, h: MA.h, eyes: [], lids: [], kind: 'leaves', rest: 'neutral'},
 };
 

@@ -16,9 +16,9 @@ import SIZES from '../ep1-sprites.json';
 
 const NAMES = {des: 'DES', mate: 'MATE', jayden: 'JAYDEN', beryl: 'BERYL', craig: 'CRAIG', anna: 'ANNA', semmelweis: 'SEMMELWEIS', kolletschka: 'KOLLETSCHKA', doctor: 'YOUNG DOCTOR', senior: 'SENIOR PHYSICIAN', nurse: 'NURSE', student: 'STUDENT'};
 const P: Record<string, PH> = {
-  anna: {name: 'Anna', look: 'mother'}, nurse: {name: 'Nurse', look: 'nurse'}, doctor: {name: 'Young doctor', look: 'doctor'},
-  semmelweis: {name: 'Semmelweis', look: 'doctor'}, kolletschka: {name: 'Kolletschka', look: 'teacher'}, student: {name: 'Student', look: 'student'},
-  senior: {name: 'Senior physician', look: 'senior'},
+  anna: {name: 'Anna', look: 'mother', img: 'anna'}, nurse: {name: 'Nurse', look: 'nurse', img: 'nurse'}, doctor: {name: 'Young doctor', look: 'doctor', img: 'doctor'},
+  semmelweis: {name: 'Semmelweis', look: 'doctor', img: 'semmelweis'}, kolletschka: {name: 'Kolletschka', look: 'teacher', img: 'kolletschka'}, student: {name: 'Student', look: 'student', img: 'student'},
+  senior: {name: 'Senior physician', look: 'senior', img: 'senior'},
 };
 const base = (cast: CastMember[], set: SceneDef['set'], beats: SceneDef['beats']): SceneDef => ({set, cast, beats, spriteDir: 'ep1', sizes: SIZES, names: NAMES});
 

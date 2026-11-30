@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
 import {Camera, CamKey, Sprite, Talker, FPC, Line} from './engine';
 import {Placeholder, PH} from './Placeholder';
+import {RIGS} from './rigs';
 
 // The auto-director: write a scene as a list of beats (lines, actions, captions, inserts), and it works out
 // timing and coverage. Crew lines cut to the speaker's talking-rig close-up; stand-in characters get a
@@ -110,7 +111,7 @@ export const makeScene = (def: SceneDef): {C: React.FC; dur: number} => {
     const m = cast.find((c) => c.id === who);
     const flip = m ? m.x > 960 : false;
     const bgx = m ? Math.min(1500, Math.max(420, m.x)) : 960, bgy = m ? Math.min(760, Math.max(330, m.y - 260)) : 540;
-    const C = CLOSE[who];
+    const C = CLOSE[who] ?? (RIGS[who] ? {rig: who, height: 1000, y: 1130, x: 960} : undefined);
     return (
       <AbsoluteFill>
         <div style={{position: 'absolute', inset: 0, filter: 'blur(7px) brightness(0.92)'}}>
@@ -129,7 +130,7 @@ export const makeScene = (def: SceneDef): {C: React.FC; dur: number} => {
     if (b.insert) shot = null;
     else if (b.caption && b.black) shot = <AbsoluteFill style={{background: '#000'}} />;
     else if (b.close) shot = <CloseUp f={f} who={b.close} />;
-    else if (b.text && b.who && !b.wide && (CLOSE[b.who] || def.cast.find((c) => c.id === b.who)?.ph)) shot = <CloseUp f={f} who={b.who} />;
+    else if (b.text && b.who && !b.wide && (CLOSE[b.who] || RIGS[b.who] || def.cast.find((c) => c.id === b.who)?.ph)) shot = <CloseUp f={f} who={b.who} />;
     else shot = <Wide f={f} focus={b.text ? b.who : undefined} />;
     const line = lines.filter((l) => f >= l.start - 3 && f < l.end + 14).pop();
     const act = T.find((q) => q.action && f >= q.start && f < q.end + 10);

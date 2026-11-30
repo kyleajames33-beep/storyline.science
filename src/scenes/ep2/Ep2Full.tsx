@@ -17,9 +17,9 @@ import SIZES from '../ep1-sprites.json';
 
 const NAMES = {des: 'DES', mate: 'MATE', jayden: 'JAYDEN', beryl: 'BERYL', craig: 'CRAIG', lizzie: 'LIZZIE', whitehead: 'REV. WHITEHEAD', snow: 'DR JOHN SNOW', member: 'BOARD MEMBER', chairman: 'CHAIRMAN', official: 'OFFICIAL'};
 const P: Record<string, PH> = {
-  lizzie: {name: 'Lizzie', look: 'girl'}, whitehead: {name: 'Rev. Whitehead', look: 'clergy'}, snow: {name: 'John Snow', look: 'doctor'},
-  member: {name: 'Board member', look: 'senior'}, chairman: {name: 'Chairman', look: 'senior'}, official: {name: 'Official', look: 'official'},
-  worker: {name: 'Brewery worker', look: 'worker'}, workman: {name: 'Workman', look: 'worker'},
+  lizzie: {name: 'Lizzie', look: 'girl', img: 'lizzie'}, whitehead: {name: 'Rev. Whitehead', look: 'clergy', img: 'whitehead'}, snow: {name: 'John Snow', look: 'doctor', img: 'snow'},
+  member: {name: 'Board member', look: 'senior', img: 'member'}, chairman: {name: 'Chairman', look: 'senior', img: 'chairman'}, official: {name: 'Official', look: 'official', img: 'official'},
+  worker: {name: 'Brewery worker', look: 'worker', img: 'workman'}, workman: {name: 'Workman', look: 'worker', img: 'workman'},
 };
 const base = (cast: CastMember[], set: SceneDef['set'], beats: SceneDef['beats']): SceneDef => ({set, cast, beats, spriteDir: 'ep1', sizes: SIZES, names: NAMES});
 
@@ -109,7 +109,7 @@ const ACT3A = makeScene(base(
 ));
 
 const ACT3B = makeScene(base(
-  [{id: 'w1', x: 380, y: 905, height: 480, ph: P.worker}, {id: 'w2', x: 960, y: 905, height: 470, ph: {...P.worker, name: 'Brewery worker'}}, {id: 'w3', x: 1540, y: 905, height: 490, ph: P.worker, flip: true}],
+  [{id: 'w1', x: 560, y: 960, height: 300, ph: {...P.worker, img: 'chairman'}, hidden: true}, {id: 'w2', x: 1180, y: 930, height: 330, ph: P.worker, flip: true}],
   Brewery,
   [
     {action: 'The Lion Brewery on Broad Street. Big, cheerful workers rolling barrels, perfectly healthy.', dur: 90},
@@ -173,7 +173,7 @@ const ACT5A = makeScene(base(
 
 const ACT5B = makeScene(base(
   [...crewL({des: {sprite: 'des-oilcan', talker: undefined, height: 430, x: 1000}, mate: {x: 360}, jayden: {x: 620}, beryl: {x: 760}, craig: {x: 1460, y: 930}}),
-    {id: 'workman', x: 1460, y: 905, height: 470, ph: P.workman, flip: true, hidden: true}, {id: 'lizzie', x: 1800, y: 905, height: 300, ph: P.lizzie, flip: true, hidden: true}],
+    {id: 'workman', x: 1460, y: 905, height: 330, ph: P.workman, flip: true, hidden: true}, {id: 'lizzie', x: 1800, y: 905, height: 300, ph: P.lizzie, flip: true, hidden: true}],
   ({f}) => <BroadStreet f={f} handle={f < 150} />,
   [
     {action: 'The street. A workman has the pump half dismantled. Des has, without being asked, handed him exactly the right spanner.', dur: 150, move: {workman: {hidden: false}, craig: {hidden: true}}},
@@ -203,7 +203,7 @@ const ACT6A = makeScene(base(
 ));
 
 const ACT6B = makeScene(base(
-  [...crewL({craig: {hidden: true}}), {id: 'workman', x: 1460, y: 905, height: 470, ph: P.workman, flip: true}, {id: 'snow', x: 1780, y: 905, height: 460, ph: P.snow, flip: true}],
+  [...crewL({craig: {hidden: true}}), {id: 'workman', x: 1460, y: 905, height: 330, ph: P.workman, flip: true}, {id: 'snow', x: 1780, y: 905, height: 460, ph: P.snow, flip: true}],
   ({f}) => <BroadStreet f={f} handle={f > 90} />,
   [
     {action: 'The pump. A workman screws the handle back on. Snow watches from across the street.', dur: 120},
