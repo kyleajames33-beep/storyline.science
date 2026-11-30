@@ -1,12 +1,13 @@
 # ChatGPT master batch: everything Ep1 + Ep2 still need, in one prompt
 
-**How to use (Kyle):**
-1. New ChatGPT chat. Attach: `crew-lineup-v2.png`, `des-2d.png`, `mate-2d.png`, `jayden-2d.png`, `beryl-2d.png`,
-   `craig-2d-clean.png` (all in `docs/concepts/`; ask Claude to send them if they're not on your phone).
-2. Paste the whole block below as one message.
+**How to use (Kyle):** everything is already in Google Drive → **"Storyline Science – ChatGPT inbox"**:
+`1 · Crew references (attach these)` (6 images), `2 · Master prompt (attach this doc too)` (this block as a Google Doc),
+`3 · Finished images (save ChatGPT results here)`.
+1. New ChatGPT chat → paperclip → **Add from Google Drive** → select the 6 crew images and the master-prompt doc.
+2. Type: *Follow the instructions in the attached doc. Start with K1.* (Or paste the block below instead of attaching the doc.)
 3. ChatGPT makes one image per reply. After K1 it waits for your OK; after that, reply **"next"** (or "keep going")
    whenever it stops. It may ask you to continue every few images; that's normal.
-4. Save each image to the Google Drive folder **"Storyline Science – ChatGPT inbox"** (in the share sheet: Save to Drive,
+4. Save each image to the Drive folder **"3 · Finished images"** inside "Storyline Science – ChatGPT inbox" (in the share sheet: Save to Drive,
    then pick that folder). Name each file with its code (K1, P3, C6…) if you can; if not, Claude can work it out.
 5. Tell Claude when you're done; Claude pulls them from Drive and drops them in.
 
