@@ -80,6 +80,7 @@ syllabus outcome for classroom use.
 - **Wombat's name: Craig.** A completely ordinary modern name on an ancient, mysterious creature; the contrast does the work.
 - **Visual design (in progress):**
   - Des: **the barrel**, a huge round chest and belly on short legs and little feet with a small head. Human-sized, so he dwarfs Craig; round vs Craig's square.
+  - Des status: concept rounds so far don't feel Aussie or daggy enough (they read as a generic animated dad or park ranger). Redesign in progress; see `docs/concepts/des-daggy-v1.png`.
   - Des's proportions: **strong exaggeration** (very round barrel body on short legs). Ref: `docs/concepts/des-proportion-options.png` panels 2 and 4 (4 = with the fishing vest). His size is never the joke (no punching down).
   - Des's face: **lead = the earnest grin** (wide, small gap in the teeth, round sincere eyes that never fully register how bad things are). No moustache.
   - Des's hat: **a sun-faded, weathered Akubra-style bush hat** (generic design, no branding); part of his look.
@@ -101,7 +102,7 @@ syllabus outcome for classroom use.
   - Science note: male wombats have no pouch, so no pouch gags for Craig.
 - **Kookaburra's name: Beryl.** An unflappable old-lady name on the most flappable member of the crew.
 - **Beryl is young** (named after her nan): keen, slightly flustered, the youthful energy the crew needed and the character the 14–24 audience relates to most. **No accessory**; the eye-stripe, scruffy crest and mortified face carry her.
-  - Design: **panel 2** (stylised: big fluffy head, big beak, small body) as her base; **panel 4** is her signature laugh pose. Still needed: the mortified aftermath expression. Ref: `docs/concepts/beryl-proportion-options.png`.
+  - Design: **panel 2** (stylised: big fluffy head, big beak, small body) as her base; **panel 4** is her signature laugh pose. Mortified/aftermath expressions approved: `docs/concepts/beryl-expressions.png`. Ref: `docs/concepts/beryl-proportion-options.png`.
 - Animal 2: **the kookaburra**, the crew's nerves.
   - Bright and well-meaning, but laughs uncontrollably when things get tense (the worse it gets, the harder they laugh), and is mortified every time.
   - Humour lives in the small embarrassed reaction after the laugh, which keeps it subtle. Acts as the tension release that lets the show go dark (surgery without anaesthetic, etc.) and stay watchable.
