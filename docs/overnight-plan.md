@@ -28,7 +28,7 @@ characters, historical accuracy, commit + push after every finished task.
 | 11 | Prompt pack for Kyle: exact ChatGPT prompts for everything Ep1 and Ep2 still need (painted set plates, Anna, Semmelweis, Kolletschka, doctors, midwives, John Snow, Whitehead, Lizzie, props, extra crew poses, koala cameo) | done | docs/prompts/ep1-ep2-prompt-pack.md |
 | 12 | Demand research: what science/history cartoon titles get views; competitor notes (OverSimplified, Horrible Histories, etc.); title/thumbnail lessons for Germ Wars | done | docs/research/demand.md |
 | 13 | Episode backlog: 15–20 future story cards (rest of Germ Wars + next series) scored with the packaging test | done | docs/episodes/backlog.md (18 cards, ranked) |
-| 14 | Ep3 Jenner & smallpox production file draft (Proposed; Kyle hasn't OK'd the teaser yet) | todo | docs/episodes/ep3-jenner.md |
+| 14 | Ep3 Jenner & smallpox production file draft (Proposed; Kyle hasn't OK'd the teaser yet) | done (Proposed draft v1) | docs/episodes/ep3-jenner.md: Jayden episode; Craig's line is the Jesty twist; Ep4 tease = Marshall |
 | 15 | Classroom pack for Ep1: lesson-opener notes, questions, mapping to NSW Stage 4/5 outcomes, agar handprint prac link | todo | docs/classroom/ |
 | 16 | Sound plan: cue sheet of SFX/music per Ep1 scene (to generate later when credits are OK'd) | todo | |
 | 17 | Pipeline README: how to make a new scene / add a rig / cut a sheet, for future sessions | todo | docs/pipeline.md |
