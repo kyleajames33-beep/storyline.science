@@ -1,0 +1,86 @@
+# Character bible: who they are, how they sound, what they're never allowed to do
+
+Living document for script writing. Built from Kyle's calls (marked Decided) and Claude suggestions he agreed to.
+Read this before writing any episode. Design decisions (looks) live in `CLAUDE.md` §5; this file is personality,
+voice, running threads and rules. Humour rules: `docs/humour-guide.md`.
+
+---
+
+## The crew dynamic in one line
+Five misfits who each feel slightly out of place, and are quietly more themselves together. **Jayden is the glue**:
+his easy confidence makes the unsure ones (Beryl, Mate) braver. Des is confidently wrong, Craig is quietly right,
+Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comedy is sincerity and awkwardness.
+
+---
+
+## Des Pickering (the bloke)
+- **Voice (Decided):** warm, a bit nasal, earnest; a country bowls-club bloke. Friendly, chatty, tells you about his
+  new hose fitting like it's breaking news. ElevenLabs voice design brief: "warm, slightly nasal, earnest country
+  Australian man in his fifties, friendly and chatty, unhurried, sincere".
+- Well-meaning but dumb, occasionally and accidentally right. Fixes things; "fine-tunes" the pod door. Admires doors.
+- Never knows he's funny. His lines must be things a real sincere bloke would say, not writer jokes.
+
+## Mate (the alien)
+- **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,
+  slightly too careful. Mispronunciations are written phonetically in the script ("pen-a-silly-um"); words she
+  always gets wrong go in an ElevenLabs pronunciation dictionary.
+- **Running gag: the notebook of English rules (Decided).** English is ridiculous; Mate is logical. When she gets a
+  word wrong, Jayden just says it right ("Nah, it's *rough*") and moves on. **He never explains a rule.** Mate
+  invents the rule herself, writes it in her notebook, then later applies it somewhere it doesn't fit and gets it
+  wrong again. She's only *a little* confused each time: she looks at her rule, crosses it out, and writes a new,
+  more complicated one. The escalating rules quietly mock the English language. Never forced; it happens when a
+  word naturally comes up.
+  - Example chain: "sword" → Jayden: "Sord." → notebook: *Rule: W is silent.* → later she offers someone a "seet".
+    → crossed out: *Rule: W is silent after S, except in sweet, swim, swan and swing, and on Tuesdays.* → crossed
+    out: *Rule: ask Jayden.*
+  - Good word families: -ough (rough, though, through, cough, bough), silent letters (sword, knife, knee, island),
+    great/steak vs streak, wind/wind, read/read, tear/tear, lead/lead.
+  - Visual: a leaf droops when the rule fails; the notebook page is a shot in itself.
+- Intelligent but gullible; believes everything Des tells her. Secret (Decided earlier): her planet is dying and the
+  report is really a scouting mission.
+
+## Jayden Moala (the glue)
+- **Voice (Decided):** bright and warm, a grin in his voice, quick to laugh. Western Sydney, full Aussie accent, 14-15.
+- **Personality (Decided, revised 2026-12-01):** the cool one, and *unintentionally* smart: he just knows things from
+  having heard them somewhere, and says them without trying to sound clever. Confident enough that he never needs to
+  celebrate being right or brag. Happy, bubbly, fun; people like him because he's genuinely nice. Banters with
+  everyone **without ever being mean**.
+- **His role in the crew:** he makes everyone comfortable. Beryl and Mate light up around him and get braver.
+  - Example (Claude, Kyle liked it): Beryl whispers the right answer, nobody hears. Jayden: "Yeah, what Beryl said,"
+    and moves on. She sits a little taller. No fuss, no speech.
+- Supersedes the earlier "hype man / stadium cheering" framing: his hype is natural and bubbly ("oh, that's sick",
+  "bro... he actually did it"), and it comes from enjoying things, not performing.
+
+## Beryl (the kookaburra)
+- **Voice (Decided):** soft and quick, slightly breathy, speeds up when nervous and trails off at the ends of
+  sentences. A tiny bird-like chirp sneaks in only at big panic moments (not every line, or it goes cartoony). Her
+  voice can grow braver over a season.
+- **The laugh is her whole emotional range (Decided):** a tiny nervous titter when anxious (most of the time); a warm
+  little chuckle when genuinely happy (e.g. when Jayden backs her up); the full, uncontrollable cackle only now and
+  then, at big moments. Still rare as a wrong-moment gag (see humour guide); never at the dead.
+- **Her heart (Kyle's idea, Decided):** real kookaburras laugh as a family chorus at dawn and dusk. Beryl laughs at
+  the wrong times as well, so she's never quite fitted in with her own kookaburra family and feels a bit ostracised.
+  That's why she's so anxious to be liked.
+- **The crew is her found family.** With them, the wrong-time laugh isn't a flaw, it's just Beryl; nobody shushes her.
+- **Season beats (Proposed, Kyle loved them):**
+  - Back in Gumbowie at dawn she can't help joining the local chorus; the one time she laughs without apologising.
+  - Mid-season: the crew is in a grim spot, someone cracks, and Beryl's laugh breaks the tension; for once it's exactly
+    what everyone needed. Jayden laughs with her.
+  - Season finale closing image: the dawn chorus, and Beryl joins in alongside the crew instead of her family.
+
+## Craig (the wombat)
+- **Voice (Decided):** deep, slow, gravelly; an old bloke who's seen it all.
+- **The juxtaposition (Kyle, Decided):** he looks and sounds like a big old bogan you'd write off as knowing nothing,
+  and he's actually a big softy and the smartest one there. One dry line per episode, delivered in that rumble
+  ("He was right, you know.").
+- **Rule:** his blokiness comes through his voice, size and how unbothered he is, **not beer or barbecue jokes**
+  (tired-cliché rule). The surprise is the brains.
+- Treasure tin, unused reading glasses, sleeps through chaos and wakes at the right moment (Decided earlier).
+
+---
+
+## Do / don't (series-wide)
+- Do: let character create the joke; one character's flaw becomes another's moment to be kind.
+- Do: quiet heart beats with no speeches (the Bluey effect).
+- Don't: anyone explaining the joke; anyone mean; Aussie clichés (beer, shrimp on the barbie, crikey).
+- Don't: force running gags into every episode. Mate's notebook and Beryl's laugh appear when the story offers them.
