@@ -95,7 +95,7 @@ syllabus outcome for classroom use.
     The treasure can quietly connect to the episode's science (e.g. a bar of carbolic soap) as a closing beat.
   - Treats the bloke like an old dog treats a puppy (secretly fond); the alien thinks the wombat is a sage and records every grunt.
   - Real science: cube-shaped poo, armoured cartilage rump (a living door), ~40 km/h sprint, backward-facing pouch.
-  - Look: solid, square, low silhouette; small sleepy knowing eyes.
+  - Look: solid, square, low silhouette; small sleepy knowing (half-lidded) eyes. **Blend of panel 3's boxy cube silhouette with panel 4's usable paws and expressive face**, so he's iconic and can still hold his tin, fix and dig. Ref: `docs/concepts/craig-proportion-options.png`.
   - Hint at his past: **tiny wire-rimmed reading glasses pushed up on his head**, never seen in use.
   - Treasures kept in **a small old tin** (vintage mint tin rather than tobacco, since teachers share these) that only appears when he adds something.
   - Science note: male wombats have no pouch, so no pouch gags for Craig.
@@ -244,4 +244,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Hype man: mixed Tongan-Vietnamese heritage, age 14–15 |
 | 2026-11-30 | Kid named Jayden Moala, Tongan-Australian; footy de-emphasised so he isn't a copy of any real player |
 | 2026-11-30 | Jayden: panel 2 nudged to 3; old worn 2003-style blue NSW-style jersey (hand-me-down) |
+| 2026-11-30 | Craig: cube silhouette (panel 3) + paws and face (panel 4) |
 | 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
