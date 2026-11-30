@@ -1,5 +1,6 @@
 import {ShortEp1Hands, SHORT_EP1_FRAMES} from './shorts/ShortEp1Hands';
 import {TalkAudioTest, TALK_AUDIO_FRAMES} from './TalkAudioTest';
+import {Ep2Full, EP2_FULL_FRAMES} from './scenes/ep2/Ep2Full';
 import {THUMBS, ThumbSheet} from './brand/Thumbs';
 import React from 'react';
 import {Composition} from 'remotion';
@@ -55,6 +56,7 @@ export const Root: React.FC = () => (
   <Composition id="ThumbSheet" component={ThumbSheet} durationInFrames={1} fps={30} width={1920} height={760} />
   <Composition id="ShortEp1Hands" component={ShortEp1Hands} durationInFrames={SHORT_EP1_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TalkAudioTest" component={TalkAudioTest} durationInFrames={TALK_AUDIO_FRAMES} fps={30} width={1920} height={1080} />
+  <Composition id="Ep2Full" component={Ep2Full} durationInFrames={EP2_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="Ep1Full" component={Ep1Full} durationInFrames={EP1_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
   {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}

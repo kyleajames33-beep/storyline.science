@@ -14,7 +14,7 @@ export type RigInfo = {dir: string; w: number; h: number; eyes: number[][]; lids
 export const RIGS: Record<string, RigInfo> = {
   'des-front': {dir: 'des-front', w: DF.w, h: DF.h, eyes: DF.eyes, lids: DF.lids, kind: 'human', rest: 'rest'},
   // 3/4 Des: the head drawings cover the top of his full-body drawing, which sits underneath at the same scale
-  'des-34': {dir: 'des-34', w: D34.w, h: D34.h, eyes: D34.eyes, lids: D34.lids, kind: 'human', rest: 'rest', body: {src: 'rig/des-34/body.png', w: 909, h: 2445}},
+  'des-34': {dir: 'des-34', w: D34.w, h: D34.h, eyes: D34.eyes, lids: D34.lids, kind: 'human', rest: 'rest', body: {src: 'rig/des-34/body-under.png', w: 909, h: 2445}},
   'jayden-front': {dir: 'jayden-front', w: JF.w, h: JF.h, eyes: JF.eyes, lids: JF.lids, kind: 'human', rest: 'rest'},
   'jayden-34': {dir: 'jayden-34', w: J34.w, h: J34.h, eyes: J34.eyes, lids: J34.lids, kind: 'human', rest: 'rest'},
   beryl: {dir: 'beryl', w: BE.w, h: BE.h, eyes: BE.eyes, lids: BE.lids, kind: 'beak', rest: 'closed'},
