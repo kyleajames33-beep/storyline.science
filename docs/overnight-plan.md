@@ -39,6 +39,8 @@ characters, historical accuracy, commit + push after every finished task.
 | 23 | Next if time allows: Ep2 vertical Short ("The beer drinkers who survived" or "She liked the taste") in the ShortEp1Hands format | done | src/shorts/ShortEp2Taste.tsx ("She liked the taste", ≈41 s) → docs/art/short-ep2-taste.mp4; shared Short pieces in src/shorts/kit.tsx |
 | 24 | Next if time allows: Ep2 sound cue sheet (same format as Ep1) | done | docs/sound/ep2-sound-plan.md (43 cues) |
 | 25 | Next if time allows: Ep3 animatic skeleton (Proposed; uses BeatsEp3 + stand-ins), only if Kyle hasn't said otherwise | done (Proposed) | src/scenes/ep3/Ep3Full.tsx (≈6:38 letter-timed; real voices will lengthen it) with code-drawn Berkeley sets (lane, Jenner's study, dairy + cow, print shop, world map) → docs/art/ep3-full-animatic.mp4 |
+| 26 | Next if time allows: 2 thumbnail mock-ups for Ep3 (Proposed) in src/brand/Thumbs.tsx (Jayden + lancet "HE'S 8"; Des + cow-sprout print "TURNED INTO COWS?") | todo | docs/art/thumbs/ |
+| 27 | Next if time allows: Ep1 second Short "Door 1 or Door 2?" (cold open + Act 2 hook) in the shared Shorts kit | todo | src/shorts/ |
 | 19 | Morning summary for Kyle (what's done, files to watch, decisions needed) | done | docs/morning-summary.md |
 
 ## Assumptions made tonight
