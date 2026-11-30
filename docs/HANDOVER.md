@@ -10,7 +10,8 @@ stories behind science, for curious teens and adults. Made by Kyle (Australian s
 at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 
 ## Read next (in this order)
-1. `CLAUDE.md`: project plan, art direction and the full decision log (long; the last ~15 rows are the latest).
+1. `CLAUDE.md`: short current-truth brief (goals, crew, look, workflow, limits).
+   Full history of decisions: `docs/decision-log.md` (read the last ~15 rows for recent context).
 2. `docs/character-bible.md`: personalities, voices, running gags, season beats. Read before writing any script.
 3. `docs/motion-library.md`: how characters are animated now (drawn frame sequences), job-folder workflow.
 4. `docs/humour-guide.md`: comedy rules.
@@ -51,9 +52,6 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   Kyle has a regular laptop), public-domain "receipt" inserts.
 
 ## Open threads in conversation
-- Character depth, crew by crew (in progress). Open question: **why does Des keep fine-tuning the pod door?**
-  (Can't leave things alone, or something quieter underneath?)
+- Character depth, crew by crew (in progress). Now on **Des's backstory** (who he is, what's happened in his life, why he keeps fine-tuning the door).
 - Team roles not yet started: sound/music, packaging (titles + thumbnails), growth (channel setup, Shorts tests),
   and Kyle's science sign-off on the Ep1/Ep2 fact sheets.
-- Possible tidy-up offered: slim `CLAUDE.md` to a short summary and move the long decision log to its own file
-  (Kyle hasn't decided).
