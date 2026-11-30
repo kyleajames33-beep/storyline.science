@@ -279,3 +279,4 @@ syllabus outcome for classroom use.
 | 2026-11-30 | Proposed: Mate's alien seed-pod eyes are the zoom device (fits her report; keeps Craig's reading glasses unused and mysterious) |
 | 2026-11-30 | Table read of Ep1 v2.1: Kyle found it "heaps funny"; Des and Jayden nailed. Gender mix confirmed fine (Mate and Beryl female; Des, Jayden, Craig male) |
 | 2026-11-30 | Ep1 v3 (≈8 min, mid-roll eligible, no padding): shed trimmed to ~30 s; Anna (invented mother) threads the episode and survives; Kolletschka met alive and the nick shown; crew tries to win over the doctors. Timeline compression flagged on the fact sheet |
+| 2026-11-30 | Ep1 v3 table read: Kyle "heaps good". Added Kyle's idea as a post-credits stinger: Des comes out of the dunny, nearly washes, gets distracted by the door hinge and doesn't; Mate crosses "Desmond" out of the discovery entry. Proposed: a short post-credits stinger in every episode |

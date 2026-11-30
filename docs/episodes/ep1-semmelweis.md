@@ -224,6 +224,15 @@ v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs th
 *Pull back: on a curtain rail in the empty ward, the koala is asleep.*
 **CAPTION:** Next time: the man who stopped an epidemic by taking the handle off a pump.
 
+### STINGER · AFTER THE CREDITS (≈15 s) (Kyle's idea)
+*Gumbowie, late afternoon. The outdoor dunny door creaks open. Des steps out. He stops at the little tin sink beside it. A long pause: he's clearly thinking about it. He reaches for the tap.*
+*The dunny door squeaks behind him. He turns.*
+**DES:** (pleased) Hello.
+*He crouches to have a look at the hinge, gives his hands a wipe on his shorts on the way, and gets stuck in. The tap is never touched.*
+*Under the shed, Craig opens one eye. Slow blink.*
+*Mate, on the verandah, turns back a page in her notebook to "Earth discovery: wash hands. Discovered by: Desmond." She neatly crosses out "Desmond".*
+*Cut to black.*
+
 ---
 
 ## 6 · Shorts to cut (Editor)
