@@ -19,6 +19,7 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - Big wacky reactions, mugging to camera, laugh-track energy.
 - Characters explaining or reacting to their own jokes.
 - Punching down. We deflate authority and pomposity, not victims, patients or the powerless.
+- **A character's culture, ethnicity, accent or English is never the joke.** No "foreigner who doesn't get it" humour. Characters from any background are funny because of their personality, like everyone else.
 
 ## How it applies to the crew
 - **The bloke:** sincere, confidently wrong, easily impressed by the wrong things; occasionally and accidentally right.
@@ -32,3 +33,9 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 2. Is the humour coming from character or situation, not from a "joke"?
 3. Could you remove the slang and still have it be funny? If not, it's a cliché.
 4. Is it kind underneath?
+
+## Representing cultures well
+- Heritage is part of who a character is, never their whole role or the punchline.
+- Specific and real beats generic. Details should come from, or be checked by, someone from that community.
+- Have one person from the community sanity-check the design, voice and scripts; cast voices from the community where possible.
+- Model done well: ABC's *Hardball* (Western Sydney kids, diverse cast, nobody's background is the joke).
