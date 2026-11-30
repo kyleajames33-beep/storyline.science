@@ -35,7 +35,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   mattering ever since. It mirrors the show's theme: Des is celebrated for being right by accident, while Semmelweis,
   Snow and co. are ignored for being right properly. Des never notices the irony; the audience does. Use sparingly
   (e.g. he mentions it when a scientist is doubted; a shot of the clipping in the shed; maybe a season payoff).
-- **Still open:** his wife's name and what she was like; why they came to Gumbowie (her home town?).
+- **His wife (Decided 2026-12-01):** she was the sensible one ("Leave it, Des" whenever he started fiddling). They moved
+  to Gumbowie because of her family; he stayed after she died because it's where she is. So his endless fine-tuning
+  is a tiny bit of rebellion and a tiny bit of missing her. **Still open:** her name.
 
 ## Mate (the alien)
 - **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,
@@ -65,6 +67,12 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **His role in the crew:** he makes everyone comfortable. Beryl and Mate light up around him and get braver.
   - Example (Claude, Kyle liked it): Beryl whispers the right answer, nobody hears. Jayden: "Yeah, what Beryl said,"
     and moves on. She sits a little taller. No fuss, no speech.
+- **Family (Kyle, 2026-12-01):** big on family, as his Tongan-Australian family is; culture matters to him, shown
+  naturally and specifically, **never as a stereotype**. Loves his footy. **No divorced-parents / rough-kid cliché.**
+- **Why he's in Gumbowie (open; options Proposed):** (1) dad's an electrician on a big solar farm being built outside
+  town, so the family's there for a couple of years; (2) **mum's a nurse who took a job at the little country
+  hospital** (Claude's lean: fits a disease series, and explains why he "just knows things" from hospital talk at the
+  dinner table); (3) school holidays with an aunty who married a local.
 - Supersedes the earlier "hype man / stadium cheering" framing: his hype is natural and bubbly ("oh, that's sick",
   "bro... he actually did it"), and it comes from enjoying things, not performing.
 
