@@ -265,4 +265,5 @@ syllabus outcome for classroom use.
 | 2026-11-30 | All five crew turnarounds generated and saved as references |
 | 2026-11-30 | Production approach: code-drawn 2D characters (not AI-image cut-outs); perfect the drawings via 2D style-frame targets |
 | 2026-11-30 | Craig v3 code drawing approved; its techniques become the crew's house drawing rules |
-| 2026-11-30 | Project gets its own new GitHub repo (science-story-cartoons), separate from lesson-video-generator |
+| 2026-11-30 | Project gets its own GitHub repo: kyleajames33-beep/storyline.science (private), separate from lesson-video-generator |
+| 2026-11-30 | Beryl code drawing in progress (`src/BerylV2.tsx`); WIP comparison `docs/art/beryl-v2-wip-vs-target.png` |

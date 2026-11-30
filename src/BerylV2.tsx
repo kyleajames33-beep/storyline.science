@@ -14,9 +14,10 @@ const C = {
 };
 
 const HEAD: P[] = [
-  [-60, -748], [40, -740], [118, -700], [160, -630], [168, -560], [150, -488], [100, -430],
-  [20, -398], [-70, -394], [-160, -420], [-220, -470], [-250, -545], [-240, -630], [-200, -700], [-140, -738],
+  [-40, -752], [60, -740], [130, -700], [165, -630], [168, -560], [140, -490], [80, -440],
+  [0, -416], [-90, -418], [-170, -450], [-225, -510], [-240, -585], [-222, -665], [-170, -722], [-110, -748],
 ];
+const HEAD_T = tufted([...HEAD, HEAD[0]], 24, 30, 61, 1);
 const BODY: P[] = [
   [-150, -420], [-40, -410], [70, -420], [120, -340], [130, -220], [100, -120], [30, -80],
   [-70, -78], [-150, -110], [-185, -210], [-188, -330],
@@ -62,10 +63,10 @@ export const BerylV2: React.FC = () => (
     {/* legs + feet */}
     {[[-70, 1], [20, 2]].map(([x, k]) => (
       <g key={k}>
-        <path d={brush([[x, -92], [x - 4, -40], [x - 2, -12]], 14, {taper: 0.2, seed: k})} fill={C.leg} />
+        <path d={brush([[x, -96], [x - 4, -44], [x - 2, -10]], 20, {taper: 0.15, seed: k})} fill={C.leg} />
         {[0, 1, 2].map((t) => (
           <g key={t}>
-            <path d={brush([[x - 2, -10], [x - 30 + t * 30, -4], [x - 40 + t * 40, 2]], 9, {taper: 0.6, seed: k * 10 + t})} fill={C.leg} />
+            <path d={brush([[x - 2, -10], [x - 34 + t * 34, -4], [x - 46 + t * 46, 2]], 12, {taper: 0.5, seed: k * 10 + t})} fill={C.leg} />
             <path d={brush([[x - 40 + t * 40, 2], [x - 46 + t * 42, 8]], 5, {seed: k * 20 + t})} fill={INK} />
           </g>
         ))}
@@ -90,100 +91,114 @@ export const BerylV2: React.FC = () => (
     <path d={brush([[-150, -420], [-188, -330], [-185, -210], [-150, -110], [-70, -78]], 4, {taper: 0.5, seed: 44})} fill={INK} />
     <path d={brush([[-70, -78], [30, -80], [100, -120]], 5, {taper: 0.4, seed: 45})} fill={INK} />
 
-    {/* near wing: folded, brown with blue scallops */}
+    {/* near wing: rounded shoulder, clear blue scallop rows, separate dark primaries */}
     {(() => {
-      const W: P[] = [[-10, -420], [80, -430], [140, -370], [150, -250], [130, -150], [96, -86], [60, -110], [20, -200], [-10, -320]];
+      const W: P[] = [[-6, -412], [66, -444], [134, -404], [160, -300], [152, -190], [118, -92], [88, -58], [60, -104], [22, -214], [-4, -326]];
+      const prim = [[20, -250, 70, -90], [52, -250, 92, -70], [86, -250, 112, -84], [118, -240, 134, -120]];
       return (
         <g>
-          <path d={closed(W)} fill="url(#bWing)" />
-          <clipPath id="bWingClip"><path d={closed(W)} /></clipPath>
+          {prim.map(([x1, y1, x2, y2], i) => (
+            <g key={i}>
+              <path d={brush([[x1, y1], [(x1 + x2) / 2 + 6, (y1 + y2) / 2], [x2, y2]], 40, {taper: 0.85, bias: 0.25, seed: 50 + i})} fill={INK} transform="translate(2 3)" />
+              <path d={brush([[x1, y1], [(x1 + x2) / 2 + 6, (y1 + y2) / 2], [x2, y2]], 34, {taper: 0.85, bias: 0.25, seed: 50 + i})} fill={i % 2 ? C.brownDark : '#5E3218'} />
+            </g>
+          ))}
+          <path d={closed([[-6, -412], [66, -444], [134, -404], [158, -320], [150, -250], [80, -236], [10, -250], [-6, -330]], 6)} fill="url(#bWing)" />
+          <clipPath id="bWingClip"><path d={closed([[-6, -412], [66, -444], [134, -404], [158, -320], [150, -250], [80, -236], [10, -250], [-6, -330]], 6)} /></clipPath>
           <g clipPath="url(#bWingClip)">
-            {[[30, -350], [70, -340], [110, -330], [50, -300], [92, -292], [130, -284]].map(([x, y], i) => (
-              <path key={i} d={`M ${x - 24} ${y} Q ${x} ${y + 26} ${x + 24} ${y} Q ${x} ${y + 12} ${x - 24} ${y} Z`} fill={C.blue} />
+            {[[24, -350], [64, -346], [104, -342], [140, -338], [44, -300], [84, -296], [124, -292]].map(([x, y], i) => (
+              <g key={i}>
+                <path d={`M ${x - 22} ${y - 4} Q ${x} ${y + 30} ${x + 22} ${y - 4} Z`} fill={C.blue} />
+                <path d={brush([[x - 22, y - 4], [x, y + 22], [x + 22, y - 4]], 3, {taper: 0.6, seed: 200 + i})} fill={INK} opacity={0.7} />
+              </g>
             ))}
-            {/* flight-feather lines */}
-            {[[40, -250, 60, -120], [70, -250, 90, -110], [100, -250, 112, -120]].map(([x1, y1, x2, y2], i) => (
-              <path key={i} d={brush([[x1, y1], [x2, y2]], 3, {taper: 0.8, seed: 50 + i})} fill={C.brownDark} opacity={0.8} />
-            ))}
-            <path d={closed([[120, -430], [170, -380], [170, -80], [110, -80], [140, -250]], 4)} fill={C.brownDark} opacity={0.5} />
-            <rect x={-20} y={-440} width={200} height={380} filter="url(#bGrain)" opacity={0.3} />
+            <path d={closed([[120, -440], [180, -380], [180, -230], [140, -230], [150, -330]], 4)} fill={C.brownDark} opacity={0.45} />
+            <rect x={-20} y={-450} width={200} height={240} filter="url(#bGrain)" opacity={0.3} />
           </g>
-          <path d={brush([[-10, -420], [-10, -320], [20, -200], [60, -110], [96, -86]], 4, {taper: 0.4, seed: 54})} fill={INK} />
-          <path d={brush([[80, -430], [140, -370], [150, -250], [130, -150], [96, -86]], 6.5, {taper: 0.4, seed: 55})} fill={INK} />
+          <path d={brush([[-6, -330], [-6, -412], [66, -444], [134, -404], [158, -320], [150, -250]], 5, {taper: 0.4, seed: 55})} fill={INK} />
+          <path d={brush([[10, -250], [80, -236], [150, -250]], 3.5, {taper: 0.5, seed: 56})} fill={INK} opacity={0.8} />
         </g>
       );
     })()}
 
-    {/* head: fluffy, tufted all round */}
-    <path d={closed(tufted([...HEAD, HEAD[0]], 14, 26, 61, 1), 3)} fill={C.cream} />
-    <path d={closed(HEAD)} fill="url(#bHead)" />
-    <g clipPath="url(#bHeadClip)">
-      {/* under-jaw cel shadow */}
-      <path d={poly([...tufted([[-260, -470], [-120, -440], [40, -450], [180, -500]], 10, 22, 62, 1), [200, -380], [-260, -380]])} fill={C.creamShade} />
-      {strokes(50, [-230, -720, 140, -420], C.creamShade, 63, 80, 16, 2.2, 0.45)}
-      {/* eye-stripe: from the back of the head through the eye */}
-      <path d={closed([...tufted([[-262, -560], [-180, -592], [-90, -604], [0, -596], [50, -572]], 8, 20, 64, -1), [40, -536], [-40, -530], [-140, -520], [-262, -512]], 3)} fill={C.brownDark} />
-      <rect x={-260} y={-760} width={440} height={380} filter="url(#bGrain)" opacity={0.25} />
+    {/* chest fluff overlapping the neck */}
+    <path d={closed(tufted([[-170, -440], [-90, -390], [0, -386], [90, -410]], 14, 24, 59, 1).concat([[90, -460], [-170, -470]]), 3)} fill={C.cream} />
+
+    {/* head: the silhouette itself is fluffy */}
+    <clipPath id="bHeadT"><path d={closed(HEAD_T, 3)} /></clipPath>
+    <path d={closed(HEAD_T, 3)} fill="url(#bHead)" />
+    <g clipPath="url(#bHeadT)">
+      {/* under-jaw cel shadow with feathery edge */}
+      <path d={poly([...tufted([[-260, -500], [-130, -462], [20, -456], [190, -500]], 10, 22, 62, 1), [220, -380], [-260, -380]])} fill={C.creamShade} />
+      {strokes(60, [-230, -720, 150, -440], C.creamShade, 63, 80, 15, 2.2, 0.45)}
+      {/* eye-stripe: from the back of the head, ending just behind the eye */}
+      <path d={closed([...tufted([[-262, -548], [-190, -596], [-100, -622], [10, -628]], 10, 20, 64, -1), [20, -566], [-90, -548], [-180, -520], [-262, -490]], 3)} fill={C.brownDark} />
+      <rect x={-260} y={-770} width={440} height={400} filter="url(#bGrain)" opacity={0.25} />
     </g>
     {/* warm rim on the back of the head */}
-    <path d={brush([[-140, -730], [-205, -690], [-246, -620], [-252, -540], [-228, -470]], 12, {taper: 0.6, seed: 65})} fill={C.rim} opacity={0.8} />
-    <path d={brush(sample([[-60, -748], [-140, -738], [-200, -700], [-240, -630], [-250, -545], [-220, -470], [-160, -420]], 3), 3.5, {taper: 0.5, seed: 66})} fill={INK} opacity={0.75} />
-    <path d={brush([[150, -488], [100, -430], [20, -398], [-70, -394]], 5, {taper: 0.5, seed: 67})} fill={INK} />
+    <path d={brush([[-150, -726], [-212, -676], [-244, -600], [-240, -520], [-212, -466]], 12, {taper: 0.6, seed: 65})} fill={C.rim} opacity={0.75} />
+    <path d={brush(HEAD_T.filter((_, i) => i < HEAD_T.length * 0.62), 2.6, {taper: 0.3, seed: 66, wobble: 0.3})} fill={INK} opacity={0.7} />
+    <path d={brush([[168, -560], [140, -490], [80, -440], [0, -416], [-90, -418]], 5, {taper: 0.5, seed: 67})} fill={INK} />
 
-    {/* scruffy crest: swept-back spikes */}
+    {/* scruffy crest: one swept mass with ragged tips, flowing up and back */}
     {(() => {
-      const spikes: [P, P, P][] = [
-        [[-170, -700], [-250, -760], [-150, -738]],
-        [[-130, -730], [-180, -830], [-90, -748]],
-        [[-80, -744], [-90, -850], [-30, -750]],
-        [[-20, -748], [10, -840], [30, -740]],
-        [[30, -738], [90, -800], [80, -722]],
-        [[70, -722], [140, -760], [110, -690]],
+      const CR: P[] = [
+        [90, -700], [60, -760], [20, -742], [-10, -830], [-60, -768], [-100, -860], [-130, -780],
+        [-190, -850], [-200, -760], [-280, -790], [-240, -712], [-310, -700], [-250, -660], [-280, -610],
+        [-226, -600], [-200, -660], [-120, -706], [-20, -722],
       ];
-      return spikes.map(([a, tip, b], i) => (
-        <g key={i}>
-          <path d={closed([a, [(a[0] + tip[0]) / 2 - 8, (a[1] + tip[1]) / 2], tip, [(b[0] + tip[0]) / 2 + 6, (b[1] + tip[1]) / 2 + 4], b], 5)} fill={i % 2 ? C.brown : C.brownLight} />
-          <path d={brush([a, [(a[0] + tip[0]) / 2 - 8, (a[1] + tip[1]) / 2], tip], 3.5, {taper: 0.7, seed: 70 + i})} fill={INK} />
-          <path d={brush([[(a[0] + tip[0]) / 2, (a[1] + tip[1]) / 2 + 6], [tip[0] * 0.8 + a[0] * 0.2, tip[1] * 0.8 + a[1] * 0.2]], 3, {taper: 0.8, seed: 80 + i})} fill={C.rim} opacity={0.7} />
+      return (
+        <g>
+          <defs>
+            <linearGradient id="bCrest" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor={C.brownLight} />
+              <stop offset="1" stopColor={C.brown} />
+            </linearGradient>
+          </defs>
+          <path d={closed(CR, 3)} fill="url(#bCrest)" />
+          {[[-10, -800], [-100, -830], [-190, -820], [-270, -770], [-290, -695]].map(([x, y], i) => (
+            <path key={i} d={brush([[x + 30, y + 60], [x + 10, y + 26], [x, y]], 6, {taper: 0.9, seed: 300 + i})} fill={C.rim} opacity={0.7} />
+          ))}
+          {[[-40, -730, -60, -790], [-130, -720, -160, -800], [-210, -680, -250, -740]].map(([x1, y1, x2, y2], i) => (
+            <path key={i} d={brush([[x1, y1], [x2, y2]], 3.5, {taper: 0.9, seed: 310 + i})} fill={C.brownDark} opacity={0.7} />
+          ))}
+          <path d={brush(sample(CR.slice(0, 15), 3), 3.5, {taper: 0.2, seed: 320, wobble: 0.3})} fill={INK} />
         </g>
-      ));
+      );
     })()}
-    {/* crest base patch */}
-    <path d={closed([[-170, -700], [-60, -748], [60, -735], [110, -690], [20, -680], [-90, -684]], 5)} fill={C.brown} opacity={0.85} />
 
     {/* far eye peeking past the brow */}
-    <path d={`M 118 -606 Q 138 -600 142 -578 Q 128 -566 116 -580 Z`} fill="#FFF6E6" />
-    <circle cx={132} cy={-584} r={7} fill="#2A1608" />
-    <path d={brush([[112, -612], [134, -612], [146, -590]], 3.5, {seed: 90})} fill={INK} />
+    <path d={`M 128 -622 Q 150 -616 152 -592 Q 138 -582 126 -596 Z`} fill="#FFF6E6" />
+    <circle cx={142} cy={-600} r={7} fill="#2A1608" />
+    <path d={brush([[122, -628], [146, -628], [156, -604]], 3.5, {seed: 90})} fill={INK} />
 
-    {/* near eye: big, bright, keen */}
+    {/* near eye: big, bright, keen, looking forward */}
     <g>
-      <ellipse cx={58} cy={-572} rx={42} ry={44} fill="#FFF6E6" />
-      <ellipse cx={74} cy={-568} rx={26} ry={30} fill="#7A4A26" />
-      <ellipse cx={78} cy={-566} rx={15} ry={18} fill="#24120A" />
-      <circle cx={70} cy={-580} r={7} fill="#FFFFFF" />
-      <circle cx={86} cy={-556} r={3} fill="#FFFFFF" opacity={0.8} />
-      <path d={brush([[16, -588], [50, -618], [96, -604]], 6, {taper: 0.5, seed: 91})} fill={INK} />
-      {/* lashes (female) */}
-      <path d={brush([[96, -604], [112, -616]], 4, {seed: 92})} fill={INK} />
-      <path d={brush([[90, -612], [100, -630]], 3.5, {seed: 93})} fill={INK} />
-      {/* brow */}
-      <path d={brush([[14, -640], [56, -660], [98, -646]], 9, {taper: 0.85, seed: 94})} fill={C.brownDark} />
+      <ellipse cx={36} cy={-604} rx={44} ry={48} fill="#FFF6E6" />
+      <ellipse cx={52} cy={-600} rx={28} ry={32} fill="#7A4A26" />
+      <ellipse cx={57} cy={-598} rx={16} ry={19} fill="#24120A" />
+      <circle cx={48} cy={-612} r={8} fill="#FFFFFF" />
+      <circle cx={64} cy={-586} r={3.5} fill="#FFFFFF" opacity={0.8} />
+      <path d={brush([[-8, -612], [24, -650], [70, -650], [86, -630]], 7, {taper: 0.5, seed: 91})} fill={INK} />
+      <path d={brush([[-6, -594], [6, -566], [40, -556], [70, -566]], 3, {taper: 0.7, seed: 95})} fill={INK} opacity={0.6} />
+      <path d={brush([[80, -634], [98, -646]], 4, {seed: 92})} fill={INK} />
+      <path d={brush([[72, -642], [82, -660]], 3.5, {seed: 93})} fill={INK} />
+      <path d={brush([[-16, -668], [22, -706], [74, -704], [96, -686]], 12, {taper: 0.85, bias: 0.4, seed: 94})} fill={C.brownDark} />
     </g>
 
-    {/* beak: dark upper, pale lower, slight smile */}
+    {/* beak: from the lower front of the face, dark upper, pale lower, slight smile */}
     <g>
-      <path d={closed([[8, -572], [70, -584], [170, -566], [282, -538], [180, -526], [60, -524], [14, -528]], 6)} fill={C.beakTop} />
-      <path d={brush([[50, -572], [140, -566], [240, -546]], 7, {taper: 0.8, seed: 100})} fill={C.beakTopHi} opacity={0.8} />
-      <path d={closed([[16, -526], [70, -522], [180, -522], [272, -534], [200, -508], [110, -490], [44, -496], [18, -510]], 6)} fill={C.beakLow} />
-      <path d={closed([[60, -500], [140, -492], [210, -510], [120, -488]], 4)} fill={C.beakLowShade} opacity={0.6} />
+      <path d={closed([[70, -562], [130, -576], [220, -560], [318, -534], [220, -522], [110, -520], [72, -526]], 6)} fill={C.beakTop} />
+      <path d={brush([[110, -562], [190, -556], [280, -540]], 7, {taper: 0.8, seed: 100})} fill={C.beakTopHi} opacity={0.8} />
+      <path d={closed([[74, -522], [120, -518], [220, -518], [308, -530], [230, -504], [150, -488], [96, -494], [74, -508]], 6)} fill={C.beakLow} />
+      <path d={closed([[110, -498], [180, -492], [246, -506], [160, -486]], 4)} fill={C.beakLowShade} opacity={0.6} />
       {Array.from({length: 14}).map((_, i) => (
-        <circle key={i} cx={40 + rnd(i, 101) * 180} cy={-568 + rnd(i, 102) * 30} r={1.6} fill="#3A322C" opacity={0.5} />
+        <circle key={i} cx={100 + rnd(i, 101) * 180} cy={-566 + rnd(i, 102) * 30} r={1.6} fill="#3A322C" opacity={0.5} />
       ))}
-      <path d={brush([[14, -526], [80, -522], [180, -524], [278, -538]], 4.5, {taper: 0.4, seed: 103})} fill={INK} />
-      <path d={brush([[8, -572], [70, -584], [170, -566], [284, -538]], 5, {taper: 0.4, seed: 104})} fill={INK} />
-      <path d={brush([[272, -534], [200, -508], [110, -490], [44, -496], [18, -512]], 5, {taper: 0.4, seed: 105})} fill={INK} />
-      <path d={brush([[16, -530], [6, -520]], 4, {seed: 106})} fill={INK} />
+      <path d={brush([[74, -522], [140, -518], [220, -520], [314, -534]], 4.5, {taper: 0.4, seed: 103})} fill={INK} />
+      <path d={brush([[70, -562], [130, -576], [220, -560], [320, -534]], 5, {taper: 0.4, seed: 104})} fill={INK} />
+      <path d={brush([[308, -530], [230, -504], [150, -488], [96, -494], [72, -510]], 5, {taper: 0.4, seed: 105})} fill={INK} />
+      <path d={brush([[76, -526], [64, -514]], 4, {seed: 106})} fill={INK} />
     </g>
   </g>
 );
