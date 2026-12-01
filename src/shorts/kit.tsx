@@ -32,6 +32,7 @@ type Shot = {
   caption?: string;
   speaker?: string;
   detail?: string;
+  detailTop?: number;
   insert?: React.FC<{frame: number; progress: number}>;
   prop?: {file: string; width: number; top: number; rotate?: number};
   soften?: boolean;
@@ -50,7 +51,7 @@ const Backdrop: React.FC<{shot: Shot; frame: number; progress: number}> = ({shot
     <div style={{
       position: 'absolute', width: 1920, height: 1080, left, top: (height - 1080 * scale) / 2,
       transform: `scale(${scale})`, transformOrigin: '0 0',
-      filter: shot.soften ? 'blur(5px) brightness(0.66)' : undefined,
+      filter: (shot.soften ?? shot.actor?.name.endsWith('-cu')) ? 'blur(5px) brightness(0.75)' : undefined,
     }}>
       <Plate name={shot.plate} f={frame} cameo={false} />
     </div>
@@ -75,6 +76,10 @@ const PortraitShot: React.FC<{shot: Shot; accent: string; hook?: string}> = ({sh
   const frame = useCurrentFrame();
   const progress = interpolate(frame, [0, shot.seconds * fps - 1], [0, 1], clamp);
   const {actor, prop, insert: Insert} = shot;
+  const anchor = actor ? (actor.top ?? 335) + castHeight(actor.name, actor.unit) : 0;
+  const portraitFade = actor?.name.endsWith('-cu')
+    ? `linear-gradient(black ${anchor - 80}px, transparent ${anchor + 32}px)`
+    : undefined;
   return (
     <AbsoluteFill style={{background: '#151414', overflow: 'hidden'}}>
       <Backdrop shot={shot} frame={frame} progress={progress} />
@@ -84,17 +89,18 @@ const PortraitShot: React.FC<{shot: Shot; accent: string; hook?: string}> = ({sh
         transform: `translateX(-50%) rotate(${prop.rotate ?? 0}deg) scale(${1 + progress * 0.06})`,
         filter: 'drop-shadow(0 20px 22px #110705aa)',
       }} />}
-      {actor && <LightMatch name={shot.plate} f={frame}>
-        <Action name={actor.name} f={frame} unit={actor.unit}
-          x={(actor.x ?? 520) - progress * 18}
-          y={(actor.top ?? 335) + castHeight(actor.name, actor.unit)}
-          flip={actor.flip} hold={actor.hold ?? 4} shadow={false} />
-      </LightMatch>}
+      {actor && <AbsoluteFill style={{maskImage: portraitFade}}>
+        <LightMatch name={shot.plate} f={frame}>
+          <Action name={actor.name} f={frame} unit={actor.unit}
+            x={(actor.x ?? 520) - progress * 18} y={anchor}
+            flip={actor.flip} hold={actor.hold ?? 4} shadow={false} />
+        </LightMatch>
+      </AbsoluteFill>}
       <AbsoluteFill style={{
         background: 'linear-gradient(180deg, #0b0b0e21, transparent 24%, transparent 58%, #110d10b0 100%)',
       }} />
       {shot.detail && <div style={{
-        position: 'absolute', top: 455, left: 75, right: 135, padding: '38px 26px',
+        position: 'absolute', top: shot.detailTop ?? 455, left: 75, right: 135, padding: '38px 26px',
         background: '#101313ed', borderLeft: `7px solid ${accent}`, textAlign: 'center',
         font: `108px/1.1 ${F.title}`, color: '#fff6e0', whiteSpace: 'pre-line',
       }}>{shot.detail}</div>}

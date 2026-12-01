@@ -3,13 +3,16 @@ import {makeShort} from './kit';
 export const ShortEp1Manners = makeShort({
   hook: "I'd want a bit of a rinse first. Just out of manners.",
   accent: '#f2bb79',
-  opening: {seconds: 2, plate: 'morgue-door-hinge-closeup', focus: 970},
+  opening: {
+    seconds: 2, plate: 'morgue-door-hinge-closeup', focus: 970,
+    actor: {name: 'des/double-take-cu', unit: 875, top: 135},
+  },
   shots: [
     {seconds: 5, plate: 'morgue', focus: 850, actor: {name: 'kolletschka/teach', unit: 1430, top: 285},
       caption: 'Vienna, 1847. Jakob Kolletschka is teaching students in the morgue.'},
     {seconds: 6, plate: 'morgue', focus: 1170, actor: {name: 'kolletschka/nick-cu', unit: 1000, top: 250},
       speaker: 'Kolletschka', caption: 'Occupational hazard. Carry on.'},
-    {seconds: 5, plate: 'morgue-reverse', focus: 1030, actor: {name: 'beryl/cackle', unit: 3450, top: 270},
+    {seconds: 5, plate: 'morgue-reverse', focus: 1030, actor: {name: 'beryl/cackle', unit: 3450, top: 270, hold: 12},
       caption: '[Beryl cackles. The room goes quiet.]'},
     {seconds: 4, plate: 'morgue-reverse', focus: 1130, actor: {name: 'beryl/mortified-cu', unit: 3800, top: 265},
       speaker: 'Beryl', caption: "I'm going to wait outside."},

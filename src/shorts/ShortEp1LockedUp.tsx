@@ -5,7 +5,7 @@ export const ShortEp1LockedUp = makeShort({
   accent: '#f2bb79',
   opening: {seconds: 2, plate: 'gates', focus: 960},
   shots: [
-    {seconds: 6, plate: 'ward-door-basin-dawn', focus: 670, actor: {name: 'semmelweis/hang-sign', unit: 1380, top: 300, x: 445},
+    {seconds: 6, plate: 'ward-door-basin-dawn', focus: 670, actor: {name: 'semmelweis/hang-sign', unit: 1380, top: 300, x: 585},
       caption: 'Semmelweis puts a basin of chlorinated lime by the Clinic 1 door.'},
     {seconds: 5, plate: 'ward-board-closeup', focus: 1000, detail: '1 in 10\n↓\n1 in 100',
       caption: 'Deaths among mothers fell from about one in ten to about one in a hundred.'},

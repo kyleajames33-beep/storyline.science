@@ -11,7 +11,7 @@ export const ShortEp1Doors = makeShort({
       detail: 'Door 1\nThe doctors', caption: 'Vienna General Hospital, 1847. Two clinics. Two very different odds.'},
     {seconds: 6, plate: 'ward', focus: 875, actor: {name: 'semmelweis/ledger-read', unit: 1550, top: 260},
       speaker: 'Semmelweis', caption: 'In Clinic 1, one mother in ten dies of childbed fever. Some months, worse.'},
-    {seconds: 5, plate: 'corridor-open', focus: 405, detail: 'Door 2\nThe midwives',
+    {seconds: 5, plate: 'corridor', focus: 1230, move: -25, detailTop: 700, detail: 'Door 2\nThe midwives',
       speaker: 'Semmelweis', caption: 'Next door, where the midwives work, far fewer.'},
     {seconds: 5, plate: 'ward-window-desk-night', focus: 1200, actor: {name: 'semmelweis/realisation-cu', unit: 1050, top: 250},
       speaker: 'Semmelweis', caption: 'Same hospital. Same city. Same mothers.'},
