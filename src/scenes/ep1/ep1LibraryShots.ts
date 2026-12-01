@@ -6,7 +6,6 @@ export type Actor = {
   shadow?: boolean;
   unit?: number;
   endUnit?: number;
-  mask?: string;
   until?: number;
   // Start and finish positions with the corresponding times in seconds.
   travel?: [number, number, number, number, number, number];
@@ -29,7 +28,7 @@ export type Shot = {
   caption?: string;
   crossOut?: string;
   detail?: boolean;
-  insert?: 'streak' | 'impact' | 'scalpel' | 'fingertip' | 'bloodstream' | 'chlorine' | 'board';
+  insert?: 'streak' | 'impact' | 'torch' | 'scalpel' | 'fingertip' | 'bloodstream' | 'chlorine' | 'board';
 };
 
 const pose = (name: string, at = 0, hold = 3, holds?: Step['holds']): Step =>
@@ -53,10 +52,9 @@ export const shots: Shot[] = [
   {
     title: 'Anna begs at Clinic 1', seconds: 5, plate: 'corridor-open', unit: 545, lead: 0.12,
     camera: [782, 536, 1.08, 765, 547, 1.15],
-    actors: [{...cast(730, 927, pose('anna/plead-arm', 0, 8, {3: 150})),
-      mask: 'inset(0 57.1% 0 0)'},
+    actors: [cast(730, 927, pose('anna/plead-arm', 0, 6, {6: 22, 7: 12})),
       left(cast(1000, 921, pose('nurse/escort', 0, 5)))],
-    missing: ['Trolley-riding Anna and revised plea drawing'],
+    missing: ['Trolley-riding Anna'],
     lines: [['anna', 'Not that one. Please. The other one.']],
     caption: 'Vienna General Hospital, 1847',
   },
@@ -69,29 +67,29 @@ export const shots: Shot[] = [
   {title: 'Main title', seconds: 4, card: ['GERM WARS', 'Episode 1 · Wash Your Hands']},
   {
     title: 'A streak over Gumbowie', seconds: 5, plate: 'yard-night', insert: 'streak',
-    camera: [950, 510, 1, 1030, 500, 1.12],
+    camera: [960, 540, 1, 1030, 526, 1.07],
   },
   {
     title: 'The pod hits the yard', seconds: 5, plate: 'yard-night-crashed', insert: 'impact',
-    camera: [1150, 590, 1.08, 1230, 610, 1.17],
+    camera: [1060, 549, 1.09, 1200, 561, 1.22],
   },
   {
-    title: 'Des approaches the pod', seconds: 5, plate: 'yard-night-crashed', unit: 410,
-    actors: [walk('des/robe-walk', 450, 949, 1110, 908, 5.5)],
-    camera: [980, 568, 1.05, 1120, 586, 1.12],
+    title: 'Des approaches the pod', seconds: 5, plate: 'yard-night-crashed', unit: 275,
+    actors: [{...walk('des/robe-walk', 483, 755, 1180, 838, 4.9), endUnit: 330}],
+    camera: [900, 551, 1.09, 1095, 575, 1.17],
   },
   {
-    title: 'You right there, mate?', seconds: 9, plate: 'yard-night-crashed', unit: 455, lead: 2,
-    actors: [cast(1110, 918, pose('des/robe-torch-call', 0, 5, {6: 22}), {name: 'des/robe-listen', at: 4.4}),
-      left(cast(1430, 920, pose('mate/crash-dazed', 1.2, 7, {3: 18})))],
-    camera: [1190, 583, 1.12, 1290, 590, 1.26],
+    title: 'You right there, mate?', seconds: 9, plate: 'yard-night-crashed', unit: 335, lead: 2, insert: 'torch',
+    actors: [cast(1090, 864, pose('des/robe-torch-call', 0, 6, {6: 55}), {name: 'des/robe-listen', at: 4.4}),
+      size(left(cast(1418, 884, pose('mate/crash-dazed', 0, 8, {1: 22, 3: 18}))), 214)],
+    camera: [1220, 580, 1.23, 1295, 587, 1.43],
     lines: [['des', 'You right there, mate?']],
   },
   {title: 'Three weeks later', seconds: 2, card: ['THREE WEEKS LATER']},
   {
     title: 'A leaf reaches for the hose', seconds: 5, plate: 'veggie-patch', unit: 410,
-    actors: [cast(770, 925, 'des/hose-water'), cast(551, 913, pose('mate/leaf-reach', 0, 6, {6: 21})),
-      cast(1320, 934, pose('craig/one-eye', 2.8, 6, {6: 20}))],
+    actors: [left(cast(1100, 883, 'des/hose-water')), cast(802, 890, pose('mate/leaf-reach', 0, 7, {6: 23})),
+      cast(1400, 929, 'craig/asleep', pose('craig/one-eye', 2.8, 6, {6: 20}))],
   },
   // Act 1. Gumbowie.
   {
@@ -230,7 +228,7 @@ export const shots: Shot[] = [
     title: 'An autopsy lesson', seconds: 4, plate: 'morgue-reverse', unit: 340,
     camera: [964, 550, 1.02, 922, 575, 1.12],
     actors: [cast(1000, 844, 'group/students-watch'), left(cast(481, 895, pose('des/hinge-inspect'))),
-      desk(cast(1720, 961, 'kolletschka/teach'))],
+      cast(1480, 896, 'kolletschka/teach')],
     layers: [fg('morgue-slab-edge', 1010, 431, 1190)],
   },
   {
@@ -272,8 +270,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Streptococcus on the blade', seconds: 10, plate: 'micro-scalpel-cliff', insert: 'scalpel',
-    camera: [1140, 490, 1.06, 1200, 503, 1.21],
-    missing: ['Microscopic blade-edge plate redo'],
+    camera: [893, 539, 1.03, 985, 560, 1.14],
     caption: 'Streptococcus. Bacteria. In 1847, nobody knew they existed.',
   },
   {
@@ -312,14 +309,20 @@ export const shots: Shot[] = [
       ['des', 'I’d want a bit of a rinse first. Just out of manners.']],
   },
   {
-    title: 'Something from the bodies', seconds: 15, plate: 'morgue-reverse', unit: 510,
-    camera: [944, 570, 1.09, 990, 570, 1.22], lead: 1.5,
-    actors: [cast(776, 945, pose('semmelweis/letter-still', 0, 6),
-      pose('semmelweis/realisation', 0.9, 6, {6: 24}), pose('semmelweis/talk-gesture-b', 11, 5)),
-      left(cast(1135, 951, 'jayden/listen', pose('jayden/realisation', 9.6, 5)))],
+    title: 'Something from the bodies', seconds: 8.9, plate: 'morgue-reverse', unit: 990,
+    camera: [970, 553, 1.04, 962, 541, 1.13], lead: 1,
+    actors: [desk(cast(911, 1298, pose('semmelweis/realisation', 0, 6, {6: 24})))],
     lines: [
       ['semmelweis', 'Something from the bodies. Particles. On our hands.'],
       ['semmelweis', 'Jakob got it from a blade. The mothers get it from us.'],
+    ],
+  },
+  {
+    title: 'The midwives never come down here', seconds: 7.5, plate: 'morgue-reverse', unit: 500,
+    camera: [951, 574, 1.11, 1007, 580, 1.23], lead: 0,
+    actors: [cast(770, 941, 'semmelweis/idle-tired', pose('semmelweis/talk-gesture-b', 5.2, 5)),
+      left(cast(1140, 948, pose('jayden/realisation', 0, 6, {6: 14}), {name: 'jayden/listen', at: 3.2}))],
+    lines: [
       ['jayden', 'Wait. The doctors are what’s killing them?', 0.6],
       ['jayden', 'And the midwives next door…'], ['semmelweis', 'Never come down here.'],
     ],
@@ -532,7 +535,7 @@ export const shots: Shot[] = [
   {
     title: 'Report, entry one', seconds: 10, plate: 'pod-door-fixed-closeup', unit: 460,
     camera: [1020, 566, 1.02, 1009, 574, 1.13],
-    actors: [cast(831, 938, 'mate/writing', pose('mate/pen-hovers', 7.3, 6)),
+    actors: [cast(831, 938, 'mate/writing', pose('mate/droop-confused', 8.7, 6)),
       left(cast(1180, 944, 'des/listen'))],
     lines: [
       ['mate', '“Report, entry one. Humans have discovered that hands should be washed.”', 0.75],
@@ -542,7 +545,8 @@ export const shots: Shot[] = [
   {
     title: 'Recommendation left blank', seconds: 5, plate: 'shed', detail: true,
     camera: [950, 532, 1.04, 993, 555, 1.13],
-    layers: [prop('mate-notebook-open', 516, 178, 895)],
+    actors: [desk(cast(488, 1113, pose('mate/pen-hovers', 0, 6, {6: 22})))],
+    unit: 618, layers: [prop('mate-notebook-open', 889, 216, 785)],
     lead: 3, lines: [['mate', '“More research needed.”']],
   },
   {
@@ -572,10 +576,9 @@ export const shots: Shot[] = [
     actors: [{...walk('des/dunny-exit', 573, 899, 762, 939, 2.6), steps: [pose('des/dunny-exit', 0, 7)]}],
   },
   {
-    title: 'He almost washes', seconds: 4, plate: 'dunny-sink-closeup', unit: 550,
+    title: 'He almost washes', seconds: 4, plate: 'dunny-sink-closeup', unit: 672,
     camera: [838, 568, 1.04, 813, 575, 1.12],
-    actors: [left(cast(1405, 1040, pose('des/think', 0, 5, {6: 20})))],
-    missing: ['Sink-free Des reach for the painted tap'],
+    actors: [left(cast(1340, 1041, pose('des/almost-washes', 0, 5, {1: 42, 9: 20, 10: 10})))],
   },
   {
     title: 'Hello, hinge', seconds: 4, plate: 'dunny', unit: 465,

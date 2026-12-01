@@ -25,8 +25,8 @@ export const LibraryInsert: React.FC<{kind: NonNullable<Shot['insert']>; f: numb
   switch (kind) {
     case 'streak':
       return <div style={{
-        position: 'absolute', top: 115 + 350 * t, left: 45 + 1390 * t, width: 320, height: 4,
-        transform: 'rotate(14deg)', opacity: Math.sin(t * Math.PI),
+        position: 'absolute', top: 40 + 635 * t, left: 370 + 1150 * t, width: 320, height: 4,
+        transform: 'rotate(29deg)', opacity: Math.sin(t * Math.PI),
         background: 'linear-gradient(90deg, transparent, #a9f5ef)', boxShadow: '0 0 24px #7de7d9',
       }} />;
     case 'impact':
@@ -34,10 +34,17 @@ export const LibraryInsert: React.FC<{kind: NonNullable<Shot['insert']>; f: numb
         opacity: interpolate(t, [0, 0.04, 0.2], [0.85, 0.35, 0], clamp),
         background: 'radial-gradient(ellipse at 76% 72%, #cff9df, transparent 70%)',
       }} />;
+    case 'torch':
+      return <div style={{
+        position: 'absolute', left: 1195, top: 554, width: 415, height: 290,
+        opacity: interpolate(f, [18, 32, 97, 130], [0, 0.55, 0.55, 0], clamp),
+        clipPath: 'polygon(0 4%, 100% 25%, 96% 100%)',
+        background: 'linear-gradient(123deg, #ffdd9f, #ffcd77a1 23%, transparent 80%)',
+      }} />;
     case 'scalpel':
       return <>
-        <Chain x={920 + 300 * t} y={303 + 63 * t} w={330} angle={15} />
-        <Chain x={1175 + 330 * t} y={358 + 69 * t} w={230} angle={16} />
+        <Chain x={492 + 360 * t} y={370 + 190 * t} w={340} angle={29} />
+        <Chain x={766 + 350 * t} y={510 + 190 * t} w={235} angle={29} />
       </>;
     case 'fingertip':
       return <>
