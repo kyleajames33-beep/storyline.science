@@ -292,6 +292,10 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   in `docs/prompts/redo-wobble.txt`). Open flags for Kyle: Jayden's jersey drawn slate/hooped not sky-blue; gum trees
   in `dairy`, `pouilly-field`, `dorset-field`; WHO emblem on `1207_model_smallpox-hunters`; beer stubby in `pod-interior*`;
   Red Cross sign on `clinic-outside`.
+- **Original sheets are NOT committed (from 2026-12-01 23:45, Kyle):** every source sheet (`NNNN_who_view_action_12f.png`,
+  mouth charts, model sheets) stays in its Drive job folder; the file name is the sheet number, so it can always be found
+  and re-cut. `docs/motion/**/*.png` is gitignored and untracked; ingest still copies them locally to cut, but only the
+  cut, compressed frames in `public/motion/` go into git. Run `python3 scripts/compress_layers.py` after each ingest.
 - **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
   live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
   lying, and leaning runs: `semmelweis/run` is 0.78).
