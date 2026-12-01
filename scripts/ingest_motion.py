@@ -11,6 +11,7 @@ for f in sorted(os.listdir(folder)):
     n, who, view, action = m.groups()
     args = ['python3', 'scripts/cut_action.py', os.path.join(folder, f), who, action, '4', '3', '--view', view]
     if loops.get((who, action)): args.append('--loop')
+    if 'closeup' in view: args += ['--anchor', 'none']  # head-and-shoulders sheets have no feet to align on
     r = subprocess.run(args, capture_output=True, text=True)
     print(n, (r.stdout or r.stderr).strip().splitlines()[-1])
 subprocess.run(['python3', 'scripts/measure_rest.py'])

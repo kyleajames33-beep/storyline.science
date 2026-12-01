@@ -1,0 +1,458 @@
+[
+ {
+  "n": 801,
+  "who": "des",
+  "action": "front-idle",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view, facing the viewer: subtle standing idle, one slow blink."
+ },
+ {
+  "n": 802,
+  "who": "des",
+  "action": "front-talk",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view: talking loop, relaxed chatty gestures. Mouth closed."
+ },
+ {
+  "n": 803,
+  "who": "des",
+  "action": "walk-away",
+  "view": "back",
+  "loop": true,
+  "desc": "Back view: walk cycle in place walking AWAY from the viewer, one full stride, easy country walk."
+ },
+ {
+  "n": 804,
+  "who": "des",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Run cycle in place: a gangly, flappy country run, one hand holding his hat on, one full stride."
+ },
+ {
+  "n": 805,
+  "who": "des",
+  "action": "sit-crate",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Sits down onto an upturned wooden crate (draw it) with a small groan, settles, hands on knees."
+ },
+ {
+  "n": 806,
+  "who": "des",
+  "action": "sit-talk",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Sitting on an upturned wooden crate (draw it): talking loop, elbows on knees. Mouth closed."
+ },
+ {
+  "n": 807,
+  "who": "des",
+  "action": "startle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jumps with fright: hat leaps off his head and lands back on, arms fly up, then he pretends he wasn't scared."
+ },
+ {
+  "n": 808,
+  "who": "des",
+  "action": "gross-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sees something disgusting: recoils, cheeks bulge, hand over mouth, swallows hard, gives a brave thumbs up."
+ },
+ {
+  "n": 809,
+  "who": "des",
+  "action": "peer-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leans forward to peer through an unseen doorway on his right, shading his eyes with one hand, curious."
+ },
+ {
+  "n": 810,
+  "who": "des",
+  "action": "step-through",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps forward and out to the right through an unseen doorway, ducking his head, ending partly out of the right side of the cell."
+ },
+ {
+  "n": 811,
+  "who": "des",
+  "action": "tumble-in",
+  "view": "34R",
+  "loop": false,
+  "desc": "Tumbles in from the left as if through a door, stumbles, catches his hat, straightens up and acts natural."
+ },
+ {
+  "n": 812,
+  "who": "des",
+  "action": "wave",
+  "view": "34R",
+  "loop": false,
+  "desc": "Friendly country wave: one big slow wave, a nod, hand drops."
+ },
+ {
+  "n": 813,
+  "who": "des",
+  "action": "proud",
+  "view": "34R",
+  "loop": false,
+  "desc": "Puffs his chest, thumbs in his belt, rocks on his heels, deeply pleased with himself (\"Should do. Probably.\")."
+ },
+ {
+  "n": 814,
+  "who": "des",
+  "action": "carry-toolbox",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place carrying a dented metal toolbox (draw it) in one hand, one full stride."
+ },
+ {
+  "n": 815,
+  "who": "mate",
+  "action": "front-idle",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view: gentle tree-like sway, one slow blink."
+ },
+ {
+  "n": 816,
+  "who": "mate",
+  "action": "front-talk",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view: talking loop (no mouth: precise little hand gestures, canopy rustles in rhythm)."
+ },
+ {
+  "n": 817,
+  "who": "mate",
+  "action": "walk-away",
+  "view": "back",
+  "loop": true,
+  "desc": "Back view: walk cycle in place walking AWAY from the viewer, careful root-like steps."
+ },
+ {
+  "n": 818,
+  "who": "mate",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Run cycle in place: awkward, enthusiastic, roots skittering, leaves streaming back, one full stride."
+ },
+ {
+  "n": 819,
+  "who": "mate",
+  "action": "startle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Startled: every leaf stands on end, eyes go huge, she freezes like a stick, then slowly relaxes."
+ },
+ {
+  "n": 820,
+  "who": "mate",
+  "action": "aussie-thumbs-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Proudly tries an Australian gesture: a very stiff, slightly wrong thumbs up held too long, then checks her notebook to see if she did it right."
+ },
+ {
+  "n": 821,
+  "who": "mate",
+  "action": "rain-delight",
+  "view": "34R",
+  "loop": false,
+  "desc": "Feels a drop of rain: looks up, arms open, leaves spreading wide to catch it, blossoms open, pure joy."
+ },
+ {
+  "n": 822,
+  "who": "mate",
+  "action": "write-fast",
+  "view": "34R",
+  "loop": true,
+  "desc": "Writing very fast in her small notebook (draw it), pencil flying, flips the page, keeps going."
+ },
+ {
+  "n": 823,
+  "who": "mate",
+  "action": "notebook-check",
+  "view": "34R",
+  "loop": false,
+  "desc": "Consults her notebook of English rules, finger running down the page, nods, closes it confidently."
+ },
+ {
+  "n": 824,
+  "who": "mate",
+  "action": "step-through",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps forward and out to the right through an unseen doorway, ducking her canopy, ending partly out of the right side of the cell."
+ },
+ {
+  "n": 825,
+  "who": "mate",
+  "action": "sit",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Settles down to sit on the ground, roots folding under her like a sitting plant; settles."
+ },
+ {
+  "n": 826,
+  "who": "mate",
+  "action": "wilt-unwell",
+  "view": "34R",
+  "loop": false,
+  "desc": "Feeling unwell (for the finale): leaves pale and droop, she sways, steadies herself with one hand on something unseen, eyes heavy."
+ },
+ {
+  "n": 827,
+  "who": "jayden",
+  "action": "front-idle",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view: relaxed idle, weight on one leg, one blink."
+ },
+ {
+  "n": 828,
+  "who": "jayden",
+  "action": "front-talk",
+  "view": "front",
+  "loop": true,
+  "desc": "Front view: talking loop, easy confident gestures. Mouth closed."
+ },
+ {
+  "n": 829,
+  "who": "jayden",
+  "action": "walk-away",
+  "view": "back",
+  "loop": true,
+  "desc": "Back view: walk cycle in place walking AWAY from the viewer, relaxed swagger."
+ },
+ {
+  "n": 830,
+  "who": "jayden",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Run cycle in place: fast, athletic footy run, one full stride."
+ },
+ {
+  "n": 831,
+  "who": "jayden",
+  "action": "sit-step",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Sits down on a step (draw a simple wooden step), elbows on knees, settles."
+ },
+ {
+  "n": 832,
+  "who": "jayden",
+  "action": "sit-talk",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Sitting on a wooden step (draw it): talking loop. Mouth closed."
+ },
+ {
+  "n": 833,
+  "who": "jayden",
+  "action": "startle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Startled: jumps back a step, hands up, then laughs at himself."
+ },
+ {
+  "n": 834,
+  "who": "jayden",
+  "action": "gross-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Grossed out: face scrunches, tongue out, shudders all over (\"Nah, that's feral\")."
+ },
+ {
+  "n": 835,
+  "who": "jayden",
+  "action": "high-five",
+  "view": "34R",
+  "loop": false,
+  "desc": "Offers a high five to his right, it connects, shakes his stinging hand, grins."
+ },
+ {
+  "n": 836,
+  "who": "jayden",
+  "action": "step-through",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps forward and out to the right through an unseen doorway, ending partly out of the right side of the cell."
+ },
+ {
+  "n": 837,
+  "who": "jayden",
+  "action": "kick-footy",
+  "view": "34R",
+  "loop": false,
+  "desc": "Drops and kicks a footy (draw it) up into the air from his hands, watches it go, pleased."
+ },
+ {
+  "n": 838,
+  "who": "jayden",
+  "action": "phone-photo",
+  "view": "34R",
+  "loop": false,
+  "desc": "Holds his phone up sideways to take a photo of something to his right, tilts it, checks the screen, impressed."
+ },
+ {
+  "n": 839,
+  "who": "beryl",
+  "action": "ground-idle",
+  "view": "34R-ground",
+  "loop": true,
+  "desc": "Standing on the ground (not perched): idle, shuffling her feet, one blink."
+ },
+ {
+  "n": 840,
+  "who": "beryl",
+  "action": "ground-hop",
+  "view": "34R-ground",
+  "loop": true,
+  "desc": "Hop-walk cycle in place on the ground, small bouncy hops."
+ },
+ {
+  "n": 841,
+  "who": "beryl",
+  "action": "take-off",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Crouches and takes off from a perch, wings opening, rising up and out of the top right of the cell."
+ },
+ {
+  "n": 842,
+  "who": "beryl",
+  "action": "land",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Flies in from the upper left and lands on a perch (perch not drawn), wobbles, settles, fluffs her feathers."
+ },
+ {
+  "n": 843,
+  "who": "beryl",
+  "action": "flutter",
+  "view": "34R-fly",
+  "loop": true,
+  "desc": "Hovering flutter in place, wings beating, anxious face."
+ },
+ {
+  "n": 844,
+  "who": "beryl",
+  "action": "laugh-into-wing",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: tries to muffle a laugh by burying her beak in one wing, shoulders shaking."
+ },
+ {
+  "n": 845,
+  "who": "beryl",
+  "action": "dawn-call",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: throws her head back and sings a proper kookaburra call, joyful, beak wide open."
+ },
+ {
+  "n": 846,
+  "who": "beryl",
+  "action": "startle",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: startled, every feather puffs out to twice her size, then slowly deflates."
+ },
+ {
+  "n": 847,
+  "who": "craig",
+  "action": "yawn",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lying down: a huge slow yawn, settles back, eyes shut."
+ },
+ {
+  "n": 848,
+  "who": "craig",
+  "action": "scratch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: scratches behind his ear with a back foot, slowly, contentedly."
+ },
+ {
+  "n": 849,
+  "who": "craig",
+  "action": "roll-over",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lying asleep, rolls slowly onto his back, paws in the air, keeps sleeping."
+ },
+ {
+  "n": 850,
+  "who": "craig",
+  "action": "unimpressed",
+  "view": "34R",
+  "loop": true,
+  "desc": "Sitting: looks at someone to his right, completely unimpressed, one slow blink, looks away."
+ },
+ {
+  "n": 851,
+  "who": "craig",
+  "action": "rump-nudge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Backs up and gives an unseen door on his right a casual shove with his rump, then wanders off as if nothing happened."
+ },
+ {
+  "n": 852,
+  "who": "craig",
+  "action": "sit-on-hinge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Plonks down to sit on something low (not drawn), shifts his weight deliberately, settles, looks innocent."
+ },
+ {
+  "n": 853,
+  "who": "craig",
+  "action": "tin-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: opens his small mint tin (draw it), looks inside at his treasures for a long fond moment, closes it gently."
+ },
+ {
+  "n": 854,
+  "who": "craig",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Run cycle in place: a surprisingly fast wombat trot, one full stride."
+ },
+ {
+  "n": 855,
+  "who": "craig",
+  "action": "dry-line",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: delivers one dry line: lifts his head slightly, says it, lowers his head again. Mouth closed (mouths are added later)."
+ },
+ {
+  "n": 856,
+  "who": "group",
+  "action": "crew-gasp",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group, all five crew side by side (Des, Mate, Jayden, Craig sitting, Beryl perched on Des's shoulder): all gasp together at something off to the right, then lean in."
+ },
+ {
+  "n": 857,
+  "who": "group",
+  "action": "crew-walk",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group walk cycle in place, all five crew walking together to the right (Beryl perched on Des's hat), one full stride."
+ }
+]

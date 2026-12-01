@@ -1,0 +1,110 @@
+JOB 05 – Episode 1 finishing kit (21 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Ep1 needs close-up dialogue (mouth charts), close-up acting beats, thumbnail art and channel key art.
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+THE LIST
+
+501 · 501_des_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – des-2d.png
+    Des Pickering, mouth chart. His hat on, normal outfit (muted slate grey-blue shirt). His bushy moustache moves with the mouth.
+
+502 · 502_jayden_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden Moala, mouth chart, in his sky-blue jersey.
+
+503 · 503_semmelweis_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C1 Semmelweis.png
+    Ignaz Semmelweis (1847), mouth chart: tired, intense young doctor, dark frock coat and cravat. Cell 11 is a rare, small, relieved smile.
+
+504 · 504_anna_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C3 Anna.png
+    Anna, the young mother, mouth chart, in her plain nightgown and grey shawl, a little pale and tired (she is in a hospital bed, but draw only head and shoulders; a pillow edge behind her is fine).
+
+505 · 505_kolletschka_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C4 Kolletschka.png
+    Professor Kolletschka, mouth chart: warm, cheerful, laugh lines, neat grey beard, sleeves rolled. Cell 11 is a big warm grin (mouth open, laughing).
+
+506 · 506_senior_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C5 1847 cast.png
+    The stern elderly Senior Physician from the cast sheet (grey mutton-chop whiskers, very fine dark frock coat), mouth chart. Cell 11 is a smug, thin-lipped smile.
+
+507 · 507_beryl_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl the young kookaburra, beak chart instead of a mouth chart. Cells: 1 beak closed; 2 beak closed, cheeks puffed; 3 beak wide open; 4 beak open, slightly smiling; 5 beak half open; 6 beak open round; 7 beak barely parted; 8 beak open, tongue visible; 9 beak open, head tilted (a chirp); 10 beak half open, worried; 11 beak closed, shy smile in the eyes; 12 beak closed, BOTH EYES CLOSED (blink).
+
+508 · 508_craig_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – craig-2d-clean.png
+    Craig the wombat, mouth chart (his gold glasses pushed up on his head, sleepy heavy eyelids in every cell). Keep his mouth movements small and slow-looking.
+
+509 · 509_mate_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – mate-2d.png
+    Mate has NO MOUTH: she acts with her seed-pod eyes, her leaves and blossoms. Draw 12 identical close-up heads of her canopy and eyes where ONLY the eyes and leaves change: 1 neutral; 2 bright curious; 3 delighted, a few white gum blossoms open; 4 confused, leaves droop; 5 alarmed, leaves fluffed out, eyes wide; 6 focused squint; 7 sad, eyes lowered, leaves hanging; 8 polite and formal, eyes half closed; 9 suspicious side-glance; 10 embarrassed, leaves curl in; 11 warm, eyes soft; 12 neutral with BOTH EYES CLOSED (blink).
+
+510 · 510_semmelweis_closeup_realisation_12f.png  (closeup)
+    Reference: REFERENCE – C1 Semmelweis.png
+    Close-up: he is reading; slowly his eyes lift, the colour drains from his face, eyes widen in horror as he understands, his lips part slightly. Frame 12 holds the horrified stare.
+
+511 · 511_semmelweis_closeup_grief_12f.png  (closeup)
+    Reference: REFERENCE – C1 Semmelweis.png
+    Close-up: holding back tears after hearing his friend has died: jaw tight, eyes glistening, one slow blink, he looks down. Very still, tiny movements.
+
+512 · 512_anna_closeup_fever_12f.png  (closeup)
+    Reference: REFERENCE – C3 Anna.png
+    Close-up, lying back on a pillow in a hospital bed: feverish, pale, damp hair stuck to her forehead, eyes flutter half open, look toward the viewer, close again. Gentle and sad, never gruesome.
+
+513 · 513_anna_closeup_beg_12f.png  (closeup)
+    Reference: REFERENCE – C3 Anna.png
+    Close-up, standing at the clinic door, frightened: eyes wide and wet, she shakes her head, mouth open pleading "Not that one. Please." (mouth open in frames 4-10).
+
+514 · 514_des_closeup_double-take_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png
+    Close-up: Des glances right casually, back to camera, then snaps back right with eyes wide and hat brim lifted, moustache bristling; holds; one blink.
+
+515 · 515_mate_closeup_pen-hovers_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png
+    Close-up over her shoulder area: she looks down at her small notebook (only its top edge visible at the bottom of the cell), the pencil in her hand hovers, doesn't write; one leaf slowly droops; she glances away, thoughtful.
+
+516 · 516_kolletschka_closeup_nick_12f.png  (closeup)
+    Reference: REFERENCE – C4 Kolletschka.png
+    Close-up of head, shoulders and raised hand: he looks at a tiny cut on his fingertip, chuckles, shakes the hand once, shrugs it off cheerfully. No blood beyond a tiny dot.
+
+517 · 517_beryl_closeup_mortified_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png
+    Close-up: Beryl has just laughed at the wrong moment: beak snaps shut, eyes go wide, her crest flattens, feathers fluff with embarrassment, she sinks lower.
+
+518 · 518_art_thumb-ep1-wash.png  (art)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – ward.jpg
+    Thumbnail key art A: Semmelweis's HORRIFIED face filling the right half of the frame, both hands raised in front of him, the hands greyish and faintly smudged, a dark hospital ward glowing behind him (one lamp). Big, bold, high contrast. Leave the LEFT THIRD empty and dark for big words to be added later.
+
+519 · 519_art_thumb-ep1-doors.png  (art)
+    Reference: REFERENCE – corridor.jpg
+    Thumbnail key art B: a dark 1847 hospital corridor with TWO tall wooden doors side by side: the left door glows ominous red from the gap beneath and around its edges, the right door is warm and safe. Strong, simple composition, readable at phone size. Leave the TOP THIRD empty for words. No people.
+
+520 · 520_art_thumb-ep1-beryl.png  (art)
+    Reference: REFERENCE – beryl-2d.png, REFERENCE – morgue.jpg
+    Thumbnail key art C: Beryl the kookaburra's MORTIFIED face large in the foreground right (beak clamped shut, eyes huge), a dark stone morgue behind her lit by one lantern (no bodies, just a sheet-covered slab in shadow). Leave the LEFT THIRD empty for words.
+
+521 · 521_art_key-art-crew.png  (art)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png, REFERENCE – gumbowie.jpg
+    Channel key art (banner): the whole crew in Des's yard at golden hour standing in front of the crashed pod, its wooden door swung open and spilling cool blue light from a misty 1847 Vienna street. Left to right: Craig sitting, Des with hands on hips, Mate holding her notebook, Jayden grinning, Beryl perched on the pod. Wide, warm, inviting. Leave a band across the TOP QUARTER empty for the channel name.

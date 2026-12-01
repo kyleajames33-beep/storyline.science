@@ -1,0 +1,178 @@
+JOB 07 – Episode 2 sets & props (London 1854) (39 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 2: cholera in Soho, 1854. Each new angle of an existing set must look like the SAME place as its reference: same buildings, materials, lamps and colours.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+701 · 701_bg_broadstreet-reverse.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    The same foggy Broad Street, 1854, camera turned to look the other way down the street: shuttered windows, chalk crosses on some doors, gas lamps glowing through thick yellow fog, wet cobbles. The pump is now behind camera (not visible).
+
+702 · 702_bg_pump-closeup.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    Close-up of the Broad Street iron pump (same pump as the reference) with its long curved handle, a dribble of water from the spout, wet stone trough, fog behind. Hero object, slightly ominous.
+
+703 · 703_bg_pump-closeup-nohandle.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    EXACTLY the same framing as pump-closeup, but the handle has been removed: an empty socket with a bolt hole where it was. Calm, final.
+
+704 · 704_bg_doorway-chalk.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    A narrow Soho front door in the fog with a rough white chalk cross on it, a cracked doorstep, a dim lit window beside it. Room for a figure to stand at the door.
+
+705 · 705_bg_number-40.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    The doorway of number 40 Broad Street in fog: an old brick house front, a small iron grating in the pavement beside the step (a cesspit cover), and the well-head of the pump a few steps away. Ordinary-looking, quietly sinister.
+
+706 · 706_bg_snowroom-map-closeup.png  (bg)
+    Reference: REFERENCE – snowroom.png
+    Close-up across Snow's candlelit desk (same room as the reference): a large hand-drawn street map spread out, a candle, an inkwell and pen, a list of names. The map shows only streets and a tiny pump symbol in the middle: NO marks, bars or words on it (they are added later).
+
+707 · 707_bg_brewery-yard.png  (bg)
+    Reference: REFERENCE – brewery.png
+    The Lion Brewery yard on Broad Street in daylight fog: stacked barrels, a dray cart, a big arched brewery doorway with warm light. Same style and colours as the reference.
+
+708 · 708_bg_workhouse.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    The Poland Street workhouse, 1854: a long plain grim brick building behind iron railings, its own small well pump in the yard, fog. No people.
+
+709 · 709_bg_hampstead-cottage.png  (bg)
+    Reference: REFERENCE – gumbowie.png
+    A pretty cottage window in Hampstead, 1854, with open green fields and clean air beyond, morning sun: a bottle of water and a glass on the sill. Gentle, which makes it sadder.
+
+710 · 710_bg_boardroom-rafters.png  (bg)
+    Reference: REFERENCE – boardroom.png
+    The same Board room as the reference seen from high up in the rafters looking down on the long table and armchairs (Beryl's view), dark beams in the foreground.
+
+711 · 711_bg_boardroom-window.png  (bg)
+    Reference: REFERENCE – boardroom.png
+    The Board room's tall window seen from inside (same room as the reference), looking down onto the foggy street with the pump visible below. Room for a figure to stand at the window.
+
+712 · 712_bg_committee-room.png  (bg)
+    Reference: REFERENCE – boardroom.png
+    A plainer, colder government committee room, 1854: a long green-baize table piled with papers and reports, hard chairs, grey daylight through tall windows. Bureaucratic, not grand.
+
+713 · 713_bg_snow-front-door.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    John Snow's front door in the evening, months later: a neat Georgian door with a brass knocker, a lit fanlight above, a gas lamp nearby, light rain. Room for a figure on the step.
+
+714 · 714_bg_thames-great-stink.png  (bg)
+    Reference: REFERENCE – sewers.png
+    London, the summer of 1858: the brown, foul River Thames under a hazy yellow sun, the Houses of Parliament with heavy curtains hanging in the windows, heat haze and flies. Disgusting but beautiful painting.
+
+715 · 715_bg_pod-interior.png  (bg)
+    Reference: REFERENCE – shed-open.png
+    Inside the crashed pod (the same riveted copper pod as the reference, seen from INSIDE): a cramped round cabin with curved riveted walls, a small cupboard door hanging open, odd alien dials Des has patched with Australian bits (gaffer tape, a stubby holder), the wooden door on the right. Warm light. Room for the crew.
+
+716 · 716_bg_pod-interior-door-london.png  (bg)
+    Reference: REFERENCE – shed-open.png, REFERENCE – broadstreet.png
+    EXACTLY the same framing as pod-interior, but the wooden door stands open onto foggy Broad Street with the pump in the gaslit fog; cold yellow fog light spills into the warm cabin.
+
+717 · 717_bg_gumbowie-tap-septic.png  (bg)
+    Reference: REFERENCE – gumbowie.png
+    Des's place in Gumbowie, late afternoon: an old outdoor tap on a post over a dusty patch, and a few metres away a round concrete septic tank lid in the dirt. Same palette as the reference.
+
+718 · 718_bg_under-house.png  (bg)
+    Reference: REFERENCE – gumbowie.png
+    Under Des's raised weatherboard house: a low crawl space with stumps, pipes and an old oil can, sunlight in stripes through the gaps. Room for a man lying on his side.
+
+719 · 719_prop_pump-handle.png  (prop)
+    Reference: REFERENCE – broadstreet.png
+    The long curved iron pump handle from the Broad Street pump, on its own.
+
+720 · 720_prop_pump-pin.png  (prop)
+    Reference: REFERENCE – broadstreet.png
+    A tiny old iron pin (a short bolt with a ring head) that held the pump handle on, on its own, close up.
+
+721 · 721_prop_clothes-peg.png  (prop)
+    Reference: REFERENCE – gumbowie.png
+    A plain old wooden clothes peg with a metal spring.
+
+722 · 722_prop_snow-map.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    Snow's hand-drawn street map of Soho on a large sheet of paper, streets and a tiny pump symbol only. NO marks, bars or words.
+
+723 · 723_prop_water-glass.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    A small 1850s drinking glass of perfectly clear water.
+
+724 · 724_prop_name-list.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    A long handwritten list of names on paper (unreadable scribble), slightly curled.
+
+725 · 725_prop_spanner.png  (prop)
+    Reference: REFERENCE – broadstreet.png
+    An old heavy iron spanner.
+
+726 · 726_prop_wooden-bucket.png  (prop)
+    Reference: REFERENCE – broadstreet.png
+    A small wooden bucket with an iron band and rope handle, a little water slopping.
+
+727 · 727_prop_tankard.png  (prop)
+    Reference: REFERENCE – brewery.png
+    A pewter beer tankard with foam on top.
+
+728 · 728_prop_microscope.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    An 1850s brass microscope.
+
+729 · 729_prop_report-pages.png  (prop)
+    Reference: REFERENCE – boardroom.png
+    A thick government report with a red ribbon, a few loose pages fanning out (unreadable text).
+
+730 · 730_fg_broadstreet-lamppost.png  (fg)
+    Reference: REFERENCE – broadstreet.png
+    Foreground layer: a black iron gas lamp post with a glowing lamp running up the LEFT edge of the frame, top to bottom, wisps of fog around it.
+
+731 · 731_fg_boardroom-chairback.png  (fg)
+    Reference: REFERENCE – boardroom.png
+    Foreground layer: the top of a red leather armchair and a decanter on a side table entering from the bottom-right corner.
+
+732 · 732_fg_brewery-barrels.png  (fg)
+    Reference: REFERENCE – brewery.png
+    Foreground layer: two stacked wooden barrels entering from the bottom-left corner.
+
+733 · 733_bg_micro-water.png  (bg)
+    Reference: REFERENCE – snowroom.png
+    Microscopic world: inside a drop of water, a vast clear blue-green ocean with drifting specks and soft light rays. No germs (they are added separately).
+
+734 · 734_bg_micro-gut.png  (bg)
+    Reference: REFERENCE – snowroom.png
+    Microscopic world: the inside of a small intestine as a soft pink landscape of finger-like villi swaying like a strange forest, wet and glistening. No germs. Not gory.
+
+735 · 735_bg_cesspit-cutaway.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    A cutaway view underground at number 40: on the left a brick cesspit with cracked bricks, on the right the brick shaft of the well, and between them soil with a thin dark trickle seeping from one to the other. Clear and diagrammatic but painterly. No germs.
+
+736 · 736_prop_vibrio.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    One cartoon cholera bacterium (Vibrio cholerae): a small curved comma-shaped rod with one long whip tail, sickly yellow-green, glossy, with mean little eyes. Scientifically shaped.
+
+737 · 737_art_thumb-ep2-pump.png  (art)
+    Reference: REFERENCE – broadstreet.png
+    Thumbnail key art A: the old iron Broad Street pump glowing sickly green in thick fog, a drip from the spout falling. Bold and simple, readable at phone size. Leave the LEFT THIRD empty for words.
+
+738 · 738_art_thumb-ep2-map.png  (art)
+    Reference: REFERENCE – snowroom.png
+    Thumbnail key art B: Snow's street map seen close, with dozens of small RED marks swarming around one pump in the middle, candlelight. No words or numbers. Leave the TOP THIRD clear.
+
+739 · 739_art_thumb-ep2-des.png  (art)
+    Reference: REFERENCE – des-2d.png, REFERENCE – broadstreet.png
+    Thumbnail key art C: Des holding his hat over his nose, eyes watering, face filling the right half of the frame, the foggy pump behind him. Leave the LEFT THIRD empty for words.
