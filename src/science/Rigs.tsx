@@ -3,7 +3,7 @@ import {getStaticFiles, random} from 'remotion';
 
 type Rig = {x: number; y: number; f: number; s?: number; angle?: number; phase?: number};
 
-const useProp = (name: string) => getStaticFiles().find((file) => file.name === `props/${name}.png`)?.src;
+const propSource = (name: string) => (getStaticFiles() ?? []).find((file) => file.name === `props/${name}.png`)?.src;
 const eyeShut = (f: number, phase: number) => ((f + phase + 18) % 83 + 83) % 83 < 5;
 
 const Flecks: React.FC<{count?: number; rx: number; ry: number; color: string}> = ({count = 35, rx, ry, color}) => (
@@ -20,11 +20,12 @@ const Flecks: React.FC<{count?: number; rx: number; ry: number; color: string}> 
 // The texture is a horizontal strip of six beads, with the lead bead on the left.
 export const Strep: React.FC<Rig & {beads?: number}> = ({x, y, f, s = 1, angle = 0, phase = 0, beads = 6}) => {
   const id = useId();
-  const art = useProp('strep-chain');
+  const art = propSource('strep-chain');
   const blink = eyeShut(f, phase);
   return (
     <g transform={`translate(${x} ${y + Math.sin(f / 12 + phase) * 8}) rotate(${angle}) scale(${s})`}>
       <defs>
+        <clipPath id={`${id}-bead`}><circle r="41" /></clipPath>
         <radialGradient id={id} cx=".28" cy=".23" r=".84">
           <stop stopColor="#e8ad9d" /><stop offset=".39" stopColor="#a76299" /><stop offset="1" stopColor="#382047" />
         </radialGradient>
@@ -35,9 +36,11 @@ export const Strep: React.FC<Rig & {beads?: number}> = ({x, y, f, s = 1, angle =
         const painted = i === 0 ? 120 : 449 + ((i - 1) % 4) * 149;
         return <g key={i} transform={`translate(${i * 71} ${bend * (5 + i * 2)}) rotate(${bend * 9})`}>
           <circle r="44" stroke="#2d1831" strokeWidth="4" fill={`url(#${id})`} />
-          {art && <svg x={-42} y={-43} width={84} height={86} viewBox={` ${painted - 81} 428 162 162`}>
-            <image href={art} width={1024} height={1024} />
-          </svg>}
+          {art && <g clipPath={`url(#${id}-bead)`}>
+            <svg x={-46} y={-46} width={92} height={92} viewBox={`${painted - 81} 428 162 162`}>
+              <image href={art} width={1024} height={1024} />
+            </svg>
+          </g>}
           {!art && <Flecks rx={39} ry={39} color="#e3a687" />}
           {i === 0 && (!art || blink) && <>
             {blink && <path d="M-34 0 Q-12 -12 4 2 Q19 -10 32 -4 L27 17 L-25 19Z" fill="#663554" />}
@@ -52,7 +55,7 @@ export const Strep: React.FC<Rig & {beads?: number}> = ({x, y, f, s = 1, angle =
 
 export const Cholera: React.FC<Rig> = ({x, y, f, s = 1, angle = 0, phase = 0}) => {
   const id = useId();
-  const art = useProp('vibrio');
+  const art = propSource('vibrio');
   const time = f + phase;
   const tail = Array.from({length: 12}, (_, i) => {
     const dx = i * 11;

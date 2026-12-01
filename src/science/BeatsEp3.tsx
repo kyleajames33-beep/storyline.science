@@ -42,7 +42,8 @@ const Tissue: React.FC<{f: number; tint?: string}> = ({f, tint = '#5A1E22'}) => 
 const Poster: React.FC<{x: number; y: number; s?: number; o?: number; a?: number; glow?: number}> = ({x, y, s = 1, o = 1, a = 0, glow = 0}) => (
   <g transform={`translate(${x} ${y}) rotate(${a}) scale(${s})`} opacity={o}>
     {glow > 0 && <rect x={-110} y={-140} width={220} height={280} rx={10} fill="#FFE68A" opacity={0.35 * glow} />}
-    <rect x={-90} y={-120} width={180} height={240} fill="#EADBB4" stroke="#5A4228" strokeWidth={6} />
+    <path d="M-88-122L87-117 91 118-85 123Z" fill="#eadbb4" stroke="#59402f" strokeWidth={6} />
+    <path d="M-77-108H76V107H-75Z" fill="none" stroke="#9d744f" strokeWidth={1.8} />
     <text x={0} y={-70} textAnchor="middle" fontFamily="Anton, 'Archivo Black', sans-serif" fontSize={46} fill="#5A2418">WANTED</text>
     <path d={poxBody} transform="translate(0 6)" fill="#b99162" stroke="#3A2418" strokeWidth={5} />
     <path d="M -26 -4 C -10 -16 10 -16 26 -4 L 26 16 C 10 28 -10 28 -26 16 Z" fill="#3A2418" opacity={0.5} />
@@ -50,6 +51,7 @@ const Poster: React.FC<{x: number; y: number; s?: number; o?: number; a?: number
   </g>
 );
 
+const FEATURE_POSTER = 3;
 const WALL_POSTERS: [number, number, number][] = [[260, 180, -6], [620, 181, 4], [1010, 175, -3], [1420, 179, 5], [1715, 200, -4], [1240, 880, 4], [1510, 887, -3], [1740, 865, 2]];
 
 // ===================== Ep3 beat A: cowpox, the sheriffs, and the WANTED posters (≈20 s) =====================
@@ -71,7 +73,7 @@ export const BeatPosters: React.FC<{duration?: number}> = ({duration = 600}) => 
           const caught = interpolate(f, [330 + i * 6, 360 + i * 6], [0, 1], clamp);
           const gone = cleared;
           return <g key={i} opacity={1 - gone}>
-            <Pox x={x} y={p.y} s={1.1} a={Math.sin(f / 20 + i) * 8} f={f} caught={caught} />
+            <Pox x={x} y={p.y} s={i === 0 ? 1.85 : 1.2} a={Math.sin(f / 20 + i) * 8} f={f} caught={caught} />
             {Array.from({length: 4}).map((_, k) => {
               const tx = x + (k % 2 ? 40 : -40), ty = p.y + (k < 2 ? -40 : 40);
               const sx = 560 + k * 30, sy = 540 + (k - 2) * 60;
@@ -82,7 +84,7 @@ export const BeatPosters: React.FC<{duration?: number}> = ({duration = 600}) => 
         <g opacity={wbcIn}>
           <WBC x={-200 + wbcIn * 720} y={540} s={1.5} look={study * 10} f={f} />
           {/* the sheriff studies a cowpox and prints its outline */}
-          <Poster x={520 + 220} y={540 - 260 * study} s={0.6 * study} o={study * (1 - cleared)} />
+          <Poster x={520 + 220} y={540 - 260 * study} s={0.92 * study} o={study * (1 - cleared)} />
         </g>
         {WALL_POSTERS.map(([x, y, a], i) => <Poster key={i} x={x} y={y} s={0.55} a={a} o={postersUp(i)} />)}
       </svg>
@@ -104,12 +106,12 @@ export const BeatKnowYou: React.FC<{duration?: number}> = ({duration = 330}) => 
     <MateEye f={frame} dur={duration}>
       <Tissue f={f} tint="#3A1418" />
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
-        {WALL_POSTERS.map(([x, y, a], i) => <Poster key={i} x={x} y={y} s={0.55} a={a} glow={glow} />)}
+        {WALL_POSTERS.map(([x, y, a], i) => <Poster key={i} x={x} y={y} s={0.55 + (i === FEATURE_POSTER ? glow * 0.25 : 0)} a={a} glow={glow} />)}
         {pox.map((p, i) => {
           const x = Math.max(1100 + i * 120, p.x0 - f * 9);
           const caught = i === 0 ? 0 : interpolate(f, [130 + i * 5, 160 + i * 5], [0, 1], clamp);
           return <g key={i}>
-            <Pox x={x} y={p.y} s={1.15} evil f={f} caught={caught * 0.8} hands={i === 0 ? hands : 0} a={i === 0 ? 0 : Math.sin(f / 15 + i) * 10} />
+            <Pox x={x} y={p.y} s={i === 0 ? 1.55 : 1.15} evil f={f} caught={caught * 0.8} hands={i === 0 ? hands : 0} a={i === 0 ? 0 : Math.sin(f / 15 + i) * 10} />
             {i > 0 && Array.from({length: 5}).map((_, k) => {
               const tx = x + Math.cos(k * 1.3) * 50, ty = p.y + Math.sin(k * 1.3) * 44;
               const sx = 960 + (k - 2) * 200, sy = k % 2 ? 160 : 940;
@@ -117,8 +119,6 @@ export const BeatKnowYou: React.FC<{duration?: number}> = ({duration = 330}) => 
             })}
           </g>;
         })}
-        {/* the lead smallpox stares at a poster of itself */}
-        <Poster x={1420} y={179} s={0.55 + glow * 0.25} a={5} glow={glow} />
       </svg>
       <Caption f={f} at={190} text="Second time round, the body is ready." sub="That's what a vaccine does." />
     </MateEye>

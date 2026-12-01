@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {F, loadFonts} from '../brand/fonts';
+import {ThumbEp1Doors, ThumbEp1Morgue, ThumbEp2Pump, ThumbEp2Smell} from '../brand/Thumbs';
 import {Grain} from '../brand/Paint';
 import {Plate} from '../scene/Plate';
 import {SnowMap} from '../scenes/ep2/SnowMap';
@@ -11,7 +12,11 @@ loadFonts();
 type ArtContext = {keys: () => string[]; (key: string): string};
 declare const require: {context: (folder: string, recursive: boolean, pattern: RegExp) => ArtContext};
 const newArt = require.context('../../docs/art', false, /^\.\/\d{3}_art_thumb-.*\.png$/);
-const mockups = require.context('../../docs/art/thumbs', false, /^\.\/Thumb.*\.png$/);
+const mockupImages = require.context('../../docs/art/thumbs', false, /^\.\/Thumb.*\.png$/);
+
+const mockups = {
+  ThumbEp1Doors, ThumbEp1Morgue, ThumbEp2Pump, ThumbEp2Smell,
+};
 
 type Anchor = 'left' | 'right' | 'top';
 type Concept = {
@@ -21,7 +26,7 @@ type Concept = {
   accent: string;
   anchor: Anchor;
   sizes: number[];
-  mockup?: string;
+  mockup?: keyof typeof mockups;
   fallback?: 'wash' | 'map' | 'lancet' | 'cow' | 'horn';
   mockupAnchor?: Anchor;
 };
@@ -43,6 +48,18 @@ const Portrait: React.FC<{src: string; x: number; y: number; width: number; flip
     filter: 'drop-shadow(0 6px 10px #201724) drop-shadow(6px -4px 6px #eab57688)'}} />
 );
 
+const Palm: React.FC<{x: number; y: number; angle: number; flip?: boolean}> = ({x, y, angle, flip}) => (
+  <g transform={`translate(${x} ${y}) rotate(${angle}) scale(${flip ? -1 : 1} 1)`}>
+    <path d="M-58 359Q-72 243-73 195-104 151-135 101-155 71-137 61-122 52-100 76l27 36-19-117q-4-27 13-30 19-3 25 23l27 92-9-130q-2-30 18-29 17 0 19 22L11 65 32-43q7-27 26-19 17 9 12 29L55 76l31-76q11-22 28-14 15 6 6 28L98 124q-12 38-44 74-15 30 2 161Z"
+      fill="url(#thumb-palm)" stroke="#503539" strokeWidth="9" strokeLinejoin="round" />
+    <path d="M-55 129q33-23 56 13m-33 38q22-39 71-40m-30-24q-27-5-47-23M-60 233q43 5 89-9"
+      fill="none" stroke="#9e6d60" strokeWidth="7" opacity=".68" strokeLinecap="round" />
+    <path d="M-63-18l27 104M-15-57l12 119m45-81l-15 92m72-53L74 91"
+      fill="none" stroke="#ffe0b1" strokeWidth="6" opacity=".64" strokeLinecap="round" />
+    <path d="M-82 113q44 18 75 61-25 17-75-5m109-59q58-29 53-4-6 35-45 29Z" fill="#ad856e" opacity=".45" />
+  </g>
+);
+
 const PlaceholderArt: React.FC<{kind: NonNullable<Concept['fallback']>}> = ({kind}) => {
   if (kind === 'map') return <SnowMap variant="thumbnail" />;
   const wash = kind === 'wash';
@@ -50,13 +67,18 @@ const PlaceholderArt: React.FC<{kind: NonNullable<Concept['fallback']>}> = ({kin
   const lancet = kind === 'lancet';
   return (
     <AbsoluteFill>
-      <Plate name={wash ? 'ward-bedside-night' : 'shed-open'} f={32} />
+      <Plate name={wash ? 'ward-bedside-night' : cow ? 'gumbowie' : 'yard-verandah'} f={32} />
       <AbsoluteFill style={{background: wash ? 'radial-gradient(ellipse at 73% 49%, #7f53323e, #1c1915bd 77%)'
         : 'radial-gradient(ellipse at 60% 49%, #d0984c70, #36222ddd 80%)'}} />
       {wash && <>
-        <Portrait src="rig/semmelweis/shout.png" x={974} y={224} width={925} flip />
-        <Portrait src="rig/des/arms/p05.svg" x={890} y={625} width={430} flip />
-        <Portrait src="rig/des/arms/p05.svg" x={1510} y={622} width={420} />
+        <Portrait src="rig/semmelweis/shout.png" x={1000} y={248} width={840} flip />
+        <svg width="1920" height="1080" style={{position: 'absolute'}}>
+          <defs><linearGradient id="thumb-palm" x2=".63" y2="1">
+            <stop stopColor="#efc393" /><stop offset=".53" stopColor="#b68c78" /><stop offset="1" stopColor="#704f48" />
+          </linearGradient></defs>
+          <Palm x={1070} y={565} angle={-21} />
+          <Palm x={1740} y={554} angle={24} flip />
+        </svg>
       </>}
       {lancet && <>
         <Portrait src="rig/jayden-34/o.png" x={85} y={271} width={750} />
@@ -66,7 +88,7 @@ const PlaceholderArt: React.FC<{kind: NonNullable<Concept['fallback']>}> = ({kin
             fill="url(#arm-skin)" stroke="#4e2b29" strokeWidth="14" />
           <path d="M1900 798C1550 657 1320 616 1110 632" stroke="#ffcca2" strokeWidth="11" opacity=".55" fill="none" strokeLinecap="round" />
         </svg>
-        <Img src={staticFile('props/scalpel.png')} style={{position: 'absolute', left: 650, top: 340, width: 550, transform: 'rotate(-20deg)',
+        <Img src={staticFile('props/scalpel.png')} style={{position: 'absolute', left: 950, top: 238, width: 485, transform: 'rotate(141deg)',
           filter: 'drop-shadow(0 6px 24px #f3ba6d8a)'}} />
       </>}
       {cow && <svg width="1920" height="1080" style={{position: 'absolute'}}>
@@ -110,22 +132,21 @@ export const KeyArtThumbnail: React.FC<{id: string; artSrc?: string; safeArea?: 
   const match = newArt.keys().sort().reverse().find((file) => new RegExp(`_art_${concept.art}\\.png$`).test(file));
   const keyArt = artSrc || (match && newArt(match));
   const mockup = !keyArt && concept.mockup;
+  const CleanMockup = mockup ? mockups[mockup] : undefined;
   const anchor = mockup ? concept.mockupAnchor ?? concept.anchor : concept.anchor;
   const left = anchor === 'left';
   const top = anchor === 'top';
   const direction = top ? '180deg' : left ? '90deg' : '270deg';
-  // Existing mock-ups have words baked in. Cover that area before setting the packaging copy.
+  // Blend the existing PNG away from its baked lettering into the same artwork rendered without words.
   return (
     <AbsoluteFill style={{background: '#201724', overflow: 'hidden'}}>
       {keyArt ? <Img src={keyArt} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: top ? '50% 34%' : '50% 50%'}} />
-        : mockup ? <Img src={mockups(`./${mockup}.png`)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-        : <PlaceholderArt kind={concept.fallback ?? 'wash'} />}
-      <AbsoluteFill style={{background: mockup ? undefined : `linear-gradient(${direction}, #211323dc, #20142260 31%, transparent 60%)`}} />
-      {mockup && <div style={{position: 'absolute', [left ? 'left' : 'right']: 0, top: 0, width: concept.id === 'KeyThumbEp2Des' ? 1090 : 920,
-        height: concept.id === 'KeyThumbEp1Beryl' ? 655 : 455,
-        background: `radial-gradient(ellipse at ${left ? '27%' : '73%'} 14%, #3d292e, #241b24 68%, #241b24e8 100%)`,
-        borderBottomLeftRadius: left ? 0 : 82, borderBottomRightRadius: left ? 82 : 0,
-        boxShadow: '0 11px 40px #16101ab8'}} />}
+        : mockup && CleanMockup ? <>
+          <CleanMockup showWords={false} />
+          <Img src={mockupImages(`./${mockup}.png`)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover',
+            maskImage: `linear-gradient(${left ? '90deg' : '270deg'}, transparent 47%, black 58%)`}} />
+        </> : <PlaceholderArt kind={concept.fallback ?? 'wash'} />}
+      <AbsoluteFill style={{background: `linear-gradient(${direction}, #211323dc, #20142260 31%, transparent 60%)`}} />
       <div style={{position: 'absolute', top: top ? 63 : mockup ? 75 : 143, left: top || left ? 97 : undefined, right: top || !left ? 97 : undefined,
         display: 'flex', flexDirection: top ? 'row' : 'column', justifyContent: top ? 'center' : undefined, gap: top ? 39 : 5,
         textAlign: left ? 'left' : 'right', alignItems: top ? 'baseline' : undefined, fontFamily: F.title, lineHeight: 1.1}}>

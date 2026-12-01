@@ -38,7 +38,7 @@ const Zoom: React.FC<{x: number; y: number; z: number; children: React.ReactNode
 );
 
 // ---------- Ep1 A: two doors, one deadly ----------
-export const ThumbEp1Doors: React.FC = () => (
+export const ThumbEp1Doors: React.FC<{showWords?: boolean}> = ({showWords = true}) => (
   <AbsoluteFill style={{background: '#111'}}>
     <Zoom x={760} y={470} z={1.35}><Corridor f={40} /></Zoom>
     {/* Clinic 1 door bleeds red light */}
@@ -46,12 +46,12 @@ export const ThumbEp1Doors: React.FC = () => (
     <AbsoluteFill style={{background: 'radial-gradient(circle at 30% 66%, rgba(255,60,40,0.35) 0%, rgba(0,0,0,0) 22%)'}} />
     <Vignette o={0.6} />
     <Head src="rig/jayden-34/o.png" w={753} h={975} x={1290} y={300} height={800} flip />
-    <Words lines={[{t: "DON'T PICK", size: 130}, {t: 'DOOR 1', c: '#FF4A36', size: 200}]} x={60} y={30} rot={-4} />
+    {showWords && <Words lines={[{t: "DON'T PICK", size: 130}, {t: 'DOOR 1', c: '#FF4A36', size: 200}]} x={60} y={30} rot={-4} />}
   </AbsoluteFill>
 );
 
 // ---------- Ep1 B: Beryl mortified, the morgue, villains crawling ----------
-export const ThumbEp1Morgue: React.FC = () => (
+export const ThumbEp1Morgue: React.FC<{showWords?: boolean}> = ({showWords = true}) => (
   <AbsoluteFill style={{background: '#111'}}>
     <Zoom x={1100} y={520} z={1.2}><Morgue f={20} /></Zoom>
     <AbsoluteFill style={{background: 'rgba(20,10,40,0.35)'}} />
@@ -62,7 +62,7 @@ export const ThumbEp1Morgue: React.FC = () => (
     </svg>
     <Vignette o={0.7} />
     <Head src="rig/beryl-mort/wide.png" w={999} h={939} x={-40} y={210} height={880} />
-    <Words lines={[{t: 'THEY', size: 170}, {t: "DIDN'T", size: 170}, {t: 'WASH', c: '#B98CFF', size: 220}]} x={1180} y={30} align="right" rot={3} />
+    {showWords && <Words lines={[{t: 'THEY', size: 170}, {t: "DIDN'T", size: 170}, {t: 'WASH', c: '#B98CFF', size: 220}]} x={1180} y={30} align="right" rot={3} />}
   </AbsoluteFill>
 );
 
@@ -123,16 +123,16 @@ const FoggyStreet: React.FC<{glow?: string}> = ({glow = '#8BFF6A'}) => (
   </svg>
 );
 
-export const ThumbEp2Pump: React.FC = () => (
+export const ThumbEp2Pump: React.FC<{showWords?: boolean}> = ({showWords = true}) => (
   <AbsoluteFill style={{background: '#111'}}>
     <FoggyStreet />
     <Vignette o={0.6} />
     <Head src="rig/des-34/o.png" w={909} h={645} x={-90} y={380} height={700} />
-    <Words lines={[{t: "DON'T", size: 190}, {t: 'DRINK IT', c: '#9CFF6E', size: 190}]} x={60} y={30} rot={-3} />
+    {showWords && <Words lines={[{t: "DON'T", size: 190}, {t: 'DRINK IT', c: '#9CFF6E', size: 190}]} x={60} y={30} rot={-3} />}
   </AbsoluteFill>
 );
 
-export const ThumbEp2Smell: React.FC = () => (
+export const ThumbEp2Smell: React.FC<{showWords?: boolean}> = ({showWords = true}) => (
   <AbsoluteFill style={{background: '#111'}}>
     <FoggyStreet glow="#B6F06A" />
     {/* a magnified water drop under the spout, full of Vibrio */}
@@ -146,7 +146,7 @@ export const ThumbEp2Smell: React.FC = () => (
     </svg>
     <Vignette o={0.6} />
     <Head src="rig/mate/alarmed.png" w={1428} h={1305} x={-150} y={250} height={860} />
-    <Words lines={[{t: "IT'S NOT", size: 160}, {t: 'THE SMELL', c: '#9CFF6E', size: 160}]} x={1060} y={40} align="right" rot={3} />
+    {showWords && <Words lines={[{t: "IT'S NOT", size: 160}, {t: 'THE SMELL', c: '#9CFF6E', size: 160}]} x={1060} y={40} align="right" rot={3} />}
   </AbsoluteFill>
 );
 

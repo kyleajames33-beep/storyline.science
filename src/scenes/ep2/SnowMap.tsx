@@ -6,36 +6,43 @@ import houses from './snow-houses.json';
 
 loadFonts();
 
-const pump = {x: 648, y: 406};
+// Clockwise rotation of the 1855 parish map, with secondary alleys simplified.
+const pump = {x: 618, y: 406};
 const roads = [
-  {d: 'M0 98Q406 107 759 95L1230 89', width: 47},
-  {d: 'M0 407Q500 409 825 407L1230 409', width: 48},
-  {d: 'M0 691L366 709L748 702L909 725L1230 718', width: 41},
-  {d: 'M217 99L222 240L218 409L234 701', width: 38},
-  {d: 'M522 95L531 285L530 409L545 708', width: 39},
-  {d: 'M641 406L684 700', width: 43},
-  {d: 'M895 97L894 409L907 725', width: 50},
-  {d: 'M1154 91L1155 408L1154 716', width: 36},
-  {d: 'M218 240L523 222', width: 30},
-  {d: 'M537 515L657 501', width: 30},
-  {d: 'M677 565L1152 565', width: 43},
-  {d: 'M367 406L376 706', width: 32},
-  {d: 'M908 249L1155 234', width: 34},
+  {d: 'M0 38L209 40L727 42', width: 39},
+  {d: 'M411 411Q630 403 725 393L967 379', width: 42},
+  {d: 'M967 379L1107 367', width: 26},
+  {d: 'M0 627L193 594L413 556L646 526L775 524L956 520', width: 31},
+  {d: 'M207 42L199 146L237 382L289 575', width: 33},
+  {d: 'M404 139L411 411L432 551', width: 33},
+  {d: 'M642 404L655 526L714 754', width: 33},
+  {d: 'M730 0L722 156L716 393', width: 36},
+  {d: 'M955 153L967 379L978 577L1010 760', width: 30},
+  {d: 'M1100 0L1107 367L1106 692', width: 34},
+  {d: 'M724 155L1102 143', width: 32},
+  {d: 'M775 395L781 616L980 591L1105 579', width: 27},
+  {d: 'M23 338L240 304L409 299', width: 27},
+  {d: 'M190 600L229 720L401 686L365 566', width: 24},
+  {d: 'M526 539L576 760', width: 24},
+  {d: 'M535 402L534 266', width: 18},
+  {d: 'M797 319L921 311', width: 18},
 ];
 
 const streetLabels = [
-  ['Great Marlborough Street', 438, 105, 0], ['Broad Street', 413, 413, 0], ['Poland St.', 900, 309, -90],
-  ['Cambridge St.', 674, 554, 82], ['Peter Street', 991, 572, 0], ['Brewer Street', 952, 723, 0],
-  ['Marshall St.', 535, 315, -90], ['Carnaby St.', 226, 305, -90], ['Berwick St.', 1160, 311, -90],
-  ['Silver St.', 1027, 246, -3], ['King St.', 365, 235, -4],
+  ['Great Marlborough Street', 425, 49, 0], ['Broad Street', 532, 411, -2], ['Poland St.', 724, 258, -88],
+  ['Cambridge St.', 691, 653, 76], ['Peter St.', 878, 616, -8], ['Silver St.', 513, 550, -7],
+  ['Marshall St.', 419, 210, 89], ['Carnaby St.', 236, 243, 81], ['Berwick St.', 977, 474, 85],
+  ['Wardour St.', 1112, 566, 90], ['Portland Street', 856, 159, -2], ['Dufours Pl.', 542, 338, -90],
 ] as const;
 
 const blocks = [
-  [31, 127, 164, 257], [249, 128, 251, 78], [245, 262, 264, 116], [552, 125, 306, 251],
-  [927, 117, 207, 97], [927, 265, 207, 112],
-  [27, 439, 170, 213], [252, 445, 94, 231], [390, 445, 119, 235], [553, 440, 73, 51],
-  [566, 544, 77, 127], [717, 444, 150, 96], [737, 600, 147, 80],
-  [934, 443, 192, 95], [938, 596, 194, 93],
+  [22, 67, 155, 228], [231, 67, 169, 65], [257, 155, 133, 125], [435, 65, 252, 176],
+  [438, 273, 82, 113], [552, 263, 143, 113], [748, 177, 192, 104], [753, 336, 188, 32],
+  [1125, 211, 114, 141], [987, 169, 100, 177],
+  [30, 365, 184, 208], [273, 334, 114, 198], [449, 440, 171, 65],
+  [674, 427, 77, 77], [796, 421, 146, 87], [1000, 401, 77, 150],
+  [248, 601, 119, 55], [438, 570, 68, 183], [566, 571, 79, 174],
+  [809, 542, 128, 39], [801, 638, 163, 112], [1024, 604, 61, 137],
 ] as const;
 
 type Variant = 'fill' | 'reveal' | 'thumbnail';
@@ -68,12 +75,12 @@ const PaperPlan: React.FC<{clock: number; highlight: number; f: number; thumbnai
           {Array.from({length: Math.floor(w / 20)}, (_, n) => <path key={n} d={`M${x + 9 + n * 20} ${y + 1}l${n % 3 - 1} 18m-1 ${h - 42}l${n % 3 - 2} 20`} strokeWidth="1.1" />)}
         </g>
       ))}
-      <path d="M273 528h59v100h-59z" fill="#a9a176" stroke="#6c6046" strokeWidth="2" />
-      <text x="301" y="568" textAnchor="middle" fill="#493e2f" fontFamily={F.serif} fontSize="13"><tspan x="301">Golden</tspan><tspan x="301" dy="17">Square</tspan></text>
-      <path d="M747 449h114v75H746z M928 142H1027V212H927Z" fill="#ad9b6c" stroke="#654d38" strokeWidth="2" />
+      <path d="M219 700l160-31 16 71-155 28Z" fill="#a9a176" stroke="#6c6046" strokeWidth="2" />
+      <text x="306" y="710" textAnchor="middle" fill="#493e2f" fontFamily={F.serif} fontSize="13"><tspan x="306">Golden</tspan><tspan x="306" dy="17">Square</tspan></text>
+      <path d="M792 414l91-5 3 111-90 1Z M466 103H668L664 227H464Z" fill="#ad9b6c" stroke="#654d38" strokeWidth="2" />
       <g fill="#342921" fontFamily={F.serif} fontSize="15" textAnchor="middle">
-        <text x="803" y="480"><tspan x="803">Lion Brewery</tspan><tspan x="803" dy="20" fontSize="12">50 Broad St.</tspan></text>
-        <text x="976" y="174"><tspan x="976">Workhouse</tspan><tspan x="976" dy="20" fontSize="12">50 Poland St.</tspan></text>
+        <text x="838" y="454"><tspan x="838">Lion</tspan><tspan x="838" dy="17">Brewery</tspan><tspan x="838" dy="18" fontSize="11">50 Broad St.</tspan></text>
+        <text x="567" y="156" fontSize="20"><tspan x="567">Workhouse</tspan><tspan x="567" dy="25" fontSize="14">50 Poland St.</tspan></text>
       </g>
       <g fill="#533b2b" fontFamily={F.serif} fontSize={17} fontWeight={600} textAnchor="middle" style={{paintOrder: 'stroke', stroke: '#f2d9aa', strokeWidth: 3.5}}>
         {streetLabels.map(([label, x, y, a]) => <text key={label} x={x} y={y} transform={`rotate(${a} ${x} ${y})`}>{label}</text>)}
@@ -87,8 +94,8 @@ const PaperPlan: React.FC<{clock: number; highlight: number; f: number; thumbnai
             fill="#241812" opacity={ramp(clock, start + i * 6, start + i * 6 + 3)} />)}
         </g>;
       })}
-      <path d="M613 320l13 0 19 78" fill="none" stroke="#6f4a34" strokeWidth="1.7" />
-      <text x="608" y="325" textAnchor="end" fill="#543529" stroke="#eed29d" strokeWidth="3" style={{paintOrder: 'stroke'}} fontFamily={F.hand} fontWeight="600" fontSize={21}>No. 40</text>
+      <path d="M590 503l28 0 6-64" fill="none" stroke="#6f4a34" strokeWidth="1.7" />
+      <text x="584" y="510" textAnchor="end" fill="#543529" stroke="#eed29d" strokeWidth="3" style={{paintOrder: 'stroke'}} fontFamily={F.hand} fontWeight="600" fontSize={21}>No. 40</text>
       {highlight > 0 && <circle cx={pump.x} cy={pump.y} r={21 + (f % 58) * .64} fill="none" stroke="#ac412b" strokeWidth="3.2" opacity={highlight * (1 - (f % 58) / 58)} />}
       <circle cx={pump.x} cy={pump.y} r={thumbnail ? 22 : 15 + highlight * 5} fill="#a23c2b" stroke="#f9e4ac" strokeWidth={3} />
       <path d={`M${pump.x - 4} ${pump.y + 7}v-11q0-7 7-7h4m-11 6h-7v4m8 8h7`} stroke="#ffeed1" fill="none" strokeWidth="2.3" strokeLinecap="round" />
@@ -101,11 +108,11 @@ export const SnowMap: React.FC<{variant?: Variant}> = ({variant = 'fill'}) => {
   const f = useCurrentFrame();
   const thumbnail = variant === 'thumbnail';
   const highlight = variant === 'reveal' ? ramp(f, 28, 100) : thumbnail ? .97 : 0;
-  const zoom = 1.11 + highlight * .18;
+  const zoom = 1.08 + highlight * .14;
   const clock = variant === 'fill' ? Math.max(0, f - 10) : 999;
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at 58% 42%, #694833, #281b20 72%, #170f17)', color: '#ffe4b8'}}>
-      <div style={{position: 'absolute', left: thumbnail ? 307 : 548, top: thumbnail ? 119 : 99, width: 1200, height: 760, overflow: 'hidden',
+      <div style={{position: 'absolute', left: thumbnail ? 307 : 573, top: thumbnail ? 119 : 99, width: 1200, height: 760, overflow: 'hidden',
         transform: `rotate(${thumbnail ? -6 : -3 + highlight * 2}deg) scale(${thumbnail ? 1.33 : zoom})`, transformOrigin: '50% 50%',
         boxShadow: '0 49px 80px #130a11bf, 0 3px 12px #170c16', borderRadius: '4px 9px 8px 6px'}}>
         <PaperPlan clock={clock} highlight={highlight} f={f} thumbnail={thumbnail} />
@@ -117,8 +124,8 @@ export const SnowMap: React.FC<{variant?: Variant}> = ({variant = 'fill'}) => {
         <div style={{fontFamily: F.title, fontSize: 88, lineHeight: 1.04, margin: '12px 0 24px', textShadow: '0 6px #322026'}}>Broad Street</div>
         <div style={{width: 202, height: 2, background: '#b27951', marginBottom: 31}} />
         <div style={{fontFamily: F.serif, fontSize: 27, lineHeight: 1.58}}>
-          <div><b style={{display: 'inline-block', width: 32, color: '#f3cc9d'}}>━</b> One cholera death</div>
-          <div><b style={{display: 'inline-block', width: 32, color: '#e89973'}}>●</b> Broad Street pump</div>
+          <div><b style={{display: 'inline-block', width: 32, color: '#211815', background: '#e8ca98', lineHeight: 1.05, textAlign: 'center', marginRight: 5}}>━</b> One cholera death</div>
+          <div><b style={{display: 'inline-block', width: 32, color: '#e89973', textAlign: 'center', marginRight: 5}}>●</b> Broad Street pump</div>
         </div>
         {variant === 'reveal' && <div style={{fontFamily: F.hand, fontSize: 36, marginTop: 39, opacity: highlight, color: '#f2bf8d'}}>The heaviest losses cluster around the pump.</div>}
       </div>}
