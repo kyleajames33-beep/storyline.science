@@ -28,6 +28,11 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - **The kookaburra (Beryl):** desperate to be polite and liked; her nerves leak out as tiny, specific awkward moments (see below). The big laugh is rare.
 - **Shared history:** they've all known each other for ages and barely acknowledged it. A nod across the yard counts as friendship.
 
+## Misunderstandings, not puns (Kyle, 2026-12-02)
+Mate's literal mind is funny when she sincerely answers what the words actually say ("You seen Des?" / "Yes." /
+"…What?" / "I have."). It isn't funny when it's a set-up pun with a punchline ("it's your shout" / "AAAH!"). Keep it
+small, awkward and quick, then move on. Kyle rejected about ten forced versions before this one.
+
 ## The test for every line
 1. Would a real person say this, in this way, without trying to be funny?
 2. Is the humour coming from character or situation, not from a "joke"?

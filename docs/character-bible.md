@@ -72,8 +72,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   captions, Mate reads facts aloud in voice-over, bright and over-enunciated ("Report, entry two. London. Eighteen
   fifty-four."). **Now and then (not every episode)** the narration gets interrupted: hard cut to the real scene, a crew
   member cuts in with an everyday Aussie phrase that **Mate takes completely literally** (Kyle, 2026-12-02: make it
-  funnier than a plain "one moment"). Ep2: Jayden: "Oi, Mate. You right?" / Mate, carefully checking: "…I am to your
-  left." / Jayden: "…What?" / Mate: "Hold on." Then we cut back as she carries on, slightly quieter. The joke is her
+  funnier than a plain "one moment"). Ep2 (Kyle's final version): Jayden: "Oi, Mate. You seen Des?" / Mate, sincerely: "Yes." / beat / Jayden: "…What?" /
+  Mate: "I have." Then straight back to her narration. **Kyle's rule for these:** an awkward misunderstanding of what
+  the words *mean*, not a forced pun; the confusion is the subtle funny part. If it would get a rimshot, it's wrong. The joke is her
   literal mind, never the slang itself (humour-guide rule). Short on-screen cards stay only for dates and places; science labels stay small.
 - Intelligent but gullible; believes everything Des tells her. Secret (Decided earlier): her planet is dying and the
   report is really a scouting mission.

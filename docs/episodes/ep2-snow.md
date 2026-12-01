@@ -1,6 +1,6 @@
 # Germ Wars · Episode 2 · John Snow — production file
 
-Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2.3** (2026-12-02: Mate narrates instead of silent captions; the one interruption is in the cold open, Kyle's literal-Mate version ("You right?" / "I am to your left."); v2.1: cholera-belt sight gag, background quack remedies, map as scoreboard, classroom pause point, Lizzie's loop closed; 2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
+Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2.3** (2026-12-02: Mate narrates instead of silent captions; the one interruption is in the cold open, Kyle's literal-Mate version ("You seen Des?" / "Yes." / "…What?" / "I have."); v2.1: cholera-belt sight gag, background quack remedies, map as scoreboard, classroom pause point, Lizzie's loop closed; 2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
 
 **Series premise:** Mate's report on humanity's greatest moments (entry two). Her secret (dying planet) stays hidden; the RECOMMENDATION box stays blank.
 
@@ -128,11 +128,12 @@ handle of a street pump. Water gushes into her bucket.*
 **MATE (V.O.):** (bright, over-enunciated, reading from her report) Report, entry two. London. Eighteen fifty-four.
 On this street, the most dangerous thing—
 *Hard cut: the pod. Mate at her notebook. Jayden pokes his head in.*
-**JAYDEN:** Oi, Mate. You right?
-**MATE:** (checks her position relative to him, carefully) …I am to your left.
+**JAYDEN:** Oi, Mate. You seen Des?
+**MATE:** (sincerely) Yes.
+*Beat.*
 **JAYDEN:** …What?
-**MATE:** Hold on.
-*Hard cut back to the fog.*
+**MATE:** I have.
+*Hard cut straight back to the fog.*
 **MATE (V.O.):** (slightly quieter) …was a drink of water.
 *Lizzie cups a hand and drinks.*
 **LIZZIE'S MUM:** (O.S., from an upstairs window) Best water in Soho, love! Bring us up a jug!
