@@ -195,3 +195,6 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
   heavy droopy lids with no flick or lashes, bushy grey eyebrows, grizzled grey muzzle and whiskers, a bit of jowl, broader nose, no blush.
   JOB 34 makes the new reference (3 options); once Kyle approves one it replaces craig-2d-clean.png in "0 · Shared references" and his
   existing actions get redrawn as a fix job.
+- 2026-12-01 (Kyle): Craig's new face = JOB 34 option 3402 (bushy grey brows, droopy lids, grizzled muzzle, no eyeliner flick).
+  It replaces docs/concepts/craig-2d-clean.png (3401 model sheet replaces craig-turnaround.png); old ones kept as *-v1-old.png.
+  JOB 35 redraws all 47 existing Craig actions with the new face; ingest them with --force over the old ones.
