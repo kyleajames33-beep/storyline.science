@@ -19,7 +19,8 @@ drawings in source order after registration and compression.
 
 108 frames, 5.45 MB total after dithering and palette indexing. Cells share one
 palette and canvas per rig. Mate retains the drawn leaf and eye movements with
-the trunk anchored. All nine source charts passed the sheet scanner.
+the trunk anchored. Eight source charts passed the scanner. Mate drew a
+warning for low registration confidence in the raw chart. The cutter uses a lower trunk patch for the registered rig.
 
 ## Ep1Library stills
 
@@ -48,7 +49,7 @@ the trunk anchored. All nine source charts passed the sheet scanner.
 | Episode | Failed sheet | Finding |
 | --- | --- | --- |
 | 1 | 074 Semmelweis point-basin | A separate basin and stand appear in all 12 cells. The basin is part of the action brief. |
-| 1 | 075 Semmelweis guard | A separate painted door appears in all 12 cells. The scanner also flags his folded-arm silhouette as wider than the reference. |
+| 1 | 075 Semmelweis guard | A separate painted door appears in all 12 cells. The door is the largest component, so it also triggers the width warning. |
 | 1 | 118 Beryl cackle-exit | Beryl is still visible and crosses the right edge in cell 12. |
 | 2 | 622 Lizzie skip-off | The foreground reaches the right edge of cell 12. |
 
