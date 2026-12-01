@@ -147,6 +147,22 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 
 ---
 
+## Jayden vs Craig: the prank war (Decided 2026-12-02, Kyle)
+- Jayden plays a small prank on Craig most episodes. Craig never reacts, never says a word. Underneath, Jayden is
+  trying to bond with him, and the less Craig gives him, the harder Jayden tries (frustrated, a bit hurt, never mean).
+- Late in the season, Craig finally gets him back: a prank so good the audience doesn't see it coming, and in the same
+  moment we realise Craig was keen to bond all along. Surprise and heart at once. Jayden and Craig get their moment.
+- Pranks are small, visual and often in the background (peg on an ear, a hat balanced on him while he sleeps). Never
+  cruel, never about Craig's size or looks. Tracked in `docs/season-clues.md`.
+- Payoff episode: to decide (Claude suggests Ep6, the door-malfunction farce: Craig, who quietly knows how the door
+  works, uses it for the prank, which doubles as a clue to his past).
+
+## How the crew map onto comedy favourites (Kyle and Claude, 2026-12-02)
+- **Des ≈ Michael Scott, with one key difference:** Michael is confidently wrong because he needs to be liked; Des is
+  confidently wrong because he genuinely wants to help. That keeps him lovable, not cringey (more Darryl Kerrigan).
+- **Mate ≈ Drax** (Guardians of the Galaxy): takes everything literally, deadpan. So no other character needs that role.
+- **Jayden and Craig ≈ Jim and Dwight,** as a gentle one-sided prank war (above).
+
 ## The pod door: how the trips work (Decided 2026-12-01, Kyle by voice: "all three are worth putting together")
 - **It's Mate's pod, and it's broken.** Her craft crashed at Des's place. Des patched it with an old wooden door and his
   own hinge, and now the door opens onto moments in history, never quite reliably.

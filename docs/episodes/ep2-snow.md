@@ -146,14 +146,17 @@ On this street, the most dangerous thing—
 looking at the open door: fog, cobblestones, that pump.*
 **MATE:** (writing, to herself) "Report, entry two. Crew: Desmond, a handyman. Jayden, a boy. Beryl, a bird.
 Craig." (looks at Craig) "…Craig."
-*Craig, asleep in the sun, doesn't stir.*
+*Craig, asleep in the sun, doesn't stir. Jayden, very carefully, clips a wooden clothes peg onto the tip of
+Craig's ear. Waits. Nothing.*
 *The smell rolls in through the door. Des emerges from the panel, sniffing. He stops. He takes his hat off,
 slowly, like he's in church.*
 **DES:** Now that… is a smell.
 **JAYDEN:** Is that a good thing?
 **DES:** Lorraine reckoned I could smell a blocked drain from the highway. (sniffs again, professional) That's three
 drains. Minimum.
-*Craig gets up, walks past all of them and straight through the door. The others follow.*
+*Craig gets up, walks past all of them and straight through the door, peg still on his ear, completely unbothered.*
+**JAYDEN:** (quietly, to himself) …Nothing?
+*The others follow.*
 
 ### ACT 2 · BROAD STREET (1:10–2:20)
 *Broad Street. Shutters closed. Chalk crosses on doors. A man hurries past with a handkerchief over his face. Des
@@ -202,7 +205,8 @@ the audience can see the outbreak growing, then stopping.)*
 of a pump.*
 **JAYDEN:** (slowly) They're all around the pump.
 **SNOW:** Yes.
-**DES:** (he's found a wooden clothes peg and put it on his nose, and is now also wearing a flannel cholera belt
+*(The peg is lying on Snow's desk where Craig left it. Des has found it.)*
+**DES:** (he's put the clothes peg on his nose, and is now also wearing a flannel cholera belt
 over his work shirt, bought from the hawker) Well, that's where it smells the worst, isn't it?
 **SNOW:** (patiently) Then why aren't the brewery men dead?
 *(Classroom pause point: teachers stop here and ask students to predict. On YouTube the beat just plays.)*
