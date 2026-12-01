@@ -312,7 +312,7 @@ export const shots: Shot[] = [
   {
     title: 'Something from the bodies', seconds: 8.9, plate: 'morgue-reverse', unit: 990,
     camera: [970, 553, 1.04, 962, 541, 1.13], lead: 1,
-    actors: [desk(cast(944, 1129, pose('semmelweis/realisation', 0, 6, {6: 24})))],
+    actors: [desk(cast(944, 1129, pose('semmelweis/realisation-cu', 0, 6, {6: 24})))],
     lines: [
       ['semmelweis', 'Something from the bodies. Particles. On our hands.'],
       ['semmelweis', 'Jakob got it from a blade. The mothers get it from us.'],
@@ -546,7 +546,7 @@ export const shots: Shot[] = [
   {
     title: 'Recommendation left blank', seconds: 5, plate: 'shed', detail: true,
     camera: [950, 532, 1.04, 993, 555, 1.13],
-    actors: [desk(cast(488, 1113, pose('mate/pen-hovers', 0, 6, {6: 22})))],
+    actors: [desk(cast(488, 1113, pose('mate/pen-hovers-cu', 0, 6, {6: 22})))],
     unit: 618, layers: [prop('mate-notebook-open', 889, 216, 785)],
     lead: 3, lines: [['mate', '“More research needed.”']],
   },
