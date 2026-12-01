@@ -1,5 +1,5 @@
 import React from 'react';
-import {Action, actionLength, castHeight, drawingAt, MotionSprite, type ActionProps} from './Action';
+import {Action, actionLength, actionSpriteFrame, castHeight, MotionSprite, type ActionProps} from './Action';
 import {bridgeEntry, frameFile, motionLibrary} from './motionAssets';
 
 export type PerformanceCue = {
@@ -49,7 +49,8 @@ const planPerformance = (who: string, actions: readonly PerformanceCue[], transi
     const previousTime = formerPart ? cue.start - 1 - previousEnd + formerPart.length : -1;
     const atLast = from && previousTime >= 0 && (
       former.loop && motionLibrary[from].loop
-        ? drawingAt(from, previousTime, former.hold, former.holds) === motionLibrary[from].frames
+        ? [frameFile(`motion/${from}`, motionLibrary[from].frames), frameFile(`motion-ib/${from}`, motionLibrary[from].frames * 2 - 1)]
+          .includes(actionSpriteFrame(from, previousTime, former.hold, former.holds))
         : previousTime >= formerPart.length - 1
     );
     const cached = transitions && sameCharacter && atLast && !authored
@@ -62,10 +63,10 @@ const planPerformance = (who: string, actions: readonly PerformanceCue[], transi
 };
 
 export const Performance: React.FC<Pick<ActionProps, 'f' | 'x' | 'y' | 'unit' | 'flip' | 'shadow' | 'smooth' | 'secondary'> & {
-  who: string;
+  who?: string;
   actions: readonly PerformanceCue[];
   transitions?: boolean;
-}> = ({who, actions, transitions = true, unit = 500, f, ...position}) => {
+}> = ({who = '', actions, transitions = true, unit = 500, f, ...position}) => {
   const plan = React.useMemo(() => planPerformance(who, actions, transitions), [who, actions, transitions]);
   let index = plan.length - 1;
   while (index >= 0 && plan[index].start > f) index--;

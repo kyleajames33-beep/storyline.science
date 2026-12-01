@@ -56,7 +56,7 @@ const ActorPerformance: React.FC<{actor: Actor; f: number; unit: number}> = ({ac
   const [x, y, endX, endY, from, to] = actor.travel ?? [actor.x, actor.y, actor.x, actor.y, 0, 1];
   const progress = interpolate(f, [seconds(from), seconds(to)], [0, 1], clamp);
   const startUnit = actor.unit ?? unit;
-  return <Performance who="" actions={actions} f={f}
+  return <Performance actions={actions} f={f}
     unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress}
     x={x + (endX - x) * progress} y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow} />;
 };
