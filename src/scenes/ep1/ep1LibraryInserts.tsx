@@ -47,8 +47,9 @@ export const LibraryInsert: React.FC<{kind: NonNullable<Shot['insert']>; f: numb
     case 'bloodstream': {
       const count = f < duration * 0.22 ? 2 : f < duration * 0.45 ? 4 : f < duration * 0.7 ? 8 : 16;
       return <>{Array.from({length: count}, (_, index) => (
-        <Chain key={index} x={560 + (index % 4) * 212 + 90 * t} y={382 + Math.floor(index / 4) * 111}
-          w={132 + (index % 3) * 31} angle={(index % 5 - 2) * 11} />
+        <Chain key={index} x={515 + (index % 4) * 235 + 49 * Math.sin(index * 2.1 + t * 5) + 90 * t}
+          y={355 + Math.floor(index / 4) * 127 + 43 * Math.cos(index * 1.4 + t * 6)}
+          w={123 + (index % 3) * 42} angle={(index % 5 - 2) * 11 + 7 * Math.sin(t * 8 + index)} />
       ))}</>;
     }
     case 'chlorine':

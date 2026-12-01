@@ -8,6 +8,7 @@ import {shots, type Actor, type Shot} from './ep1LibraryShots';
 
 export const EP1_LIBRARY_FPS = 30;
 const seconds = (value: number) => Math.round(value * EP1_LIBRARY_FPS);
+const TABLE_READ_FRAMES_PER_CHARACTER = 1.95;
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 const names: Record<string, string> = {
@@ -17,7 +18,7 @@ const names: Record<string, string> = {
 
 export const ep1LibraryTimeline = shots.map((shot) => {
   const lines = timeline(
-    (shot.lines ?? []).map(([who, text, pause]) => ({who, text, pause: pause && seconds(pause)})),
+    (shot.lines ?? []).map(([who, text, pause]) => ({who, text, pause: pause === undefined ? undefined : seconds(pause), fpc: TABLE_READ_FRAMES_PER_CHARACTER})),
     seconds(shot.lead ?? 0.6),
   );
   const lastLine = lines[lines.length - 1];
@@ -31,14 +32,17 @@ const Performance: React.FC<{actor: Actor; f: number; unit: number}> = ({actor, 
   const step = [...actor.steps].reverse().find(({at}) => f >= seconds(at ?? 0));
   if (!step || (actor.until !== undefined && f >= seconds(actor.until))) return null;
   const start = seconds(step.at ?? 0);
-  const max = actionLength(step.name, step.hold, step.holds);
-  if (!max) return null;
+  const name = actionLength(step.name) ? step.name : step.fallback;
+  if (!name) return null;
+  const max = actionLength(name, step.hold, step.holds);
 
   const [x, y, endX, endY, from, to] = actor.travel ?? [actor.x, actor.y, actor.x, actor.y, 0, 1];
   const progress = interpolate(f, [seconds(from), seconds(to)], [0, 1], clamp);
-  return <Action name={step.name} unit={actor.unit ?? unit} x={x + (endX - x) * progress}
+  const startUnit = actor.unit ?? unit;
+  const drawing = <Action name={name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
     y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow}
     f={step.once ? Math.min(f, start + max - 1) : f} from={start} hold={step.hold} holds={step.holds} />;
+  return actor.mask ? <AbsoluteFill style={{clipPath: actor.mask}}>{drawing}</AbsoluteFill> : drawing;
 };
 
 const TextCard: React.FC<{heading: string; detail?: string; placeholder?: boolean}> = ({
@@ -93,10 +97,10 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
     <AbsoluteFill style={{background: '#101415'}}>
       <Camera keys={keys} f={f}>
         {plate && <>
-          <Plate name={plate} f={f} />
+          <Plate name={plate} f={f} cameo={false} />
+          {shot.detail && <AbsoluteFill style={{background: 'radial-gradient(ellipse, #131818b8 10%, #131818ee 82%)'}} />}
           {shot.insert && <LibraryInsert kind={shot.insert} f={f} duration={shot.duration} />}
           <LightMatch name={plate} f={f}>
-            {(shot.underlays ?? []).map((layer) => <ArtLayer key={layer[0]} layer={layer} />)}
             {(shot.actors ?? []).map((actor, i) => <Performance key={i} actor={actor} f={f} unit={shot.unit ?? 400} />)}
             {(shot.layers ?? []).map((layer) => <ArtLayer key={layer[0]} layer={layer} />)}
           </LightMatch>
@@ -105,11 +109,13 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
         {!plate && missingArt && <TextCard placeholder heading={shot.title} detail={missingArt} />}
       </Camera>
       {plate && missingArt && <div style={{
-        position: 'absolute', left: 32, top: 32, maxWidth: 1300, padding: '10px 18px',
+        position: 'absolute', right: 32, top: 32, maxWidth: 1300, padding: '10px 18px',
         background: 'rgba(13,16,18,0.94)', color: '#ffe2b0', font: 'bold 25px system-ui',
       }}>PLACEHOLDER · {missingArt}</div>}
       {line && <Subtitle speaker={names[line.who]}>{line.text}</Subtitle>}
-      {!line && shot.caption && <Subtitle>{shot.caption}</Subtitle>}
+      {!line && shot.caption && <Subtitle>{shot.caption}{shot.crossOut && (
+        <> <span style={{textDecoration: f >= seconds(2.8) ? 'line-through' : undefined}}>{shot.crossOut}</span></>
+      )}</Subtitle>}
     </AbsoluteFill>
   );
 };

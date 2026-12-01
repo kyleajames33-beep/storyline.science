@@ -26,14 +26,14 @@ const CAMEO: Record<string, {img: string; x: number; y: number; h: number; w: nu
   grandroom: {img: 'koala-drape', x: 1590, y: 104, h: 104, w: KD[0], ih: KD[1]},
   boardroom: {img: 'koala-tophat', x: 470, y: 716, h: 96, w: KT[0], ih: KT[1]},
 };
-export const Plate: React.FC<{name: string; f: number; extra?: React.ReactNode}> = ({name, f, extra}) => {
+export const Plate: React.FC<{name: string; f: number; extra?: React.ReactNode; cameo?: boolean}> = ({name, f, extra, cameo = true}) => {
   CURRENT = name;
   const p = P[name];
   const fx = new Set(p.fx ?? []);
   return (
     <AbsoluteFill>
       <Img src={staticFile(p.src)} style={{position: 'absolute', width: 1920, height: 1080}} />
-      {CAMEO[name] && (() => { const c = CAMEO[name]; const w = c.h * c.w / c.ih; const t = p.match ? (p.match.tint[0] + p.match.tint[1] + p.match.tint[2]) / 3 : 1;
+      {cameo && CAMEO[name] && (() => { const c = CAMEO[name]; const w = c.h * c.w / c.ih; const t = p.match ? (p.match.tint[0] + p.match.tint[1] + p.match.tint[2]) / 3 : 1;
         return <Img src={staticFile(`scene/hist/${c.img}.png`)} style={{position: 'absolute', left: c.x - w / 2, top: c.y - c.h, width: w, height: c.h, filter: `brightness(${t}) saturate(0.9)`, transform: `scaleY(${1 + Math.sin(f / 40) * 0.01})`, transformOrigin: '50% 100%'}} />; })()}
       {/* light pools breathe and flicker (candles and gas lamps more, the sun hardly at all) */}
       <svg width={1920} height={1080} style={{position: 'absolute', mixBlendMode: 'screen'}}>
