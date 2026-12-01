@@ -1,123 +1,26 @@
-import React from 'react';
-import {AbsoluteFill, Sequence, useCurrentFrame, interpolate} from 'remotion';
-import {BeatScalpel, BeatRoute, BeatChlorine} from '../science/Beats';
-import {Ward} from '../scenes/sets/Vienna';
-import {Talker, timeline} from '../scene/engine';
-import {F, loadFonts} from '../brand/fonts';
-import {Panel, Big} from './kit';
+import {makeShort} from './kit';
+import {Blade, Blood, Skin, Wash} from './science';
 
-// Vertical Short (1080×1920) cut from Ep1: "What was on their hands" (Shorts list #4 in docs/episodes/ep1-semmelweis.md).
-// Hook → the scalpel beat → Des and Jayden → the route → the chlorine → the payoff → "full story" end card.
-// 16:9 material sits in the middle over a blurred, zoomed copy of itself (full-bleed), with big captions below.
-
-loadFonts();
-
-const Hook: React.FC<{f: number}> = ({f}) => (
-  <>
-    <Big f={f} at={0} to={95} y={110} size={96} text="DOCTORS IN 1847" />
-    <Big f={f} at={6} to={95} y={215} size={96} color="#B98CFF" text="HAD THIS ON THEIR HANDS" />
-    <Big f={f} at={95} y={220} size={64} text="WHAT WAS ON THEIR HANDS" />
-  </>
-);
-
-// Des and Jayden, full-bleed vertical close-ups over the ward
-const LINES = timeline([
-  {who: 'des', text: "I'd want a bit of a rinse first. Just out of manners.", pause: 18},
-  {who: 'jayden', text: "Wait. The doctors are what's killing them?", pause: 16},
-], 10);
-const TALK_DUR = LINES[1].end + 16;
-const Talk: React.FC = () => {
-  const f = useCurrentFrame();
-  const who = f < LINES[1].start - 6 ? 'des' : 'jayden';
-  const l = LINES.find((q) => f >= q.start - 3 && f < q.end + 14);
-  return (
-    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
-      <div style={{position: 'absolute', left: (1080 - 1920 * 1.9) / 2 + 300, top: 0, width: 1920, height: 1080, transform: 'scale(1.9)', transformOrigin: '0 0', filter: 'blur(6px) brightness(0.7)'}}><Ward f={f} /></div>
-      {who === 'des'
-        ? <Talker rig="des-34" who="des" lines={LINES} f={f} x={470} y={4150} height={3900} />
-        : <Talker rig="jayden-34" who="jayden" lines={LINES} f={f} x={560} y={1990} height={1420} />}
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,0.75) 100%)'}} />
-      {l && <Big f={f} at={l.start - 3} to={l.end + 14} y={1430} size={70} text={l.text.toUpperCase()} />}
-      <div style={{position: 'absolute', top: 1370, width: '100%', textAlign: 'center', fontFamily: F.heavy, fontSize: 38, letterSpacing: 4, color: '#3FC1B0'}}>{l ? (l.who === 'des' ? 'DES' : 'JAYDEN') : ''}</div>
-    </AbsoluteFill>
-  );
-};
-
-const Payoff: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Panel><Ward f={f} deaths="1 in 100" /></Panel>
-      <Big f={f} at={4} y={1250} size={84} text="DEATHS FELL FROM" />
-      <Big f={f} at={14} y={1350} size={110} color="#FF4A36" text="1 IN 10" />
-      <Big f={f} at={26} y={1470} size={84} text="TO ABOUT 1 IN 100" />
-    </>
-  );
-};
-
-const EndCard: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 40%, #1F3A36, #0B0F10 70%)'}}>
-      <Big f={f} at={0} y={560} size={96} text="THEY LOCKED HIM UP" />
-      <Big f={f} at={8} y={680} size={96} color="#3FC1B0" text="FOR SAYING IT" />
-      <Big f={f} at={24} y={1060} size={60} text="FULL STORY:" />
-      <Big f={f} at={28} y={1140} size={84} text="GERM WARS · EP 1" />
-    </AbsoluteFill>
-  );
-};
-
-// running order (frames at 30 fps)
-const PARTS: {id: string; dur: number; render: () => React.ReactNode}[] = [
-  {id: 'scalpel', dur: 420, render: () => <ScalpelPart />},
-  {id: 'talk', dur: TALK_DUR, render: () => <Talk />},
-  {id: 'route', dur: 300, render: () => <RoutePart />},
-  {id: 'chlorine', dur: 290, render: () => <ChlorinePart />},
-  {id: 'payoff', dur: 120, render: () => <Payoff />},
-  {id: 'end', dur: 100, render: () => <EndCard />},
-];
-
-const ScalpelPart: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Panel><BeatScalpel /></Panel>
-      <Hook f={f} />
-      <Big f={f} at={72} to={250} y={1300} size={84} color="#B98CFF" text="STREPTOCOCCUS" />
-      <Big f={f} at={80} to={250} y={1400} size={64} text="BACTERIA. FROM THE CORPSES." />
-      <Big f={f} at={250} y={1320} size={70} text="NOBODY KNEW THEY EXISTED" />
-    </>
-  );
-};
-// the route beat from its 150th frame (diagram, then the blood): sequence offset keeps the beat's own timing
-const RoutePart: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Sequence from={-150}><Panel><BeatRoute /></Panel></Sequence>
-      <Big f={f} at={10} to={140} y={1300} size={70} text="CORPSE → HANDS → WOUND → BLOOD" />
-      <Big f={f} at={170} y={1300} size={84} text="THEN THEY DOUBLE." />
-      <Big f={f} at={200} y={1410} size={84} color="#FF4A36" text="AND DOUBLE AGAIN." />
-    </>
-  );
-};
-const ChlorinePart: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Panel><BeatChlorine /></Panel>
-      <Big f={f} at={70} to={190} y={1300} size={80} text="ONE BASIN OF CHLORINE" />
-      <Big f={f} at={200} y={1300} size={80} color="#C8F0A8" text="AND THE CHAIN BREAKS" />
-    </>
-  );
-};
-
-export const SHORT_EP1_FRAMES = PARTS.reduce((a, p) => a + p.dur, 0);
-export const ShortEp1Hands: React.FC = () => {
-  let at = 0;
-  return (
-    <AbsoluteFill style={{background: '#000'}}>
-      {PARTS.map((p) => { const from = at; at += p.dur; return <Sequence key={p.id} from={from} durationInFrames={p.dur}>{p.render()}</Sequence>; })}
-    </AbsoluteFill>
-  );
-};
+export const ShortEp1Hands = makeShort({
+  hook: 'Doctors in 1847 had THIS on their hands.',
+  accent: '#dec0ff',
+  opening: {seconds: 2, plate: 'micro-fingertip-ridges', focus: 930, insert: Skin},
+  shots: [
+    {seconds: 5, plate: 'morgue', focus: 1340, actor: {name: 'kolletschka/nick-cu', unit: 1010, top: 240},
+      caption: "A student's scalpel slips. It nicks the doctor's finger."},
+    {seconds: 6, plate: 'micro-scalpel-cliff', focus: 860, insert: Blade,
+      caption: 'Streptococcus. Bacteria that can form chains. Nobody in the ward knew they were there.'},
+    {seconds: 5, plate: 'stairwell-up', focus: 950, actor: {name: 'student/wipe-coat', unit: 1500, top: 340},
+      caption: 'Students went from handling bodies in the morgue to examining mothers upstairs.'},
+    {seconds: 5, plate: 'micro-fingertip-ridges', focus: 1100, move: -45, insert: Skin,
+      speaker: 'Jayden', caption: 'Are they… holding hands?'},
+    {seconds: 6, plate: 'micro-bloodstream', focus: 970, insert: Blood,
+      caption: 'Through wounds left by childbirth, the bacteria can get into the blood and multiply.'},
+    {seconds: 5, plate: 'ward-door-basin-dawn', focus: 605, actor: {name: 'student/scrub-basin', unit: 1400, top: 365},
+      caption: 'Semmelweis makes them scrub with chlorinated lime.'},
+    {seconds: 6, plate: 'micro-chlorine-flood', focus: 1170, move: -53, insert: Wash,
+      speaker: 'Mate', caption: 'He chose it for the smell. It works for a reason he cannot see.'},
+    {seconds: 5, plate: 'ward-board-closeup', focus: 1000, detail: '1 in 10\n↓\n1 in 100',
+      caption: 'The death rate fell from about one mother in ten to about one in a hundred.'},
+  ],
+});
