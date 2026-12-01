@@ -132,3 +132,16 @@ cold open or Short; the 1918 flu "maybe" (Kyle).
 Season 1 stays at the 10 above. If there's a second disease season, it can take the big ones left over: COVID, plague
 (the Sydney 1900 outbreak as the Aussie way into the Black Death), the 1918 "Spanish" flu, tuberculosis, Legionnaires'
 (Philadelphia 1976 / Melbourne Aquarium 2000), plus Walter Reed, Elizabeth Kenny and Hendra once fact-checked.
+
+## Genres for the last three (Decided 2026-12-01, Kyle: "Yeah, good")
+| Ep | Genre |
+|---|---|
+| 6 Door malfunction (wildcard) | Split-screen farce: the crew stuck in two eras at once |
+| 8 Smallpox eradication | Manhunt: vaccinators racing village to village to trap the last case |
+| 9 Ebola | A hero's last stand: Dr Ameyo Adadevoh blocking the hospital door. A real person who died recently: tell it with respect, no jokes at her expense |
+
+Notes from the same call:
+- Ep4 correction: James Phipps was 8, younger than Jayden, so Jayden watches a doctor expose a little kid to smallpox.
+- Self-experimenters (Kyle asked): Jenner didn't test on himself. Max von Pettenkofer drank cholera in 1892 to prove
+  Koch wrong and only got mildly sick: a possible beat in the Pasteur/Koch thread (to check). Barry Marshall drinking
+  bacteria (1984) stays the top pick for a later germs season.

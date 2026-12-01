@@ -169,3 +169,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 | 2026-12-01 | **Season 1 line-up locked at 10 (Kyle).** Leftover big diseases (COVID, plague via Sydney 1900, 1918 flu, TB, Legionnaires') go to a possible later germs season |
 | 2026-12-01 | **Ep2 Snow genre (Kyle):** the map detective story (Craig the quiet sleuth) |
 | 2026-12-01 | **Ep4 Jenner genre (Kyle):** the dare, Jayden's episode (a doctor testing on a kid his age: 'that's crazy, and it's real') |
+| 2026-12-01 | **Last three genres (Kyle: 'Yeah, good'):** door malfunction = split-screen farce across two eras; smallpox = manhunt for the last case; Ebola = Dr Adadevoh's last stand (told with respect). Every Season 1 episode now has its genre |
