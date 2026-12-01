@@ -144,3 +144,21 @@ Facts marked ✓ must be double-checked before scripting. Nothing here is decide
 **Suggested Germ Wars running order:** Ep1 Semmelweis → Ep2 Snow → Ep3 Jenner → Ep4 Marshall → Ep5 Florey →
 then Lister / yellow fever / Pasteur. Five mains is the "commit to ~5 before judging" milestone, and it
 mixes two Aussie stories into the first five.
+
+---
+
+## Series 2 (Decided 2026-12-01, Kyle by voice): a series about the body
+Homeostasis and non-infectious disease get their own series rather than being squeezed into Germ Wars. Kyle's
+inspiration: the sheer number of wild true stories in the history of the body (in the spirit of Bill Bryson's *The
+Body*; working title to be our own). Kyle named: cancer and the people who cut cancers out, radiation injuries, and the
+grave-robbing era of anatomy. Candidate stories (Proposed, facts to check before scripting):
+- **Body snatchers:** the "resurrection men" who dug up fresh graves to sell to anatomy schools; Burke and Hare
+  (Edinburgh, 1828) skipped the digging. Anatomy, and why medicine needed bodies.
+- **Radiation:** Marie Curie carrying radium in her pockets; the Radium Girls painting watch dials and licking their
+  brushes. Cancer, radiation, a court fight.
+- **Cutting out cancer:** surgery before anaesthesia (e.g. Fanny Burney's 1811 mastectomy letter), through to modern
+  cancer surgery. Handle with care.
+- **Insulin, 1922:** Banting and Best; children dying of diabetes waking up after the first injections. Endocrine system,
+  homeostasis, non-infectious disease.
+- **Phineas Gage, 1848:** an iron rod through his skull, and what it taught about the brain. Nervous system.
+- **Aussie:** Graeme Clark's bionic ear (nervous system, Aussie technology); Fiona Wood's spray-on skin (trauma).
