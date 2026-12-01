@@ -1,0 +1,402 @@
+[
+ {
+  "n": 1812,
+  "who": "vaccinator",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The WHO vaccinator standing idle, satchel on his shoulder, wiping his forehead with the back of his wrist in the heat, one blink. Loop."
+ },
+ {
+  "n": 1813,
+  "who": "vaccinator",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "The WHO vaccinator talking loop: calm, dry, practical, counting points on his fingers. Mouth closed."
+ },
+ {
+  "n": 1814,
+  "who": "vaccinator",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The WHO vaccinator walk cycle in place, one full stride, satchel bouncing, purposeful in the heat. Loop."
+ },
+ {
+  "n": 1815,
+  "who": "vaccinator",
+  "action": "slap-poster",
+  "view": "34R",
+  "loop": false,
+  "desc": "The WHO vaccinator lifts a paper poster (draw it, blank paper with a simple drawing of a child's face, no words) and slaps it flat onto an unseen wall at head height to his right, smooths the corners with both palms, steps back to check it."
+ },
+ {
+  "n": 1816,
+  "who": "vaccinator",
+  "action": "pull-pin",
+  "view": "34R",
+  "loop": false,
+  "desc": "The WHO vaccinator reaches up to an unseen wall map at head height to his right, pinches a red map pin (draw the pin), pulls it out, looks at it in his palm, drops it in his shirt pocket with quiet satisfaction."
+ },
+ {
+  "n": 1817,
+  "who": "vaccinator",
+  "action": "checkpoint-jab",
+  "view": "34R",
+  "loop": false,
+  "desc": "At a checkpoint: the vaccinator dips a small two-pronged bifurcated needle (draw it, as on the second reference) into a small vial, then taps it quickly several times on an unseen upper arm at chest height to his right, kindly, and nods the person on."
+ },
+ {
+  "n": 1818,
+  "who": "healthworker",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The Bangladeshi health worker walk cycle in place along a village path, satchel on his shoulder, card in hand, one full stride, steady. Loop."
+ },
+ {
+  "n": 1819,
+  "who": "healthworker",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "The Bangladeshi health worker talking loop: patient, friendly, one open hand. Mouth closed."
+ },
+ {
+  "n": 1820,
+  "who": "healthworker",
+  "action": "show-card",
+  "view": "34R",
+  "loop": false,
+  "desc": "The health worker holds up a small card (draw it: the back is plain, the picture side faces away from us toward the person on his right), moves it slowly so they can see it properly, tilts his head ('Have you seen this?'), waits, then lowers it."
+ },
+ {
+  "n": 1821,
+  "who": "healthworker",
+  "action": "vaccinate",
+  "view": "34R",
+  "loop": false,
+  "desc": "The health worker dips a two-pronged bifurcated needle (draw it, as on the second reference) into a small vial, steadies an unseen upper arm at chest height to his right with his other hand and taps quickly several times, then gives a reassuring smile. Quick and gentle; no blood."
+ },
+ {
+  "n": 1822,
+  "who": "healthworker",
+  "action": "knock-call",
+  "view": "34R",
+  "loop": false,
+  "desc": "The health worker stops at an unseen doorway to his right, calls a polite greeting through the cloth curtain, waits with the card ready, smiles as someone appears."
+ },
+ {
+  "n": 1823,
+  "who": "bilkis",
+  "action": "watch-card",
+  "view": "34R",
+  "loop": false,
+  "desc": "Bilkisunnessa stands half-hidden, watching a card held by someone off to her right VERY hard: she leans forward on her toes, eyes narrowing, lips pressed, her plait swinging, then her eyes widen as she recognises something."
+ },
+ {
+  "n": 1824,
+  "who": "bilkis",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "Bilkisunnessa running in place, bare feet, plait flying, frock fluttering, fast and determined. Loop."
+ },
+ {
+  "n": 1825,
+  "who": "bilkis",
+  "action": "beckon",
+  "view": "34R",
+  "loop": false,
+  "desc": "Bilkisunnessa stops, turns back to the left, and beckons urgently with her whole arm ('This way!'), then points ahead to the right."
+ },
+ {
+  "n": 1826,
+  "who": "bilkis",
+  "action": "receive-reward",
+  "view": "34R",
+  "loop": false,
+  "desc": "Bilkisunnessa holds out both cupped hands; a few folded paper notes (draw them, plain, no numbers) are placed in them from the right; she draws them to her chest and holds them tight in both hands, as if they might fly away, eyes shining."
+ },
+ {
+  "n": 1827,
+  "who": "bilkis",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Bilkisunnessa talking loop: shy and quiet, twisting the end of her plait in one hand. Mouth closed."
+ },
+ {
+  "n": 1828,
+  "who": "ali",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ali standing idle in his hospital-cook outfit, a tea towel over his shoulder, rocking slightly on his heels, looking around, cheerful. Loop."
+ },
+ {
+  "n": 1829,
+  "who": "ali",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ali talking loop: chatty, quick, both hands busy, a laugh in his shoulders, nodding along with himself. Mouth closed."
+ },
+ {
+  "n": 1830,
+  "who": "ali",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Ali walk cycle in place, one full stride, easy and bouncy, tea towel over his shoulder. Loop."
+ },
+ {
+  "n": 1831,
+  "who": "ali",
+  "action": "cook-stir",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ali at a big pot on an unseen charcoal stove at waist height to his right, stirring rice with a long wooden spoon (draw the spoon), tasting, adding a pinch of salt, chatting over his shoulder. Loop."
+ },
+ {
+  "n": 1832,
+  "who": "ali",
+  "action": "dodge-needle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Ali sees the needle coming (off-screen right), freezes mid-stir, then suddenly finds an urgent reason to check a pot on the other side: he spins away to the left, lifts an unseen lid, peers in very seriously, glances back over his shoulder."
+ },
+ {
+  "n": 1833,
+  "who": "ali",
+  "action": "point-directions",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Ali sitting in the front passenger seat of a car (draw a simple seat back), pointing ahead out of the windscreen to the right, changing his mind and pointing the other way ('No, the other big tree'), laughing. Loop."
+ },
+ {
+  "n": 1834,
+  "who": "ali",
+  "action": "fever-sit",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Ali (feverish variant) sitting on a low wooden stool (draw it), elbows on knees, wiping his forehead with a cloth, tired, slow breathing, one heavy blink. Gentle. Loop."
+ },
+ {
+  "n": 1835,
+  "who": "ali",
+  "action": "look-poster",
+  "view": "34R",
+  "loop": false,
+  "desc": "Ali (feverish variant) stands looking at a poster on an unseen wall at head height to his right for a long time: very still, his hand rises halfway to his face, stops, drops; he swallows, looks down, walks his eyes away. Says nothing."
+ },
+ {
+  "n": 1836,
+  "who": "ali",
+  "action": "sit-doorway-talk",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Ali (recovering variant) sitting in a hut doorway on the step, elbows on knees, talking easily to someone small on the ground to his right, grinning, one hand gesturing. Mouth closed. Loop."
+ },
+ {
+  "n": 1837,
+  "who": "ali",
+  "action": "look-at-sky",
+  "view": "34R",
+  "loop": false,
+  "desc": "Ali stands in the hospital yard with hands in his pockets, whistling, deliberately looking up at the sky as if it's very interesting, glances sideways, back up at the sky."
+ },
+ {
+  "n": 1838,
+  "who": "nurse",
+  "action": "report",
+  "view": "34R",
+  "loop": false,
+  "desc": "The local health worker from the reference sheet (here a nurse colleague at Merca hospital) hurries in from the left, stops, speaks quietly and urgently to someone on her right, points back over her shoulder, worried but sure."
+ },
+ {
+  "n": 1839,
+  "who": "mother",
+  "action": "hold-child-distance",
+  "view": "34R",
+  "loop": true,
+  "desc": "The village mother (far view) standing in a doorway holding the small child wrapped in the shawl, rocking gently, looking down at the child, then up at the visitors. The child's face is never visible. Loop."
+ },
+ {
+  "n": 1840,
+  "who": "driver",
+  "action": "drive",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The Land Cruiser driver seated, both hands on a steering wheel (draw the wheel only), jolting over bumps, glancing at the passenger beside him with mild patience. Loop."
+ },
+ {
+  "n": 1841,
+  "who": "group",
+  "action": "shake-heads",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group, wide view: the three Bhola villagers (from the sheet) look at a card held off to the right, then one by one shake their heads 'no', politely."
+ },
+ {
+  "n": 1842,
+  "who": "group",
+  "action": "vaccination-line",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, wide view: a line of Merca townspeople (from the locals sheet) shuffling forward one step at a time in the heat, chatting, one rolling up a sleeve. Loop."
+ },
+ {
+  "n": 1843,
+  "who": "group",
+  "action": "delegates-applaud",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, wide view: the Geneva delegates (from the sheet) seated behind a long desk, rising to their feet and applauding, warm and moved. Loop on the applause."
+ },
+ {
+  "n": 1844,
+  "who": "smallpox",
+  "action": "bump-ring",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: the smallpox virus (as on the reference) drifts forward, bumps into an invisible wall, bounces back, looks around confused, tries again to one side, bumps again, and starts to shrink and fade, deflated."
+ },
+ {
+  "n": 1845,
+  "who": "memorycell",
+  "action": "copy-wall",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: a memory cell (as on the reference) wakes up with a start, copies itself (splits into two, then four), and the copies link arms side by side in a line like a wall, chests out, ready."
+ },
+ {
+  "n": 1846,
+  "who": "beryl",
+  "action": "lookout-scan",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched high, as a lookout: her head swivels slowly from left to right taking in the whole view below, stops, leans forward, eyes narrowing on something small, crest lifting."
+ },
+ {
+  "n": 1847,
+  "who": "beryl",
+  "action": "brave-approach",
+  "view": "34R-ground",
+  "loop": false,
+  "desc": "Beryl on the ground: she hops forward toward the right one small hop at a time, trembling, stops, wants to turn back, plants her feet and stays, chest puffed out bravely."
+ },
+ {
+  "n": 1848,
+  "who": "beryl",
+  "action": "roof-ride",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Beryl perched on a moving car's roof rack (no rack drawn), gripping on, feathers and crest blown back by the wind, squinting forward, bobbing with the bumps. Loop."
+ },
+ {
+  "n": 1849,
+  "who": "mate",
+  "action": "roof-ride",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Mate sitting on a moving car's roof rack (no rack drawn), holding on with both hands, leaves streaming back in the wind, eyes bright with delight then narrowing as she peers down. Loop."
+ },
+ {
+  "n": 1850,
+  "who": "mate",
+  "action": "tape-poster",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate flips to the back of her small notebook (draw it), presses a small folded paper poster onto the page and runs her finger along the edges to tape it in; for a moment the back page shows a pencil sketch shape (nothing readable); she turns the page quickly and holds the notebook closed."
+ },
+ {
+  "n": 1851,
+  "who": "mate",
+  "action": "write-recommendation",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate writing in her notebook (draw it): she writes slowly, stops, the pencil lifts and hovers; she looks at what she has written for a long moment, her leaves lift slightly, one tiny blossom opens; she does NOT rub it out and closes the notebook gently."
+ },
+ {
+  "n": 1852,
+  "who": "des",
+  "action": "peer-needle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des holds a tiny two-pronged needle (draw it, as on the second reference) up very close to his eye between finger and thumb, squints at it with deep sincere interest, turns it, nods wisely ('That's a fork. For very small peas.')."
+ },
+ {
+  "n": 1853,
+  "who": "des",
+  "action": "look-at-sky",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des in a hospital yard, hands in the pockets of his shorts, whistling silently, deliberately looking up at the sky as if it's fascinating, glances sideways to the right, back up at the sky. (The mirror of Ali's.)"
+ },
+ {
+  "n": 1854,
+  "who": "des",
+  "action": "sleeve-stare",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Des sitting, his shirt sleeve rolled up high, staring very hard straight ahead at something on the wall to his right, jaw clenched, moustache stiff; then his eyes slide left, spot something, and his whole face lights up with interest."
+ },
+ {
+  "n": 1855,
+  "who": "ali",
+  "action": "small-needle",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Ali (recovering) looking down to his right at someone small, a rueful grin, he shakes his head at himself, then a warm, wise look ('Everyone has their small needle'), mouth moving a little in frames 6-10."
+ },
+ {
+  "n": 1856,
+  "who": "ali",
+  "action": "look-poster",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Ali (feverish) staring at the reward poster just off to the right: his eyes read it, his jaw tightens, he swallows, a flicker of fear, he looks away. Silent and human, never villainous."
+ },
+ {
+  "n": 1857,
+  "who": "bilkis",
+  "action": "only-told",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Bilkisunnessa looking up at someone above her on the right, shy, then a small determined lift of her chin ('I only told'), mouth moving slightly in frames 6-9, then a shy proud smile."
+ },
+ {
+  "n": 1858,
+  "who": "beryl",
+  "action": "mine-is-laughing",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl, head low, shy and quiet ('...Mine's laughing'), beak barely moving; then her eyes lift, she hears she is allowed, and a warm little chuckle shakes her (beak open in frames 8-11), eyes squeezed happy."
+ },
+ {
+  "n": 1859,
+  "who": "beryl",
+  "action": "i-see-them",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl on the roof rack, wind in her feathers, staring down at something tiny and terrible; eyes wide, crest flat, the quietest whisper ('I see them'), beak barely parted in frames 5-8."
+ },
+ {
+  "n": 1860,
+  "who": "des",
+  "action": "next-time",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des, looking up at the sky, then turning his head to the right with a sincere, slightly sheepish look ('Same. I've been saying next time since about 1994'), mouth moving under the moustache in frames 5-10, then a small shrug of the eyebrows."
+ },
+ {
+  "n": 1861,
+  "who": "mate",
+  "action": "gone-from-a-planet",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate looking at a big map off to the right; very carefully she tilts her head (asking 'Can a thing really be gone from a whole planet?'), her seed-pod eyes huge and hopeful, leaves lifting slightly, then one blossom trembling open."
+ }
+]
