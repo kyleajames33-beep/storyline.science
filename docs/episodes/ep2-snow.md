@@ -133,6 +133,7 @@ On this street, the most dangerous thing—
 *Beat.*
 **JAYDEN:** …What?
 **MATE:** I have.
+*Jayden stares at her. Then, slowly, he looks around the pod, as if Des might somehow be in here. (Where is he?)*
 *Hard cut straight back to the fog.*
 **MATE (V.O.):** (slightly quieter) …was a drink of water.
 *Lizzie cups a hand and drinks.*
