@@ -131,10 +131,16 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   own hinge, and now the door opens onto moments in history, never quite reliably.
 - **Des's fine-tuning steers it, by accident.** Every fiddle with the hinge or the door shifts where it opens. Nobody
   means to choose a destination; every arrival is an accident he takes credit for ("Should do. Probably.").
-- **Mate won't explain it.** She knows more about how the pod works than she lets on, but explaining would give away
-  why she's really here (the scouting mission). So she deflects, or changes the subject to her report.
+- **Mate won't admit it's hers (Kyle, by voice).** She tells the crew she's just a tourist on a hired tour pod, a
+  passenger who doesn't know how it works. Really it's her people's scouting craft and she could explain far more,
+  but that would give away why she's here. So she plays the clueless tourist and steers talk back to her report.
 - **Craig is onto it.** He's been through the door before (his own past), quietly knows how it works, and sometimes
   nudges it: a shove of the door with his rump, a hinge he "happens" to sit on. Nobody notices. He never explains.
+- **Why they're all at Des's (Proposed, Kyle didn't object):** it's Des's yard and Mate crashed there; Beryl nests on
+  the shed and Craig lives under it (they've always been there); Jayden is the new kid in town (his mum took on the
+  clinic), bored, and the pod is the most interesting thing for 200 km, so he keeps turning up after school.
+  Underneath, they're all a bit lonely (Des widowed, Beryl out of place in her family, Mate far from home, Jayden new),
+  and the pod gives them an excuse to hang out. Never said aloud.
 - Open (to decide later): does Craig know Mate's secret? Why does it keep opening onto great, ignored moments in
   science? Can it get them home whenever they like, or only sometimes (useful for tension)?
 

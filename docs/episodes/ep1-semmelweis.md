@@ -244,6 +244,13 @@ v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs th
 3. **"Locked up for being right"** (Acts 5–6): hook = "They locked him up for telling doctors to wash their hands."
 4. **"What was on their hands"** (the two science beats): hook = "Doctors in 1847 had THIS on their hands." 
 
+## 6b · Crash cold open (Decided 2026-12-01, Kyle by voice; script not yet written)
+A ~30 s scene of how the crew began, so Ep1 also starts the season thread: night in Gumbowie, a streak across the sky,
+the pod ploughs into Des's yard, Des wanders out in his dressing gown with a torch: "You right there, mate?" (that's how
+Mate gets her name). Smash cut: THREE WEEKS LATER → the shed. The longer how-they-all-met story can be a Short or a
+special later. Placement still to settle: the Anna/Clinic 1 hook should stay in the first seconds (title promise), so the
+likely order is Anna hook → title → crash → "three weeks later" shed.
+
 ## 7 · Still to do (later stages)
 - Table read with Kyle (voice), then line edits against `docs/humour-guide.md`.
 - Storyboard and shot list, sets (Vienna hospital corridor, morgue, grand room, asylum gates), new characters (Semmelweis, Senior Physician).
