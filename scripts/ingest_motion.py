@@ -1,9 +1,10 @@
 # Cut every action sheet in a folder that follows the master-list naming NNN_<who>_<view>_<action>_12f.png
 # into public/motion/<who>/<action>/ (via scripts/cut_action.py). Loops are flagged from docs/motion/ep1-motion-list.json.
 # usage: python3 scripts/ingest_motion.py <folder of downloaded sheets>
-import sys, os, re, json, subprocess
+import sys, os, re, json, subprocess, glob
 folder = sys.argv[1]
-loops = {(i['who'], i['action']): i['loop'] for i in json.load(open('docs/motion/ep1-motion-list.json'))}
+# loop flags from every motion list (ep1-motion-list.json, job04-list.json, ...)
+loops = {(i['who'], i['action']): i['loop'] for f in sorted(glob.glob('docs/motion/*-list.json')) for i in json.load(open(f))}
 for f in sorted(os.listdir(folder)):
     m = re.match(r'(\d{3})_([a-z]+)_([\w-]+?)_([a-z0-9-]+)_12f\.png$', f)
     if not m: continue

@@ -62,6 +62,16 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   `docs/prompts/redo-job03.txt`). Optional, Kyle's call: 204 (wide not medium), 216 (night downpour, no horse
   because the shared rules ban animals). New plates: `add_plate.py`, then set lamp positions by hand in
   `src/plates.json` (auto-detect picks up brass, pillows, wall glow; micro-worlds have no lamps).
+- **JOB 04 (Ep1 crash cold open + season clues, 10 images, 301-310) is queued for ChatGPT.** Drive folder
+  `4 · Motion library / JOB 04 – Episode 1 crash & clue moments (10)` (id 1jDfoGs45jOcVhowH6xDyu1s6KtIWZkBs) with an
+  INSTRUCTIONS doc and REFERENCE copies; text copy `docs/prompts/job04-ep1-crash-clues.txt`, loop flags
+  `docs/motion/job04-list.json` (`ingest_motion.py` now reads every `docs/motion/*-list.json`). Covers what the story
+  session decided needs new art: night yard empty and crashed (301-302), veggie patch (303), Des in a dressing gown
+  with a torch (304-306), Mate dazed after the crash (307), Des hosing (308), Mate's leaf-reach (309) and
+  hand-to-hull (310). Craig's reactions reuse 058 one-eye and 059 slow-blink. The crash streak and impact are code.
+  When they land: backgrounds into `docs/sets/ep1/` + `add_plate.py` (night yard: preset `none`, set the shed lamp by
+  hand); sheets into `docs/motion/ep1/` + symlink-ingest as usual (then `match_colour.py des shirt`; check the gown
+  isn't pulled toward slate blue).
 - **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
   live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
   lying, and leaning runs: `semmelweis/run` is 0.78).
