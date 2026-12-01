@@ -1,0 +1,1080 @@
+{
+ "num": 14,
+ "slug": "ep04-jenner-dare",
+ "title": "Episode 4: Jenner and the Dare (Gloucestershire 1796)",
+ "intro": "Episode 4: Edward Jenner, the milkmaid Sarah Nelmes, Blossom the cow and 8-year-old James Phipps, 1796. Jayden's episode: he sees the experiment for what it is, a dare the kid never chose. Most of the cast and sets were made in JOB 09 (Jenner, James, Sarah, Phipps and the Fellow, Blossom, the lane, study, dairy, Royal Society, print shop); the germs and immune cells in JOB 11; copies of those saved images are in this folder; match them exactly. Items 1401-1404 are new CHARACTER MODEL SHEETS: make them first and use them for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk / 34R-run = cycle in place; 34R-seated = sitting on the named seat; wide = a small group. Items marked storybook (flashback, montage, cutaway) are softer and more like a picture-book page than the rest. Real historical people are drawn accurately for their time and place, with dignity, never as caricatures. No blood, no sores, no gore.",
+ "ref_sources": {
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "pod-door-open-london.jpg": "public/plates/pod-door-open-london.jpg",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "901_model_jenner.png": "JOB09/901_model_jenner.png",
+  "905_model_blossom.png": "JOB09/905_model_blossom.png",
+  "904_model_phipps-fellow.png": "JOB09/904_model_phipps-fellow.png",
+  "902_model_james.png": "JOB09/902_model_james.png",
+  "903_model_sarah.png": "JOB09/903_model_sarah.png",
+  "1105_model_smallpox.png": "JOB11/1105_model_smallpox.png",
+  "1108_model_immune-cast.png": "JOB11/1108_model_immune-cast.png",
+  "948_bg_chantry-study.png": "JOB09/948_bg_chantry-study.png",
+  "947_bg_lane-gate.png": "JOB09/947_bg_lane-gate.png",
+  "950_bg_dairy.png": "JOB09/950_bg_dairy.png",
+  "951_bg_royal-society.png": "JOB09/951_bg_royal-society.png",
+  "952_bg_print-shop.png": "JOB09/952_bg_print-shop.png",
+  "1122_bg_micro-skin.png": "JOB11/1122_bg_micro-skin.png",
+  "1209_bg_pouilly-field.png": "JOB12/1209_bg_pouilly-field.png",
+  "953_bg_dorset-field.png": "JOB09/953_bg_dorset-field.png",
+  "1207_model_smallpox-hunters.png": "JOB12/1207_model_smallpox-hunters.png",
+  "956_prop_lancet.png": "JOB09/956_prop_lancet.png"
+ },
+ "items": [
+  {
+   "kind": "model",
+   "n": 1401,
+   "name": "jesty-family",
+   "desc": "The Jesty family of Yetminster, Dorset, 1774, for one storybook cutaway: (1) Benjamin Jesty, a sturdy farmer of about 38, ruddy, practical, a brown coat, waistcoat, breeches, a battered tricorn hat; (2) his wife Elizabeth, about 30, plain working dress, shawl, white cap, brave and steady; (3) and (4) their two sons, about 3 and 2, in little smocks. Front and three-quarter views, two expressions each (calm and determined; looking at the jeering neighbours). Respectful, warm, a little softer than the main cast, like a picture book.",
+   "ref": [
+    "JOB09/901_model_jenner.png",
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1402,
+   "name": "boy-jenner",
+   "desc": "Edward Jenner as a boy of 8, about 1757, for the flashback: a thin, serious, curious schoolboy with a mop of light brown hair, a too-big grey woollen coat and waistcoat, breeches, a loose white shirt, stockings and buckled shoes. Recognisably the young version of the JOB 09 Jenner (same eyes and nose). Expressions: hungry and pale; frightened; bravely trying not to cry; quietly curious (watching a bird). Soft and sympathetic.",
+   "ref": [
+    "JOB09/901_model_jenner.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1403,
+   "name": "neighbour-cow",
+   "desc": "The neighbour's cow in Gumbowie, Australia: a placid Murray Grey cow (an Australian breed), soft silver-grey all over, a broad gentle face, curious wet nose, a long tongue she likes to use, no horns, an ear tag with no writing. Turnaround (front, three-quarter right, side, back) plus four head expressions: chewing, nosy, blissful (being scratched), licking. A different cow from Blossom, same show style.",
+   "ref": [
+    "JOB09/905_model_blossom.png",
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1404,
+   "name": "hen",
+   "desc": "A plump 1796 English farmyard hen that James chases: speckled brown and russet, a small red comb, bright offended eyes, fluffy legs, very busy. Turnaround (front, three-quarter right, side, back) plus four expressions: pecking, alarmed, indignant, smug. Same show style as the crew.",
+   "ref": [
+    "JOB09/905_model_blossom.png",
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1405,
+   "who": "fellow",
+   "desc": "The Royal Society Fellow (from the 904 Phipps and Fellow sheet: elderly, grand powdered wig, black silk coat) mouth chart. Polite and condescending. Cell 11 is a thin, kindly, pitying smile.",
+   "ref": [
+    "JOB09/904_model_phipps-fellow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1406,
+   "who": "jenner",
+   "action": "remember",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jenner (901) stops mid-gesture as a question lands; his hand slowly lowers; he looks away into the distance, remembering something from long ago; his face goes quiet and sad; one slow blink; he turns back.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1407,
+   "who": "jenner",
+   "action": "listen-grave",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jenner (901) listening loop: hands clasped behind his back, head slightly bowed, grave and honest, a small slow nod, eyes on someone on his right. Mouth closed.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1408,
+   "who": "jenner",
+   "action": "spin-globe",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jenner (901) gives a 1790s globe on a wooden stand (draw it, no lettering) a slow spin with two fingers, stops it with one fingertip on a spot, and taps it, explaining.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1409,
+   "who": "jenner",
+   "action": "prepare-second-lancet",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jenner (901) at an unseen table at waist height to his right: lifts the lid off a small sealed glass dish (draw it), carefully touches the tip of his lancet (draw it) into it, closes the lid, and holds the lancet up, very still and serious.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1410,
+   "who": "jenner",
+   "action": "explain-gentle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jenner (901) talking loop, gentle and honest: he leans down a little toward someone shorter on his right, one open hand low, explaining something hard kindly. Mouth closed.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1411,
+   "who": "jenner",
+   "action": "desk-write",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Jenner (901) sitting at his writing desk (draw the chair and the desk edge), writing fast with a quill (draw it), dipping it in an inkwell, pages piling up, late at night, absorbed. Loop.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1412,
+   "who": "jenner",
+   "action": "hold-up-book",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jenner (901) holds up a small freshly printed book (draw it, plain brown cover, no lettering), turns it over, smiles quietly to himself, proud and a little defiant, tucks it under his arm.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1413,
+   "who": "james",
+   "action": "stare-pocket",
+   "view": "34R",
+   "loop": true,
+   "desc": "James (902) standing, barefoot, hands behind his back, staring fixedly at something at waist height to his right (a doctor's pocket), worried, trying to look like he isn't. Loop.",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1414,
+   "who": "james",
+   "action": "dare-point",
+   "view": "34R",
+   "loop": false,
+   "desc": "James (902), trying to be big, puffs up his chest, points at something to his right (a cow's nose) and then at someone taller beside him, cheeky challenge on his face: 'Dare you.'",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1415,
+   "who": "james",
+   "action": "laugh-first",
+   "view": "34R",
+   "loop": false,
+   "desc": "James (902) sees something funny on his right, his hand flies to his mouth, then he bursts into his first real laugh, doubling over, gap-toothed grin, then straightens, wiping his eyes.",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1416,
+   "who": "james",
+   "action": "roll-sleeve",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "James (902) sitting on a plain wooden chair (draw it), legs dangling, slowly rolls up the sleeve of his big shirt above the elbow, looks at his bare arm, swallows, and holds it out to his right.",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1417,
+   "who": "james",
+   "action": "eyes-on-jayden",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "James (902) on the wooden chair (draw it), arm held out to his right, his eyes locked firmly UP and to his LEFT on someone crouched beside him, not on his arm; jaw set, one blink, tiny wince, still looking. Loop.",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1418,
+   "who": "jayden",
+   "action": "touch-nose-sneezed",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden reaches out very gingerly with one finger toward a cow's nose (not drawn) at shoulder height to his right, touches it, a beat, then jerks back as he is sneezed on: eyes squeezed shut, face screwed up, he wipes his face slowly with his jersey sleeve.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1419,
+   "who": "jayden",
+   "action": "did-anyone-ask",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden looks from one adult to another to another (head turns left, right, up), arms half open, waiting for an answer that doesn't come; his arms slowly drop. Quiet, not angry.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1420,
+   "who": "jayden",
+   "action": "step-forward-volunteer",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden takes a firm step forward to his right, pulls up his own jersey sleeve and holds his bare arm out, chin up, steady: 'Do me. I'm older.' Then holds it.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1421,
+   "who": "jayden",
+   "action": "lean-doorframe-smile",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jayden leaning one shoulder against an unseen doorframe, arms folded, watching something happy in the distance to his right, a slow proud smile, shaking his head in admiration. Loop.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1422,
+   "who": "des",
+   "action": "volunteer-hand-up",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des, a beat late, slowly raises his hand like a schoolboy, then thinks and also starts rolling up his shirt sleeve, sincere and brave: 'Or me.'",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1423,
+   "who": "des",
+   "action": "regard-cow",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des stands face to face with a cow (not drawn) at his head height to his right: a long, deep, mutually respectful look; he slowly tips his hat; one slow nod.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1424,
+   "who": "des",
+   "action": "pat-blossom-goodbye",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des reaches out at shoulder height to his right and gives an unseen cow a fond pat on the neck, then a scratch behind the ear, then steps back, a little choked, and touches his hat brim ('You too, love.').",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1425,
+   "who": "mate",
+   "action": "underline-twice",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate looks at her notebook (draw it), finds a line, underlines it once firmly with her pencil, pauses, then underlines it a second time; her leaves lift slightly and hold.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1426,
+   "who": "mate",
+   "action": "notebook-licked",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate holds her notebook (draw it) out proudly at shoulder height to her right; a big cow tongue (draw just the tongue coming in from the right edge) licks it; she freezes, slowly draws the wet notebook back, looks at it, eyes blinking, leaves half up, half drooping: she doesn't know if this is good.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1427,
+   "who": "craig",
+   "action": "sleep-talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Craig lying on his belly fast asleep, eyes firmly CLOSED the whole time, chin on his paws, his mouth moving slightly as he says something dry without waking, then a small snore. Loop.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1428,
+   "who": "craig",
+   "action": "sniff-cow",
+   "view": "34R",
+   "loop": false,
+   "desc": "Craig waddles a step forward, lifts his nose and sniffs at something big on his right (a cow's nose, not drawn), sniffs again, unimpressed, and sits down.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1429,
+   "who": "blossom",
+   "action": "sneeze",
+   "view": "34R",
+   "loop": false,
+   "desc": "Blossom (905) placidly chewing, then her nostrils twitch, her head rears back, eyes squeezing shut, and a huge sneeze blasts forward to her right (a little puff of mist); she blinks, unbothered, and goes back to chewing.",
+   "ref": [
+    "JOB09/905_model_blossom.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1430,
+   "who": "blossom",
+   "action": "walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Blossom (905) walk cycle in place, one full stride, slow and stately, head nodding, tail swishing, udder swaying slightly. Loop.",
+   "ref": [
+    "JOB09/905_model_blossom.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1431,
+   "who": "blossom",
+   "action": "nuzzle-goodbye",
+   "view": "34R",
+   "loop": false,
+   "desc": "Blossom (905) leans her big head forward to her right and gently nuzzles someone's shoulder (not drawn), a slow blink, ears relaxed, then lifts her head and looks back calmly.",
+   "ref": [
+    "JOB09/905_model_blossom.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1432,
+   "who": "sarah",
+   "action": "unwrap-hand",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "Sarah (903) sitting on her three-legged milking stool (draw it) unwinds the cloth bandage from her hand and holds the hand out, palm up, to her right, matter-of-fact (the blisters are tiny pale bumps, nothing gross).",
+   "ref": [
+    "JOB09/903_model_sarah.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1433,
+   "who": "phipps",
+   "action": "nudge-son",
+   "view": "34R",
+   "loop": false,
+   "desc": "Christopher Phipps (904) puts one big earthy hand on the shoulder of an unseen small boy in front of him to his right, gives the gentlest nudge forward, then lets go and twists his cap in both hands, looking away.",
+   "ref": [
+    "JOB09/904_model_phipps-fellow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1434,
+   "who": "group",
+   "action": "fellows-walk-past",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group: three elderly Fellows of the Royal Society (wigs, black and plum silk coats, canes, as in the 904 sheet's Fellow) walking past in place in a stately line, noses up, ignoring something small at their feet. Loop.",
+   "ref": [
+    "JOB09/904_model_phipps-fellow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1435,
+   "who": "cow",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "The neighbour's Murray Grey cow (1403) standing behind an unseen fence, chewing, ears flicking, nosy, one slow blink. Loop.",
+   "ref": [
+    "1403 model sheet (neighbour cow)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1436,
+   "who": "cow",
+   "action": "lean-scratch",
+   "view": "34R",
+   "loop": false,
+   "desc": "The neighbour's cow (1403) leans her head into an unseen scratch behind her ear, eyes closing in bliss, neck stretching further and further, one back leg lifting.",
+   "ref": [
+    "1403 model sheet (neighbour cow)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1437,
+   "who": "cow",
+   "action": "lick-notebook",
+   "view": "34R",
+   "loop": false,
+   "desc": "The neighbour's cow (1403) stretches her neck forward to her right, out comes a long tongue, she gives a big slow lick at something held out to her (not drawn), then chews thoughtfully, pleased.",
+   "ref": [
+    "1403 model sheet (neighbour cow)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1438,
+   "who": "hen",
+   "action": "run",
+   "view": "34R-run",
+   "loop": true,
+   "desc": "The hen (1404) running in place, flapping and outraged, neck out, feathers flying. One full stride. Loop.",
+   "ref": [
+    "1404 model sheet (hen)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1439,
+   "who": "hen",
+   "action": "peck",
+   "view": "34R",
+   "loop": true,
+   "desc": "The hen (1404) pecking at the ground, scratching with one foot, looking up with one beady eye. Loop.",
+   "ref": [
+    "1404 model sheet (hen)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1440,
+   "who": "cowpox",
+   "action": "drift",
+   "view": "34R",
+   "loop": true,
+   "desc": "Science beat: the harmless cowpox virus (pale tan brick shape from the 1105 sheet) drifting forward dopily in place, bobbing, looking around with mild interest, totally unthreatening. Loop.",
+   "ref": [
+    "JOB11/1105_model_smallpox.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1441,
+   "who": "wbc",
+   "action": "print-poster",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: a sheriff-like white blood cell (1108 immune cast) studies a cowpox virus (not drawn) to its right very closely, narrows its eyes, then slaps a blank WANTED poster (draw it, no words, a simple brick outline in the picture box) up onto an unseen wall, satisfied.",
+   "ref": [
+    "JOB11/1108_model_immune-cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1442,
+   "who": "antibody",
+   "action": "lock-on",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: three Y-shaped antibodies (1108) zoom in from the left and clamp their arms onto a brick-shaped virus (draw the virus, pale tan cowpox from 1105), which looks surprised and then sheepish.",
+   "ref": [
+    "JOB11/1108_model_immune-cast.png",
+    "JOB11/1105_model_smallpox.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1443,
+   "who": "cowpox",
+   "action": "cleared",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: a cowpox virus (1105) covered in little Y-shaped antibodies (1108) gives a dopy little wave and dissolves away into sparkles, leaving nothing.",
+   "ref": [
+    "JOB11/1105_model_smallpox.png",
+    "JOB11/1108_model_immune-cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1444,
+   "who": "memory",
+   "action": "wake-snap",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: a memory cell (1108 immune cast) dozing in an armchair (draw it) with a scrapbook of WANTED posters on its lap; it snaps awake, eyes wide, looks at a picture in the scrapbook, looks up, and leaps to its feet.",
+   "ref": [
+    "JOB11/1108_model_immune-cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1445,
+   "who": "smallpox",
+   "action": "surrender",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: the dark smallpox virus (1105, red eyes) advancing menacingly, stops, looks at something on a wall to its right (a poster of itself), its red eyes go wide, and it slowly raises two little stubby arms in surrender.",
+   "ref": [
+    "JOB11/1105_model_smallpox.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1446,
+   "who": "jayden",
+   "action": "do-me-instead",
+   "desc": "Close-up: Jayden, very serious for once, jaw set, eyes steady and wet but determined; he says his line (mouth open frames 4-8), then waits, breathing, refusing to look away.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1447,
+   "who": "jayden",
+   "action": "thats-a-dare",
+   "desc": "Close-up: Jayden quiet and not angry, working it out: his eyes narrow slightly, he shakes his head slowly once, then looks straight at someone on his right and says it plainly (mouth open frames 6-9). Firm, sad.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1448,
+   "who": "jayden",
+   "action": "eyes-on-me",
+   "desc": "Close-up, Jayden crouched low, looking slightly down and to his right at a small boy (not drawn): a warm, steady, confident face, one eyebrow up, a small encouraging nod, holding the gaze, a tiny grin to keep him brave.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1449,
+   "who": "jayden",
+   "action": "little-man",
+   "desc": "Close-up: Jayden lets out a long, shaky breath, his eyes glisten, a small, quiet, proud smile spreads; he shakes his head in disbelief. Not hype: relief.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1450,
+   "who": "james",
+   "action": "dare-you-to-watch",
+   "desc": "Close-up: James (902), frightened, gathers himself, looks up at someone on his right, lifts his chin, and says his dare (mouth open frames 5-8), then a small brave nod.",
+   "ref": [
+    "JOB09/902_model_james.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1451,
+   "who": "jenner",
+   "action": "i-was-eight",
+   "desc": "Close-up: Jenner (901), honest and quiet: he looks down, then up, his eyes far away for a moment, a small sad breath; he speaks (mouth open frames 5-8) and holds a steady look.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1452,
+   "who": "jenner",
+   "action": "own-boy",
+   "desc": "Close-up: Jenner (901) says one short line (mouth open frames 3-5), then hears the reply: his face stills, his eyes lower, a long silence, one slow blink. He has no answer.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1453,
+   "who": "jenner",
+   "action": "let-us-try",
+   "desc": "Close-up: Jenner (901) considers a strange question, his eyebrows lift, a hopeful, determined small smile; he answers (mouth open frames 6-8) with quiet conviction.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1454,
+   "who": "mate",
+   "action": "eye-glow",
+   "desc": "Close-up: Mate's seed-pod eyes narrow, focus, and begin to glow a soft pale gold from within, brighter and brighter, her leaves lifting as if in a breeze (the zoom into a montage begins from here).",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1455,
+   "who": "mate",
+   "action": "whole-people",
+   "desc": "Close-up: Mate asks a question too carefully: her eyes slide away, then back to someone on her right, leaves held very still, a single blossom trembles. Then she hears the answer and her leaves lift, just slightly, hopeful.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1456,
+   "who": "mate",
+   "action": "blossom-open-close",
+   "desc": "Close-up: Mate looks down at her notebook (just its top edge visible at the bottom of each cell); one white gum blossom on her canopy slowly opens fully (frames 3-7), holds, then slowly closes again (frames 8-12). Her eyes stay on the page.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1457,
+   "who": "des",
+   "action": "lot-of-beef",
+   "desc": "Close-up: Des holds his forearm up beside his face and studies it very closely, eyes narrowing, turning it, eyebrows rising slowly in genuine worry, moustache twitching.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1458,
+   "name": "flashback-room-1757",
+   "desc": "Storybook flashback: a bare room in an English inoculation house, 1757, for a boy's memory: four narrow wooden cots with grey blankets, a small barred window high up, an empty bowl and a jug on a stool, bare boards. ONE light: a single cold beam through the small window. Soft, grey, muted, faded edges like an old picture book. No people. NOT a stable. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1459,
+   "name": "village-speckled-monster",
+   "desc": "Storybook montage plate: an English village street in a smallpox year, 1700s, grey and silent: thatched cottages with shutters half closed, a cart left in the road, a church tower beyond, a door with a bunch of herbs hung on it. ONE light: a pale overcast glow. No people, no bodies, quietly frightening. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1460,
+   "name": "lane-gate-reverse",
+   "desc": "The SAME Gloucestershire lane as the JOB 09 lane-gate reference, May 1796, camera turned to look back the other way: the lane winding toward the village of Berkeley with the church tower and the castle roofs in the distance, hawthorn hedges in blossom both sides. ONE light: soft morning sun. Clear lane in the lower middle.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1461,
+   "name": "chantry-exterior",
+   "desc": "The Chantry, Jenner's house in Berkeley, 1796: a handsome Georgian house of pale stone with tall sash windows, a front garden with clipped hedges, flower beds and a gravel path, the church tower right behind it. ONE light: bright May morning sun. Clear path in front.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png",
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1462,
+   "name": "chantry-garden",
+   "desc": "The Chantry's working kitchen garden, 1796, where James's father is gardener: neat rows of vegetables, a wheelbarrow, a potting shed, a brick wall with fruit trees trained flat against it, a gate. ONE light: warm afternoon sun. Clear path in the middle for a running boy and a hen.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1463,
+   "name": "chantry-study-reverse",
+   "desc": "The SAME study as the JOB 09 chantry-study reference, camera turned around: from beside the window looking toward the study door (where a father would stand with his cap), bookshelves, a plain wooden chair in the middle of the floor for a boy, a side table with a small glass dish. ONE light: morning sun from the window behind camera. Same furniture, same colours.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1464,
+   "name": "chantry-study-night",
+   "desc": "EXACTLY the same study as the JOB 09 chantry-study reference, but late at night: curtains drawn, the room in deep blue shadow, the writing desk lit by ONE candle, papers piled high, the stuffed cuckoo's case glinting. Quiet, obsessive, cosy. Clear space at the desk chair.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1465,
+   "name": "chantry-desk-closeup",
+   "desc": "Close-up insert on Jenner's writing desk, 1796: an open notebook (lines of scribble, nothing readable), a quill in an inkwell, a small open lancet, a small sealed glass dish, a candle stub. ONE light: morning window light from the left. Calm and serious.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1466,
+   "name": "cuckoo-case-closeup",
+   "desc": "Close-up of the stuffed cuckoo in its glass case in Jenner's study: a domed glass case on a wooden base, a grey-barred cuckoo on a branch with moss, and a clear empty space on the base beside the branch (a sleeping koala is added there later). Bookshelves soft behind. ONE light: morning window light. Faintly comic in its seriousness.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1467,
+   "name": "study-calendar-wall",
+   "desc": "Close-up of a wall in Jenner's study: a hanging 1796-style printed paper almanac calendar on a nail (completely blank, no numbers or words: they are added later), a barometer, a framed botanical print beside it. ONE light: summer afternoon sun across the wall.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1468,
+   "name": "dairy-yard",
+   "desc": "The farmyard outside the stone dairy, Gloucestershire 1796: a cobbled yard, the dairy's open door, wooden milk pails on a bench, a water trough, a muddy gate, chickens' feathers on the ground, green hills beyond. ONE light: soft morning sun. Clear yard in the middle. No animals.",
+   "ref": [
+    "JOB09/950_bg_dairy.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1469,
+   "name": "royal-society-stairs",
+   "desc": "The grand stone staircase and landing outside the Royal Society's rooms, London 1797: a sweeping staircase, a carved banister, portraits in gilt frames (faces blurred), a tall arched window. ONE light: cold grey London daylight from the window. Imposing. Space on the landing for passing Fellows and a small bird on the banister.",
+   "ref": [
+    "JOB09/951_bg_royal-society.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1470,
+   "name": "print-shop-inside",
+   "desc": "Inside a small London printer's shop, 1798: a wooden hand press, trays of type, sheets of paper hanging to dry on strings (blank), ink balls, stacks of freshly printed pages. ONE light: a big shop window behind. Busy and inky. Clear floor in front of the press.",
+   "ref": [
+    "JOB09/952_bg_print-shop.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1471,
+   "name": "world-map",
+   "desc": "A beautiful antique-style painted world map filling the frame, as if on old parchment, with the continents in soft greens and ochres and the oceans in blue, decorative compass rose, NO place names, no lettering, no borders drawn as lines, no dots (dots are added later in code). Warm lamplight on the paper.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1472,
+   "name": "geneva-1980-hall",
+   "desc": "A big international assembly hall in Geneva, 1980: tiers of curved desks with microphones, rows of empty seats, flags as plain colour blocks with no symbols or text, a long top table under a high wall. ONE light: warm stage light on the top table. No people. A moment of history about to happen.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1473,
+   "name": "micro-scratch-entry",
+   "desc": "Microscopic world: looking up from inside a person's arm at a tiny scratch in the skin, seen as a glowing canyon opening in the flat skin-tile landscape above, with soft pink tissue and a red blood vessel winding below. ONE light: daylight pouring down through the scratch. No germs.",
+   "ref": [
+    "micro-bloodstream.jpg",
+    "JOB11/1122_bg_micro-skin.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1474,
+   "name": "pod-door-open-lane",
+   "desc": "Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it the green Gloucestershire lane of 1796 on a summer evening, hawthorn hedges, a wooden gate, a field beyond, golden light spilling into the shed. ONE light: the golden evening light through the door. No people, no animals.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1475,
+   "name": "pod-door-open-pouilly",
+   "desc": "Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it the French field at Pouilly-le-Fort, May 1881 (as in the JOB 12 pouilly-field reference): a wooden pen of sheep in the distance, empty benches for a crowd, a tent, bright spring sun spilling into the shed. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1476,
+   "name": "hawthorn-hedge",
+   "desc": "Foreground layer along the BOTTOM and LEFT edges: a frothy white-flowering hawthorn hedge, English May 1796, close to camera and slightly soft. Everything else transparent.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1477,
+   "name": "study-desk-edge",
+   "desc": "Foreground layer along the BOTTOM-RIGHT corner: the corner of Jenner's writing desk with a stack of books, a specimen jar with a fern and a candlestick, close to camera (for over-the-shoulder shots). Everything else transparent.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1478,
+   "name": "dairy-stall-rail",
+   "desc": "Foreground layer along the BOTTOM edge: the rough wooden rail of a cow stall with straw tufts and a hanging rope, close to camera. Everything else transparent.",
+   "ref": [
+    "JOB09/950_bg_dairy.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1479,
+   "name": "shop-window-frame",
+   "desc": "Foreground layer along the TOP, LEFT and RIGHT edges: the dark painted wooden frame and small glass panes of a 1797 London print-shop window, seen from inside looking out, slightly reflective. Everything else transparent.",
+   "ref": [
+    "JOB09/952_bg_print-shop.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1480,
+   "name": "sealed-dish",
+   "desc": "A small 1790s glass dish with a fitted glass lid, sealed with a little wax round the rim, a faint cloudy smear inside.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1481,
+   "name": "darning-needle",
+   "desc": "A long 1770s steel stocking-darning needle with a short length of wool thread through its eye.",
+   "ref": [
+    "JOB09/953_bg_dorset-field.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1482,
+   "name": "inquiry-book",
+   "desc": "A small 1798 book bound in plain brown board covers with a cloth spine, closed, NO lettering on it.",
+   "ref": [
+    "JOB09/901_model_jenner.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1483,
+   "name": "globe-1790s",
+   "desc": "A 1790s terrestrial globe on a turned wooden stand with a brass meridian ring, the continents painted in faded colours, no lettering.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1484,
+   "name": "quill-inkwell",
+   "desc": "A white goose-feather quill standing in a pewter inkwell with a little sand shaker beside it.",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1485,
+   "name": "calendar-page",
+   "desc": "A single loose page of a 1790s paper wall calendar, slightly curling, ruled into small boxes, completely BLANK (no numbers, no words).",
+   "ref": [
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1486,
+   "name": "koala-in-cuckoo-case",
+   "desc": "The show's koala cameo: a small fluffy grey koala curled up FAST ASLEEP inside a domed glass specimen case, next to a stuffed grey cuckoo on a mossy branch, perfectly content. Never awake.",
+   "ref": [
+    "craig-2d-clean.png",
+    "JOB09/948_bg_chantry-study.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1487,
+   "name": "boy-jenner-hungry",
+   "desc": "Storybook flashback still: boy Jenner (1402) aged 8 sitting on a narrow cot in the bare inoculation-house room, 1757, a small empty bowl in his hands, thin and pale, two other boys on cots behind in soft shadow, a single cold beam of light. Grey, soft, sad, never cruel or gory. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "1402 model sheet (Jenner aged 8)"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1488,
+   "name": "boy-jenner-waiting",
+   "desc": "Storybook flashback still: boy Jenner (1402) and three other small boys sitting together on the floor of the bare room, knees hugged, waiting, frightened but brave, one boy's arm with a small bandage. Grey, soft, gentle, picture-book. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "1402 model sheet (Jenner aged 8)"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1489,
+   "name": "jesty-needle",
+   "desc": "Storybook cutaway still: Dorset farmyard, 1774. Benjamin Jesty (1401) kneels by his calm wife Elizabeth, holding a darning needle to her arm; their two little boys watch wide-eyed, one holding their father's coat; a brown-and-white dairy cow looks on from the gate. Warm, brave, gentle; no blood. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "1401 model sheet (Jesty family)",
+    "JOB09/953_bg_dorset-field.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1490,
+   "name": "jesty-jeers",
+   "desc": "Storybook cutaway still: the Jesty family (1401) standing together by their farm gate while a small crowd of 1770s village neighbours on the lane point, jeer and shake fists (comic, not violent). The Jestys look calm and stubborn. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "1401 model sheet (Jesty family)",
+    "JOB09/953_bg_dorset-field.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1491,
+   "name": "variolation-china",
+   "desc": "Storybook montage still: China, around 1700. A kind physician in Qing-dynasty robes gently blows dried powder through a slender silver tube toward a child's nose while the mother holds the child. Accurate, respectful dress and setting, warm lamplight, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1492,
+   "name": "variolation-india",
+   "desc": "Storybook montage still: Bengal, India, 1700s. A travelling inoculator in white cotton dhoti and shawl makes a tiny scratch on a young person's arm on a village verandah while the family watches calmly. Accurate, respectful, warm morning light, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1493,
+   "name": "variolation-west-africa",
+   "desc": "Storybook montage still: a West African village, early 1700s. An elder makes a small careful scratch on a boy's arm in the shade of a great tree while the community watches; the boy is the young Onesimus. Accurate, respectful clothing and setting, dignified, warm light, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1494,
+   "name": "variolation-istanbul",
+   "desc": "Storybook montage still: Constantinople, 1717. Lady Mary Wortley Montagu, an English aristocrat in Ottoman-style dress, watches an old Turkish woman inoculator with a nutshell of matter and a needle at a gathering of women and children in a courtyard with a fountain. Accurate, respectful, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1495,
+   "name": "variolation-boston",
+   "desc": "Storybook montage still: Boston, 1721. Onesimus, an enslaved African man, dignified and knowledgeable, explains with his own arm held out (showing a small old scar) to the Puritan minister Cotton Mather in a dark coat and white bands, who listens intently, in a wood-panelled room. Draw Onesimus with full dignity and intelligence. No lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1496,
+   "name": "vaccine-ship",
+   "desc": "Storybook montage still: a three-masted sailing ship of the early 1800s crossing a wide ocean under a dawn sky, carrying the vaccine to the world, a warm glow from a cabin window. Hopeful and grand, no flags with symbols, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1497,
+   "name": "vaccinators-1970s",
+   "desc": "Storybook montage still: the smallpox eradication campaign, 1970s: a vaccinator and a local health worker (as in the JOB 12 smallpox-hunters sheet) vaccinating a line of smiling villagers with a bifurcated needle under a big tree, families waiting, warm sun. Respectful, accurate, joyful, no lettering, no logos.",
+   "ref": [
+    "JOB12/1207_model_smallpox-hunters.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1498,
+   "name": "thumb-ep4-do-me",
+   "desc": "Thumbnail key art A: Jayden stepping in front of little James (902) with his own arm held out, fierce and protective, while a doctor's lancet glints in the foreground. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "jayden-2d.png",
+    "JOB09/902_model_james.png",
+    "JOB09/956_prop_lancet.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1499,
+   "name": "thumb-ep4-dare",
+   "desc": "Thumbnail key art B: tight on little James (902) on a chair, his bare arm held out, eyes locked bravely on Jayden crouched beside him (Jayden's face in profile on the right, a small encouraging grin), the lancet a blur at the edge. Warm, tense, readable at phone size. Leave the LEFT THIRD empty for words.",
+   "ref": [
+    "JOB09/902_model_james.png",
+    "jayden-2d.png"
+   ]
+  }
+ ]
+}

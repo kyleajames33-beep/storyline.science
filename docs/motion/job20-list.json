@@ -1,0 +1,498 @@
+[
+ {
+  "n": 2006,
+  "who": "des",
+  "action": "gargle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des at a sink (not drawn), hoarse, takes a swig of salt water from a glass (draw it), tips his head back and gargles noisily, cheeks wobbling, then leans forward to spit into the unseen sink, cheerful."
+ },
+ {
+  "n": 2007,
+  "who": "des",
+  "action": "cough-into-hand",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des coughs into his cupped right hand, two dry coughs, looks briefly at the hand, then lowers it to his side without a thought. Cheerful, hoarse."
+ },
+ {
+  "n": 2008,
+  "who": "des",
+  "action": "steady-mate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des reaches out with his right hand (the one he coughed into) and catches someone tall on his right by the arm-branch, steadying them through a sticking door, kind and practical, then lets go."
+ },
+ {
+  "n": 2009,
+  "who": "des",
+  "action": "look-at-hand",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des slowly lifts his right hand and looks at his palm for a long time; his shoulders sink; quietly crushed (\"I didn't wash\"). Mouth closed."
+ },
+ {
+  "n": 2010,
+  "who": "des",
+  "action": "sit-against-door",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Des sitting on the ground with his back against a closed door (not drawn), knees up, hat tipped back, talking to someone on the other side about hinges, small gestures with one hand. Patient and gentle. Loop. Mouth closed."
+ },
+ {
+  "n": 2011,
+  "who": "des",
+  "action": "head-for-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des, determined, jams his hat on, grabs his toolbox-free hands into fists and strides two steps to his right toward an unseen door, then stops short, looking down at something in his way."
+ },
+ {
+  "n": 2012,
+  "who": "des",
+  "action": "write-on-wall",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des writes on an unseen wall at chest height with a carpenter's pencil (draw it), slow and careful like a man marking a hinge, then underlines something twice, firmly."
+ },
+ {
+  "n": 2013,
+  "who": "des",
+  "action": "wash-rinse-dry",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des rinses his hands under an unseen tap, shakes them once, and dries them carefully on a small towel (draw it), every finger, then folds the towel."
+ },
+ {
+  "n": 2014,
+  "who": "des",
+  "action": "squint-sunrise",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des squints at a sunrise on his right, one hand shading his eyes, a slow satisfied nod (\"Righto\"). Mouth closed."
+ },
+ {
+  "n": 2015,
+  "who": "des",
+  "action": "sink-pause",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up at a tin sink, morning: Des looks at the tap (just below frame) for a long, long pause, jaw working; then a small decision in his eyes and he reaches down for it. Mouth closed."
+ },
+ {
+  "n": 2016,
+  "who": "des",
+  "action": "didnt-wash",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des looks down at his hand (below frame); his face falls slowly; moustache sags; he swallows; quietly devastated but not crying."
+ },
+ {
+  "n": 2017,
+  "who": "des",
+  "action": "lot-of-room",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des thinks for a long time, eyebrows working, then looks up with a small sincere half-smile, as if offering something big (\"Lot of room in Gumbowie\"). Mouth closed."
+ },
+ {
+  "n": 2018,
+  "who": "mate",
+  "action": "scrape-bark",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate squeezing through a narrow, sticking doorway (not drawn) catches her arm-branch on its edge: a jolt, her leaves flinch, she looks at the small scratch in her bark, then lifts her eyes politely as if it's nothing."
+ },
+ {
+  "n": 2019,
+  "who": "mate",
+  "action": "very-well",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate standing, unwell, insisting she's fine: a polite formal bow of her canopy, eyes too bright and wide, while one leaf droops and a brown-edged leaf drifts off. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2020,
+  "who": "mate",
+  "action": "blossoms-fall",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate standing still; two white blossoms loosen and fall from her canopy one after the other; she watches them drop, puzzled. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2021,
+  "who": "mate",
+  "action": "fever-sit",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Mate sitting on an upturned crate (draw it), feverish: leaves trembling, canopy sagging, she sways slightly and steadies herself, eyes half closed. Loop. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2022,
+  "who": "mate",
+  "action": "lie-fevered",
+  "view": "34R-lying",
+  "loop": true,
+  "desc": "Mate lying on her side on a bed of folded hessian sacks (draw them), very ill, canopy spread on the sacks, slow breathing in her leaves, eyes flutter half open and close. Loop. Gentle, never frightening. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2023,
+  "who": "mate",
+  "action": "raise-leaf",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate, unwell, slowly raises one leafy hand to say \"me\", like a pupil answering a question, eyes tired but polite. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2024,
+  "who": "mate",
+  "action": "offer-notebook",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate, unwell, holds out her small notebook (draw it) with both hands to someone on her right, eyes serious, asking them to keep it. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2025,
+  "who": "mate",
+  "action": "talk-weak",
+  "view": "34R",
+  "loop": true,
+  "desc": "Mate talking loop while unwell (no mouth): small tired gestures of one leafy hand, eyes lifting and lowering, leaves stirring with each phrase. Loop. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2026,
+  "who": "mate",
+  "action": "dose-roots",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate, unwell, steps her root-feet carefully into a shallow saucer of water with medicine in it (draw the saucer) and stands still, eyes closing in relief as it soaks up into her. Gentle. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2027,
+  "who": "mate",
+  "action": "recover-stretch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate, recovered (fresh green leaves, as stage 4 of her illness sheet), stretches her branches slowly up and out like waking up, leaves fluffing, eyes opening bright."
+ },
+ {
+  "n": 2028,
+  "who": "mate",
+  "action": "drop-blossom",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate, well again, has one new white gum blossom that opens fully and gently drops from her canopy down to her right; she watches it fall, pleased."
+ },
+ {
+  "n": 2029,
+  "who": "mate",
+  "action": "bloom-full",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate bursts into bloom all over: white gum blossoms popping open one after another across her whole canopy, eyes shining, leaves fluffing out with joy. Bigger than her usual small bloom."
+ },
+ {
+  "n": 2030,
+  "who": "mate",
+  "action": "slide-report",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate slides her small notebook (draw it) carefully into a narrow slot in an unseen wall on her right, lets go, and steps back to wait, very still, leaves straight."
+ },
+ {
+  "n": 2031,
+  "who": "mate",
+  "action": "so-this-is-how",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, unwell: Mate's eyes go distant, very quietly understanding something; a leaf falls past; her eyes close slowly and open again. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2032,
+  "who": "mate",
+  "action": "confession",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, unwell, at night: Mate tells a hard truth: eyes lowered, then lifted to look straight at the viewer, steady and frightened at once; her leaves go completely still on the last frame. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy."
+ },
+ {
+  "n": 2033,
+  "who": "mate",
+  "action": "pen-does-not-hover",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, well again: Mate looks down at her notebook (only the top edge visible below), her pencil moving smoothly without stopping; her eyes soft and certain; a blossom opens."
+ },
+ {
+  "n": 2034,
+  "who": "jayden",
+  "action": "draw-feed-bag",
+  "view": "34R-kneel",
+  "loop": true,
+  "desc": "Jayden kneeling on the ground drawing on a flat hessian feed bag (draw the bag edge only) with a thick marker (draw it): sketches, marks a dot, looks up, marks another. Loop."
+ },
+ {
+  "n": 2035,
+  "who": "jayden",
+  "action": "carry-basin",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Jayden walks in place carefully carrying a white enamel basin of water (draw it) with both hands, trying not to slop it."
+ },
+ {
+  "n": 2036,
+  "who": "jayden",
+  "action": "take-notebook",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden takes a small notebook (draw it) from someone on his right with both hands, holds it to his chest, can't open it, looks down."
+ },
+ {
+  "n": 2037,
+  "who": "jayden",
+  "action": "proud-of-mum",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden watching his mum work off-screen to his right; he tries to keep a straight face and can't; a proud grin spreads. Mouth closed until the grin."
+ },
+ {
+  "n": 2038,
+  "who": "jayden",
+  "action": "are-we",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden, quiet, asks a question he's scared of the answer to: eyebrows up, eyes searching, he swallows. Mouth slightly open in frames 5-8 (\"Are we?\")."
+ },
+ {
+  "n": 2039,
+  "who": "beryl",
+  "action": "brave-say",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched: she shuffles forward to the very edge of her perch, lifts her head, beak set, and speaks out bravely (beak opening in frames 4-9), then shrinks a little but stays where she is."
+ },
+ {
+  "n": 2040,
+  "who": "beryl",
+  "action": "peck-dot",
+  "view": "34R-ground",
+  "loop": false,
+  "desc": "Beryl standing on the ground hops forward and taps her beak down on a flat surface to make a dot, hops to the side and taps again, careful and serious."
+ },
+ {
+  "n": 2041,
+  "who": "beryl",
+  "action": "neighbours",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl, very small and hopeful, eyes shining, feathers fluffing up slowly with a shy smile in her eyes (\"I'd have neighbours\"). Beak barely parted."
+ },
+ {
+  "n": 2042,
+  "who": "craig",
+  "action": "set-down-treasure",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig sitting: opens his mint tin (draw it), takes out one small treasure (a tiny pale object pinched in his claws), sets it down carefully on an unseen bench to his right, closes the tin, turns and walks off. Unhurried."
+ },
+ {
+  "n": 2043,
+  "who": "craig",
+  "action": "catch-blossom",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig sitting, looking up: a white gum blossom (draw it) drifts down into his upturned paw; he looks at it, opens his mint tin (draw it), puts the blossom in, closes it (click)."
+ },
+ {
+  "n": 2044,
+  "who": "craig",
+  "action": "not-a-tourist",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Craig's sleepy eyes open properly for once; he looks straight ahead and says one short line (mouth moves in frames 5-8: \"You're not a tourist.\"), then holds the look, gentle, glasses on his head."
+ },
+ {
+  "n": 2045,
+  "who": "craig",
+  "action": "eye-stays-open",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Craig dozing; one eye opens, looks, and this time stays open; the other opens too; a very small contented look. Glasses on his head."
+ },
+ {
+  "n": 2046,
+  "who": "mele",
+  "action": "walk-bag",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Dr Mele Moala (house-call costume 2003) walk cycle in place carrying her black doctor's bag, brisk, unflappable."
+ },
+ {
+  "n": 2047,
+  "who": "mele",
+  "action": "swab-throat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) in blue gloves gently swabs the back of a tall person's throat on her right with a long cotton swab (draw it), quick and practised, then slides the swab into a tube (draw it)."
+ },
+ {
+  "n": 2048,
+  "who": "mele",
+  "action": "swab-scratch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) in gloves bends slightly and dabs a swab (draw it) very gently along a scratch on an unseen branch at waist height on her right, kind and careful."
+ },
+ {
+  "n": 2049,
+  "who": "mele",
+  "action": "read-test",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) holds up a small white rapid-test cassette (draw it), watches it, tilts it to the light, a short nod: positive."
+ },
+ {
+  "n": 2050,
+  "who": "mele",
+  "action": "show-plate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) lifts a round petri dish (draw it: red agar with small colonies) up to the light, studies it, then shows it to the people on her right."
+ },
+ {
+  "n": 2051,
+  "who": "mele",
+  "action": "unpack-box",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) opens her bag (draw it), takes out a small white medicine box and a bottle with an oral syringe (draw them, no words), and sets them out neatly on an unseen bench."
+ },
+ {
+  "n": 2052,
+  "who": "mele",
+  "action": "dose-rules",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) raises one finger, firm and clear, counting off rules on her fingers, then points down at a bench for emphasis. Mouth closed."
+ },
+ {
+  "n": 2053,
+  "who": "mele",
+  "action": "pour-dose",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Moala (2003) measures liquid medicine into an oral syringe (draw it) from a small bottle (draw it), checks the line at eye level, and squeezes it into a shallow saucer at waist height."
+ },
+ {
+  "n": 2054,
+  "who": "mele",
+  "action": "right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Dr Moala (2003) looks up at something very tall and very strange (a talking sapling), blinks once, completely unflappable, a tiny deadpan nod (\"Right.\"). Mouth closed except a short word in frames 6-7."
+ },
+ {
+  "n": 2055,
+  "who": "mele",
+  "action": "course-you-are",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Dr Moala (2003) sees her patient raise a leaf; a dry, kind half-smile spreads (\"Course you are.\")."
+ },
+ {
+  "n": 2056,
+  "who": "mele",
+  "action": "close-enough",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Dr Moala (2003) explains something gently and seriously to her patient, eyes kind and level; she takes off her reading glasses at the end. Mouth closed."
+ },
+ {
+  "n": 2057,
+  "who": "group",
+  "action": "crew-dawn-chorus",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group at dawn: Jayden laughing, Des trying to laugh along and wheezing happily, Craig sitting, Mate blooming, Beryl perched on the verandah rail cackling with her head thrown back. Joyful, all together. Loop."
+ },
+ {
+  "n": 2058,
+  "who": "group",
+  "action": "crew-round-bed",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group at night, seen from behind and the side: Des, Jayden, Beryl (on Jayden's shoulder) and Craig gathered quietly round a low bed of hessian sacks (draw the edge) looking down at it; small worried fidgets. Loop."
+ },
+ {
+  "n": 2059,
+  "who": "strep",
+  "action": "link-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Strep beads (as the strep REFERENCE) floating loose snap together one by one into a chain, the leader bead at the front grinning as the chain grows."
+ },
+ {
+  "n": 2060,
+  "who": "strep",
+  "action": "burst",
+  "view": "34R",
+  "loop": false,
+  "desc": "A single Strep bead (strep REFERENCE) tries to grow and split, but its wall won't close (tiny golden keys stuck in it, as the penicillin sheet 2004); it swells, wobbles and pops open cleanly into harmless fragments. Cartoon, no gore."
+ },
+ {
+  "n": 2061,
+  "who": "strep",
+  "action": "invade-sap",
+  "view": "34R",
+  "loop": true,
+  "desc": "The Strep chain (REFERENCE) pushes into green-gold sap, winding forward in place like a snake, the leader smug and leering. Loop."
+ },
+ {
+  "n": 2062,
+  "who": "sapcell",
+  "action": "confused",
+  "view": "34R",
+  "loop": false,
+  "desc": "Two sap cells (2001) meet something new: they stop, lean in, look at each other, shrug their little leaf arms. They have never seen it before."
+ },
+ {
+  "n": 2063,
+  "who": "sapcell",
+  "action": "outnumbered",
+  "view": "wide",
+  "loop": false,
+  "desc": "A small group of sap cells (2001) back away together, eyes wide, as something bigger looms on their right."
+ },
+ {
+  "n": 2064,
+  "who": "sapcell",
+  "action": "mop-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "A sap cell (2001) charges forward and wraps itself around a small broken violet bead, swallows it, and puffs up proudly."
+ },
+ {
+  "n": 2065,
+  "who": "sapcell",
+  "action": "pin-poster",
+  "view": "34R",
+  "loop": false,
+  "desc": "A sap cell (2001) pins a brand-new blank WANTED poster (draw it: a picture of a violet bead chain, no words) onto an unseen wall, smooths it down, and steps back proudly."
+ },
+ {
+  "n": 2066,
+  "who": "penicillin",
+  "action": "drift-in",
+  "view": "wide",
+  "loop": true,
+  "desc": "A small stream of penicillin keys (2004) drifting in from the left through liquid, glowing gold, steady and calm. Loop."
+ },
+ {
+  "n": 2067,
+  "who": "penicillin",
+  "action": "jam-wall",
+  "view": "34R",
+  "loop": false,
+  "desc": "A penicillin key (2004) floats up to a Strep bead's wall scaffolding and slots neatly into it, jamming it; the builder pieces stop."
+ }
+]

@@ -1,0 +1,426 @@
+[
+ {
+  "n": 1311,
+  "who": "mary",
+  "action": "slice-peaches",
+  "view": "insert",
+  "loop": false,
+  "desc": "HANDS-ONLY INSERT (crop to Mary's forearms and hands, rolled sleeves, a bit of white apron): on a wooden chopping board she slices a ripe golden peach with a small paring knife and lets the slices fall onto a glass bowl of ice cream (draw the board, peach, knife and bowl). Unhurried, expert, a cook who has done it a thousand times. No washing, no basin."
+ },
+ {
+  "n": 1312,
+  "who": "mary",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Mary walk cycle in place, one full stride: a sturdy, no-nonsense stride, chin up, arms swinging a little, apron swaying. Loop."
+ },
+ {
+  "n": 1313,
+  "who": "mary",
+  "action": "talk-proud",
+  "view": "34R",
+  "loop": true,
+  "desc": "Mary talking loop: proud and sharp, one hand on her hip, the other making short decisive gestures (a cook giving orders). Mouth closed."
+ },
+ {
+  "n": 1314,
+  "who": "mary",
+  "action": "take-apron",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary lifts a club kitchen apron (a plain blue apron, draw it) off an unseen hook to her right, shakes it out with a snap, ties it on over her own white one with brisk hands, and gives a satisfied nod: this kitchen is hers now."
+ },
+ {
+  "n": 1315,
+  "who": "mary",
+  "action": "serve-bowls",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary at an unseen counter at waist height: scoops ice cream into a row of small glass bowls (draw a ladle-scoop and two bowls), lays peach slices on top of each with her fingers, then slides one forward to her right with pride."
+ },
+ {
+  "n": 1316,
+  "who": "mary",
+  "action": "peel-peaches",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Mary sitting on a plastic club chair (draw it), a bowl on her lap, peeling a peach with a small knife in one long curl of skin, humming to herself, content. Loop."
+ },
+ {
+  "n": 1317,
+  "who": "mary",
+  "action": "shell-peas",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Mary sitting on an old cane verandah chair (draw it) at dusk, an enamel bowl in her lap, shelling peas with her thumb, popping the pods, talking quietly to nobody. Loop."
+ },
+ {
+  "n": 1318,
+  "who": "mary",
+  "action": "talk-seated",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Mary sitting on the cane chair (draw it), bowl in her lap, talking loop: quieter now, glancing sideways and down to her right (a small bird perched there), hands resting. Mouth closed."
+ },
+ {
+  "n": 1319,
+  "who": "mary",
+  "action": "still-turn",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Mary sitting on the cane chair (draw it) with the bowl of peas: her hands stop. She goes very still. Then slowly turns her head to look down at someone small on her right, face unreadable, and holds."
+ },
+ {
+  "n": 1320,
+  "who": "mary",
+  "action": "fork-standoff",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary snatches up a big two-pronged carving fork (draw it) from an unseen bench and holds it up in front of her, pointed at someone off to her right: frightened, furious, proud, breathing hard. Ends holding the tense pose. Not a monster: a cornered woman."
+ },
+ {
+  "n": 1321,
+  "who": "mary",
+  "action": "laugh-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary holding up the carving fork (draw it), tense; something makes her blink, then a short surprised bark of a laugh escapes her (mouth open frames 5-8), her shoulders drop, and she slowly lowers the fork and lays it down on an unseen bench to her right."
+ },
+ {
+  "n": 1322,
+  "who": "mary",
+  "action": "pick-up-pot",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary bends and picks up her big covered enamel cooking pot (draw it) by both handles, settles it against her hip, straightens her hat with one hand, and looks ahead, ready to go home."
+ },
+ {
+  "n": 1323,
+  "who": "mary",
+  "action": "step-through-back",
+  "view": "back",
+  "loop": false,
+  "desc": "BACK VIEW, Mary walking AWAY from the viewer carrying her covered pot (draw it): two steps forward into a doorway (not drawn), a tiny pause and half turn of the head over her shoulder, then on, getting slightly smaller as she goes. Snow is not drawn."
+ },
+ {
+  "n": 1324,
+  "who": "mary-older",
+  "action": "window",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Older Mary (1301 model sheet, 1930s, cardigan, grey bun) sitting in a plain wooden chair (draw it) looking out of an unseen window to her right: very still, hands folded in her lap, one slow blink, the faintest breath. Sombre, dignified. Loop."
+ },
+ {
+  "n": 1325,
+  "who": "soper",
+  "action": "knock-silhouette",
+  "view": "back",
+  "loop": false,
+  "desc": "BACK VIEW of George Soper (1302 model sheet) standing at an unseen door: bowler hat, long overcoat, document case under one arm; he knocks three times with a gloved knuckle, waits, shifts his weight, knocks again. Keep him dark and simple so he reads as a silhouette."
+ },
+ {
+  "n": 1326,
+  "who": "group",
+  "action": "diners-spoons",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, summer 1906: the four members of the 1303 Oyster Bay household seated side by side at a long table (draw the table edge and small glass dessert bowls), eating peach ice cream with spoons, laughing and chatting, the girl licking her spoon. Bright and happy. Loop."
+ },
+ {
+  "n": 1327,
+  "who": "val",
+  "action": "speech",
+  "view": "34R",
+  "loop": true,
+  "desc": "Val (1014 sheet) giving a speech loop: standing very straight, holding a folded sheet of notes (draw it) at chest height, gesturing grandly with the other hand toward something up and to her right (the new shade sail), pausing for applause. Mouth closed."
+ },
+ {
+  "n": 1328,
+  "who": "val",
+  "action": "officious",
+  "view": "34R",
+  "loop": false,
+  "desc": "Val (1014 sheet) clears her throat, tugs her sun visor straight, clasps a clipboard (draw it, blank) to her chest and steps forward one pace, being Very Official; then freezes, eyes widening, as she sees something alarming on her right."
+ },
+ {
+  "n": 1329,
+  "who": "sharon",
+  "action": "arms-folded",
+  "view": "34R",
+  "loop": true,
+  "desc": "Sharon (1014 sheet, apron) standing in her own kitchen, arms folded tight, lips pressed, watching someone take over: one slow, offended blink, a tiny head shake. Loop."
+ },
+ {
+  "n": 1330,
+  "who": "sharon",
+  "action": "fold-apron",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sharon (1014 sheet) quietly picks up a plain blue apron (draw it) from an unseen bench, folds it neatly in half and in half again, smooths it with her hand, and holds it out to someone on her right, kind."
+ },
+ {
+  "n": 1331,
+  "who": "kevin",
+  "action": "eat-ice-cream",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Kevin (1014 sheet) sitting at a laminex table (draw a corner of it) with a small glass bowl of peach ice cream (draw it) and three empty bowls stacked beside it, spooning it up slowly with total contentment, eyes closing in bliss. Loop."
+ },
+ {
+  "n": 1332,
+  "who": "kevin",
+  "action": "shiver-towel",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Kevin (1014 sheet) sitting on a plastic waiting-room chair (draw it), wrapped in a green-and-gold club towel (draw it), pale, shivering, sniffing, looking very sorry for himself. Gentle and comic, never gross. Loop."
+ },
+ {
+  "n": 1333,
+  "who": "kevin",
+  "action": "bowl-badly",
+  "view": "34R",
+  "loop": false,
+  "desc": "Kevin (1014 sheet), fully recovered and cheerful, bends stiffly and rolls a lawn bowl (draw it) to his right with terrible technique; it wobbles off; he watches, shrugs happily, and waves to someone far off."
+ },
+ {
+  "n": 1334,
+  "who": "mele",
+  "action": "scone-phone-leave",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Mele (1012 sheet) arrives in a rush, takes a bite of a scone (draw it) standing up, her mobile phone buzzes (draw it), she glances at it, sighs, wraps the scone in a napkin, and turns to hurry off to her right."
+ },
+ {
+  "n": 1335,
+  "who": "mele",
+  "action": "phone-frown",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Mele (1012 sheet) on her mobile phone (draw it) held to her ear, other hand on her hip, frowning, listening hard, puzzled, a small disbelieving head shake. Loop. Mouth closed."
+ },
+ {
+  "n": 1336,
+  "who": "mele",
+  "action": "stop-and-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Mele (1012 sheet) walking past to the right, glances at something on a wall to her right, stops, turns back to it, pushes her reading glasses down from her hair onto her nose, and stares at it for a long time, very still."
+ },
+ {
+  "n": 1337,
+  "who": "mele",
+  "action": "kind-explain",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Mele (1012 sheet) talking loop: calm, kind and careful, both hands open and low, palms showing (no threat), a small reassuring nod; she keeps a respectful distance. Mouth closed."
+ },
+ {
+  "n": 1338,
+  "who": "sione",
+  "action": "admire-machine",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sione (1013 sheet) stands beside an unseen machine at chest height to his right, slowly runs his hand along its top, nods with deep, silent respect, and folds his arms, admiring it."
+ },
+ {
+  "n": 1339,
+  "who": "sione",
+  "action": "hand-tool",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sione (1013 sheet) watches someone working low on his right, without a word picks exactly the right screwdriver (draw it) from his tool belt, holds it out, and when it is taken gives one approving nod."
+ },
+ {
+  "n": 1340,
+  "who": "des",
+  "action": "inside-machine",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des bent over with his head and shoulders deep inside an unseen machine at waist height to his right (only his back, khaki shorts, skinny legs and boots fully visible, hat brim just poking out), arm working a screwdriver, one boot lifting as he strains; a muffled confident mutter. Loop."
+ },
+ {
+  "n": 1341,
+  "who": "des",
+  "action": "hold-up-part",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des straightens up holding a small grimy machine part (a plastic tray with a hose stub, draw it), holds it up to the light, squints at it triumphantly as if it explains everything, and nods: definitely the culprit."
+ },
+ {
+  "n": 1342,
+  "who": "des",
+  "action": "wash-hands-hum",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des at an unseen little tin sink at waist height: lathers a bar of soap (draw it) slowly and properly, between fingers, backs of hands, thumbs, humming to himself, eyes half closed, swaying slightly in time. Loop."
+ },
+ {
+  "n": 1343,
+  "who": "jayden",
+  "action": "chalk-board",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jayden at an unseen chalkboard at head height to his right, chalk in hand (draw it): marks a tick, steps back to look, marks another tick lower down, wipes chalk on his jersey. Focused, a little excited. Loop."
+ },
+ {
+  "n": 1344,
+  "who": "jayden",
+  "action": "phone-call",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jayden standing, mobile phone (draw it) held to his ear, his free hand rubbing the back of his neck, listening hard, eyes down, then up, quietly serious. Loop. Mouth closed."
+ },
+ {
+  "n": 1345,
+  "who": "jayden",
+  "action": "stand-slowly",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Jayden sitting on an upturned crate (draw it), sees something astonishing to his right, and rises very slowly to his feet, eyes widening, mouth falling slightly open, without looking away."
+ },
+ {
+  "n": 1346,
+  "who": "jayden",
+  "action": "foot-squashed",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden opens his mouth to say something important, lifts a finger; then his eyes bulge as something heavy presses on his foot (not drawn); he closes his mouth, swallows, lowers the finger and says nothing, wincing politely."
+ },
+ {
+  "n": 1347,
+  "who": "jayden",
+  "action": "eat-mouth-full",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Jayden sitting at an unseen table, a fork in hand (draw it), cheeks stuffed with dinner, chewing, eyes closed in pure joy, thumping the table softly with his fist ('Bro. This is unreal.'). Loop."
+ },
+ {
+  "n": 1348,
+  "who": "craig",
+  "action": "lean-on-foot",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig casually shifts his whole cube-shaped weight one step to his right and leans, as if onto someone's foot (not drawn), looking straight ahead with heavy-lidded calm, a slow blink, and stays there."
+ },
+ {
+  "n": 1349,
+  "who": "beryl",
+  "action": "applaud-last",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched, clapping her wings together politely in applause; she keeps going after everyone else has obviously stopped, realises, claps twice more, very slowly, and stops, embarrassed."
+ },
+ {
+  "n": 1350,
+  "who": "beryl",
+  "action": "shuffle-closer",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched on a rail, shy, looking at someone on her right; she shuffles sideways along the rail toward them, inch by inch, stops close, fluffs her feathers and settles, a little brave."
+ },
+ {
+  "n": 1351,
+  "who": "typhoid",
+  "action": "sleep",
+  "view": "34R",
+  "loop": true,
+  "desc": "Science beat: Salmonella Typhi (1103 model sheet) curled up fast asleep on a smooth round gold-green gallstone (draw the stone), like a lodger in a boarding house, snoring gently, its many wavy flagella drifting and twitching. Loop."
+ },
+ {
+  "n": 1352,
+  "who": "typhoid",
+  "action": "wake-cold",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: Salmonella Typhi (1103) lying on a pale peach-coloured crystal of ice cream (draw a small chunk), shivering, then it opens one eye, stretches its flagella, grins slyly and gets up, wide awake and ready for trouble. Cold, not cooked: it survives."
+ },
+ {
+  "n": 1353,
+  "who": "typhoid",
+  "action": "ride-peach",
+  "view": "34R",
+  "loop": true,
+  "desc": "Science beat: three Salmonella Typhi (1103) clinging to the edge of a falling golden peach slice (draw it), riding it like a toboggan, cheering silently, flagella streaming. Loop."
+ },
+ {
+  "n": 1354,
+  "who": "wbc",
+  "action": "patrol",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Science beat: a white blood cell (the lilac neutrophil from the 1108 immune cast) patrolling slowly in place like a night watchman on his rounds, looking left and right, determined but never finding the way in. Loop."
+ },
+ {
+  "n": 1355,
+  "who": "mary",
+  "action": "fork-standoff",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (the carving fork's two prongs just visible at the bottom edge of every cell): Mary's face, furious and frightened, eyes darting, nostrils flared, jaw clenched; a long tight hold, one hard blink. Mouth closed."
+ },
+ {
+  "n": 1356,
+  "who": "mary",
+  "action": "laugh",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mary, tense, startled by a sound; her eyes widen, then a surprised short laugh breaks out (mouth open frames 5-9), her face softening, and she ends with a wry half smile, shaking her head."
+ },
+ {
+  "n": 1357,
+  "who": "mary",
+  "action": "still-hurt",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mary's face goes very still, the pride draining out; her eyes lower; one slow blink; her lips press together. Quiet hurt, not tears."
+ },
+ {
+  "n": 1358,
+  "who": "mary",
+  "action": "nobody-asked",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mary, guarded and suspicious, slowly lets her guard down as someone speaks kindly to her: her eyebrows lift, her eyes glisten for a moment, she looks away, then back. Mouth closed."
+ },
+ {
+  "n": 1359,
+  "who": "mary-older",
+  "action": "window",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up of older Mary (1301 model sheet) at a window, cool grey light on her face from the right: still; her eyes follow something far away across the water; one slow blink; the faintest private smile, then gone."
+ },
+ {
+  "n": 1360,
+  "who": "beryl",
+  "action": "like-my-nan",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl looking up shyly at someone on her right, tiny and earnest, her crest lifting a little; she says something small (beak barely parting in frames 5-8), then ducks her head, embarrassed but warm."
+ },
+ {
+  "n": 1361,
+  "who": "beryl",
+  "action": "cackle-escape",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl clamping her beak shut in a frozen tense silence, cheeks puffing, eyes watering; it is no use: the full kookaburra cackle bursts out (beak wide open, head back, frames 6-10), then she snaps it shut, horrified."
+ },
+ {
+  "n": 1362,
+  "who": "mate",
+  "action": "too-careful",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate at night, asking a question too carefully: her seed-pod eyes look away to the side, then slowly back to someone on her right; her leaves go very still and close in a little, one blossom half closes. Secretive, not sad."
+ },
+ {
+  "n": 1363,
+  "who": "jayden",
+  "action": "phone-question",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden holding his mobile phone to his ear (phone visible), asking something hard; he listens, eyes down, swallows, then nods slowly at the answer, relieved and sad at once. Mouth closed."
+ }
+]

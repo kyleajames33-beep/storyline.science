@@ -1,0 +1,98 @@
+[
+ {
+  "n": 1109,
+  "who": "strep",
+  "action": "chain-swim",
+  "view": "34R",
+  "loop": true,
+  "desc": "The Strep chain (your saved 1101) undulating through liquid like a snake, swimming to the right in place, leader in front. Loop."
+ },
+ {
+  "n": 1110,
+  "who": "strep",
+  "action": "leader-laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "The Strep leader (1101) throws his head back in a villain laugh while the chain behind him wiggles with glee."
+ },
+ {
+  "n": 1111,
+  "who": "strep",
+  "action": "split-multiply",
+  "view": "34R",
+  "loop": false,
+  "desc": "One Strep sphere (1101) swells and pinches in the middle and splits into two, then four, adding to the chain: binary fission, scientifically correct, gleeful."
+ },
+ {
+  "n": 1112,
+  "who": "strep",
+  "action": "defeated",
+  "view": "34R",
+  "loop": false,
+  "desc": "The Strep chain (1101) sags, droops and breaks apart, the leader's face crumpling."
+ },
+ {
+  "n": 1113,
+  "who": "vibrio",
+  "action": "swim",
+  "view": "34R",
+  "loop": true,
+  "desc": "Vibrio (1102) darting forward in place with its whip tail lashing, like a tadpole. Loop."
+ },
+ {
+  "n": 1114,
+  "who": "typhoid",
+  "action": "hide",
+  "view": "34R",
+  "loop": false,
+  "desc": "Salmonella Typhi (1103) whistling innocently, then ducking behind something, then peeking out with a sly grin."
+ },
+ {
+  "n": 1115,
+  "who": "anthrax",
+  "action": "spore-wake",
+  "view": "34R",
+  "loop": false,
+  "desc": "An anthrax spore (1104) cracks open and a rod bacterium stretches out of it like waking from a long sleep."
+ },
+ {
+  "n": 1116,
+  "who": "smallpox",
+  "action": "advance",
+  "view": "34R",
+  "loop": true,
+  "desc": "The smallpox virus (1105) floating forward menacingly, red eyes glowing, bobbing slowly. Loop."
+ },
+ {
+  "n": 1117,
+  "who": "penicillium",
+  "action": "release",
+  "view": "34R",
+  "loop": false,
+  "desc": "The Penicillium mould (1107) takes a deep breath and puffs out a soft cloud of blue-green spores and a shimmering wave (penicillin), heroic."
+ },
+ {
+  "n": 1118,
+  "who": "wbc",
+  "action": "chase",
+  "view": "34R",
+  "loop": true,
+  "desc": "A white blood cell (1108) racing forward in place, blobby and determined, pseudopods reaching out. Loop."
+ },
+ {
+  "n": 1119,
+  "who": "wbc",
+  "action": "engulf",
+  "view": "34R",
+  "loop": false,
+  "desc": "A macrophage (1108) stretches around a small purple germ, swallows it whole, gulps, pats its belly."
+ },
+ {
+  "n": 1120,
+  "who": "antibody",
+  "action": "swarm",
+  "view": "wide",
+  "loop": true,
+  "desc": "A small cluster of Y-shaped antibodies (1108) flying forward eagerly in formation and latching onto something. Loop."
+ }
+]

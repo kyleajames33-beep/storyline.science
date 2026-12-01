@@ -1,0 +1,418 @@
+[
+ {
+  "n": 1714,
+  "who": "fleming",
+  "action": "sort-dishes",
+  "view": "34R",
+  "loop": true,
+  "desc": "Fleming, just back from holiday, standing at a bench at waist height to his right, sorting a pile of glass petri dishes (draw the dishes): he picks one up, glances at it, puts it on a second pile, picks up the next. Absent-minded, humming. Loop."
+ },
+ {
+  "n": 1715,
+  "who": "fleming",
+  "action": "peer-dish",
+  "view": "34R",
+  "loop": false,
+  "desc": "Fleming stops with one petri dish in his hand (draw it: a fuzzy blue-green mould blob with a clear ring around it), lifts it to eye level, peers, tilts his head, eyebrows go up in mild interest, a small 'huh'."
+ },
+ {
+  "n": 1716,
+  "who": "fleming",
+  "action": "shelve",
+  "view": "34R",
+  "loop": false,
+  "desc": "Fleming shrugs at the dish in his hand, turns and slides it onto an unseen shelf at shoulder height to his right, pats it once, turns back, dusting his hands. Ends relaxed."
+ },
+ {
+  "n": 1717,
+  "who": "fleming",
+  "action": "bow-flash",
+  "view": "34R",
+  "loop": false,
+  "desc": "Fleming in white-tie evening dress takes a small proud bow and straightens up, squinting and blinking as flashbulbs go off (no cameras drawn, just a brief flinch and blink at frames 6 and 9), then beams."
+ },
+ {
+  "n": 1718,
+  "who": "florey",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Florey standing idle: lean, hands in his lab-coat pockets, weight on one leg, one slow blink, utterly unflappable. Loop."
+ },
+ {
+  "n": 1719,
+  "who": "florey",
+  "action": "talk-flat",
+  "view": "34R",
+  "loop": true,
+  "desc": "Florey talking loop: dry, flat, very few gestures; one small flick of the hand from the pocket, a slight tilt of the head. Understatement in body form. Mouth closed."
+ },
+ {
+  "n": 1720,
+  "who": "florey",
+  "action": "inject-offscreen",
+  "view": "34R",
+  "loop": false,
+  "desc": "Florey bends to an unseen bench at waist height to his right, his hands below the bottom of the cell doing careful precise work (we never see the needle or the mouse), straightens up, sets something down, wipes his hands on a cloth."
+ },
+ {
+  "n": 1721,
+  "who": "florey",
+  "action": "look-long",
+  "view": "34R",
+  "loop": false,
+  "desc": "Florey, standing at an unseen mouse cage at chest height to his right, looks at it for a long time: absolutely still, then one slow blink, his jaw softens a little, a breath out. Tiny movements only; the stillness is the point."
+ },
+ {
+  "n": 1722,
+  "who": "florey",
+  "action": "rub-coat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Florey takes off his overcoat (draw it), turns the lining out, rubs a small brown smear of mould spores into the lining with his thumb, quick and practical, folds it and puts it back on."
+ },
+ {
+  "n": 1723,
+  "who": "florey",
+  "action": "walk-away",
+  "view": "back",
+  "loop": true,
+  "desc": "Florey walking away from the camera down a corridor, seen from BEHIND, hands in pockets, shoulders a little lower than usual. Walk cycle in place. Loop."
+ },
+ {
+  "n": 1724,
+  "who": "florey",
+  "action": "collar-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Florey in his 1941 travel overcoat and trilby: turns up his coat collar against the cold with both hands, picks up his attache case (draw it), sets his jaw, looks off to the right: decision made."
+ },
+ {
+  "n": 1725,
+  "who": "florey",
+  "action": "step-aside",
+  "view": "34R",
+  "loop": false,
+  "desc": "Florey in white-tie evening dress takes one deliberate step backwards and to the left, out of the spotlight, hands behind his back, and looks relieved to be in the shadow."
+ },
+ {
+  "n": 1726,
+  "who": "chain",
+  "action": "pace",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Ernst Chain pacing in place (walk cycle on the spot), hands clasped behind his back, then running one hand through his wild hair, too anxious to stand still. Loop."
+ },
+ {
+  "n": 1727,
+  "who": "chain",
+  "action": "exclaim",
+  "view": "34R",
+  "loop": false,
+  "desc": "Chain throws both arms up and out, eyes huge, moustache bristling, as he bursts out 'IT IS a miracle!' (mouth wide open in frames 5-10), then clasps his hands together at his chest."
+ },
+ {
+  "n": 1728,
+  "who": "chain",
+  "action": "talk-excited",
+  "view": "34R",
+  "loop": true,
+  "desc": "Chain talking loop: fast, passionate, both hands chopping the air, leaning forward, hair bouncing. Mouth closed."
+ },
+ {
+  "n": 1729,
+  "who": "chain",
+  "action": "handshake",
+  "view": "34R",
+  "loop": false,
+  "desc": "Chain grabs an unseen person's hand on his right with both of his and pumps it up and down enthusiastically, beaming, then lets go and turns to grab the next one."
+ },
+ {
+  "n": 1730,
+  "who": "chain",
+  "action": "bow",
+  "view": "34R",
+  "loop": false,
+  "desc": "Chain in white-tie evening dress bows deeply, a hand on his heart, straightens slowly, eyes glistening with pride."
+ },
+ {
+  "n": 1731,
+  "who": "heatley",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Norman Heatley standing idle, sleeves rolled, polishing his round glasses on his shirt, putting them back on, one blink. Quiet, mild. Loop."
+ },
+ {
+  "n": 1732,
+  "who": "heatley",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Heatley talking loop: mild, modest, explaining something practical with small precise hand shapes, like describing a gadget. Mouth closed."
+ },
+ {
+  "n": 1733,
+  "who": "heatley",
+  "action": "sit-watch",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Heatley sitting on a wooden lab stool (draw the stool), elbows on his knees, chin on his fists, watching something at eye level to his right through the night; he blinks slowly, nods off for a moment, jerks awake, keeps watching. Loop."
+ },
+ {
+  "n": 1734,
+  "who": "heatley",
+  "action": "rub-coat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Heatley holds his lab coat open, rubs a smear of brown mould spores into the inside lining with two fingers, buttons it up and pats the spot, quietly satisfied."
+ },
+ {
+  "n": 1735,
+  "who": "heatley",
+  "action": "sketch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Heatley bends over an unseen drawing board at chest height to his right, sketching with a pencil (draw the pencil), stops, tilts his head to the left to consider, rubs something out, sketches again."
+ },
+ {
+  "n": 1736,
+  "who": "heatley",
+  "action": "rig-check",
+  "view": "34R",
+  "loop": false,
+  "desc": "Heatley checks his home-made extraction rig: taps an unseen glass tube at eye level to his right with a fingernail, listens, adjusts an unseen tap a quarter turn, nods."
+ },
+ {
+  "n": 1737,
+  "who": "heatley",
+  "action": "bicycle-crate",
+  "view": "34R",
+  "loop": true,
+  "desc": "Heatley riding a black 1940s upright bicycle (draw it) in place, pedalling steadily, a wooden crate of corked glass bottles of pale yellow liquid strapped on the rack behind him (draw it), coat tails flapping, very determined. Loop."
+ },
+ {
+  "n": 1738,
+  "who": "heatley",
+  "action": "bottle-to-light",
+  "view": "34R",
+  "loop": false,
+  "desc": "Heatley lifts a small glass penicillin bottle (draw it, as on the second reference) up to the light at eye level, turns it slowly: it is EMPTY. He lowers it very slowly. Tiny movements, no tears."
+ },
+ {
+  "n": 1739,
+  "who": "albert",
+  "action": "bed-weak",
+  "view": "bed",
+  "loop": true,
+  "desc": "Albert Alexander lying back on the pillow in his hospital bed (draw the bed end, sheets and pillow; the bed never moves), flushed and very tired, bandage over one eye; slow breathing, one weak blink. Gentle and dignified. Loop."
+ },
+ {
+  "n": 1740,
+  "who": "albert",
+  "action": "bed-talk",
+  "view": "bed",
+  "loop": true,
+  "desc": "Albert in bed, propped up a little, talking loop: polite as a policeman, a small tired gesture of one hand on the blanket. Mouth closed."
+ },
+ {
+  "n": 1741,
+  "who": "albert",
+  "action": "sit-up",
+  "view": "bed",
+  "loop": false,
+  "desc": "Albert in bed pushes himself up to sit, a bit wobbly, then sits up straight against the pillows, looks surprised at himself, a small smile."
+ },
+ {
+  "n": 1742,
+  "who": "albert",
+  "action": "eat-toast",
+  "view": "bed",
+  "loop": false,
+  "desc": "Albert sitting up in bed with a tray on his lap (draw it), takes a bite of a slice of toast (draw it), chews, closes his good eye in pleasure, holds the toast up a little as if toasting."
+ },
+ {
+  "n": 1743,
+  "who": "albert",
+  "action": "garden-talk",
+  "view": "bed",
+  "loop": true,
+  "desc": "Albert sitting up in bed, much brighter, talking about his garden: his hands shape the size of a marrow and the height of his roses, eager and warm. Mouth closed. Loop."
+ },
+ {
+  "n": 1744,
+  "who": "fletcher",
+  "action": "drip",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Fletcher at an unseen bedside to his right: checks the glass drip bottle hanging on its stand at head height (draw the stand and bottle with its rubber tube running down out of the cell), adjusts the clamp on the tube, looks down at the patient with a reassuring nod. No needle shown."
+ },
+ {
+  "n": 1745,
+  "who": "fletcher",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Fletcher talking loop: gentle, careful, one hand holding a clipboard (draw it) against his chest, the other making small calming gestures. Mouth closed."
+ },
+ {
+  "n": 1746,
+  "who": "moyer",
+  "action": "pour-sludge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Andrew Moyer, in silhouette as on his model sheet, pours a big enamel jug of thick brown corn-steep liquor sludge (draw the jug and the gloopy pour) into an unseen vat at waist height to his right, then straightens and gives a small grudging nod."
+ },
+ {
+  "n": 1747,
+  "who": "mary",
+  "action": "hold-melon",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mary Hunt lifts a cantaloupe melon covered in fuzzy golden mould out of her wicker basket (draw both), holds it up high at arm's length, delighted, turns it to show all sides. Mouth open on 'Look at this one!' in frames 5-9."
+ },
+ {
+  "n": 1748,
+  "who": "girls",
+  "action": "tend-vessels",
+  "view": "wide",
+  "loop": true,
+  "desc": "Two of the penicillin girls side by side (wide view), working along a row of stacked ceramic culture vessels at waist height (draw the vessels as on the second reference): one tilts a vessel and checks the mould mat inside, the other pours broth from a jug into the next. Steady, practised rhythm. Loop."
+ },
+ {
+  "n": 1749,
+  "who": "group",
+  "action": "crates-load",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, wide view: three dockworkers in 1944 work clothes and caps pass plain wooden crates hand to hand into an unseen lorry at the right, in a steady chain. Crates plain wood with no markings. Loop."
+ },
+ {
+  "n": 1750,
+  "who": "group",
+  "action": "nobel-applaud",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, wide view: a row of seated audience members in 1945 formal evening dress at the Nobel ceremony, mostly in soft shadow, applauding politely, one leaning to whisper to another. Loop."
+ },
+ {
+  "n": 1751,
+  "who": "strep",
+  "action": "build-wall",
+  "view": "34R",
+  "loop": true,
+  "desc": "Science beat: one Strep sphere (as on the reference) building its own cell wall like a tiny bricklayer: it lays a glowing curved brick, slaps it with a trowel-like pseudopod, lays the next, pleased with itself. Loop."
+ },
+ {
+  "n": 1752,
+  "who": "strep",
+  "action": "wall-burst",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: a Strep sphere whose wall bricks have been jammed (small glowing blue-green penicillin pellets stuck in the gaps): it swells, the gaps in the wall widen, it looks down in alarm, then POPS like a soap bubble into a few drifting sparkles. Cartoon, not gross: no splatter."
+ },
+ {
+  "n": 1753,
+  "who": "strep",
+  "action": "resist-survive",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat (Fleming's warning): a small group of Strep spheres sitting in a thin blue-green haze of penicillin; most shrivel and pop, but two tough ones with thicker, darker walls shrug it off, grin at each other and each split into two (binary fission). Ominous rather than funny."
+ },
+ {
+  "n": 1754,
+  "who": "des",
+  "action": "offer-pocket",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des pulls out the pocket of his khaki shorts with one hand, holds it open helpfully toward someone on his right (offering it for the mould spores), eyebrows up, sincere: 'Got room.'"
+ },
+ {
+  "n": 1755,
+  "who": "des",
+  "action": "tin-take-down",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des reaches up to an unseen high shelf at head height to his right, carefully takes down a round old biscuit tin (draw it: faded floral pattern, no text), holds it in both hands against his chest a moment, then opens the lid gently."
+ },
+ {
+  "n": 1756,
+  "who": "des",
+  "action": "head-tilt",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des leans in to look at a drawing on an unseen bench at chest height to his right, and slowly tilts his head to the left, considering, mouth pursed under the moustache; holds the tilt, then nods approvingly."
+ },
+ {
+  "n": 1757,
+  "who": "mate",
+  "action": "seedpod-touch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate's hand drifts up to a gumnut seed-pod on her own branch near her shoulder and rests on it, her eyes go far away for a moment, one leaf droops; then she lowers her hand and looks back to the right as if nothing happened."
+ },
+ {
+  "n": 1758,
+  "who": "mate",
+  "action": "notebook-falls-open",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate is writing slowly in her small notebook (draw it); it slips and falls open at the back page (we see only a pencil sketch shape on it, nothing readable); her eyes widen, she quickly flips it back to the front and holds it close, leaves curling in."
+ },
+ {
+  "n": 1759,
+  "who": "beryl",
+  "action": "apologise-bell",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched: a bell rings off-screen to her right; she jumps, feathers puffing out, then smooths her feathers, leans toward the right and gives a small apologetic bow, very sincere ('Sorry. You're doing a good job.')."
+ },
+ {
+  "n": 1760,
+  "who": "jayden",
+  "action": "mouth-along",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Jayden sitting at a kitchen table (draw a simple stool or chair), eating cereal from a bowl with a spoon (draw them), rolling his eyes and mouthing words along with someone off-screen: his mouth moves in exaggerated silent shapes in frames 3-10 between spoonfuls. Loop."
+ },
+ {
+  "n": 1761,
+  "who": "florey",
+  "action": "miracle-flat",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Florey looking down at the mouse cage (below the cell), completely deadpan; a long hold; then very slightly his eyebrows lift and the corner of his mouth moves as he says, flat, 'It looks like a miracle' (mouth moves a little in frames 6-10); back to deadpan."
+ },
+ {
+  "n": 1762,
+  "who": "chain",
+  "action": "miracle-shout",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Chain beside him, eyes widening, a huge breath in, then bursting out 'IT IS a miracle!' (mouth wide open frames 4-10), moustache flying, hair bouncing, tears of joy starting."
+ },
+ {
+  "n": 1763,
+  "who": "albert",
+  "action": "southampton",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Albert propped on his pillow, a tired half-smile; his good eye slides to one side ('some say a rose bush'), then back to the viewer, steady and a little wry ('I say Southampton'). Gentle; bandage as on the reference, no wound."
+ },
+ {
+  "n": 1764,
+  "who": "heatley",
+  "action": "empty-bottle",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Heatley's face lit from the window on the right, looking at the empty bottle held just below the bottom of the cell; his face falls very slowly, his glasses catch the light, he swallows, looks down. No tears, no music face; tiny changes."
+ },
+ {
+  "n": 1765,
+  "who": "des",
+  "action": "fifty-note",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des looking down at an old banknote held in his hands just below the cell; his face slowly softens, his moustache twitches, he blinks twice, a small surprised quiet smile ('Didn't know that was you')."
+ }
+]
