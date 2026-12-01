@@ -1,0 +1,619 @@
+{
+ "num": 35,
+ "slug": "craig-redraw",
+ "title": "Craig redraw with his new face (all his existing actions)",
+ "intro": "Craig has a new, older face. Redraw each of his actions below with the new face from the references; everything else (body, colours, timing of the motion) stays as before. Every sheet on a FULLY TRANSPARENT background.",
+ "ref_sources": {
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "craig-turnaround.png": "docs/concepts/craig-turnaround.png"
+ },
+ "items": [
+  {
+   "kind": "motion",
+   "n": 3501,
+   "who": "craig",
+   "action": "asleep",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Asleep lying flat, slow breathing loop (body rises and falls once), tiny ear twitch.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3502,
+   "who": "craig",
+   "action": "back-walk",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: BACK VIEW: walking AWAY from the viewer, a slow heavy waddle cycle in place, one full stride, his square rump swaying.",
+   "view": "back-walk"
+  },
+  {
+   "kind": "motion",
+   "n": 3503,
+   "who": "craig",
+   "action": "celebrate",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: Craig celebrates: one slow satisfied nod and the smallest bounce of his front paws, then deadpan again.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3504,
+   "who": "craig",
+   "action": "dry-line",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: delivers one dry line: lifts his head slightly, says it, lowers his head again. Mouth closed (mouths are added later).",
+   "view": "34R"
+  },
+  {
+   "kind": "closeup",
+   "n": 3505,
+   "who": "craig",
+   "action": "eye-roll",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Close-up: a very slow, very heavy eye-roll, eyes travelling up and round, then a long slow blink. Glasses stay on his head. Mouth closed."
+  },
+  {
+   "kind": "motion",
+   "n": 3506,
+   "who": "craig",
+   "action": "flinch",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: Craig's version of a scared jump: a tiny flinch (eyes open slightly wider for two frames, one ear flicks), then immediately back to calm as if nothing happened.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3507,
+   "who": "craig",
+   "action": "front-sit-idle",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: FRONT VIEW: sitting facing the viewer, idle loop: slow breathing, one very slow blink, ears twitch once. Glasses on his head.",
+   "view": "front"
+  },
+  {
+   "kind": "motion",
+   "n": 3508,
+   "who": "craig",
+   "action": "front-walk",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: FRONT VIEW: walking TOWARD the viewer, a slow heavy wombat waddle cycle in place, one full stride, shoulders rolling, sleepy face, glasses on his head.",
+   "view": "front-walk"
+  },
+  {
+   "kind": "motion",
+   "n": 3509,
+   "who": "craig",
+   "action": "get-up",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Gets up from lying flat onto four legs, unhurried, a small shake.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3510,
+   "who": "craig",
+   "action": "laugh",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: Craig's laugh: one single silent huff through the nose, his shoulders shake once, the corner of his mouth twitches, then straight back to deadpan.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3511,
+   "who": "craig",
+   "action": "lie-down",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Standing on all fours, he flops down onto his belly in one heavy, unhurried movement, chin onto his front paws, eyes half closed, settles. Ends lying flat.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3512,
+   "who": "craig",
+   "action": "lie-flat",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Craig lying flat on his belly, legs spread out, completely relaxed and asleep, as if sprawled across a tabletop (do not draw the table); slow breathing. Loop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3513,
+   "who": "craig",
+   "action": "listen",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting, listening loop: perfectly still except one ear rotating toward the speaker and back, one slow blink. Mouth closed.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3514,
+   "who": "craig",
+   "action": "nose-point",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: points with his nose: slowly lifts his head and aims his nose at something off to his right, holds, looks back at the viewer as if to say 'there', lowers his head.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3515,
+   "who": "craig",
+   "action": "one-eye",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Asleep, then one eye slowly opens halfway, looks, and closes again.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3516,
+   "who": "craig",
+   "action": "pick-up-pin",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Craig noses at something tiny on the ground, picks up a small iron pin with his paw, holds it close to his eye, inspects it, tucks it away.",
+   "view": "34R"
+  },
+  {
+   "kind": "closeup",
+   "n": 3517,
+   "who": "craig",
+   "action": "realise",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Close-up: sleepy eyes slowly open wide, ears lift, he looks straight at the viewer for a beat as if he already knew. Glasses stay on his head."
+  },
+  {
+   "kind": "motion",
+   "n": 3518,
+   "who": "craig",
+   "action": "roll-over",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Lying asleep, rolls slowly onto his back, paws in the air, keeps sleeping.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3519,
+   "who": "craig",
+   "action": "rump-nudge",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Backs up and gives an unseen door on his right a casual shove with his rump, then wanders off as if nothing happened.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3520,
+   "who": "craig",
+   "action": "run",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Run cycle in place: a surprisingly fast wombat trot, one full stride.",
+   "view": "34R-run"
+  },
+  {
+   "kind": "motion",
+   "n": 3521,
+   "who": "craig",
+   "action": "sad",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Lying down: a slow, heavy sigh, his chin sinks onto his paws, eyes look down, one slow blink. Quiet and still.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3522,
+   "who": "craig",
+   "action": "scratch",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: scratches behind his ear with a back foot, slowly, contentedly.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3523,
+   "who": "craig",
+   "action": "side-walk",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: SIDE VIEW, exact profile facing right: a slow deliberate wombat walk cycle in place, one full stride, low and cube-shaped, head steady.",
+   "view": "side-walk"
+  },
+  {
+   "kind": "motion",
+   "n": 3524,
+   "who": "craig",
+   "action": "sit-on-hinge",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Plonks down to sit on something low (not drawn), shifts his weight deliberately, settles, looks innocent.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3525,
+   "who": "craig",
+   "action": "sit-to-asleep",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY his sitting pose (as in sit-up, talk and listen): sitting back on his haunches, three-quarter facing right, front paws resting on his round belly, head level, half-lidded eyes. Frame 12 = EXACTLY his asleep pose (asleep): lying flat on his belly, legs spread out, chin on the ground, eyes closed, completely relaxed. In between: he sinks slowly forward, front paws slide out, belly meets the ground, legs spread, chin lowers, eyes close. A long, contented flop. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3526,
+   "who": "craig",
+   "action": "sit-to-walk",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY his sitting pose (as in sit-up, talk and listen): sitting back on his haunches, three-quarter facing right, front paws resting on his round belly, head level, half-lidded eyes. Frame 12 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. In between: he leans forward, front paws come down to the ground one at a time with weight, back end lifts, and he steps off into the walk. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3527,
+   "who": "craig",
+   "action": "sit-up",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sits back on his haunches to look at something, front paws resting on his belly.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3528,
+   "who": "craig",
+   "action": "sit-watch",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Craig sitting very still, facing something small on the ground just to his right, watching it patiently; one slow blink. Loop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3529,
+   "who": "craig",
+   "action": "slow-blink",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Awake and standing on four legs: one very slow, knowing blink.",
+   "view": "34R"
+  },
+  {
+   "kind": "closeup",
+   "n": 3530,
+   "who": "craig",
+   "action": "smile",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Close-up: barely a smile: his heavy eyelids lower contentedly, the corners of his mouth lift a tiny bit. Glasses stay on his head. Ends warm and sleepy."
+  },
+  {
+   "kind": "motion",
+   "n": 3531,
+   "who": "craig",
+   "action": "sniff",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Lowers his broad nose and sniffs the ground twice, then looks up.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3532,
+   "who": "craig",
+   "action": "stand-to-walk",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY his standing neutral pose: three-quarter facing right, standing on all four legs, square cube-shaped body, head low and level, sleepy half-lidded eyes, gold glasses pushed up on his head. Frame 12 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. In between: a slow weight shift forward, then the near front paw lifts and steps into the walk (in place, unhurried). Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3533,
+   "who": "craig",
+   "action": "talk",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting on his haunches, one dry line: mouth closed (added later), tiny head movement, very little else.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3534,
+   "who": "craig",
+   "action": "tin-brush",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting up, opens a small old mint tin, places a tiny nail brush inside, looks for a moment, closes it. (Tag)",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3535,
+   "who": "craig",
+   "action": "tin-look",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: opens his small mint tin (draw it), looks inside at his treasures for a long fond moment, closes it gently.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3536,
+   "who": "craig",
+   "action": "turn-to-back",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Turn: frame 1 is his FRONT-view standing pose; he slowly pivots on the spot to face away; frames 9 to 12 hold the BACK view (rump toward the viewer).",
+   "view": "turn"
+  },
+  {
+   "kind": "motion",
+   "n": 3537,
+   "who": "craig",
+   "action": "turn-to-front",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Turn: frame 1 is his three-quarter-right standing pose; he slowly pivots on the spot to face the viewer, head first; frames 9 to 12 hold the FRONT view (standing on all fours, looking at the viewer, unimpressed).",
+   "view": "turn"
+  },
+  {
+   "kind": "motion",
+   "n": 3538,
+   "who": "craig",
+   "action": "unimpressed",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Sitting: looks at someone to his right, completely unimpressed, one slow blink, looks away.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3539,
+   "who": "craig",
+   "action": "walk",
+   "loop": true,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Walk cycle in place: a slow, heavy wombat trundle on four legs, one full stride.",
+   "view": "34R-walk"
+  },
+  {
+   "kind": "motion",
+   "n": 3540,
+   "who": "craig",
+   "action": "walk-to-sit",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. Frame 12 = EXACTLY his sitting pose (as in sit-up, talk and listen): sitting back on his haunches, three-quarter facing right, front paws resting on his round belly, head level, half-lidded eyes. In between: he stops mid-trundle, his back end lowers to the ground with a heavy thump, front end rising until he is sitting on his haunches, paws coming to rest on his belly. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3541,
+   "who": "craig",
+   "action": "walk-to-stand",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. Frame 12 = EXACTLY his standing neutral pose: three-quarter facing right, standing on all four legs, square cube-shaped body, head low and level, sleepy half-lidded eyes, gold glasses pushed up on his head. In between: he slows, one last heavy step, paws plant, his body sways forward and back once, and he stands still. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3542,
+   "who": "craig",
+   "action": "wash-paws",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Standing in a shallow puddle (draw the puddle, same every frame): lifts one front paw, looks at it, dips it, then the other, gives both a slow shake, looks at the viewer. Unbothered.",
+   "view": "34R"
+  },
+  {
+   "kind": "closeup",
+   "n": 3543,
+   "who": "craig",
+   "action": "worry",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Close-up: his eyes open fully for once, ears turn back, a small furrow between his eyes. Glasses stay on his head. Ends quietly concerned."
+  },
+  {
+   "kind": "motion",
+   "n": 3544,
+   "who": "craig",
+   "action": "yawn",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: Lying down: a huge slow yawn, settles back, eyes shut.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3545,
+   "who": "craig",
+   "action": "asleep-to-sit",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY his asleep pose (asleep): lying flat on his belly, legs spread out, chin on the ground, eyes closed, completely relaxed. Frame 12 = EXACTLY his sitting pose (as in sit-up, talk and listen): sitting back on his haunches, three-quarter facing right, front paws resting on his round belly, head level, half-lidded eyes. In between: one eye opens, then the other, he pushes up on his front legs, back end tucks under, and he sits up on his haunches, paws onto his belly, looking unimpressed. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3546,
+   "who": "craig",
+   "action": "walk-to-run",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. Frame 12 = EXACTLY the first frame of his run cycle (run, in place): surprisingly fast wombat trot, body stretched long and low, front legs reaching forward, back legs pushing. In between: he lowers his head, his trundle stretches longer step by step, and he bursts into the fast trot (in place). Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  },
+  {
+   "kind": "motion",
+   "n": 3547,
+   "who": "craig",
+   "action": "run-to-walk",
+   "loop": false,
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "REDRAW with Craig's NEW FACE (REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: droopy heavy lids with NO eyeliner flick or lashes, bushy grey eyebrows, grizzled grey muzzle with whiskers, slight jowls, broad creased nose, flat dry mouth, plain fur-coloured ears with no blush). Same body, glasses on head and motion as before. The action: TRANSITION sheet for Craig (12 frames, NOT a loop, does not return to neutral). Frame 1 = EXACTLY the first frame of his run cycle (run, in place): surprisingly fast wombat trot, body stretched long and low, front legs reaching forward, back legs pushing. Frame 12 = EXACTLY the first frame of his walk cycle (walk, in place): slow heavy wombat trundle, near front paw lifted and stepping forward, far back paw pushing off, shoulders rolling. In between: he slows the trot, body shortening back to his cube shape, steps getting heavier, down to the slow trundle. Small even changes between neighbouring frames, real weight, a little anticipation before the main move, overlap (hat brim, leaves, feathers or fur lag a beat), and frames 10-12 ease in so frame 12 lands precisely on the target pose with no pop.",
+   "view": "34R"
+  }
+ ]
+}
