@@ -1,5 +1,12 @@
 # Channel name and brand options (Proposed, overnight 2026-11-30)
 
+> **Update 2026-12-01 (Kyle, by voice): the channel is "Des and Mate".** Kyle felt "science" in the name would be a
+> mistake (it reads as homework and scares off adults and curious kids). Seasons sit underneath as subtitles:
+> "Des and Mate: Germ Wars", then the body series. Two quick web searches found nothing by that name, but it isn't
+> locked until Kyle checks YouTube itself and that the @DesAndMate handle and the Instagram and TikTok names are free.
+> Audience in Kyle's words: a really cool series for adults, for kids at school as a lead-in to a science lesson, and
+> for kids who are just into science. The proposals below are kept for the record.
+
 Open question from CLAUDE.md §10. Proposals only; Kyle decides. The **show** is the crew and their door; series names
 like *Germ Wars* sit underneath the channel ("Germ Wars, episode 1"), so the channel name must outlast disease & medicine.
 

@@ -1,4 +1,4 @@
-# Germ Wars (Storyline Science): project brief
+# Des and Mate (Season 1: Germ Wars): project brief
 
 > **New chat? Read `docs/HANDOVER.md` first** (status, where everything lives, what's waiting).
 > This file is the **current truth** in short form. History and reasons: `docs/decision-log.md`
@@ -76,4 +76,5 @@ and warm. Beryl: soft, quick, trailing off. Craig: deep, slow, gravelly.
 - How the code fits together: `docs/pipeline.md`.
 
 ## Open questions
-Channel name and brand (proposals: `docs/brand/channel-names.md`, leaning Storyline Science); posting cadence.
+Channel name **Des and Mate** chosen (2026-12-01) but not locked until Kyle checks YouTube, the @DesAndMate handle,
+Instagram and TikTok are free; posting cadence; season length (8 proposed).
