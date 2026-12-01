@@ -9,13 +9,13 @@ Made means the item has an ingested destination. A legacy name match is an exist
 | Job | Made | Missing | Total |
 |---|---:|---:|---:|
 | [Job 05](#job-05) | 21 | 0 | 21 |
-| [Job 06](#job-06) | 76 | 5 | 81 |
-| [Job 07](#job-07) | 43 | 0 | 43 |
-| [Job 08](#job-08) | 54 | 8 | 62 |
-| [Job 09](#job-09) | 65 | 3 | 68 |
-| [Job 10](#job-10) | 30 | 0 | 30 |
+| [Job 06](#job-06) | 74 | 7 | 81 |
+| [Job 07](#job-07) | 41 | 2 | 43 |
+| [Job 08](#job-08) | 62 | 0 | 62 |
+| [Job 09](#job-09) | 63 | 5 | 68 |
+| [Job 10](#job-10) | 29 | 1 | 30 |
 | [Job 11](#job-11) | 26 | 0 | 26 |
-| [Job 12](#job-12) | 20 | 0 | 20 |
+| [Job 12](#job-12) | 18 | 2 | 20 |
 | [Job 13](#job-13) | 0 | 99 | 99 |
 | [Job 14](#job-14) | 0 | 99 | 99 |
 | [Job 15](#job-15) | 0 | 99 | 99 |
@@ -24,26 +24,26 @@ Made means the item has an ingested destination. A legacy name match is an exist
 | [Job 18](#job-18) | 0 | 99 | 99 |
 | [Job 19](#job-19) | 0 | 98 | 98 |
 | [Job 20](#job-20) | 0 | 99 | 99 |
-| [Job 21](#job-21) | 0 | 98 | 98 |
+| [Job 21](#job-21) | 74 | 24 | 98 |
 | [Job 22](#job-22) | 0 | 94 | 94 |
-| **Total** | 335 | 998 | 1333 |
+| **Total** | 408 | 925 | 1333 |
 
 ## Episodes
 
 | Episode | Made | Missing | Total |
 |---|---:|---:|---:|
 | Episode 1 | 20 | 51 | 71 |
-| Episode 2 | 119 | 46 | 165 |
+| Episode 2 | 115 | 50 | 165 |
 | Episode 3 | 15 | 99 | 114 |
-| Episode 4 | 65 | 102 | 167 |
-| Episode 5 | 6 | 99 | 105 |
+| Episode 4 | 63 | 104 | 167 |
+| Episode 5 | 5 | 100 | 105 |
 | Episode 6 | 0 | 98 | 98 |
 | Episode 7 | 9 | 99 | 108 |
-| Episode 8 | 3 | 99 | 102 |
+| Episode 8 | 2 | 100 | 102 |
 | Episode 9 | 2 | 98 | 100 |
 | Episode 10 | 0 | 99 | 99 |
 | Episodes 1–2 shared | 0 | 2 | 2 |
-| Season-wide | 96 | 106 | 202 |
+| Season-wide | 177 | 25 | 202 |
 
 ## Job 05
 
@@ -79,7 +79,7 @@ Episode 1 finishing kit
 
 Episode 2 motion
 
-76 made, 5 missing, 81 total.
+74 made, 7 missing, 81 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Episode 2 motion
 | `637_policeman_34R_cough-doorway_12f.png` | Episode 2 | Made | public/motion/policeman/cough-doorway |
 | `638_group_wide_brewery-barrel_12f.png` | Episode 2 | Made | public/motion/group/brewery-barrel |
 | `639_brewer_34R_drink-beer_12f.png` | Episode 2 | Made | public/motion/brewer/drink-beer |
-| `640_group_wide_sewer-dig_12f.png` | Episode 2 | Made | public/motion/group/sewer-dig |
+| `640_group_wide_sewer-dig_12f.png` | Episode 2 | Missing | — |
 | `641_londoner_34R-walk_push-cart_12f.png` | Episode 2 | Made | public/motion/londoner/push-cart |
 | `642_des_34R_cupboard-emerge_12f.png` | Episode 2 | Made | public/motion/des/cupboard-emerge |
 | `643_des_34R_smell-stagger_12f.png` | Episode 2 | Made | public/motion/des/smell-stagger |
@@ -140,7 +140,7 @@ Episode 2 motion
 | `655_mate_34R_whisper_12f.png` | Episode 2 | Made | public/motion/mate/whisper |
 | `656_beryl_34R-perch_raise-wing_12f.png` | Episode 2 | Made | public/motion/beryl/raise-wing |
 | `657_beryl_34R-perch_shrink_12f.png` | Episode 2 | Made | public/motion/beryl/shrink |
-| `658_beryl_34R-perch_thank-you_12f.png` | Episode 2 | Made | public/motion/beryl/thank-you |
+| `658_beryl_34R-perch_thank-you_12f.png` | Episode 2 | Missing | — |
 | `659_beryl_34R-perch_hold-laugh_12f.png` | Episode 2 | Made | public/motion/beryl/hold-laugh |
 | `660_craig_34R_pick-up-pin_12f.png` | Episode 2 | Made | public/motion/craig/pick-up-pin |
 | `661_snow_closeup_mouths.png` | Episode 2 | Missing | — |
@@ -169,7 +169,7 @@ Episode 2 motion
 
 Episode 2 sets & props
 
-43 made, 0 missing, 43 total.
+41 made, 2 missing, 43 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -187,8 +187,8 @@ Episode 2 sets & props
 | `712_bg_committee-room.png` | Episode 2 | Made | public/plates/committee-room.jpg (legacy name match) |
 | `713_bg_snow-front-door.png` | Episode 2 | Made | public/plates/snow-front-door.jpg (legacy name match) |
 | `714_bg_thames-great-stink.png` | Episode 2 | Made | public/plates/thames-great-stink.jpg (legacy name match) |
-| `715_bg_pod-interior.png` | Episode 2 | Made | public/plates/pod-interior.jpg (legacy name match) |
-| `716_bg_pod-interior-door-london.png` | Episode 2 | Made | public/plates/pod-interior-door-london.jpg (legacy name match) |
+| `715_bg_pod-interior.png` | Episode 2 | Missing | — |
+| `716_bg_pod-interior-door-london.png` | Episode 2 | Missing | — |
 | `717_bg_gumbowie-tap-septic.png` | Episode 2 | Made | public/plates/gumbowie-tap-septic.jpg (legacy name match) |
 | `718_bg_under-house.png` | Episode 2 | Made | public/plates/under-house.jpg (legacy name match) |
 | `719_prop_pump-handle.png` | Episode 2 | Made | public/props/pump-handle.png (legacy name match) |
@@ -221,7 +221,7 @@ Episode 2 sets & props
 
 Crew library part 2
 
-54 made, 8 missing, 62 total.
+62 made, 0 missing, 62 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -279,20 +279,20 @@ Crew library part 2
 | `852_craig_34R_sit-on-hinge_12f.png` | Season-wide | Made | public/motion/craig/sit-on-hinge |
 | `853_craig_34R_tin-look_12f.png` | Season-wide | Made | public/motion/craig/tin-look |
 | `854_craig_34R-run_run_12f.png` | Season-wide | Made | public/motion/craig/run |
-| `855_craig_34R_dry-line_12f.png` | Season-wide | Missing | — |
-| `856_group_wide_crew-gasp_12f.png` | Season-wide | Missing | — |
-| `857_group_wide_crew-walk_12f.png` | Season-wide | Missing | — |
-| `858_des-front_closeup_mouths.png` | Season-wide | Missing | — |
-| `859_jayden-front_closeup_mouths.png` | Season-wide | Missing | — |
-| `860_craig-front_closeup_mouths.png` | Season-wide | Missing | — |
-| `861_beryl-front_closeup_mouths.png` | Season-wide | Missing | — |
-| `862_mate-front_closeup_mouths.png` | Season-wide | Missing | — |
+| `855_craig_34R_dry-line_12f.png` | Season-wide | Made | public/motion/craig/dry-line |
+| `856_group_wide_crew-gasp_12f.png` | Season-wide | Made | public/motion/group/crew-gasp |
+| `857_group_wide_crew-walk_12f.png` | Season-wide | Made | public/motion/group/crew-walk |
+| `858_des-front_closeup_mouths.png` | Season-wide | Made | public/rig/des-front-cu |
+| `859_jayden-front_closeup_mouths.png` | Season-wide | Made | public/rig/jayden-front-cu |
+| `860_craig-front_closeup_mouths.png` | Season-wide | Made | public/rig/craig-front-cu |
+| `861_beryl-front_closeup_mouths.png` | Season-wide | Made | public/rig/beryl-front-cu |
+| `862_mate-front_closeup_mouths.png` | Season-wide | Made | public/rig/mate-front-cu |
 
 ## Job 09
 
 Jenner (original job)
 
-65 made, 3 missing, 68 total.
+63 made, 5 missing, 68 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -345,10 +345,10 @@ Jenner (original job)
 | `947_bg_lane-gate.png` | Episode 4 | Made | public/plates/lane-gate.jpg (legacy name match) |
 | `948_bg_chantry-study.png` | Episode 4 | Made | public/plates/chantry-study.jpg (legacy name match) |
 | `949_bg_chantry-study-summer.png` | Episode 4 | Made | public/plates/chantry-study-summer.jpg (legacy name match) |
-| `950_bg_dairy.png` | Episode 4 | Made | public/plates/dairy.jpg (legacy name match) |
+| `950_bg_dairy.png` | Episode 4 | Missing | — |
 | `951_bg_royal-society.png` | Episode 4 | Made | public/plates/royal-society.jpg (legacy name match) |
 | `952_bg_print-shop.png` | Episode 4 | Made | public/plates/print-shop.jpg (legacy name match) |
-| `953_bg_dorset-field.png` | Episode 4 | Made | public/plates/dorset-field.jpg (legacy name match) |
+| `953_bg_dorset-field.png` | Episode 4 | Missing | — |
 | `954_bg_hospital-1980s.png` | Episode 4 | Made | public/plates/hospital-1980s.jpg (legacy name match) |
 | `955_bg_gumbowie-fence.png` | Episode 4 | Made | public/plates/gumbowie-fence.jpg (legacy name match) |
 | `956_prop_lancet.png` | Episode 4 | Made | public/props/lancet.png (legacy name match) |
@@ -369,7 +369,7 @@ Jenner (original job)
 
 Gumbowie world, locals & Typhoid Mary
 
-30 made, 0 missing, 30 total.
+29 made, 1 missing, 30 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -377,7 +377,7 @@ Gumbowie world, locals & Typhoid Mary
 | `1002_bg_bowls-clubhouse-inside.png` | Episode 3 | Made | public/plates/bowls-clubhouse-inside.jpg (legacy name match) |
 | `1003_bg_bowls-kitchen.png` | Episode 3 | Made | public/plates/bowls-kitchen.jpg (legacy name match) |
 | `1004_bg_main-street.png` | Season-wide | Made | public/plates/main-street.jpg (legacy name match) |
-| `1005_bg_clinic-outside.png` | Season-wide | Made | public/plates/clinic-outside.jpg (legacy name match) |
+| `1005_bg_clinic-outside.png` | Season-wide | Missing | — |
 | `1006_bg_clinic-inside.png` | Season-wide | Made | public/plates/clinic-inside.jpg (legacy name match) |
 | `1007_bg_jayden-house.png` | Season-wide | Made | public/plates/jayden-house.jpg (legacy name match) |
 | `1008_bg_shed-inside.png` | Season-wide | Made | public/plates/shed-inside.jpg (legacy name match) |
@@ -443,7 +443,7 @@ Germs & immune cast
 
 Season 1 historical heroes & places
 
-20 made, 0 missing, 20 total.
+18 made, 2 missing, 20 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -453,9 +453,9 @@ Season 1 historical heroes & places
 | `1204_model_oxford-team.png` | Episode 7 | Made | docs/art/models/1204_model_oxford-team.png |
 | `1205_model_albert-alexander.png` | Episode 7 | Made | docs/art/models/1205_model_albert-alexander.png |
 | `1206_model_fleming.png` | Episode 7 | Made | docs/art/models/1206_model_fleming.png |
-| `1207_model_smallpox-hunters.png` | Episode 8 | Made | docs/art/models/1207_model_smallpox-hunters.png |
+| `1207_model_smallpox-hunters.png` | Episode 8 | Missing | — |
 | `1208_model_adadevoh.png` | Episode 9 | Made | docs/art/models/1208_model_adadevoh.png |
-| `1209_bg_pouilly-field.png` | Episode 5 | Made | public/plates/pouilly-field.jpg (legacy name match) |
+| `1209_bg_pouilly-field.png` | Episode 5 | Missing | — |
 | `1210_bg_pasteur-lab.png` | Episode 5 | Made | public/plates/pasteur-lab.jpg (legacy name match) |
 | `1211_bg_koch-lab.png` | Episode 5 | Made | public/plates/koch-lab.jpg (legacy name match) |
 | `1212_bg_oxford-lab-1941.png` | Episode 7 | Made | public/plates/oxford-lab-1941.jpg (legacy name match) |
@@ -1334,84 +1334,84 @@ Episode 10 finale (Just a Sore Throat: Gumbowie)
 
 Crew library part 3 (reused every episode)
 
-0 made, 98 missing, 98 total.
+74 made, 24 missing, 98 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
-| `2101_des_side-walk_side-walk_12f.png` | Season-wide | Missing | — |
-| `2102_des_side-run_side-run_12f.png` | Season-wide | Missing | — |
-| `2103_des_back-run_run-away_12f.png` | Season-wide | Missing | — |
-| `2104_des_turn_turn-to-front_12f.png` | Season-wide | Missing | — |
-| `2105_des_turn_turn-to-back_12f.png` | Season-wide | Missing | — |
-| `2106_des_34R-seated_stand-up_12f.png` | Season-wide | Missing | — |
-| `2107_des_front_front-listen_12f.png` | Season-wide | Missing | — |
-| `2108_des_front_front-point_12f.png` | Season-wide | Missing | — |
-| `2109_des_front_front-laugh_12f.png` | Season-wide | Missing | — |
-| `2110_des_34R_listen-nod_12f.png` | Season-wide | Missing | — |
-| `2111_des_34R_sad-sigh_12f.png` | Season-wide | Missing | — |
-| `2112_des_34R_celebrate_12f.png` | Season-wide | Missing | — |
-| `2113_des_34R_wash-hands_12f.png` | Season-wide | Missing | — |
-| `2114_des_34R_wipe-hands-shorts_12f.png` | Season-wide | Missing | — |
-| `2115_des_34R_open-door_12f.png` | Season-wide | Missing | — |
-| `2116_des_back_enter-door_12f.png` | Season-wide | Missing | — |
-| `2117_des_front_emerge-door_12f.png` | Season-wide | Missing | — |
-| `2118_des_closeup_smile_12f.png` | Season-wide | Missing | — |
-| `2119_des_closeup_worry_12f.png` | Season-wide | Missing | — |
-| `2120_des_closeup_eye-roll_12f.png` | Season-wide | Missing | — |
-| `2121_des_closeup_realise_12f.png` | Season-wide | Missing | — |
-| `2122_mate_side-walk_side-walk_12f.png` | Season-wide | Missing | — |
-| `2123_mate_turn_turn-to-front_12f.png` | Season-wide | Missing | — |
-| `2124_mate_turn_turn-to-back_12f.png` | Season-wide | Missing | — |
-| `2125_mate_34R_stand-up_12f.png` | Season-wide | Missing | — |
-| `2126_mate_front_front-listen_12f.png` | Season-wide | Missing | — |
-| `2127_mate_front_front-point_12f.png` | Season-wide | Missing | — |
-| `2128_mate_front_front-laugh_12f.png` | Season-wide | Missing | — |
-| `2129_mate_34R_listen-nod_12f.png` | Season-wide | Missing | — |
-| `2130_mate_34R_laugh_12f.png` | Season-wide | Missing | — |
-| `2131_mate_34R_point_12f.png` | Season-wide | Missing | — |
-| `2132_mate_34R_shrug_12f.png` | Season-wide | Missing | — |
-| `2133_mate_34R_sad_12f.png` | Season-wide | Missing | — |
-| `2134_mate_34R_celebrate_12f.png` | Season-wide | Missing | — |
-| `2135_mate_34R_wash-hands_12f.png` | Season-wide | Missing | — |
-| `2136_mate_back_enter-door_12f.png` | Season-wide | Missing | — |
-| `2137_mate_front_emerge-door_12f.png` | Season-wide | Missing | — |
-| `2138_mate_closeup_smile_12f.png` | Season-wide | Missing | — |
-| `2139_mate_closeup_worry_12f.png` | Season-wide | Missing | — |
-| `2140_mate_closeup_side-glance_12f.png` | Season-wide | Missing | — |
-| `2141_mate_closeup_realise_12f.png` | Season-wide | Missing | — |
-| `2142_jayden_side-walk_side-walk_12f.png` | Season-wide | Missing | — |
-| `2143_jayden_side-run_side-run_12f.png` | Season-wide | Missing | — |
-| `2144_jayden_back-run_run-away_12f.png` | Season-wide | Missing | — |
-| `2145_jayden_turn_turn-to-front_12f.png` | Season-wide | Missing | — |
-| `2146_jayden_turn_turn-to-back_12f.png` | Season-wide | Missing | — |
-| `2147_jayden_34R-seated_stand-up_12f.png` | Season-wide | Missing | — |
-| `2148_jayden_front_front-listen_12f.png` | Season-wide | Missing | — |
-| `2149_jayden_front_front-point_12f.png` | Season-wide | Missing | — |
-| `2150_jayden_front_front-laugh_12f.png` | Season-wide | Missing | — |
-| `2151_jayden_34R_listen-nod_12f.png` | Season-wide | Missing | — |
-| `2152_jayden_34R_sad_12f.png` | Season-wide | Missing | — |
-| `2153_jayden_34R_celebrate_12f.png` | Season-wide | Missing | — |
-| `2154_jayden_34R_wash-hands_12f.png` | Season-wide | Missing | — |
-| `2155_jayden_34R_open-door_12f.png` | Season-wide | Missing | — |
-| `2156_jayden_back_enter-door_12f.png` | Season-wide | Missing | — |
-| `2157_jayden_front_emerge-door_12f.png` | Season-wide | Missing | — |
-| `2158_jayden_closeup_smile_12f.png` | Season-wide | Missing | — |
-| `2159_jayden_closeup_worry_12f.png` | Season-wide | Missing | — |
-| `2160_jayden_closeup_eye-roll_12f.png` | Season-wide | Missing | — |
-| `2161_jayden_closeup_realise_12f.png` | Season-wide | Missing | — |
-| `2162_beryl_front-perch_front-perch-idle_12f.png` | Season-wide | Missing | — |
-| `2163_beryl_front-perch_front-perch-talk_12f.png` | Season-wide | Missing | — |
-| `2164_beryl_34R-perch_turn-to-front_12f.png` | Season-wide | Missing | — |
-| `2165_beryl_back-fly_fly-away_12f.png` | Season-wide | Missing | — |
-| `2166_beryl_front-fly_fly-toward_12f.png` | Season-wide | Missing | — |
-| `2167_beryl_34R-perch_wing-point_12f.png` | Season-wide | Missing | — |
-| `2168_beryl_34R-perch_wing-shrug_12f.png` | Season-wide | Missing | — |
-| `2169_beryl_34R-perch_sad_12f.png` | Season-wide | Missing | — |
-| `2170_beryl_34R-perch_celebrate_12f.png` | Season-wide | Missing | — |
-| `2171_beryl_34R-ground_splash-wash_12f.png` | Season-wide | Missing | — |
-| `2172_beryl_closeup_smile_12f.png` | Season-wide | Missing | — |
-| `2173_beryl_closeup_worry_12f.png` | Season-wide | Missing | — |
-| `2174_beryl_closeup_look-away_12f.png` | Season-wide | Missing | — |
+| `2101_des_side-walk_side-walk_12f.png` | Season-wide | Made | public/motion/des/side-walk |
+| `2102_des_side-run_side-run_12f.png` | Season-wide | Made | public/motion/des/side-run |
+| `2103_des_back-run_run-away_12f.png` | Season-wide | Made | public/motion/des/run-away |
+| `2104_des_turn_turn-to-front_12f.png` | Season-wide | Made | public/motion/des/turn-to-front |
+| `2105_des_turn_turn-to-back_12f.png` | Season-wide | Made | public/motion/des/turn-to-back |
+| `2106_des_34R-seated_stand-up_12f.png` | Season-wide | Made | public/motion/des/stand-up |
+| `2107_des_front_front-listen_12f.png` | Season-wide | Made | public/motion/des/front-listen |
+| `2108_des_front_front-point_12f.png` | Season-wide | Made | public/motion/des/front-point |
+| `2109_des_front_front-laugh_12f.png` | Season-wide | Made | public/motion/des/front-laugh |
+| `2110_des_34R_listen-nod_12f.png` | Season-wide | Made | public/motion/des/listen-nod |
+| `2111_des_34R_sad-sigh_12f.png` | Season-wide | Made | public/motion/des/sad-sigh |
+| `2112_des_34R_celebrate_12f.png` | Season-wide | Made | public/motion/des/celebrate |
+| `2113_des_34R_wash-hands_12f.png` | Season-wide | Made | public/motion/des/wash-hands |
+| `2114_des_34R_wipe-hands-shorts_12f.png` | Season-wide | Made | public/motion/des/wipe-hands-shorts |
+| `2115_des_34R_open-door_12f.png` | Season-wide | Made | public/motion/des/open-door |
+| `2116_des_back_enter-door_12f.png` | Season-wide | Made | public/motion/des/enter-door |
+| `2117_des_front_emerge-door_12f.png` | Season-wide | Made | public/motion/des/emerge-door |
+| `2118_des_closeup_smile_12f.png` | Season-wide | Made | public/motion/des/smile-cu |
+| `2119_des_closeup_worry_12f.png` | Season-wide | Made | public/motion/des/worry-cu |
+| `2120_des_closeup_eye-roll_12f.png` | Season-wide | Made | public/motion/des/eye-roll-cu |
+| `2121_des_closeup_realise_12f.png` | Season-wide | Made | public/motion/des/realise-cu |
+| `2122_mate_side-walk_side-walk_12f.png` | Season-wide | Made | public/motion/mate/side-walk |
+| `2123_mate_turn_turn-to-front_12f.png` | Season-wide | Made | public/motion/mate/turn-to-front |
+| `2124_mate_turn_turn-to-back_12f.png` | Season-wide | Made | public/motion/mate/turn-to-back |
+| `2125_mate_34R_stand-up_12f.png` | Season-wide | Made | public/motion/mate/stand-up |
+| `2126_mate_front_front-listen_12f.png` | Season-wide | Made | public/motion/mate/front-listen |
+| `2127_mate_front_front-point_12f.png` | Season-wide | Made | public/motion/mate/front-point |
+| `2128_mate_front_front-laugh_12f.png` | Season-wide | Made | public/motion/mate/front-laugh |
+| `2129_mate_34R_listen-nod_12f.png` | Season-wide | Made | public/motion/mate/listen-nod |
+| `2130_mate_34R_laugh_12f.png` | Season-wide | Made | public/motion/mate/laugh |
+| `2131_mate_34R_point_12f.png` | Season-wide | Made | public/motion/mate/point |
+| `2132_mate_34R_shrug_12f.png` | Season-wide | Made | public/motion/mate/shrug |
+| `2133_mate_34R_sad_12f.png` | Season-wide | Made | public/motion/mate/sad |
+| `2134_mate_34R_celebrate_12f.png` | Season-wide | Made | public/motion/mate/celebrate |
+| `2135_mate_34R_wash-hands_12f.png` | Season-wide | Made | public/motion/mate/wash-hands |
+| `2136_mate_back_enter-door_12f.png` | Season-wide | Made | public/motion/mate/enter-door |
+| `2137_mate_front_emerge-door_12f.png` | Season-wide | Made | public/motion/mate/emerge-door |
+| `2138_mate_closeup_smile_12f.png` | Season-wide | Made | public/motion/mate/smile-cu |
+| `2139_mate_closeup_worry_12f.png` | Season-wide | Made | public/motion/mate/worry-cu |
+| `2140_mate_closeup_side-glance_12f.png` | Season-wide | Made | public/motion/mate/side-glance-cu |
+| `2141_mate_closeup_realise_12f.png` | Season-wide | Made | public/motion/mate/realise-cu |
+| `2142_jayden_side-walk_side-walk_12f.png` | Season-wide | Made | public/motion/jayden/side-walk |
+| `2143_jayden_side-run_side-run_12f.png` | Season-wide | Made | public/motion/jayden/side-run |
+| `2144_jayden_back-run_run-away_12f.png` | Season-wide | Made | public/motion/jayden/run-away |
+| `2145_jayden_turn_turn-to-front_12f.png` | Season-wide | Made | public/motion/jayden/turn-to-front |
+| `2146_jayden_turn_turn-to-back_12f.png` | Season-wide | Made | public/motion/jayden/turn-to-back |
+| `2147_jayden_34R-seated_stand-up_12f.png` | Season-wide | Made | public/motion/jayden/stand-up |
+| `2148_jayden_front_front-listen_12f.png` | Season-wide | Made | public/motion/jayden/front-listen |
+| `2149_jayden_front_front-point_12f.png` | Season-wide | Made | public/motion/jayden/front-point |
+| `2150_jayden_front_front-laugh_12f.png` | Season-wide | Made | public/motion/jayden/front-laugh |
+| `2151_jayden_34R_listen-nod_12f.png` | Season-wide | Made | public/motion/jayden/listen-nod |
+| `2152_jayden_34R_sad_12f.png` | Season-wide | Made | public/motion/jayden/sad |
+| `2153_jayden_34R_celebrate_12f.png` | Season-wide | Made | public/motion/jayden/celebrate |
+| `2154_jayden_34R_wash-hands_12f.png` | Season-wide | Made | public/motion/jayden/wash-hands |
+| `2155_jayden_34R_open-door_12f.png` | Season-wide | Made | public/motion/jayden/open-door |
+| `2156_jayden_back_enter-door_12f.png` | Season-wide | Made | public/motion/jayden/enter-door |
+| `2157_jayden_front_emerge-door_12f.png` | Season-wide | Made | public/motion/jayden/emerge-door |
+| `2158_jayden_closeup_smile_12f.png` | Season-wide | Made | public/motion/jayden/smile-cu |
+| `2159_jayden_closeup_worry_12f.png` | Season-wide | Made | public/motion/jayden/worry-cu |
+| `2160_jayden_closeup_eye-roll_12f.png` | Season-wide | Made | public/motion/jayden/eye-roll-cu |
+| `2161_jayden_closeup_realise_12f.png` | Season-wide | Made | public/motion/jayden/realise-cu |
+| `2162_beryl_front-perch_front-perch-idle_12f.png` | Season-wide | Made | public/motion/beryl/front-perch-idle |
+| `2163_beryl_front-perch_front-perch-talk_12f.png` | Season-wide | Made | public/motion/beryl/front-perch-talk |
+| `2164_beryl_34R-perch_turn-to-front_12f.png` | Season-wide | Made | public/motion/beryl/turn-to-front |
+| `2165_beryl_back-fly_fly-away_12f.png` | Season-wide | Made | public/motion/beryl/fly-away |
+| `2166_beryl_front-fly_fly-toward_12f.png` | Season-wide | Made | public/motion/beryl/fly-toward |
+| `2167_beryl_34R-perch_wing-point_12f.png` | Season-wide | Made | public/motion/beryl/wing-point |
+| `2168_beryl_34R-perch_wing-shrug_12f.png` | Season-wide | Made | public/motion/beryl/wing-shrug |
+| `2169_beryl_34R-perch_sad_12f.png` | Season-wide | Made | public/motion/beryl/sad |
+| `2170_beryl_34R-perch_celebrate_12f.png` | Season-wide | Made | public/motion/beryl/celebrate |
+| `2171_beryl_34R-ground_splash-wash_12f.png` | Season-wide | Made | public/motion/beryl/splash-wash |
+| `2172_beryl_closeup_smile_12f.png` | Season-wide | Made | public/motion/beryl/smile-cu |
+| `2173_beryl_closeup_worry_12f.png` | Season-wide | Made | public/motion/beryl/worry-cu |
+| `2174_beryl_closeup_look-away_12f.png` | Season-wide | Made | public/motion/beryl/look-away-cu |
 | `2175_beryl_closeup_realise_12f.png` | Season-wide | Missing | — |
 | `2176_craig_front-walk_front-walk_12f.png` | Season-wide | Missing | — |
 | `2177_craig_back-walk_back-walk_12f.png` | Season-wide | Missing | — |

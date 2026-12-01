@@ -205,6 +205,31 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   739 Des has long shaggy grey hair spilling out (off-model: he is normally under the hat, but here the hat is off;
   check against the turnaround) and no moustache visible behind the hat; plate lamp positions on the micro plates are
   spurious auto-detections (highlights, not lamps; flicker is subtle). No logos, Red Cross, legible text or gore seen.
+  **Pulled ~20:20:** 176 files (contact sheet `docs/art/contact-batch-2020.jpg`). JOB 08 855-862 (JOB 08 now
+  complete): `craig/dry-line`, `group/crew-gasp`, `group/crew-walk`, plus front-view mouth charts cut to rigs
+  `public/rig/{des,jayden,craig,beryl,mate}-front-cu` + `src/rig-*-front-cu.json` (originals kept in
+  `docs/motion/crew/`). JOB 21 2101-2174 (74 actions: side walks/runs, back runs, turns, stand-ups, front listen/point/
+  laugh, doors, wash-hands, closeup smile/worry/eye-roll/realise sets for all crew) and JOB 23 2301-2336 (36 Des and
+  Jayden transitions `<from>-to-<to>`, plus `des/reach-take`, `des/hand-over`); sources in `docs/motion/crew/`. Ingested
+  with `scripts/ingest_job.py` (needs `pip install imagequant` for the mouth rigs); Des shirt colour-matched; pose
+  factors added in `src/cast.json` for the crouch/kneel/seated/leaning-run first frames. JOB 29 fixes applied: redraws
+  of `group/sewer-dig`, `beryl/cackle`, `beryl/thank-you` replaced the old cuts (sources in `docs/motion/fixes/`);
+  plates `dairy`, `pouilly-field`, `dorset-field`, `clinic-outside` (sun) and `pod-interior`,
+  `pod-interior-door-london` (candle) redone under the same names (no gum trees, no beer stubby, the clinic sign is
+  now a green cross, no Red Cross); `2910_model_smallpox-hunters.png` replaces `1207_…` (no WHO emblem). JOB 30
+  multiplane: 24 far layers registered as plates `<set>-far` / `<set>-portal-far` (preset none, lights cleared) and 24
+  foreground layers in `public/sets/fg/` (`<set>-ground/-mid/-near`, `broadstreet*-pump`; all came transparent, no
+  keying). **The far layers are drawn with the scene in the central 1280 px of 1536 (20% extra width for parallax);
+  add_plate centre-cropped them to 16:9, so scale far layers 1.2x in code.**
+  **Flags:** Jayden's jersey in all JOB 21 sheets (2142-2161) is slate grey with white collar/sleeve stripes, not plain
+  sky-blue (JOB 23 2320-2336 is plain mid-blue, closer; 856/857 and 859 are right); `mate/listen-nod` (2129) has a
+  pale halo box around every frame (sheet had no clean transparency) and she holds a notebook; Mate's leaves turn
+  bright green in `mate/wash-hands` (2135); `mate/smile-cu` and `beryl/smile-cu` end in a golden glow (fine if meant as
+  the bloom); 855/856/857 and the front mouth charts have a red/brown fringe of semi-transparent speckle around the
+  figures (856 `crew-gasp` worst; check the cut edges); `broadstreet-nohandle-mid` has a whitish fog veil where
+  `broadstreet-mid` is yellow-green; `bowls-clubhouse-inside-far` shows beer taps on the bar (paint out if it reads);
+  the broadstreet fg doors carry painted white X marks (plague marks, period-plausible). No logos, Red Cross, legible
+  text, gore or out-of-place gum trees seen. Nothing missing.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
