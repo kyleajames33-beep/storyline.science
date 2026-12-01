@@ -3,6 +3,7 @@ import {Composition, Folder} from 'remotion';
 import {DateCaption, ElapsedCard, EndTease, EpisodeTitle, episodes} from './brand/Cards';
 import {SnowMap} from './scenes/ep2/SnowMap';
 import {scienceInserts} from './science/Inserts';
+import {ScienceKitDemo, scienceKitDemoFrames} from './science/kit/ScienceKitDemo';
 import {Specimen, specimens} from './science/Specimens';
 import {KeyArtThumbnail, thumbnailConcepts} from './thumbs/KeyArtThumbnail';
 
@@ -16,6 +17,7 @@ const mapCuts = [
 export const ReusableInserts: React.FC = () => (
   <Folder name="Reusable-Inserts">
     <Folder name="Science">
+      <Composition id="ScienceKitDemo" component={ScienceKitDemo} durationInFrames={scienceKitDemoFrames} {...HD} />
       {specimens.map(({id}) => <Composition key={id} id={id} component={Specimen} defaultProps={{id, transparent: false}}
         durationInFrames={120} {...HD} />)}
       {scienceInserts.map(({id, component, duration}) => <Composition key={id} id={id} component={component}
