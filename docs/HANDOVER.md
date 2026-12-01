@@ -120,6 +120,73 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   rule; crop or redo); `clinic-outside`'s sign is a red cross on white, the protected Red Cross emblem (redo as a
   green cross or a plain "CLINIC" sign before release). Still to pull: 671-681, 719+, JOB 08, 09, 11, 12, rest of 10.
   `ingest_motion.py` now accepts 4-digit sheet numbers (JOB 10-12 use 1001+).
+  **Pulled ~11:00:** 82 files. JOB 08 801-830 (sheets in `docs/motion/crew/`): Des front-idle/front-talk/walk-away/run/
+  sit-crate/sit-talk/startle/gross-out/peer-door/step-through/tumble-in/wave/proud/carry-toolbox, Mate front-idle/
+  front-talk/walk-away/run/startle/aussie-thumbs-up/rain-delight/write-fast/notebook-check/step-through/sit/wilt-unwell,
+  Jayden front-idle/front-talk/walk-away/run (Des shirt colour-matched). Rest of JOB 10 1006-1030 (`docs/motion/gumbowie/`):
+  plates `clinic-inside`, `jayden-house`, `shed-inside`, `yard-dawn` (sun), `yard-rain` (rain), `verandah-night` (candle);
+  actions mary/cook-stir/indignant/serve-plate, val/bowl, kevin/idle, sharon/laugh, mele/check-patient/talk,
+  group/bowls-sick; props `meat-tray`, `bowls-ball`, `potato-salad`, `cooking-pot`, `peach-ice-cream` (faint fringe
+  pixels cleared); Ep3 thumbnail `docs/art/keyart/1030_art_thumb-ep3.png`; model sheets for Jayden's mum and dad, the
+  bowls regulars and Typhoid Mary in `docs/art/models/`. All of JOB 11 1101-1126 (`docs/motion/germs/`): model sheets
+  strep, vibrio, typhoid, anthrax, smallpox, ebola, penicillium, immune cast; actions strep/chain-swim/leader-laugh/
+  split-multiply/defeated, vibrio/swim, typhoid/hide, anthrax/spore-wake, smallpox/advance, penicillium/release,
+  wbc/chase/engulf, antibody/swarm; plates `micro-throat`, `micro-skin`, `micro-lung`, `micro-petri`, `micro-soil`,
+  `micro-wanted-wall` (preset none; the wanted posters are blank, ready for overlays). JOB 12: only 1201 Pasteur model
+  sheet so far. New heights and pose factors in `src/cast.json` (guesses: germs 55-72, wbc 85, locals 88-95).
+  Contact sheet: `docs/art/contact-batch-1100.jpg`. **Flags:** nothing off-limits seen (no beer, logos, Red Cross or
+  gore). `mary/cook-stir` is a waist-up mid-shot cut off at the pot (pose 0.6; use as a close shot, not full-body);
+  `mary/indignant` starts holding the pot, which vanishes from frame 2; `antibody/swarm` attacks a cell drawn clipped at
+  the frame edge (the first frames leave empty canvas on the left); `smallpox/advance` barely moves (an idle, really);
+  `wbc/chase` is a pointing stance rather than a chase; `typhoid/hide` and `group/bowls-sick` carry their own tissue/
+  table; `mate/aussie-thumbs-up` ends holding the notebook; `shed-inside` has a framed newspaper with blurred
+  pseudo-text; Jayden's jersey here reads slate grey-blue with white stripes rather than sky-blue (check against the
+  turnaround). Still to pull: 831-857 (rest of JOB 08), JOB 09, 1202-1220 (rest of JOB 12).
+  **Pulled ~11:50:** 106 files. Rest of JOB 06 671-681 (`docs/motion/ep2/`; JOB 06 now complete): snow/present-map,
+  chairman/seated-sniff, official/wait-applause, craig/sit-watch/lie-flat, mate/draw-asterisk, jayden/glance-camera,
+  beryl/slide-away, des/sniff-expert, mary/step-out/idle-pot. JOB 08 831-854 (`docs/motion/crew/`): Jayden sit-step/
+  sit-talk/startle/gross-out/high-five/step-through/kick-footy/phone-photo, Beryl ground-idle/ground-hop/take-off/land/
+  flutter/laugh-into-wing/dawn-call/startle, Craig yawn/scratch/roll-over/unimpressed/rump-nudge/sit-on-hinge/tin-look/run.
+  All of JOB 09 901-952, Ep4 Jenner 1796 (`docs/motion/ep4-jenner/`): model sheets jenner, james (Phipps), sarah (Nelmes),
+  phipps-fellow, blossom; actions jenner/idle/talk-a/talk-b/write-notebook/study-curious/two-cuts/take-from-blister/
+  hand-over-paper/walk, james/sit-swing/brave/fist-bump/whisper/eat-apple/chase-chicken, sarah/stool-idle/stool-talk/
+  re-evaluate, phipps/cap-idle/look-down, fellow/hand-back/talk-kindly, blossom/idle/lean-scratch/long-look,
+  group/townsfolk-point, marshall/cheers, des/scratch-cow/put-tin-back/study-forearm, jayden/crouch-fistbump/
+  nothing-to-say, beryl/bow-loop/dusty, mate/stare-map; close-ups james/brave-cu, jayden/nothing-to-say-cu,
+  jenner/that-is-the-test-cu; mouth charts 941-943 (jenner, james, sarah) kept as originals beside the sheets (not cut
+  into rigs: `cut_mouths.py` needs hand-set expression boxes, and the Ep2 charts 661-665 are not cut yet either);
+  plates `lane-gate`, `chantry-study` (candle), `chantry-study-summer`, `dairy`, `royal-society` (candle), `print-shop`
+  (gaslamp). Rest of JOB 12 1202-1220: model sheets koch, florey, oxford-team, albert-alexander, fleming,
+  smallpox-hunters, adadevoh; plates `pouilly-field`, `somali-village`, `lagos-hospital` (sun), `pasteur-lab`,
+  `koch-lab`, `oxford-lab-1941`, `radcliffe-ward`, `fleming-lab` (gaslamp); props `swan-neck-flask`,
+  `bifurcated-needle`, `bedpan-vessel`, `penicillin-bottle` (faint fringe cleared). New heights in `src/cast.json`:
+  jenner 100, james 62, sarah 90, phipps 98, fellow 100, blossom 80, marshall 100 (guesses), plus pose factors for the
+  seated/lying/running starts. JOB 06 sheets came on flat green (keyed fine); 919 james/eat-apple, 926 fellow/hand-back,
+  940 mate/stare-map came on opaque pale backgrounds and 936 jayden/crouch-fistbump on a noisy half-transparent one:
+  those four were keyed by flood fill/alpha clean-up before cutting (the sources in `docs/motion/` are the untouched
+  originals). Contact sheet: `docs/art/contact-batch-1150.jpg`. **Flags:** `dairy` (1796 Gloucestershire) shows a gum
+  tree and Australian-looking hills through the door, and `pouilly-field` (France 1881) has a gum tree on the left: both
+  off-period (crop or redo); `smallpox-hunters` model sheet has a WHO emblem on the satchel (a real logo: redo or
+  paint out); `royal-society` portraits look rather like George Washington (fine for a background, but check);
+  `print-shop` (London 1796) has a lit street lamp, which reads as gas lighting a decade early; Fleming's sheet shows a
+  pipe (period-true, just noting). No beer, Red Cross, gore or letters seen. Jayden's jersey again reads slate
+  grey-blue with white stripes across every new sheet, not sky-blue; Des's shirt was colour-matched. `jayden/high-five`
+  is drawn on a taller canvas (figure ~25% bigger than his other actions before sizing). `fellow/hand-back` is a
+  two-shot (the Fellow and Phipps together). Plate lamp positions are auto-detected again (several sit on windows).
+  Still to pull: JOB 08 855-857 (craig/dry-line, group/crew-gasp, group/crew-walk).
+  **Pulled ~12:45:** 16 files, the end of JOB 09 953-968 (Ep4 Jenner; JOB 09 now complete). Plates `dorset-field`
+  and `gumbowie-fence` (sun), `hospital-1980s` (daylight; the old Marshall tease, not needed for Ep4, kept for the
+  Marshall episode: Perth skyline and river through the window, which fits Marshall). Props in `public/props/`
+  (all came transparent; alpha<40 fringe cleared): `lancet`, `snuff-tin`, `cow-hair`, `apple`, `satire-print`,
+  `cowpox-virus`, `smallpox-virus` (red eyes), `white-blood-cell` (sheriff hat and badge), `antibody`,
+  `wanted-poster` (blank, no lettering). Thumbnail art in `docs/art/keyart/`: 966 "HE'S 8" (Jayden with James and
+  the lancet), 967 "THIS COW" (Mate, Des, Jayden, Blossom), 968 arm (Des with a cow horn sprouting from his forearm).
+  **Flags:** `dorset-field` (Dorset 1774) has a smooth, mottled, peeling-bark tree on the left that reads as a gum
+  tree (same problem as `dairy`; crop or redo); `satire-print` has a brass hypodermic syringe on the table, which is
+  half a century early for 1798 (paint out; otherwise period-true, no text); 968 arm is a mild body-horror gag
+  (horn poking out of the skin, a little redness), fine for the audience but check it reads as funny at thumbnail
+  size; Jayden's jersey reads blue-and-white hooped in 966/967, not plain sky-blue. No logos, Red Cross, letters or
+  gore seen.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
