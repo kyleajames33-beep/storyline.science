@@ -1,0 +1,42 @@
+{
+ "num": 34,
+ "slug": "craig-new-face",
+ "title": "Craig's new face (older bloke, no eyeliner) - 3 images for Kyle to approve",
+ "intro": "Kyle wants Craig to read as an old bloke, not feminine. Make these three images only. Do not redraw any other job.",
+ "ref_sources": {
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "craig-turnaround.png": "docs/concepts/craig-turnaround.png"
+ },
+ "items": [
+  {
+   "kind": "model",
+   "n": 3401,
+   "name": "craig-v2",
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "Craig the wombat, REDESIGN OF HIS FACE ONLY so he reads instantly as a big, gentle, grumpy OLD BLOKE (think a retired country shearer who reads philosophy), never feminine. KEEP EXACTLY from REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: the cube-shaped orange-brown body, size, fur colour and texture, small round ears, short legs and paws, the gold round reading glasses pushed up on top of his head, the painterly 2D storybook style and line weight. CHANGE THE FACE: (1) EYES: heavy, droopy, half-closed lids drawn as a simple thick curved line with NO flick, wing or point at the outer corner, NO eyelashes, NO dark eyeliner shape; a few small wrinkle lines and bags under the eyes; (2) EYEBROWS: thick, bushy, slightly messy GREY-flecked eyebrows sitting low over the eyes; (3) MUZZLE: a grizzled grey-white muzzle around the nose and chin with short coarse whiskers and a little stubble texture; (4) a bit of heavy jowl under the cheeks; (5) NOSE: slightly bigger, broader and flatter, dark brown with a few creases; (6) mouth: a flat, dry, unimpressed line, no pouty or cute smile; ears plain fur-coloured inside, NOT pink or rosy, no blush on the cheeks. Overall: older, weathered, wise and a bit grumpy, still lovable. Turnaround: front, three-quarter right, side right, back. Expression heads: dry unimpressed, slow warm half-smile, worried frown, eyes closed dozing."
+  },
+  {
+   "kind": "art",
+   "n": 3402,
+   "name": "craig-v2-2d",
+   "ref": [
+    "craig-2d-clean.png",
+    "3401 model sheet"
+   ],
+   "desc": "EXACTLY the same composition, pose and framing as REFERENCE \u2013 craig-2d-clean.png (two views of Craig holding his mint tin up beside his face, cream background), but with the NEW face from your saved 3401 model sheet. Craig the wombat, REDESIGN OF HIS FACE ONLY so he reads instantly as a big, gentle, grumpy OLD BLOKE (think a retired country shearer who reads philosophy), never feminine. KEEP EXACTLY from REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: the cube-shaped orange-brown body, size, fur colour and texture, small round ears, short legs and paws, the gold round reading glasses pushed up on top of his head, the painterly 2D storybook style and line weight. CHANGE THE FACE: (1) EYES: heavy, droopy, half-closed lids drawn as a simple thick curved line with NO flick, wing or point at the outer corner, NO eyelashes, NO dark eyeliner shape; a few small wrinkle lines and bags under the eyes; (2) EYEBROWS: thick, bushy, slightly messy GREY-flecked eyebrows sitting low over the eyes; (3) MUZZLE: a grizzled grey-white muzzle around the nose and chin with short coarse whiskers and a little stubble texture; (4) a bit of heavy jowl under the cheeks; (5) NOSE: slightly bigger, broader and flatter, dark brown with a few creases; (6) mouth: a flat, dry, unimpressed line, no pouty or cute smile; ears plain fur-coloured inside, NOT pink or rosy, no blush on the cheeks. Overall: older, weathered, wise and a bit grumpy, still lovable."
+  },
+  {
+   "kind": "art",
+   "n": 3403,
+   "name": "craig-v2-option-b",
+   "ref": [
+    "craig-2d-clean.png",
+    "craig-turnaround.png"
+   ],
+   "desc": "ALTERNATIVE OPTION for comparison: same as the brief below but push it a little further: greyer, bushier eyebrows that stick out sideways, more pronounced jowls and a slightly sagging lower lip, one ear with a small notch. Two views like craig-2d-clean.png holding the mint tin, cream background. Craig the wombat, REDESIGN OF HIS FACE ONLY so he reads instantly as a big, gentle, grumpy OLD BLOKE (think a retired country shearer who reads philosophy), never feminine. KEEP EXACTLY from REFERENCE \u2013 craig-2d-clean.png and craig-turnaround.png: the cube-shaped orange-brown body, size, fur colour and texture, small round ears, short legs and paws, the gold round reading glasses pushed up on top of his head, the painterly 2D storybook style and line weight. CHANGE THE FACE: (1) EYES: heavy, droopy, half-closed lids drawn as a simple thick curved line with NO flick, wing or point at the outer corner, NO eyelashes, NO dark eyeliner shape; a few small wrinkle lines and bags under the eyes; (2) EYEBROWS: thick, bushy, slightly messy GREY-flecked eyebrows sitting low over the eyes; (3) MUZZLE: a grizzled grey-white muzzle around the nose and chin with short coarse whiskers and a little stubble texture; (4) a bit of heavy jowl under the cheeks; (5) NOSE: slightly bigger, broader and flatter, dark brown with a few creases; (6) mouth: a flat, dry, unimpressed line, no pouty or cute smile; ears plain fur-coloured inside, NOT pink or rosy, no blush on the cheeks. Overall: older, weathered, wise and a bit grumpy, still lovable."
+  }
+ ]
+}
