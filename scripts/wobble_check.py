@@ -516,7 +516,7 @@ def write_outputs(reviews, root):
             '',
         ])
     (art / 'wobble-report.md').write_text('\n'.join(report) + '\n', encoding='utf-8')
-    (prompts / 'redo-wobble.txt').write_text('\n'.join(redo) + '\n', encoding='utf-8')
+    (prompts / 'redo-wobble.txt').write_text('\n'.join(redo).rstrip() + '\n', encoding='utf-8')
     contact_sheet(reviews[:30], art / 'wobble-worst.jpg')
     print(report[2])
 
