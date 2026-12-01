@@ -32,7 +32,7 @@ const authoredTransition = (from: string, to: string) => {
 };
 const sourceScale = (key: string) => castHeight(key, 500) / (motionLibrary[key].restH ?? motionLibrary[key].figureH);
 
-const planPerformance = (who: string, actions: readonly PerformanceCue[], transitions: boolean) => {
+const planPerformance = (who: string, actions: readonly PerformanceCue[], transitions: boolean, smooth: boolean) => {
   const cues = [...actions].sort((a, b) => a.start - b.start).map((cue) => {
     const parts = partsFor(who, cue.action).map((name) => ({name, length: actionLength(name, cue.hold, cue.holds)}));
     const length = parts.reduce((sum, part) => sum + part.length, 0);
@@ -52,7 +52,7 @@ const planPerformance = (who: string, actions: readonly PerformanceCue[], transi
     const atLast = from && previousTime >= 0 && (
       former.loop && motionLibrary[from].loop
         ? [frameFile(`motion/${from}`, motionLibrary[from].frames), frameFile(`motion-ib/${from}`, motionLibrary[from].frames * 2 - 1)]
-          .includes(actionSpriteFrame(from, previousTime, former.hold, former.holds))
+          .includes(actionSpriteFrame(from, previousTime, former.hold, former.holds, smooth))
         : previousTime >= formerPart.length - 1
     );
     const cached = transitions && sameCharacter && atLast && !authored
@@ -68,15 +68,15 @@ export const Performance: React.FC<Pick<ActionProps, 'f' | 'x' | 'y' | 'unit' | 
   who?: string;
   actions: readonly PerformanceCue[];
   transitions?: boolean;
-}> = ({who = '', actions, transitions = true, unit = 500, f, ...position}) => {
-  const plan = React.useMemo(() => planPerformance(who, actions, transitions), [who, actions, transitions]);
+}> = ({who = '', actions, transitions = true, smooth = true, unit = 500, f, ...position}) => {
+  const plan = React.useMemo(() => planPerformance(who, actions, transitions, smooth), [who, actions, transitions, smooth]);
   let index = plan.length - 1;
   while (index >= 0 && plan[index].start > f) index--;
   const cue = plan[index];
   if (!cue?.parts.length) return null;
   let t = f - cue.start;
   if (t < cue.duration) {
-    if (cue.authored) return <Action {...position} f={t} name={cue.authored} unit={unit} loop={false} />;
+    if (cue.authored) return <Action {...position} smooth={smooth} f={t} name={cue.authored} unit={unit} loop={false} />;
     if (cue.cached) {
       const {bridge, dir} = cue.cached;
       const height = castHeight(cue.parts[0].name, unit);
@@ -87,7 +87,7 @@ export const Performance: React.FC<Pick<ActionProps, 'f' | 'x' | 'y' | 'unit' | 
   for (const [i, part] of cue.parts.entries()) {
     const final = i === cue.parts.length - 1;
     if (t < part.length || final) {
-      return <Action {...position} f={f} from={f - t} name={part.name} hold={cue.hold} holds={cue.holds}
+      return <Action {...position} smooth={smooth} f={f} from={f - t} name={part.name} hold={cue.hold} holds={cue.holds}
         unit={unit} loop={final && motionLibrary[part.name].loop && (cue.loop ?? cue.last)} />;
     }
     t -= part.length;
