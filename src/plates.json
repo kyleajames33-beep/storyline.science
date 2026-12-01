@@ -892,7 +892,7 @@
     "x": 960,
     "y": 60,
     "r": 240,
-    "color": "#C5A473",
+    "color": "#E8A03E",
     "flicker": 0.22
    }
   ],
@@ -904,17 +904,10 @@
   "src": "plates/grandroom-table-closeup.jpg",
   "lights": [
    {
-    "x": 1695,
-    "y": 375,
+    "x": 1794,
+    "y": 70,
     "r": 200,
-    "color": "#BDA97F",
-    "flicker": 0.22
-   },
-   {
-    "x": 330,
-    "y": 40,
-    "r": 180,
-    "color": "#BDA97F",
+    "color": "#E8A03E",
     "flicker": 0.22
    }
   ],
@@ -1019,6 +1012,30 @@
   "lights": [],
   "fx": [
    "haze",
+   "motes"
+  ]
+ },
+ "micro-scalpel-cliff": {
+  "src": "plates/micro-scalpel-cliff.jpg",
+  "lights": [],
+  "fx": []
+ },
+ "micro-fingertip-ridges": {
+  "src": "plates/micro-fingertip-ridges.jpg",
+  "lights": [],
+  "fx": []
+ },
+ "micro-bloodstream": {
+  "src": "plates/micro-bloodstream.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "micro-chlorine-flood": {
+  "src": "plates/micro-chlorine-flood.jpg",
+  "lights": [],
+  "fx": [
    "motes"
   ]
  }
