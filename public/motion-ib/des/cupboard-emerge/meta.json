@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "flow",
+    "4": "flow",
+    "5": "flow",
+    "8": "silhouette"
+  },
+  "source": [
+    "642_des_34R_cupboard-emerge_12f.png",
+    12,
+    264,
+    403,
+    94.0,
+    389.0,
+    false,
+    "34R",
+    215.0,
+    361.0
+  ]
+}

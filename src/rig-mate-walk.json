@@ -1,0 +1,69 @@
+{
+ "w": 380,
+ "h": 573,
+ "ground": 553,
+ "cx": 190,
+ "frames": [
+  {
+   "k": 0,
+   "height": 525,
+   "clipped": 0
+  },
+  {
+   "k": 1,
+   "height": 522,
+   "clipped": 0
+  },
+  {
+   "k": 2,
+   "height": 519,
+   "clipped": 0
+  },
+  {
+   "k": 3,
+   "height": 520,
+   "clipped": 0
+  },
+  {
+   "k": 4,
+   "height": 533,
+   "clipped": 0
+  },
+  {
+   "k": 5,
+   "height": 533,
+   "clipped": 0
+  },
+  {
+   "k": 6,
+   "height": 527,
+   "clipped": 0
+  },
+  {
+   "k": 7,
+   "height": 529,
+   "clipped": 0
+  }
+ ],
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cycle": 230,
+ "steps": [
+  21,
+  26,
+  0,
+  89,
+  0,
+  0,
+  40,
+  66
+ ]
+}

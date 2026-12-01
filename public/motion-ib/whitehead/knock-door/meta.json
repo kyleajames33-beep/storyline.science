@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "flow",
+    "3": "flow",
+    "4": "flow"
+  },
+  "source": [
+    "614_whitehead_34R_knock-door_12f.png",
+    12,
+    222,
+    371,
+    94.0,
+    358.0,
+    false,
+    "34R",
+    330.0,
+    332.0
+  ]
+}

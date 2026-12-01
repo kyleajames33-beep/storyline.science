@@ -1,0 +1,306 @@
+[
+ {
+  "n": 906,
+  "who": "jenner",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jenner standing idle: a little vain, adjusts his cuff, one slow blink."
+ },
+ {
+  "n": 907,
+  "who": "jenner",
+  "action": "talk-a",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jenner talking loop: patient, explaining, one hand gesturing, like a man who has explained this to many doubtful people. Mouth closed."
+ },
+ {
+  "n": 908,
+  "who": "jenner",
+  "action": "talk-b",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jenner talking loop while preparing something at an unseen table to his right, glancing up between sentences. Mouth closed."
+ },
+ {
+  "n": 909,
+  "who": "jenner",
+  "action": "write-notebook",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner writes quickly in his small notebook (draw it), delighted, glancing up at something to his right and back down."
+ },
+ {
+  "n": 910,
+  "who": "jenner",
+  "action": "study-curious",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner leans in to study something tall to his right with a naturalist's delight, head tilting, eyebrows up."
+ },
+ {
+  "n": 911,
+  "who": "jenner",
+  "action": "two-cuts",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner bends and makes two tiny careful scratches with a small lancet (draw it) at the height of a seated child's arm to his right (child not drawn). Calm, gentle, quick. No blood."
+ },
+ {
+  "n": 912,
+  "who": "jenner",
+  "action": "take-from-blister",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner gently holds an unseen hand at waist height to his right and touches the tip of his lancet (draw it) to it, careful."
+ },
+ {
+  "n": 913,
+  "who": "jenner",
+  "action": "hand-over-paper",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner hands a thin bound paper (draw it) to someone on his right, hopeful; then it is handed back; he takes it, his face falls, he straightens with dignity."
+ },
+ {
+  "n": 914,
+  "who": "jenner",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Jenner walk cycle in place, one full stride, brisk country-doctor walk."
+ },
+ {
+  "n": 915,
+  "who": "james",
+  "action": "sit-swing",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "James sitting on a plain wooden chair (draw it), legs swinging, idle loop, looking around."
+ },
+ {
+  "n": 916,
+  "who": "james",
+  "action": "brave",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "James sitting on a wooden chair (draw it), sleeve rolled up, screws his eyes shut, holds very still and brave, then opens one eye."
+ },
+ {
+  "n": 917,
+  "who": "james",
+  "action": "fist-bump",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "James sitting on a wooden chair (draw it): puzzled, hesitantly puts his small fist forward to his right to touch someone's fist, then smiles shyly."
+ },
+ {
+  "n": 918,
+  "who": "james",
+  "action": "whisper",
+  "view": "34R",
+  "loop": false,
+  "desc": "James standing, leans a little to his right and whispers, eyes darting to the side."
+ },
+ {
+  "n": 919,
+  "who": "james",
+  "action": "eat-apple",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "James sitting on a wooden chair (draw it), perfectly well, munching an apple (draw it), swinging his legs. Loop."
+ },
+ {
+  "n": 920,
+  "who": "james",
+  "action": "chase-chicken",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "James running in place, laughing, arms out as if chasing something small on the ground ahead of him. One full stride."
+ },
+ {
+  "n": 921,
+  "who": "sarah",
+  "action": "stool-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Sarah sitting on a three-legged milking stool (draw it), bandaged hand in her lap, idle loop, unbothered."
+ },
+ {
+  "n": 922,
+  "who": "sarah",
+  "action": "stool-talk",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Sarah sitting on her milking stool (draw it): talking loop, matter-of-fact, a shrug. Mouth closed."
+ },
+ {
+  "n": 923,
+  "who": "sarah",
+  "action": "re-evaluate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sarah standing, arms folded, watches someone to her right; one eyebrow slowly rises, impressed despite herself."
+ },
+ {
+  "n": 924,
+  "who": "phipps",
+  "action": "cap-idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Christopher Phipps standing by a door, twisting his cap in both hands, worried, idle loop."
+ },
+ {
+  "n": 925,
+  "who": "phipps",
+  "action": "look-down",
+  "view": "34R",
+  "loop": false,
+  "desc": "Christopher Phipps looks down at the floor, unable to watch, cap pressed to his chest."
+ },
+ {
+  "n": 926,
+  "who": "fellow",
+  "action": "hand-back",
+  "view": "34R",
+  "loop": false,
+  "desc": "The Royal Society Fellow takes a paper (draw it), glances at it, hands it back with a kindly, condescending smile and a pat on the arm."
+ },
+ {
+  "n": 927,
+  "who": "fellow",
+  "action": "talk-kindly",
+  "view": "34R",
+  "loop": true,
+  "desc": "The Royal Society Fellow talking loop, polite and condescending, hands clasped. Mouth closed."
+ },
+ {
+  "n": 928,
+  "who": "blossom",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Blossom standing side-on, three-quarter right: chewing cud placidly, tail swishing, ears flicking, one slow blink. Loop."
+ },
+ {
+  "n": 929,
+  "who": "blossom",
+  "action": "lean-scratch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Blossom leans her head into an unseen scratch behind her ear, eyes half closing in bliss, one back leg lifting slightly."
+ },
+ {
+  "n": 930,
+  "who": "blossom",
+  "action": "long-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Blossom turns her head to give someone on her right a long, respectful look, then one slow nod."
+ },
+ {
+  "n": 931,
+  "who": "group",
+  "action": "townsfolk-point",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group: three 1797 London townsfolk (a man in a tricorn hat, a woman in a bonnet, a boy) stand at a shop window pointing and gasping in alarm, then whispering to each other."
+ },
+ {
+  "n": 932,
+  "who": "marshall",
+  "action": "cheers",
+  "view": "34R",
+  "loop": false,
+  "desc": "A 1980s doctor in a white coat (dark hair, moustache, glasses), raises a glass of murky brown liquid like a toast, grins, and drinks it. Cartoon style of the references."
+ },
+ {
+  "n": 933,
+  "who": "des",
+  "action": "scratch-cow",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des reaches out at shoulder height to scratch an unseen cow behind the ear, finds exactly the spot, smiles modestly."
+ },
+ {
+  "n": 934,
+  "who": "des",
+  "action": "put-tin-back",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des picks up a small tin (draw it) from an unseen desk to look at it, hears something alarming, freezes, and very slowly puts it back down."
+ },
+ {
+  "n": 935,
+  "who": "des",
+  "action": "study-forearm",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des slowly turns his own forearm over and studies it very carefully, worried, as if checking for something sprouting."
+ },
+ {
+  "n": 936,
+  "who": "jayden",
+  "action": "crouch-fistbump",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden crouches down to a seated child's height on his right (child not drawn) and offers a gentle fist bump, warm."
+ },
+ {
+  "n": 937,
+  "who": "jayden",
+  "action": "nothing-to-say",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden opens his mouth to say something, can't, closes it, looks down. For once nothing to say."
+ },
+ {
+  "n": 938,
+  "who": "beryl",
+  "action": "bow-loop",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Beryl perched, bowing politely over and over to people passing below, unable to stop. Loop."
+ },
+ {
+  "n": 939,
+  "who": "beryl",
+  "action": "dusty",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched, eyes welling up; quickly dabs her eye with a wingtip and looks away, pretending it's dust."
+ },
+ {
+  "n": 940,
+  "who": "mate",
+  "action": "stare-map",
+  "view": "34R",
+  "loop": true,
+  "desc": "Mate stares at something on a wall to her right for a long time, very still, leaves slowly settling, thoughtful."
+ },
+ {
+  "n": 944,
+  "who": "james",
+  "action": "brave",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: James screws his eyes shut, lip trembling once, holds brave, then slowly opens his eyes."
+ },
+ {
+  "n": 945,
+  "who": "jayden",
+  "action": "nothing-to-say",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden's face as he realises the danger: mouth opens, closes; eyes lower; a swallow."
+ },
+ {
+  "n": 946,
+  "who": "jenner",
+  "action": "that-is-the-test",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jenner, grave and quiet, looks at the boy, then at his lancet, then up; his jaw sets."
+ }
+]

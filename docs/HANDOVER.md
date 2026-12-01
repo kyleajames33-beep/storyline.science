@@ -1,0 +1,318 @@
+# HANDOVER: start here (new chat)
+
+Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
+first, then the files in "Read next". Last updated: 2026-12-01.
+
+## What this is
+**Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
+stories behind science, for curious teens and adults. Made by Kyle (Australian science teacher) with Claude
+(code, Remotion) and ChatGPT (images). An Aussie crew (Des, Mate, Jayden, Beryl, Craig) keeps landing in history
+at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-arc.md`); Ep2 script v2 is the current Snow script.
+
+## Read next (in this order)
+1. `CLAUDE.md`: short current-truth brief (goals, crew, look, workflow, limits).
+   Full history of decisions: `docs/decision-log.md` (read the last ~15 rows for recent context).
+2. `docs/character-bible.md`: personalities, voices, running gags, season beats. Read before writing any script.
+3. `docs/motion-library.md`: how characters are animated now (drawn frame sequences), job-folder workflow.
+4. `docs/humour-guide.md`: comedy rules.
+5. Episode files: `docs/episodes/ep1-semmelweis.md`, `ep2-snow.md`, `ep3-jenner.md`, `backlog.md`.
+6. `docs/pipeline.md`: how the code fits together (scene engine, plates, rigs, renders).
+
+## Where things live
+- **Repo:** `kyleajames33-beep/storyline.science` (**public on purpose**, so GitHub Actions minutes are free). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
+  Commit and push after every task; commit messages end with the session attribution lines.
+- **Google Drive inbox (ChatGPT hand-off):** "Storyline Science – ChatGPT inbox" (id `1jy51rpuf4fubGbJvjAwq_nvdMJFAyjnN`)
+  - `1 · Crew references`: the five crew 2D reference images
+  - `3 · Finished images` (id `1oBV63Gb8JTh-Zq9cTZ6s_O0bK_lF80Bx`): backgrounds and character sheets already used
+  - `5 · Sets & props` (id `1WHLAvaF6PS0wflOBTea4Rgp_dkM3CKMY`): JOB 03 lives here
+  - `4 · Motion library` (id `1c-XiT-mXdAxRyh44PpcLrbF14KHli7d-`): one `JOB NN – ...` folder per ChatGPT job, each with
+    an INSTRUCTIONS doc and REFERENCE image copies. Kyle tells ChatGPT to open the folder and follow it.
+- Read Drive files with the Google Drive connector (download_file_content), then copy them into the repo.
+
+## How Kyle likes to work
+- Often talks by voice. Wants clarifying questions before big work, or stated assumptions.
+- Wants it done properly or not at all ("we either do it right or don't bother").
+- ChatGPT makes images; Claude writes the prompts as Drive job folders so Kyle only pastes a one-line message.
+- Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
+  no paid video services; never copy copyrighted characters; stay historically accurate.
+
+## Right now (status)
+- **Animation method (Decided):** hand-drawn style. Every movement = a sequence of ~12 drawings by ChatGPT, played on
+  twos, built into a reusable **motion library**. Tools ready: `scripts/cut_action.py`, `src/scene/Action.tsx`.
+- **JOB 01 done (hat tip came back on-model; clip `docs/art/motion-test-des-hat-tip.mp4`). Kyle approved it ("so much better").** Next: JOB 02 = Des's 12 core actions. Was: JOB 01 (Des hat tip, 12 frames) in `4 · Motion library / JOB 01 – Des hat tip`. When the sheet
+  `des_34R_hat-tip_12f.png` lands there: download it, run `python3 scripts/cut_action.py <sheet> des hat-tip 4 3`,
+  play it back on the painted yard plate, render a short clip and send it to Kyle.
+- **JOB 02 (motion library): all 137 sheets are ingested** (reel `docs/art/library-reel-068-137.mp4`).
+  **Redos queued for ChatGPT** (Drive doc "REDO LIST – JOB 02 motion sheets (7)" in the JOB 02 folder; copy in
+  `docs/prompts/redo-job02.txt`): 040, 067, 080, 088, 118, 136, 137. 080 and 088 were the *brief's* fault (it asked
+  for a nurse's arm in frame and a waist-up crop); the redo brief fixes both. 136 must not draw a sink (the dunny
+  plate already has one) and 137 must be landscape on transparent. Redos come back as `NNN_..._12f_v2.png`.
+  **To ingest a redo:** save it into `docs/motion/ep1/` under the ORIGINAL name (drop `_v2`, replacing the old
+  sheet; `ingest_motion.py` only matches names ending `_12f.png`), symlink only the redone files into an empty
+  folder, run `python3 scripts/ingest_motion.py <folder>`, then `python3 scripts/match_colour.py des shirt`.
+  Recheck pose factors in `src/cast.json` for 080 and 088 (088 `kolletschka/teach` 0.6 was for the waist-up crop
+  and must be removed once the full-body redo is in) and 137 (`des/hello-hinge` crouches only at the end, so no
+  factor). Consistency notes still open: doctor shirt varies 094-097, Anna has no shawl in 081-083.
+- **JOB 03 (sets & props, 201-251): all 51 in.** 45 plates live (`public/plates/`, named after the file, e.g.
+  `ward-reverse-night`); 6 foreground layers in `public/sets/fg/`; 18 props in `public/props/` (all transparent,
+  clean edges); originals in `docs/sets/ep1/`. Contact sheets: `docs/art/sets-contact-201-212.jpg`,
+  `sets-contact-213-224.jpg`, `sets-contact-redos-fg-micro.jpg`, `props-contact-230-251.jpg`. ChatGPT already
+  redid 213 (now one long table) and 214. **One redo queued:** 247 micro-scalpel-cliff (drew a giant knife in a
+  normal room, not a microscopic world; Drive doc "REDO LIST – JOB 03 sets & props (1)", copy
+  `docs/prompts/redo-job03.txt`). Optional, Kyle's call: 204 (wide not medium), 216 (night downpour, no horse
+  because the shared rules ban animals). New plates: `add_plate.py`, then set lamp positions by hand in
+  `src/plates.json` (auto-detect picks up brass, pillows, wall glow; micro-worlds have no lamps).
+- **JOB 04 (Ep1 crash cold open + season clues, 10 images, 301-310) is queued for ChatGPT.** Drive folder
+  `4 · Motion library / JOB 04 – Episode 1 crash & clue moments (10)` (id 1jDfoGs45jOcVhowH6xDyu1s6KtIWZkBs) with an
+  INSTRUCTIONS doc and REFERENCE copies; text copy `docs/prompts/job04-ep1-crash-clues.txt`, loop flags
+  `docs/motion/job04-list.json` (`ingest_motion.py` now reads every `docs/motion/*-list.json`). Covers what the story
+  session decided needs new art: night yard empty and crashed (301-302), veggie patch (303), Des in a dressing gown
+  with a torch (304-306), Mate dazed after the crash (307), Des hosing (308), Mate's leaf-reach (309) and
+  hand-to-hull (310). Craig's reactions reuse 058 one-eye and 059 slow-blink. The crash streak and impact are code.
+  When they land: backgrounds into `docs/sets/ep1/` + `add_plate.py` (night yard: preset `none`, set the shed lamp by
+  hand); sheets into `docs/motion/ep1/` + symlink-ingest as usual (then `match_colour.py des shirt`; check the gown
+  isn't pulled toward slate blue).
+- **Big ChatGPT push queued 2026-12-01 (Kyle's ChatGPT plan had ~13 h left; Kyle picked all four options).**
+  All job text is generated by `scripts/chatgpt_jobs.py` (edit the lists there, re-run, re-upload the doc).
+  | Job | Drive folder | Items | What |
+  |---|---|---|---|
+  | 05 | 4 · Motion library / JOB 05 – Episode 1 finishing kit (21) | 501-521 | mouth charts (8 + Mate's eyes), Ep1 close-up acting, 3 thumbnails, channel key art |
+  | 06 | 4 · Motion library / JOB 06 – Episode 2 motion list | 601-670 | Snow, Whitehead, Lizzie, Board, workman, extras, crew Ep2 moments, Ep2 mouths + close-ups |
+  | 07 | 5 · Sets & props / JOB 07 – Episode 2 sets & props | 701-739 | new Broad St angles, pod interior, props, fg, micro-worlds, 3 thumbnails |
+  | 08 | 4 · Motion library / JOB 08 – Crew library part 2 (62) | 801-862 | front/back views, runs, sits, startles, door actions, Craig's nudges, groups, front mouths |
+  | 09 | 4 · Motion library / JOB 09 – Episode 3 Jenner (68) | 901-968 | model sheets first (Jenner, James, Sarah, Phipps + Fellow, Blossom), then motion, mouths, sets, props, science-beat characters, thumbnails |
+  **Pulled in 2026-12-01 ~09:00:** JOB 02 redos (all 7, best of each pair; sheets replaced in `docs/motion/ep1/`
+  and re-cut), 247 redo (micro-scalpel-cliff plate replaced), JOB 04 all 10 (plates `yard-night`,
+  `yard-night-crashed`, `veggie-patch`; Des robe and hose actions; Mate crash-dazed, leaf-reach, hand-to-hull),
+  JOB 05 501-516 (7 close-up acting sheets cut into `public/motion/<who>/<action>`; 9 mouth charts kept as originals
+  in `docs/motion/ep1/50x_*_closeup_mouths.png`, waiting on a cutter: Codex prompt 2 builds `scripts/cut_mouths.py`),
+  JOB 06 601-615 (Snow and Whitehead, sheets in `docs/motion/ep2/`). Contact sheet
+  `docs/art/library-contact-redos-jobs04-06.jpg`, reel `docs/art/library-reel-redos-jobs04-06.mp4`.
+  Notes: redo sheets came on a painted background, the cutter keyed them cleanly anyway; Des's mouth chart has him
+  looking up in every cell (fine for reactions); Mate's crash-dazed sheet is a slightly greener/chunkier style.
+  **Pulled 2026-12-01 ~09:20:** 517 (cut as `beryl/mortified-cu`), 518-521 key art in `docs/art/keyart/` (three
+  Ep1 thumbnails and the crew banner; in the banner Craig's mint tin is drawn without its lid, fine for a banner),
+  616-626 (Whitehead nod/arrive/hat, all 7 Lizzie actions, chairman seated-talk). **Close-ups are named `<action>-cu`**
+  (e.g. `des/double-take-cu`): the first batch had silently overwritten four full-body actions with same-named
+  close-ups (des/double-take, mate/pen-hovers, semmelweis/realisation, beryl/mortified); all four restored from
+  history. `ingest_motion.py` now adds `-cu` itself and refuses to overwrite an action cut from a different sheet.
+  **Frames are compressed (2026-12-01):** every cut frame in `public/motion` is a dithered 256-colour PNG
+  (238 MB -> 52 MB). Run `python3 scripts/compress_frames.py` after each ingest (`match_colour.py` already calls it).
+  Source sheets in `docs/motion/` and `public/motion/_orig/` stay lossless, so any action can be re-cut at full
+  quality. All close-up actions are named `<action>-cu` (semmelweis/grief-cu, anna/fever-cu, anna/beg-cu,
+  kolletschka/nick-cu renamed too; no code used the old names).
+  **Merged from Codex:** PR 5 (`scripts/cut_mouths.py`, `src/scene/Talker.tsx`, `scripts/check_sheets.py`) and PR 6
+  (`Ep1Library` composition: the whole Ep1 animatic from the motion library and plates).
+  **Pulled ~09:25:** 627-637 (chairman sigh/stare, Board member doubt/raise-hand, group board-stare, official, workman x3,
+  londoner, policeman). **Pulled ~09:50:** 638-658 (brewery barrel, brewer, sewer dig, push-cart; Des cupboard/stagger/hat-nose/peg/spanner/sniff;
+  Jayden oh-no/breathe-out/lean-look/glass-backaway; Mate whisper; Beryl raise-wing/shrink/thank-you). Still to pull:
+  659-681, JOB 07, 08, 09 (still none of 07-09 in Drive at 09:50).
+  **Pulled ~10:50:** JOB 06 659-670 (beryl/hold-laugh, craig/pick-up-pin; close-ups snow/the-dead-cu,
+  lizzie/are-you-a-tree-cu, whitehead/you-were-right-cu, mate/she-liked-the-taste-cu, des/felt-like-the-smell-cu;
+  mouth charts 661-665 for Snow, Whitehead, Lizzie, chairman, Des-with-peg kept in `docs/motion/ep2/`).
+  JOB 07 701-718 are now plates: `broadstreet-reverse`, `pump-closeup`, `pump-closeup-nohandle` (handle removed),
+  `doorway-chalk`, `number-40`, `snowroom-map-closeup`, `brewery-yard`, `workhouse`, `hampstead-cottage`,
+  `boardroom-rafters`, `boardroom-window`, `committee-room` (the 1855 official's London room), `snow-front-door`,
+  `thames-great-stink`, `pod-interior`, `pod-interior-door-london`, `gumbowie-tap-septic`, `under-house`.
+  JOB 10 1001-1005 are plates too: `bowls-green`, `bowls-clubhouse-inside`, `bowls-kitchen`, `main-street`, `clinic-outside`.
+  Lamp positions were auto-detected, not hand-set (a few hit the trough water or the map paper; flicker is subtle).
+  **Flags for Kyle:** `pod-interior*` has a beer bottle in a kangaroo stubby holder on the console (the no-beer
+  rule; crop or redo); `clinic-outside`'s sign is a red cross on white, the protected Red Cross emblem (redo as a
+  green cross or a plain "CLINIC" sign before release). Still to pull: 671-681, 719+, JOB 08, 09, 11, 12, rest of 10.
+  `ingest_motion.py` now accepts 4-digit sheet numbers (JOB 10-12 use 1001+).
+  **Pulled ~11:00:** 82 files. JOB 08 801-830 (sheets in `docs/motion/crew/`): Des front-idle/front-talk/walk-away/run/
+  sit-crate/sit-talk/startle/gross-out/peer-door/step-through/tumble-in/wave/proud/carry-toolbox, Mate front-idle/
+  front-talk/walk-away/run/startle/aussie-thumbs-up/rain-delight/write-fast/notebook-check/step-through/sit/wilt-unwell,
+  Jayden front-idle/front-talk/walk-away/run (Des shirt colour-matched). Rest of JOB 10 1006-1030 (`docs/motion/gumbowie/`):
+  plates `clinic-inside`, `jayden-house`, `shed-inside`, `yard-dawn` (sun), `yard-rain` (rain), `verandah-night` (candle);
+  actions mary/cook-stir/indignant/serve-plate, val/bowl, kevin/idle, sharon/laugh, mele/check-patient/talk,
+  group/bowls-sick; props `meat-tray`, `bowls-ball`, `potato-salad`, `cooking-pot`, `peach-ice-cream` (faint fringe
+  pixels cleared); Ep3 thumbnail `docs/art/keyart/1030_art_thumb-ep3.png`; model sheets for Jayden's mum and dad, the
+  bowls regulars and Typhoid Mary in `docs/art/models/`. All of JOB 11 1101-1126 (`docs/motion/germs/`): model sheets
+  strep, vibrio, typhoid, anthrax, smallpox, ebola, penicillium, immune cast; actions strep/chain-swim/leader-laugh/
+  split-multiply/defeated, vibrio/swim, typhoid/hide, anthrax/spore-wake, smallpox/advance, penicillium/release,
+  wbc/chase/engulf, antibody/swarm; plates `micro-throat`, `micro-skin`, `micro-lung`, `micro-petri`, `micro-soil`,
+  `micro-wanted-wall` (preset none; the wanted posters are blank, ready for overlays). JOB 12: only 1201 Pasteur model
+  sheet so far. New heights and pose factors in `src/cast.json` (guesses: germs 55-72, wbc 85, locals 88-95).
+  Contact sheet: `docs/art/contact-batch-1100.jpg`. **Flags:** nothing off-limits seen (no beer, logos, Red Cross or
+  gore). `mary/cook-stir` is a waist-up mid-shot cut off at the pot (pose 0.6; use as a close shot, not full-body);
+  `mary/indignant` starts holding the pot, which vanishes from frame 2; `antibody/swarm` attacks a cell drawn clipped at
+  the frame edge (the first frames leave empty canvas on the left); `smallpox/advance` barely moves (an idle, really);
+  `wbc/chase` is a pointing stance rather than a chase; `typhoid/hide` and `group/bowls-sick` carry their own tissue/
+  table; `mate/aussie-thumbs-up` ends holding the notebook; `shed-inside` has a framed newspaper with blurred
+  pseudo-text; Jayden's jersey here reads slate grey-blue with white stripes rather than sky-blue (check against the
+  turnaround). Still to pull: 831-857 (rest of JOB 08), JOB 09, 1202-1220 (rest of JOB 12).
+  **Pulled ~11:50:** 106 files. Rest of JOB 06 671-681 (`docs/motion/ep2/`; JOB 06 now complete): snow/present-map,
+  chairman/seated-sniff, official/wait-applause, craig/sit-watch/lie-flat, mate/draw-asterisk, jayden/glance-camera,
+  beryl/slide-away, des/sniff-expert, mary/step-out/idle-pot. JOB 08 831-854 (`docs/motion/crew/`): Jayden sit-step/
+  sit-talk/startle/gross-out/high-five/step-through/kick-footy/phone-photo, Beryl ground-idle/ground-hop/take-off/land/
+  flutter/laugh-into-wing/dawn-call/startle, Craig yawn/scratch/roll-over/unimpressed/rump-nudge/sit-on-hinge/tin-look/run.
+  All of JOB 09 901-952, Ep4 Jenner 1796 (`docs/motion/ep4-jenner/`): model sheets jenner, james (Phipps), sarah (Nelmes),
+  phipps-fellow, blossom; actions jenner/idle/talk-a/talk-b/write-notebook/study-curious/two-cuts/take-from-blister/
+  hand-over-paper/walk, james/sit-swing/brave/fist-bump/whisper/eat-apple/chase-chicken, sarah/stool-idle/stool-talk/
+  re-evaluate, phipps/cap-idle/look-down, fellow/hand-back/talk-kindly, blossom/idle/lean-scratch/long-look,
+  group/townsfolk-point, marshall/cheers, des/scratch-cow/put-tin-back/study-forearm, jayden/crouch-fistbump/
+  nothing-to-say, beryl/bow-loop/dusty, mate/stare-map; close-ups james/brave-cu, jayden/nothing-to-say-cu,
+  jenner/that-is-the-test-cu; mouth charts 941-943 (jenner, james, sarah) kept as originals beside the sheets (not cut
+  into rigs: `cut_mouths.py` needs hand-set expression boxes, and the Ep2 charts 661-665 are not cut yet either);
+  plates `lane-gate`, `chantry-study` (candle), `chantry-study-summer`, `dairy`, `royal-society` (candle), `print-shop`
+  (gaslamp). Rest of JOB 12 1202-1220: model sheets koch, florey, oxford-team, albert-alexander, fleming,
+  smallpox-hunters, adadevoh; plates `pouilly-field`, `somali-village`, `lagos-hospital` (sun), `pasteur-lab`,
+  `koch-lab`, `oxford-lab-1941`, `radcliffe-ward`, `fleming-lab` (gaslamp); props `swan-neck-flask`,
+  `bifurcated-needle`, `bedpan-vessel`, `penicillin-bottle` (faint fringe cleared). New heights in `src/cast.json`:
+  jenner 100, james 62, sarah 90, phipps 98, fellow 100, blossom 80, marshall 100 (guesses), plus pose factors for the
+  seated/lying/running starts. JOB 06 sheets came on flat green (keyed fine); 919 james/eat-apple, 926 fellow/hand-back,
+  940 mate/stare-map came on opaque pale backgrounds and 936 jayden/crouch-fistbump on a noisy half-transparent one:
+  those four were keyed by flood fill/alpha clean-up before cutting (the sources in `docs/motion/` are the untouched
+  originals). Contact sheet: `docs/art/contact-batch-1150.jpg`. **Flags:** `dairy` (1796 Gloucestershire) shows a gum
+  tree and Australian-looking hills through the door, and `pouilly-field` (France 1881) has a gum tree on the left: both
+  off-period (crop or redo); `smallpox-hunters` model sheet has a WHO emblem on the satchel (a real logo: redo or
+  paint out); `royal-society` portraits look rather like George Washington (fine for a background, but check);
+  `print-shop` (London 1796) has a lit street lamp, which reads as gas lighting a decade early; Fleming's sheet shows a
+  pipe (period-true, just noting). No beer, Red Cross, gore or letters seen. Jayden's jersey again reads slate
+  grey-blue with white stripes across every new sheet, not sky-blue; Des's shirt was colour-matched. `jayden/high-five`
+  is drawn on a taller canvas (figure ~25% bigger than his other actions before sizing). `fellow/hand-back` is a
+  two-shot (the Fellow and Phipps together). Plate lamp positions are auto-detected again (several sit on windows).
+  Still to pull: JOB 08 855-857 (craig/dry-line, group/crew-gasp, group/crew-walk).
+  **Pulled ~12:45:** 16 files, the end of JOB 09 953-968 (Ep4 Jenner; JOB 09 now complete). Plates `dorset-field`
+  and `gumbowie-fence` (sun), `hospital-1980s` (daylight; the old Marshall tease, not needed for Ep4, kept for the
+  Marshall episode: Perth skyline and river through the window, which fits Marshall). Props in `public/props/`
+  (all came transparent; alpha<40 fringe cleared): `lancet`, `snuff-tin`, `cow-hair`, `apple`, `satire-print`,
+  `cowpox-virus`, `smallpox-virus` (red eyes), `white-blood-cell` (sheriff hat and badge), `antibody`,
+  `wanted-poster` (blank, no lettering). Thumbnail art in `docs/art/keyart/`: 966 "HE'S 8" (Jayden with James and
+  the lancet), 967 "THIS COW" (Mate, Des, Jayden, Blossom), 968 arm (Des with a cow horn sprouting from his forearm).
+  **Flags:** `dorset-field` (Dorset 1774) has a smooth, mottled, peeling-bark tree on the left that reads as a gum
+  tree (same problem as `dairy`; crop or redo); `satire-print` has a brass hypodermic syringe on the table, which is
+  half a century early for 1798 (paint out; otherwise period-true, no text); 968 arm is a mild body-horror gag
+  (horn poking out of the skin, a little redness), fine for the audience but check it reads as funny at thumbnail
+  size; Jayden's jersey reads blue-and-white hooped in 966/967, not plain sky-blue. No logos, Red Cross, letters or
+  gore seen.
+  **Pulled ~19:20:** 25 files, the rest of JOB 07 719-743 (Ep2 John Snow; JOB 07 now complete; its Drive folder is
+  `5 · Sets & props / JOB 07`, not `4 · Motion library`). Plates `micro-water` and `micro-gut` (none),
+  `cesspit-cutaway` (candle: cracked cesspit seeping through the soil into the pump's brick well, street above),
+  `grate-closeup` (gaslamp), `thames-riverbank` (sun). Props in `public/props/` (all came transparent; alpha<40
+  fringe cleared; no name clashes): `pump-handle`, `pump-pin`, `clothes-peg`, `snow-map` (blank street map with the
+  pump, no dots or lettering), `water-glass`, `name-list` (scribble, no legible text), `spanner`, `wooden-bucket`,
+  `tankard` (foaming beer: the brewery workers' beer is a plot point, fine), `microscope`, `report-pages`, `vibrio`
+  (scowling comma with one flagellum), `whitehead-notebook` (scribble), `widow-letter` (blank black-bordered
+  mourning letter). Foreground layers in `public/sets/fg/`: `broadstreet-lamppost`, `boardroom-chairback` (with a
+  brandy decanter), `brewery-barrels`. Thumbnail art in `docs/art/keyart/`: 737 pump (green-glowing drip), 738 map
+  (red death dots clustered on the pump), 739 Des (hat over his nose, teary).
+  **Flags:** `thames-riverbank` shows the finished Elizabeth Tower (Big Ben) and the completed Palace of Westminster,
+  which were not finished until 1859-60 (period error for 1854 and for the 1858 Great Stink; crop the right side or
+  redo with scaffolding); `report-pages` has the UK royal coat of arms on the cover (period-correct Victorian arms
+  with the Irish harp, a government emblem rather than a logo; fine for a Board of Health report, just noting);
+  739 Des has long shaggy grey hair spilling out (off-model: he is normally under the hat, but here the hat is off;
+  check against the turnaround) and no moustache visible behind the hat; plate lamp positions on the micro plates are
+  spurious auto-detections (highlights, not lamps; flicker is subtle). No logos, Red Cross, legible text or gore seen.
+  **Pulled ~20:20:** 176 files (contact sheet `docs/art/contact-batch-2020.jpg`). JOB 08 855-862 (JOB 08 now
+  complete): `craig/dry-line`, `group/crew-gasp`, `group/crew-walk`, plus front-view mouth charts cut to rigs
+  `public/rig/{des,jayden,craig,beryl,mate}-front-cu` + `src/rig-*-front-cu.json` (originals kept in
+  `docs/motion/crew/`). JOB 21 2101-2174 (74 actions: side walks/runs, back runs, turns, stand-ups, front listen/point/
+  laugh, doors, wash-hands, closeup smile/worry/eye-roll/realise sets for all crew) and JOB 23 2301-2336 (36 Des and
+  Jayden transitions `<from>-to-<to>`, plus `des/reach-take`, `des/hand-over`); sources in `docs/motion/crew/`. Ingested
+  with `scripts/ingest_job.py` (needs `pip install imagequant` for the mouth rigs); Des shirt colour-matched; pose
+  factors added in `src/cast.json` for the crouch/kneel/seated/leaning-run first frames. JOB 29 fixes applied: redraws
+  of `group/sewer-dig`, `beryl/cackle`, `beryl/thank-you` replaced the old cuts (sources in `docs/motion/fixes/`);
+  plates `dairy`, `pouilly-field`, `dorset-field`, `clinic-outside` (sun) and `pod-interior`,
+  `pod-interior-door-london` (candle) redone under the same names (no gum trees, no beer stubby, the clinic sign is
+  now a green cross, no Red Cross); `2910_model_smallpox-hunters.png` replaces `1207_…` (no WHO emblem). JOB 30
+  multiplane: 24 far layers registered as plates `<set>-far` / `<set>-portal-far` (preset none, lights cleared) and 24
+  foreground layers in `public/sets/fg/` (`<set>-ground/-mid/-near`, `broadstreet*-pump`; all came transparent, no
+  keying). **The far layers are drawn with the scene in the central 1280 px of 1536 (20% extra width for parallax);
+  add_plate centre-cropped them to 16:9, so scale far layers 1.2x in code.**
+  **Flags:** Jayden's jersey in all JOB 21 sheets (2142-2161) is slate grey with white collar/sleeve stripes, not plain
+  sky-blue (JOB 23 2320-2336 is plain mid-blue, closer; 856/857 and 859 are right); `mate/listen-nod` (2129) has a
+  pale halo box around every frame (sheet had no clean transparency) and she holds a notebook; Mate's leaves turn
+  bright green in `mate/wash-hands` (2135); `mate/smile-cu` and `beryl/smile-cu` end in a golden glow (fine if meant as
+  the bloom); 855/856/857 and the front mouth charts have a red/brown fringe of semi-transparent speckle around the
+  figures (856 `crew-gasp` worst; check the cut edges); `broadstreet-nohandle-mid` has a whitish fog veil where
+  `broadstreet-mid` is yellow-green; `bowls-clubhouse-inside-far` shows beer taps on the bar (paint out if it reads);
+  the broadstreet fg doors carry painted white X marks (plague marks, period-plausible). No logos, Red Cross, legible
+  text, gore or out-of-place gum trees seen. Nothing missing.
+  **Pulled ~21:10:** 98 files (contact sheet `docs/art/contact-batch-2110.jpg`). JOB 21 2175-2198 (24: `beryl/realise-cu`;
+  Craig front/back/side walks, turns, `front-sit-idle`, lie-down, listen, laugh, nose-point, flinch, sad, celebrate,
+  wash-paws, closeup smile/worry/eye-roll/realise; group wide `crew-walk-toward`, `crew-enter-door`, `crew-idle`,
+  `crew-laugh`, `crew-celebrate`) **JOB 21 is now complete**. JOB 23 2337-2363 (27: `jayden/reach-take`,
+  `jayden/hand-over`; 19 Mate transitions `idle-sway-to-*`/`*-to-idle-sway` incl. walk, talk-gesture, listen/writing, run,
+  bloom-hold, droop-hold, surprised-hold, look-left; 6 Beryl perch/fly/ground transitions). JOB 30 3049-3095 (47 fg
+  layers in `public/sets/fg/` `<set>-ground/-mid/-near` for morgue, morgue-reverse, chantry-study-summer, pod-interior,
+  pasteur-lab, lane-gate, gumbowie-fence, ward-reverse-night, ward-bedside-night (ground+mid), grandroom, bowls-kitchen,
+  bowls-clubhouse-inside, corridor, oxford-lab-1941, gumbowie, yard-night-crashed; all came transparent, no keying; no
+  far layers in this batch) **JOB 30 is now complete**. Motion sources in `docs/motion/crew/`; no Des actions, so no
+  shirt colour-match was needed; frames compressed. Pose factors added in `src/cast.json` for `craig/lie-down`,
+  `craig/sad`, `craig/side-walk`, `mate/run-to-idle-sway`, `beryl/fly-to-perch-idle`, `beryl/ground-hop-to-ground-idle`.
+  **Flags:** `pod-interior-mid` (3059) has a **beer bottle in a stubby holder with a kangaroo** on the console (beer +
+  cliché; paint out or redo); `corridor-mid`/`corridor-near` (3085/3086) carry **legible English signs "CLINIC 2" /
+  "CLINIC 1"** (story-useful for Vienna's two clinics, but English text in 1847 Vienna; keep or swap for German
+  "I./II. Gebärklinik"); `bowls-clubhouse-inside-mid` (3082) has a meat-tray raffle (sausages + barrel), borderline
+  Aussie cliché; Jayden in all five JOB 21 group wide shots (2194-2198) again wears the **slate grey-blue jersey with
+  white collar/sleeve stripes**, not sky-blue (2337/2338 are sky-blue, right); `mate/idle-sway-to-run` (2346) has a
+  **pale halo box around every frame** (sheet had no fully transparent pixels) and `mate/idle-sway-to-look-left` (2356)
+  and `mate/run-to-idle-sway` (2347) have a faint grey haze; Mate holds a notebook/tablet in `group/crew-idle`; Beryl
+  2358/2360/2361 have the **red speckle fringe** around the figures (check cut edges); `ward-reverse-night-mid` (3071)
+  has a soft grey fog veil in its alpha. No logos, Red Cross, gore or out-of-place gum trees seen (gums only in Gumbowie
+  sets). Nothing missing.
+  **Pulled ~21:30:** 15 files (contact sheet `docs/art/contact-batch-2130.jpg`). JOB 23 2364-2378: 10 Beryl transitions
+  (`ground-idle-to-fly`, `fly-to-ground-idle`, `fly-to-flutter`, `flutter-to-fly`, `flutter-to-perch-idle`,
+  `perch-idle-to-surprised-hold`, `surprised-hold-to-perch-idle`, `perch-idle-to-look-left`, `look-left-to-perch-idle`,
+  `turn-to-back`) and 5 Craig (`stand-to-walk`, `walk-to-stand`, `walk-to-sit`, `sit-to-walk`, `sit-to-asleep`).
+  Sources in `docs/motion/crew/`; frames compressed. Pose factors 0.71 added in `src/cast.json` for
+  `beryl/fly-to-ground-idle`, `fly-to-flutter`, `flutter-to-fly`, `flutter-to-perch-idle` (flying first frames).
+  **Flags:** every sheet except 2373 carries the **red low-alpha speckle fringe** in the source (cut frames look clean on
+  white; worst on 2370 and Craig 2374-2376); `beryl/turn-to-back` (2373) is drawn in a slightly cleaner, heavier-line
+  style than the other Beryl sheets; `beryl/look-left` (2371/2372) turns the head with the beak flipping to screen left
+  rather than a true look-over, fine for a quick glance. All on model (Craig glasses on head, Beryl no accessory).
+  Nothing missing.
+  **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
+  talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
+  **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
+  clinic, Jayden's house, shed interior, yard dawn/rain/night; Jayden's mum and dad, three bowls regulars, Typhoid Mary
+  model sheets and actions; Ep3 thumbnail), JOB 11 germs & immune cast (1101-1126: model sheets for Strep (finale boss),
+  Vibrio, Typhi, anthrax, smallpox/cowpox, Ebola, Penicillium (hero), immune cells; actions; micro-world plates),
+  JOB 12 Season 1 heroes & places (1201-1220: Pasteur, Koch, Florey, the Oxford team, Albert Alexander, Fleming, smallpox
+  hunters incl. Ali Maow Maalin, Dr Adadevoh; their labs/wards/places; key props). All in `4 · Motion library`.
+  These were chosen because they don't depend on unwritten scripts. Names proposed by Claude (not yet Kyle's):
+  Jayden's parents Dr Mele and Sione Moala; bowls regulars Val, Kevin, Sharon.
+  **Ingesting:** Run `python3 scripts/ingest_job.py <downloads> --job NN --dry-run` to review the routes,
+  then rerun without `--dry-run` to cut and register the assets. The job wrapper checks source ownership
+  before replacing an asset and writes `docs/art/contact-jobNN.jpg` for review. Run
+  `python3 scripts/art_status.py` to refresh the JOB 05–22 checklist in `docs/art-status.md`.
+- **JOB 13-22 queued (2026-12-01 ~10:30), 982 images:** one job per episode from the beat sheets (13 Ep3 Typhoid
+  Mary, 14 Ep4 Jenner, 15 Ep5 Pasteur, 16 Ep6 Two Hinges, 17 Ep7 Florey, 18 Ep8 smallpox, 19 Ep9 Ebola, 20 Ep10 finale),
+  21 crew library part 3, 22 Ep1/Ep2 extra coverage. Items live as data in `docs/prompts/items/jobNN.json` (rendered by
+  `chatgpt_jobs.py`). Their reference images are in ONE Drive folder, `4 · Motion library / 0 · Shared references`
+  (64 files), not copied per job; cross-job references name the other job's folder, so JOB 09-12 must finish first.
+  Codex round 3 prompts: `docs/prompts/codex-round3.md`.
+- **Status 2026-12-01 ~14:00 (all PRs merged):** art made 310 of 1,333 items in JOBs 05-22 (`docs/art-status.md`,
+  regenerate with `python3 scripts/art_status.py`); JOBs 13-28 not started; ChatGPT idle since 12:02. Codex round 3/4
+  merged: `scripts/ingest_job.py` (one-command ingest) + `art_status.py` (#20), plate regrades + `LightsCheck` (#22),
+  smooth in-betweens + `Performance` blending + `SmoothCompare` (#23), science kit (#24), Ep3-Ep10 animatics that fill in
+  as art lands (#25, `npx tsx scripts/animatic_coverage.ts`), wobble checker (#26, `docs/art/wobble-report.md`, 3 redraws
+  in `docs/prompts/redo-wobble.txt`). Open flags for Kyle: Jayden's jersey drawn slate/hooped not sky-blue; gum trees
+  in `dairy`, `pouilly-field`, `dorset-field`; WHO emblem on `1207_model_smallpox-hunters`; beer stubby in `pod-interior*`;
+  Red Cross sign on `clinic-outside`.
+- **Original sheets are NOT committed (from 2026-12-01 23:45, Kyle):** every source sheet (`NNNN_who_view_action_12f.png`,
+  mouth charts, model sheets) stays in its Drive job folder; the file name is the sheet number, so it can always be found
+  and re-cut. `docs/motion/**/*.png` is gitignored and untracked; ingest still copies them locally to cut, but only the
+  cut, compressed frames in `public/motion/` go into git. Run `python3 scripts/compress_layers.py` after each ingest.
+- **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
+  live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
+  lying, and leaning runs: `semmelweis/run` is 0.78).
+- **Preview tool:** `LibraryPreview` takes `"who/action@plate"` to stage an action on any plate.
+- **Session setup notes:** a fresh cloud container needs `pip install opencv-python-headless scipy` and `npm ci`.
+  Drive `download_file_content` saves each file under the session's `tool-results/` folder as an unnamed blob:
+  match by byte size and *move* it into the repo (moving it is what clears the temp copy).
+- **Backgrounds:** 45 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
+  Ep2's 1855 official scene can now use `committee-room` (was borrowing the Vienna Grand Room).
+- **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
+  screen). They get replaced by motion-library actions too.
+- **Voices:** briefs for all five crew are in the character bible. Nothing generated yet.
+- **Parked:** puppet-parts test (`docs/prompts/puppet-test-semmelweis.md`), AI video tests (Wan 2.2 needs a GPU;
+  Kyle has a regular laptop), public-domain "receipt" inserts.
+
+## Open threads in conversation
+- Character depth, crew by crew (in progress). Des's backstory done (widower, Gumbowie handyman, bypass, 1989 clipping; wife's name: Lorraine). Jayden's family done
+  (mum the town GP, dad a sparky). Next: more depth for Mate, Beryl and Craig.
+- Team roles not yet started: sound/music, packaging (titles + thumbnails), growth (channel setup, Shorts tests),
+  and Kyle's science sign-off on the Ep1/Ep2 fact sheets.

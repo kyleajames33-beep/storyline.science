@@ -1,0 +1,108 @@
+JOB 12 – Season 1 historical heroes and their places (Ep5, 7, 8, 9) (20 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Character model sheets and sets for later Season 1 episodes. These are real people: draw them accurately for their time and place, with respect, in our cartoon style.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1201 · 1201_model_pasteur.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Louis Pasteur, 1881, aged 58: French chemist, square greying beard, receding hair, intense deep-set eyes, a slight stiffness on his left side (from a stroke years earlier), black frock coat, waistcoat with a watch chain, a bow tie. Proud, stubborn, a showman. Expressions: confident; furious; anxious waiting; triumphant.
+
+1202 · 1202_model_koch.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Robert Koch, 1880s, aged about 38: German country doctor turned scientist, round wire spectacles, thinning hair, a full beard, neat dark suit, quietly precise and prickly. Expressions: cold stare; peering into a microscope; scornful; grudging respect.
+
+1203 · 1203_model_florey.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Howard Florey, 1941, aged 42: Australian-born Oxford professor (from Adelaide), lean, dark hair parted, a lab coat over a shirt and tie, tough, practical, dry humour, drives everyone hard. Expressions: determined; dry half-smile; exhausted; quietly devastated.
+
+1204 · 1204_model_oxford-team.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    The Oxford penicillin team on one sheet (front and three-quarter, two expressions each): (1) Ernst Chain, 35, a brilliant excitable biochemist with wild dark hair and a big moustache, lab coat; (2) Norman Heatley, 30, a quiet inventive tinkerer with round glasses, sleeves rolled, holding a bedpan-shaped culture vessel; (3) one of the 'penicillin girls', a young woman lab assistant in 1940s overalls and headscarf.
+
+1205 · 1205_model_albert-alexander.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Albert Alexander, 1941, an Oxford police constable, 43, in a hospital bed in pyjamas: kind, tired face, a bandage on his face and scalp (no wounds shown). Front and three-quarter in bed, plus expressions: very ill and pale; brightening; smiling and recovering; weak again. Handle with care and dignity.
+
+1206 · 1206_model_fleming.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Alexander Fleming, 1928, aged 47: Scottish scientist, bow tie, lab coat, neat moustache, slightly messy, twinkly, a man whose untidy lab changed the world. Expressions: puzzled; delighted 'that's funny'; shrugging; smoking-pipe calm (no cigarette needed, pipe unlit).
+
+1207 · 1207_model_smallpox-hunters.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Smallpox eradication, 1970s, on one sheet: (1) a WHO vaccinator in a short-sleeved field shirt with a satchel and a bifurcated needle, (2) a local health worker in a village-appropriate outfit carrying a wanted-style reward poster (blank), (3) Ali Maow Maalin, 23, a hospital cook in Merca, Somalia, 1977, the last person to catch natural smallpox, friendly and young (he later became a polio vaccinator). Respectful, warm, accurate dress. Two expressions each.
+
+1208 · 1208_model_adadevoh.png  (model)
+    Reference: REFERENCE – C1 Semmelweis.png, REFERENCE – C6 John Snow.png, REFERENCE – des-2d.png
+    Dr Ameyo Stella Adadevoh, 2014, aged 57: a Nigerian physician (endocrinologist) at a Lagos hospital, short natural hair, glasses, a white doctor's coat over professional clothes, calm, steely and kind. A real person who died recently: draw her with respect and dignity, never as a caricature. Expressions: focused; resolute ('He stays'); compassionate; tired but standing firm.
+
+1209 · 1209_bg_pouilly-field.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Pouilly-le-Fort, France, May 1881: a farm field with a wooden pen of sheep (draw sheep small and distant only as part of the set), a crowd's grandstand of benches (empty), a tent, French countryside, bright spring sun. The setting for a public experiment.
+
+1210 · 1210_bg_pasteur-lab.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Pasteur's laboratory, Paris, 1880s: wooden benches with swan-neck flasks, glassware, an incubator, a microscope, gas lamps, high windows. Warm and busy.
+
+1211 · 1211_bg_koch-lab.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Robert Koch's small home laboratory, Wollstein, 1876: a cramped room behind his doctor's surgery, a microscope by the window, petri dishes, a curtain dividing it from the waiting room. Quiet, precise, colder light than Pasteur's.
+
+1212 · 1212_bg_oxford-lab-1941.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The Sir William Dunn School of Pathology, Oxford, 1941: a wartime lab crammed with improvised equipment: rows of bedpan-shaped ceramic culture vessels, milk churns, bathtubs, copper tubing, a bookcase repurposed as a rack, blackout curtains. Busy, makeshift, heroic.
+
+1213 · 1213_bg_radcliffe-ward.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The Radcliffe Infirmary, Oxford, 1941: a long wartime hospital ward with iron beds, white sheets, tall windows with blackout tape crosses, a nurse's desk. Quiet, clean, hopeful.
+
+1214 · 1214_bg_fleming-lab.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Alexander Fleming's cluttered lab at St Mary's Hospital, London, 1928: a window over the street, a bench piled with stacked petri dishes, a microscope, a sink full of glassware. Untidy and charming.
+
+1215 · 1215_bg_somali-village.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A Somali coastal town, Merca, 1977: whitewashed low buildings, a sandy street, a hospital gate, palms and the Indian Ocean beyond, bright sun. Respectful, accurate, warm.
+
+1216 · 1216_bg_lagos-hospital.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A private hospital in Lagos, Nigeria, 2014: a clean modern reception and corridor with a nurses' station, plants, a security door at the end, afternoon light through blinds. Calm, professional, ordinary (the drama comes from what happens here).
+
+1217 · 1217_prop_swan-neck-flask.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A glass swan-neck flask with clear broth inside, the long S-shaped neck, 1860s.
+
+1218 · 1218_prop_bifurcated-needle.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A bifurcated smallpox vaccination needle (a small two-pronged steel needle), close up, plus a small vaccine vial.
+
+1219 · 1219_prop_bedpan-vessel.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Heatley's bedpan-shaped ceramic penicillin culture vessel (flat, rectangular, with a spout), cream glaze.
+
+1220 · 1220_prop_penicillin-bottle.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A small 1941 glass bottle of yellow penicillin with a rubber stopper and a handwritten label shape (no words).

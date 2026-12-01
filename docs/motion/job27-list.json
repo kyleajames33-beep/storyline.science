@@ -1,0 +1,786 @@
+[
+ {
+  "n": 2701,
+  "who": "des",
+  "action": "low-angle-idle",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots): idle loop: thumbs hooked in his belt, weight on one leg, a slow breath lifts his chest, moustache twitches once, one slow blink, settles back. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2702,
+  "who": "des",
+  "action": "low-angle-talk",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots): talking loop: explaining something he is confidently wrong about: one hand chopping the air, then palm up, a little hat nudge, small head bobs on the stressed words. Mouth closed (mouth added later). Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2703,
+  "who": "des",
+  "action": "high-angle-idle",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots): idle loop, a little uncertain: looks up toward the camera then around, shoulders drawn in, one blink. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2704,
+  "who": "des",
+  "action": "high-angle-talk",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots): talking loop looking UP toward the camera as if to someone taller, slightly unsure: explaining something he is confidently wrong about: one hand chopping the air, then palm up, a little hat nudge, small head bobs on the stressed words. Mouth closed (mouth added later). Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2705,
+  "who": "des",
+  "action": "behind-look",
+  "view": "behind",
+  "loop": false,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots) seen from behind: frames 1-3 still; hat brim tilts up as he looks, he scratches the back of his neck once, then puts his hands on his hips; frames 10-12 hold the final pose."
+ },
+ {
+  "n": 2706,
+  "who": "des",
+  "action": "behind-talk",
+  "view": "behind",
+  "loop": true,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots) seen from behind, talking loop: talking to someone beside him while still looking ahead: one hand rises to point into the scene, head turns a little to the left so we see his moustache in profile, then back. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2707,
+  "who": "des",
+  "action": "ots-idle",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots) over-the-shoulder listening loop: hat brim and moustache tip visible, shoulders loose, a small nod, one slow head tilt. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2708,
+  "who": "des",
+  "action": "ots-talk",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Des (hat, moustache, slate grey-blue short-sleeved shirt, belted khaki shorts, skinny legs, elastic-sided boots) over-the-shoulder talking loop: his shoulders and the back of his head bob as he talks, one hand comes up into frame gesturing, hat brim tips with each point. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2709,
+  "who": "mate",
+  "action": "low-angle-idle",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook): idle loop: a gentle tree-like sway, leaves rustling a beat behind her, notebook held to her chest, seed-pod eyes blink once, settles. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2710,
+  "who": "mate",
+  "action": "low-angle-talk",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook): talking loop: talking with no mouth: precise little twig-hand gestures, notebook tucked under one arm, her canopy rustles in rhythm with the words and one leaf lifts on the stressed word. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2711,
+  "who": "mate",
+  "action": "high-angle-idle",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook): idle loop, a little uncertain: looks up toward the camera then around, shoulders drawn in, one blink. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2712,
+  "who": "mate",
+  "action": "high-angle-talk",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook): talking loop looking UP toward the camera as if to someone taller, slightly unsure: talking with no mouth: precise little twig-hand gestures, notebook tucked under one arm, her canopy rustles in rhythm with the words and one leaf lifts on the stressed word. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2713,
+  "who": "mate",
+  "action": "behind-look",
+  "view": "behind",
+  "loop": false,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook) seen from behind: frames 1-3 still; her canopy lifts and the leaves spread slightly in wonder, one twig hand lowers the notebook, a single white blossom opens; frames 10-12 hold the final pose."
+ },
+ {
+  "n": 2714,
+  "who": "mate",
+  "action": "behind-talk",
+  "view": "behind",
+  "loop": true,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook) seen from behind, talking loop: she half turns her canopy toward someone at her left while still facing the scene, one twig hand gesturing at what she sees, leaves rustling as she 'speaks'. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2715,
+  "who": "mate",
+  "action": "ots-idle",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook) over-the-shoulder listening loop: the back of her canopy, a twig shoulder and the edge of one seed-pod eye visible, leaves swaying gently, one slow blink. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2716,
+  "who": "mate",
+  "action": "ots-talk",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Mate (the walking sapling alien: slender trunk body, leafy canopy head, gumnut seed-pod eyes, NO mouth, notebook) over-the-shoulder talking loop: her canopy rustles in rhythm as she talks, one twig hand lifts into frame with the notebook, a leaf flicks up on the stressed word. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2717,
+  "who": "jayden",
+  "action": "low-angle-idle",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers): idle loop: relaxed, weight on one hip, hands in pockets, a slow breath, a glance aside and back, one blink. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2718,
+  "who": "jayden",
+  "action": "low-angle-talk",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers): talking loop: easy confident explaining: one hand out of a pocket gesturing loosely, small shrug, a little nod on the stressed words. Mouth closed (mouth added later). Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2719,
+  "who": "jayden",
+  "action": "high-angle-idle",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers): idle loop, a little uncertain: looks up toward the camera then around, shoulders drawn in, one blink. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2720,
+  "who": "jayden",
+  "action": "high-angle-talk",
+  "view": "high-angle",
+  "loop": true,
+  "desc": "HIGH ANGLE (small and lost): the camera is well above, looking DOWN at the character, three-quarter facing right; head and shoulders large at the top of the cell, body foreshortened, feet small at the bottom, the character looks small and a bit lost. Full body in every cell, feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers): talking loop looking UP toward the camera as if to someone taller, slightly unsure: easy confident explaining: one hand out of a pocket gesturing loosely, small shrug, a little nod on the stressed words. Mouth closed (mouth added later). Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2721,
+  "who": "jayden",
+  "action": "behind-look",
+  "view": "behind",
+  "loop": false,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers) seen from behind: frames 1-3 still; he takes one hand out of his pocket, rubs the back of his head slowly, then stands very still taking it in; frames 10-12 hold the final pose."
+ },
+ {
+  "n": 2722,
+  "who": "jayden",
+  "action": "behind-talk",
+  "view": "behind",
+  "loop": true,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers) seen from behind, talking loop: still looking ahead he half turns his head to the left to say something, one hand pointing into the scene, then looks back. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2723,
+  "who": "jayden",
+  "action": "ots-idle",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers) over-the-shoulder listening loop: the back of his head, short dark hair and the jersey shoulder visible, a small weight shift, one slow nod. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2724,
+  "who": "jayden",
+  "action": "ots-talk",
+  "view": "ots",
+  "loop": true,
+  "desc": "OVER-THE-SHOULDER BACK VIEW for dialogue: the character seen from behind and slightly to the LEFT, cropped from mid-thigh up, filling the LEFT third of the cell, looking toward the RIGHT side of the cell where the person they talk to is added later; we see the back of the head, one ear and a sliver of cheek. Same crop in every cell. Jayden (14, Tongan-Australian, sky-blue old footy jersey with no logos, shorts, sneakers) over-the-shoulder talking loop: his head and shoulders move as he talks, one hand comes up into frame with an open palm, a small shrug. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2725,
+  "who": "beryl",
+  "action": "low-angle-perch-idle",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Beryl the young kookaburra perched on a branch (draw only a short piece of branch under her feet), seen from below: big fluffy head, eye-stripe, scruffy crest, no accessory. Idle loop: she fluffs her chest feathers, tail bobs, head ticks left then right, one blink, settles. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2726,
+  "who": "beryl",
+  "action": "behind-perch-look",
+  "view": "behind",
+  "loop": false,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Beryl perched on a short piece of branch, seen from behind: scruffy crest, folded wings, tail hanging down. Frames 1-3 still; her crest lifts, she leans forward a little, tail flicks once, her head tilts as she stares; frames 10-12 hold."
+ },
+ {
+  "n": 2727,
+  "who": "craig",
+  "action": "low-angle-idle",
+  "view": "low-angle",
+  "loop": true,
+  "desc": "LOW ANGLE (hero shot): the camera is near the ground looking UP at the character, three-quarter facing right; feet and legs large at the bottom of the cell, head smaller at the top, strong upward perspective, the character looks tall, confident and heroic. Full body in every cell, feet at the same spot in every cell. Craig the wombat (orange-brown, cube silhouette, gold reading glasses pushed up on his head, never used) seen from below, standing on all fours, looking like a big solid old bloke: a slow breath, a slow blink, nose twitches once, a tiny dignified chin lift. Frame 12 flows back into frame 1."
+ },
+ {
+  "n": 2728,
+  "who": "craig",
+  "action": "behind-look",
+  "view": "behind",
+  "loop": false,
+  "desc": "FROM BEHIND: we see the character's back, full body, standing still and looking away INTO the scene (what they look at is added later behind them, so nothing else is drawn); head and shoulders tilted slightly up as if taking in something big. Feet at the same spot in every cell. Craig the wombat seen from behind: a round furry cube rump, stubby tail, glasses on his head catching a glint. Frames 1-3 still; he sits back on his haunches, his head lifts slowly to look, ears swivel forward; frames 10-12 hold, very still."
+ },
+ {
+  "n": 2729,
+  "who": "des",
+  "action": "eyes-widen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Des's eyes: kind, slightly droopy, weathered crow's feet, bushy grey-brown brows, the shadow of his hat brim across the very top, the top of his big nose at the bottom centre. Frames 1-3 neutral; a tiny squint of anticipation in frame 4; the eyes snap wide open in frames 5-7 (brows shoot up, pupils shrink with shock); they hold wide with a small tremble in frames 8-12."
+ },
+ {
+  "n": 2730,
+  "who": "des",
+  "action": "eyes-narrow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Des's eyes: kind, slightly droopy, weathered crow's feet, bushy grey-brown brows, the shadow of his hat brim across the very top, the top of his big nose at the bottom centre. Suspicious: frames 1-3 neutral; the lids lower slowly and the brows draw together in frames 4-9 until the eyes are thin slits; the eyes slide sideways once; frames 10-12 hold the narrowed suspicious look."
+ },
+ {
+  "n": 2731,
+  "who": "des",
+  "action": "eyes-tear-up",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Des's eyes: kind, slightly droopy, weathered crow's feet, bushy grey-brown brows, the shadow of his hat brim across the very top, the top of his big nose at the bottom centre. Moved, not sobbing: frames 1-3 soft neutral; the eyes glisten, the lower lids fill with tears, one tear wells and rolls down from one eye; brows rise in the middle across frames 4-10; a slow blink in frame 11; frame 12 holds the glistening eyes. Gentle and touching, never melodramatic."
+ },
+ {
+  "n": 2732,
+  "who": "des",
+  "action": "eyes-look-left-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Des's eyes: kind, slightly droopy, weathered crow's feet, bushy grey-brown brows, the shadow of his hat brim across the very top, the top of his big nose at the bottom centre. Shifty glance: frames 1-2 looking straight ahead; the pupils slide to the LEFT in frames 3-4 and hold in 5; slide across to the RIGHT in 6-8 and hold in 9; return to centre in 10-11 with a blink in frame 12. Only the pupils and lids move; the brows lift slightly at each hold."
+ },
+ {
+  "n": 2733,
+  "who": "jayden",
+  "action": "eyes-widen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Jayden's eyes: warm dark brown eyes, strong dark brows, smooth warm brown skin. Frames 1-3 neutral; a tiny squint of anticipation in frame 4; the eyes snap wide open in frames 5-7 (brows shoot up, pupils shrink with shock); they hold wide with a small tremble in frames 8-12."
+ },
+ {
+  "n": 2734,
+  "who": "jayden",
+  "action": "eyes-narrow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Jayden's eyes: warm dark brown eyes, strong dark brows, smooth warm brown skin. Suspicious: frames 1-3 neutral; the lids lower slowly and the brows draw together in frames 4-9 until the eyes are thin slits; the eyes slide sideways once; frames 10-12 hold the narrowed suspicious look."
+ },
+ {
+  "n": 2735,
+  "who": "jayden",
+  "action": "eyes-tear-up",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Jayden's eyes: warm dark brown eyes, strong dark brows, smooth warm brown skin. Moved, not sobbing: frames 1-3 soft neutral; the eyes glisten, the lower lids fill with tears, one tear wells and rolls down from one eye; brows rise in the middle across frames 4-10; a slow blink in frame 11; frame 12 holds the glistening eyes. Gentle and touching, never melodramatic."
+ },
+ {
+  "n": 2736,
+  "who": "jayden",
+  "action": "eyes-look-left-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Jayden's eyes: warm dark brown eyes, strong dark brows, smooth warm brown skin. Shifty glance: frames 1-2 looking straight ahead; the pupils slide to the LEFT in frames 3-4 and hold in 5; slide across to the RIGHT in 6-8 and hold in 9; return to centre in 10-11 with a blink in frame 12. Only the pupils and lids move; the brows lift slightly at each hold."
+ },
+ {
+  "n": 2737,
+  "who": "beryl",
+  "action": "eyes-widen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Beryl's eyes: a kookaburra's dark eye with the dark eye-stripe running back from it, fluffy cream head feathers, the top of the big beak at the bottom edge. Frames 1-3 neutral; a tiny squint of anticipation in frame 4; the eyes snap wide open in frames 5-7 (brows shoot up, pupils shrink with shock); they hold wide with a small tremble in frames 8-12."
+ },
+ {
+  "n": 2738,
+  "who": "beryl",
+  "action": "eyes-narrow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Beryl's eyes: a kookaburra's dark eye with the dark eye-stripe running back from it, fluffy cream head feathers, the top of the big beak at the bottom edge. Suspicious: frames 1-3 neutral; the lids lower slowly and the brows draw together in frames 4-9 until the eyes are thin slits; the eyes slide sideways once; frames 10-12 hold the narrowed suspicious look."
+ },
+ {
+  "n": 2739,
+  "who": "beryl",
+  "action": "eyes-tear-up",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Beryl's eyes: a kookaburra's dark eye with the dark eye-stripe running back from it, fluffy cream head feathers, the top of the big beak at the bottom edge. Moved, not sobbing: frames 1-3 soft neutral; the eyes glisten, the lower lids fill with tears, one tear wells and rolls down from one eye; brows rise in the middle across frames 4-10; a slow blink in frame 11; frame 12 holds the glistening eyes. Gentle and touching, never melodramatic."
+ },
+ {
+  "n": 2740,
+  "who": "beryl",
+  "action": "eyes-look-left-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Beryl's eyes: a kookaburra's dark eye with the dark eye-stripe running back from it, fluffy cream head feathers, the top of the big beak at the bottom edge. Shifty glance: frames 1-2 looking straight ahead; the pupils slide to the LEFT in frames 3-4 and hold in 5; slide across to the RIGHT in 6-8 and hold in 9; return to centre in 10-11 with a blink in frame 12. Only the pupils and lids move; the brows lift slightly at each hold."
+ },
+ {
+  "n": 2741,
+  "who": "craig",
+  "action": "eyes-widen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Craig's eyes: small, dark, heavy-lidded wombat eyes in orange-brown fur, the gold reading glasses resting up on his head at the very top edge (never over his eyes). Frames 1-3 neutral; a tiny squint of anticipation in frame 4; the eyes snap wide open in frames 5-7 (brows shoot up, pupils shrink with shock); they hold wide with a small tremble in frames 8-12."
+ },
+ {
+  "n": 2742,
+  "who": "craig",
+  "action": "eyes-narrow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Craig's eyes: small, dark, heavy-lidded wombat eyes in orange-brown fur, the gold reading glasses resting up on his head at the very top edge (never over his eyes). Suspicious: frames 1-3 neutral; the lids lower slowly and the brows draw together in frames 4-9 until the eyes are thin slits; the eyes slide sideways once; frames 10-12 hold the narrowed suspicious look."
+ },
+ {
+  "n": 2743,
+  "who": "craig",
+  "action": "eyes-tear-up",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Craig's eyes: small, dark, heavy-lidded wombat eyes in orange-brown fur, the gold reading glasses resting up on his head at the very top edge (never over his eyes). Moved, not sobbing: frames 1-3 soft neutral; the eyes glisten, the lower lids fill with tears, one tear wells and rolls down from one eye; brows rise in the middle across frames 4-10; a slow blink in frame 11; frame 12 holds the glistening eyes. Gentle and touching, never melodramatic."
+ },
+ {
+  "n": 2744,
+  "who": "craig",
+  "action": "eyes-look-left-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Craig's eyes: small, dark, heavy-lidded wombat eyes in orange-brown fur, the gold reading glasses resting up on his head at the very top edge (never over his eyes). Shifty glance: frames 1-2 looking straight ahead; the pupils slide to the LEFT in frames 3-4 and hold in 5; slide across to the RIGHT in 6-8 and hold in 9; return to centre in 10-11 with a blink in frame 12. Only the pupils and lids move; the brows lift slightly at each hold."
+ },
+ {
+  "n": 2745,
+  "who": "mate",
+  "action": "eyes-widen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Mate's eyes: her two gumnut seed-pod eyes (dark woody pods with a glossy centre) set among her leaves, a few leaves framing them above like brows. Frames 1-3 neutral; a tiny squint of anticipation in frame 4; the eyes snap wide open in frames 5-7 (brows shoot up, pupils shrink with shock); they hold wide with a small tremble in frames 8-12. The leaves above flick straight up and spread."
+ },
+ {
+  "n": 2746,
+  "who": "mate",
+  "action": "eyes-narrow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Mate's eyes: her two gumnut seed-pod eyes (dark woody pods with a glossy centre) set among her leaves, a few leaves framing them above like brows. Suspicious: frames 1-3 neutral; the lids lower slowly and the brows draw together in frames 4-9 until the eyes are thin slits; the eyes slide sideways once; frames 10-12 hold the narrowed suspicious look. Her leaves above lower and curl inward like a frown."
+ },
+ {
+  "n": 2747,
+  "who": "mate",
+  "action": "eyes-tear-up",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Mate's eyes: her two gumnut seed-pod eyes (dark woody pods with a glossy centre) set among her leaves, a few leaves framing them above like brows. Moved, not sobbing: frames 1-3 soft neutral; her seed-pods glisten and a single clear droplet of sap-like tear forms at the lower edge of one pod and rolls down; a leaf above droops across frames 4-10; a slow blink in frame 11; frame 12 holds the glistening eyes. Gentle and touching, never melodramatic."
+ },
+ {
+  "n": 2748,
+  "who": "mate",
+  "action": "eyes-look-left-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "EXTREME CLOSE-UP, EYES ONLY: instead of head and shoulders, the cell is filled edge to edge by a horizontal strip across the character's eyes and brows (crop from just above the brows to just below the eyes), facing the viewer straight on. Same framing in every cell. Mate's eyes: her two gumnut seed-pod eyes (dark woody pods with a glossy centre) set among her leaves, a few leaves framing them above like brows. Shifty glance: frames 1-2 looking straight ahead; the pupils slide to the LEFT in frames 3-4 and hold in 5; slide across to the RIGHT in 6-8 and hold in 9; return to centre in 10-11 with a blink in frame 12. Only the pupils and lids move; the brows lift slightly at each hold. Her leaves above the eyes react too."
+ },
+ {
+  "n": 2749,
+  "who": "mate-hands",
+  "action": "notebook-write",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Mate's slender twig-like hands with little leaf buds at the knuckles, writing in her small battered notebook (cream pages, ruled faint lines, a leaf pressed between the pages) with a pencil. Frames 1-2 the pencil hovers; 3-9 she writes a line of neat looping squiggles (NOT readable letters), the pencil tip moving left to right, the other hand holding the page flat; 10-11 a firm underline; 12 the pencil lifts."
+ },
+ {
+  "n": 2750,
+  "who": "craig-paws",
+  "action": "tin-open-close",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Craig's stubby orange-brown wombat front paws with blunt claws, holding his old dented, scratched mint tin (plain silver-gold metal, rounded corners, NO logo, NO words). Frames 1-3 the closed tin; 4-6 one claw prises the lid up and it swings open, showing a jumble of small old treasures inside (a worn nail brush, a screw, a button, a tiny brass key); 7-8 a pause; 9-12 the lid is pressed shut with a gentle, protective pat."
+ },
+ {
+  "n": 2751,
+  "who": "craig-paws",
+  "action": "place-treasure",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Craig's stubby orange-brown wombat paws and his open dented mint tin (no logo, no words) full of small old treasures. Frames 1-3 one paw brings in a small worn object (an old brass button) and holds it over the tin; 4-8 he lowers it carefully and nudges it into a gap among the other treasures, adjusting it twice; 9-10 the paw lifts away; 11-12 a slow tap on the tin's rim, satisfied."
+ },
+ {
+  "n": 2752,
+  "who": "des-hands",
+  "action": "hinge-spanner",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Des's big weathered, sun-browned hands (short-sleeved slate grey-blue shirt cuff at one edge) working on the pod door's brass hinge on the curved alien metal hull of the pod, with an old shifting spanner. Frames 1-2 the spanner fits on the hinge nut; 3-7 he tightens it in small jerky turns, his other hand steadying the door edge; 8 the spanner slips with a tiny glint; 9-10 he refits it; 11-12 one final firm turn and a pleased pat on the hinge."
+ },
+ {
+  "n": 2753,
+  "who": "jayden-hands",
+  "action": "phone-scroll",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Jayden's hands holding a plain dark phone (no brand, no logo) in front of the sky-blue jersey. The screen shows only soft coloured blocks and blurry picture shapes, NO text or icons. Frames 1-4 his thumb flicks up, scrolling; 5-6 a pause; 7 the thumb taps; 8-10 thumb and finger pinch to zoom in; 11-12 he holds, very still, reading."
+ },
+ {
+  "n": 2754,
+  "who": "des-hands",
+  "action": "soap-wash",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Des's big weathered hands washing properly with soap over a plain sink basin with running water from a plain tap. A bar of plain soap. Frames 1-2 wet hands rub the soap; 3-4 a rich lather builds; 5-6 palm to palm; 7-8 the back of each hand, fingers interlaced; 9-10 thumbs and fingertips scrub; 11-12 the hands slide under the running water and the suds wash away. Clean, satisfying, the science-beat star of the episode."
+ },
+ {
+  "n": 2755,
+  "who": "beryl-feet",
+  "action": "perch-grip",
+  "view": "closeup",
+  "loop": false,
+  "desc": "INSERT CLOSE-UP: instead of head and shoulders, the cell is filled by the hands (or paws, or feet) named here and the object they handle, seen from slightly above, same framing in every cell, no face. Beryl the kookaburra's feet (pale grey scaly toes, dark claws) gripping a eucalyptus branch, the tips of her tail feathers just in frame at the top. Frames 1-3 the toes resting; 4-6 the toes clench tight and the claws dig in (she is nervous), a flake of bark falls; 7-9 she shuffles one foot sideways along the branch; 10-12 the toes slowly relax, one tapping nervously."
+ },
+ {
+  "n": 2756,
+  "who": "des",
+  "action": "emotion-sadness",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, SADNESS: frame 1 neutral; Des's face falls slowly: the moustache droops, the eyes lower, he swallows, the hat brim tips down to hide his eyes, a slow heavy breath out. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2757,
+  "who": "des",
+  "action": "emotion-fear",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, FEAR: frame 1 neutral; Des freezes: eyes widen, eyebrows climb under his hat, the moustache quivers, he leans back, gulps, and stays rigid with a nervous half grin. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2758,
+  "who": "des",
+  "action": "emotion-anger",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, ANGER: frame 1 neutral; Des gets properly cranky (rare for him): brows clamp down, the moustache bristles, nostrils flare, cheeks redden, a slow deep breath in, jaw set. Mouth closed. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2759,
+  "who": "des",
+  "action": "emotion-disgust",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DISGUST: frame 1 neutral; Des smells or sees something foul: his big nose wrinkles, the moustache curls up on one side, the eyes squeeze, the head pulls back and turns away, a shudder. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2760,
+  "who": "des",
+  "action": "emotion-awe",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, AWE: frame 1 neutral; Des slowly looks up at something enormous: eyes widen and soften, eyebrows lift, he lifts his hat off his head and holds it to his chest, frozen in wonder. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2761,
+  "who": "des",
+  "action": "emotion-embarrassment",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, EMBARRASSMENT: frame 1 neutral; Des realises he got it wrong in front of everyone: a sheepish wince, cheeks and ears go pink, his eyes slide away, he scratches the back of his neck, tiny awkward grin. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2762,
+  "who": "des",
+  "action": "emotion-determination",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DETERMINATION: frame 1 neutral; Des makes his mind up: a slow nod, the eyes narrow, the jaw sets under the moustache, he tugs the hat brim down firmly, chin up. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2763,
+  "who": "des",
+  "action": "emotion-confusion",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, CONFUSION: frame 1 neutral; Des doesn't follow: one eyebrow up, the other down, head tilts, he scratches under the hat, the moustache twists to one side, he looks left then right. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2764,
+  "who": "des",
+  "action": "emotion-relief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, RELIEF: frame 1 neutral; Des's whole face un-clenches: a big breath out puffs his moustache, shoulders drop, eyes close for a second, then a tired warm smile. Mouth closed. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2765,
+  "who": "mate",
+  "action": "emotion-fear",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, FEAR: frame 1 neutral; Mate is frightened: seed-pod eyes go wide, every leaf fluffs out and trembles, her twig hands clutch the notebook to her chest, she leans back, leaves rattling. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2766,
+  "who": "mate",
+  "action": "emotion-anger",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, ANGER: frame 1 neutral; Mate is offended and cross (very politely): eyes narrow into flat slits, her leaves stiffen and point upward like bristles, the canopy darkens a shade, a twig finger lifts. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2767,
+  "who": "mate",
+  "action": "emotion-disgust",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DISGUST: frame 1 neutral; Mate encounters something revolting: her eyes squeeze, her leaves curl inward tight and the canopy pulls away to one side, a twig hand raised as a shield. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2768,
+  "who": "mate",
+  "action": "emotion-awe",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, AWE: frame 1 neutral; Mate sees something wonderful: eyes widen and glow softly, her leaves lift and spread open like a fan, white gum blossoms burst open one by one across her canopy. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2769,
+  "who": "mate",
+  "action": "emotion-embarrassment",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, EMBARRASSMENT: frame 1 neutral; Mate realises she misread an English word: her eyes dart down, her leaves curl in shyly, a faint pink blush spreads across her blossoms, a twig hand hides behind the notebook. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2770,
+  "who": "mate",
+  "action": "emotion-determination",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DETERMINATION: frame 1 neutral; Mate decides: eyes narrow and focus, her leaves straighten and stand firm, she grips her pen and taps it once decisively against the notebook. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2771,
+  "who": "mate",
+  "action": "emotion-confusion",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, CONFUSION: frame 1 neutral; Mate is baffled by Earth: her seed-pod eyes look one way then the other, leaves droop on one side then the other, her canopy tilts, one leaf curls into a question shape. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2772,
+  "who": "mate",
+  "action": "emotion-relief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, RELIEF: frame 1 neutral; Mate relaxes: a big rustle as all her leaves settle and soften at once, eyes close slowly, one small blossom opens, she sways gently. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). No mouth: act only with eyes, leaves and blossoms."
+ },
+ {
+  "n": 2773,
+  "who": "jayden",
+  "action": "emotion-sadness",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, SADNESS: frame 1 neutral; Jayden goes quiet: his eyes lower, the corners of his mouth drop, he swallows, looks away, his shoulders sink. Mouth closed. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2774,
+  "who": "jayden",
+  "action": "emotion-fear",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, FEAR: frame 1 neutral; Jayden is scared but trying not to show it: eyes widen, he steps back an inch, swallows hard, glances sideways for an exit, a nervous breath. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2775,
+  "who": "jayden",
+  "action": "emotion-anger",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, ANGER: frame 1 neutral; Jayden is properly angry at an injustice: brows pull down hard, jaw clenches, nostrils flare, he exhales slowly through his nose, eyes fixed. Mouth closed. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2776,
+  "who": "jayden",
+  "action": "emotion-disgust",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DISGUST: frame 1 neutral; Jayden sees something gross: face scrunches, upper lip curls, head pulls back, eyes squeeze, he turns his face away, a gag held in. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2777,
+  "who": "jayden",
+  "action": "emotion-awe",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, AWE: frame 1 neutral; Jayden is blown away: mouth slowly falls open, eyes widen, he lifts both hands to the top of his head, staring up. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2778,
+  "who": "jayden",
+  "action": "emotion-embarrassment",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, EMBARRASSMENT: frame 1 neutral; Jayden is cringing: a tight wince, he rubs the back of his neck, eyes squeeze shut, he peeks through one eye, a reluctant grin. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2779,
+  "who": "jayden",
+  "action": "emotion-determination",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DETERMINATION: frame 1 neutral; Jayden steps up: a deep breath, the eyes harden, he nods once, jaw set, chin up, ready. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2780,
+  "who": "jayden",
+  "action": "emotion-confusion",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, CONFUSION: frame 1 neutral; Jayden is lost: brows knit, head tilts, eyes narrow, he squints, mouth pulled to one side. Mouth closed. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2781,
+  "who": "jayden",
+  "action": "emotion-relief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, RELIEF: frame 1 neutral; Jayden's tension drains: a long exhale, head tips back, eyes close, then he opens them with a big grin and a small laugh. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2782,
+  "who": "beryl",
+  "action": "emotion-sadness",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, SADNESS: frame 1 neutral; Beryl's whole head sags: her crest flattens, her eyes lower and fill, her beak dips, her feathers sleek down, a small shaky breath. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2783,
+  "who": "beryl",
+  "action": "emotion-fear",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, FEAR: frame 1 neutral; Beryl panics: every feather on her fluffy head puffs out, her crest shoots up, eyes huge, she leans back and trembles, beak slightly open. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2784,
+  "who": "beryl",
+  "action": "emotion-anger",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, ANGER: frame 1 neutral; Beryl, as cross as a polite young kookaburra gets: crest raised stiff, eyes narrowed, beak snapped shut, feathers ruffled, a tiny indignant head shake. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2785,
+  "who": "beryl",
+  "action": "emotion-disgust",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DISGUST: frame 1 neutral; Beryl recoils: head pulls back into her shoulders, eyes squeeze, beak turns away, feathers ruffle in a shudder. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2786,
+  "who": "beryl",
+  "action": "emotion-awe",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, AWE: frame 1 neutral; Beryl is amazed: eyes go wide and shining, her crest slowly rises, head tilts up, beak falls slightly open, totally still. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2787,
+  "who": "beryl",
+  "action": "emotion-determination",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DETERMINATION: frame 1 neutral; Beryl gets brave: a big fluffing breath, feathers smooth down tight, her eyes focus, her crest rises straight up, a firm little nod. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2788,
+  "who": "beryl",
+  "action": "emotion-confusion",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, CONFUSION: frame 1 neutral; Beryl doesn't get it: head tilts one way, then the other (a bird head-tick), eyes blink in turn, crest goes lopsided. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2789,
+  "who": "beryl",
+  "action": "emotion-relief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, RELIEF: frame 1 neutral; Beryl's feathers deflate in one big puff, her eyes close, her head droops forward, then she looks up with a small grateful smile in her eyes. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats)."
+ },
+ {
+  "n": 2790,
+  "who": "craig",
+  "action": "emotion-sadness",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, SADNESS: frame 1 neutral; Craig, quietly sad: his heavy eyelids lower, his nose dips, ears lie back, he looks down, a long slow breath out. Dignified, small. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2791,
+  "who": "craig",
+  "action": "emotion-fear",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, FEAR: frame 1 neutral; Craig, startled for once: his sleepy eyes open fully, ears flick up, nose twitches fast, he leans back, then slowly composes himself. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2792,
+  "who": "craig",
+  "action": "emotion-anger",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, ANGER: frame 1 neutral; Craig, deeply unimpressed and cross: eyes narrow to slits, brow fur furrows, a slow huff from the nose, ears flatten, utterly still. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2793,
+  "who": "craig",
+  "action": "emotion-disgust",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DISGUST: frame 1 neutral; Craig smells something awful: nose wrinkles hard, the head pulls back, eyes squeeze, a slow disapproving turn of the head away. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2794,
+  "who": "craig",
+  "action": "emotion-awe",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, AWE: frame 1 neutral; Craig, unexpectedly moved: his eyes slowly open wide, ears lift, his nose stops twitching, a soft stillness; the glasses on his head catch a glint. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2795,
+  "who": "craig",
+  "action": "emotion-embarrassment",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, EMBARRASSMENT: frame 1 neutral; Craig caught being soft: his eyes slide away, ears flatten, he lowers his head, a little pink shows inside his ears, a gruff tiny cough. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2796,
+  "who": "craig",
+  "action": "emotion-determination",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, DETERMINATION: frame 1 neutral; Craig decides: his heavy lids lift, eyes focus, he lowers his head like a bulldozer, a slow firm snort, ears forward. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2797,
+  "who": "craig",
+  "action": "emotion-confusion",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, CONFUSION: frame 1 neutral; Craig is puzzled: one eye opens wider than the other, head tilts slowly, nose sniffs twice, ears swivel in different directions. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ },
+ {
+  "n": 2798,
+  "who": "craig",
+  "action": "emotion-relief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Emotion close-up, RELIEF: frame 1 neutral; Craig's shoulders and ears relax, a long slow sigh, the eyes close fully, a contented tiny smile. Build over frames 2-9 with anticipation and overlap; frames 10-12 settle and hold the expression (no exact repeats). Glasses stay on top of his head."
+ }
+]

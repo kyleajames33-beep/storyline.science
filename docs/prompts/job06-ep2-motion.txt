@@ -1,0 +1,359 @@
+JOB 06 – Episode 2 motion list (John Snow, London 1854) (81 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 2: cholera in Soho, 1854. The cast sheet REFERENCE – C7 1854 cast.png shows Reverend Whitehead (curly hair, dog collar), Lizzie (girl in a bonnet), the stout Board chairman (purple coat), a grey Board member/official with a book, and a burly workman with a spanner. Views marked 34R-seated: three-quarter right, sitting in the named chair. Views marked wide: a small group, same rules.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+THE LIST
+
+601 · 601_snow_34R_idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Quiet standing idle: a serious, patient man in his forties, one slow blink, tiny breath. Dark frock coat as in the reference.
+
+602 · 602_snow_34R_talk-gesture-a_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Talking loop: calm, precise, one hand making small exact gestures at chest height. Mouth closed.
+
+603 · 603_snow_34R_talk-gesture-b_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Talking loop: patiently explaining, taps a finger down on an unseen table at waist height to his right, twice. Mouth closed.
+
+604 · 604_snow_34R_write-map_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Working loop: standing bent over an unseen table to his right, writing small strokes with a dip pen, dipping it once in an unseen inkwell; never looks up.
+
+605 · 605_snow_34R_glass-to-light_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Lifts a small glass of clear water (draw the glass) up to eye level, studies it against a light, frowns slightly, lowers it.
+
+606 · 606_snow_34R_hold-up-letter_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Picks up a folded letter (draw it) and holds it up for others to see, grave.
+
+607 · 607_snow_34R_lay-out-list_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Lays a long sheet of paper (draw it) flat onto an unseen table at waist height, smooths it with both hands, looks up, steady.
+
+608 · 608_snow_34R_listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Listening loop: hands clasped behind his back, small attentive nod. Mouth closed.
+
+609 · 609_snow_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png
+    Walk cycle in place: one full stride, measured, purposeful.
+
+610 · 610_snow_34R_knock-door_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Knocks three times on an unseen door to his right with his knuckles, holding a small notebook in the other hand, then waits.
+
+611 · 611_snow_34R_watch-quietly_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Stands across the street watching something sad: arms slowly fold, jaw sets, one slow blink. Very still.
+
+612 · 612_snow_34R_turn-look_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Turns his head slowly to look at someone just above and to his left (a small bird), unimpressed, holds the look, turns back.
+
+613 · 613_whitehead_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Reverend Henry Whitehead (the young curly-haired clergyman with the dog collar in the cast sheet): walk cycle in place, one full stride, brisk and flustered.
+
+614 · 614_whitehead_34R_knock-door_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Whitehead knocks on an unseen door to his right, holding a list of names, waits, glances at the list.
+
+615 · 615_whitehead_34R_talk-earnest_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Whitehead talking loop: kind, earnest, a little anxious, open-handed gestures. Mouth closed.
+
+616 · 616_whitehead_34R_nod-agree_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Whitehead nods hard in eager agreement, eyebrows up, finger raised ("You can smell it!").
+
+617 · 617_whitehead_34R_arrive-breathless_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Whitehead hurries in from the left, out of breath, stops, one hand on his chest, holding up his own small notebook.
+
+618 · 618_whitehead_34R_hat-to-chest_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Whitehead takes a low black clerical hat from his head and holds it to his chest, humble and sincere ("You were right.").
+
+619 · 619_lizzie_34R_pump_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie (the girl of about ten in the bonnet and patched dress from the cast sheet) works a long pump handle: both hands up and down at chest height in a steady rhythm. Do NOT draw the pump or handle, only her hands gripping as if on it.
+
+620 · 620_lizzie_34R_drink-cupped-hand_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie cups one hand, sips water from it, wipes her mouth on her sleeve, satisfied.
+
+621 · 621_lizzie_34R_squint-up_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie looks up at someone very tall on her right, squinting, head tilted, curious ("Are you a tree?").
+
+622 · 622_lizzie_34R_skip-off_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie skips off to the right with a full wooden bucket (draw it), water slopping, ending partly out of the right side of the cell.
+
+623 · 623_lizzie_34R-walk_walk-bucket_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie walk cycle in place carrying an empty wooden bucket (draw it), one full stride.
+
+624 · 624_lizzie_34R_empty-pump_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie pumps at a handle that isn't there (hands grip empty air), frowns, shrugs, turns away to the left.
+
+625 · 625_lizzie_34R_talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie talking loop: chatty, swinging her bucket a little. Mouth closed.
+
+626 · 626_chairman_34R-seated_seated-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    The stout Board chairman in the purple coat and gold waistcoat from the cast sheet, seated in a red leather armchair (draw the armchair), talking loop, pompous small gestures. Mouth closed.
+
+627 · 627_chairman_34R-seated_seated-sigh_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The chairman seated in his armchair: a long theatrical sigh, eyes roll up, shoulders drop, a reluctant wave of the hand ("Very well.").
+
+628 · 628_chairman_34R-seated_seated-stare_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    The chairman seated in his armchair: a long tight silent stare, drumming his fingers once on the armrest, one slow blink.
+
+629 · 629_member_34R-seated_seated-doubt_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    A thin Board member (the grey-haired man holding a book in the cast sheet), seated in a red leather armchair (draw it), sceptical: raises an eyebrow, taps the book, talks down his nose. Mouth closed.
+
+630 · 630_member_34R-seated_seated-raise-hand_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The thin Board member seated in his armchair slowly, reluctantly raises one hand to vote, glancing sideways at the others.
+
+631 · 631_group_wide_board-stare_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Group: four comfortable Board members side by side in red leather armchairs (draw the chairs), all staring silently at someone to their right; small fidgets: one coughs, one adjusts spectacles, one blinks. One looks up at the rafters at the end.
+
+632 · 632_official_34R_read-report_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    A dry government official in a grey coat (like the man with the book in the cast sheet but spectacled), standing reading aloud from a report (draw the pages), turning a page. Mouth closed.
+
+633 · 633_workman_34R_unscrew-handle_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The burly workman from the cast sheet works a spanner at chest height on an unseen pump; in the last frames the long iron pump handle comes free and he holds it up (draw the handle only in frames 8-12).
+
+634 · 634_workman_34R_screw-on_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The workman fits a long iron pump handle (draw it) back onto an unseen pump at chest height and tightens it with a spanner.
+
+635 · 635_workman_34R_take-spanner_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The workman reaches to his left without looking, takes a spanner someone offers him, looks at it, nods: exactly the right one.
+
+636 · 636_londoner_34R-walk_hurry-handkerchief_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    A thin London man in a shabby coat and hat hurries past with a handkerchief pressed over his nose: walk cycle in place, one full stride, quick.
+
+637 · 637_policeman_34R_cough-doorway_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    PC Thomas Lewis, an 1854 London policeman in a dark tailcoat uniform and tall hat, leans in an unseen doorway and coughs weakly, unwell, pale.
+
+638 · 638_group_wide_brewery-barrel_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Group: two big cheerful healthy brewery workers in aprons and rolled sleeves roll a wooden barrel (draw it) along between them, laughing, in place.
+
+639 · 639_brewer_34R_drink-beer_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    One big healthy brewery worker in an apron raises a pewter tankard (draw it), takes a hearty swig, wipes his moustache, grins.
+
+640 · 640_group_wide_sewer-dig_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    Group, 1858: three navvies in shirtsleeves and caps digging with picks and shovels in a rhythm (draw the tools, not the ground), in place.
+
+641 · 641_londoner_34R-walk_push-cart_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png
+    A grim London man pushes a wooden handcart (draw it) piled with something covered by a grey sheet: walk cycle in place, heavy and slow. Nothing shown under the sheet.
+
+642 · 642_des_34R_cupboard-emerge_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des bent over with his head and shoulders inside an unseen cupboard to his right (only his back half visible at first), straightens up out of it, nose wrinkled at a smell.
+
+643 · 643_des_34R_smell-stagger_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des is hit by a terrible smell: staggers back a step, eyes water, hat lifts, then he snatches his hat off and clamps it over his nose, deeply impressed.
+
+644 · 644_des_34R_hat-nose-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Des standing idle loop. He holds his hat clamped over his nose and mouth with one hand (the smell). Breathing carefully, small blink.
+
+645 · 645_des_34R_hat-nose-nod_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des nods hard in agreement, eyes wide and sincere ("That's what I said."). He holds his hat clamped over his nose and mouth with one hand (the smell).
+
+646 · 646_des_34R_peg-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Des standing idle loop, quietly pleased with himself. A small wooden clothes peg is clipped on his nose (he talks through it, nasal).
+
+647 · 647_des_34R_peg-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Des talking loop, chatty hand gestures. A small wooden clothes peg is clipped on his nose (he talks through it, nasal). Mouth closed.
+
+648 · 648_des_34R_peg-off_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des slowly takes the clothes peg off his nose, looks at it, thinks properly for the first time, a long slow nod.
+
+649 · 649_des_34R_hand-spanner_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des, unasked, holds out a spanner (draw it) to someone on his right, helpful, then folds his arms, satisfied.
+
+650 · 650_des_34R_sniff-decide_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des sniffs the air, pauses, sniffs again, decides not to say anything, looks innocently away.
+
+651 · 651_jayden_34R_oh-no-window_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden looks out of an unseen window to his right, sees something awful: hands go up to his face, "oh no, no, no", leaning toward the glass.
+
+652 · 652_jayden_34R_breathe-out_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden lets out a huge relieved breath, bends forward with hands on knees, then straightens and grins ("Bro.").
+
+653 · 653_jayden_34R_lean-look_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden leans in close over something on an unseen table to his right, eyes narrowing, then slowly widening as he realises.
+
+654 · 654_jayden_34R_glass-backaway_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden holds a glass of water (draw it) up to drink, stops, looks at the glass, looks off to his right, lowers the glass very gently onto an unseen surface and backs away slowly.
+
+655 · 655_mate_34R_whisper_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Mate leans down to her left and whispers behind her hand, eyes darting (no mouth: just the lean and the hand).
+
+656 · 656_beryl_34R-perch_raise-wing_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched, timid: very slowly raises one wing as if voting, realises everyone is looking, freezes, then lowers it very, very slowly.
+
+657 · 657_beryl_34R-perch_shrink_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched shrinks down into her feathers until she is a fluffy ball with just her eyes showing.
+
+658 · 658_beryl_34R-perch_thank-you_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched gives a polite automatic little bow ("Thank you."), then freezes as she realises it was the wrong moment.
+
+659 · 659_beryl_34R-perch_hold-laugh_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched trying very hard not to laugh: beak clamped, cheeks puffing, eyes watering, shoulders shaking slightly. Loop.
+
+660 · 660_craig_34R_pick-up-pin_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Craig noses at something tiny on the ground, picks up a small iron pin with his paw, holds it close to his eye, inspects it, tucks it away.
+
+661 · 661_snow_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C6 John Snow.png
+    John Snow mouth chart (serious, patient; cell 11 is a very small, tired smile).
+
+662 · 662_whitehead_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C7 1854 cast.png
+    Reverend Whitehead mouth chart (curly hair, dog collar; cell 11 is a warm, relieved smile).
+
+663 · 663_lizzie_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C7 1854 cast.png
+    Lizzie mouth chart (bonnet, freckles; cell 11 is a cheeky grin).
+
+664 · 664_chairman_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C7 1854 cast.png
+    The stout Board chairman mouth chart (purple coat, mutton chops; cell 11 is a smug smile).
+
+665 · 665_des-peg_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – des-2d.png
+    Des mouth chart WITH a wooden clothes peg clipped on his nose in every cell (same as his normal face otherwise).
+
+666 · 666_snow_closeup_the-dead_12f.png  (closeup)
+    Reference: REFERENCE – C6 John Snow.png
+    Close-up: Snow at his map, not looking up, quietly answers; then slowly lifts his eyes to the viewer, grave. Mouth closed.
+
+667 · 667_lizzie_closeup_are-you-a-tree_12f.png  (closeup)
+    Reference: REFERENCE – C7 1854 cast.png
+    Close-up: Lizzie squints up at something very tall, head tilting further and further, one eyebrow raised, curious and unafraid.
+
+668 · 668_whitehead_closeup_you-were-right_12f.png  (closeup)
+    Reference: REFERENCE – C7 1854 cast.png
+    Close-up: Whitehead, out of breath, swallows, his face softens; he looks down then up, humble, eyes shining.
+
+669 · 669_mate_closeup_she-liked-the-taste_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png
+    Close-up: Mate's eyes lower slowly, her leaves droop one by one, a blossom closes. Quiet sadness.
+
+670 · 670_des_closeup_felt-like-the-smell_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png
+    Close-up: Des, peg in hand, nods slowly for a long time, eyebrows rising and falling, finally accepting he was wrong but not quite.
+
+671 · 671_snow_34R_present-map_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png
+    Snow holds up his big street map (draw it, streets only, no marks or words) to show a room, steady and serious, then lowers it.
+
+672 · 672_chairman_34R-seated_seated-sniff_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The stout Board chairman in his armchair (draw it): a long disdainful sniff down his nose, chins wobbling, then a pleased little smile at his own speech.
+
+673 · 673_official_34R_wait-applause_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png
+    The official finishes reading his report (draw it) triumphantly, looks up, and waits for applause that never comes; his smile slowly fades.
+
+674 · 674_craig_34R_sit-watch_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png
+    Craig sitting very still, facing something small on the ground just to his right, watching it patiently; one slow blink. Loop.
+
+675 · 675_craig_34R_lie-flat_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png
+    Craig lying flat on his belly, legs spread out, completely relaxed and asleep, as if sprawled across a tabletop (do not draw the table); slow breathing. Loop.
+
+676 · 676_mate_34R_draw-asterisk_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Mate looks at her notebook (draw it), draws one small mark with her pencil, unhappy; one leaf droops.
+
+677 · 677_jayden_34R_glance-camera_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden glances straight at the viewer, deadpan, holds for a beat, glances back. Just the eyes and a tiny head turn.
+
+678 · 678_beryl_34R-perch_slide-away_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched, eyes fixed on something on her right, shuffles sideways along her perch to the left as far as she can, inch by inch.
+
+679 · 679_des_34R_sniff-expert_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des sniffs the air slowly like a wine expert, eyes half closed, then nods knowingly to himself.
+
+680 · 680_mary_34R_step-out_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Typhoid Mary (Mary Mallon, about 1907): a sturdy Irish cook in her late thirties, a long white apron over a dark dress, an early-1900s hat with a small brim, holding a covered cooking pot. She steps forward out of a doorway (not drawn), stops, and looks around at the dust, unimpressed. Same cartoon style as the crew references.
+
+681 · 681_mary_34R_idle-pot_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Typhoid Mary (as in item 680) standing idle holding her covered pot, practical and unimpressed, one blink. Loop.

@@ -1,0 +1,26 @@
+{
+  "frames": 24,
+  "skipped": {
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "5": "silhouette",
+    "6": "silhouette",
+    "7": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "12": "silhouette"
+  },
+  "source": [
+    "030_mate_34R-walk_walk_12f.png",
+    12,
+    325,
+    373,
+    172.0,
+    360.0,
+    true,
+    "34R-walk",
+    327.0,
+    334.0
+  ]
+}

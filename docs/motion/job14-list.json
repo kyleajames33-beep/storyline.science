@@ -1,0 +1,418 @@
+[
+ {
+  "n": 1406,
+  "who": "jenner",
+  "action": "remember",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner (901) stops mid-gesture as a question lands; his hand slowly lowers; he looks away into the distance, remembering something from long ago; his face goes quiet and sad; one slow blink; he turns back."
+ },
+ {
+  "n": 1407,
+  "who": "jenner",
+  "action": "listen-grave",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jenner (901) listening loop: hands clasped behind his back, head slightly bowed, grave and honest, a small slow nod, eyes on someone on his right. Mouth closed."
+ },
+ {
+  "n": 1408,
+  "who": "jenner",
+  "action": "spin-globe",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner (901) gives a 1790s globe on a wooden stand (draw it, no lettering) a slow spin with two fingers, stops it with one fingertip on a spot, and taps it, explaining."
+ },
+ {
+  "n": 1409,
+  "who": "jenner",
+  "action": "prepare-second-lancet",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner (901) at an unseen table at waist height to his right: lifts the lid off a small sealed glass dish (draw it), carefully touches the tip of his lancet (draw it) into it, closes the lid, and holds the lancet up, very still and serious."
+ },
+ {
+  "n": 1410,
+  "who": "jenner",
+  "action": "explain-gentle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jenner (901) talking loop, gentle and honest: he leans down a little toward someone shorter on his right, one open hand low, explaining something hard kindly. Mouth closed."
+ },
+ {
+  "n": 1411,
+  "who": "jenner",
+  "action": "desk-write",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Jenner (901) sitting at his writing desk (draw the chair and the desk edge), writing fast with a quill (draw it), dipping it in an inkwell, pages piling up, late at night, absorbed. Loop."
+ },
+ {
+  "n": 1412,
+  "who": "jenner",
+  "action": "hold-up-book",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jenner (901) holds up a small freshly printed book (draw it, plain brown cover, no lettering), turns it over, smiles quietly to himself, proud and a little defiant, tucks it under his arm."
+ },
+ {
+  "n": 1413,
+  "who": "james",
+  "action": "stare-pocket",
+  "view": "34R",
+  "loop": true,
+  "desc": "James (902) standing, barefoot, hands behind his back, staring fixedly at something at waist height to his right (a doctor's pocket), worried, trying to look like he isn't. Loop."
+ },
+ {
+  "n": 1414,
+  "who": "james",
+  "action": "dare-point",
+  "view": "34R",
+  "loop": false,
+  "desc": "James (902), trying to be big, puffs up his chest, points at something to his right (a cow's nose) and then at someone taller beside him, cheeky challenge on his face: 'Dare you.'"
+ },
+ {
+  "n": 1415,
+  "who": "james",
+  "action": "laugh-first",
+  "view": "34R",
+  "loop": false,
+  "desc": "James (902) sees something funny on his right, his hand flies to his mouth, then he bursts into his first real laugh, doubling over, gap-toothed grin, then straightens, wiping his eyes."
+ },
+ {
+  "n": 1416,
+  "who": "james",
+  "action": "roll-sleeve",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "James (902) sitting on a plain wooden chair (draw it), legs dangling, slowly rolls up the sleeve of his big shirt above the elbow, looks at his bare arm, swallows, and holds it out to his right."
+ },
+ {
+  "n": 1417,
+  "who": "james",
+  "action": "eyes-on-jayden",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "James (902) on the wooden chair (draw it), arm held out to his right, his eyes locked firmly UP and to his LEFT on someone crouched beside him, not on his arm; jaw set, one blink, tiny wince, still looking. Loop."
+ },
+ {
+  "n": 1418,
+  "who": "jayden",
+  "action": "touch-nose-sneezed",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden reaches out very gingerly with one finger toward a cow's nose (not drawn) at shoulder height to his right, touches it, a beat, then jerks back as he is sneezed on: eyes squeezed shut, face screwed up, he wipes his face slowly with his jersey sleeve."
+ },
+ {
+  "n": 1419,
+  "who": "jayden",
+  "action": "did-anyone-ask",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden looks from one adult to another to another (head turns left, right, up), arms half open, waiting for an answer that doesn't come; his arms slowly drop. Quiet, not angry."
+ },
+ {
+  "n": 1420,
+  "who": "jayden",
+  "action": "step-forward-volunteer",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden takes a firm step forward to his right, pulls up his own jersey sleeve and holds his bare arm out, chin up, steady: 'Do me. I'm older.' Then holds it."
+ },
+ {
+  "n": 1421,
+  "who": "jayden",
+  "action": "lean-doorframe-smile",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jayden leaning one shoulder against an unseen doorframe, arms folded, watching something happy in the distance to his right, a slow proud smile, shaking his head in admiration. Loop."
+ },
+ {
+  "n": 1422,
+  "who": "des",
+  "action": "volunteer-hand-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des, a beat late, slowly raises his hand like a schoolboy, then thinks and also starts rolling up his shirt sleeve, sincere and brave: 'Or me.'"
+ },
+ {
+  "n": 1423,
+  "who": "des",
+  "action": "regard-cow",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des stands face to face with a cow (not drawn) at his head height to his right: a long, deep, mutually respectful look; he slowly tips his hat; one slow nod."
+ },
+ {
+  "n": 1424,
+  "who": "des",
+  "action": "pat-blossom-goodbye",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des reaches out at shoulder height to his right and gives an unseen cow a fond pat on the neck, then a scratch behind the ear, then steps back, a little choked, and touches his hat brim ('You too, love.')."
+ },
+ {
+  "n": 1425,
+  "who": "mate",
+  "action": "underline-twice",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate looks at her notebook (draw it), finds a line, underlines it once firmly with her pencil, pauses, then underlines it a second time; her leaves lift slightly and hold."
+ },
+ {
+  "n": 1426,
+  "who": "mate",
+  "action": "notebook-licked",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate holds her notebook (draw it) out proudly at shoulder height to her right; a big cow tongue (draw just the tongue coming in from the right edge) licks it; she freezes, slowly draws the wet notebook back, looks at it, eyes blinking, leaves half up, half drooping: she doesn't know if this is good."
+ },
+ {
+  "n": 1427,
+  "who": "craig",
+  "action": "sleep-talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Craig lying on his belly fast asleep, eyes firmly CLOSED the whole time, chin on his paws, his mouth moving slightly as he says something dry without waking, then a small snore. Loop."
+ },
+ {
+  "n": 1428,
+  "who": "craig",
+  "action": "sniff-cow",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig waddles a step forward, lifts his nose and sniffs at something big on his right (a cow's nose, not drawn), sniffs again, unimpressed, and sits down."
+ },
+ {
+  "n": 1429,
+  "who": "blossom",
+  "action": "sneeze",
+  "view": "34R",
+  "loop": false,
+  "desc": "Blossom (905) placidly chewing, then her nostrils twitch, her head rears back, eyes squeezing shut, and a huge sneeze blasts forward to her right (a little puff of mist); she blinks, unbothered, and goes back to chewing."
+ },
+ {
+  "n": 1430,
+  "who": "blossom",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Blossom (905) walk cycle in place, one full stride, slow and stately, head nodding, tail swishing, udder swaying slightly. Loop."
+ },
+ {
+  "n": 1431,
+  "who": "blossom",
+  "action": "nuzzle-goodbye",
+  "view": "34R",
+  "loop": false,
+  "desc": "Blossom (905) leans her big head forward to her right and gently nuzzles someone's shoulder (not drawn), a slow blink, ears relaxed, then lifts her head and looks back calmly."
+ },
+ {
+  "n": 1432,
+  "who": "sarah",
+  "action": "unwrap-hand",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Sarah (903) sitting on her three-legged milking stool (draw it) unwinds the cloth bandage from her hand and holds the hand out, palm up, to her right, matter-of-fact (the blisters are tiny pale bumps, nothing gross)."
+ },
+ {
+  "n": 1433,
+  "who": "phipps",
+  "action": "nudge-son",
+  "view": "34R",
+  "loop": false,
+  "desc": "Christopher Phipps (904) puts one big earthy hand on the shoulder of an unseen small boy in front of him to his right, gives the gentlest nudge forward, then lets go and twists his cap in both hands, looking away."
+ },
+ {
+  "n": 1434,
+  "who": "group",
+  "action": "fellows-walk-past",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group: three elderly Fellows of the Royal Society (wigs, black and plum silk coats, canes, as in the 904 sheet's Fellow) walking past in place in a stately line, noses up, ignoring something small at their feet. Loop."
+ },
+ {
+  "n": 1435,
+  "who": "cow",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The neighbour's Murray Grey cow (1403) standing behind an unseen fence, chewing, ears flicking, nosy, one slow blink. Loop."
+ },
+ {
+  "n": 1436,
+  "who": "cow",
+  "action": "lean-scratch",
+  "view": "34R",
+  "loop": false,
+  "desc": "The neighbour's cow (1403) leans her head into an unseen scratch behind her ear, eyes closing in bliss, neck stretching further and further, one back leg lifting."
+ },
+ {
+  "n": 1437,
+  "who": "cow",
+  "action": "lick-notebook",
+  "view": "34R",
+  "loop": false,
+  "desc": "The neighbour's cow (1403) stretches her neck forward to her right, out comes a long tongue, she gives a big slow lick at something held out to her (not drawn), then chews thoughtfully, pleased."
+ },
+ {
+  "n": 1438,
+  "who": "hen",
+  "action": "run",
+  "view": "34R-run",
+  "loop": true,
+  "desc": "The hen (1404) running in place, flapping and outraged, neck out, feathers flying. One full stride. Loop."
+ },
+ {
+  "n": 1439,
+  "who": "hen",
+  "action": "peck",
+  "view": "34R",
+  "loop": true,
+  "desc": "The hen (1404) pecking at the ground, scratching with one foot, looking up with one beady eye. Loop."
+ },
+ {
+  "n": 1440,
+  "who": "cowpox",
+  "action": "drift",
+  "view": "34R",
+  "loop": true,
+  "desc": "Science beat: the harmless cowpox virus (pale tan brick shape from the 1105 sheet) drifting forward dopily in place, bobbing, looking around with mild interest, totally unthreatening. Loop."
+ },
+ {
+  "n": 1441,
+  "who": "wbc",
+  "action": "print-poster",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: a sheriff-like white blood cell (1108 immune cast) studies a cowpox virus (not drawn) to its right very closely, narrows its eyes, then slaps a blank WANTED poster (draw it, no words, a simple brick outline in the picture box) up onto an unseen wall, satisfied."
+ },
+ {
+  "n": 1442,
+  "who": "antibody",
+  "action": "lock-on",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: three Y-shaped antibodies (1108) zoom in from the left and clamp their arms onto a brick-shaped virus (draw the virus, pale tan cowpox from 1105), which looks surprised and then sheepish."
+ },
+ {
+  "n": 1443,
+  "who": "cowpox",
+  "action": "cleared",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: a cowpox virus (1105) covered in little Y-shaped antibodies (1108) gives a dopy little wave and dissolves away into sparkles, leaving nothing."
+ },
+ {
+  "n": 1444,
+  "who": "memory",
+  "action": "wake-snap",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: a memory cell (1108 immune cast) dozing in an armchair (draw it) with a scrapbook of WANTED posters on its lap; it snaps awake, eyes wide, looks at a picture in the scrapbook, looks up, and leaps to its feet."
+ },
+ {
+  "n": 1445,
+  "who": "smallpox",
+  "action": "surrender",
+  "view": "34R",
+  "loop": false,
+  "desc": "Science beat: the dark smallpox virus (1105, red eyes) advancing menacingly, stops, looks at something on a wall to its right (a poster of itself), its red eyes go wide, and it slowly raises two little stubby arms in surrender."
+ },
+ {
+  "n": 1446,
+  "who": "jayden",
+  "action": "do-me-instead",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden, very serious for once, jaw set, eyes steady and wet but determined; he says his line (mouth open frames 4-8), then waits, breathing, refusing to look away."
+ },
+ {
+  "n": 1447,
+  "who": "jayden",
+  "action": "thats-a-dare",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden quiet and not angry, working it out: his eyes narrow slightly, he shakes his head slowly once, then looks straight at someone on his right and says it plainly (mouth open frames 6-9). Firm, sad."
+ },
+ {
+  "n": 1448,
+  "who": "jayden",
+  "action": "eyes-on-me",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, Jayden crouched low, looking slightly down and to his right at a small boy (not drawn): a warm, steady, confident face, one eyebrow up, a small encouraging nod, holding the gaze, a tiny grin to keep him brave."
+ },
+ {
+  "n": 1449,
+  "who": "jayden",
+  "action": "little-man",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden lets out a long, shaky breath, his eyes glisten, a small, quiet, proud smile spreads; he shakes his head in disbelief. Not hype: relief."
+ },
+ {
+  "n": 1450,
+  "who": "james",
+  "action": "dare-you-to-watch",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: James (902), frightened, gathers himself, looks up at someone on his right, lifts his chin, and says his dare (mouth open frames 5-8), then a small brave nod."
+ },
+ {
+  "n": 1451,
+  "who": "jenner",
+  "action": "i-was-eight",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jenner (901), honest and quiet: he looks down, then up, his eyes far away for a moment, a small sad breath; he speaks (mouth open frames 5-8) and holds a steady look."
+ },
+ {
+  "n": 1452,
+  "who": "jenner",
+  "action": "own-boy",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jenner (901) says one short line (mouth open frames 3-5), then hears the reply: his face stills, his eyes lower, a long silence, one slow blink. He has no answer."
+ },
+ {
+  "n": 1453,
+  "who": "jenner",
+  "action": "let-us-try",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jenner (901) considers a strange question, his eyebrows lift, a hopeful, determined small smile; he answers (mouth open frames 6-8) with quiet conviction."
+ },
+ {
+  "n": 1454,
+  "who": "mate",
+  "action": "eye-glow",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate's seed-pod eyes narrow, focus, and begin to glow a soft pale gold from within, brighter and brighter, her leaves lifting as if in a breeze (the zoom into a montage begins from here)."
+ },
+ {
+  "n": 1455,
+  "who": "mate",
+  "action": "whole-people",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate asks a question too carefully: her eyes slide away, then back to someone on her right, leaves held very still, a single blossom trembles. Then she hears the answer and her leaves lift, just slightly, hopeful."
+ },
+ {
+  "n": 1456,
+  "who": "mate",
+  "action": "blossom-open-close",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate looks down at her notebook (just its top edge visible at the bottom of each cell); one white gum blossom on her canopy slowly opens fully (frames 3-7), holds, then slowly closes again (frames 8-12). Her eyes stay on the page."
+ },
+ {
+  "n": 1457,
+  "who": "des",
+  "action": "lot-of-beef",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des holds his forearm up beside his face and studies it very closely, eyes narrowing, turning it, eyebrows rising slowly in genuine worry, moustache twitching."
+ }
+]

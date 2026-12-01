@@ -1,0 +1,415 @@
+JOB 32 – Historical leads acting set (front, back, side, turns, close-ups) (95 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+The season's main historical characters need the same range of camera angles as the crew: walking toward the camera, away from it and across it; turning to face us and turning away; idling and talking straight to camera with a front-view mouth chart; and close-up emotional acting. Every character here has ALREADY been designed: match each item's REFERENCE model sheet exactly (face, costume, colours, proportions) and use the front, side and back views on that sheet. Views: 34R-walk = three-quarter right walk cycle in place; front-walk = walking toward the viewer in place; back-walk = walking away in place; side-walk = exact profile facing right in place; turn = turning on the spot; front = facing the viewer. Walk cycles: in place on a treadmill, same size in every frame, frames 1 and 7 contacts, 4 and 10 passing poses, LOOP. Real people throughout: draw them accurately for their time and place, with warmth and respect; illness only through tired eyes, never shown on the body.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+THE LIST
+
+3201 · 3201_jenner-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing), the saved image 941_jenner_closeup_mouths.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: grey wig tied at the back, blue tailcoat with brass buttons, buff waistcoat, white cravat, breeches, white stockings, buckled shoes. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a pleased, slightly vain little smile.
+
+3202 · 3202_pasteur-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1508_pasteur_closeup_mouths.png in the folder JOB 15 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: square greying beard, black frock coat, waistcoat with watch chain, bow tie, cane in his RIGHT hand. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a proud, satisfied smile half hidden in his beard. The beard and moustache move with the jaw; keep the mouth shapes readable through them.
+
+3203 · 3203_florey-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1708_florey_closeup_mouths.png in the folder JOB 17 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: lean, dark parted hair, lab coat over shirt and tie. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a dry half-smile, one corner of the mouth only.
+
+3204 · 3204_adadevoh-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1908_adadevoh_closeup_mouths.png in the folder JOB 19 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: short natural hair, glasses, white doctor's coat over professional clothes. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a very small, tired, kind smile. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3205 · 3205_mary-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing), the saved image 1305_mary_closeup_mouths.png in the folder JOB 13 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: sturdy Irish cook, hair pinned up, long white apron over a dark dress, small-brimmed hat. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a proud, satisfied little smile (a cook watching people eat her food). Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3206 · 3206_leeuwenhoek-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing), the saved image 1608_leeuwenhoek_closeup_mouths.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: long curled brown periwig, broad kind face, small moustache, plain dark brown coat with white linen band collar, breeches, stockings, buckled shoes. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a broad delighted smile under his small moustache. The small moustache moves with the upper lip.
+
+3207 · 3207_lister-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing), the saved image 1609_lister_closeup_mouths.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: dark hair, long side-whiskers but no beard on his chin, clean dark frock coat, white shirt, dark cravat. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is a small, relieved, shy smile.
+
+3208 · 3208_ali-front_closeup_mouths.png  (mouths)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1808_ali_closeup_mouths.png in the folder JOB 18 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977) mouth chart, FRONT VIEW (head and shoulders facing the viewer straight on, both eyes to camera) instead of three-quarter, for reverse-angle and to-camera dialogue: 23, friendly and young, in his hospital-cook outfit exactly as on the reference (Ali is figure 3 on that sheet), a tea towel over his shoulder. Same 12 mouth shapes, in the same order, as the three-quarter mouth chart reference; only the angle changes. Cell 11 is his big quick grin. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3209 · 3209_semmelweis_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis (Vienna, 1847): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: quick, urgent stride, slightly hunched forward as if late for something, frock coat tails flicking behind. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3210 · 3210_semmelweis_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis (Vienna, 1847): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: quick, urgent stride, slightly hunched forward as if late for something, frock coat tails flicking behind. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3211 · 3211_semmelweis_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis (Vienna, 1847): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: quick, urgent stride, slightly hunched forward as if late for something, frock coat tails flicking behind. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3212 · 3212_semmelweis_turn_front-to-back_12f.png  (motion)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), the saved image 2203_semmelweis-front_closeup_mouths.png in the folder JOB 22 (make that job's item first if it is missing)
+    Ignaz Semmelweis (Vienna, 1847): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of semmelweis/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3213 · 3213_semmelweis_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), the saved image 2203_semmelweis-front_closeup_mouths.png in the folder JOB 22 (make that job's item first if it is missing)
+    Ignaz Semmelweis (Vienna, 1847): FRONT VIEW facing the viewer, idle loop. Standing a little stiffly, hands clasped behind his back, tired intense eyes on the viewer, weight shifting slightly from foot to foot as if he cannot quite keep still. Match the front view of his existing front-talk loop. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3214 · 3214_semmelweis_closeup_defiant_12f.png  (closeup)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis (Vienna, 1847), close-up acting sheet, three-quarter right: frame 1 tired and pale; he hears something dismissive (off-screen), his jaw sets, nostrils flare (frames 3-6), chin lifts, eyes harden into stubborn, hurt defiance (frames 7-10); holds, a tiny tremble in the jaw. The man who wrote the angry letters.
+
+3215 · 3215_semmelweis_closeup_pleading_12f.png  (closeup)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis (Vienna, 1847), close-up acting sheet, three-quarter right: frame 1 earnest; his brows lift, eyes widen and go glassy, one hand rises into frame open-palmed at chest height (frames 4-8), leaning in, begging to be believed ("Please. Just wash your hands."); holds, then lets the hand drop, defeated (frames 11-12).
+
+3216 · 3216_snow_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow (London, 1854): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: measured, steady, unhurried stride, back straight, hands loose at his sides, a careful man who never rushes. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3217 · 3217_snow_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow (London, 1854): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: measured, steady, unhurried stride, back straight, hands loose at his sides, a careful man who never rushes. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3218 · 3218_snow_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow (London, 1854): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: measured, steady, unhurried stride, back straight, hands loose at his sides, a careful man who never rushes. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3219 · 3219_snow_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references'), the saved image 2204_snow-front_closeup_mouths.png in the folder JOB 22 (make that job's item first if it is missing)
+    Dr John Snow (London, 1854): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing snow/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of snow/front-idle.
+
+3220 · 3220_snow_turn_front-to-back_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references'), the saved image 2204_snow-front_closeup_mouths.png in the folder JOB 22 (make that job's item first if it is missing)
+    Dr John Snow (London, 1854): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of snow/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3221 · 3221_snow_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references'), the saved image 2204_snow-front_closeup_mouths.png in the folder JOB 22 (make that job's item first if it is missing)
+    Dr John Snow (London, 1854): FRONT VIEW facing the viewer, idle loop. Standing quietly, hands loosely together in front of him, patient, observant eyes on the viewer, the very slightest head tilt in frames 4-8 as if listening. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3222 · 3222_snow_closeup_quiet-resolve_12f.png  (closeup)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow (London, 1854), close-up acting sheet, three-quarter right: frame 1 neutral, thinking; his eyes drop to something (a map, the list), he does the sum in his head (eyes flick, frames 3-6), then looks up, calm and certain: a small firm nod (frames 8-10); the decision is made, no drama.
+
+3223 · 3223_snow_closeup_not-believed_12f.png  (closeup)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow (London, 1854), close-up acting sheet, three-quarter right: frame 1 politely hopeful; he watches the Board shake their heads (off-screen): his face stays composed but the light goes out of his eyes (frames 4-8), a slow breath out through the nose, a tiny tight press of the lips, patient and disappointed; holds.
+
+3224 · 3224_jenner_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: easy country-gentleman stroll, chest a little puffed out (he is a touch vain), tailcoat tails swinging. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3225 · 3225_jenner_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: easy country-gentleman stroll, chest a little puffed out (he is a touch vain), tailcoat tails swinging. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3226 · 3226_jenner_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: easy country-gentleman stroll, chest a little puffed out (he is a touch vain), tailcoat tails swinging. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3227 · 3227_jenner_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing jenner/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of jenner/front-idle.
+
+3228 · 3228_jenner_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of jenner/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3229 · 3229_jenner_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): FRONT VIEW facing the viewer, idle loop. Standing comfortably, one hand tucked into his waistcoat, a gentleman's easy pose, a pleased look at the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3230 · 3230_jenner_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Dr Edward Jenner (Gloucestershire, 1796): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Warm, patient explaining: one hand opens outward at chest height, the other keeps hold of his notebook, a little raise of the eyebrows on the point, a touch theatrical. Loop.
+
+3231 · 3231_pasteur_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: a determined walk with his limp: his LEFT leg a little stiff and swinging slightly outward, weight leaning onto the cane in his right hand on that step, chin up. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3232 · 3232_pasteur_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: a determined walk with his limp: his LEFT leg a little stiff and swinging slightly outward, weight leaning onto the cane in his right hand on that step, chin up. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3233 · 3233_pasteur_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing pasteur/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of pasteur/front-idle.
+
+3234 · 3234_pasteur_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of pasteur/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3235 · 3235_pasteur_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): FRONT VIEW facing the viewer, idle loop. Standing with both hands resting on the head of his cane planted in front of him, weight off his stiff left leg, chin up, proud, steady eyes on the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3236 · 3236_pasteur_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Confident lecturing: his left hand stays on the cane, his right hand jabs a finger down for emphasis then opens out, chin lifting on the point; a showman. Loop.
+
+3237 · 3237_pasteur_closeup_triumph_12f.png  (closeup)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881), close-up acting sheet, three-quarter right: Pouilly-le-Fort, 2 June 1881: frame 1 tense and anxious; he sees (off-screen) that the vaccinated sheep are all alive: eyes widen, breath caught (frames 3-5), the tension melts, the chin lifts and a fierce proud smile spreads through his beard (frames 6-10), eyes shining; holds.
+
+3238 · 3238_pasteur_closeup_furious_12f.png  (closeup)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881), close-up acting sheet, three-quarter right: frame 1 composed; a doubter's remark lands (off-screen): his deep-set eyes narrow, brows crash down, nostrils flare, the beard juts forward (frames 3-7), a hot glare, cheeks colouring; holds the glare, then forces himself still (frames 11-12). Mouth closed.
+
+3239 · 3239_pasteur_closeup_anxious-waiting_12f.png  (closeup)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
+    Louis Pasteur (France, 1881), close-up acting sheet, three-quarter right: the night before the result: frame 1 still, staring at nothing; his fingers rise to worry at his beard (frames 3-6), eyes flick to one side (the clock?) and back, a swallow, a long slow breath out; he is not sure. Holds, tired.
+
+3240 · 3240_florey_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): walk cycle in place, three-quarter facing right, one full stride: brisk, long, no-nonsense stride of a man with too much to do, lab coat flapping, arms swinging short. Frames 1 and 7 are the two contact poses (opposite legs forward), 4 and 10 the passing poses; the head rises on the passing poses and dips on the contacts. Lean, dark parted hair, lab coat over shirt and tie. Loop.
+
+3241 · 3241_florey_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: brisk, long, no-nonsense stride of a man with too much to do, lab coat flapping, arms swinging short. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3242 · 3242_florey_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: brisk, long, no-nonsense stride of a man with too much to do, lab coat flapping, arms swinging short. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3243 · 3243_florey_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing florey/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of florey/front-idle.
+
+3244 · 3244_florey_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of florey/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3245 · 3245_florey_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): FRONT VIEW facing the viewer, idle loop. Standing with his hands pushed into his lab-coat pockets, weight on one leg, a level, unimpressed look at the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3246 · 3246_florey_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Dry, flat, practical talk: one hand comes out of his pocket to tick off a point in the air with a short chop, then goes back; very little expression, all business. Loop.
+
+3247 · 3247_florey_closeup_determined_12f.png  (closeup)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941), close-up acting sheet, three-quarter right: frame 1 tired; he hears 'we don't have enough penicillin' (off-screen): his jaw tightens, eyes narrow, a short decisive nod (frames 5-8): then we'll make more. Holds, set and hard.
+
+3248 · 3248_florey_closeup_dry-half-smile_12f.png  (closeup)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941), close-up acting sheet, three-quarter right: frame 1 flat, deadpan; one corner of his mouth slowly lifts (frames 4-8) into a dry, almost invisible half-smile, one eyebrow up a fraction; holds; the most delight he ever shows.
+
+3249 · 3249_florey_closeup_exhausted_12f.png  (closeup)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941), close-up acting sheet, three-quarter right: frame 1 upright; his shoulders sag, he pinches the bridge of his nose between thumb and forefinger, eyes shut (frames 3-8), hand drops, he stares at nothing, utterly worn out after weeks of no sleep; a slow blink.
+
+3250 · 3250_florey_closeup_quietly-devastated_12f.png  (closeup)
+    Reference: the saved image 1203_model_florey.png in the folder JOB 12 (make that job's item first if it is missing)
+    Howard Florey (Oxford, 1941), close-up acting sheet, three-quarter right: the penicillin has run out and Albert is failing: frame 1 composed; the news lands, his face does not crumple: the eyes go still and glassy, the mouth sets, he looks down (frames 4-9); a long held stillness; no tears, no drama. Handle with restraint.
+
+3251 · 3251_adadevoh_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: brisk, purposeful, upright walk, white coat tails swinging. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3252 · 3252_adadevoh_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: brisk, purposeful, upright walk, white coat tails swinging. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3253 · 3253_adadevoh_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: brisk, purposeful, upright walk, white coat tails swinging. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3254 · 3254_adadevoh_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing adadevoh/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of adadevoh/front-idle. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3255 · 3255_adadevoh_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of adadevoh/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from). Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3256 · 3256_adadevoh_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): FRONT VIEW facing the viewer, idle loop. Standing calmly, hands loosely clasped in front of her, upright, steady, kind eyes on the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3257 · 3257_adadevoh_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh (Lagos, 2014): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Calm, clear, firm explaining: one hand makes small precise gestures at chest height, an occasional small nod; never raises her voice. Loop. Dr Ameyo Adadevoh is a real person who died in 2014: draw her exactly as on her model sheet, warm, strong and dignified, never a caricature, never ill. White coat over professional clothes, glasses.
+
+3258 · 3258_mary_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: sturdy, no-nonsense stride, chin up, arms swinging a little, apron and long skirt swaying a beat behind. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3259 · 3259_mary_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: sturdy, no-nonsense stride, chin up, arms swinging a little, apron and long skirt swaying a beat behind. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3260 · 3260_mary_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: sturdy, no-nonsense stride, chin up, arms swinging a little, apron and long skirt swaying a beat behind. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3261 · 3261_mary_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing mary/idle-pot (without the pot: hands folded on her apron) pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of mary/front-idle. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3262 · 3262_mary_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of mary/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from). Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3263 · 3263_mary_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): FRONT VIEW facing the viewer, idle loop. Standing square, hands folded on her apron, chin up, a proud, slightly suspicious look at the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3264 · 3264_mary_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary Mallon (New York, 1907): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Sharp-tongued talk: hands on hips, then one hand flicks out palm-up ('and what of it?'), chin jutting on the point, a little toss of the head. Loop. Mary Mallon was a real woman: proud and human, never a cartoon villain.
+
+3265 · 3265_leeuwenhoek_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): walk cycle in place, three-quarter facing right, one full stride: an unhurried, contented amble, hands clasped behind his back, periwig curls bouncing a beat behind his head. Frames 1 and 7 are the two contact poses (opposite legs forward), 4 and 10 the passing poses; the head rises on the passing poses and dips on the contacts. Long curled brown periwig, broad kind face, small moustache, plain dark brown coat with white linen band collar, breeches, stockings, buckled shoes. Loop.
+
+3266 · 3266_leeuwenhoek_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: an unhurried, contented amble, hands clasped behind his back, periwig curls bouncing a beat behind his head. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3267 · 3267_leeuwenhoek_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: an unhurried, contented amble, hands clasped behind his back, periwig curls bouncing a beat behind his head. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3268 · 3268_leeuwenhoek_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: an unhurried, contented amble, hands clasped behind his back, periwig curls bouncing a beat behind his head. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3269 · 3269_leeuwenhoek_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing leeuwenhoek/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of leeuwenhoek/front-idle.
+
+3270 · 3270_leeuwenhoek_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of leeuwenhoek/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3271 · 3271_leeuwenhoek_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): FRONT VIEW facing the viewer, idle loop. Standing contentedly, holding one of his tiny brass microscopes in both hands at his waist, beaming gently at the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3272 · 3272_leeuwenhoek_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Delighted explaining: holds up the tiny brass microscope between finger and thumb toward the viewer, then spreads his free hand wide ('little animals, thousands!'), eyebrows dancing. Loop.
+
+3273 · 3273_leeuwenhoek_closeup_delighted-wonder_12f.png  (closeup)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683), close-up acting sheet, three-quarter right: frame 1 curious; something he sees makes his eyes go wide and round (frames 3-6), the mouth opens in a silent 'oh!' (mouth open allowed here), then a huge childlike smile spreads (frames 8-11); the first man ever to see bacteria.
+
+3274 · 3274_leeuwenhoek_closeup_polite-puzzlement_12f.png  (closeup)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683), close-up acting sheet, three-quarter right: frame 1 smiling; someone says they don't believe him (off-screen): his smile stays but the brows knit, head tilts, eyes blink twice in genuine confusion (frames 4-9): but I saw them. Holds, puzzled and kind.
+
+3275 · 3275_leeuwenhoek_closeup_warm-laugh_12f.png  (closeup)
+    Reference: the saved image 1601_model_leeuwenhoek.png in the folder JOB 16 (make that job's item first if it is missing)
+    Antonie van Leeuwenhoek (Delft, 1683), close-up acting sheet, three-quarter right: a warm, rolling laugh: eyes crinkle shut, head tips back slightly, shoulders shake, periwig curls bounce (frames 4-9), mouth open laughing (allowed here); settles into a broad smile.
+
+3276 · 3276_lister_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): walk cycle in place, three-quarter facing right, one full stride: a quiet, upright, measured walk, very neat, frock coat tails swinging gently. Frames 1 and 7 are the two contact poses (opposite legs forward), 4 and 10 the passing poses; the head rises on the passing poses and dips on the contacts. Dark hair, long side-whiskers but no beard on his chin, clean dark frock coat, white shirt, dark cravat. Loop.
+
+3277 · 3277_lister_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: a quiet, upright, measured walk, very neat, frock coat tails swinging gently. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3278 · 3278_lister_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: a quiet, upright, measured walk, very neat, frock coat tails swinging gently. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3279 · 3279_lister_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: a quiet, upright, measured walk, very neat, frock coat tails swinging gently. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop.
+
+3280 · 3280_lister_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing lister/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of lister/front-idle.
+
+3281 · 3281_lister_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of lister/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from).
+
+3282 · 3282_lister_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): FRONT VIEW facing the viewer, idle loop. Standing quietly upright, hands clasped in front of him, a calm, attentive, slightly shy look at the viewer. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop.
+
+3283 · 3283_lister_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Quiet, precise explaining: small, careful hand movements at chest height, palm turning up on the key word, an earnest little lean in; never theatrical. Loop.
+
+3284 · 3284_lister_closeup_quiet-focus_12f.png  (closeup)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865), close-up acting sheet, three-quarter right: before he touches the boy's leg: frame 1 neutral; he looks down at his work (off-screen), breath steadies, eyes narrow in total concentration (frames 4-8), a slight frown; holds, still and calm.
+
+3285 · 3285_lister_closeup_polite-disagreement_12f.png  (closeup)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865), close-up acting sheet, three-quarter right: Mr Boyd scoffs at germs (off-screen): frame 1 attentive; Lister's eyes lower for a beat, a small courteous nod, then he looks back up, gentle but unmoved, a tiny shake of the head (frames 7-10): respectfully, no.
+
+3286 · 3286_lister_closeup_relieved-smile_12f.png  (closeup)
+    Reference: the saved image 1602_model_lister.png in the folder JOB 16 (make that job's item first if it is missing)
+    Joseph Lister (Glasgow, 1865), close-up acting sheet, three-quarter right: weeks later the wound is clean: frame 1 worried, holding his breath; it lets out (frames 3-5), his shoulders drop, eyes soften and shine, a small shy smile grows (frames 6-10); holds.
+
+3287 · 3287_ali_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): FRONT VIEW, walking straight TOWARD the viewer, walk cycle in place, one full stride: easy, bouncy, chatty walk, a little spring in each step, tea towel bobbing on his shoulder. Feet stay on one ground line (no growing in size), body bobs up on the passing poses (frames 4 and 10) and down on the contacts (1 and 7), shoulders counter-rotating against the hips. Use the FRONT view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3288 · 3288_ali_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): BACK VIEW, walking straight AWAY from the viewer, walk cycle in place, one full stride: easy, bouncy, chatty walk, a little spring in each step, tea towel bobbing on his shoulder. Shoe soles flick up toward the viewer on each lift, coat (or skirt) hem sways side to side a beat late. Use the BACK view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3289 · 3289_ali_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): SIDE VIEW, exact profile facing right, walk cycle in place, one full stride: easy, bouncy, chatty walk, a little spring in each step, tea towel bobbing on his shoulder. Frames 1 and 7 are the contact poses, 4 and 10 the passing poses; the far arm and leg are drawn slightly darker. Use the SIDE view on the model sheet for the design (if the sheet has no such view, turn the same design faithfully: same costume, colours and proportions). Loop. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3290 · 3290_ali_turn_turn-to-front_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): TURN on the spot from three-quarter right to FACING THE VIEWER. Frame 1 is exactly the first frame of the existing ali/idle pose (three-quarter right, relaxed neutral). The eyes lead (frame 2-3), then the head, then the shoulders, and the feet shuffle round last (frames 6-9); clothes and hair swing and settle a beat behind. Frames 10 to 12 hold the FRONT-view neutral pose, exactly matching frame 1 of ali/front-idle. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3291 · 3291_ali_turn_front-to-back_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): TURN on the spot from FACING THE VIEWER to FACING AWAY. Frame 1 is exactly frame 1 of ali/front-idle (front view, relaxed neutral). The character turns toward their own left, so we pass through the three-quarter and the profile (frames 4-7) and the three-quarter back (frames 8-9); head leads, shoulders and hips follow, feet step round last, hair and coat swing out and settle. Frames 10 to 12 hold the BACK view standing neutral exactly as on the model sheet (the pose a back-walk starts from). Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3292 · 3292_ali_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): FRONT VIEW facing the viewer, idle loop. Standing easily, weight on one leg, tea towel over his shoulder, a friendly grin at the viewer, a small bob of the head as if humming. Breathing visible in the shoulders, one slow blink around frames 6-7, nothing else moves much. Mouth closed. Loop. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3293 · 3293_ali_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977): FRONT VIEW facing the viewer, talking-gesture loop (body only, mouth closed; the front mouth chart goes on top). Chatty, cheerful talk: quick open-handed gestures, a thumb jerked over his shoulder, a laugh in his shoulders on the punchline. Loop. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3294 · 3294_ali_closeup_hiding-scared_12f.png  (closeup)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977), close-up acting sheet, three-quarter right: October 1977, he has a fever and does not want to be sent away from everyone: frame 1 trying to look fine, a forced grin; his eyes dart sideways (frames 3-6), the grin fades, a swallow, he glances down, frightened and alone (frames 8-11). Gentle, human, no spots shown. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.
+
+3295 · 3295_ali_closeup_older-proud_12f.png  (closeup)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1806_model_ali-variants.png in the folder JOB 18 (make that job's item first if it is missing)
+    Ali Maow Maalin (Merca, Somalia, 1977), close-up acting sheet, three-quarter right: OLDER Ali, 2013, as the polio vaccinator (variant 3 on the 1806 sheet: greying short hair, glasses, vest with pockets): frame 1 thoughtful; he looks up at the viewer and a warm, proud, slightly wry smile grows (frames 4-9): the last man to catch smallpox, now stopping polio; holds. Ali Maow Maalin is a real person (1954-2013): draw him exactly as on his reference, warm and respectful, accurate 1977 Somali dress, never a caricature.

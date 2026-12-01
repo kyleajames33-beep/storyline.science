@@ -1,0 +1,926 @@
+{
+ "num": 33,
+ "slug": "establishing-transitions-cards",
+ "title": "Establishing shots, transitions and cards (all episodes)",
+ "intro": "Season-wide establishing shots, pod-door views, transition plates and graphic cards for all ten episodes of Season 1. Eras: Ep1 Vienna 1847; Ep2 London 1854; Ep3 New York 1906-1938 and Gumbowie; Ep4 Gloucestershire 1796; Ep5 France 1881; Ep6 Delft 1683 and Glasgow 1865; Ep7 Oxford 1940-41; Ep8 Bangladesh 1975 and Somalia 1977; Ep9 Lagos 2014; Ep10 Gumbowie (home). ESTABLISHING SHOTS (items that say so): the camera is wide, high or on a rooftop as the item describes, and they do NOT need clear standing ground; everything else in the background rules still applies (no people, no animals, no text or signs, one motivated light). Keep every city historically right for its year and never add buildings that did not exist yet. POD-DOOR items copy the framing of pod-door-open-london.jpg exactly. SPILL items are transition plates: item 3304 sets their shared framing, and every later spill item must match your saved image 3304 exactly except for the colour of the light. fg items are multiplane foreground layers for a plate made earlier in this list. Props are small graphic pieces for montages and captions. Jayden's jersey is always PLAIN SKY-BLUE (no hoops, not grey).",
+ "ref_sources": {
+  "vienna-street-leaving.jpg": "public/plates/vienna-street-leaving.jpg",
+  "hospital-exterior-night.jpg": "public/plates/hospital-exterior-night.jpg",
+  "gates.jpg": "public/plates/gates.jpg",
+  "shed.jpg": "public/plates/shed.jpg",
+  "pod-door-open-london.jpg": "public/plates/pod-door-open-london.jpg",
+  "corridor.jpg": "public/plates/corridor.jpg",
+  "broadstreet-glow.jpg": "public/plates/broadstreet-glow.jpg",
+  "sewers.jpg": "public/plates/sewers.jpg",
+  "broadstreet.jpg": "public/plates/broadstreet.jpg",
+  "snowroom.jpg": "public/plates/snowroom.jpg",
+  "1376_bg_pod-door-open-newyork.png": "JOB13/1376_bg_pod-door-open-newyork.png",
+  "1378_bg_north-brother-cottage.png": "JOB13/1378_bg_north-brother-cottage.png",
+  "1365_bg_oyster-bay-verandah.png": "JOB13/1365_bg_oyster-bay-verandah.png",
+  "1364_bg_oyster-bay-kitchen.png": "JOB13/1364_bg_oyster-bay-kitchen.png",
+  "947_bg_lane-gate.png": "JOB09/947_bg_lane-gate.png",
+  "1461_bg_chantry-exterior.png": "JOB14/1461_bg_chantry-exterior.png",
+  "948_bg_chantry-study.png": "JOB09/948_bg_chantry-study.png",
+  "1571_bg_ecole-normale-exterior.png": "JOB15/1571_bg_ecole-normale-exterior.png",
+  "1210_bg_pasteur-lab.png": "JOB12/1210_bg_pasteur-lab.png",
+  "1209_bg_pouilly-field.png": "JOB12/1209_bg_pouilly-field.png",
+  "1663_bg_delft-canal-street.png": "JOB16/1663_bg_delft-canal-street.png",
+  "1660_bg_delft-shop.png": "JOB16/1660_bg_delft-shop.png",
+  "1664_bg_glasgow-street-rain.png": "JOB16/1664_bg_glasgow-street-rain.png",
+  "1666_bg_glasgow-ward.png": "JOB16/1666_bg_glasgow-ward.png",
+  "1665_bg_glasgow-corridor-night.png": "JOB16/1665_bg_glasgow-corridor-night.png",
+  "1672_bg_shed-open-split.png": "JOB16/1672_bg_shed-open-split.png",
+  "1774_bg_oxford-street-1941.png": "JOB17/1774_bg_oxford-street-1941.png",
+  "1212_bg_oxford-lab-1941.png": "JOB12/1212_bg_oxford-lab-1941.png",
+  "1213_bg_radcliffe-ward.png": "JOB12/1213_bg_radcliffe-ward.png",
+  "1766_bg_pod-door-open-oxford.png": "JOB17/1766_bg_pod-door-open-oxford.png",
+  "1863_bg_bhola-village.png": "JOB18/1863_bg_bhola-village.png",
+  "1862_bg_pod-door-open-bhola.png": "JOB18/1862_bg_pod-door-open-bhola.png",
+  "1215_bg_somali-village.png": "JOB12/1215_bg_somali-village.png",
+  "1878_bg_merca-street-dusk.png": "JOB18/1878_bg_merca-street-dusk.png",
+  "1869_bg_merca-hospital-yard.png": "JOB18/1869_bg_merca-hospital-yard.png",
+  "1979_bg_lagos-street-tracers.png": "JOB19/1979_bg_lagos-street-tracers.png",
+  "1216_bg_lagos-hospital.png": "JOB12/1216_bg_lagos-hospital.png",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "1004_bg_main-street.png": "JOB10/1004_bg_main-street.png",
+  "1001_bg_bowls-green.png": "JOB10/1001_bg_bowls-green.png",
+  "yard-verandah.jpg": "public/plates/yard-verandah.jpg",
+  "yard-night-crashed.jpg": "public/plates/yard-night-crashed.jpg",
+  "1009_bg_yard-dawn.png": "JOB10/1009_bg_yard-dawn.png",
+  "1374_bg_yard-verandah-dusk.png": "JOB13/1374_bg_yard-verandah-dusk.png",
+  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg",
+  "old-hinge.png": "public/props/old-hinge.png",
+  "mate-notebook-open.png": "public/props/mate-notebook-open.png",
+  "C8 Koala cameo.png": "docs/concepts/sheets/C8.png",
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "shed-open.jpg": "public/plates/shed-open.jpg",
+  "mint-tin-open.png": "public/props/mint-tin-open.png"
+ },
+ "items": [
+  {
+   "kind": "bg",
+   "name": "vienna-vista-dawn",
+   "desc": "Vienna, a winter dawn in 1847, seen from the open suburb of Alservorstadt across the wide grassy glacis: in the middle distance the old walled inner city, its bastion walls and a sea of steep tiled roofs and chimney smoke, with the tall Gothic spire of St Stephen's Cathedral and its patterned tile roof rising above everything; in the left foreground the long, plain, three-storey roofline of the General Hospital with rows of identical windows, a few still lit by candles. Pale pink-gold dawn low on the right (the one light), blue frost on the grass, smoke drifting sideways. Cold, grand, quiet. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "vienna-street-leaving.jpg",
+    "hospital-exterior-night.jpg"
+   ],
+   "n": 3301
+  },
+  {
+   "kind": "bg",
+   "name": "vienna-hospital-across-street",
+   "desc": "The Vienna General Hospital, 1847, seen from across the Alser Strasse on a grey winter morning: the long plain baroque facade in pale ochre plaster running out of both sides of the frame, three storeys of identical tall windows, a big arched carriage gateway in the middle with heavy wooden gates standing open onto a courtyard, an iron lamp bracket over the gate. Old snow piled at the kerb, cart ruts in the slush, a wet cobbled road across the lower third (clear ground for characters crossing). Flat grey daylight from the upper left; one warm lamp still burning in the gateway. Same building as the night reference.",
+   "ref": [
+    "hospital-exterior-night.jpg",
+    "gates.jpg"
+   ],
+   "n": 3302
+  },
+  {
+   "kind": "bg",
+   "name": "vienna-rooftops-night",
+   "desc": "Rooftop view over Vienna at night, winter 1847: we look across snowy steep tiled roofs, chimney stacks and dormer windows; far off, the dark spire of St Stephen's against a deep blue sky with a cold half moon (the one light); below and to the left, the long roof of the General Hospital with a single row of small candlelit windows along one ward. Snow on every ledge, smoke curling from chimneys. A flat lead roof walkway along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "vienna-street-leaving.jpg",
+    "hospital-exterior-night.jpg"
+   ],
+   "n": 3303
+  },
+  {
+   "kind": "bg",
+   "name": "spill-vienna",
+   "desc": "TRANSITION PLATE. This item DEFINES the framing for every later 'spill' item in this job, so get it right: inside Des's corrugated-iron shed (the same shed, workbench, lantern, hanging tools, rope and rusty riveted pod as shed.jpg), the camera is LOW, near the dirt floor, and moved round to the LEFT so we see the pod side-on in the right half of the frame with its old wooden door swung open AWAY from us: we can NOT see through the doorway. Instead the other era's light pours out of the doorway in a wide fan across the dirt floor, up the bench legs and onto the corrugated wall, pushing back the shed's warm orange. Wide empty dirt floor across the lower middle where the crew will run through. No people. For THIS plate the era is Vienna 1847: cold blue winter air with flecks of candle-gold, a thin frosty mist creeping along the floor out of the doorway and a few snowflakes drifting in it.",
+   "ref": [
+    "shed.jpg",
+    "pod-door-open-london.jpg",
+    "corridor.jpg"
+   ],
+   "n": 3304
+  },
+  {
+   "kind": "bg",
+   "name": "london-thames-vista",
+   "desc": "London, late August 1854, seen from the south bank at Bankside across the wide brown Thames on a hot hazy afternoon: the great dome of St Paul's rising over a crowd of soot-black chimneys, warehouses and church steeples; wooden sailing barges with rust-red sails and a small paddle steamer on the water; timber wharves and mud at low tide in the foreground. The sun a pale disc in a sickly yellow haze (the one light). No clock tower at Westminster (it is still being built). Oppressive, sticky, beautiful. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "broadstreet-glow.jpg",
+    "sewers.jpg"
+   ],
+   "n": 3305
+  },
+  {
+   "kind": "bg",
+   "name": "snow-house-across-street",
+   "desc": "Sackville Street, London, 1854, where Dr John Snow lived: a plain dignified Georgian brick terrace seen from across the street at dusk, four storeys, tall sash windows, black iron railings, a black front door with a semicircular fanlight (the same door as the close-up snow-front-door), one window on the first floor lit by a reading lamp (the one warm light), a gas lamp just lighting up. Cobbled road with a stone kerb across the lower third. Dark blue sky, a little fog.",
+   "ref": [
+    "broadstreet.jpg",
+    "snowroom.jpg"
+   ],
+   "n": 3306
+  },
+  {
+   "kind": "bg",
+   "name": "soho-rooftops-night",
+   "desc": "Rooftop view over Soho at night, September 1854: crooked chimney pots and slate roofs in thick drifting fog, the streets below glowing with scattered gas lamps, a church spire, and in the middle distance a gap in the roofs where one street (Broad Street) glows a faint sickly green. Moon hidden behind fog: the gaslight from below is the one light. Lead gutter and parapet along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "broadstreet-glow.jpg"
+   ],
+   "n": 3307
+  },
+  {
+   "kind": "bg",
+   "name": "spill-london",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: the doorway breathes out thick yellow-green London fog that rolls low across the dirt floor and curls up the bench legs, lit from within by a dim gas-lamp glow, the light sickly and soft. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "broadstreet-glow.jpg"
+   ],
+   "n": 3308
+  },
+  {
+   "kind": "bg",
+   "name": "manhattan-vista-1907",
+   "desc": "Lower Manhattan, winter 1907, seen from the Brooklyn waterfront across the East River at dusk: the great stone towers and cables of the Brooklyn Bridge sweeping across the left of the frame, the jagged early skyline of tall office buildings with domes and cupolas, church spires, steam and smoke rising, ferries and tugboats with lit windows on grey icy water, snow on the wooden pier in the foreground. Low orange sunset behind the skyline (the one light), the sky going steel blue. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB13/1376_bg_pod-door-open-newyork.png",
+    "JOB13/1378_bg_north-brother-cottage.png"
+   ],
+   "n": 3309
+  },
+  {
+   "kind": "bg",
+   "name": "park-avenue-across-street",
+   "desc": "Park Avenue, New York, March 1907, seen from across the avenue on a cold afternoon: a grand five-storey stone-and-brick townhouse with a stoop of steps, a heavy front door, bay windows and an iron area railing in front of a basement kitchen door (the servants' entrance below street level, its window lit warm); neighbouring brownstones either side. Between us and the house, the wide avenue with its planted central strip and iron ventilation grates over the railway beneath, slushy snow, wheel ruts. Low winter sun from the left (the one light). Clear road surface across the lower third.",
+   "ref": [
+    "JOB13/1376_bg_pod-door-open-newyork.png"
+   ],
+   "n": 3310
+  },
+  {
+   "kind": "bg",
+   "name": "oyster-bay-house-exterior",
+   "desc": "The rented summer house at Oyster Bay, Long Island, August 1906, seen from the lawn: a big rambling shingle-style house with grey wooden shingles, a wide white-railed wraparound verandah, striped awnings, open windows with white curtains blowing, hydrangeas, and the blue bay sparkling behind with a white sailboat. Bright summer morning sun from the upper right (the one light). Mown lawn across the lower third. Idyllic, with something too perfect about it.",
+   "ref": [
+    "JOB13/1365_bg_oyster-bay-verandah.png",
+    "JOB13/1364_bg_oyster-bay-kitchen.png"
+   ],
+   "n": 3311
+  },
+  {
+   "kind": "bg",
+   "name": "north-brother-from-river",
+   "desc": "North Brother Island in the East River, winter 1938, seen low from the water at dusk: the small island with its bare trees, the big old brick hospital buildings with mostly dark windows, a seawall and a little lighthouse; one small cottage window lit (the one warm light). Far behind, across the grey water, the 1930s Manhattan skyline with its tall art-deco spires going blue in the dusk. Choppy grey water fills the lower third. Lonely and sombre. Same island as the reference. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB13/1378_bg_north-brother-cottage.png"
+   ],
+   "n": 3312
+  },
+  {
+   "kind": "bg",
+   "name": "spill-newyork",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: cold blue-white winter light floods out of the doorway, and snow flurries blow in on a gust, settling as white specks on the red dirt floor and the bench; a faint grey of city smoke in the air. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB13/1376_bg_pod-door-open-newyork.png"
+   ],
+   "n": 3313
+  },
+  {
+   "kind": "bg",
+   "name": "berkeley-vale-vista",
+   "desc": "The Vale of Berkeley, Gloucestershire, a May morning in 1796: a wide green landscape of small hedged fields, hawthorn in white blossom, grazing meadows dotted with buttercups, orchards, a few thatched and stone farm cottages; in the middle distance the small town of Berkeley with its grey medieval castle and the church tower beside it, and beyond, the wide silver estuary of the River Severn and the blue Welsh hills. Fresh low sun from the left (the one light), mist in the hollows. A grassy hillside in the foreground. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png",
+    "JOB14/1461_bg_chantry-exterior.png"
+   ],
+   "n": 3314
+  },
+  {
+   "kind": "bg",
+   "name": "berkeley-high-street",
+   "desc": "Berkeley High Street, 1796, late morning: a short, gently curving country-town street of mixed buildings, Cotswold stone and whitewashed timber, small-paned shop windows with bow fronts (no signs, no writing), a coaching inn with an arched yard entrance, a water trough, cobbles and dirt; the castle's grey walls and the church tower peeping over the roofs at the end of the street. Warm spring sun from the upper right (the one light). Clear road across the lower middle.",
+   "ref": [
+    "JOB09/947_bg_lane-gate.png",
+    "JOB14/1461_bg_chantry-exterior.png"
+   ],
+   "n": 3315
+  },
+  {
+   "kind": "bg",
+   "name": "berkeley-rooftops-dusk",
+   "desc": "High view from the top of Berkeley's church tower at dusk, July 1796: below, the mossy stone-slate roofs of the Chantry and its walled garden, the churchyard, the little town's chimneys with thin smoke, the grey bulk of the castle to the right, and the fields of the vale fading into a gold and lilac sky over the Severn. The setting sun behind the far hills (the one light). The tower's stone parapet runs along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB14/1461_bg_chantry-exterior.png",
+    "JOB09/948_bg_chantry-study.png"
+   ],
+   "n": 3316
+  },
+  {
+   "kind": "bg",
+   "name": "spill-gloucestershire",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: fresh green-gold May-morning sunshine pours out of the doorway with a soft breeze: white hawthorn and apple-blossom petals drift in across the floor and a few settle on the bench; the light smells of meadow. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB09/947_bg_lane-gate.png"
+   ],
+   "n": 3317
+  },
+  {
+   "kind": "bg",
+   "name": "paris-vista-1881",
+   "desc": "Paris, spring 1881, seen from high on the hill of Sainte-Genevieve on a clear afternoon: a sea of grey-blue zinc mansard roofs, cream stone apartment buildings and chimney pots stretching away, the great dome of the Pantheon close on the left, the two square towers of Notre-Dame and the river Seine with its stone bridges in the middle distance, wooded hills on the horizon. NO Eiffel Tower and no white basilica on Montmartre (neither exists yet). Soft gold afternoon sun from the right (the one light). ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB15/1571_bg_ecole-normale-exterior.png",
+    "JOB12/1210_bg_pasteur-lab.png"
+   ],
+   "n": 3318
+  },
+  {
+   "kind": "bg",
+   "name": "pouilly-farm-vista",
+   "desc": "The farm of Pouilly-le-Fort near Melun, May 1881, a wide early-morning view: flat open farmland of young wheat stretching to the horizon, lines of tall poplars along a straight country road, the farm itself in the middle distance, a cluster of pale stone barns with red-brown tiled roofs around a yard, a wooden fenced pen beside it, a small village church spire far off. Dew, low mist, a big pale sky; morning sun from the left (the one light). A grassy verge in the foreground. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ],
+   "n": 3319
+  },
+  {
+   "kind": "bg",
+   "name": "paris-rooftops-night",
+   "desc": "Paris rooftops at night, 1 June 1881: zinc mansard roofs and clustered terracotta chimney pots glinting under a bright moon, the dome of the Pantheon a dark silhouette, the streets below lit by rows of gas lamps; on one top floor across the way, a single tall laboratory window still glows warm (Pasteur's lab, working late). The moon is the main light. Zinc roof ridge along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB15/1571_bg_ecole-normale-exterior.png"
+   ],
+   "n": 3320
+  },
+  {
+   "kind": "bg",
+   "name": "pod-door-open-paris-lab",
+   "desc": "EXACTLY the framing, camera, workbench, lantern, tools, rusty riveted pod and swung-open old wooden door of the reference pod-door-open-london.jpg (Des's tin shed, warm orange light on the left), but through the arched doorway we now see Pasteur's spotless Paris laboratory, 1881: rows of gleaming glass flasks and swan-neck flasks on shelves, a long wooden bench, white tiles, a tall window of crisp white daylight. The clean cool white-gold light pours into the warm shed. That other world's light spills out across the shed's dirt floor exactly the way the London fog-light does in the reference. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB12/1210_bg_pasteur-lab.png"
+   ],
+   "n": 3321
+  },
+  {
+   "kind": "bg",
+   "name": "spill-paris",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: crisp clean white-gold laboratory daylight streams out of the doorway, and dancing rainbow glints from unseen glassware play across the corrugated wall and the dirt; the air in the beam looks almost too clean. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB12/1210_bg_pasteur-lab.png"
+   ],
+   "n": 3322
+  },
+  {
+   "kind": "bg",
+   "name": "delft-vista",
+   "desc": "Delft, 1683, seen from across the wide river Schie on a still summer morning: the low brick city wall and a twin-towered red-brick water gate, a row of houses with stepped and bell gables reflected in the calm water, the very tall white-stone tower of the New Church rising over the roofs and the leaning tower of the Old Church further along, moored wooden barges and a small sailing boat, a sandy bank with reeds in the foreground. Big soft Dutch sky with drifting clouds; sun from the left (the one light). Original painting, not a copy of any famous view. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB16/1663_bg_delft-canal-street.png",
+    "JOB16/1660_bg_delft-shop.png"
+   ],
+   "n": 3323
+  },
+  {
+   "kind": "bg",
+   "name": "delft-shop-exterior",
+   "desc": "Leeuwenhoek's house and draper's shop in Delft, 1683, seen from across the tree-lined canal: a narrow three-storey brick house with a stepped gable, white-framed leaded windows, green shutters, a stone step and a half-door with bolts of coloured cloth visible inside; neighbouring gabled houses, a small arched brick bridge, lime trees, cobbled quay. Warm golden late-morning sun (the one light) glinting on the canal. Cobbled quay across the lower third. Same town as the reference.",
+   "ref": [
+    "JOB16/1663_bg_delft-canal-street.png",
+    "JOB16/1660_bg_delft-shop.png"
+   ],
+   "n": 3324
+  },
+  {
+   "kind": "bg",
+   "name": "delft-rooftops-dusk",
+   "desc": "High view over Delft at golden dusk, 1683, from the gallery of the New Church tower: below, the big market square with its paving, the Town Hall's ornate facade at the far end, a patchwork of red-tiled roofs, stepped gables and silver canals running straight between them, windmills on the city wall, flat green polders out to the horizon. Low gold sun from the right (the one light). Stone balustrade along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB16/1663_bg_delft-canal-street.png"
+   ],
+   "n": 3325
+  },
+  {
+   "kind": "bg",
+   "name": "glasgow-vista-necropolis",
+   "desc": "Glasgow, August 1865, seen at grey dusk from the hill of the Necropolis: in the foreground the dark Gothic Cathedral with its squat spire, beside it the long pale-stone Royal Infirmary with its central dome, beyond them a smoky industrial city of tenements and dozens of tall factory chimneys, and far off the masts and cranes of the river Clyde. A low bruised sky, a thin band of orange light breaking through on the horizon (the one light), drizzle. A worn stone path and railing in the foreground. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB16/1664_bg_glasgow-street-rain.png",
+    "JOB16/1666_bg_glasgow-ward.png"
+   ],
+   "n": 3326
+  },
+  {
+   "kind": "bg",
+   "name": "glasgow-infirmary-across-street",
+   "desc": "The Glasgow Royal Infirmary, 1865, seen from across Castle Street on a wet late afternoon: the soot-stained classical facade of pale stone with columns and a shallow central dome, rows of tall windows (a few gaslit inside), wide front steps and iron railings, the dark Gothic cathedral just visible to the side. Rain on the cobbles, puddles reflecting a gas lamp at the kerb (the one warm light) under a heavy grey sky. Wet cobbled road across the lower third.",
+   "ref": [
+    "JOB16/1664_bg_glasgow-street-rain.png"
+   ],
+   "n": 3327
+  },
+  {
+   "kind": "bg",
+   "name": "pod-door-open-delft",
+   "desc": "EXACTLY the framing, camera, workbench, lantern, tools, rusty riveted pod and swung-open old wooden door of the reference pod-door-open-london.jpg (Des's tin shed, warm orange light on the left), but through the arched doorway we now see a calm Delft canal in 1683: tall gabled brick houses, lime trees, a little arched bridge, warm honey-gold morning sun and its rippling reflection on the water. The gold light pours into the shed. That other world's light spills out across the shed's dirt floor exactly the way the London fog-light does in the reference. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB16/1663_bg_delft-canal-street.png"
+   ],
+   "n": 3328
+  },
+  {
+   "kind": "bg",
+   "name": "pod-door-open-glasgow",
+   "desc": "EXACTLY the framing, camera, workbench, lantern, tools, rusty riveted pod and swung-open old wooden door of the reference pod-door-open-london.jpg (Des's tin shed, warm orange light on the left), but through the arched doorway we now see a gaslit corridor of the Glasgow Royal Infirmary at night in 1865: stone floor, plain plastered walls, iron gas brackets, a tall ward door at the end, grey-green damp air and soot. The cold smoky light seeps into the shed. That other world's light spills out across the shed's dirt floor exactly the way the London fog-light does in the reference. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB16/1665_bg_glasgow-corridor-night.png"
+   ],
+   "n": 3329
+  },
+  {
+   "kind": "bg",
+   "name": "spill-delft",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: warm honey-gold Dutch light pours out of the doorway, and the wobbling reflections of canal water ripple across the corrugated wall and the bench like light at the bottom of a pool. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB16/1663_bg_delft-canal-street.png"
+   ],
+   "n": 3330
+  },
+  {
+   "kind": "bg",
+   "name": "spill-glasgow",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: a cold grey-green rainy light leaks out of the doorway with smoky haze, a few raindrops spattering dark spots on the dirt floor, a gaslight flicker at its heart. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB16/1664_bg_glasgow-street-rain.png"
+   ],
+   "n": 3331
+  },
+  {
+   "kind": "bg",
+   "name": "spill-split",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: the light out of the doorway is SPLIT down a sharp shimmering line: the LEFT half of the fan is warm honey-gold Delft light with rippling water reflections, the RIGHT half is cold grey-green Glasgow rain-light with smoky haze, and where they meet on the floor the dust crackles with tiny sparks. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB16/1672_bg_shed-open-split.png"
+   ],
+   "n": 3332
+  },
+  {
+   "kind": "bg",
+   "name": "oxford-vista-1940",
+   "desc": "Oxford, a summer evening in 1940, seen from the hills to the south-west: across meadows and a river with willows, the city's famous skyline of honey-coloured stone spires, domes and college towers glowing in the last low sun (the one light); a single silver barrage balloon hangs far off in the sky. No lights in any window (wartime blackout). Long grass and a field gate in the foreground. Beautiful, but with war in the air. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB17/1774_bg_oxford-street-1941.png",
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ],
+   "n": 3333
+  },
+  {
+   "kind": "bg",
+   "name": "dunn-school-across-street",
+   "desc": "The Sir William Dunn School of Pathology, Oxford, 1940, seen from across South Parks Road on a bright morning: a large handsome 1920s building of red brick with pale stone window frames and a stone entrance porch, tall many-paned windows criss-crossed with anti-blast tape, sandbags piled at the doorway, a few bicycles in a rack, trees and university railings. Morning sun from the left (the one light). Quiet tarmac road and pavement across the lower third.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png",
+    "JOB17/1774_bg_oxford-street-1941.png"
+   ],
+   "n": 3334
+  },
+  {
+   "kind": "bg",
+   "name": "radcliffe-infirmary-across-street",
+   "desc": "The Radcliffe Infirmary, Oxford, February 1941, from across the forecourt on a cold grey morning: a long pale-stone eighteenth-century building with rows of plain sash windows and a central pediment, a stone fountain in the forecourt (dry for winter) with a sea-god figure, bare trees, sandbags at the entrance, blackout blinds half up. Weak low winter sun breaking through from the right (the one light), frost on the gravel. Gravel forecourt across the lower third.",
+   "ref": [
+    "JOB12/1213_bg_radcliffe-ward.png",
+    "JOB17/1774_bg_oxford-street-1941.png"
+   ],
+   "n": 3335
+  },
+  {
+   "kind": "bg",
+   "name": "oxford-rooftops-blackout",
+   "desc": "Oxford rooftops at night in the blackout, May 1940: old stone college roofs, pinnacles and spires lit only by a big moon (the one light), every window dark, two thin searchlight beams sweeping the clouds far off on the horizon. A leaded roof and a stone parapet with a crocketed pinnacle along the bottom of the frame. Still, tense, moonlit. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB17/1774_bg_oxford-street-1941.png"
+   ],
+   "n": 3336
+  },
+  {
+   "kind": "bg",
+   "name": "spill-oxford",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: cold blue blackout moonlight spills out of the doorway with one warm stripe of lamp-yellow through it, as if from a lab bench behind a blackout curtain; a faint chemical haze hangs in the beam. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB17/1766_bg_pod-door-open-oxford.png"
+   ],
+   "n": 3337
+  },
+  {
+   "kind": "bg",
+   "name": "bhola-river-dawn",
+   "desc": "The wide Meghna river at Bhola Island, Bangladesh, dawn in 1975: flat silver-pink water to the horizon, a long low island shore of palms, banana trees and rice fields, a couple of wooden country boats with high curved bows and patched sails drifting in mist, a muddy bank with a bamboo landing jetty in the foreground. The sun just rising, huge and soft, on the horizon (the one light). Calm and enormous. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB18/1863_bg_bhola-village.png",
+    "JOB18/1862_bg_pod-door-open-bhola.png"
+   ],
+   "n": 3338
+  },
+  {
+   "kind": "bg",
+   "name": "bhola-health-office",
+   "desc": "A small government health office on Bhola Island, 1975, seen from across a dusty lane: a single-storey whitewashed building with a tin roof, a shady verandah with wooden posts and a bench, green-painted shutters, three old black bicycles leaning on the verandah, a water pitcher on a stool, a banana tree and a mango tree. Hot, hazy late-morning light from the upper right (the one light). Dusty lane across the lower third. No signs or writing.",
+   "ref": [
+    "JOB18/1863_bg_bhola-village.png"
+   ],
+   "n": 3339
+  },
+  {
+   "kind": "bg",
+   "name": "merca-coast-vista",
+   "desc": "Merca, Somalia, 1977, seen from the beach in the morning: an old coastal town of whitewashed coral-stone buildings with flat roofs and arched doorways climbing a low rise, a slim white minaret, a few palms, wooden fishing boats pulled up on white sand, turquoise Indian Ocean waves rolling in on the right. Hard bright sun high on the left (the one light), deep blue sky. Pale sand across the lower third. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB12/1215_bg_somali-village.png",
+    "JOB18/1878_bg_merca-street-dusk.png"
+   ],
+   "n": 3340
+  },
+  {
+   "kind": "bg",
+   "name": "merca-hospital-across-street",
+   "desc": "The hospital at Merca, 1977, seen from across a sandy street at hot midday: a long low whitewashed building with a deep arcade of arches, faded blue shutters and doors, a corrugated roof, a big neem tree throwing a pool of shade by the gate, a parked white 1970s four-wheel-drive (plain, no markings) beside the wall. Blinding high sun (the one light), short hard shadows. Sandy street across the lower third. The same hospital as the yard reference, from outside.",
+   "ref": [
+    "JOB18/1869_bg_merca-hospital-yard.png",
+    "JOB12/1215_bg_somali-village.png"
+   ],
+   "n": 3341
+  },
+  {
+   "kind": "bg",
+   "name": "merca-rooftops-night",
+   "desc": "Rooftop view over Merca at night, October 1977: flat whitewashed rooftops and low parapets glowing pale under a huge starry sky and a bright moon (the one light), the slim minaret silhouetted, a few warm lamp-lit windows and doorways below, the dark sea with a silver moon-path at the right. A flat roof with a low parapet along the bottom of the frame. Quiet, tense, beautiful. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB18/1878_bg_merca-street-dusk.png"
+   ],
+   "n": 3342
+  },
+  {
+   "kind": "bg",
+   "name": "pod-door-open-merca",
+   "desc": "EXACTLY the framing, camera, workbench, lantern, tools, rusty riveted pod and swung-open old wooden door of the reference pod-door-open-london.jpg (Des's tin shed, warm orange light on the left), but through the arched doorway we now see a sunlit street in Merca, Somalia, 1977: whitewashed coral-stone walls, a blue wooden door, a palm, white sand, a glimpse of turquoise sea at the end of the street, blinding white noon light. The hot white light pours into the shed. That other world's light spills out across the shed's dirt floor exactly the way the London fog-light does in the reference. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "JOB12/1215_bg_somali-village.png"
+   ],
+   "n": 3343
+  },
+  {
+   "kind": "bg",
+   "name": "spill-bhola",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: humid green-gold river light pours out of the doorway, the air in the beam thick and steamy, a few green rice-paddy grass seeds and a banana-leaf scrap blowing in across the floor. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB18/1862_bg_pod-door-open-bhola.png"
+   ],
+   "n": 3344
+  },
+  {
+   "kind": "bg",
+   "name": "spill-merca",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: blinding white-hot desert-coast light blasts out of the doorway, bleaching everything it touches, and a thin drift of fine pale sand blows across the red dirt floor. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB12/1215_bg_somali-village.png"
+   ],
+   "n": 3345
+  },
+  {
+   "kind": "bg",
+   "name": "lagos-lagoon-skyline",
+   "desc": "Lagos, Nigeria, July 2014, at hazy golden dusk: seen across the wide lagoon, the skyline of Lagos Island, a cluster of modern office towers and older blocks, the long low concrete bridge curving across the water with car headlights starting to glow, small wooden fishing canoes on the water in the foreground. The sun setting orange behind the towers (the one light), the humid air thick and glowing. No logos or signs on any building. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB19/1979_bg_lagos-street-tracers.png",
+    "JOB12/1216_bg_lagos-hospital.png"
+   ],
+   "n": 3346
+  },
+  {
+   "kind": "bg",
+   "name": "first-consultant-across-street",
+   "desc": "A private hospital in Obalende, Lagos, July 2014, seen from across a busy street in the morning: a clean, modest three-storey building painted cream with a blue trim band, a gated entrance with a small guard hut, potted plants, air-conditioning units under the windows, a few palms; yellow minibuses and motorbikes parked along the kerb (empty, no people). No signs, no text, no logos. Bright hazy morning sun (the one light). Street and pavement across the lower third.",
+   "ref": [
+    "JOB12/1216_bg_lagos-hospital.png",
+    "JOB19/1979_bg_lagos-street-tracers.png"
+   ],
+   "n": 3347
+  },
+  {
+   "kind": "bg",
+   "name": "lagos-rooftops-night",
+   "desc": "Rooftop view over Lagos at night, August 2014: flat concrete rooftops with water tanks and satellite dishes, washing lines, a mosque's dome and minaret and a church spire side by side on the skyline, office towers lit beyond, warm and cool window lights scattered everywhere, a distant bridge strung with lights. Warm orange city glow on the low clouds is the main light. A concrete roof parapet along the bottom of the frame. Alive, humid, never fully dark. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "JOB19/1979_bg_lagos-street-tracers.png"
+   ],
+   "n": 3348
+  },
+  {
+   "kind": "bg",
+   "name": "spill-lagos",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: hot humid amber dusk light pours out of the doorway, edged with a cool clean strip of hospital fluorescent white; the air in the beam shimmers with heat. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB12/1216_bg_lagos-hospital.png"
+   ],
+   "n": 3349
+  },
+  {
+   "kind": "bg",
+   "name": "gumbowie-township-vista-dawn",
+   "desc": "Gumbowie, a small bypassed outback country town in South Australia, seen from a low red hill at dawn: one wide main street of old verandahed shops, two tall concrete grain silos, a water tower on stilts, a little stone church, the fibro bowls club with its flat green, scattered tin roofs among gum trees, a straight empty road running off to the horizon; Des's place with its tin shed on the edge of town. Pink and gold first light from the left (the one light), long shadows, mist in the low ground. Red dirt and spinifex on the hill in the foreground. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "gumbowie.jpg",
+    "JOB10/1004_bg_main-street.png",
+    "JOB10/1001_bg_bowls-green.png"
+   ],
+   "n": 3350
+  },
+  {
+   "kind": "bg",
+   "name": "des-place-across-road",
+   "desc": "Des's place in Gumbowie seen from across the dirt road at golden evening: a small old weatherboard house with a tin roof and a front verandah, a sagging wire fence and gate, the corrugated-iron shed beside it, big white-trunked gum trees, the low hills behind. One lit window (warm yellow) and the low sun from the right (the one light). Dirt road across the lower third. Same house, shed and gum trees as the references.",
+   "ref": [
+    "gumbowie.jpg",
+    "yard-verandah.jpg"
+   ],
+   "n": 3351
+  },
+  {
+   "kind": "bg",
+   "name": "gumbowie-silo-rooftop-dusk",
+   "desc": "High view from the top of Gumbowie's grain silo at dusk: below, the town's rusty tin roofs and verandahs, the main street with three lit street lights, the bowls club green, Des's shed and the gum trees at the edge of town, then endless flat paddocks and low hills under a huge orange-to-violet sky. The setting sun on the horizon (the one light). The silo's concrete rim and a steel handrail along the bottom of the frame. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
+   "ref": [
+    "gumbowie.jpg",
+    "JOB10/1004_bg_main-street.png"
+   ],
+   "n": 3352
+  },
+  {
+   "kind": "bg",
+   "name": "spill-pod-glow",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: it is NIGHT in the shed and the only light comes from inside the pod itself: a soft, strange seed-green and gold glow, pulsing gently, pouring out of the doorway across the floor like light through leaves, with tiny floating pollen-like specks. Calm, alien and a little sad. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "yard-night-crashed.jpg"
+   ],
+   "n": 3353
+  },
+  {
+   "kind": "bg",
+   "name": "sky-gumbowie-dawn",
+   "desc": "Gumbowie dawn sky: SKY PLATE: the horizon is LOW (bottom fifth of the frame), so the sky fills the frame; along the bottom only a thin strip of the same red-dirt landscape as gumbowie.jpg: low hills, scrub and the silhouette of one tall gum tree at the left edge. Deep blue at the top fading to rose, peach and gold at the horizon, a few long thin clouds lit pink from below, the last two stars still showing, the sun's first rim just breaking the hills on the right.",
+   "ref": [
+    "gumbowie.jpg",
+    "JOB10/1009_bg_yard-dawn.png"
+   ],
+   "n": 3354
+  },
+  {
+   "kind": "bg",
+   "name": "sky-gumbowie-noon",
+   "desc": "Gumbowie midday sky: SKY PLATE: the horizon is LOW (bottom fifth of the frame), so the sky fills the frame; along the bottom only a thin strip of the same red-dirt landscape as gumbowie.jpg: low hills, scrub and the silhouette of one tall gum tree at the left edge. A huge hard blue outback sky, bleached almost white near the horizon from heat, a few small bright white cumulus clouds, heat shimmer over the hills, the sun out of frame high above (light straight down, tiny shadows).",
+   "ref": [
+    "gumbowie.jpg"
+   ],
+   "n": 3355
+  },
+  {
+   "kind": "bg",
+   "name": "sky-gumbowie-dusk",
+   "desc": "Gumbowie dusk sky: SKY PLATE: the horizon is LOW (bottom fifth of the frame), so the sky fills the frame; along the bottom only a thin strip of the same red-dirt landscape as gumbowie.jpg: low hills, scrub and the silhouette of one tall gum tree at the left edge. The sun a big orange disc just touching the hills, the sky burning orange and red low down, then violet, then deep blue at the top, streaky clouds lit gold underneath, the gum tree black against it.",
+   "ref": [
+    "gumbowie.jpg",
+    "JOB13/1374_bg_yard-verandah-dusk.png"
+   ],
+   "n": 3356
+  },
+  {
+   "kind": "bg",
+   "name": "sky-gumbowie-night-pod",
+   "desc": "Gumbowie starry night sky: SKY PLATE: the horizon is LOW (bottom fifth of the frame), so the sky fills the frame; along the bottom only a thin strip of the same red-dirt landscape as gumbowie.jpg: low hills, scrub and the silhouette of one tall gum tree at the left edge. A spectacular clear outback night: the Milky Way arching across the whole frame, thousands of stars, the Southern Cross easy to find, a thin crescent moon low on the right. On the thin strip of ground, small in the lower right, the rusty crashed pod half-buried in red dirt with a faint wisp of steam and a soft glint on its round porthole (same pod as yard-night-crashed.jpg). Starlight and moonlight only.",
+   "ref": [
+    "yard-night-crashed.jpg",
+    "gumbowie.jpg"
+   ],
+   "n": 3357
+  },
+  {
+   "kind": "fg",
+   "name": "vienna-rooftops-chimneys",
+   "desc": "Foreground layer for the Vienna rooftop night shot: a big snow-capped brick chimney stack with two clay pots and curling smoke along the LEFT edge, and the snowy edge of a tiled roof with an icicled gutter along the BOTTOM edge, moonlit blue. Transparent everywhere else. Same camera and lighting as your saved image 3303 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3303 source plate"
+   ],
+   "n": 3358
+  },
+  {
+   "kind": "fg",
+   "name": "thames-wharf-posts",
+   "desc": "Foreground layer for the Thames vista: dark, slimy timber wharf posts and a mooring rope along the LEFT edge and a strip of low-tide mud with a half-sunk old rowing boat along the BOTTOM edge, warm hazy light. Transparent everywhere else. Same camera and lighting as your saved image 3305 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3305 source plate"
+   ],
+   "n": 3359
+  },
+  {
+   "kind": "fg",
+   "name": "manhattan-pier-bollards",
+   "desc": "Foreground layer for the Manhattan 1907 vista: a snowy wooden pier edge with an iron bollard and coiled rope along the BOTTOM edge and a tall timber piling with a lamp on top along the RIGHT edge, dusk light. Transparent everywhere else. Same camera and lighting as your saved image 3309 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3309 source plate"
+   ],
+   "n": 3360
+  },
+  {
+   "kind": "fg",
+   "name": "berkeley-blossom-branch",
+   "desc": "Foreground layer for the Vale of Berkeley vista: a branch of white hawthorn blossom reaching in from the TOP-LEFT corner and long buttercup-dotted meadow grass along the BOTTOM edge, fresh morning light. Transparent everywhere else. Same camera and lighting as your saved image 3314 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3314 source plate"
+   ],
+   "n": 3361
+  },
+  {
+   "kind": "fg",
+   "name": "paris-zinc-chimneys",
+   "desc": "Foreground layer for the Paris rooftop night shot: a cluster of terracotta chimney pots on a stone stack along the RIGHT edge and the curved grey zinc ridge of a mansard roof with a little round dormer along the BOTTOM edge, moonlit. Transparent everywhere else. Same camera and lighting as your saved image 3320 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3320 source plate"
+   ],
+   "n": 3362
+  },
+  {
+   "kind": "fg",
+   "name": "delft-reeds-boat",
+   "desc": "Foreground layer for the Delft river vista: tall reeds and bulrushes along the LEFT edge and the dark wooden bow of a moored barge with a coiled rope poking in at the BOTTOM-RIGHT corner, soft morning light. Transparent everywhere else. Same camera and lighting as your saved image 3323 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3323 source plate"
+   ],
+   "n": 3363
+  },
+  {
+   "kind": "fg",
+   "name": "glasgow-necropolis-monuments",
+   "desc": "Foreground layer for the Glasgow Necropolis vista: a tall dark Victorian stone obelisk and an urn-topped column along the LEFT edge and a wet iron railing with ivy along the BOTTOM edge, grey drizzle light. Respectful, no graves open, nothing grim. Transparent everywhere else. Same camera and lighting as your saved image 3326 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3326 source plate"
+   ],
+   "n": 3364
+  },
+  {
+   "kind": "fg",
+   "name": "oxford-oak-leaves",
+   "desc": "Foreground layer for the Oxford 1940 vista: a heavy dark-green oak bough with leaves hanging down from the TOP edge and tall summer grass with a wooden field gate post along the BOTTOM-LEFT corner, low gold back-light. Transparent everywhere else. Same camera and lighting as your saved image 3333 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3333 source plate"
+   ],
+   "n": 3365
+  },
+  {
+   "kind": "fg",
+   "name": "bhola-palm-reeds",
+   "desc": "Foreground layer for the Bhola river dawn: a leaning coconut palm trunk and fronds along the RIGHT edge and river reeds with a bamboo jetty post along the BOTTOM edge, silhouetted against the pink dawn. Transparent everywhere else. Same camera and lighting as your saved image 3338 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3338 source plate"
+   ],
+   "n": 3366
+  },
+  {
+   "kind": "fg",
+   "name": "merca-palm-fronds",
+   "desc": "Foreground layer for the Merca coast vista: big sunlit palm fronds hanging in from the TOP-RIGHT corner and a weathered wooden fishing-boat hull resting on sand along the BOTTOM-LEFT corner, hard bright light. Transparent everywhere else. Same camera and lighting as your saved image 3340 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3340 source plate"
+   ],
+   "n": 3367
+  },
+  {
+   "kind": "fg",
+   "name": "lagos-bridge-rail",
+   "desc": "Foreground layer for the Lagos lagoon skyline: a concrete bridge railing with lamp posts running along the BOTTOM edge and a lamp post rising up the LEFT edge, warm dusk glow. Transparent everywhere else. Same camera and lighting as your saved image 3346 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3346 source plate"
+   ],
+   "n": 3368
+  },
+  {
+   "kind": "fg",
+   "name": "gumbowie-gum-fence",
+   "desc": "Foreground layer for the Gumbowie township dawn vista: a white-trunked gum tree branch with drooping leaves from the TOP-LEFT corner and a leaning old fence post with rusty barbed wire and dry spinifex along the BOTTOM edge, pink dawn light. Transparent everywhere else. Same camera and lighting as your saved image 3350 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3350 source plate"
+   ],
+   "n": 3369
+  },
+  {
+   "kind": "prop",
+   "name": "pod-door-flat-closed",
+   "desc": "The pod's old wooden door seen perfectly FRONT-ON and flat, filling the square top to bottom: weathered vertical planks, arched top, two long rusty iron strap hinges on the left, a brass latch on the right, rivets, a thin rim of riveted rusty pod metal around it. Exactly the door in the reference. Warm even light. (Used as a wipe between scenes.)",
+   "ref": [
+    "pod-door-fixed-closeup.jpg",
+    "old-hinge.png"
+   ],
+   "n": 3370
+  },
+  {
+   "kind": "prop",
+   "name": "pod-door-flat-light-edges",
+   "desc": "The same pod door as your saved image 3370, front-on and flat in exactly the same position, but bright light leaking out around all its edges and through the gaps between the planks as if something glowing is right behind it; the light rays are pale gold-white.",
+   "ref": [
+    "3370 previous prop",
+    "pod-door-fixed-closeup.jpg"
+   ],
+   "n": 3371
+  },
+  {
+   "kind": "prop",
+   "name": "lower-third-paper-strip",
+   "desc": "A long horizontal strip of torn cream paper, slightly crinkled, with rough torn ends, a strip of yellowed sticky tape at each end, completely blank. Wide and thin (about six times wider than tall), centred. For name captions.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3372
+  },
+  {
+   "kind": "prop",
+   "name": "date-stamp-blank",
+   "desc": "An empty rubber-stamp impression in faded red ink: a rectangular double-lined border with rounded corners and slightly patchy ink, a little tilted, NOTHING inside it (dates are added later in code).",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3373
+  },
+  {
+   "kind": "prop",
+   "name": "era-luggage-tag",
+   "desc": "An old brown card luggage tag with a reinforced metal-ringed hole and a loop of string, a little dog-eared and travel-stained, completely blank. (One per era is labelled later in code.)",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3374
+  },
+  {
+   "kind": "prop",
+   "name": "photo-corners-frame",
+   "desc": "Four old black paper photo-album corners arranged as an empty rectangle (landscape, about 3:2) on transparent background, as if holding an invisible photo; nothing in between them.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3375
+  },
+  {
+   "kind": "prop",
+   "name": "map-pin-red",
+   "desc": "A single old-fashioned map pin with a round glossy red glass head and a short steel point, seen from slightly above, pushed in at an angle.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3376
+  },
+  {
+   "kind": "prop",
+   "name": "map-pin-gold",
+   "desc": "A single map pin with a round shiny gold-brass head and a short steel point, seen from slightly above, pushed in at an angle (the same size and angle as the red one, your saved image 3376).",
+   "ref": [
+    "3376 previous prop"
+   ],
+   "n": 3377
+  },
+  {
+   "kind": "prop",
+   "name": "pressed-gum-leaf",
+   "desc": "A single pressed, dried eucalyptus leaf, long and sickle-shaped, olive green fading to brown at the tip, flattened as if kept in a notebook, a tiny strip of tape across the stem.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3378
+  },
+  {
+   "kind": "prop",
+   "name": "sticky-tape-pieces",
+   "desc": "Four short torn pieces of old yellowed clear sticky tape, slightly wrinkled, arranged apart in a loose row, semi-transparent amber, for sticking things into Mate's notebook in montages.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3379
+  },
+  {
+   "kind": "art",
+   "name": "title-card-yard",
+   "desc": "Title-card background A (no characters): Des's yard in Gumbowie at golden hour, the rusty crashed pod in the lower right with its old wooden door swung OPEN, and pouring out of the doorway a rippling fan of many-coloured light (cold Vienna blue, London fog green, Delft gold, Merca white, Lagos amber) spilling across the red dirt, a few snowflakes, blossom petals and leaves tumbling out with it. The shed on the left, gum trees framing. Hidden easter egg: the sleepy koala curled asleep in a fork of the gum tree, small. Leave the TOP-CENTRE third of the frame calm open sky for the logo.",
+   "ref": [
+    "gumbowie.jpg",
+    "pod-door-open-london.jpg",
+    "C8 Koala cameo.png"
+   ],
+   "n": 3380
+  },
+  {
+   "kind": "art",
+   "name": "title-card-crew-door",
+   "desc": "Title-card background B: the crew seen from BEHIND, small and in silhouette-ish back view, standing in a row in front of the open pod door in Des's shed, looking into a blaze of light: Des (hat, hands on hips), Jayden (PLAIN SKY-BLUE jersey, no hoops), Mate (sapling, notebook under her arm), Craig the wombat sitting, Beryl perched on the pod. The light from the door throws their long shadows back toward us. Leave the TOP THIRD empty (dark shed rafters) for the logo.",
+   "ref": [
+    "des-2d.png",
+    "mate-2d.png",
+    "jayden-2d.png",
+    "beryl-2d.png",
+    "craig-2d-clean.png",
+    "shed-open.jpg"
+   ],
+   "n": 3381
+  },
+  {
+   "kind": "art",
+   "name": "title-card-night",
+   "desc": "Title-card background C (no characters): Des's yard at night under a sky full of stars and the Milky Way, the crashed pod half-buried in the red dirt with its wooden door just ajar and a thin blade of warm golden light cutting out of the gap across the ground, the shed's lantern glowing on the left. Leave the TOP HALF open starry sky for the logo.",
+   "ref": [
+    "yard-night-crashed.jpg"
+   ],
+   "n": 3382
+  },
+  {
+   "kind": "art",
+   "name": "end-card-shed-frames",
+   "desc": "End-card background A: the corrugated-iron wall of Des's shed in warm lantern light, with TWO empty old wooden picture frames hung side by side across the left two-thirds, each frame landscape 16:9 and about 32 percent of the image width, their insides a flat plain dark brown with NOTHING in them (video thumbnails go there). On the right third: Des leaning in, grinning and pointing at the frames with his thumb, Beryl on his hat. Keep everything else simple and uncluttered.",
+   "ref": [
+    "des-2d.png",
+    "beryl-2d.png",
+    "shed.jpg"
+   ],
+   "n": 3383
+  },
+  {
+   "kind": "art",
+   "name": "end-card-notebook",
+   "desc": "End-card background B: Mate's notebook lying open on Des's workbench seen from straight above, with TWO empty landscape 16:9 rectangles taped onto the pages side by side (each about 32 percent of the image width), plain flat cream inside, NOTHING drawn in them (video thumbnails go there); a pressed gum leaf, a pencil and Craig's mint tin at the edges; Mate's leafy hand just entering from the right edge. Warm lamplight.",
+   "ref": [
+    "mate-notebook-open.png",
+    "mate-2d.png",
+    "mint-tin-open.png"
+   ],
+   "n": 3384
+  },
+  {
+   "kind": "art",
+   "name": "chapter-card-paper",
+   "desc": "Chapter-card texture A: a full-frame sheet of aged cream paper, softly mottled, fine fibres, faint foxing spots, a gentle warm vignette at the corners, perfectly flat and evenly lit. Completely blank (titles are added later in code).",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3385
+  },
+  {
+   "kind": "art",
+   "name": "chapter-card-notebook",
+   "desc": "Chapter-card texture B: a full-frame close view of one page of Mate's notebook: faint pale-blue ruled lines, a thin red margin line on the left, a few tiny pencil smudges and a faint pressed-leaf stain in one corner, soft lamplight. No writing at all.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3386
+  },
+  {
+   "kind": "art",
+   "name": "chapter-card-kraft",
+   "desc": "Chapter-card texture C: a full-frame sheet of brown kraft paper with soft creases and slight crumple, warm and even light, a few short strips of old tape at the corners. Completely blank.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3387
+  },
+  {
+   "kind": "art",
+   "name": "notebook-recommendation-blank",
+   "desc": "Mate's report page, seen flat from straight above, filling the frame: a notebook page with pale ruled lines across the upper two-thirds, ALL completely empty, and near the bottom a large hand-ruled rectangular box drawn in pencil, also completely empty (the word RECOMMENDATION and anything written inside it are added later in code). A tiny gum-leaf doodle in the corner, soft morning light. No letters anywhere.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3388
+  },
+  {
+   "kind": "art",
+   "name": "mate-world-map",
+   "desc": "Mate's hand-drawn map of Earth for her report: a double-page spread of her notebook seen from above, filling the frame, with the whole world drawn in pencil and soft watercolour (green and ochre continents, pale blue seas), slightly naive and loving, a little gum leaf drawn where Australia is, a few pencil swirls in the oceans. NO place names, no labels, no dots, no lines between places (all added later in code). Warm lamplight.",
+   "ref": [
+    "mate-notebook-open.png"
+   ],
+   "n": 3389
+  }
+ ]
+}

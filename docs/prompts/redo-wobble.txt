@@ -1,0 +1,30 @@
+REDO LIST – motion consistency (3 candidates)
+
+Review the numbered cut frames beside the original sheets before redrawing. Attach the named original sheet for each item.
+Save each new sheet with the filename below. Keep the original sheets for comparison.
+
+SHARED RULES (every item):
+- Make one transparent 4 × 3 sheet of 12 equal cells. Read left to right, top to bottom.
+- Keep the original camera, pose progression and timing. Retain any intentional costume, prop or expression change in the brief.
+- Keep the character design, face, build, costume details, colours and line weight consistent from cell to cell.
+- Use the most consistent drawing in the reference sheet as the model for all 12 cells.
+- Keep planted feet anchored for standing actions and preserve the framing for close-ups.
+- For items marked LOOP, make the last frame flow into the first.
+- The reported fNN numbers refer to the cut-frame order. Locate those poses in the sheet if a cell was skipped during cutting.
+
+THE REDOS
+
+640 · 640_group_wide_sewer-dig_12f_v2.png  (motion) [LOOP]
+    Reference: 640_group_wide_sewer-dig_12f.png (docs/motion/ep2/640_group_wide_sewer-dig_12f.png)
+    Group, 1858: three navvies in shirtsleeves and caps digging with picks and shovels in a rhythm (draw the tools, not the ground), in place.
+    WHAT TO CORRECT: The left worker’s head and shirt and the middle worker’s cap change as the group snaps between the raised-pick and bent poses. Keep the same three faces, garments, builds and individual tools in the same order. Add in-betweens through f02–f03 and f05–f07 and carry the loop smoothly from f12 to f01.
+
+050 · 050_beryl_34R-perch_cackle_12f_v2.png  (motion)
+    Reference: 050_beryl_34R-perch_cackle_12f.png (docs/motion/ep1/050_beryl_34R-perch_cackle_12f.png)
+    Full uncontrollable kookaburra cackle: head thrown back, beak wide, wings out, body shaking (peak frames 5-8), then freezes, horrified.
+    WHAT TO CORRECT: Between f08 and f09 both spread wings snap flat against the body. Draw an intermediate wing fold, preserving the wing length, blue feather patches and cream chest throughout the laugh.
+
+658 · 658_beryl_34R-perch_thank-you_12f_v2.png  (motion)
+    Reference: 658_beryl_34R-perch_thank-you_12f.png (docs/motion/ep2/658_beryl_34R-perch_thank-you_12f.png)
+    Beryl perched gives a polite automatic little bow ("Thank you."), then freezes as she realises it was the wrong moment.
+    WHAT TO CORRECT: From f04 the beak shrinks into the expanding breast feathers and the standing bird turns into a ball. Keep the beak, legs, body proportions and blue wing patch visible through a small bow and embarrassed freeze.

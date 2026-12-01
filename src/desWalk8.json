@@ -1,0 +1,72 @@
+{
+ "w": 760,
+ "h": 700,
+ "ground": 680,
+ "cx": 380,
+ "frames": [
+  {
+   "k": 0,
+   "sole": 569,
+   "shirtX": 346.6,
+   "feetSpan": 264,
+   "headTop": 134,
+   "clipped": 0
+  },
+  {
+   "k": 1,
+   "sole": 570,
+   "shirtX": 796.3,
+   "feetSpan": 111,
+   "headTop": 134,
+   "clipped": 0
+  },
+  {
+   "k": 2,
+   "sole": 570,
+   "shirtX": 1304.8,
+   "feetSpan": 245,
+   "headTop": 134,
+   "clipped": 0
+  },
+  {
+   "k": 3,
+   "sole": 568,
+   "shirtX": 1807.5,
+   "feetSpan": 275,
+   "headTop": 136,
+   "clipped": 0
+  },
+  {
+   "k": 4,
+   "sole": 1197,
+   "shirtX": 331.3,
+   "feetSpan": 274,
+   "headTop": 137,
+   "clipped": 0
+  },
+  {
+   "k": 5,
+   "sole": 1197,
+   "shirtX": 792.6,
+   "feetSpan": 281,
+   "headTop": 137,
+   "clipped": 0
+  },
+  {
+   "k": 6,
+   "sole": 1197,
+   "shirtX": 1301.9,
+   "feetSpan": 287,
+   "headTop": 137,
+   "clipped": 0
+  },
+  {
+   "k": 7,
+   "sole": 1203,
+   "shirtX": 1808.4,
+   "feetSpan": 183,
+   "headTop": 131,
+   "clipped": 0
+  }
+ ]
+}

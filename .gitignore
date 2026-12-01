@@ -1,0 +1,9 @@
+node_modules
+out/
+*.log
+
+# Original ChatGPT sheets live in the Drive job folders (file name = sheet name); only cut frames are committed.
+docs/motion/**/*.png
+
+# Rendered previews: re-render any time; old ones are archived in the storyline.science repo.
+*.mp4

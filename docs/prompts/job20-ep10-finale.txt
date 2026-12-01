@@ -1,0 +1,447 @@
+JOB 20 – Episode 10 finale (Just a Sore Throat: Gumbowie) (99 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 10, the season finale, at home in Gumbowie: Mate catches Strep A (the violet bead-chain villain from Episode 1) through a scratch, and the crew cure her using everything they learned this season; Jayden's mum, Dr Mele Moala, the town GP, makes a house call. Items 2001-2004 are MODEL SHEETS (Mate's defending 'sap cells', Mate's illness stages, Dr Moala's house-call outfit, and penicillin): make them first and use them for every later item that names them. Whenever an item says Mate is unwell, match the illness sheet 2002 exactly. Mate has no mouth. Craig's glasses always stay on his head. Views: 34R-seated = sitting; 34R-lying = lying down; 34R-kneel = kneeling; 34R-perch = perched; 34R-ground = Beryl on the ground; wide = a small group. Gumbowie sets must match their JOB 10 and JOB 07 references exactly (same shed, yard, clinic and pod). No text or numbers anywhere, no brands.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+2001 · 2001_model_sap-cells.png  (model)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing), REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate's 'sap cells', her body's own defenders (invented for the show): small seed-shaped guards like tiny gumnuts and wattle seeds, warm green-gold with a soft glow, little gumnut eyes like Mate's, tiny leaf-like arms; brave but inexperienced. Same microscopic painterly style as the immune-cast reference, but clearly from Mate's world, not human. Draw a group of three from front, three-quarter and side; right third: four expressions (alert on patrol; confused, never seen this germ; scared and outnumbered; triumphant). No text.
+
+2002 · 2002_model_mate-unwell.png  (model)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate's illness sheet, so every later item shows the same stages: exactly Mate from her REFERENCE, full-body turnaround (front, three-quarter right, side, back) in her WORST state: leaves dull and browning at the edges, several missing, a brown stain spreading up one arm-branch from a small scratch in the bark, canopy drooping, eyes heavy. Right third: four head-and-canopy close-ups showing the stages: (1) well, green, one white blossom; (2) first day: brown leaf edges, two blossoms falling; (3) feverish: brown, drooping, eyes half closed; (4) recovering: fresh green leaves and a new white bud. She has no mouth.
+
+2003 · 2003_model_mele-housecall.png  (model)
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Costume variant of Dr Mele Moala, Jayden's mum and the town GP (exactly the face, hair, build and colouring of her REFERENCE model sheet; Tongan-Australian, early 40s): straight from an evening clinic, a plain teal scrubs top under an old knitted cardigan, dark trousers, comfortable shoes, stethoscope round her neck, reading glasses in her hair, carrying a well-worn black doctor's bag. Same four turnaround views. Right third: expressions: deadpan unflappable ('Right.'); dry kind smile; focused examining; firm ('Every dose.').
+
+2004 · 2004_model_penicillin.png  (model)
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing), the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Penicillin for a science beat (invented cartoon look, based on the real idea): tiny glowing golden molecules shaped like little square keys (a nod to the square ring in real penicillin), calm and purposeful, no faces or the smallest dot eyes; next to them, a Strep bead (as in the strep REFERENCE) shown mid-growth with scaffolding of its own wall under construction. Show the molecules from three angles and, in the right third, four small panels: a key drifting in; a key slotting into the wall scaffolding; the wall unable to close; the bead splitting open (a clean pop, no gore).
+
+2005 · 2005_mate-unwell_closeup_mouths.png  (mouths)
+    Reference: your saved image 2002 model sheet
+    Mate has NO MOUTH: an eyes-and-leaves acting chart while she is UNWELL (as 2002: browning leaves, drooping canopy). 12 identical close-up heads where ONLY the eyes and leaves change: 1 tired neutral; 2 polite 'very well, thank you' (eyes too wide, leaves drooping anyway); 3 wince; 4 feverish half-closed eyes; 5 confused, leaves sag further; 6 frightened; 7 sad, eyes lowered; 8 trying to be brave; 9 grateful, eyes soft; 10 one small green bud appearing; 11 warm, eyes soft; 12 tired neutral with BOTH EYES CLOSED (blink).
+
+2006 · 2006_des_34R_gargle_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des at a sink (not drawn), hoarse, takes a swig of salt water from a glass (draw it), tips his head back and gargles noisily, cheeks wobbling, then leans forward to spit into the unseen sink, cheerful.
+
+2007 · 2007_des_34R_cough-into-hand_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des coughs into his cupped right hand, two dry coughs, looks briefly at the hand, then lowers it to his side without a thought. Cheerful, hoarse.
+
+2008 · 2008_des_34R_steady-mate_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des reaches out with his right hand (the one he coughed into) and catches someone tall on his right by the arm-branch, steadying them through a sticking door, kind and practical, then lets go.
+
+2009 · 2009_des_34R_look-at-hand_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des slowly lifts his right hand and looks at his palm for a long time; his shoulders sink; quietly crushed ("I didn't wash"). Mouth closed.
+
+2010 · 2010_des_34R-seated_sit-against-door_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des sitting on the ground with his back against a closed door (not drawn), knees up, hat tipped back, talking to someone on the other side about hinges, small gestures with one hand. Patient and gentle. Loop. Mouth closed.
+
+2011 · 2011_des_34R_head-for-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des, determined, jams his hat on, grabs his toolbox-free hands into fists and strides two steps to his right toward an unseen door, then stops short, looking down at something in his way.
+
+2012 · 2012_des_34R_write-on-wall_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des writes on an unseen wall at chest height with a carpenter's pencil (draw it), slow and careful like a man marking a hinge, then underlines something twice, firmly.
+
+2013 · 2013_des_34R_wash-rinse-dry_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des rinses his hands under an unseen tap, shakes them once, and dries them carefully on a small towel (draw it), every finger, then folds the towel.
+
+2014 · 2014_des_34R_squint-sunrise_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des squints at a sunrise on his right, one hand shading his eyes, a slow satisfied nod ("Righto"). Mouth closed.
+
+2015 · 2015_des_closeup_sink-pause_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up at a tin sink, morning: Des looks at the tap (just below frame) for a long, long pause, jaw working; then a small decision in his eyes and he reaches down for it. Mouth closed.
+
+2016 · 2016_des_closeup_didnt-wash_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: Des looks down at his hand (below frame); his face falls slowly; moustache sags; he swallows; quietly devastated but not crying.
+
+2017 · 2017_des_closeup_lot-of-room_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: Des thinks for a long time, eyebrows working, then looks up with a small sincere half-smile, as if offering something big ("Lot of room in Gumbowie"). Mouth closed.
+
+2018 · 2018_mate_34R_scrape-bark_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate squeezing through a narrow, sticking doorway (not drawn) catches her arm-branch on its edge: a jolt, her leaves flinch, she looks at the small scratch in her bark, then lifts her eyes politely as if it's nothing.
+
+2019 · 2019_mate_34R_very-well_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate standing, unwell, insisting she's fine: a polite formal bow of her canopy, eyes too bright and wide, while one leaf droops and a brown-edged leaf drifts off. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2020 · 2020_mate_34R_blossoms-fall_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate standing still; two white blossoms loosen and fall from her canopy one after the other; she watches them drop, puzzled. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2021 · 2021_mate_34R-seated_fever-sit_12f.png  (motion) [LOOP]
+    Reference: your saved image 2002 model sheet
+    Mate sitting on an upturned crate (draw it), feverish: leaves trembling, canopy sagging, she sways slightly and steadies herself, eyes half closed. Loop. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2022 · 2022_mate_34R-lying_lie-fevered_12f.png  (motion) [LOOP]
+    Reference: your saved image 2002 model sheet
+    Mate lying on her side on a bed of folded hessian sacks (draw them), very ill, canopy spread on the sacks, slow breathing in her leaves, eyes flutter half open and close. Loop. Gentle, never frightening. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2023 · 2023_mate_34R_raise-leaf_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate, unwell, slowly raises one leafy hand to say "me", like a pupil answering a question, eyes tired but polite. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2024 · 2024_mate_34R_offer-notebook_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate, unwell, holds out her small notebook (draw it) with both hands to someone on her right, eyes serious, asking them to keep it. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2025 · 2025_mate_34R_talk-weak_12f.png  (motion) [LOOP]
+    Reference: your saved image 2002 model sheet
+    Mate talking loop while unwell (no mouth): small tired gestures of one leafy hand, eyes lifting and lowering, leaves stirring with each phrase. Loop. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2026 · 2026_mate_34R_dose-roots_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate, unwell, steps her root-feet carefully into a shallow saucer of water with medicine in it (draw the saucer) and stands still, eyes closing in relief as it soaks up into her. Gentle. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2027 · 2027_mate_34R_recover-stretch_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate, recovered (fresh green leaves, as stage 4 of her illness sheet), stretches her branches slowly up and out like waking up, leaves fluffing, eyes opening bright.
+
+2028 · 2028_mate_34R_drop-blossom_12f.png  (motion)
+    Reference: your saved image 2002 model sheet
+    Mate, well again, has one new white gum blossom that opens fully and gently drops from her canopy down to her right; she watches it fall, pleased.
+
+2029 · 2029_mate_34R_bloom-full_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate bursts into bloom all over: white gum blossoms popping open one after another across her whole canopy, eyes shining, leaves fluffing out with joy. Bigger than her usual small bloom.
+
+2030 · 2030_mate_34R_slide-report_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate slides her small notebook (draw it) carefully into a narrow slot in an unseen wall on her right, lets go, and steps back to wait, very still, leaves straight.
+
+2031 · 2031_mate_closeup_so-this-is-how_12f.png  (closeup)
+    Reference: your saved image 2002 model sheet
+    Close-up, unwell: Mate's eyes go distant, very quietly understanding something; a leaf falls past; her eyes close slowly and open again. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2032 · 2032_mate_closeup_confession_12f.png  (closeup)
+    Reference: your saved image 2002 model sheet
+    Close-up, unwell, at night: Mate tells a hard truth: eyes lowered, then lifted to look straight at the viewer, steady and frightened at once; her leaves go completely still on the last frame. Mate is UNWELL as in her illness sheet (2002): leaves browning at the edges, a brown stain spreading from a scratch on one arm-branch, eyes heavy.
+
+2033 · 2033_mate_closeup_pen-does-not-hover_12f.png  (closeup)
+    Reference: your saved image 2002 model sheet
+    Close-up, well again: Mate looks down at her notebook (only the top edge visible below), her pencil moving smoothly without stopping; her eyes soft and certain; a blossom opens.
+
+2034 · 2034_jayden_34R-kneel_draw-feed-bag_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden kneeling on the ground drawing on a flat hessian feed bag (draw the bag edge only) with a thick marker (draw it): sketches, marks a dot, looks up, marks another. Loop.
+
+2035 · 2035_jayden_34R-walk_carry-basin_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden walks in place carefully carrying a white enamel basin of water (draw it) with both hands, trying not to slop it.
+
+2036 · 2036_jayden_34R_take-notebook_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden takes a small notebook (draw it) from someone on his right with both hands, holds it to his chest, can't open it, looks down.
+
+2037 · 2037_jayden_closeup_proud-of-mum_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden watching his mum work off-screen to his right; he tries to keep a straight face and can't; a proud grin spreads. Mouth closed until the grin.
+
+2038 · 2038_jayden_closeup_are-we_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden, quiet, asks a question he's scared of the answer to: eyebrows up, eyes searching, he swallows. Mouth slightly open in frames 5-8 ("Are we?").
+
+2039 · 2039_beryl_34R-perch_brave-say_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched: she shuffles forward to the very edge of her perch, lifts her head, beak set, and speaks out bravely (beak opening in frames 4-9), then shrinks a little but stays where she is.
+
+2040 · 2040_beryl_34R-ground_peck-dot_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl standing on the ground hops forward and taps her beak down on a flat surface to make a dot, hops to the side and taps again, careful and serious.
+
+2041 · 2041_beryl_closeup_neighbours_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: Beryl, very small and hopeful, eyes shining, feathers fluffing up slowly with a shy smile in her eyes ("I'd have neighbours"). Beak barely parted.
+
+2042 · 2042_craig_34R_set-down-treasure_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig sitting: opens his mint tin (draw it), takes out one small treasure (a tiny pale object pinched in his claws), sets it down carefully on an unseen bench to his right, closes the tin, turns and walks off. Unhurried.
+
+2043 · 2043_craig_34R_catch-blossom_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig sitting, looking up: a white gum blossom (draw it) drifts down into his upturned paw; he looks at it, opens his mint tin (draw it), puts the blossom in, closes it (click).
+
+2044 · 2044_craig_closeup_not-a-tourist_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: Craig's sleepy eyes open properly for once; he looks straight ahead and says one short line (mouth moves in frames 5-8: "You're not a tourist."), then holds the look, gentle, glasses on his head.
+
+2045 · 2045_craig_closeup_eye-stays-open_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: Craig dozing; one eye opens, looks, and this time stays open; the other opens too; a very small contented look. Glasses on his head.
+
+2046 · 2046_mele_34R-walk_walk-bag_12f.png  (motion) [LOOP]
+    Reference: your saved image 2003 model sheet
+    Dr Mele Moala (house-call costume 2003) walk cycle in place carrying her black doctor's bag, brisk, unflappable.
+
+2047 · 2047_mele_34R_swab-throat_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) in blue gloves gently swabs the back of a tall person's throat on her right with a long cotton swab (draw it), quick and practised, then slides the swab into a tube (draw it).
+
+2048 · 2048_mele_34R_swab-scratch_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) in gloves bends slightly and dabs a swab (draw it) very gently along a scratch on an unseen branch at waist height on her right, kind and careful.
+
+2049 · 2049_mele_34R_read-test_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) holds up a small white rapid-test cassette (draw it), watches it, tilts it to the light, a short nod: positive.
+
+2050 · 2050_mele_34R_show-plate_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) lifts a round petri dish (draw it: red agar with small colonies) up to the light, studies it, then shows it to the people on her right.
+
+2051 · 2051_mele_34R_unpack-box_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) opens her bag (draw it), takes out a small white medicine box and a bottle with an oral syringe (draw them, no words), and sets them out neatly on an unseen bench.
+
+2052 · 2052_mele_34R_dose-rules_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) raises one finger, firm and clear, counting off rules on her fingers, then points down at a bench for emphasis. Mouth closed.
+
+2053 · 2053_mele_34R_pour-dose_12f.png  (motion)
+    Reference: your saved image 2003 model sheet
+    Dr Moala (2003) measures liquid medicine into an oral syringe (draw it) from a small bottle (draw it), checks the line at eye level, and squeezes it into a shallow saucer at waist height.
+
+2054 · 2054_mele_closeup_right_12f.png  (closeup)
+    Reference: your saved image 2003 model sheet
+    Close-up: Dr Moala (2003) looks up at something very tall and very strange (a talking sapling), blinks once, completely unflappable, a tiny deadpan nod ("Right."). Mouth closed except a short word in frames 6-7.
+
+2055 · 2055_mele_closeup_course-you-are_12f.png  (closeup)
+    Reference: your saved image 2003 model sheet
+    Close-up: Dr Moala (2003) sees her patient raise a leaf; a dry, kind half-smile spreads ("Course you are.").
+
+2056 · 2056_mele_closeup_close-enough_12f.png  (closeup)
+    Reference: your saved image 2003 model sheet
+    Close-up: Dr Moala (2003) explains something gently and seriously to her patient, eyes kind and level; she takes off her reading glasses at the end. Mouth closed.
+
+2057 · 2057_group_wide_crew-dawn-chorus_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group at dawn: Jayden laughing, Des trying to laugh along and wheezing happily, Craig sitting, Mate blooming, Beryl perched on the verandah rail cackling with her head thrown back. Joyful, all together. Loop.
+
+2058 · 2058_group_wide_crew-round-bed_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group at night, seen from behind and the side: Des, Jayden, Beryl (on Jayden's shoulder) and Craig gathered quietly round a low bed of hessian sacks (draw the edge) looking down at it; small worried fidgets. Loop.
+
+2059 · 2059_strep_34R_link-up_12f.png  (motion)
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing)
+    Strep beads (as the strep REFERENCE) floating loose snap together one by one into a chain, the leader bead at the front grinning as the chain grows.
+
+2060 · 2060_strep_34R_burst_12f.png  (motion)
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing), your saved image 2004 model sheet
+    A single Strep bead (strep REFERENCE) tries to grow and split, but its wall won't close (tiny golden keys stuck in it, as the penicillin sheet 2004); it swells, wobbles and pops open cleanly into harmless fragments. Cartoon, no gore.
+
+2061 · 2061_strep_34R_invade-sap_12f.png  (motion) [LOOP]
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing)
+    The Strep chain (REFERENCE) pushes into green-gold sap, winding forward in place like a snake, the leader smug and leering. Loop.
+
+2062 · 2062_sapcell_34R_confused_12f.png  (motion)
+    Reference: your saved image 2001 model sheet
+    Two sap cells (2001) meet something new: they stop, lean in, look at each other, shrug their little leaf arms. They have never seen it before.
+
+2063 · 2063_sapcell_wide_outnumbered_12f.png  (motion)
+    Reference: your saved image 2001 model sheet
+    A small group of sap cells (2001) back away together, eyes wide, as something bigger looms on their right.
+
+2064 · 2064_sapcell_34R_mop-up_12f.png  (motion)
+    Reference: your saved image 2001 model sheet
+    A sap cell (2001) charges forward and wraps itself around a small broken violet bead, swallows it, and puffs up proudly.
+
+2065 · 2065_sapcell_34R_pin-poster_12f.png  (motion)
+    Reference: your saved image 2001 model sheet
+    A sap cell (2001) pins a brand-new blank WANTED poster (draw it: a picture of a violet bead chain, no words) onto an unseen wall, smooths it down, and steps back proudly.
+
+2066 · 2066_penicillin_wide_drift-in_12f.png  (motion) [LOOP]
+    Reference: your saved image 2004 model sheet
+    A small stream of penicillin keys (2004) drifting in from the left through liquid, glowing gold, steady and calm. Loop.
+
+2067 · 2067_penicillin_34R_jam-wall_12f.png  (motion)
+    Reference: your saved image 2004 model sheet, the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing)
+    A penicillin key (2004) floats up to a Strep bead's wall scaffolding and slots neatly into it, jamming it; the builder pieces stop.
+
+2068 · 2068_bg_micro-mate-scratch.png  (bg)
+    Reference: REFERENCE – micro-scalpel-cliff.jpg (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Microscopic world: the small scratch in Mate's bark seen as a deep canyon in grey-brown bark, layers of pale green living wood exposed at the bottom, beads of amber sap glistening; soft green light from above. No germs drawn.
+
+2069 · 2069_bg_micro-mate-sap.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Microscopic world inside Mate: flowing green-gold sap channels like wooden pipes and tunnels of living plant cells, warm glowing light, quite unlike human blood. Calm and alien. No characters.
+
+2070 · 2070_bg_micro-mate-sap-bare-wall.png  (bg)
+    Reference: the saved image 1126_bg_micro-wanted-wall.png in the folder JOB 11 (make that job's item first if it is missing), REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    Inside Mate's sap (same world as her sap channels): a long smooth wall where, in a human body, wanted posters would hang; here it is completely bare, with a few empty pins. Quiet and a little lonely. No characters.
+
+2071 · 2071_bg_micro-mate-sap-penicillin.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    The same sap channels inside Mate but flooded with a gentle golden glow as medicine arrives, motes of gold light drifting along the flow, hopeful. No characters.
+
+2072 · 2072_bg_agar-plate-closeup.png  (bg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close insert: a round petri dish of red blood agar on a shed workbench, many small pale colonies each with a clear halo around it, a desk lamp lighting it from the side, the shed blurred behind.
+
+2073 · 2073_bg_shed-inside-night.png  (bg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Inside Des's shed at night (same shed as the reference): a low bed of folded hessian sacks on the floor by the workbench, a battery camping lantern as the one warm light, a blanket, a glass of water, the pod door dark at the back. Quiet and caring. Clear floor around the bed.
+
+2074 · 2074_bg_shed-inside-evening.png  (bg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Inside Des's shed at dusk (same shed as the reference): the sickbed of folded hessian sacks by the workbench, the lantern just lit, the last orange daylight through the gaps in the iron and the open door, the pod door at the back. Clear floor in the middle where a doctor can stand with her bag.
+
+2075 · 2075_bg_shed-bench-closeup.png  (bg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close insert of Des's workbench in the shed, day: a clear patch of worn wooden bench in the middle (where small treasures will be set down), jars of screws and a vice at the edges, warm dusty light through gaps in the iron.
+
+2076 · 2076_bg_shed-door-wash-station.png  (bg)
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references'), REFERENCE – lime-basin.png (in the folder '0 · Shared references')
+    Outside Des's shed door in the afternoon: the corrugated-iron wall and wooden door, a homemade hand-wash station beside it (a white enamel basin on an old wooden stand, a jug, a bar of soap, a hand towel on a nail), a blank sheet of paper pinned up beside the basin, red dirt and long shadows. Clear ground in front of the door where someone can sit.
+
+2077 · 2077_bg_shed-wall-dose-closeup.png  (bg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close insert of a section of the shed's inside wall (old timber lining boards): ten neat boxes drawn in carpenter's pencil in a row, the first few ticked, two firm pencil lines underneath; no numbers or words. Warm lantern light.
+
+2078 · 2078_bg_verandah-feedbag-topdown.png  (bg)
+    Reference: REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    Looking straight down at the verandah boards: a flat hessian feed bag laid out with a simple marker drawing of Des's yard on it (shed, house, dunny, gum tree, pod as shapes, a dotted path, no words), a thick marker beside it. Morning light.
+
+2079 · 2079_bg_notebook-dry-forest.png  (bg)
+    Reference: REFERENCE – mate-notebook-open.png (in the folder '0 · Shared references'), the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close insert: the back pages of Mate's small notebook lying open on a bench: on the left page, a careful pencil drawing of a dry, leafless forest under a huge pale sun, cracked ground, a few bare trees like Mate's people; on the right page a heading line and a list of short ruled lines with no readable words. Lantern light. Quiet and sad.
+
+2080 · 2080_bg_notebook-recommendation-page.png  (bg)
+    Reference: REFERENCE – mate-notebook-open.png (in the folder '0 · Shared references')
+    Close insert: a page of Mate's notebook with a ruled box drawn near the bottom, the box empty, ruled lines above with soft grey scribble-lines (no readable words), morning light; room for writing to be added in code.
+
+2081 · 2081_bg_pod-slot-closeup.png  (bg)
+    Reference: the saved image 715_bg_pod-interior.png in the folder JOB 07 (make that job's item first if it is missing)
+    Close insert inside the crashed pod (same interior as the reference): a narrow slot in a curved organic-metal wall, two small round indicator lights beside it (both dark), soft blue interior glow. No text.
+
+2082 · 2082_bg_gumtree-dawn-branch.png  (bg)
+    Reference: the saved image 1009_bg_yard-dawn.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dawn in Des's yard: a big gum tree branch crossing the frame at mid-height (an empty perch for kookaburras), pink and gold sky, mist on the paddocks, the shed roof below. No birds or animals drawn.
+
+2083 · 2083_bg_clinic-fridge-night.png  (bg)
+    Reference: the saved image 1006_bg_clinic-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    The Gumbowie clinic at night (same room as the reference): a corner with a tall glass-fronted vaccine fridge glowing softly, a sink, a closed blind, the room dark except the fridge's cool light. Flat top of the fridge clear. No people or animals.
+
+2084 · 2084_fg_shed-doorframe-night.png  (fg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Foreground: the left and right edges of the shed's wooden doorframe and corrugated-iron wall at night, warm lantern light spilling from inside, everything in the middle transparent.
+
+2085 · 2085_fg_dawn-gum-leaves.png  (fg)
+    Reference: the saved image 1009_bg_yard-dawn.png in the folder JOB 10 (make that job's item first if it is missing)
+    Foreground: gum leaves and a twig hanging down along the top edge of the frame, backlit pink and gold by the dawn, slightly out of focus.
+
+2086 · 2086_fg_bench-edge.png  (fg)
+    Reference: the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Foreground: the near edge of Des's workbench along the bottom of the frame with a vice, a coffee tin of pencils and a rag, slightly out of focus.
+
+2087 · 2087_prop_rapid-test.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A small white plastic rapid antigen test cassette with a window showing two coloured lines (positive), no words or logos.
+
+2088 · 2088_prop_swab-and-tube.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A long sterile cotton throat swab and its clear plastic tube with a coloured cap, side by side, no labels.
+
+2089 · 2089_prop_agar-plate.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A round clear petri dish of red blood agar with many small pale colonies, each with a clear halo, seen from slightly above.
+
+2090 · 2090_prop_penicillin-kit.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A plain white medicine box (no words or logos), a small brown bottle of liquid penicillin and an oral dosing syringe, as one neat group.
+
+2091 · 2091_prop_thermometer.png  (prop)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    A plain white digital thermometer with a blank grey screen (no numbers), held at an angle as if being used like a pen.
+
+2092 · 2092_prop_feed-bag-map.png  (prop)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    A hessian feed bag laid flat with a simple black marker drawing of a yard (shed, house, tree and door as shapes, a dotted path) and a cluster of small dots stacked near the door shape. No words.
+
+2093 · 2093_prop_doctors-bag.png  (prop)
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    A well-worn black leather doctor's bag, open a little, a stethoscope tucked in the top.
+
+2094 · 2094_prop_soap-towel.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A worn bar of plain soap on a tin dish and a small folded hand towel beside it.
+
+2095 · 2095_prop_mate-blossom.png  (prop)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    A single fresh white gum blossom (fluffy white stamens, a small green cap), small enough to fit in a mint tin.
+
+2096 · 2096_prop_koala-vaccine-fridge.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The show's sleepy koala cameo: a small grey koala curled up fast asleep, eyes shut, lying flat along the top of a short section of a white fridge top (draw just the fridge top edge). Never awake.
+
+2097 · 2097_art_thumb-ep10-sore-throat.png  (art)
+    Reference: your saved image 2002 model sheet, the saved image 1008_bg_shed-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Thumbnail key art A: Mate, wilting and unwell (as her illness sheet: browning leaves, drooping canopy, heavy eyes), holding a thermometer like a pen to her notebook, a soft glow on her from the shed lantern; she is in the right half, big and clear. Leave the LEFT THIRD empty and dark for words.
+
+2098 · 2098_art_thumb-ep10-old-enemy.png  (art)
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing), your saved image 2002 model sheet
+    Thumbnail key art B: the violet Strep chain (its REFERENCE) coiled huge and smug across the top of the frame, looming over a small worried Mate (unwell, as 2002) below. High contrast, readable at phone size. Leave the BOTTOM-LEFT corner empty for words.
+
+2099 · 2099_art_thumb-ep10-dawn.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), the saved image 1009_bg_yard-dawn.png in the folder JOB 10 (make that job's item first if it is missing)
+    Thumbnail key art C (season finale): the whole crew on Des's verandah at dawn, Mate in full bloom in the middle, Beryl cackling on the rail, Jayden laughing, Des squinting at the sunrise, Craig with one eye open; pink-gold sky. Warm, joyful. Leave the TOP QUARTER (sky) empty for words.

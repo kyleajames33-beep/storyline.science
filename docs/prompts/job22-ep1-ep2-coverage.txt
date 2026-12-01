@@ -1,0 +1,421 @@
+JOB 22 – Episode 1 and 2 extra coverage (Vienna 1847, London 1854) (94 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Extra coverage for the first two episodes: reverse angles, inserts, foreground layers, props, extras' actions and crowds that the animatics still need. Episode 1 is Semmelweis at the Vienna General Hospital, 1847; Episode 2 is John Snow and the Broad Street pump, Soho, 1854. Cast references: C1/C2 Semmelweis, C3 Anna, C4 Kolletschka, C5 the 1847 cast (doctor, student, senior physician, nurse, midwife, priest), C6 John Snow, C7 the 1854 cast (Whitehead, Lizzie, chairman, official, workman), C8 the sleeping koala cameo, plus single hist-* stills of the extras. Every new angle of an existing set must look like the SAME place as its plate reference (*.jpg): same architecture, materials, lamps and colours. Views: 34R = three-quarter facing right; front = facing the viewer; turn = turning on the spot; 34R-walk = walk cycle in place; 34R-seated = sitting in the named chair; trolley = lying on the hospital trolley; wide = a small group; cameo = the koala on the named object. Keep it family-friendly: illness only through pale faces, nothing under sheets, no bodies, no gore.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+2201 · 2201_doctor_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – hist-doctor.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    The young Clinic 1 doctor who hurries past drying his hands on his coat (cast sheet REFERENCE and hist-doctor), mouth chart. Polite, rushed, a bit baffled. Cell 11 is a puzzled polite smile.
+
+2202 · 2202_official_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – hist-official.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    The 1854 government OFFICIAL in the fine waistcoat (cast sheet: the grey man with the book; hist-official), mouth chart. Pompous and pleased with himself. Cell 11 is a smug, satisfied closed-mouth smile.
+
+2203 · 2203_semmelweis-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Ignaz Semmelweis mouth chart, FRONT view (facing the viewer) instead of three-quarter, for reverse-angle dialogue. Tired, intense eyes, dark frock coat and cravat. Cell 11 is a rare small relieved smile.
+
+2204 · 2204_snow-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow mouth chart, FRONT view (facing the viewer) instead of three-quarter, for reverse-angle dialogue. Calm, patient, serious. Cell 11 is a very small, warm smile.
+
+2205 · 2205_anna_trolley_trolley-ride_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references'), REFERENCE – prop-hospital-trolley.png (in the folder '0 · Shared references')
+    Anna (heavily pregnant, plain nightgown and grey shawl) half sitting up on a wooden 1847 hospital trolley with a thin mattress (DRAW the trolley exactly like prop-hospital-trolley, same position every frame), being wheeled along: she sways gently with the motion, clutching her shawl, frightened eyes on something ahead. Loop.
+
+2206 · 2206_anna_trolley_trolley-grab_12f.png  (motion)
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references'), REFERENCE – prop-hospital-trolley.png (in the folder '0 · Shared references')
+    Anna on the same wooden hospital trolley (draw it, same every frame): she sees the Clinic 1 door ahead, panics, twists and reaches out to grab the arm of someone walking beside her on the right (only her hand gripping air), pleading (mouth open in frames 6 to 10: "Not that one. Please."), then sinks back as the trolley keeps going.
+
+2207 · 2207_nurse_34R-walk_push-trolley_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-nurse.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references'), REFERENCE – prop-hospital-trolley.png (in the folder '0 · Shared references')
+    The 1847 ward nurse (grey dress, white apron and cap; hist-nurse) walking in place pushing an empty wooden hospital trolley (draw it like prop-hospital-trolley), one full stride, brisk and businesslike, eyes ahead.
+
+2208 · 2208_semmelweis_34R_listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Semmelweis listening loop: hands clasped behind his back, head slightly bowed, intense eyes on the speaker, one slow blink, a tiny nod. Mouth closed.
+
+2209 · 2209_semmelweis_34R_scrub-hands_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), REFERENCE – C2 Semmelweis poses.png (in the folder '0 · Shared references')
+    Semmelweis demonstrates hand-washing at an unseen basin of chlorinated lime at waist height to his right (do NOT draw the basin): sleeves pushed up, a hard, thorough scrub, fingers, nails, backs of hands, wrists, jaw set, as if to say 'like this'. Loop.
+
+2210 · 2210_semmelweis_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Semmelweis turns on the spot from his three-quarter-right pose to FACE THE VIEWER (frames 9 to 12 hold the front view), coat tails swinging and settling, a weary intensity.
+
+2211 · 2211_semmelweis_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Semmelweis FRONT view facing the viewer: talking loop, urgent but controlled, one hand opening toward the viewer, the other tapping his own palm (making a point). Mouth closed.
+
+2212 · 2212_semmelweis_34R-walk_walk-bag_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), REFERENCE – C2 Semmelweis poses.png (in the folder '0 · Shared references')
+    Semmelweis leaving Vienna: walk cycle in place, one full stride, carrying a worn leather travel bag (draw it) in one hand, a long coat and hat on, head down, shoulders heavy.
+
+2213 · 2213_semmelweis_34R-seated_seated-write-angry_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), REFERENCE – C2 Semmelweis poses.png (in the folder '0 · Shared references')
+    Semmelweis seated at a small wooden writing desk (draw the desk and chair, same every frame), writing a furious letter with a dip pen: hard fast strokes, dips the pen, scratches out a line, keeps going, jaw clenched. Loop.
+
+2214 · 2214_kolletschka_34R_idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C4 Kolletschka.png (in the folder '0 · Shared references')
+    Professor Kolletschka (warm, grey beard, laugh lines, sleeves rolled): standing idle loop, relaxed and kindly, small breath, one blink, a half smile.
+
+2215 · 2215_kolletschka_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C4 Kolletschka.png (in the folder '0 · Shared references')
+    Kolletschka walk cycle in place, one full stride, an easy, friendly professor's stroll, sleeves rolled, hands loose.
+
+2216 · 2216_midwife_34R-walk_walk-linen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-midwife.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    A Clinic 2 midwife (plump, kind, blue dress, white apron; hist-midwife) walk cycle in place carrying a neat folded stack of clean white linen (draw it), one full stride, calm and capable.
+
+2217 · 2217_midwife_34R_idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-midwife.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    The Clinic 2 midwife standing by her ward door: idle loop, hands on hips, calm, a small warm smile, one blink.
+
+2218 · 2218_senior_34R-seated_seated-scoff_12f.png  (motion)
+    Reference: REFERENCE – hist-senior.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    The stern Senior Physician seated in a high-backed carved chair (draw it, same every frame): leans back, a disbelieving scoff, eyebrows up, one hand flicks dismissively, he looks around the table for agreement.
+
+2219 · 2219_group_wide_students-climb_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-student.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Group, BACK VIEW: three or four 1847 medical students in dark coats climbing a stone staircase away from the viewer (draw just the steps under their feet), chatting, wiping their hands on their coats as they go. Walk-up cycle in place, one full stride. Faces not visible.
+
+2220 · 2220_group_wide_doctors-queue-basin_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-doctor.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references'), REFERENCE – prop-lime-basin.png (in the folder '0 · Shared references')
+    Group, three-quarter right: three 1847 doctors in frock coats queue at a basin on a stand (draw the basin like prop-lime-basin), grumbling: the front one scrubs reluctantly, the next taps his foot and checks a pocket watch, the third rolls his eyes. Loop.
+
+2221 · 2221_group_wide_women-street_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Group, three-quarter right, night: two or three young 1840s Viennese women in shawls and long skirts, one heavily pregnant, walking slowly together along a street, the others supporting her arm, worried glances back over their shoulders (away from the hospital). Walk cycle in place. Respectful, never gruesome.
+
+2222 · 2222_koala_cameo_sleep-rail_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C8 Koala cameo.png (in the folder '0 · Shared references')
+    The cameo koala ASLEEP hugging a brass ward curtain rail (draw the short section of rail and curtain rings, same every frame) exactly as in the koala reference: a slow sleeping-breath loop, one ear twitches in frames 6 to 7, eyes stay shut the whole time. The koala NEVER wakes.
+
+2223 · 2223_group_wide_workhouse-queue_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Group, three-quarter right: a queue of four 1854 workhouse inmates in plain grey institutional clothes waiting at a well with a wooden bucket, healthy and patient, shuffling forward slightly, one drinks from a ladle. Loop. Faces kind, no caricature.
+
+2224 · 2224_group_wide_pump-crowd_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Group, three-quarter right, foggy dawn: five or six 1854 Londoners (shawls, caps, aprons, a child with a jug) gathered round an unseen street pump, waiting their turn with buckets and jugs, chatting, shifting their weight. Loop.
+
+2225 · 2225_snow_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Dr John Snow FRONT view facing the viewer: calm, precise talking loop, one hand making small exact gestures at chest height. Mouth closed.
+
+2226 · 2226_snow_34R_look-up_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Snow bent over an unseen table writing; he pauses, slowly lifts his head and looks up at someone in front of him over the top of the work, a level, assessing look; holds.
+
+2227 · 2227_snow_34R_slide-letter_12f.png  (motion)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Snow bends and very gently slides a folded letter (draw the letter) out from under something heavy at waist height to his right (not drawn), careful not to wake it, straightens and looks at the letter.
+
+2228 · 2228_snow_34R_microscope_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Snow bent over a small brass 1850s microscope on an unseen table (draw the microscope), one eye to the eyepiece, adjusting the focus wheel slowly, frowning slightly. Loop.
+
+2229 · 2229_whitehead_34R_listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hist-whitehead.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Reverend Whitehead listening loop: earnest, anxious, his list of names held to his chest, eager small nods. Mouth closed.
+
+2230 · 2230_chairman_34R-seated_seated-vote-call_12f.png  (motion)
+    Reference: REFERENCE – hist-chairman.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    The stout Board chairman (purple coat, gold waistcoat) in his red leather armchair (draw it): straightens, raises one hand to call the vote ("Those in favour?"), looks round the room expectantly, eyebrows up, lowers the hand.
+
+2231 · 2231_group_wide_board-vote_12f.png  (motion)
+    Reference: REFERENCE – hist-member.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Group, three-quarter right: four parish Board guardians in 1854 suits seated in a row of leather chairs (draw the chair backs): nobody moves, then the one at the end slowly raises his hand, then another, then a third reluctantly, then they hold.
+
+2232 · 2232_londoner_34R_close-shutter_12f.png  (motion)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    An 1854 Soho shopkeeper (shirtsleeves, waistcoat, apron) swings a wooden window shutter closed with a bang (draw the shutter panel), then bolts it and hurries out of frame left. Grim, quick.
+
+2233 · 2233_londoner_34R-walk_shawl-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    An 1854 Soho woman in a dark shawl and bonnet, a covered basket on her arm, walk cycle in place, one full stride, hurrying, the shawl held over her nose and mouth against the smell.
+
+2234 · 2234_group_wide_parliament-noses_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Group, three-quarter right: three 1858 Members of Parliament in top hats and frock coats standing by tall windows hung with damp sheets, each pressing a handkerchief to his nose, one fanning the air, one gagging politely. Loop. Comic, not gross.
+
+2235 · 2235_koala_cameo_sleep-portrait_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – C8 Koala cameo.png (in the folder '0 · Shared references')
+    The cameo koala ASLEEP draped over the top edge of a big gilt-framed portrait (draw the top part of the gold frame, same every frame) exactly as in the koala reference: sleeping-breath loop, one paw dangling, eyes shut the whole time. The koala NEVER wakes.
+
+2236 · 2236_semmelweis_closeup_first-smile_12f.png  (closeup)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references')
+    Close-up: Semmelweis, tired and serious, slowly breaks into a real smile at his old friend (the first time we see him smile): eyes warm, cheeks lift. Mouth closed. Ends smiling.
+
+2237 · 2237_kolletschka_closeup_laugh_12f.png  (closeup)
+    Reference: REFERENCE – C4 Kolletschka.png (in the folder '0 · Shared references')
+    Close-up: Kolletschka laughs warmly: head tips back, eyes crinkle, beard shakes (mouth open frames 4 to 9), then he settles into a kindly grin.
+
+2238 · 2238_senior_closeup_scoff_12f.png  (closeup)
+    Reference: REFERENCE – hist-senior.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Close-up: the stern Senior Physician: a cold, amused scoff, one eyebrow rises, lips purse, he looks down his nose. Ends smug.
+
+2239 · 2239_doctor_closeup_puzzled_12f.png  (closeup)
+    Reference: REFERENCE – hist-doctor.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Close-up: the young Clinic 1 doctor, stopped in his tracks: polite confusion, a slow blink, head tilts ("...Good evening, mate?"), mouth open briefly in frames 5 to 8.
+
+2240 · 2240_anna_closeup_you-stayed_12f.png  (closeup)
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references')
+    Close-up: Anna in bed in the morning, alive and tired, holding her swaddled newborn (only the top of the bundle visible at the bottom of the cell): she looks up from the baby toward someone on her right, eyes wet and grateful, a soft smile. Mouth closed.
+
+2241 · 2241_snow_closeup_warmth_12f.png  (closeup)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references')
+    Close-up: Snow, usually guarded, looks at someone and for the first time his face softens: eyes warm, a tiny nod, the corner of his mouth lifts. Mouth closed.
+
+2242 · 2242_chairman_closeup_pompous-sniff_12f.png  (closeup)
+    Reference: REFERENCE – hist-chairman.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Close-up: the Board chairman lifts his chin and takes a long, meaningful sniff of the air, eyes half closed as if tasting it, then a satisfied, superior look.
+
+2243 · 2243_official_closeup_triumph_12f.png  (closeup)
+    Reference: REFERENCE – hist-official.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Close-up: the official looks up from his report, beaming, eyebrows high, waiting for applause; holds; his smile slowly stiffens when none comes.
+
+2244 · 2244_lizzie_closeup_cold-water_12f.png  (closeup)
+    Reference: REFERENCE – hist-lizzie.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    Close-up: Lizzie (bonnet, patched dress) sips cold water from her cupped hand, eyes close with pleasure, she wipes her mouth on her sleeve and grins.
+
+2245 · 2245_bg_clinic2-ward.png  (bg)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references')
+    The Clinic 2 ward (the midwives' ward), Vienna General Hospital, 1847, night: the same long ward architecture as the Clinic 1 ward reference (iron beds, tall windows, stone floor), but calmer and cosier: clean folded linen, a midwife's table with a lamp and a jug, curtains half drawn. One warm oil lamp on the table is the light. Clear floor in the lower middle.
+
+2246 · 2246_bg_clinic2-door-closeup.png  (bg)
+    Reference: REFERENCE – corridor.jpg (in the folder '0 · Shared references'), REFERENCE – corridor-brass-closeup.jpg (in the folder '0 · Shared references')
+    Close-up of the Clinic 2 door in the same 1847 hospital corridor as the reference: tall wooden door, warm lamplight glowing from the gap beneath, polished brass handle and hinges, scrubbed floor tiles. Feels safe. The one light is the warm glow under the door.
+
+2247 · 2247_bg_morgue-door-corridor.png  (bg)
+    Reference: REFERENCE – morgue.jpg (in the folder '0 · Shared references'), REFERENCE – morgue-door-hinge-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – stairwell-up.jpg (in the folder '0 · Shared references')
+    The corridor SIDE of the morgue door, 1847: a heavy old wooden door with big brass strap hinges at the bottom of a stone stair, the stair leading up out of frame on the left (to the wards). One wall lamp. Clear floor in front of the door.
+
+2248 · 2248_bg_morgue-instruments-closeup.png  (bg)
+    Reference: REFERENCE – morgue.jpg (in the folder '0 · Shared references'), REFERENCE – morgue-reverse.jpg (in the folder '0 · Shared references')
+    Insert: the edge of the morgue's stone teaching slab, a white sheet draped over it (nothing visible beneath, just folds), a tray of 1840s instruments (scalpels, probes) and a folded cloth beside it. One lantern from the upper left. No body, no blood.
+
+2249 · 2249_bg_basin-closeup.png  (bg)
+    Reference: REFERENCE – ward-door-basin-dawn.jpg (in the folder '0 · Shared references'), REFERENCE – prop-lime-basin.png (in the folder '0 · Shared references')
+    Insert: a basin of chlorinated lime solution on a wooden stand beside the Clinic 1 door, 1847: cloudy water, a nail brush on the rim, a folded towel hanging from the stand, a blank paper sign pinned above (no writing). Dawn light from a window on the left.
+
+2250 · 2250_bg_grandroom-window.png  (bg)
+    Reference: REFERENCE – grandroom.jpg (in the folder '0 · Shared references'), REFERENCE – grandroom-table-closeup.jpg (in the folder '0 · Shared references')
+    A second angle of the grand room (the physicians' meeting room), 1847: a tall window with heavy curtains, rain on the glass, the end of the long polished table with Semmelweis's papers spread on it, empty chairs pushed back. Cold grey window light. Lonely.
+
+2251 · 2251_bg_hospital-courtyard-day.png  (bg)
+    Reference: REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The Vienna General Hospital, 1847, by day: a big plain courtyard of long pale yellow-ochre buildings with rows of windows, a tree, gravel paths, a carriage gate. Overcast morning light. Clear ground in the lower middle.
+
+2252 · 2252_bg_vienna-street-night.png  (bg)
+    Reference: REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    A Vienna street outside the hospital walls at night, 1847: cobbles, the hospital's long wall with a lit gate in the distance, shuttered houses, one gas lamp the only light, a stone step and doorway. Lonely and cold. Clear ground in the lower middle.
+
+2253 · 2253_bg_gates-open.png  (bg)
+    Reference: REFERENCE – gates.jpg (in the folder '0 · Shared references'), REFERENCE – gates-lock-closeup.jpg (in the folder '0 · Shared references')
+    EXACTLY the same asylum gates as the reference, same camera, same rain and lamp, but with the iron gates standing OPEN toward the viewer (so code can animate them closing). No people.
+
+2254 · 2254_bg_stairwell-down.png  (bg)
+    Reference: REFERENCE – stairwell-up.jpg (in the folder '0 · Shared references'), REFERENCE – morgue-reverse.jpg (in the folder '0 · Shared references')
+    Reverse of the reference stairwell: from the TOP of the stone stairs looking DOWN toward the morgue level, a wall lamp below lighting the steps, the iron rail, shadows. Clear landing in the lower middle.
+
+2255 · 2255_bg_shed-reverse.png  (bg)
+    Reference: REFERENCE – shed.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    Des's shed from the OPPOSITE angle: looking out from beside the pod's wooden door toward the shed's open doorway, sunny dusty orange Gumbowie yard beyond, tools on the walls, the workbench. Warm afternoon light through the doorway. Clear floor in the lower middle.
+
+2256 · 2256_bg_pod-door-open-vienna.png  (bg)
+    Reference: REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references')
+    The same pod door close-up as the reference (old wooden door on the battered pod in Des's shed), but standing OPEN, and through it a long gaslit 1847 hospital corridor with cold blue air and candle glow. Matches the London version in framing.
+
+2257 · 2257_bg_micro-finger-nick.png  (bg)
+    Reference: REFERENCE – micro-fingertip-ridges.jpg (in the folder '0 · Shared references'), REFERENCE – micro-scalpel-cliff.jpg (in the folder '0 · Shared references')
+    Microscopic world: the skin of a fingertip with a fresh tiny cut as a deep narrow canyon between ridged skin plains, soft pink-red glow at the bottom (no gore), the scalpel's edge just leaving at the top of frame. Same micro style as the references. No germs.
+
+2258 · 2258_bg_micro-wound-tissue.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), REFERENCE – micro-fingertip-ridges.jpg (in the folder '0 · Shared references')
+    Microscopic world, gentle and abstract: soft, raw pink tissue as a sore, swollen landscape with a shallow open valley, fine blood vessels like red rivers just beneath the surface, glowing warmly. Not gory, no blood pools, no anatomy. No germs.
+
+2259 · 2259_bg_gumbowie-pod-open.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references'), REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    Gumbowie in the sun: the battered pod in Des's dusty orange yard with its old wooden door standing OPEN toward the viewer, cool London fog and dim lamplight spilling out of the doorway onto the dust. Bright afternoon sun from the upper left. Clear ground in front of the door.
+
+2260 · 2260_bg_pod-interior-door-gumbowie.png  (bg)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – shed.jpg (in the folder '0 · Shared references'), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Inside the pod looking at its old wooden door standing OPEN: through it, bright sunny dusty orange Gumbowie (gum trees, Des's yard). The pod interior is the cosy patched-together space of the shed references, lit by the sunlight pouring in.
+
+2261 · 2261_bg_snowroom-reverse.png  (bg)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Reverse angle of Snow's cramped 1854 room: from behind his desk looking toward the door, a coat on a hook, a shelf of books, a narrow window with fog outside, the candle on the desk in the foreground edge as the one light. Clear floor by the door for the crew to crowd in.
+
+2262 · 2262_bg_snowroom-shelf.png  (bg)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Close-up of a long wooden shelf in Snow's room: medical books, a few bottles, and at one end a stoneware water jug; plenty of empty shelf along the rest (Beryl perches and slides along it). Candlelight from below left.
+
+2263 · 2263_bg_broadstreet-high-angle.png  (bg)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    High angle looking DOWN on Broad Street, Soho, 1854, at dawn: the iron pump in the middle of the street, cobbles, chalk-crossed doors, shuttered shops, yellow fog drifting, gas lamps still lit. Same street as the references.
+
+2264 · 2264_bg_other-pump-street.png  (bg)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    A different, narrower Soho street, 1854: another old iron street pump against a brick wall, a water trough, laundry lines overhead, fog. Daylight through fog. Clear cobbles in the lower middle.
+
+2265 · 2265_bg_soho-rooftops-dawn.png  (bg)
+    Reference: REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    Establishing shot: Soho rooftops at dawn, 1854: chimney pots, slate roofs, smoke and thick yellow fog, a church spire, the sun a pale disc. No people.
+
+2266 · 2266_bg_boardroom-reverse.png  (bg)
+    Reference: REFERENCE – boardroom.jpg (in the folder '0 · Shared references')
+    Reverse angle of the Board room: from behind the chairman's red leather armchair at the head of the table, looking down the long table toward the door where Snow would stand, guardians' empty chairs either side, a big map-sized space on the table. Same panelling and window light as the reference.
+
+2267 · 2267_bg_boardroom-empty-portrait.png  (bg)
+    Reference: REFERENCE – boardroom.jpg (in the folder '0 · Shared references'), REFERENCE – hist-chairman.png (in the folder '0 · Shared references')
+    The Board room at night, empty: chairs pushed in, one candle burning low, and on the wall a big gilt-framed portrait of the stout chairman (purple coat) with plenty of space above the frame. Quiet and a little funny.
+
+2268 · 2268_bg_parliament-curtains.png  (bg)
+    Reference: REFERENCE – sewers.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The Houses of Parliament by the Thames, summer 1858: tall Gothic windows hung with dripping sheets soaked in chlorinated lime, the river brown and steaming below, heat haze, a blazing hot sun. Clear terrace in the lower middle.
+
+2269 · 2269_fg_morgue-students-backs.png  (fg)
+    Reference: REFERENCE – hist-student.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Along the BOTTOM edge: the backs of heads and shoulders of four 1847 medical students in dark coats, watching a lesson (we look past them). Everything else transparent.
+
+2270 · 2270_fg_grandroom-physicians-backs.png  (fg)
+    Reference: REFERENCE – hist-member.png (in the folder '0 · Shared references'), REFERENCE – hist-senior.png (in the folder '0 · Shared references'), REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references')
+    Along the BOTTOM edge: the backs and shoulders of three seated senior physicians in fine dark frock coats, grey whiskers, the carved tops of their chairs. Everything else transparent.
+
+2271 · 2271_fg_gate-bars-rain.png  (fg)
+    Reference: REFERENCE – gates.jpg (in the folder '0 · Shared references')
+    Across the whole frame: tall black iron asylum gate bars close to the camera, wet, with raindrops running down, out-of-focus feel. Gaps between bars transparent.
+
+2272 · 2272_fg_basin-stand.png  (fg)
+    Reference: REFERENCE – prop-lime-basin.png (in the folder '0 · Shared references'), REFERENCE – ward-door-basin-dawn.jpg (in the folder '0 · Shared references')
+    Along the LEFT edge: the lime basin on its wooden stand with a towel hanging from it, close to camera. Everything else transparent.
+
+2273 · 2273_fg_london-pump-crowd.png  (fg)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references'), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Along the BOTTOM half: a small crowd of 1854 Londoners in caps, bonnets and shawls, seen from behind and side-on, gathered round an iron street pump in fog. Everything else transparent.
+
+2274 · 2274_fg_broadstreet-passersby.png  (fg)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references'), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Along the BOTTOM edge: dark silhouetted heads and shoulders of passing 1854 Londoners in fog (hats, bonnets, a handkerchief to a face). Everything else transparent.
+
+2275 · 2275_fg_snowroom-desk-edge.png  (fg)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Along the BOTTOM edge: the near edge of Snow's desk close to camera: an inkwell, a dip pen, a stack of papers, the candle in its holder glowing. Everything else transparent.
+
+2276 · 2276_fg_boardroom-guardians-backs.png  (fg)
+    Reference: REFERENCE – hist-member.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references'), REFERENCE – boardroom.jpg (in the folder '0 · Shared references')
+    Along the BOTTOM edge: the backs of three seated 1854 Board guardians (top hats on the table beside them, leather chair backs). Everything else transparent.
+
+2277 · 2277_fg_fog-bank.png  (fg)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    A soft drifting bank of thick yellow London fog across the lower third, semi-transparent and wispy at the top edge. Everything else transparent.
+
+2278 · 2278_prop_baby-swaddled.png  (prop)
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references')
+    Anna's newborn baby, 1847, tightly swaddled in a plain white cloth, only a tiny sleeping face showing.
+
+2279 · 2279_prop_lime-crock.png  (prop)
+    Reference: REFERENCE – prop-lime-basin.png (in the folder '0 · Shared references')
+    A stoneware crock of chlorinated lime powder with a wooden scoop, 1840s, chalky white powder at the top.
+
+2280 · 2280_prop_priest-bell.png  (prop)
+    Reference: REFERENCE – hist-priest.png (in the folder '0 · Shared references')
+    The priest's small brass handbell with a wooden handle, 1840s.
+
+2281 · 2281_prop_gate-leaf.png  (prop)
+    Reference: REFERENCE – gates.jpg (in the folder '0 · Shared references'), REFERENCE – gates-lock-closeup.jpg (in the folder '0 · Shared references')
+    ONE leaf of the asylum's tall black wrought-iron gate on its own, wet with rain, exactly matching the gates reference (so code can swing it shut).
+
+2282 · 2282_prop_travel-bag.png  (prop)
+    Reference: REFERENCE – C1 Semmelweis.png (in the folder '0 · Shared references'), REFERENCE – C2 Semmelweis poses.png (in the folder '0 · Shared references')
+    Semmelweis's worn brown leather doctor's travel bag, 1850s, clasp closed.
+
+2283 · 2283_prop_hand-lamp.png  (prop)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    A small brass 1840s hand-held oil lamp with a glass chimney, lit, warm glow.
+
+2284 · 2284_prop_towel.png  (prop)
+    Reference: REFERENCE – prop-lime-basin.png (in the folder '0 · Shared references')
+    A plain folded linen hand towel, slightly damp and creased.
+
+2285 · 2285_prop_water-jug.png  (prop)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Snow's stoneware water jug, 1850s, cream with a brown rim, full of water.
+
+2286 · 2286_prop_shutter.png  (prop)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    A single wooden window shutter panel from an 1854 Soho shopfront, dark green paint peeling, iron hinges on the left edge (so code can swing it).
+
+2287 · 2287_prop_covered-cart.png  (prop)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    A wooden 1854 handcart with two big wheels, its load hidden under a plain grey sheet (nothing visible under it). Discreet, grim, not gory.
+
+2288 · 2288_prop_pump-whole.png  (prop)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-nohandle.jpg (in the folder '0 · Shared references')
+    The Broad Street iron street pump on its own, whole, with its long curved handle attached, exactly matching the street reference.
+
+2289 · 2289_prop_chairman-portrait.png  (prop)
+    Reference: REFERENCE – hist-chairman.png (in the folder '0 · Shared references'), REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    A big gilt-framed oil portrait of the stout Board chairman (purple coat, gold waistcoat, pompous pose), seen straight on.
+
+2290 · 2290_prop_lime-sheet.png  (prop)
+    Reference: REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    A large sheet soaked in chlorinated lime, hanging from a rail, dripping, faintly yellowed, 1858.
+
+2291 · 2291_prop_wash-pail.png  (prop)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references')
+    A wooden washing pail of grey soapy water with a cloth draped over the rim, 1854.
+
+2292 · 2292_prop_candlestick.png  (prop)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    A brass chamber candlestick with a half-burnt candle, lit, 1850s.
+
+2293 · 2293_art_thumb-ep1-street.png  (art)
+    Reference: REFERENCE – C3 Anna.png (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Thumbnail option D (Short: 'Why women gave birth in the street'): a young 1847 Viennese mother in a shawl standing in the dark street, looking back in fear at a huge looming hospital door glowing red behind her. One strong rim light. Leave the TOP THIRD empty for words.
+
+2294 · 2294_art_thumb-ep2-handle.png  (art)
+    Reference: REFERENCE – C6 John Snow.png (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    Thumbnail option D: Dr John Snow, grave and determined, holding up the long iron pump handle like evidence, the fog-bound pump behind him with a sickly green glow. Leave the LEFT THIRD empty for words.

@@ -1,0 +1,25 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "3": "flow",
+    "5": "flow",
+    "7": "flow",
+    "8": "flow",
+    "9": "flow",
+    "11": "flow"
+  },
+  "source": [
+    "607_snow_34R_lay-out-list_12f.png",
+    12,
+    289,
+    381,
+    99.0,
+    368.0,
+    false,
+    "34R",
+    341.0,
+    341.0
+  ]
+}

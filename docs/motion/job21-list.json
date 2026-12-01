@@ -1,0 +1,786 @@
+[
+ {
+  "n": 2101,
+  "who": "des",
+  "action": "side-walk",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Easy, slightly bow-legged country walk, arms swinging loose, hat brim bobbing a beat behind his head, boots flat-footed. Frames 1 and 7 are the two contact poses (opposite legs forward), 4 and 10 the passing poses."
+ },
+ {
+  "n": 2102,
+  "who": "des",
+  "action": "side-run",
+  "view": "side-run",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: run cycle in place, one full stride. Gangly and flappy, one hand clamped on his hat, the other arm windmilling, skinny legs reaching, moustache streaming back. Both feet off the ground in frames 3 and 9."
+ },
+ {
+  "n": 2103,
+  "who": "des",
+  "action": "run-away",
+  "view": "back-run",
+  "loop": true,
+  "desc": "BACK VIEW, running AWAY from the viewer: run cycle in place, one full stride. One hand holding his hat on, elbows flapping, boot soles flicking up toward the viewer, shirt tail bouncing."
+ },
+ {
+  "n": 2104,
+  "who": "des",
+  "action": "turn-to-front",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his three-quarter-right neutral pose; he turns on the spot to face the viewer, head leading, shoulders following, feet shuffling round last; frames 9 to 12 hold the FRONT-view neutral pose (exactly matching his front idle). Hat brim swings a little and settles."
+ },
+ {
+  "n": 2105,
+  "who": "des",
+  "action": "turn-to-back",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his FRONT-view neutral pose facing the viewer; he turns on the spot away from the viewer (turning to his left, our right), head first, then shoulders, then feet; frames 9 to 12 hold the BACK-view neutral pose (we see his hat, shirt back and belt)."
+ },
+ {
+  "n": 2106,
+  "who": "des",
+  "action": "stand-up",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Starts sitting on an upturned wooden crate (draw it, same crate every frame), hands on knees. Leans forward, pushes on his knees with a small grunt, straightens his back with a hand on it, stands, gives his shorts a brush-down. Ends standing beside the crate in his relaxed neutral pose."
+ },
+ {
+  "n": 2107,
+  "who": "des",
+  "action": "front-listen",
+  "view": "front",
+  "loop": true,
+  "desc": "FRONT view facing the viewer: listening loop. Arms folded loosely, weight on one leg, small thoughtful nod in frames 4 to 7, one slow blink. Mouth closed."
+ },
+ {
+  "n": 2108,
+  "who": "des",
+  "action": "front-point",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view facing the viewer: notices something, lifts his arm and points confidently off to OUR right with his whole arm, eyebrows up, holds the point (frames 6 to 10), drops the arm."
+ },
+ {
+  "n": 2109,
+  "who": "des",
+  "action": "front-laugh",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view facing the viewer: a big honest wheezy laugh, head tipping back, shoulders shaking, one hand slapping his thigh, eyes squeezed shut, then wipes one eye and settles. Mouth open in frames 3 to 9 only."
+ },
+ {
+  "n": 2110,
+  "who": "des",
+  "action": "listen-nod",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: hands on hips, slow agreeable nods, as if hearing something very sensible (\"Yep. Yep.\"). Mouth closed."
+ },
+ {
+  "n": 2111,
+  "who": "des",
+  "action": "sad-sigh",
+  "view": "34R",
+  "loop": false,
+  "desc": "A quiet, sad moment: shoulders sink, he takes his hat off slowly and holds it against his chest, looks down, a long sigh (chest rises then falls), one slow blink. Ends still holding the hat at his chest."
+ },
+ {
+  "n": 2112,
+  "who": "des",
+  "action": "celebrate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Small-town celebration: a tight little fist pump at hip height, then he whips off his hat and waves it once over his head, grinning under the moustache, puts the hat back on, slightly embarrassed at himself."
+ },
+ {
+  "n": 2113,
+  "who": "des",
+  "action": "wash-hands",
+  "view": "34R",
+  "loop": true,
+  "desc": "Washing his hands at an unseen basin at waist height to his right (do NOT draw the basin): hands rub together, lather between fingers, backs of hands, thumbs, a proper careful scrub, head bent watching his hands. Loop."
+ },
+ {
+  "n": 2114,
+  "who": "des",
+  "action": "wipe-hands-shorts",
+  "view": "34R",
+  "loop": false,
+  "desc": "His running habit: wipes both palms down the front of his khaki shorts, front then back of the hands, inspects them, satisfied (\"good as\"). Small, casual, unbothered."
+ },
+ {
+  "n": 2115,
+  "who": "des",
+  "action": "open-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Opens an unseen door on his right (do NOT draw the door): reaches out, grips an imaginary handle, gives a gentle professional jiggle, then pulls it toward himself and steps back half a pace as it swings, peering into the gap, lit on the face as if by new light from beyond."
+ },
+ {
+  "n": 2116,
+  "who": "des",
+  "action": "enter-door",
+  "view": "back",
+  "loop": false,
+  "desc": "BACK VIEW, facing away: walks two steps forward into an unseen doorway in front of him, ducks his head under the lintel, holds his hat on, and the last frames show him smaller and further away as he goes through (ends with him small in the centre of the cell)."
+ },
+ {
+  "n": 2117,
+  "who": "des",
+  "action": "emerge-door",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT VIEW: steps out toward the viewer through an unseen doorway, ducking under the lintel in frames 1 to 3, straightens up, squints and blinks at the new light, has a slow look left and right, then settles in his front neutral pose."
+ },
+ {
+  "n": 2118,
+  "who": "des",
+  "action": "smile",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: a slow warm grin spreads under the moustache, eyes crinkle, cheeks lift, the hat brim lifts slightly. Mouth closed. Ends in a contented, kind smile."
+ },
+ {
+  "n": 2119,
+  "who": "des",
+  "action": "worry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: his face clouds over, eyebrows knit up in the middle, he chews the side of his moustache, eyes flick left and right. Ends worried but trying to look fine."
+ },
+ {
+  "n": 2120,
+  "who": "des",
+  "action": "eye-roll",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: a fond, good-natured eye-roll (at a mate who's being a smart-alec): eyes roll up and around, a small puff of breath lifts the moustache, then a reluctant half-grin."
+ },
+ {
+  "n": 2121,
+  "who": "des",
+  "action": "realise",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: the penny drops, slowly: blank, then his eyebrows climb, eyes widen, mouth falls a little open (frames 7 to 11), one finger rises into frame at chin height. Ends on 'oh'."
+ },
+ {
+  "n": 2122,
+  "who": "mate",
+  "action": "side-walk",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Careful root-like steps, her trunk-body upright, canopy swaying a beat behind, notebook hand held neatly at her chest."
+ },
+ {
+  "n": 2123,
+  "who": "mate",
+  "action": "turn-to-front",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is her three-quarter-right neutral pose; she rotates on the spot to face the viewer, eyes leading, canopy rustling round after her, roots shuffling last; frames 9 to 12 hold her FRONT-view neutral pose."
+ },
+ {
+  "n": 2124,
+  "who": "mate",
+  "action": "turn-to-back",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is her FRONT-view neutral pose; she turns on the spot away from the viewer, eyes first, then canopy, then roots; frames 9 to 12 hold the BACK view (bark back and the back of her canopy)."
+ },
+ {
+  "n": 2125,
+  "who": "mate",
+  "action": "stand-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Starts sitting on the ground with her roots folded under her like a sitting plant. Her roots unfold, she rises up like a sapling growing in fast motion, shakes out her leaves, and ends in her standing neutral pose."
+ },
+ {
+  "n": 2126,
+  "who": "mate",
+  "action": "front-listen",
+  "view": "front",
+  "loop": true,
+  "desc": "FRONT view facing the viewer: listening loop, very attentive: eyes wide and earnest, a little forward lean, two leaves twitch like ears, one blink. No mouth."
+ },
+ {
+  "n": 2127,
+  "who": "mate",
+  "action": "front-point",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view: raises a twig-arm and points precisely off to OUR right with one twig finger, exactly like a polite tour guide, holds (frames 6 to 10), lowers it neatly."
+ },
+ {
+  "n": 2128,
+  "who": "mate",
+  "action": "front-laugh",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view: Mate laughs (no mouth): her eyes squeeze into happy crescents, her whole canopy shakes in bursts, a few white gum blossoms pop open, she covers where a mouth would be with one twig hand as if polite. Settles."
+ },
+ {
+  "n": 2129,
+  "who": "mate",
+  "action": "listen-nod",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: small precise nods, her canopy bobbing with each nod, notebook held ready at her chest, eyes bright. No mouth."
+ },
+ {
+  "n": 2130,
+  "who": "mate",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate laughs (no mouth): eyes crinkle into crescents, canopy shakes in little bursts, blossoms pop open along her branch, she presses her notebook to her chest. Settles, blossoms stay open."
+ },
+ {
+  "n": 2131,
+  "who": "mate",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "Points to her right with one twig finger, arm very straight and formal, glances back over her shoulder to the viewer as if checking she's doing it right, holds, lowers."
+ },
+ {
+  "n": 2132,
+  "who": "mate",
+  "action": "shrug",
+  "view": "34R",
+  "loop": false,
+  "desc": "A careful, slightly wrong human shrug: both twig shoulders lift too high and stay up too long, her leaves lift with them, eyes uncertain, then everything drops back down at once."
+ },
+ {
+  "n": 2133,
+  "who": "mate",
+  "action": "sad",
+  "view": "34R",
+  "loop": false,
+  "desc": "Quiet sadness: her eyes lower, her leaves slowly droop one cluster at a time, two small leaves drift down and off the bottom of the cell, she holds her closed notebook against her trunk. Ends drooped and still."
+ },
+ {
+  "n": 2134,
+  "who": "mate",
+  "action": "celebrate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pure joy: she does a small spin on her roots, her canopy flares out, a burst of white gum blossoms opens all over her, both twig arms up; she lands facing right, blossoms staying open, a little out of breath."
+ },
+ {
+  "n": 2135,
+  "who": "mate",
+  "action": "wash-hands",
+  "view": "34R",
+  "loop": true,
+  "desc": "Washing her twig hands at an unseen basin at waist height to her right (do NOT draw the basin): she rubs her twig fingers together, delighted by the water, leaves perking up and turning a slightly brighter green while she washes. Loop."
+ },
+ {
+  "n": 2136,
+  "who": "mate",
+  "action": "enter-door",
+  "view": "back",
+  "loop": false,
+  "desc": "BACK VIEW, facing away: steps two root-steps forward into an unseen doorway, ducking her canopy under the lintel, and gets smaller as she goes through (ends small in the centre of the cell)."
+ },
+ {
+  "n": 2137,
+  "who": "mate",
+  "action": "emerge-door",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT VIEW: steps out toward the viewer through an unseen doorway, canopy ducking under the lintel in frames 1 to 3, then rises tall, eyes go wide with wonder at the new place, a few blossoms open. Settles in her front neutral pose."
+ },
+ {
+  "n": 2138,
+  "who": "mate",
+  "action": "smile",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (Mate has no mouth): her seed-pod eyes soften into warm crescents, the leaves around her face lift, and three small white gum blossoms open one after another. Ends glowing."
+ },
+ {
+  "n": 2139,
+  "who": "mate",
+  "action": "worry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (no mouth): her eyes widen and flick between two points, the leaves around her face curl inward and tremble slightly, one blossom closes. Ends anxious."
+ },
+ {
+  "n": 2140,
+  "who": "mate",
+  "action": "side-glance",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (no mouth; her version of an eye-roll): she slides her eyes sideways at someone just off to her left, holds the suspicious look, her leaves flatten a little, then she looks back to the front, very polite."
+ },
+ {
+  "n": 2141,
+  "who": "mate",
+  "action": "realise",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (no mouth): a long blank stare, then her eyes slowly widen, every leaf around her face stands up one wave at a time, and in the last frames one leaf droops (she has understood something sad). Ends wide-eyed."
+ },
+ {
+  "n": 2142,
+  "who": "jayden",
+  "action": "side-walk",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Relaxed teenage swagger, hands loose, slight bounce, jersey moving with him."
+ },
+ {
+  "n": 2143,
+  "who": "jayden",
+  "action": "side-run",
+  "view": "side-run",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: fast athletic footy run in place, one full stride, arms pumping, leaning forward. Both feet off the ground in frames 3 and 9."
+ },
+ {
+  "n": 2144,
+  "who": "jayden",
+  "action": "run-away",
+  "view": "back-run",
+  "loop": true,
+  "desc": "BACK VIEW, running AWAY from the viewer: fast run cycle in place, one full stride, arms pumping, sneaker soles flicking up."
+ },
+ {
+  "n": 2145,
+  "who": "jayden",
+  "action": "turn-to-front",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his three-quarter-right neutral pose; he turns on the spot to face the viewer, head first, then shoulders, then feet; frames 9 to 12 hold his FRONT-view neutral pose (matching his front idle)."
+ },
+ {
+  "n": 2146,
+  "who": "jayden",
+  "action": "turn-to-back",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his FRONT-view neutral pose; he turns on the spot away from the viewer, head first, then shoulders, then feet; frames 9 to 12 hold the BACK view (the back of his sky-blue jersey)."
+ },
+ {
+  "n": 2147,
+  "who": "jayden",
+  "action": "stand-up",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Starts sitting on a simple wooden step (draw it, same step every frame), elbows on knees. Slaps his knees, springs up in one easy athletic move, stretches his back briefly. Ends standing beside the step in his neutral pose."
+ },
+ {
+  "n": 2148,
+  "who": "jayden",
+  "action": "front-listen",
+  "view": "front",
+  "loop": true,
+  "desc": "FRONT view facing the viewer: listening loop, hands in his pockets, a small slow nod, eyebrows slightly raised, one blink. Mouth closed."
+ },
+ {
+  "n": 2149,
+  "who": "jayden",
+  "action": "front-point",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view: spots something and points off to OUR right with an outstretched arm, eyebrows up, a quick look back at the viewer, holds, drops it."
+ },
+ {
+  "n": 2150,
+  "who": "jayden",
+  "action": "front-laugh",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT view: cracks up properly: doubles over a little, hand on his stomach, shoulders shaking, straightens up wiping his eye, still grinning. Mouth open in frames 3 to 9 only."
+ },
+ {
+  "n": 2151,
+  "who": "jayden",
+  "action": "listen-nod",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: arms folded, slow, cool nods, eyes on the speaker. Mouth closed."
+ },
+ {
+  "n": 2152,
+  "who": "jayden",
+  "action": "sad",
+  "view": "34R",
+  "loop": false,
+  "desc": "Quiet sadness: his shoulders drop, his hands go into his pockets, he looks down at the ground, a slow breath out, one slow blink. No crying. Ends looking down."
+ },
+ {
+  "n": 2153,
+  "who": "jayden",
+  "action": "celebrate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Footy try celebration: both arms shoot up, a little jump, lands, both fists pumped down at his sides, big grin, points up at the sky briefly. Settles grinning."
+ },
+ {
+  "n": 2154,
+  "who": "jayden",
+  "action": "wash-hands",
+  "view": "34R",
+  "loop": true,
+  "desc": "Washing his hands at an unseen basin at waist height to his right (do NOT draw the basin): quick efficient rub, fingers interlaced, backs of hands, a flick of water off his fingers. Loop."
+ },
+ {
+  "n": 2155,
+  "who": "jayden",
+  "action": "open-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Opens an unseen door on his right (do NOT draw the door): grabs the handle, pulls it toward himself cautiously, leans back and peers into the gap, face lit as if by new light from beyond."
+ },
+ {
+  "n": 2156,
+  "who": "jayden",
+  "action": "enter-door",
+  "view": "back",
+  "loop": false,
+  "desc": "BACK VIEW, facing away: steps forward into an unseen doorway, glances back over his shoulder once, then goes through, getting smaller (ends small in the centre of the cell)."
+ },
+ {
+  "n": 2157,
+  "who": "jayden",
+  "action": "emerge-door",
+  "view": "front",
+  "loop": false,
+  "desc": "FRONT VIEW: steps out toward the viewer through an unseen doorway, squints at the new light, looks around slowly, eyebrows up (\"...that's not Gumbowie\"). Settles in his front neutral pose."
+ },
+ {
+  "n": 2158,
+  "who": "jayden",
+  "action": "smile",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: a slow, warm grin breaks across his face, eyebrows lift, a small nod. Mouth closed (a closed-mouth grin). Ends beaming."
+ },
+ {
+  "n": 2159,
+  "who": "jayden",
+  "action": "worry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: his grin fades, eyebrows draw together, he bites his lip, eyes flick toward something off-screen right and back. Ends worried."
+ },
+ {
+  "n": 2160,
+  "who": "jayden",
+  "action": "eye-roll",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: a classic teenage eye-roll: eyes roll up and around, head tilts back a little, a small sigh through the nose, then a dry half-smile. Mouth closed."
+ },
+ {
+  "n": 2161,
+  "who": "jayden",
+  "action": "realise",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: thinking, then the penny drops: eyes widen, head pulls back slightly, mouth falls open (frames 7 to 11) as in 'wait...'. Ends on the realisation."
+ },
+ {
+  "n": 2162,
+  "who": "beryl",
+  "action": "front-perch-idle",
+  "view": "front-perch",
+  "loop": true,
+  "desc": "FRONT VIEW, perched facing the viewer (perch not drawn, feet gripping as if on a rail): idle loop, little feather fluffs, head tilts slightly, one blink."
+ },
+ {
+  "n": 2163,
+  "who": "beryl",
+  "action": "front-perch-talk",
+  "view": "front-perch",
+  "loop": true,
+  "desc": "FRONT VIEW, perched facing the viewer: talking loop, nervous little head bobs and a wing half-lifting for emphasis. Beak closed."
+ },
+ {
+  "n": 2164,
+  "who": "beryl",
+  "action": "turn-to-front",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: frame 1 is her three-quarter-right perched pose; she shuffles her feet round on the perch to face the viewer, head first; frames 9 to 12 hold her FRONT-view perched pose."
+ },
+ {
+  "n": 2165,
+  "who": "beryl",
+  "action": "fly-away",
+  "view": "back-fly",
+  "loop": true,
+  "desc": "BACK VIEW: flying AWAY from the viewer, flapping cycle in place, one full wingbeat, tail spread, wings seen from behind."
+ },
+ {
+  "n": 2166,
+  "who": "beryl",
+  "action": "fly-toward",
+  "view": "front-fly",
+  "loop": true,
+  "desc": "FRONT VIEW: flying TOWARD the viewer, flapping cycle in place, one full wingbeat, wings spreading wide to both sides, worried eyes."
+ },
+ {
+  "n": 2167,
+  "who": "beryl",
+  "action": "wing-point",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: lifts one wing and points to her right with the wingtip, holds it there a little too long, then tucks it back, unsure she should have."
+ },
+ {
+  "n": 2168,
+  "who": "beryl",
+  "action": "wing-shrug",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: a feathery shrug: both wings lift slightly from her body, head tilts, eyes apologetic, then the wings settle."
+ },
+ {
+  "n": 2169,
+  "who": "beryl",
+  "action": "sad",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: quiet sadness: her crest flattens, her head sinks into her shoulders, her feathers droop, she looks down. Ends small and still."
+ },
+ {
+  "n": 2170,
+  "who": "beryl",
+  "action": "celebrate",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Perched: thrilled: a little side-to-side dance on her perch, wings flick up twice, crest pops up, then she remembers people are watching and stops, pleased."
+ },
+ {
+  "n": 2171,
+  "who": "beryl",
+  "action": "splash-wash",
+  "view": "34R-ground",
+  "loop": false,
+  "desc": "Standing on the ground in a shallow basin of water (draw the basin, same every frame): a bird-bath wash: dips her head, ruffles, wings flicking water drops up, shakes herself off, fluffs up twice her size, then smooths down."
+ },
+ {
+  "n": 2172,
+  "who": "beryl",
+  "action": "smile",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: her eyes soften and crinkle with shy happiness, her cheek feathers fluff, crest lifts a little. Beak closed. Ends glowing."
+ },
+ {
+  "n": 2173,
+  "who": "beryl",
+  "action": "worry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: eyes go wide and darting, crest flattens, she tucks her beak down slightly, feathers trembling. Beak closed. Ends anxious."
+ },
+ {
+  "n": 2174,
+  "who": "beryl",
+  "action": "look-away",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up (Beryl's version of an eye-roll: an awkward look away): she glances away to her left, embarrassed for someone else, holds, then sneaks a look back. Beak closed."
+ },
+ {
+  "n": 2175,
+  "who": "beryl",
+  "action": "realise",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: blank, then her eyes widen, crest rises one feather at a time, beak slowly parts (frames 8 to 11). Ends on the realisation."
+ },
+ {
+  "n": 2176,
+  "who": "craig",
+  "action": "front-walk",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "FRONT VIEW: walking TOWARD the viewer, a slow heavy wombat waddle cycle in place, one full stride, shoulders rolling, sleepy face, glasses on his head."
+ },
+ {
+  "n": 2177,
+  "who": "craig",
+  "action": "back-walk",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "BACK VIEW: walking AWAY from the viewer, a slow heavy waddle cycle in place, one full stride, his square rump swaying."
+ },
+ {
+  "n": 2178,
+  "who": "craig",
+  "action": "side-walk",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "SIDE VIEW, exact profile facing right: a slow deliberate wombat walk cycle in place, one full stride, low and cube-shaped, head steady."
+ },
+ {
+  "n": 2179,
+  "who": "craig",
+  "action": "turn-to-front",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his three-quarter-right standing pose; he slowly pivots on the spot to face the viewer, head first; frames 9 to 12 hold the FRONT view (standing on all fours, looking at the viewer, unimpressed)."
+ },
+ {
+  "n": 2180,
+  "who": "craig",
+  "action": "turn-to-back",
+  "view": "turn",
+  "loop": false,
+  "desc": "Turn: frame 1 is his FRONT-view standing pose; he slowly pivots on the spot to face away; frames 9 to 12 hold the BACK view (rump toward the viewer)."
+ },
+ {
+  "n": 2181,
+  "who": "craig",
+  "action": "front-sit-idle",
+  "view": "front",
+  "loop": true,
+  "desc": "FRONT VIEW: sitting facing the viewer, idle loop: slow breathing, one very slow blink, ears twitch once. Glasses on his head."
+ },
+ {
+  "n": 2182,
+  "who": "craig",
+  "action": "lie-down",
+  "view": "34R",
+  "loop": false,
+  "desc": "Standing on all fours, he flops down onto his belly in one heavy, unhurried movement, chin onto his front paws, eyes half closed, settles. Ends lying flat."
+ },
+ {
+  "n": 2183,
+  "who": "craig",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Sitting, listening loop: perfectly still except one ear rotating toward the speaker and back, one slow blink. Mouth closed."
+ },
+ {
+  "n": 2184,
+  "who": "craig",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: Craig's laugh: one single silent huff through the nose, his shoulders shake once, the corner of his mouth twitches, then straight back to deadpan."
+ },
+ {
+  "n": 2185,
+  "who": "craig",
+  "action": "nose-point",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: points with his nose: slowly lifts his head and aims his nose at something off to his right, holds, looks back at the viewer as if to say 'there', lowers his head."
+ },
+ {
+  "n": 2186,
+  "who": "craig",
+  "action": "flinch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: Craig's version of a scared jump: a tiny flinch (eyes open slightly wider for two frames, one ear flicks), then immediately back to calm as if nothing happened."
+ },
+ {
+  "n": 2187,
+  "who": "craig",
+  "action": "sad",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lying down: a slow, heavy sigh, his chin sinks onto his paws, eyes look down, one slow blink. Quiet and still."
+ },
+ {
+  "n": 2188,
+  "who": "craig",
+  "action": "celebrate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sitting: Craig celebrates: one slow satisfied nod and the smallest bounce of his front paws, then deadpan again."
+ },
+ {
+  "n": 2189,
+  "who": "craig",
+  "action": "wash-paws",
+  "view": "34R",
+  "loop": false,
+  "desc": "Standing in a shallow puddle (draw the puddle, same every frame): lifts one front paw, looks at it, dips it, then the other, gives both a slow shake, looks at the viewer. Unbothered."
+ },
+ {
+  "n": 2190,
+  "who": "craig",
+  "action": "smile",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: barely a smile: his heavy eyelids lower contentedly, the corners of his mouth lift a tiny bit. Glasses stay on his head. Ends warm and sleepy."
+ },
+ {
+  "n": 2191,
+  "who": "craig",
+  "action": "worry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: his eyes open fully for once, ears turn back, a small furrow between his eyes. Glasses stay on his head. Ends quietly concerned."
+ },
+ {
+  "n": 2192,
+  "who": "craig",
+  "action": "eye-roll",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: a very slow, very heavy eye-roll, eyes travelling up and round, then a long slow blink. Glasses stay on his head. Mouth closed."
+ },
+ {
+  "n": 2193,
+  "who": "craig",
+  "action": "realise",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: sleepy eyes slowly open wide, ears lift, he looks straight at the viewer for a beat as if he already knew. Glasses stay on his head."
+ },
+ {
+  "n": 2194,
+  "who": "group",
+  "action": "crew-walk-toward",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, FRONT VIEW: all five crew walking TOWARD the viewer, walk cycle in place, one full stride: Des in the middle, Mate and Jayden either side, Craig waddling at the front, Beryl perched on Des's hat."
+ },
+ {
+  "n": 2195,
+  "who": "group",
+  "action": "crew-enter-door",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group, BACK VIEW: the crew walking AWAY from the viewer through an unseen doorway in the centre (do NOT draw the door): Craig first, then Des (ducking, Beryl on his hat), Mate, Jayden last, glancing back once. They get smaller as they go."
+ },
+ {
+  "n": 2196,
+  "who": "group",
+  "action": "crew-idle",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, three-quarter right: the five crew standing together, idle loop: Des hands on hips, Mate holding her notebook, Jayden arms folded, Craig sitting, Beryl perched on Des's shoulder; small breathing, one blink each at different times."
+ },
+ {
+  "n": 2197,
+  "who": "group",
+  "action": "crew-laugh",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group, three-quarter right: the crew all crack up at once: Des slaps his knee, Jayden doubles over, Mate's blossoms pop open, Beryl cackles (beak open), Craig gives one huff. Then they settle."
+ },
+ {
+  "n": 2198,
+  "who": "group",
+  "action": "crew-celebrate",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group, three-quarter right: the crew celebrate together: Jayden and Des high-five, Mate spins with blossoms, Beryl flutters up and lands, Craig gives one slow nod."
+ }
+]

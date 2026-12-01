@@ -1,0 +1,27 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "flow",
+    "4": "flow",
+    "5": "silhouette",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "flow",
+    "9": "flow",
+    "10": "flow",
+    "11": "silhouette"
+  },
+  "source": [
+    "100_student_34R-walk_walk-stairs_12f.png",
+    12,
+    266,
+    383,
+    107.0,
+    370.0,
+    true,
+    "34R-walk",
+    341.0,
+    343.0
+  ]
+}

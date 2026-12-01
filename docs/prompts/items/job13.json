@@ -1,0 +1,1076 @@
+{
+ "num": 13,
+ "slug": "ep03-typhoid-mary",
+ "title": "Episode 3: The Cook Who Never Got Sick (Typhoid Mary at the bowls club)",
+ "intro": "Episode 3: Mary Mallon, 'Typhoid Mary', steps out of Des's pod door into Gumbowie and cooks for the bowls club function; ten days later half the club has typhoid. She is a healthy carrier: she never feels sick, but the germs live in her and reach the food on her unwashed hands. She is NOT a villain: proud, stubborn, frightened, treated unfairly. Mary, Dr Mele Moala, Sione, Val, Kevin, Sharon, the bowls club sets and the typhoid germ were designed in JOB 10 and JOB 11: copies of those saved images are in this folder; match them exactly. Items 1301-1304 are new CHARACTER MODEL SHEETS: make them first and use them as the reference for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk = walk cycle in place; 34R-seated = sitting on the named seat; 34R-perch = Beryl perched; back = facing away from the viewer; wide = a small group; insert = hands only, cropped close. Backgrounds that reference gumbowie.jpg use it for STYLE and palette only, not the place. Micro-world items are the inside of the body, painted, never gross.",
+ "ref_sources": {
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "shed.jpg": "public/plates/shed.jpg",
+  "shed-open.jpg": "public/plates/shed-open.jpg",
+  "yard-verandah.jpg": "public/plates/yard-verandah.jpg",
+  "pod-door-open-london.jpg": "public/plates/pod-door-open-london.jpg",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "micro-fingertip-ridges.jpg": "public/plates/micro-fingertip-ridges.jpg",
+  "1015_model_typhoid-mary.png": "JOB10/1015_model_typhoid-mary.png",
+  "1014_model_bowls-regulars.png": "JOB10/1014_model_bowls-regulars.png",
+  "1012_model_jayden-mum.png": "JOB10/1012_model_jayden-mum.png",
+  "1013_model_jayden-dad.png": "JOB10/1013_model_jayden-dad.png",
+  "1103_model_typhoid.png": "JOB11/1103_model_typhoid.png",
+  "1108_model_immune-cast.png": "JOB11/1108_model_immune-cast.png",
+  "1002_bg_bowls-clubhouse-inside.png": "JOB10/1002_bg_bowls-clubhouse-inside.png",
+  "1003_bg_bowls-kitchen.png": "JOB10/1003_bg_bowls-kitchen.png",
+  "1001_bg_bowls-green.png": "JOB10/1001_bg_bowls-green.png",
+  "1006_bg_clinic-inside.png": "JOB10/1006_bg_clinic-inside.png",
+  "1029_prop_peach-ice-cream.png": "JOB10/1029_prop_peach-ice-cream.png"
+ },
+ "items": [
+  {
+   "kind": "model",
+   "n": 1301,
+   "name": "mary-older",
+   "desc": "Mary Mallon in the 1930s, aged about 65, on North Brother Island: the SAME woman as the 1015 Typhoid Mary model sheet (same face, strong jaw, same build), now older: grey hair pinned up in a plain bun, a little heavier and slower, a plain dark long-sleeved dress with a knitted grey cardigan over it, no apron, no hat, sensible black shoes. Dignified, lonely, still proud. Expressions: looking out of a window, still; a small private smile at a memory; tired; stubborn chin up.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png",
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1302,
+   "name": "soper",
+   "desc": "George Soper, the New York sanitary engineer who tracked Mary down, winter 1907, aged about 37: tall and lean, a black bowler hat, a long dark wool overcoat with the collar turned up, a scarf, gloves, a leather document case. In the show he is seen almost only from BEHIND as a silhouette at a door, so make the back view the clearest and most characterful (hat, shoulders, case). Expressions: determined; startled (the carving fork); stiff and formal; cold.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1303,
+   "name": "oyster-bay-household",
+   "desc": "The wealthy household Mary cooked for at Oyster Bay, Long Island, summer 1906, on one sheet, front and three-quarter views only, two expressions each: (1) a well-fed banker of about 50 in a cream linen summer suit, waistcoat and watch chain; (2) his wife in a high-necked white Edwardian summer blouse, long skirt and a big hat; (3) their daughter of about 12 in a white summer dress with a big hair bow; (4) a young housemaid in a black dress and white apron and cap. Expressions: delighted eating dessert; then pale and unwell (gentle, never gross). Original cartoon characters, not real portraits.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1304,
+   "name": "bowls-extras",
+   "desc": "Two more Gumbowie Bowls Club members to fill out the function and the clinic, front and three-quarter views, two expressions each: (1) a lanky retired farmer in his 70s, sun-weathered, a cotton bucket hat, short-sleeved checked shirt, long socks and sandshoes; (2) a cheerful round woman in her 60s with a tight grey perm, a floral blouse and bowls whites, a big handbag. Expressions: enjoying the function; then feverish and sorry for themselves in a clinic chair. Same show style as the 1014 bowls regulars sheet, original Aussie country types, never mean caricatures.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png",
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1305,
+   "who": "mary",
+   "desc": "Typhoid Mary (1907, as in the 1015 model sheet, apron and small-brimmed hat) mouth chart. Irish, proud, sharp-tongued. Cell 11 is a proud, satisfied little smile (a cook watching people eat her food).",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1306,
+   "who": "mele",
+   "desc": "Dr Mele Moala (as in the 1012 model sheet, stethoscope round her neck, reading glasses in her hair) mouth chart. Warm, calm, professional. Cell 11 is a kind, reassuring smile.",
+   "ref": [
+    "JOB10/1012_model_jayden-mum.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1307,
+   "who": "val",
+   "desc": "Val, the bowls club president (from the 1014 bowls regulars sheet, bowls whites and sun visor), mouth chart. Bossy and official. Cell 11 is a tight, committee-approved smile.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1308,
+   "who": "sharon",
+   "desc": "Sharon, who runs the club kitchen (from the 1014 bowls regulars sheet, apron), mouth chart. Cell 11 is a big warm grin.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1309,
+   "who": "kevin",
+   "desc": "Kevin, the old bowler (from the 1014 bowls regulars sheet, cardigan, hearing aid), mouth chart. Slow and kind. Cell 11 is a gentle old man's smile.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1310,
+   "who": "sione",
+   "desc": "Sione Moala, Jayden's dad (as in the 1013 model sheet, hi-vis shirt, cap), mouth chart. Big and gentle, few words. Cell 11 is a quiet, approving grin.",
+   "ref": [
+    "JOB10/1013_model_jayden-dad.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1311,
+   "who": "mary",
+   "action": "slice-peaches",
+   "view": "insert",
+   "loop": false,
+   "desc": "HANDS-ONLY INSERT (crop to Mary's forearms and hands, rolled sleeves, a bit of white apron): on a wooden chopping board she slices a ripe golden peach with a small paring knife and lets the slices fall onto a glass bowl of ice cream (draw the board, peach, knife and bowl). Unhurried, expert, a cook who has done it a thousand times. No washing, no basin.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1312,
+   "who": "mary",
+   "action": "walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Mary walk cycle in place, one full stride: a sturdy, no-nonsense stride, chin up, arms swinging a little, apron swaying. Loop.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1313,
+   "who": "mary",
+   "action": "talk-proud",
+   "view": "34R",
+   "loop": true,
+   "desc": "Mary talking loop: proud and sharp, one hand on her hip, the other making short decisive gestures (a cook giving orders). Mouth closed.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1314,
+   "who": "mary",
+   "action": "take-apron",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary lifts a club kitchen apron (a plain blue apron, draw it) off an unseen hook to her right, shakes it out with a snap, ties it on over her own white one with brisk hands, and gives a satisfied nod: this kitchen is hers now.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1315,
+   "who": "mary",
+   "action": "serve-bowls",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary at an unseen counter at waist height: scoops ice cream into a row of small glass bowls (draw a ladle-scoop and two bowls), lays peach slices on top of each with her fingers, then slides one forward to her right with pride.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1316,
+   "who": "mary",
+   "action": "peel-peaches",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Mary sitting on a plastic club chair (draw it), a bowl on her lap, peeling a peach with a small knife in one long curl of skin, humming to herself, content. Loop.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1317,
+   "who": "mary",
+   "action": "shell-peas",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Mary sitting on an old cane verandah chair (draw it) at dusk, an enamel bowl in her lap, shelling peas with her thumb, popping the pods, talking quietly to nobody. Loop.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1318,
+   "who": "mary",
+   "action": "talk-seated",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Mary sitting on the cane chair (draw it), bowl in her lap, talking loop: quieter now, glancing sideways and down to her right (a small bird perched there), hands resting. Mouth closed.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1319,
+   "who": "mary",
+   "action": "still-turn",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "Mary sitting on the cane chair (draw it) with the bowl of peas: her hands stop. She goes very still. Then slowly turns her head to look down at someone small on her right, face unreadable, and holds.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1320,
+   "who": "mary",
+   "action": "fork-standoff",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary snatches up a big two-pronged carving fork (draw it) from an unseen bench and holds it up in front of her, pointed at someone off to her right: frightened, furious, proud, breathing hard. Ends holding the tense pose. Not a monster: a cornered woman.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1321,
+   "who": "mary",
+   "action": "laugh-surprised",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary holding up the carving fork (draw it), tense; something makes her blink, then a short surprised bark of a laugh escapes her (mouth open frames 5-8), her shoulders drop, and she slowly lowers the fork and lays it down on an unseen bench to her right.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1322,
+   "who": "mary",
+   "action": "pick-up-pot",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary bends and picks up her big covered enamel cooking pot (draw it) by both handles, settles it against her hip, straightens her hat with one hand, and looks ahead, ready to go home.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1323,
+   "who": "mary",
+   "action": "step-through-back",
+   "view": "back",
+   "loop": false,
+   "desc": "BACK VIEW, Mary walking AWAY from the viewer carrying her covered pot (draw it): two steps forward into a doorway (not drawn), a tiny pause and half turn of the head over her shoulder, then on, getting slightly smaller as she goes. Snow is not drawn.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1324,
+   "who": "mary-older",
+   "action": "window",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Older Mary (1301 model sheet, 1930s, cardigan, grey bun) sitting in a plain wooden chair (draw it) looking out of an unseen window to her right: very still, hands folded in her lap, one slow blink, the faintest breath. Sombre, dignified. Loop.",
+   "ref": [
+    "1301 model sheet (older Mary)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1325,
+   "who": "soper",
+   "action": "knock-silhouette",
+   "view": "back",
+   "loop": false,
+   "desc": "BACK VIEW of George Soper (1302 model sheet) standing at an unseen door: bowler hat, long overcoat, document case under one arm; he knocks three times with a gloved knuckle, waits, shifts his weight, knocks again. Keep him dark and simple so he reads as a silhouette.",
+   "ref": [
+    "1302 model sheet (George Soper)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1326,
+   "who": "group",
+   "action": "diners-spoons",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, summer 1906: the four members of the 1303 Oyster Bay household seated side by side at a long table (draw the table edge and small glass dessert bowls), eating peach ice cream with spoons, laughing and chatting, the girl licking her spoon. Bright and happy. Loop.",
+   "ref": [
+    "1303 model sheet (Oyster Bay household)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1327,
+   "who": "val",
+   "action": "speech",
+   "view": "34R",
+   "loop": true,
+   "desc": "Val (1014 sheet) giving a speech loop: standing very straight, holding a folded sheet of notes (draw it) at chest height, gesturing grandly with the other hand toward something up and to her right (the new shade sail), pausing for applause. Mouth closed.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1328,
+   "who": "val",
+   "action": "officious",
+   "view": "34R",
+   "loop": false,
+   "desc": "Val (1014 sheet) clears her throat, tugs her sun visor straight, clasps a clipboard (draw it, blank) to her chest and steps forward one pace, being Very Official; then freezes, eyes widening, as she sees something alarming on her right.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1329,
+   "who": "sharon",
+   "action": "arms-folded",
+   "view": "34R",
+   "loop": true,
+   "desc": "Sharon (1014 sheet, apron) standing in her own kitchen, arms folded tight, lips pressed, watching someone take over: one slow, offended blink, a tiny head shake. Loop.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1330,
+   "who": "sharon",
+   "action": "fold-apron",
+   "view": "34R",
+   "loop": false,
+   "desc": "Sharon (1014 sheet) quietly picks up a plain blue apron (draw it) from an unseen bench, folds it neatly in half and in half again, smooths it with her hand, and holds it out to someone on her right, kind.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1331,
+   "who": "kevin",
+   "action": "eat-ice-cream",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Kevin (1014 sheet) sitting at a laminex table (draw a corner of it) with a small glass bowl of peach ice cream (draw it) and three empty bowls stacked beside it, spooning it up slowly with total contentment, eyes closing in bliss. Loop.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1332,
+   "who": "kevin",
+   "action": "shiver-towel",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Kevin (1014 sheet) sitting on a plastic waiting-room chair (draw it), wrapped in a green-and-gold club towel (draw it), pale, shivering, sniffing, looking very sorry for himself. Gentle and comic, never gross. Loop.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1333,
+   "who": "kevin",
+   "action": "bowl-badly",
+   "view": "34R",
+   "loop": false,
+   "desc": "Kevin (1014 sheet), fully recovered and cheerful, bends stiffly and rolls a lawn bowl (draw it) to his right with terrible technique; it wobbles off; he watches, shrugs happily, and waves to someone far off.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1334,
+   "who": "mele",
+   "action": "scone-phone-leave",
+   "view": "34R",
+   "loop": false,
+   "desc": "Dr Mele (1012 sheet) arrives in a rush, takes a bite of a scone (draw it) standing up, her mobile phone buzzes (draw it), she glances at it, sighs, wraps the scone in a napkin, and turns to hurry off to her right.",
+   "ref": [
+    "JOB10/1012_model_jayden-mum.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1335,
+   "who": "mele",
+   "action": "phone-frown",
+   "view": "34R",
+   "loop": true,
+   "desc": "Dr Mele (1012 sheet) on her mobile phone (draw it) held to her ear, other hand on her hip, frowning, listening hard, puzzled, a small disbelieving head shake. Loop. Mouth closed.",
+   "ref": [
+    "JOB10/1012_model_jayden-mum.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1336,
+   "who": "mele",
+   "action": "stop-and-look",
+   "view": "34R",
+   "loop": false,
+   "desc": "Dr Mele (1012 sheet) walking past to the right, glances at something on a wall to her right, stops, turns back to it, pushes her reading glasses down from her hair onto her nose, and stares at it for a long time, very still.",
+   "ref": [
+    "JOB10/1012_model_jayden-mum.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1337,
+   "who": "mele",
+   "action": "kind-explain",
+   "view": "34R",
+   "loop": true,
+   "desc": "Dr Mele (1012 sheet) talking loop: calm, kind and careful, both hands open and low, palms showing (no threat), a small reassuring nod; she keeps a respectful distance. Mouth closed.",
+   "ref": [
+    "JOB10/1012_model_jayden-mum.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1338,
+   "who": "sione",
+   "action": "admire-machine",
+   "view": "34R",
+   "loop": false,
+   "desc": "Sione (1013 sheet) stands beside an unseen machine at chest height to his right, slowly runs his hand along its top, nods with deep, silent respect, and folds his arms, admiring it.",
+   "ref": [
+    "JOB10/1013_model_jayden-dad.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1339,
+   "who": "sione",
+   "action": "hand-tool",
+   "view": "34R",
+   "loop": false,
+   "desc": "Sione (1013 sheet) watches someone working low on his right, without a word picks exactly the right screwdriver (draw it) from his tool belt, holds it out, and when it is taken gives one approving nod.",
+   "ref": [
+    "JOB10/1013_model_jayden-dad.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1340,
+   "who": "des",
+   "action": "inside-machine",
+   "view": "34R",
+   "loop": true,
+   "desc": "Des bent over with his head and shoulders deep inside an unseen machine at waist height to his right (only his back, khaki shorts, skinny legs and boots fully visible, hat brim just poking out), arm working a screwdriver, one boot lifting as he strains; a muffled confident mutter. Loop.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1341,
+   "who": "des",
+   "action": "hold-up-part",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des straightens up holding a small grimy machine part (a plastic tray with a hose stub, draw it), holds it up to the light, squints at it triumphantly as if it explains everything, and nods: definitely the culprit.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1342,
+   "who": "des",
+   "action": "wash-hands-hum",
+   "view": "34R",
+   "loop": true,
+   "desc": "Des at an unseen little tin sink at waist height: lathers a bar of soap (draw it) slowly and properly, between fingers, backs of hands, thumbs, humming to himself, eyes half closed, swaying slightly in time. Loop.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1343,
+   "who": "jayden",
+   "action": "chalk-board",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jayden at an unseen chalkboard at head height to his right, chalk in hand (draw it): marks a tick, steps back to look, marks another tick lower down, wipes chalk on his jersey. Focused, a little excited. Loop.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1344,
+   "who": "jayden",
+   "action": "phone-call",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jayden standing, mobile phone (draw it) held to his ear, his free hand rubbing the back of his neck, listening hard, eyes down, then up, quietly serious. Loop. Mouth closed.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1345,
+   "who": "jayden",
+   "action": "stand-slowly",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "Jayden sitting on an upturned crate (draw it), sees something astonishing to his right, and rises very slowly to his feet, eyes widening, mouth falling slightly open, without looking away.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1346,
+   "who": "jayden",
+   "action": "foot-squashed",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden opens his mouth to say something important, lifts a finger; then his eyes bulge as something heavy presses on his foot (not drawn); he closes his mouth, swallows, lowers the finger and says nothing, wincing politely.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1347,
+   "who": "jayden",
+   "action": "eat-mouth-full",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Jayden sitting at an unseen table, a fork in hand (draw it), cheeks stuffed with dinner, chewing, eyes closed in pure joy, thumping the table softly with his fist ('Bro. This is unreal.'). Loop.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1348,
+   "who": "craig",
+   "action": "lean-on-foot",
+   "view": "34R",
+   "loop": false,
+   "desc": "Craig casually shifts his whole cube-shaped weight one step to his right and leans, as if onto someone's foot (not drawn), looking straight ahead with heavy-lidded calm, a slow blink, and stays there.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1349,
+   "who": "beryl",
+   "action": "applaud-last",
+   "view": "34R-perch",
+   "loop": false,
+   "desc": "Beryl perched, clapping her wings together politely in applause; she keeps going after everyone else has obviously stopped, realises, claps twice more, very slowly, and stops, embarrassed.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1350,
+   "who": "beryl",
+   "action": "shuffle-closer",
+   "view": "34R-perch",
+   "loop": false,
+   "desc": "Beryl perched on a rail, shy, looking at someone on her right; she shuffles sideways along the rail toward them, inch by inch, stops close, fluffs her feathers and settles, a little brave.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1351,
+   "who": "typhoid",
+   "action": "sleep",
+   "view": "34R",
+   "loop": true,
+   "desc": "Science beat: Salmonella Typhi (1103 model sheet) curled up fast asleep on a smooth round gold-green gallstone (draw the stone), like a lodger in a boarding house, snoring gently, its many wavy flagella drifting and twitching. Loop.",
+   "ref": [
+    "JOB11/1103_model_typhoid.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1352,
+   "who": "typhoid",
+   "action": "wake-cold",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: Salmonella Typhi (1103) lying on a pale peach-coloured crystal of ice cream (draw a small chunk), shivering, then it opens one eye, stretches its flagella, grins slyly and gets up, wide awake and ready for trouble. Cold, not cooked: it survives.",
+   "ref": [
+    "JOB11/1103_model_typhoid.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1353,
+   "who": "typhoid",
+   "action": "ride-peach",
+   "view": "34R",
+   "loop": true,
+   "desc": "Science beat: three Salmonella Typhi (1103) clinging to the edge of a falling golden peach slice (draw it), riding it like a toboggan, cheering silently, flagella streaming. Loop.",
+   "ref": [
+    "JOB11/1103_model_typhoid.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1354,
+   "who": "wbc",
+   "action": "patrol",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Science beat: a white blood cell (the lilac neutrophil from the 1108 immune cast) patrolling slowly in place like a night watchman on his rounds, looking left and right, determined but never finding the way in. Loop.",
+   "ref": [
+    "JOB11/1108_model_immune-cast.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1355,
+   "who": "mary",
+   "action": "fork-standoff",
+   "desc": "Close-up (the carving fork's two prongs just visible at the bottom edge of every cell): Mary's face, furious and frightened, eyes darting, nostrils flared, jaw clenched; a long tight hold, one hard blink. Mouth closed.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1356,
+   "who": "mary",
+   "action": "laugh",
+   "desc": "Close-up: Mary, tense, startled by a sound; her eyes widen, then a surprised short laugh breaks out (mouth open frames 5-9), her face softening, and she ends with a wry half smile, shaking her head.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1357,
+   "who": "mary",
+   "action": "still-hurt",
+   "desc": "Close-up: Mary's face goes very still, the pride draining out; her eyes lower; one slow blink; her lips press together. Quiet hurt, not tears.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1358,
+   "who": "mary",
+   "action": "nobody-asked",
+   "desc": "Close-up: Mary, guarded and suspicious, slowly lets her guard down as someone speaks kindly to her: her eyebrows lift, her eyes glisten for a moment, she looks away, then back. Mouth closed.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1359,
+   "who": "mary-older",
+   "action": "window",
+   "desc": "Close-up of older Mary (1301 model sheet) at a window, cool grey light on her face from the right: still; her eyes follow something far away across the water; one slow blink; the faintest private smile, then gone.",
+   "ref": [
+    "1301 model sheet (older Mary)"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1360,
+   "who": "beryl",
+   "action": "like-my-nan",
+   "desc": "Close-up: Beryl looking up shyly at someone on her right, tiny and earnest, her crest lifting a little; she says something small (beak barely parting in frames 5-8), then ducks her head, embarrassed but warm.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1361,
+   "who": "beryl",
+   "action": "cackle-escape",
+   "desc": "Close-up: Beryl clamping her beak shut in a frozen tense silence, cheeks puffing, eyes watering; it is no use: the full kookaburra cackle bursts out (beak wide open, head back, frames 6-10), then she snaps it shut, horrified.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1362,
+   "who": "mate",
+   "action": "too-careful",
+   "desc": "Close-up: Mate at night, asking a question too carefully: her seed-pod eyes look away to the side, then slowly back to someone on her right; her leaves go very still and close in a little, one blossom half closes. Secretive, not sad.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1363,
+   "who": "jayden",
+   "action": "phone-question",
+   "desc": "Close-up: Jayden holding his mobile phone to his ear (phone visible), asking something hard; he listens, eyes down, swallows, then nods slowly at the answer, relieved and sad at once. Mouth closed.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1364,
+   "name": "oyster-bay-kitchen",
+   "desc": "A summer kitchen in a wealthy house at Oyster Bay, Long Island, August 1906: whitewashed walls, gleaming copper pots on hooks, a big black cast-iron range (cold, it is summer), a scrubbed wooden worktable with a bowl of ripe peaches, an open sash window with lace-trimmed curtains looking onto the bright blue sea. ONE light: hot morning sun through the window. A wash basin and towel sit unused in the corner. Clear floor in front of the table.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1365,
+   "name": "oyster-bay-verandah",
+   "desc": "The shady verandah of the same Oyster Bay summer house, 1906, afternoon: a long table under a white cloth set for dessert with glass bowls and silver spoons (empty chairs), white painted railings, wicker, a lawn running down to the sparkling sea and a sailing boat. ONE light: bright afternoon sun from the sea side. Cheerful and wealthy.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1366,
+   "name": "oyster-bay-verandah-night",
+   "desc": "EXACTLY the same verandah and table as oyster-bay-verandah, but at night two weeks later: the cloth gone, chairs pushed back askew, a doctor's black leather bag sitting alone on the table, the house windows dark except one lit upstairs, the sea black. ONE light: a single oil lamp on the table. Silent and ominous.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1367,
+   "name": "des-kitchen",
+   "desc": "Des's own kitchen in his old weatherboard house in Gumbowie: a 1970s laminex table with mismatched chairs, an old enamel stove, a sink under a window full of afternoon light and red dirt beyond, chipped mugs, a radio on the fridge, everything a bit tired and dusty but clean enough. ONE light: warm late sun through the window. Clear floor by the stove for a cook.",
+   "ref": [
+    "gumbowie.jpg",
+    "shed.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1368,
+   "name": "clubhouse-function",
+   "desc": "EXACTLY the same clubhouse room as the JOB 10 bowls-clubhouse-inside reference, but dressed for Saturday evening's function: laminex tables pushed into rows with paper tablecloths and plates, a lectern by the bar, a string of fairy lights, and through the big windows the green with a brand-new white triangular shade sail over it, glowing in the sunset. ONE light: golden sunset through the windows. Clear space in front of the lectern.",
+   "ref": [
+    "JOB10/1002_bg_bowls-clubhouse-inside.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1369,
+   "name": "bowls-kitchen-reverse",
+   "desc": "The SAME bowls club kitchen as the JOB 10 bowls-kitchen reference, camera turned to look the other way: from beside the stove toward the doorway and the serving hatch into the clubhouse, a bench with a roast carving board in the foreground right, a tea towel on the rail, a fly strip. ONE light: hard afternoon sun through the hatch. Clear floor between bench and door for a standoff.",
+   "ref": [
+    "JOB10/1003_bg_bowls-kitchen.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1370,
+   "name": "bowls-kitchen-bench-closeup",
+   "desc": "Close-up insert in the same bowls club kitchen: a stainless steel bench with a half-carved roast on a wooden board, a big two-pronged carving fork lying beside it, a knife, a tea towel. ONE light: afternoon sun from the hatch. Tense and quiet.",
+   "ref": [
+    "JOB10/1003_bg_bowls-kitchen.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1371,
+   "name": "bowls-verandah",
+   "desc": "The wide verandah of the Gumbowie Bowls Club (the clubhouse seen in the JOB 10 bowls-green reference): concrete floor, white plastic chairs, a long bench, a tin roof on timber posts, a fly-screen door into the clubhouse, a big old ice machine standing against the wall, and the bowling green bright beyond the rail. ONE light: hot afternoon sun beyond the shade. Clear floor in the middle.",
+   "ref": [
+    "JOB10/1001_bg_bowls-green.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1372,
+   "name": "scoreboard-closeup",
+   "desc": "Close-up of the bowls club's old green-painted chalk scoreboard on the clubhouse wall: a wooden frame, ruled white lines making four empty columns and many rows, chalk dust on the ledge, a stub of chalk and a duster. Completely BLANK: no words, numbers or marks at all (ticks are added later). ONE light: soft afternoon light from the left.",
+   "ref": [
+    "JOB10/1001_bg_bowls-green.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1373,
+   "name": "clinic-waiting-room",
+   "desc": "The waiting room of the small Gumbowie clinic (same building as the JOB 10 clinic references): a row of blue plastic chairs along a wall, a reception counter with a glass slider, a box of tissues, a water cooler, a pot plant, a noticeboard with posters (no readable text), venetian blinds. ONE light: white midday light through the blinds. Clear floor in front of the chairs.",
+   "ref": [
+    "JOB10/1006_bg_clinic-inside.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1374,
+   "name": "yard-verandah-dusk",
+   "desc": "EXACTLY the same framing as the yard-verandah reference, but at dusk: the sky deep orange fading to violet over the paddocks, long blue shadows, the bare bulb by the flyscreen door just switched on, the cane chair waiting. ONE light: the warm bulb against the cooling sky. Quiet and tender.",
+   "ref": [
+    "yard-verandah.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1375,
+   "name": "shed-open-night",
+   "desc": "EXACTLY the same framing as the shed-open reference, but at night: the shed lit only by the pod's wooden door, which hums with a cool blue glow from its edges, a work lamp hanging dark, stars through the open shed front. ONE light: the blue glow of the pod door. Mysterious and quiet.",
+   "ref": [
+    "shed-open.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1376,
+   "name": "pod-door-open-newyork",
+   "desc": "Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it a snowy New York backstairs in winter 1907: a narrow brick yard, iron stairs, a brownstone back door with a lit window, snow falling, cold blue-grey light spilling into the warm shed. ONE light: the cold winter light through the door. No people.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "shed-open.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1377,
+   "name": "newyork-backstairs",
+   "desc": "The New York side: a brownstone back door at the top of three stone steps, winter 1907, snow on the steps and railings, a gas lamp glowing in the alley, a coal chute, dark brick walls, footprints in the snow. ONE light: the gas lamp. Camera at the foot of the steps so a figure can stand at the door with their back to us.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1378,
+   "name": "north-brother-cottage",
+   "desc": "North Brother Island, East River, New York, 1930s: a small plain brick cottage among bare trees beside the old hospital buildings, a seawall, grey water, and the Manhattan skyline of the 1930s far across the river. Late winter afternoon, low sun. ONE light: the low pale sun behind clouds. Sombre and lonely, painterly. No people.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1379,
+   "name": "north-brother-window",
+   "desc": "Inside the little North Brother Island cottage, 1930s: a plain room with a wooden chair by a tall window, a single bed with a white cover, a shelf with a few cups and a tin, and through the window the grey river and the distant skyline. ONE light: cool grey daylight through the window. Clear space by the chair.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1380,
+   "name": "micro-gallbladder",
+   "desc": "Microscopic world: inside a human gallbladder, seen as a warm green-gold cave with soft curved walls, a pool of golden-green bile, and smooth rounded gallstones piled like river pebbles, cosy and secret like a boarding house. ONE light: a warm glow from above. No germs. Awe, not disgust.",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1381,
+   "name": "micro-ice-cream",
+   "desc": "Microscopic world: the inside of a scoop of peach ice cream as a frozen landscape: pale cream ice-crystal mountains, peach-orange fruit chunks like boulders, tiny air bubbles like glass balls, frosty blue shadows. ONE light: a cold pale light from above. No germs.",
+   "ref": [
+    "micro-bloodstream.jpg",
+    "micro-fingertip-ridges.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1382,
+   "name": "trophy-cabinet-closeup",
+   "desc": "Close-up of the Gumbowie Bowls Club's glass trophy cabinet: dusty glass doors, small silver cups, plates on stands, and two faded 1970s felt pennants (no readable text), with a clear empty gap on the middle shelf between the two pennants (a sleeping koala is added there later). ONE light: a small cabinet light from above. Fond and faded.",
+   "ref": [
+    "JOB10/1002_bg_bowls-clubhouse-inside.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1383,
+   "name": "function-crowd-backs",
+   "desc": "Foreground layer along the BOTTOM edge: the backs of heads and shoulders of a seated function crowd (grey perms, a bucket hat, a cap, bald heads, a sun visor) in soft silhouette, as if the camera is at the back of the clubhouse. Everything else transparent.",
+   "ref": [
+    "JOB10/1014_model_bowls-regulars.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1384,
+   "name": "kitchen-doorframe",
+   "desc": "Foreground layer along the LEFT and TOP edges: a painted timber doorframe of the bowls club kitchen with a fly-strip curtain hanging in it, seen very close and slightly out of focus. Everything else transparent.",
+   "ref": [
+    "JOB10/1003_bg_bowls-kitchen.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1385,
+   "name": "verandah-rail",
+   "desc": "Foreground layer along the BOTTOM edge: Des's old timber verandah rail, weathered grey wood with peeling paint, running the whole width, sturdy enough for a kookaburra to perch on. Everything else transparent.",
+   "ref": [
+    "yard-verandah.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1386,
+   "name": "island-railing",
+   "desc": "Foreground layer along the BOTTOM and RIGHT edges: a rusty iron railing and a bare winter tree branch, North Brother Island 1930s, dark against the light. Everything else transparent.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1387,
+   "name": "carving-fork",
+   "desc": "A big old two-pronged steel carving fork with a dark wooden handle and brass rivets.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1388,
+   "name": "peach-halved",
+   "desc": "A ripe golden-red peach cut in half, the stone showing in one half, with two juicy slices beside it.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1389,
+   "name": "peach-stone",
+   "desc": "A single wrinkly brown peach stone, cleaned, small (for Craig's tin).",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1390,
+   "name": "ice-machine",
+   "desc": "An old free-standing commercial ice machine for a country club: a scuffed stainless-steel cabinet with a lift-up bin lid and a dent, NO brand name or logo.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1391,
+   "name": "ice-machine-parts",
+   "desc": "The same ice machine's insides spread out in a tidy heap as if someone has taken it apart: trays, hoses, a fan, screws, a panel, a coil of tubing.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1392,
+   "name": "scones-tray",
+   "desc": "A baking tray of golden, piping-hot scones, a little steam rising, a tea towel under the tray.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1393,
+   "name": "shepherds-pie",
+   "desc": "A big rectangular dish of shepherd's pie with a golden fork-ridged potato top, a serving spoon in one corner.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1394,
+   "name": "bowl-of-peas",
+   "desc": "A white enamel bowl with a blue rim, half full of shelled green peas, empty pods heaped beside it.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1395,
+   "name": "folded-apron",
+   "desc": "A plain blue cotton kitchen apron folded neatly into a square, ties tucked in.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1396,
+   "name": "koala-asleep",
+   "desc": "The show's koala cameo: a small fluffy grey koala curled up FAST ASLEEP, eyes shut, paws tucked, perfectly content, sized to fit on a cabinet shelf. Never awake.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1397,
+   "name": "thumb-ep3-dont-eat",
+   "desc": "Thumbnail key art A: Typhoid Mary's proud, unimpressed face large on the right half, chin up, holding out a glass bowl of peach ice cream right at the viewer, sunlight glinting on it; behind her, faint and dark, a hint of a sick-room. Bold, high contrast, readable at phone size. Leave the LEFT THIRD empty for words.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png",
+    "JOB10/1029_prop_peach-ice-cream.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1398,
+   "name": "thumb-ep3-fork",
+   "desc": "Thumbnail key art B: in the bowls club kitchen, Mary holding up a carving fork, fierce, on the left; on the right Beryl the kookaburra, beak clamped shut, eyes huge, about to burst out laughing. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "JOB10/1015_model_typhoid-mary.png",
+    "beryl-2d.png",
+    "JOB10/1003_bg_bowls-kitchen.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1399,
+   "name": "thumb-ep3-island",
+   "desc": "Thumbnail key art C: older Mary (1301) small and alone at the window of her island cottage, the 1930s Manhattan skyline across grey water, sombre and beautiful. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "1301 model sheet (older Mary)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "flow",
+    "6": "flow",
+    "10": "flow"
+  },
+  "source": [
+    "633_workman_34R_unscrew-handle_12f.png",
+    12,
+    318,
+    376,
+    166.0,
+    363.0,
+    false,
+    "34R",
+    337.0,
+    337.0
+  ]
+}

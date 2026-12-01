@@ -1,0 +1,20 @@
+{
+  "frames": 24,
+  "skipped": {
+    "5": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "018_des_front-walk_walk-toward_12f.png",
+    12,
+    206,
+    387,
+    106.0,
+    374.0,
+    true,
+    "front-walk",
+    345.0,
+    347.0
+  ]
+}

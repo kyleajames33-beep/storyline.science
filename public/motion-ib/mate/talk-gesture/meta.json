@@ -1,0 +1,21 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette"
+  },
+  "source": [
+    "028_mate_34R_talk-gesture_12f.png",
+    12,
+    281,
+    382,
+    142.0,
+    369.0,
+    true,
+    "34R",
+    342.0,
+    342.0
+  ]
+}

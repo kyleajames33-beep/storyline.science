@@ -1,0 +1,23 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "4": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "flow"
+  },
+  "source": [
+    "094_doctor_34R-walk_hurry-drying_12f.png",
+    12,
+    261,
+    382,
+    122.0,
+    369.0,
+    true,
+    "34R-walk",
+    337.0,
+    342.0
+  ]
+}

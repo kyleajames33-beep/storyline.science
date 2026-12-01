@@ -1,0 +1,19 @@
+{
+  "frames": 24,
+  "skipped": {
+    "2": "flow",
+    "9": "flow"
+  },
+  "source": [
+    "111_priest_34R-walk_bell-walk_12f.png",
+    12,
+    231,
+    370,
+    132.0,
+    357.0,
+    true,
+    "34R-walk",
+    331.0,
+    331.0
+  ]
+}

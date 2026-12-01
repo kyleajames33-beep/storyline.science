@@ -1,0 +1,30 @@
+# Season clue tracker: Mate's secret (and what Craig notices)
+
+**Rule (Decided 2026-12-01, Kyle):** Craig doesn't know Mate's secret at the start. He works it out from small clues
+Mate lets slip, one or two per episode. Late in the season the show replays the clues he caught, as an Easter egg for
+regular viewers ("oh yeah, we should have picked that up").
+
+How to plant a clue (Proposed):
+- Every clue is visible on screen but never pointed at: no music sting, no close-up hold, no dialogue about it.
+- Craig is in the shot and reacts only with a look or a slow blink, so the replay can show he saw it.
+- It must also read as normal Mate weirdness to a newcomer.
+- What the secret is: her planet (a drying forest world) is dying; the pod is her people's scouting craft, not a hired
+  tour pod; the report asks whether humans would let her people live alongside them, or are dangerous.
+
+| Ep | Clue (what Mate lets slip) | Craig's reaction | Status |
+|---|---|---|---|
+| 1 | The blank RECOMMENDATION box at the bottom of her report page | Watching her pen hover | In script |
+| 1 | When the door first opens, Mate's hand goes straight to the right spot on the pod hull, then she pretends she has no idea how it works | Slow blink | Decided (Act 1) |
+| 1 | She sees Des water the garden and a leaf on her branch reaches toward the hose | One eye opens | Decided (opens the shed scene) |
+| 2 | In Snow's room, unasked: "I am a tourist. On a hired pod. I do not know how it works." | Opens one eye | In script v2 |
+| 2 | At the Thames: "At home we would…" then "The brochure had a lot of rivers." (her planet is drying out) | Blinks, without looking at her | In script v2 |
+| 3+ | (Ideas) knows a pod word the "tour company" wouldn't use; a sketch of a dry forest in the back of her notebook; asks a too-careful question about how humans treat newcomers | | Proposed |
+
+Reveal: late in Season 1 (episode to decide), a quick montage of these moments from Craig's point of view.
+
+## Jayden's pranks on Craig (Decided 2026-12-02; payoff late in the season)
+| Ep | Jayden's prank | Craig's reaction | Status |
+|---|---|---|---|
+| 2 | Clips a clothes peg to sleeping Craig's ear. ("…Nothing?") Craig wears it through the door; Des later finds it and puts it on his nose | None | In script v2.3 |
+| 3+ | (to plan, escalating, e.g. a bowls-club "Volunteer of the Month" sash while he sleeps) | None | Proposed |
+| ? | **Payoff:** Craig gets him back, and they get their moment | The first engagement | Episode to decide (Ep6 suggested) |

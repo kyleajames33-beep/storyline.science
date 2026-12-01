@@ -1,0 +1,323 @@
+JOB 09 – Episode 3 (Jenner & smallpox, Gloucestershire 1796) (68 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 3: Edward Jenner and the first vaccine, 1796. Items 901-905 are CHARACTER MODEL SHEETS: make them first, then use them as the reference for every later item that names them. Backgrounds referencing gumbowie.jpg use it for STYLE and palette only.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+901 · 901_model_jenner.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Dr Edward Jenner, 1796, aged 47: a country doctor and naturalist, kind, curious, a little vain; powdered grey wig tied at the back, a blue tailcoat with brass buttons, buff waistcoat, white cravat, breeches, white stockings, buckled shoes, a small notebook in his pocket. Expressions: curious delight; patient explaining; grave; quietly hurt.
+
+902 · 902_model_james.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    James Phipps, aged 8 (1796), a gardener's son: small, scruffy brown hair, big brave eyes, a too-big hand-me-down linen shirt with sleeves rolled, patched breeches, bare feet. Expressions: eyes screwed shut being brave; shy; curious; big gap-toothed grin.
+
+903 · 903_model_sarah.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Sarah Nelmes, a sturdy, no-nonsense young milkmaid (1796), about 20: rosy cheeks, hair under a white mob cap, rolled sleeves, a brown working dress and apron, one hand wrapped in a bandage. Expressions: shrug ('everyone knows that'); sceptical; impressed eyebrow; laughing.
+
+904 · 904_model_phipps-fellow.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Two characters on one sheet, each with front and three-quarter views only, plus two expressions each: (1) Christopher Phipps, James's father, a gardener, about 35, earth on his hands, a cloth cap held in both hands, plain working clothes, worried and humble; (2) a Fellow of the Royal Society, 1797, elderly, very grand powdered wig, black silk coat, polite and condescending ("kindly, which is worse").
+
+905 · 905_model_blossom.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Blossom the cow (Gloucester breed): a placid, dignified dairy cow, dark mahogany-brown with a white tail and a white stripe along her back and belly, soft big eyes with long lashes, small horns. Turnaround (front, three-quarter right, side, back) plus four head expressions: chewing placidly; long knowing look; blissful (ears back, eyes half shut); mildly offended.
+
+906 · 906_jenner_34R_idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner standing idle: a little vain, adjusts his cuff, one slow blink.
+
+907 · 907_jenner_34R_talk-a_12f.png  (motion) [LOOP]
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner talking loop: patient, explaining, one hand gesturing, like a man who has explained this to many doubtful people. Mouth closed.
+
+908 · 908_jenner_34R_talk-b_12f.png  (motion) [LOOP]
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner talking loop while preparing something at an unseen table to his right, glancing up between sentences. Mouth closed.
+
+909 · 909_jenner_34R_write-notebook_12f.png  (motion)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner writes quickly in his small notebook (draw it), delighted, glancing up at something to his right and back down.
+
+910 · 910_jenner_34R_study-curious_12f.png  (motion)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner leans in to study something tall to his right with a naturalist's delight, head tilting, eyebrows up.
+
+911 · 911_jenner_34R_two-cuts_12f.png  (motion)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner bends and makes two tiny careful scratches with a small lancet (draw it) at the height of a seated child's arm to his right (child not drawn). Calm, gentle, quick. No blood.
+
+912 · 912_jenner_34R_take-from-blister_12f.png  (motion)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner gently holds an unseen hand at waist height to his right and touches the tip of his lancet (draw it) to it, careful.
+
+913 · 913_jenner_34R_hand-over-paper_12f.png  (motion)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner hands a thin bound paper (draw it) to someone on his right, hopeful; then it is handed back; he takes it, his face falls, he straightens with dignity.
+
+914 · 914_jenner_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner walk cycle in place, one full stride, brisk country-doctor walk.
+
+915 · 915_james_34R-seated_sit-swing_12f.png  (motion) [LOOP]
+    Reference: your saved image 902 model sheet (James)
+    James sitting on a plain wooden chair (draw it), legs swinging, idle loop, looking around.
+
+916 · 916_james_34R-seated_brave_12f.png  (motion)
+    Reference: your saved image 902 model sheet (James)
+    James sitting on a wooden chair (draw it), sleeve rolled up, screws his eyes shut, holds very still and brave, then opens one eye.
+
+917 · 917_james_34R-seated_fist-bump_12f.png  (motion)
+    Reference: your saved image 902 model sheet (James)
+    James sitting on a wooden chair (draw it): puzzled, hesitantly puts his small fist forward to his right to touch someone's fist, then smiles shyly.
+
+918 · 918_james_34R_whisper_12f.png  (motion)
+    Reference: your saved image 902 model sheet (James)
+    James standing, leans a little to his right and whispers, eyes darting to the side.
+
+919 · 919_james_34R-seated_eat-apple_12f.png  (motion) [LOOP]
+    Reference: your saved image 902 model sheet (James)
+    James sitting on a wooden chair (draw it), perfectly well, munching an apple (draw it), swinging his legs. Loop.
+
+920 · 920_james_34R-run_chase-chicken_12f.png  (motion) [LOOP]
+    Reference: your saved image 902 model sheet (James)
+    James running in place, laughing, arms out as if chasing something small on the ground ahead of him. One full stride.
+
+921 · 921_sarah_34R-seated_stool-idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 903 model sheet (Sarah)
+    Sarah sitting on a three-legged milking stool (draw it), bandaged hand in her lap, idle loop, unbothered.
+
+922 · 922_sarah_34R-seated_stool-talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 903 model sheet (Sarah)
+    Sarah sitting on her milking stool (draw it): talking loop, matter-of-fact, a shrug. Mouth closed.
+
+923 · 923_sarah_34R_re-evaluate_12f.png  (motion)
+    Reference: your saved image 903 model sheet (Sarah)
+    Sarah standing, arms folded, watches someone to her right; one eyebrow slowly rises, impressed despite herself.
+
+924 · 924_phipps_34R_cap-idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 904 model sheet (Phipps and the Fellow)
+    Christopher Phipps standing by a door, twisting his cap in both hands, worried, idle loop.
+
+925 · 925_phipps_34R_look-down_12f.png  (motion)
+    Reference: your saved image 904 model sheet (Phipps and the Fellow)
+    Christopher Phipps looks down at the floor, unable to watch, cap pressed to his chest.
+
+926 · 926_fellow_34R_hand-back_12f.png  (motion)
+    Reference: your saved image 904 model sheet (Phipps and the Fellow)
+    The Royal Society Fellow takes a paper (draw it), glances at it, hands it back with a kindly, condescending smile and a pat on the arm.
+
+927 · 927_fellow_34R_talk-kindly_12f.png  (motion) [LOOP]
+    Reference: your saved image 904 model sheet (Phipps and the Fellow)
+    The Royal Society Fellow talking loop, polite and condescending, hands clasped. Mouth closed.
+
+928 · 928_blossom_34R_idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 905 model sheet (Blossom)
+    Blossom standing side-on, three-quarter right: chewing cud placidly, tail swishing, ears flicking, one slow blink. Loop.
+
+929 · 929_blossom_34R_lean-scratch_12f.png  (motion)
+    Reference: your saved image 905 model sheet (Blossom)
+    Blossom leans her head into an unseen scratch behind her ear, eyes half closing in bliss, one back leg lifting slightly.
+
+930 · 930_blossom_34R_long-look_12f.png  (motion)
+    Reference: your saved image 905 model sheet (Blossom)
+    Blossom turns her head to give someone on her right a long, respectful look, then one slow nod.
+
+931 · 931_group_wide_townsfolk-point_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Group: three 1797 London townsfolk (a man in a tricorn hat, a woman in a bonnet, a boy) stand at a shop window pointing and gasping in alarm, then whispering to each other.
+
+932 · 932_marshall_34R_cheers_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    A 1980s doctor in a white coat (dark hair, moustache, glasses), raises a glass of murky brown liquid like a toast, grins, and drinks it. Cartoon style of the references.
+
+933 · 933_des_34R_scratch-cow_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des reaches out at shoulder height to scratch an unseen cow behind the ear, finds exactly the spot, smiles modestly.
+
+934 · 934_des_34R_put-tin-back_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des picks up a small tin (draw it) from an unseen desk to look at it, hears something alarming, freezes, and very slowly puts it back down.
+
+935 · 935_des_34R_study-forearm_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Des slowly turns his own forearm over and studies it very carefully, worried, as if checking for something sprouting.
+
+936 · 936_jayden_34R_crouch-fistbump_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden crouches down to a seated child's height on his right (child not drawn) and offers a gentle fist bump, warm.
+
+937 · 937_jayden_34R_nothing-to-say_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden opens his mouth to say something, can't, closes it, looks down. For once nothing to say.
+
+938 · 938_beryl_34R-perch_bow-loop_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched, bowing politely over and over to people passing below, unable to stop. Loop.
+
+939 · 939_beryl_34R-perch_dusty_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl perched, eyes welling up; quickly dabs her eye with a wingtip and looks away, pretending it's dust.
+
+940 · 940_mate_34R_stare-map_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Mate stares at something on a wall to her right for a long time, very still, leaves slowly settling, thoughtful.
+
+941 · 941_jenner_closeup_mouths.png  (mouths)
+    Reference: your saved image 901 model sheet (Jenner)
+    Jenner mouth chart (cell 11: a pleased naturalist's smile).
+
+942 · 942_james_closeup_mouths.png  (mouths)
+    Reference: your saved image 902 model sheet (James)
+    James mouth chart (cell 11: a big gap-toothed grin).
+
+943 · 943_sarah_closeup_mouths.png  (mouths)
+    Reference: your saved image 903 model sheet (Sarah)
+    Sarah mouth chart (cell 11: a sceptical half-smile).
+
+944 · 944_james_closeup_brave_12f.png  (closeup)
+    Reference: your saved image 902 model sheet (James)
+    Close-up: James screws his eyes shut, lip trembling once, holds brave, then slowly opens his eyes.
+
+945 · 945_jayden_closeup_nothing-to-say_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png
+    Close-up: Jayden's face as he realises the danger: mouth opens, closes; eyes lower; a swallow.
+
+946 · 946_jenner_closeup_that-is-the-test_12f.png  (closeup)
+    Reference: your saved image 901 model sheet (Jenner)
+    Close-up: Jenner, grave and quiet, looks at the boy, then at his lancet, then up; his jaw sets.
+
+947 · 947_bg_lane-gate.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A Gloucestershire country lane, May 1796, morning: hawthorn in blossom, a five-bar wooden gate onto a green field, a stone wall, birdsong light. Clear lane in the lower middle. No people, no animals.
+
+948 · 948_bg_chantry-study.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Jenner's study at The Chantry, Berkeley, 1796: shelves of books, specimen jars, a stuffed cuckoo in a glass case, a writing desk by a sash window, a wooden chair. Warm morning light.
+
+949 · 949_bg_chantry-study-summer.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    EXACTLY the same study as chantry-study, but July heat: window open, curtains still, golden afternoon light, dust motes.
+
+950 · 950_bg_dairy.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A stone dairy barn, 1796: a cow stall with straw, a three-legged milking stool, wooden pails, shafts of light. No animals.
+
+951 · 951_bg_royal-society.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The Royal Society, London, 1797: a lofty grand room with tall windows, portraits, a long table with papers, an upper gallery. Serious and intimidating.
+
+952 · 952_bg_print-shop.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A London street, 1797, in front of a print-shop window full of hanging prints and cartoons (blank, unreadable), cobbles, shop sign with no words.
+
+953 · 953_bg_dorset-field.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Storybook-style painting: a Dorset farm field, 1774, a gate, a farmhouse, gentle hills. Softer and more like a picture-book illustration than the other backgrounds.
+
+954 · 954_bg_hospital-1980s.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    A 1980s Australian hospital corridor: harsh fluorescent tube lights, pale green walls, lino floor, a trolley, a window with bright Perth sunshine. Same painterly style, but cold colours.
+
+955 · 955_bg_gumbowie-fence.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Des's place in Gumbowie, late afternoon: a wire-and-post fence at the edge of his yard with a neighbour's paddock beyond. Same palette as the reference.
+
+956 · 956_prop_lancet.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A small 1790s silver-and-tortoiseshell lancet, open.
+
+957 · 957_prop_snuff-tin.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A small round silver snuff-sized tin with a hinged lid, closed.
+
+958 · 958_prop_cow-hair.png  (prop)
+    Reference: your saved image 905 model sheet (Blossom)
+    A small tuft of brown-and-white cow hair, tied with a thread.
+
+959 · 959_prop_apple.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A small red English apple with one bite out of it.
+
+960 · 960_prop_satire-print.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Our OWN period-style satirical cartoon print (1790s hand-coloured etching look): vaccinated people in a doctor's room sprouting little cow heads from their arms, the doctor beaming. Crowded, funny, no words. Drawn as a framed print on paper.
+
+961 · 961_prop_cowpox-virus.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Science-beat character: a cowpox virus as a stubby rounded brick shape, pale tan, mild dopey expression, harmless-looking. Scientifically brick-shaped (poxviruses are brick-shaped).
+
+962 · 962_prop_smallpox-virus.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Science-beat character: a smallpox virus with EXACTLY the same brick shape as the cowpox one but darker grey-purple, glowing red eyes, villainous.
+
+963 · 963_prop_white-blood-cell.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Science-beat character: a white blood cell, round, slightly blobby, alert, determined sheriff energy (a small badge shape on it), pale lilac.
+
+964 · 964_prop_antibody.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Science-beat character: a single Y-shaped antibody, bright and eager, glossy blue.
+
+965 · 965_prop_wanted-poster.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A blank old-west style WANTED poster on paper with a big empty rectangle for a picture and empty space for words (no letters at all).
+
+966 · 966_art_thumb-ep3-hes-8.png  (art)
+    Reference: REFERENCE – jayden-2d.png, your saved image 902 model sheet (James)
+    Thumbnail key art A: Jayden wide-eyed on the left beside little James holding out his bare arm, a doctor's lancet glinting in the foreground. Leave the TOP THIRD empty for words.
+
+967 · 967_art_thumb-ep3-this-cow.png  (art)
+    Reference: your saved image 905 model sheet (Blossom), REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png
+    Thumbnail key art B: Blossom the cow, placid, in a glowing golden halo of light, Des, Mate and Jayden staring at her in awe from the foreground. Leave the TOP THIRD empty for words.
+
+968 · 968_art_thumb-ep3-arm.png  (art)
+    Reference: REFERENCE – des-2d.png
+    Thumbnail key art C: Des staring at his own forearm in horror, a tiny cow horn sprouting from it, face filling the right half. Leave the LEFT THIRD empty for words.

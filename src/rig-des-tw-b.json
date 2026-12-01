@@ -1,0 +1,48 @@
+{
+ "w": 458,
+ "h": 746,
+ "ground": 726,
+ "cx": 229,
+ "frames": [
+  {
+   "k": 0,
+   "height": 704,
+   "clipped": 0
+  },
+  {
+   "k": 1,
+   "height": 705,
+   "clipped": 0
+  },
+  {
+   "k": 2,
+   "height": 706,
+   "clipped": 0
+  },
+  {
+   "k": 3,
+   "height": 705,
+   "clipped": 0
+  },
+  {
+   "k": 4,
+   "height": 705,
+   "clipped": 0
+  },
+  {
+   "k": 5,
+   "height": 706,
+   "clipped": 0
+  },
+  {
+   "k": 6,
+   "height": 706,
+   "clipped": 0
+  },
+  {
+   "k": 7,
+   "height": 700,
+   "clipped": 0
+  }
+ ]
+}

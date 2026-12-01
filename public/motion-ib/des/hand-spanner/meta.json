@@ -1,0 +1,22 @@
+{
+  "frames": 23,
+  "skipped": {
+    "3": "flow",
+    "4": "flow",
+    "7": "flow",
+    "9": "warped detail",
+    "10": "warped detail"
+  },
+  "source": [
+    "649_des_34R_hand-spanner_12f.png",
+    12,
+    252,
+    366,
+    83.0,
+    353.0,
+    false,
+    "34R",
+    327.0,
+    327.0
+  ]
+}

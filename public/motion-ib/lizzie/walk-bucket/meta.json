@@ -1,0 +1,28 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "flow",
+    "3": "warped detail",
+    "4": "silhouette",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "silhouette",
+    "9": "flow",
+    "10": "silhouette",
+    "11": "silhouette",
+    "12": "silhouette"
+  },
+  "source": [
+    "623_lizzie_34R-walk_walk-bucket_12f.png",
+    12,
+    324,
+    383,
+    168.0,
+    370.0,
+    true,
+    "34R-walk",
+    340.0,
+    343.0
+  ]
+}

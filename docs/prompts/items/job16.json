@@ -1,0 +1,1054 @@
+{
+ "num": 16,
+ "slug": "ep06-door-malfunction",
+ "title": "Episode 6 (Two Hinges: Delft 1683 and Glasgow 1865)",
+ "intro": "Episode 6 is a split-screen farce: the pod door splits and the crew land in two eras at once. LEFT: Delft, Netherlands, 1683, Antonie van Leeuwenhoek's quiet golden draper's shop, the first person to see bacteria (in the gunk on his teeth). RIGHT: the Glasgow Royal Infirmary, 1865, smoky gaslight, where Joseph Lister first saved a boy's broken leg with carbolic acid. Delft is calm, tidy and gold; Glasgow is smoke, gaslight and shouting. Items 1601-1607 are CHARACTER MODEL SHEETS: make them first, then use your saved sheet as the reference for every later item that names it. James Greenlees was a real 11-year-old: never show his wound, only his face, a clean bandage and Lister's hands. Views: 34R = three-quarter facing right; 34R-walk = a walk cycle in place; 34R-bed = sitting or lying in the named bed or stretcher; 34R-perch = Beryl on a perch; insert = hands only, filling the frame; wide = a small group. Where a background or prop names a reference that is a DIFFERENT place (for example a Gumbowie plate or another era's room), use that reference for STYLE, line and palette only, never its layout.",
+ "ref_sources": {
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "1101_model_strep.png": "JOB11/1101_model_strep.png",
+  "715_bg_pod-interior.png": "JOB07/715_bg_pod-interior.png",
+  "ward.jpg": "public/plates/ward.jpg",
+  "shed-open.jpg": "public/plates/shed-open.jpg",
+  "shed.jpg": "public/plates/shed.jpg",
+  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "mint-tin-open.png": "public/props/mint-tin-open.png",
+  "old-hinge.png": "public/props/old-hinge.png"
+ },
+ "items": [
+  {
+   "kind": "model",
+   "n": 1601,
+   "name": "leeuwenhoek",
+   "desc": "Antonie van Leeuwenhoek, Delft, 1683, aged 51: a Dutch cloth merchant (draper) and self-taught microscope maker. A long curled brown periwig falling past his shoulders, a broad kind face with a strong nose, small moustache, bright intense curious eyes, a plain dark brown coat with a white linen band collar, dark breeches and stockings, buckled shoes. He holds one of his tiny microscopes: a brass plate the size of a thumb with a bead-sized lens. Patient, delighted by everything. Expressions: delighted wonder; peering one-eyed; warm laugh; polite puzzlement.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1602,
+   "name": "lister",
+   "desc": "Joseph Lister, Glasgow, 1865, aged 38: a quiet, serious young surgeon. Dark hair, long side-whiskers (mutton chops) but no beard on his chin, a calm thoughtful face, a dark frock coat that is CLEAN, a white shirt and dark cravat, sleeves later rolled up for work. Gentle, precise, determined. Expressions: quiet focus; gentle reassurance; polite disagreement; small relieved smile.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1603,
+   "name": "james-greenlees",
+   "desc": "James Greenlees, Glasgow, 1865, aged 11 (a real boy): a working-class Scottish boy with freckles, a mop of ginger-brown hair, a too-big grey flannel shirt with the sleeves rolled, braces, patched trousers (the left trouser leg cut away around a clean white bandage and wooden splint on his left lower leg; no wound ever shown). Turnaround standing with a wooden crutch under his right arm; plus he will mostly be drawn in a hospital bed. Expressions: scared; brave; laughing out loud; shy grin.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1604,
+   "name": "boyd",
+   "desc": "Mr Boyd (an invented character), a senior Glasgow surgeon, 1865, about 60: big, barrel-chested, red-faced, bushy grey whiskers, very proud of himself. He wears an old black surgical frock coat stiff and darkened with brown stains down the front (old, dried, not red, not gory: a 'badge of honour'), a waistcoat, a watch chain. Pompous but not a monster, just certain. Expressions: proud lecturing; scoffing; sniffing suspiciously; baffled.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1605,
+   "name": "old-delft-man",
+   "desc": "An old man of Delft, 1683 (invented lines): about 80, skinny, bald with wisps of white hair, a big proud gappy grin with a few long yellowed teeth, a patched old-fashioned coat and a wide-brimmed hat, a pewter cup of wine in one hand. Cheerful and very pleased with himself. Expressions: proud grin; mouth wide open for inspection; chuckling; puzzled.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1606,
+   "name": "animalcules",
+   "desc": "Science-beat cast: Leeuwenhoek's 'animalcules', the bacteria in tooth plaque, on one sheet: (1) a short ROD-shaped bacterium; (2) a SPIRAL corkscrew bacterium; (3) a round BEAD bacterium (coccus) and a little chain of three beads. All glossy, translucent, in soft pinks, lilacs and pale greens, with small cheerful faces: merry, bouncy and sweet in Delft. Show each shape from the side and front, plus two expressions each: merry and dancing; then sly and greedy (the same germs in a wound). Scientifically shaped.",
+   "ref": [
+    "JOB11/1101_model_strep.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1607,
+   "name": "glasgow-extras",
+   "desc": "Glasgow Royal Infirmary, 1865, extras on one sheet (front and three-quarter right only, one neutral expression each): (1) and (2) two hospital porters in shirtsleeves, waistcoats and flat caps, sturdy; (3) a ward nurse in a long dark dress, white apron and white cap; (4) and (5) two young medical students in frock coats, one tall and gangly, one short and eager, with notebooks. Smoky, working Glasgow, never caricatures.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1608,
+   "who": "leeuwenhoek",
+   "desc": "Mouth chart for Leeuwenhoek (your saved 1601 model sheet): periwig, kind broad face, small moustache.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1609,
+   "who": "lister",
+   "desc": "Mouth chart for Joseph Lister (your saved 1602 model sheet): side-whiskers, quiet face.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1610,
+   "who": "james-g",
+   "desc": "Mouth chart for James Greenlees (your saved 1603 model sheet): freckled 11-year-old, messy hair.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1611,
+   "who": "boyd",
+   "desc": "Mouth chart for Mr Boyd (your saved 1604 model sheet): big red face, bushy whiskers.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1612,
+   "who": "oldman",
+   "desc": "Mouth chart for the old Delft man (your saved 1605 model sheet): gappy grin with a few long teeth; keep the same few teeth in every cell.",
+   "ref": [
+    "1605 model sheet (old Delft man)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1613,
+   "who": "leeuwenhoek",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Antonie van Leeuwenhoek (your saved 1601 model sheet) standing idle holding his tiny brass microscope in his right hand, turning it in the light, a small content smile, a blink. Loop.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1614,
+   "who": "leeuwenhoek",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Leeuwenhoek talking loop: warm and enthusiastic, his free left hand opening outward, the tiny microscope held up in his right like a treasure. Mouth closed. Loop.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1615,
+   "who": "leeuwenhoek",
+   "action": "lens-to-eye",
+   "view": "34R",
+   "loop": false,
+   "desc": "Leeuwenhoek lifts his tiny brass microscope right up close to his eye, the plate almost touching his face, one eye shut, squints, holds very still, then his eyebrows shoot up in delight.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1616,
+   "who": "leeuwenhoek",
+   "action": "scrape-teeth",
+   "view": "34R",
+   "loop": false,
+   "desc": "Leeuwenhoek, facing a little toward us, scrapes a little white gunk from his own front tooth with a fine pin, bares his teeth briefly to do it, looks at the speck on the pin tip, pleased. Gentle, not gross.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1617,
+   "who": "leeuwenhoek",
+   "action": "count-threads",
+   "view": "34R",
+   "loop": true,
+   "desc": "Leeuwenhoek bent over a square of cloth held at chest height, peering at it through a small hand lens, his lips moving silently as he counts threads, nodding at each one. Loop.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1618,
+   "who": "leeuwenhoek",
+   "action": "study-leaf",
+   "view": "34R",
+   "loop": false,
+   "desc": "Leeuwenhoek leans toward something at head height on his right (a leaf on a tall sapling, not drawn), holds his lens up to it, peers, and lights up with pure delight, not at all surprised that it is a talking tree.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1619,
+   "who": "leeuwenhoek",
+   "action": "scrape-other",
+   "view": "34R",
+   "loop": false,
+   "desc": "Leeuwenhoek leans toward a seated person's open mouth at his right (not drawn) and gently scrapes with a fine pin, then straightens and holds the pin up to the light, eyebrows rising at the amount on it.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1620,
+   "who": "leeuwenhoek",
+   "action": "laugh",
+   "view": "34R",
+   "loop": false,
+   "desc": "Leeuwenhoek laughs warmly and fondly ('These? They are very merry'), shaking his head, his periwig curls bouncing, a hand on his chest.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1621,
+   "who": "leeuwenhoek",
+   "action": "eye-at-lens",
+   "desc": "Close-up of Leeuwenhoek's face behind his tiny brass microscope: the brass plate fills the right of the frame, his eye huge and bright behind the bead lens; across the frames the eye focuses, widens, and crinkles with joy. Mouth closed.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1622,
+   "who": "lister",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Joseph Lister (your saved 1602 model sheet) standing idle, hands behind his back, quiet and watchful, a slow blink. Loop.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1623,
+   "who": "lister",
+   "action": "read",
+   "view": "34R",
+   "loop": true,
+   "desc": "Lister standing in a corner reading a thin French pamphlet (plain cover, no readable text) held in both hands, absorbed, turning a page, nodding slightly. Loop.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1624,
+   "who": "lister",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Lister talking loop: calm, clear and persuasive, one hand making a small precise gesture. Mouth closed. Loop.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1625,
+   "who": "lister",
+   "action": "look-at-des",
+   "view": "34R",
+   "loop": false,
+   "desc": "Lister hears something unexpectedly sensible from someone on his right: he stops, turns his head and studies them properly, then gives a small appreciative nod.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1626,
+   "who": "lister",
+   "action": "pour-carbolic",
+   "view": "34R",
+   "loop": false,
+   "desc": "Lister, sleeves rolled, pours a little liquid from a brown glass bottle onto a folded square of white lint held over a china dish, carefully, then sets the bottle down.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1627,
+   "who": "lister",
+   "action": "dress-wound",
+   "view": "34R",
+   "loop": false,
+   "desc": "Lister, sleeves rolled, bends over an unseen bed at waist height to his right and gently lays a folded square of white lint on a leg we never see (keep the bed and leg out of frame), smooths it, and straightens. Calm and kind.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1628,
+   "who": "lister",
+   "action": "lift-dressing",
+   "view": "34R",
+   "loop": false,
+   "desc": "Days later: Lister bends over an unseen bed to his right, carefully peels back a dressing, pauses, leans in and sniffs, and a small relieved smile spreads over his face.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1629,
+   "who": "lister",
+   "action": "hands-lint",
+   "view": "insert",
+   "loop": true,
+   "desc": "INSERT, hands only, filling the frame (no face): Lister's clean hands with rolled white shirt cuffs folding a square of white lint soaked in amber carbolic over a china dish, pressing it, folding again. Calm and careful. Loop.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1630,
+   "who": "boyd",
+   "action": "idle-proud",
+   "view": "34R",
+   "loop": true,
+   "desc": "Mr Boyd (your saved 1604 model sheet) standing idle, thumbs hooked in his waistcoat, chest out, rocking on his heels, very proud of his stained coat. Loop.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1631,
+   "who": "boyd",
+   "action": "talk-proud",
+   "view": "34R",
+   "loop": true,
+   "desc": "Boyd lecturing loop: booming and certain, one finger raised, then patting the stiff front of his coat proudly. Mouth closed. Loop.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1632,
+   "who": "boyd",
+   "action": "scoff",
+   "view": "34R",
+   "loop": false,
+   "desc": "Boyd scoffs: throws his head back with a loud 'Ha!', waves a big hand dismissively at someone on his right, then folds his arms.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1633,
+   "who": "boyd",
+   "action": "sniff",
+   "view": "34R",
+   "loop": false,
+   "desc": "Boyd bends toward an unseen bed at his right and sniffs suspiciously, sniffs again, straightens with a baffled frown ('It doesn't smell of anything'), sniffs the air once more.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1634,
+   "who": "james-g",
+   "action": "bed-scared",
+   "view": "34R-bed",
+   "loop": true,
+   "desc": "James Greenlees (your saved 1603 model sheet) sitting up in a narrow iron hospital bed under a grey blanket (his legs under the blanket), clutching the blanket, eyes wide and scared, small fast breaths, glancing left and right. Loop.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1635,
+   "who": "james-g",
+   "action": "bed-brave",
+   "view": "34R-bed",
+   "loop": false,
+   "desc": "James in the iron hospital bed: takes a deep breath, sets his jaw, grips the blanket and gives a small brave nod to someone on his right.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1636,
+   "who": "james-g",
+   "action": "bed-laugh",
+   "view": "34R-bed",
+   "loop": false,
+   "desc": "James in the iron hospital bed, scared, hears a ridiculous laugh: his face cracks, he giggles, then laughs out loud, flopping back on the pillow ('Do it again').",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1637,
+   "who": "james-g",
+   "action": "walk-crutch",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "James walking in place on a wooden crutch under his right arm, the bandaged left leg swinging carefully, a growing grin. Loop.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1638,
+   "who": "james-g",
+   "action": "laugh",
+   "desc": "James close-up: from scared and tearful to a surprised giggle to a full laugh, eyes squeezed shut, freckles bunched. Mouth OPEN in the laughing frames.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1639,
+   "who": "james-g",
+   "action": "scared",
+   "desc": "James close-up: listening to grown-ups decide about his leg; his lip trembles, he swallows, his eyes fill, he tries hard to be brave. Mouth closed.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1640,
+   "who": "oldman",
+   "action": "proud-grin",
+   "view": "34R",
+   "loop": false,
+   "desc": "The old Delft man (your saved 1605 model sheet) puffs up proudly and gives a huge gappy grin ('Never once!'), raising his pewter cup.",
+   "ref": [
+    "1605 model sheet (old Delft man)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1641,
+   "who": "oldman",
+   "action": "open-wide",
+   "view": "34R",
+   "loop": true,
+   "desc": "The old Delft man sitting on an unseen stool, head tipped back, mouth wide open for inspection, eyes rolling to watch someone on his right. Loop.",
+   "ref": [
+    "1605 model sheet (old Delft man)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1642,
+   "who": "group",
+   "action": "porters-stretcher",
+   "view": "wide",
+   "loop": true,
+   "desc": "Two Glasgow porters (your saved 1607 sheet) carry a canvas stretcher between them, walking in place in the rain, a boy lying on it under a blanket (James, 1603: only his scared face visible). Loop.",
+   "ref": [
+    "1607 model sheet (Glasgow extras)",
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1643,
+   "who": "group",
+   "action": "students-theatre",
+   "view": "wide",
+   "loop": true,
+   "desc": "Medical students (1607 sheet) packed shoulder to shoulder on steep wooden tiers, seen waist up, murmuring, craning to look down to the right, one taking notes. Loop.",
+   "ref": [
+    "1607 model sheet (Glasgow extras)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1644,
+   "who": "group",
+   "action": "students-laugh",
+   "view": "wide",
+   "loop": false,
+   "desc": "The tiers of medical students, tense and silent, then one sniggers, then the whole tier bursts into laughter, then they settle.",
+   "ref": [
+    "1607 model sheet (Glasgow extras)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1645,
+   "who": "animalcules",
+   "action": "merry-swim",
+   "view": "wide",
+   "loop": true,
+   "desc": "A small swarm of the animalcules (your saved 1606 sheet: rods, spirals, beads) tumbling and dancing in place in liquid, merry and bouncy, spirals corkscrewing. Loop.",
+   "ref": [
+    "1606 model sheet (animalcules)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1646,
+   "who": "animalcules",
+   "action": "split-multiply",
+   "view": "34R",
+   "loop": false,
+   "desc": "One rod animalcule (1606), now sly and greedy, swells, pinches in the middle and splits into two, then four, then eight, grinning: binary fission, scientifically correct.",
+   "ref": [
+    "1606 model sheet (animalcules)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1647,
+   "who": "animalcules",
+   "action": "crumple",
+   "view": "wide",
+   "loop": false,
+   "desc": "A cluster of sly animalcules (1606) is hit by a wave of clear amber liquid from the left: they wobble, crumple, their outlines going wrinkled and grey, and drift still. Not gory, more like deflating balloons.",
+   "ref": [
+    "1606 model sheet (animalcules)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1648,
+   "who": "des",
+   "action": "lens-peer",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des (reference) holds a tiny brass microscope plate right up to one eye, other eye screwed shut, tongue poking out in concentration, then grins hugely ('They're having a lovely time').",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1649,
+   "who": "des",
+   "action": "sniff-coat",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des leans toward a big man's coat on his right (not drawn), takes a long connoisseur's sniff, then takes his hat off and holds it to his chest in reverent respect ('Now that is a smell').",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1650,
+   "who": "mate",
+   "action": "sign-paper",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate (reference) bends over a sheet of paper at waist height on her right and signs it carefully with a quill held in her twiggy fingers, then straightens, leaves lifting with pride.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1651,
+   "who": "mate",
+   "action": "reach-stop",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate reaches her twiggy hand toward a control panel on her right (not drawn), stops a finger's width away, freezes, then slowly pulls her hand back and hides it behind her, eyes darting.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1652,
+   "who": "mate",
+   "action": "brochure-slip",
+   "desc": "Mate close-up (no mouth: eyes and leaves only): she starts explaining something technical with total confidence, her eyes bright, then freezes mid-thought, her leaves stiffen, her eyes slide sideways, then she blinks innocently.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1653,
+   "who": "mate",
+   "action": "not-merry",
+   "desc": "Mate close-up: she watches something terrible through a zoom; her bright happy eyes slowly darken and narrow, her leaves droop one by one, a dawning horrified understanding.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1654,
+   "who": "craig",
+   "action": "look-away",
+   "desc": "Craig close-up (gold glasses on his head, never on his eyes): he holds someone's gaze steadily on his right for a long beat, then is the first to look away, slowly, chewing on nothing.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1655,
+   "who": "craig",
+   "action": "paw-print",
+   "view": "34R",
+   "loop": false,
+   "desc": "Craig (reference) waddles up to a sheet of paper on a low table at his right, presses one muddy front paw firmly onto it beside a signature, lifts it, inspects his print, satisfied.",
+   "ref": [
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1656,
+   "who": "jayden",
+   "action": "scrape-tooth-squint",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden scrapes a front tooth with his fingernail, holds the fingernail up to the light, squints at it closely, frowns, slowly lowers it, disturbed.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1657,
+   "who": "jayden",
+   "action": "brush-teeth",
+   "view": "34R",
+   "loop": true,
+   "desc": "Jayden brushing his teeth hard and fast with a plain toothbrush (no brand), foam at the corners of his mouth, eyes wide with grim determination. Loop.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1658,
+   "who": "beryl",
+   "action": "breathless-arrive",
+   "view": "34R-perch",
+   "loop": false,
+   "desc": "Beryl (reference) lands on a perch out of breath, chest heaving, crest askew, opens her beak to deliver a message, stops, looks blank, and her crest droops ('I've lost it. Sorry').",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1659,
+   "who": "beryl",
+   "action": "bedhead-sorry",
+   "view": "34R-perch",
+   "loop": true,
+   "desc": "Beryl perched on the iron rail of a bedhead, bobbing anxious little apologetic bows toward someone on her right, wings fidgeting. Loop.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1660,
+   "name": "delft-shop",
+   "desc": "Leeuwenhoek's draper's shop, Delft, 1683: a tidy Dutch Golden Age interior with black-and-white tiled floor, shelves of folded cloth bolts in rich colours, a counter, a tall leaded window onto a canal with soft golden afternoon light pouring in from the left, a workbench under the window covered with tiny brass microscopes, glass beads and tools. Quiet, warm, Vermeer-like calm. Clear floor in the lower middle.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1661,
+   "name": "delft-shop-bench-closeup",
+   "desc": "A close view of Leeuwenhoek's workbench under the canal window: rows of thumb-sized brass microscopes with bead lenses, a dish of tiny glass beads, a small flame lamp, pins, a magnifier, golden window light from the left. Same shop as 1660.",
+   "ref": [
+    "1660 bg delft-shop"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1662,
+   "name": "delft-shop-reverse",
+   "desc": "Leeuwenhoek's shop, reverse angle: the shop door to the street with its upper half open, the counter with a measuring stick and scissors, bolts of cloth, a stool. Same room and light as 1660.",
+   "ref": [
+    "1660 bg delft-shop"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1663,
+   "name": "delft-canal-street",
+   "desc": "A Delft canal street, 1683: tall narrow brick houses with stepped gables, a tree-lined canal with a small arched bridge, cobbles, a church tower in the distance, warm late-afternoon sun from the left. Clean, calm and golden.",
+   "ref": [
+    "1660 bg delft-shop"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1664,
+   "name": "glasgow-street-rain",
+   "desc": "A Glasgow street outside the Royal Infirmary, August 1865, at night: wet cobbles, a heavy wooden cart tipped on its side by the kerb, a gas lamp the only light, sooty stone buildings, rain slanting. Dramatic and grim but not violent.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1665,
+   "name": "glasgow-corridor-night",
+   "desc": "Glasgow Royal Infirmary, 1865: a long stone corridor at night with gas lamps on the walls, wet footprints, a heavy door at the far end, smoky air. One warm gas lamp is the motivated light. Clear floor in the lower middle.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1666,
+   "name": "glasgow-ward",
+   "desc": "Glasgow Royal Infirmary surgical ward, 1865: a long room with rows of narrow iron beds with grey blankets (empty), tall sooty windows, gas lamps, a coal stove, smoky brown haze. Same painterly style as the reference ward but grimier and Scottish industrial. Clear floor in the lower middle.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1667,
+   "name": "glasgow-ward-bedside",
+   "desc": "Glasgow ward, a close angle on one iron bed by a window: an iron bedhead with a rail a bird could perch on, a grey blanket, a small bedside table with a china dish, gaslight from the left, rain on the window.",
+   "ref": [
+    "1666 bg glasgow-ward"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1668,
+   "name": "glasgow-ward-morning",
+   "desc": "The same bedside angle as 1667 but weeks later on a clear morning: sunlight through the window, the haze gone, the blanket folded back, a wooden crutch leaning against the bed. Hopeful.",
+   "ref": [
+    "1667 bg glasgow-ward-bedside"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1669,
+   "name": "glasgow-theatre",
+   "desc": "Glasgow operating theatre, 1865: a steep horseshoe of wooden standing tiers with rails rising high on three sides, a plain wooden operating table in the middle on a sawdust floor, a big skylight above as the one light source, gas lamps, smoky air. Empty of people. Dramatic.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1670,
+   "name": "glasgow-theatre-reverse",
+   "desc": "The Glasgow operating theatre from the operating-table side looking up at the steep empty wooden tiers and rails climbing into shadow, skylight glow from above. Same room as 1669.",
+   "ref": [
+    "1669 bg glasgow-theatre"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1671,
+   "name": "glasgow-theatre-table",
+   "desc": "A close view of a side table in the 1865 operating theatre: a china dish, folded white lint, a brown glass bottle, rolled bandages, a basin of water, all neat. Skylight from above. No blades, no blood.",
+   "ref": [
+    "1669 bg glasgow-theatre"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1672,
+   "name": "shed-open-split",
+   "desc": "Des's shed with the pod door open, exactly the framing of the reference, but the doorway is split straight down the middle by a sharp shimmering line: the LEFT half of the doorway shows warm gold Delft canal light, the RIGHT half shows smoky dark-blue Glasgow gaslight and rain. Two hinges on the door.",
+   "ref": [
+    "shed-open.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1673,
+   "name": "pod-interior-two-doors",
+   "desc": "The pod interior from the JOB 07 reference, exactly the same place, but now there are TWO round doors side by side on the far wall: the left glowing gold (Delft), the right glowing smoky blue (Glasgow), with a cranky second hinge on the frame between them. Clear floor in the lower middle.",
+   "ref": [
+    "JOB07/715_bg_pod-interior.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1674,
+   "name": "pod-door-hinges-closeup",
+   "desc": "A close-up of the pod door's frame with two hinges, one old and one shiny new and badly fitted, a gap of light leaking between them, Des's tool marks. Same door as in the reference.",
+   "ref": [
+    "pod-door-fixed-closeup.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1675,
+   "name": "shed-hinge-nail",
+   "desc": "Inside Des's shed: a close view of a corrugated-iron wall with a single nail, empty, beside a pegboard of tools, dusty afternoon light through a gap in the iron. (A hinge will be hung on the nail later.)",
+   "ref": [
+    "shed.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1676,
+   "name": "micro-lens-view",
+   "desc": "POINT OF VIEW through Leeuwenhoek's tiny bead lens: a round glowing circle of watery light in the middle of a dark brass surround, soft-focus edges, a clear drop of liquid inside (empty, the germs are added later).",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1677,
+   "name": "micro-plaque",
+   "desc": "Science-beat world: the surface of a human tooth seen tiny: a smooth white enamel cliff on one side, and over the ground a soft white-yellow landscape of plaque like snow drifts and sticky foam, with nooks and tunnels. Warm, bright, more funny than gross. No germs drawn.",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1678,
+   "name": "micro-wound",
+   "desc": "Science-beat world: inside a dressing on a wound, seen tiny and abstract: giant white lint fibres like ropes overhead, a warm pink soft ground below (no blood, no gore), damp and dim. Ominous but gentle. No germs drawn.",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1679,
+   "name": "micro-wound-carbolic",
+   "desc": "The same lint-fibre world as 1678 (same framing) flooded with clear golden-amber carbolic liquid, glowing and clean, the fibres shining, light shafts through it. Calm and safe. No germs drawn.",
+   "ref": [
+    "1678 bg micro-wound"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1680,
+   "name": "delft-cloth-bolts",
+   "desc": "Foreground layer along the LEFT edge: a tall stack of folded cloth bolts in rich Dutch colours (madder red, indigo, ochre) on a shelf end, out of focus. Everything else transparent.",
+   "ref": [
+    "1660 bg delft-shop"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1681,
+   "name": "theatre-rail-students",
+   "desc": "Foreground layer along the BOTTOM edge: the top wooden rail of the operating-theatre tiers and the backs of medical students' heads and shoulders leaning on it (1607 designs), looking down. Everything above transparent.",
+   "ref": [
+    "1607 model sheet (Glasgow extras)"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1682,
+   "name": "ward-bed-end",
+   "desc": "Foreground layer along the BOTTOM-RIGHT corner: the iron foot-rail of a hospital bed with a grey blanket draped over it, out of focus. Everything else transparent.",
+   "ref": [
+    "1666 bg glasgow-ward"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1683,
+   "name": "rain-window",
+   "desc": "Foreground layer covering the whole frame: rain streaks and drops running down a window pane, mostly transparent glass. For layering over the Glasgow plates.",
+   "ref": [
+    "1664 bg glasgow-street-rain"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1684,
+   "name": "leeuwenhoek-microscope",
+   "desc": "Leeuwenhoek's single-lens microscope: a small rectangular brass plate about the size of a thumb, a tiny bead lens set in a hole, a specimen pin on a screw in front of it, two adjusting screws. Accurate to his surviving instruments.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1685,
+   "name": "scraping-pin",
+   "desc": "A fine silver pin of the kind Leeuwenhoek used to scrape his teeth, with a tiny speck of white on the tip.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1686,
+   "name": "witness-paper",
+   "desc": "A sheet of 1680s paper with lines of brown ink handwriting shapes (no readable letters), several flourished squiggle signatures at the bottom, a small twiggy scrawl, and a muddy wombat paw print beside it.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1687,
+   "name": "glass-bead",
+   "desc": "Craig's treasure: a tiny clear glass bead, a failed lens from Leeuwenhoek's reject dish, catching the light like a drop of water.",
+   "ref": [
+    "mint-tin-open.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1688,
+   "name": "pewter-cup",
+   "desc": "The old Delft man's dented pewter cup with a little red wine in it.",
+   "ref": [
+    "1605 model sheet (old Delft man)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1689,
+   "name": "carbolic-bottle",
+   "desc": "An 1860s brown glass chemist's bottle with a glass stopper and a blank paper label, amber liquid inside (carbolic acid).",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1690,
+   "name": "carbolic-lint",
+   "desc": "A folded square of white lint soaked amber-yellow with carbolic, in a white china dish.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1691,
+   "name": "french-pamphlet",
+   "desc": "A thin 1860s printed pamphlet, plain paper cover, blocks of grey lines for text (no readable letters), slightly dog-eared.",
+   "ref": [
+    "1602 model sheet (Lister)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1692,
+   "name": "crutch",
+   "desc": "A plain wooden 1860s crutch with a padded leather top.",
+   "ref": [
+    "1603 model sheet (James Greenlees)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1693,
+   "name": "second-hinge",
+   "desc": "Des's second hinge: a shiny new steel door hinge, a bit too big, with two bent screws still in it. Same drawing style as the reference hinge.",
+   "ref": [
+    "old-hinge.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1694,
+   "name": "toothbrush",
+   "desc": "Jayden's ordinary plastic toothbrush, blue, a blob of white toothpaste, no brand or text.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1695,
+   "name": "koala-split",
+   "desc": "Season cameo: a koala fast asleep lying across a shimmering vertical split line, its top half lit warm gold (Delft) and its bottom half lit cool smoky blue (Glasgow), eyes shut, peaceful. Never awake.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1696,
+   "name": "thumb-ep6-in-his-teeth",
+   "desc": "Thumbnail A: Leeuwenhoek's eye huge behind his tiny brass microscope filling the right half, a swarm of merry animalcules (1606) reflected glowing in his eye. Leave the LEFT THIRD empty for words.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)",
+    "1606 model sheet (animalcules)"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1697,
+   "name": "thumb-ep6-two-halves",
+   "desc": "Thumbnail B: the screen split down the middle: left, golden calm Delft with Mate and Craig beside Leeuwenhoek at his lens; right, smoky Glasgow with Des, Jayden and Beryl beside a scared boy in an iron bed and the proud stained-coat surgeon. Beryl mid-flight across the split line. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "1601 model sheet (Leeuwenhoek)",
+    "1604 model sheet (Mr Boyd)",
+    "1603 model sheet (James Greenlees)",
+    "des-2d.png",
+    "jayden-2d.png",
+    "mate-2d.png",
+    "beryl-2d.png",
+    "craig-2d-clean.png"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1698,
+   "name": "thumb-ep6-proud-coat",
+   "desc": "Thumbnail C (Shorts): Mr Boyd beaming with pride, puffing out his stained surgical coat, Des beside him sniffing it with his hat to his chest in reverence, Jayden behind them looking at the camera in disbelief. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "1604 model sheet (Mr Boyd)",
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,610 @@
+[
+ {
+  "n": 601,
+  "who": "snow",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Quiet standing idle: a serious, patient man in his forties, one slow blink, tiny breath. Dark frock coat as in the reference."
+ },
+ {
+  "n": 602,
+  "who": "snow",
+  "action": "talk-gesture-a",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: calm, precise, one hand making small exact gestures at chest height. Mouth closed."
+ },
+ {
+  "n": 603,
+  "who": "snow",
+  "action": "talk-gesture-b",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: patiently explaining, taps a finger down on an unseen table at waist height to his right, twice. Mouth closed."
+ },
+ {
+  "n": 604,
+  "who": "snow",
+  "action": "write-map",
+  "view": "34R",
+  "loop": true,
+  "desc": "Working loop: standing bent over an unseen table to his right, writing small strokes with a dip pen, dipping it once in an unseen inkwell; never looks up."
+ },
+ {
+  "n": 605,
+  "who": "snow",
+  "action": "glass-to-light",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lifts a small glass of clear water (draw the glass) up to eye level, studies it against a light, frowns slightly, lowers it."
+ },
+ {
+  "n": 606,
+  "who": "snow",
+  "action": "hold-up-letter",
+  "view": "34R",
+  "loop": false,
+  "desc": "Picks up a folded letter (draw it) and holds it up for others to see, grave."
+ },
+ {
+  "n": 607,
+  "who": "snow",
+  "action": "lay-out-list",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lays a long sheet of paper (draw it) flat onto an unseen table at waist height, smooths it with both hands, looks up, steady."
+ },
+ {
+  "n": 608,
+  "who": "snow",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: hands clasped behind his back, small attentive nod. Mouth closed."
+ },
+ {
+  "n": 609,
+  "who": "snow",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: one full stride, measured, purposeful."
+ },
+ {
+  "n": 610,
+  "who": "snow",
+  "action": "knock-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Knocks three times on an unseen door to his right with his knuckles, holding a small notebook in the other hand, then waits."
+ },
+ {
+  "n": 611,
+  "who": "snow",
+  "action": "watch-quietly",
+  "view": "34R",
+  "loop": false,
+  "desc": "Stands across the street watching something sad: arms slowly fold, jaw sets, one slow blink. Very still."
+ },
+ {
+  "n": 612,
+  "who": "snow",
+  "action": "turn-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Turns his head slowly to look at someone just above and to his left (a small bird), unimpressed, holds the look, turns back."
+ },
+ {
+  "n": 613,
+  "who": "whitehead",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Reverend Henry Whitehead (the young curly-haired clergyman with the dog collar in the cast sheet): walk cycle in place, one full stride, brisk and flustered."
+ },
+ {
+  "n": 614,
+  "who": "whitehead",
+  "action": "knock-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "Whitehead knocks on an unseen door to his right, holding a list of names, waits, glances at the list."
+ },
+ {
+  "n": 615,
+  "who": "whitehead",
+  "action": "talk-earnest",
+  "view": "34R",
+  "loop": true,
+  "desc": "Whitehead talking loop: kind, earnest, a little anxious, open-handed gestures. Mouth closed."
+ },
+ {
+  "n": 616,
+  "who": "whitehead",
+  "action": "nod-agree",
+  "view": "34R",
+  "loop": false,
+  "desc": "Whitehead nods hard in eager agreement, eyebrows up, finger raised (\"You can smell it!\")."
+ },
+ {
+  "n": 617,
+  "who": "whitehead",
+  "action": "arrive-breathless",
+  "view": "34R",
+  "loop": false,
+  "desc": "Whitehead hurries in from the left, out of breath, stops, one hand on his chest, holding up his own small notebook."
+ },
+ {
+  "n": 618,
+  "who": "whitehead",
+  "action": "hat-to-chest",
+  "view": "34R",
+  "loop": false,
+  "desc": "Whitehead takes a low black clerical hat from his head and holds it to his chest, humble and sincere (\"You were right.\")."
+ },
+ {
+  "n": 619,
+  "who": "lizzie",
+  "action": "pump",
+  "view": "34R",
+  "loop": true,
+  "desc": "Lizzie (the girl of about ten in the bonnet and patched dress from the cast sheet) works a long pump handle: both hands up and down at chest height in a steady rhythm. Do NOT draw the pump or handle, only her hands gripping as if on it."
+ },
+ {
+  "n": 620,
+  "who": "lizzie",
+  "action": "drink-cupped-hand",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lizzie cups one hand, sips water from it, wipes her mouth on her sleeve, satisfied."
+ },
+ {
+  "n": 621,
+  "who": "lizzie",
+  "action": "squint-up",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lizzie looks up at someone very tall on her right, squinting, head tilted, curious (\"Are you a tree?\")."
+ },
+ {
+  "n": 622,
+  "who": "lizzie",
+  "action": "skip-off",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lizzie skips off to the right with a full wooden bucket (draw it), water slopping, ending partly out of the right side of the cell."
+ },
+ {
+  "n": 623,
+  "who": "lizzie",
+  "action": "walk-bucket",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Lizzie walk cycle in place carrying an empty wooden bucket (draw it), one full stride."
+ },
+ {
+  "n": 624,
+  "who": "lizzie",
+  "action": "empty-pump",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lizzie pumps at a handle that isn't there (hands grip empty air), frowns, shrugs, turns away to the left."
+ },
+ {
+  "n": 625,
+  "who": "lizzie",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Lizzie talking loop: chatty, swinging her bucket a little. Mouth closed."
+ },
+ {
+  "n": 626,
+  "who": "chairman",
+  "action": "seated-talk",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The stout Board chairman in the purple coat and gold waistcoat from the cast sheet, seated in a red leather armchair (draw the armchair), talking loop, pompous small gestures. Mouth closed."
+ },
+ {
+  "n": 627,
+  "who": "chairman",
+  "action": "seated-sigh",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "The chairman seated in his armchair: a long theatrical sigh, eyes roll up, shoulders drop, a reluctant wave of the hand (\"Very well.\")."
+ },
+ {
+  "n": 628,
+  "who": "chairman",
+  "action": "seated-stare",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The chairman seated in his armchair: a long tight silent stare, drumming his fingers once on the armrest, one slow blink."
+ },
+ {
+  "n": 629,
+  "who": "member",
+  "action": "seated-doubt",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "A thin Board member (the grey-haired man holding a book in the cast sheet), seated in a red leather armchair (draw it), sceptical: raises an eyebrow, taps the book, talks down his nose. Mouth closed."
+ },
+ {
+  "n": 630,
+  "who": "member",
+  "action": "seated-raise-hand",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "The thin Board member seated in his armchair slowly, reluctantly raises one hand to vote, glancing sideways at the others."
+ },
+ {
+  "n": 631,
+  "who": "group",
+  "action": "board-stare",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group: four comfortable Board members side by side in red leather armchairs (draw the chairs), all staring silently at someone to their right; small fidgets: one coughs, one adjusts spectacles, one blinks. One looks up at the rafters at the end."
+ },
+ {
+  "n": 632,
+  "who": "official",
+  "action": "read-report",
+  "view": "34R",
+  "loop": true,
+  "desc": "A dry government official in a grey coat (like the man with the book in the cast sheet but spectacled), standing reading aloud from a report (draw the pages), turning a page. Mouth closed."
+ },
+ {
+  "n": 633,
+  "who": "workman",
+  "action": "unscrew-handle",
+  "view": "34R",
+  "loop": false,
+  "desc": "The burly workman from the cast sheet works a spanner at chest height on an unseen pump; in the last frames the long iron pump handle comes free and he holds it up (draw the handle only in frames 8-12)."
+ },
+ {
+  "n": 634,
+  "who": "workman",
+  "action": "screw-on",
+  "view": "34R",
+  "loop": false,
+  "desc": "The workman fits a long iron pump handle (draw it) back onto an unseen pump at chest height and tightens it with a spanner."
+ },
+ {
+  "n": 635,
+  "who": "workman",
+  "action": "take-spanner",
+  "view": "34R",
+  "loop": false,
+  "desc": "The workman reaches to his left without looking, takes a spanner someone offers him, looks at it, nods: exactly the right one."
+ },
+ {
+  "n": 636,
+  "who": "londoner",
+  "action": "hurry-handkerchief",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "A thin London man in a shabby coat and hat hurries past with a handkerchief pressed over his nose: walk cycle in place, one full stride, quick."
+ },
+ {
+  "n": 637,
+  "who": "policeman",
+  "action": "cough-doorway",
+  "view": "34R",
+  "loop": false,
+  "desc": "PC Thomas Lewis, an 1854 London policeman in a dark tailcoat uniform and tall hat, leans in an unseen doorway and coughs weakly, unwell, pale."
+ },
+ {
+  "n": 638,
+  "who": "group",
+  "action": "brewery-barrel",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group: two big cheerful healthy brewery workers in aprons and rolled sleeves roll a wooden barrel (draw it) along between them, laughing, in place."
+ },
+ {
+  "n": 639,
+  "who": "brewer",
+  "action": "drink-beer",
+  "view": "34R",
+  "loop": false,
+  "desc": "One big healthy brewery worker in an apron raises a pewter tankard (draw it), takes a hearty swig, wipes his moustache, grins."
+ },
+ {
+  "n": 640,
+  "who": "group",
+  "action": "sewer-dig",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group, 1858: three navvies in shirtsleeves and caps digging with picks and shovels in a rhythm (draw the tools, not the ground), in place."
+ },
+ {
+  "n": 641,
+  "who": "londoner",
+  "action": "push-cart",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "A grim London man pushes a wooden handcart (draw it) piled with something covered by a grey sheet: walk cycle in place, heavy and slow. Nothing shown under the sheet."
+ },
+ {
+  "n": 642,
+  "who": "des",
+  "action": "cupboard-emerge",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des bent over with his head and shoulders inside an unseen cupboard to his right (only his back half visible at first), straightens up out of it, nose wrinkled at a smell."
+ },
+ {
+  "n": 643,
+  "who": "des",
+  "action": "smell-stagger",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des is hit by a terrible smell: staggers back a step, eyes water, hat lifts, then he snatches his hat off and clamps it over his nose, deeply impressed."
+ },
+ {
+  "n": 644,
+  "who": "des",
+  "action": "hat-nose-idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des standing idle loop. He holds his hat clamped over his nose and mouth with one hand (the smell). Breathing carefully, small blink."
+ },
+ {
+  "n": 645,
+  "who": "des",
+  "action": "hat-nose-nod",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des nods hard in agreement, eyes wide and sincere (\"That's what I said.\"). He holds his hat clamped over his nose and mouth with one hand (the smell)."
+ },
+ {
+  "n": 646,
+  "who": "des",
+  "action": "peg-idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des standing idle loop, quietly pleased with himself. A small wooden clothes peg is clipped on his nose (he talks through it, nasal)."
+ },
+ {
+  "n": 647,
+  "who": "des",
+  "action": "peg-talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des talking loop, chatty hand gestures. A small wooden clothes peg is clipped on his nose (he talks through it, nasal). Mouth closed."
+ },
+ {
+  "n": 648,
+  "who": "des",
+  "action": "peg-off",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des slowly takes the clothes peg off his nose, looks at it, thinks properly for the first time, a long slow nod."
+ },
+ {
+  "n": 649,
+  "who": "des",
+  "action": "hand-spanner",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des, unasked, holds out a spanner (draw it) to someone on his right, helpful, then folds his arms, satisfied."
+ },
+ {
+  "n": 650,
+  "who": "des",
+  "action": "sniff-decide",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des sniffs the air, pauses, sniffs again, decides not to say anything, looks innocently away."
+ },
+ {
+  "n": 651,
+  "who": "jayden",
+  "action": "oh-no-window",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden looks out of an unseen window to his right, sees something awful: hands go up to his face, \"oh no, no, no\", leaning toward the glass."
+ },
+ {
+  "n": 652,
+  "who": "jayden",
+  "action": "breathe-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden lets out a huge relieved breath, bends forward with hands on knees, then straightens and grins (\"Bro.\")."
+ },
+ {
+  "n": 653,
+  "who": "jayden",
+  "action": "lean-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden leans in close over something on an unseen table to his right, eyes narrowing, then slowly widening as he realises."
+ },
+ {
+  "n": 654,
+  "who": "jayden",
+  "action": "glass-backaway",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden holds a glass of water (draw it) up to drink, stops, looks at the glass, looks off to his right, lowers the glass very gently onto an unseen surface and backs away slowly."
+ },
+ {
+  "n": 655,
+  "who": "mate",
+  "action": "whisper",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate leans down to her left and whispers behind her hand, eyes darting (no mouth: just the lean and the hand)."
+ },
+ {
+  "n": 656,
+  "who": "beryl",
+  "action": "raise-wing",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched, timid: very slowly raises one wing as if voting, realises everyone is looking, freezes, then lowers it very, very slowly."
+ },
+ {
+  "n": 657,
+  "who": "beryl",
+  "action": "shrink",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched shrinks down into her feathers until she is a fluffy ball with just her eyes showing."
+ },
+ {
+  "n": 658,
+  "who": "beryl",
+  "action": "thank-you",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched gives a polite automatic little bow (\"Thank you.\"), then freezes as she realises it was the wrong moment."
+ },
+ {
+  "n": 659,
+  "who": "beryl",
+  "action": "hold-laugh",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Beryl perched trying very hard not to laugh: beak clamped, cheeks puffing, eyes watering, shoulders shaking slightly. Loop."
+ },
+ {
+  "n": 660,
+  "who": "craig",
+  "action": "pick-up-pin",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig noses at something tiny on the ground, picks up a small iron pin with his paw, holds it close to his eye, inspects it, tucks it away."
+ },
+ {
+  "n": 666,
+  "who": "snow",
+  "action": "the-dead",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Snow at his map, not looking up, quietly answers; then slowly lifts his eyes to the viewer, grave. Mouth closed."
+ },
+ {
+  "n": 667,
+  "who": "lizzie",
+  "action": "are-you-a-tree",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Lizzie squints up at something very tall, head tilting further and further, one eyebrow raised, curious and unafraid."
+ },
+ {
+  "n": 668,
+  "who": "whitehead",
+  "action": "you-were-right",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Whitehead, out of breath, swallows, his face softens; he looks down then up, humble, eyes shining."
+ },
+ {
+  "n": 669,
+  "who": "mate",
+  "action": "she-liked-the-taste",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Mate's eyes lower slowly, her leaves droop one by one, a blossom closes. Quiet sadness."
+ },
+ {
+  "n": 670,
+  "who": "des",
+  "action": "felt-like-the-smell",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des, peg in hand, nods slowly for a long time, eyebrows rising and falling, finally accepting he was wrong but not quite."
+ },
+ {
+  "n": 671,
+  "who": "snow",
+  "action": "present-map",
+  "view": "34R",
+  "loop": false,
+  "desc": "Snow holds up his big street map (draw it, streets only, no marks or words) to show a room, steady and serious, then lowers it."
+ },
+ {
+  "n": 672,
+  "who": "chairman",
+  "action": "seated-sniff",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "The stout Board chairman in his armchair (draw it): a long disdainful sniff down his nose, chins wobbling, then a pleased little smile at his own speech."
+ },
+ {
+  "n": 673,
+  "who": "official",
+  "action": "wait-applause",
+  "view": "34R",
+  "loop": false,
+  "desc": "The official finishes reading his report (draw it) triumphantly, looks up, and waits for applause that never comes; his smile slowly fades."
+ },
+ {
+  "n": 674,
+  "who": "craig",
+  "action": "sit-watch",
+  "view": "34R",
+  "loop": true,
+  "desc": "Craig sitting very still, facing something small on the ground just to his right, watching it patiently; one slow blink. Loop."
+ },
+ {
+  "n": 675,
+  "who": "craig",
+  "action": "lie-flat",
+  "view": "34R",
+  "loop": true,
+  "desc": "Craig lying flat on his belly, legs spread out, completely relaxed and asleep, as if sprawled across a tabletop (do not draw the table); slow breathing. Loop."
+ },
+ {
+  "n": 676,
+  "who": "mate",
+  "action": "draw-asterisk",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate looks at her notebook (draw it), draws one small mark with her pencil, unhappy; one leaf droops."
+ },
+ {
+  "n": 677,
+  "who": "jayden",
+  "action": "glance-camera",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden glances straight at the viewer, deadpan, holds for a beat, glances back. Just the eyes and a tiny head turn."
+ },
+ {
+  "n": 678,
+  "who": "beryl",
+  "action": "slide-away",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched, eyes fixed on something on her right, shuffles sideways along her perch to the left as far as she can, inch by inch."
+ },
+ {
+  "n": 679,
+  "who": "des",
+  "action": "sniff-expert",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des sniffs the air slowly like a wine expert, eyes half closed, then nods knowingly to himself."
+ },
+ {
+  "n": 680,
+  "who": "mary",
+  "action": "step-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Typhoid Mary (Mary Mallon, about 1907): a sturdy Irish cook in her late thirties, a long white apron over a dark dress, an early-1900s hat with a small brim, holding a covered cooking pot. She steps forward out of a doorway (not drawn), stops, and looks around at the dust, unimpressed. Same cartoon style as the crew references."
+ },
+ {
+  "n": 681,
+  "who": "mary",
+  "action": "idle-pot",
+  "view": "34R",
+  "loop": true,
+  "desc": "Typhoid Mary (as in item 680) standing idle holding her covered pot, practical and unimpressed, one blink. Loop."
+ }
+]

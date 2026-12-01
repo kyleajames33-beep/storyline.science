@@ -1,0 +1,22 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "3": "flow",
+    "9": "flow",
+    "10": "flow"
+  },
+  "source": [
+    "073_semmelweis_34R_stop-shout_12f.png",
+    12,
+    342,
+    387,
+    174.0,
+    374.0,
+    false,
+    "34R",
+    344.0,
+    347.0
+  ]
+}

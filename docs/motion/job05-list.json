@@ -1,0 +1,66 @@
+[
+ {
+  "n": 510,
+  "who": "semmelweis",
+  "action": "realisation",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: he is reading; slowly his eyes lift, the colour drains from his face, eyes widen in horror as he understands, his lips part slightly. Frame 12 holds the horrified stare."
+ },
+ {
+  "n": 511,
+  "who": "semmelweis",
+  "action": "grief",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: holding back tears after hearing his friend has died: jaw tight, eyes glistening, one slow blink, he looks down. Very still, tiny movements."
+ },
+ {
+  "n": 512,
+  "who": "anna",
+  "action": "fever",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, lying back on a pillow in a hospital bed: feverish, pale, damp hair stuck to her forehead, eyes flutter half open, look toward the viewer, close again. Gentle and sad, never gruesome."
+ },
+ {
+  "n": 513,
+  "who": "anna",
+  "action": "beg",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, standing at the clinic door, frightened: eyes wide and wet, she shakes her head, mouth open pleading \"Not that one. Please.\" (mouth open in frames 4-10)."
+ },
+ {
+  "n": 514,
+  "who": "des",
+  "action": "double-take",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Des glances right casually, back to camera, then snaps back right with eyes wide and hat brim lifted, moustache bristling; holds; one blink."
+ },
+ {
+  "n": 515,
+  "who": "mate",
+  "action": "pen-hovers",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up over her shoulder area: she looks down at her small notebook (only its top edge visible at the bottom of the cell), the pencil in her hand hovers, doesn't write; one leaf slowly droops; she glances away, thoughtful."
+ },
+ {
+  "n": 516,
+  "who": "kolletschka",
+  "action": "nick",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up of head, shoulders and raised hand: he looks at a tiny cut on his fingertip, chuckles, shakes the hand once, shrugs it off cheerfully. No blood beyond a tiny dot."
+ },
+ {
+  "n": 517,
+  "who": "beryl",
+  "action": "mortified",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Beryl has just laughed at the wrong moment: beak snaps shut, eyes go wide, her crest flattens, feathers fluff with embarrassment, she sinks lower."
+ }
+]

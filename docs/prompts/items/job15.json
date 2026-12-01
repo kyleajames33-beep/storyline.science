@@ -1,0 +1,1085 @@
+{
+ "num": 15,
+ "slug": "ep05-pasteur",
+ "title": "Episode 5 (Pasteur: the sheep showdown, France 1881)",
+ "intro": "Episode 5: Louis Pasteur's public anthrax-vaccine trial at Pouilly-le-Fort, France, May–June 1881, with the Pasteur–Koch feud running underneath. Pasteur and Koch were designed in JOB 12: their model sheets, Pasteur's lab, Koch's lab, the Pouilly-le-Fort field and the swan-neck flask are copied into this folder as REFERENCE images; match them exactly. Items 1501-1507 are CHARACTER MODEL SHEETS: make them first, then use your saved sheet as the reference for every later item that names it. Pasteur is 58 with a weak left side from a stroke: he limps slightly and uses a cane. No suffering animals anywhere: sheep are calm and healthy in every image. Views: 34R = three-quarter facing right; 34R-walk = a walk cycle in place; front = facing the viewer; back = facing away; 34R-perch = Beryl on a perch; 34R-ground = Beryl standing on the ground; wide = a small group. Where a background or prop names a reference that is a DIFFERENT place (for example a Gumbowie plate or another era's room), use that reference for STYLE, line and palette only, never its layout.",
+ "ref_sources": {
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "craig-2d-clean.png": "docs/concepts/craig-2d-clean.png",
+  "1201_model_pasteur.png": "JOB12/1201_model_pasteur.png",
+  "1202_model_koch.png": "JOB12/1202_model_koch.png",
+  "1209_bg_pouilly-field.png": "JOB12/1209_bg_pouilly-field.png",
+  "1210_bg_pasteur-lab.png": "JOB12/1210_bg_pasteur-lab.png",
+  "1211_bg_koch-lab.png": "JOB12/1211_bg_koch-lab.png",
+  "1217_prop_swan-neck-flask.png": "JOB12/1217_prop_swan-neck-flask.png",
+  "1104_model_anthrax.png": "JOB11/1104_model_anthrax.png",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "mint-tin-open.png": "public/props/mint-tin-open.png"
+ },
+ "items": [
+  {
+   "kind": "model",
+   "n": 1501,
+   "name": "roux",
+   "desc": "Dr Émile Roux, 1881, aged 27: Pasteur's young assistant, a doctor. Thin and wiry, pale, a dark pointed beard and dark hair combed back, serious dark eyes, a plain dark suit with black sleeve protectors over the cuffs and a long grey linen lab apron. Loyal, clever, quietly carries the blame. Expressions: focused; worried; taking a telling-off in silence; a rare tired laugh.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1502,
+   "name": "chamberland",
+   "desc": "Charles Chamberland, 1881, aged 29: Pasteur's other assistant, a physicist-chemist. Rounder and softer than Roux, round wire spectacles, a neat short brown beard and moustache, dark waistcoat with sleeves rolled, a grey lab apron, careful and calm. Expressions: careful concentration; a meaningful sideways look; mild alarm; polite smile.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1503,
+   "name": "rossignol",
+   "desc": "Hippolyte Rossignol, 1881, about 50: the jolly, sceptical country vet from Melun who set up the public challenge. Stout and pink-cheeked, bushy grey mutton-chop whiskers, a big tall black top hat (it matters: he takes it off at the end), a country frock coat a size too tight, a watch chain, muddy boots, a leather vet's bag. Cheerful, loud, likes a bet, honest when he loses. Expressions: booming laugh; smug 'we'll see'; stunned; sincere and humbled, hat to his chest.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1504,
+   "name": "agathe",
+   "desc": "Agathe (invented), a small scruffy French ewe, 1881, the only sheep in the story who acts. Cream-white wool that sticks out in tufts, a slightly lopsided fringe of wool over her eyes, a pale grey face, big dark expressive eyes with a long unblinking stare, small ears that stick out sideways. A realistic sheep body (four legs, hooves) drawn in our cartoon style, about knee-high to Des. Turnaround: front, three-quarter right, side right, back. Head close-ups: blank stare; curious head tilt; chewing contentedly; and her head turned to show a NEAT ROUND HOLE punched in her right ear (no blood, just a clean small hole like an earring hole).",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1505,
+   "name": "pouilly-animals",
+   "desc": "The other animals of the 1881 trial, on one sheet (front and three-quarter right only, one neutral expression each): (1) an ordinary flock ewe, same breed and style as Agathe but plainer, less scruffy, no personality (she will be drawn many times in the flock); (2) a brown-and-white French farm cow; (3) a small brown nanny goat with short horns. Calm, healthy, realistic animal proportions in our cartoon style.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1506,
+   "name": "small-parts-1881",
+   "desc": "Three small parts on one sheet (front and three-quarter right, two expressions each): (1) THE JOURNALIST, 1881, a thin eager English newspaper reporter in a checked suit, a slightly battered top hat, a pencil behind his ear and a small notebook, expressions: gossipy whisper; scribbling fast. (2) THE TRANSLATOR, Geneva 1882, a nervous young man with spectacles and a neat moustache in a black tailcoat and white tie, a sheaf of papers, expressions: whispering; horrified 'did I say that?'. (3) THE HISTORIAN, 1970s, a scholar in a brown corduroy jacket and knitted vest, white cotton archive gloves; draw him ONLY from behind and from three-quarter behind (back of head, no face, no likeness of any real person), expressions replaced by two hand poses: gloved hands opening a book; gloved finger on a line.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "model",
+   "n": 1507,
+   "name": "crowd-1881",
+   "desc": "The crowd at Pouilly-le-Fort, 2 June 1881, as a design sheet of six people standing in a row (front and three-quarter right only, one neutral expression each): a French farmer in a blue smock and flat cap; a country vet in a brown coat; a politician in a black frock coat and a tall top hat; a doctor with a grey beard and a top hat; a well-dressed lady in an 1880s bustle dress and small hat; a farm boy in a smock. Mostly men in dark coats and top hats, a forest of hats. Varied, characterful, never mean caricatures.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1508,
+   "who": "pasteur",
+   "desc": "Mouth chart for Louis Pasteur (the JOB 12 model sheet REFERENCE): square greying beard, so the mouth shapes show clearly through the moustache and beard. Calm, proud face.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1509,
+   "who": "roux",
+   "desc": "Mouth chart for Émile Roux (your saved 1501 model sheet): thin face, dark pointed beard, serious.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1510,
+   "who": "rossignol",
+   "desc": "Mouth chart for Hippolyte Rossignol (your saved 1503 model sheet): pink cheeks, mutton-chop whiskers, top hat on, jolly.",
+   "ref": [
+    "1503 model sheet (Rossignol)"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 1511,
+   "who": "journalist",
+   "desc": "Mouth chart for the journalist (your saved 1506 model sheet, character 1): eager, gossipy face, battered top hat on.",
+   "ref": [
+    "1506 model sheet (journalist, translator, historian)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1512,
+   "who": "pasteur",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Louis Pasteur (JOB 12 model sheet REFERENCE) standing idle with his walking cane in his right hand, a slight lean to his weaker left side, breathing, a small blink, eyes alert. Loop.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1513,
+   "who": "pasteur",
+   "action": "limp-walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Pasteur walking in place with a limp: his left leg a little stiff and dragging slightly, his weight leaning on the cane in his right hand, chin up, determined. A full walk cycle on a treadmill. Loop.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1514,
+   "who": "pasteur",
+   "action": "limp-walk-away",
+   "view": "back",
+   "loop": true,
+   "desc": "Pasteur seen from BEHIND, walking away from the camera in place with his limp (left leg stiff, cane in his right hand), frock coat tails swinging, shoulders set. The cold-open shot: a lone man walking toward a crowd. Loop.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1515,
+   "who": "pasteur",
+   "action": "talk-gesture",
+   "view": "34R",
+   "loop": true,
+   "desc": "Pasteur talking loop: precise, lecturing, his right hand making small sharp gestures with one finger raised, the cane hooked over his left forearm. Mouth closed. Loop.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1516,
+   "who": "pasteur",
+   "action": "refuse-handshake",
+   "view": "34R",
+   "loop": false,
+   "desc": "Someone offers a hand from the right (do not draw it). Pasteur looks down at it as if it were a dead rat, leans back a little in distaste, then after a beat stiffly offers his ELBOW instead, holding it out sideways, eyebrows raised.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1517,
+   "who": "pasteur",
+   "action": "tilt-flask",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur holds a glass swan-neck flask (the JOB 12 flask prop, clear broth inside) up at chest height in both hands, then slowly tilts it so the broth runs up into the bend of the S-shaped neck, then rights it and watches it closely.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png",
+    "JOB12/1217_prop_swan-neck-flask.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1518,
+   "who": "pasteur",
+   "action": "fume",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur reading an insult: his face darkens, his beard bristles, he grips his cane hard, puffs up and turns pink, then snorts and turns his head away in a huff.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1519,
+   "who": "pasteur",
+   "action": "announce",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur raises his right index finger high like a showman making a grand announcement, chest out, chin up ('What worked in the laboratory will work on fifty sheep'), then lowers it with a satisfied nod.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1520,
+   "who": "pasteur",
+   "action": "write-lock-drawer",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur at an unseen desk at waist height to his right: he snaps a small leather notebook shut, slides it into a drawer, pushes the drawer closed, turns a small key, and slips the key into his waistcoat pocket, glancing over his shoulder.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1521,
+   "who": "pasteur",
+   "action": "telegram-read",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur at night unfolds a small paper telegram in both hands, reads it, and goes pale and still; his hands begin to tremble slightly; his eyes widen with dread.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1522,
+   "who": "pasteur",
+   "action": "blame-roux",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur rounds on someone to his right: he jabs the folded telegram toward them, face furious and frightened ('If one of those sheep dies, it is your vaccine, not mine'), then turns away stiffly.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1523,
+   "who": "pasteur",
+   "action": "laugh-into-sleeve",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur, tense and grim, tries hard not to laugh: his shoulders twitch, then he laughs once into his raised sleeve, hiding his mouth behind his forearm, eyes crinkling, then lowers it and composes himself, a little warmer.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1524,
+   "who": "pasteur",
+   "action": "microscope",
+   "view": "34R",
+   "loop": true,
+   "desc": "Pasteur seated on an unseen stool, bent over a brass microscope on an unseen bench in front of him to the right, one eye at the eyepiece, his right hand slowly turning the focus knob. Absorbed. Loop.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1525,
+   "who": "pasteur",
+   "action": "acknowledge-crowd",
+   "view": "34R",
+   "loop": false,
+   "desc": "Pasteur in triumph but restrained: he stops, lifts his cane a little in acknowledgement to an applauding crowd on his right, gives one small proud bow of the head, eyes shining.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1526,
+   "who": "pasteur",
+   "action": "right-too-early",
+   "desc": "Pasteur close-up, Scene 3: he hears about Semmelweis. Starts brisk and dismissive, then stops; his eyes go distant and soft; a long pause; he looks down, quieter, sad ('Then he was right too early. It is the worst thing to be'). Mouth closed.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1527,
+   "who": "roux",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Émile Roux (your saved 1501 model sheet) standing idle in his apron, hands clasped behind his back, alert and quiet, a small blink. Loop.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1528,
+   "who": "roux",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Roux talking loop: calm and serious, explaining, one hand open, small nods. Mouth closed. Loop.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1529,
+   "who": "roux",
+   "action": "read-journal",
+   "view": "34R",
+   "loop": false,
+   "desc": "Roux holding open a German scientific journal (draw a plain grey-covered journal, no readable text) in both hands, reading, his eyebrows rising, then he lowers it and looks up with a pained expression.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1530,
+   "who": "roux",
+   "action": "look-to-chamberland",
+   "view": "34R",
+   "loop": false,
+   "desc": "Roux turns his head slowly toward someone on his right, gives a long meaningful sideways look, eyebrows slightly raised, then looks back to the front. A secret worry.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1531,
+   "who": "roux",
+   "action": "ear-punch",
+   "view": "34R",
+   "loop": false,
+   "desc": "Roux bends to waist height and, gently and quickly, clips a small metal ear punch on the ear of an unseen sheep at his right (draw only the tool in his hands, no sheep), then straightens. Practical, kind, no pain shown.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1532,
+   "who": "roux",
+   "action": "take-it",
+   "view": "34R",
+   "loop": false,
+   "desc": "Roux being blamed: he stands very still, eyes down, jaw tight, absorbs the telling-off without a word, then lifts his chin and nods once, quietly.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1533,
+   "who": "roux",
+   "action": "which-vaccine",
+   "desc": "Roux close-up: quiet and worried, he glances sideways (to his right), lowers his voice, eyebrows pinched ('Which vaccine is he going to use?'). Mouth closed.",
+   "ref": [
+    "1501 model sheet (Roux)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1534,
+   "who": "chamberland",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Charles Chamberland (your saved 1502 model sheet) standing idle, cleaning his round spectacles with a handkerchief, putting them back on, blinking. Loop.",
+   "ref": [
+    "1502 model sheet (Chamberland)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1535,
+   "who": "chamberland",
+   "action": "swap-look",
+   "view": "34R",
+   "loop": false,
+   "desc": "Chamberland catches a look from someone on his right: he glances over, holds it, gives a tiny guilty shrug of the shoulders, then looks down at his shoes.",
+   "ref": [
+    "1502 model sheet (Chamberland)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1536,
+   "who": "chamberland",
+   "action": "inject-sheep",
+   "view": "34R",
+   "loop": false,
+   "desc": "Chamberland bends at waist height holding an 1880s brass-and-glass syringe, gives a quick gentle jab to the shoulder of an unseen sheep to his right (only the syringe drawn, no sheep, no needle close-up), and straightens, nodding.",
+   "ref": [
+    "1502 model sheet (Chamberland)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1537,
+   "who": "rossignol",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Hippolyte Rossignol (your saved 1503 model sheet) standing idle, thumbs in his waistcoat pockets, rocking on his heels, very pleased with himself. Loop.",
+   "ref": [
+    "1503 model sheet (Rossignol)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1538,
+   "who": "rossignol",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Rossignol talking loop: loud and jolly, one big hand waving, belly shaking a little. Mouth closed. Loop.",
+   "ref": [
+    "1503 model sheet (Rossignol)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1539,
+   "who": "rossignol",
+   "action": "count",
+   "view": "34R",
+   "loop": false,
+   "desc": "Rossignol counting off animals along a fence to his right: he points with a stubby finger, one, two, three, moving his finger along in jumps, nodding with each one.",
+   "ref": [
+    "1503 model sheet (Rossignol)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1540,
+   "who": "rossignol",
+   "action": "hat-off",
+   "view": "34R",
+   "loop": false,
+   "desc": "Rossignol, stunned and sincere, slowly lifts off his tall top hat with both hands and holds it against his chest, head bowed a little, humbled.",
+   "ref": [
+    "1503 model sheet (Rossignol)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1541,
+   "who": "agathe",
+   "action": "idle-chew",
+   "view": "34R",
+   "loop": true,
+   "desc": "Agathe the ewe (your saved 1504 model sheet) standing four-square, chewing slowly side to side, an ear flicking, a slow blink. Loop.",
+   "ref": [
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1542,
+   "who": "agathe",
+   "action": "stare",
+   "view": "34R",
+   "loop": false,
+   "desc": "Agathe stops chewing and stares, unblinking, at someone on her right, for a long time, her head slowly tilting, wool fringe slipping over one eye. Deadpan.",
+   "ref": [
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1543,
+   "who": "agathe",
+   "action": "walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Agathe walking in place, a calm trotting sheep walk, wool bouncing, head nodding with each step. Loop.",
+   "ref": [
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1544,
+   "who": "agathe",
+   "action": "head-turn",
+   "view": "34R",
+   "loop": false,
+   "desc": "Agathe walks up and stops, then slowly turns her head to show her right ear: a neat round hole punched in it (no blood). She holds the pose, proud and calm, then blinks.",
+   "ref": [
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1545,
+   "who": "group",
+   "action": "flock-chew",
+   "view": "wide",
+   "loop": true,
+   "desc": "A wide row of five ordinary flock ewes (your saved 1505 sheet, the plain ewe) standing in a loose line, all chewing at slightly different rhythms, one ear flick here, one head lift there. No Agathe. Loop.",
+   "ref": [
+    "1505 model sheet (Pouilly-le-Fort animals)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1546,
+   "who": "koch",
+   "action": "microscope",
+   "view": "34R",
+   "loop": true,
+   "desc": "Robert Koch (JOB 12 model sheet REFERENCE) seated at an unseen bench, bent to a brass microscope in front of him to the right, adjusting the focus with precise fingers, a tiny satisfied twitch of his beard. Loop.",
+   "ref": [
+    "JOB12/1202_model_koch.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1547,
+   "who": "koch",
+   "action": "write-angry",
+   "view": "34R",
+   "loop": false,
+   "desc": "Koch seated at an unseen desk writing a reply at speed with a dip pen, scratching hard, dipping the pen, writing again, then stabbing a full stop. Cold fury.",
+   "ref": [
+    "JOB12/1202_model_koch.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1548,
+   "who": "koch",
+   "action": "outrage",
+   "desc": "Koch close-up, Geneva 1882: he hears a translated word; his eyes narrow behind his spectacles, his face slowly goes from pale to red to deep purple, his beard bristles, his nostrils flare. Mouth closed.",
+   "ref": [
+    "JOB12/1202_model_koch.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1549,
+   "who": "journalist",
+   "action": "scribble",
+   "view": "34R",
+   "loop": true,
+   "desc": "The journalist (your saved 1506 sheet) scribbling furiously in a small notebook with a pencil, licking the pencil tip, scribbling again. Loop.",
+   "ref": [
+    "1506 model sheet (journalist, translator, historian)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1550,
+   "who": "journalist",
+   "action": "lean-whisper",
+   "view": "34R",
+   "loop": false,
+   "desc": "The journalist leans sideways to whisper behind his hand to someone on his right ('If they're dead, he's finished'), eyebrows waggling, then straightens.",
+   "ref": [
+    "1506 model sheet (journalist, translator, historian)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1551,
+   "who": "translator",
+   "action": "whisper",
+   "view": "34R",
+   "loop": false,
+   "desc": "The translator (your saved 1506 sheet) leans down to whisper behind his papers to someone seated on his right, then straightens up, sees their reaction, and freezes in horror.",
+   "ref": [
+    "1506 model sheet (journalist, translator, historian)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1552,
+   "who": "historian",
+   "action": "open-book",
+   "view": "back",
+   "loop": false,
+   "desc": "The historian (your saved 1506 sheet) seen from BEHIND over his shoulder, seated at a reading desk: his white-gloved hands lift the cover of an old leather notebook and open it, then smooth the page flat. No face shown.",
+   "ref": [
+    "1506 model sheet (journalist, translator, historian)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1553,
+   "who": "group",
+   "action": "crowd-hush",
+   "view": "wide",
+   "loop": false,
+   "desc": "Wide shot of the 1881 crowd (your saved 1507 sheet) standing behind a wooden fence, seen waist up: chattering and gesturing at first, then one by one they fall silent and turn to look to the right, a forest of top hats going still.",
+   "ref": [
+    "1507 model sheet (1881 crowd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1554,
+   "who": "group",
+   "action": "crowd-applaud",
+   "view": "wide",
+   "loop": true,
+   "desc": "Wide shot of the 1881 crowd behind a wooden fence, waist up: clapping, some lifting top hats in the air, a farmer waving his cap. Loop.",
+   "ref": [
+    "1507 model sheet (1881 crowd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1555,
+   "who": "group",
+   "action": "crowd-hats-off",
+   "view": "wide",
+   "loop": false,
+   "desc": "Wide shot of the crowd along a fence, waist up, looking solemnly toward the right: hats come off one by one from left to right, a slow wave of bared heads, faces grave and amazed.",
+   "ref": [
+    "1507 model sheet (1881 crowd)"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1556,
+   "who": "des",
+   "action": "offer-hand-wipe",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des holds out his right hand for a hearty handshake to someone on his right, grinning; it is not taken; he slowly looks down at his own hand, considers it ('…fair question'), and wipes it on the side of his khaki shorts.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1557,
+   "who": "des",
+   "action": "elbow-offer",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des, very pleased with his new manners, sticks his elbow out sideways toward someone on his right instead of a hand, holds it there with a hopeful nod, waits, then slowly lowers it.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1558,
+   "who": "jayden",
+   "action": "look-to-camera",
+   "view": "34R",
+   "loop": false,
+   "desc": "Jayden (reference) hears something absurd: he stops, slowly turns his head to look straight into the camera, deadpan, eyebrows slightly raised, holds the look, then turns back. The sitcom glance. Mouth closed.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1559,
+   "who": "beryl",
+   "action": "calm-breathing",
+   "view": "34R-perch",
+   "loop": false,
+   "desc": "Beryl (reference) perched on a beam practising calm breathing: she puffs her chest in slowly, eyes closed, holds it… and a tiny titter escapes, then another, her feathers shaking, and she tries again.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1560,
+   "who": "beryl",
+   "action": "eyes-shut-turn",
+   "view": "34R-ground",
+   "loop": false,
+   "desc": "Beryl standing on the ground squeezes her eyes shut and turns her big fluffy head right away to the left, wings pressed to her sides, as something unpleasant happens on her right, then peeks back with one eye.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1561,
+   "who": "beryl",
+   "action": "lean-against",
+   "view": "34R-ground",
+   "loop": false,
+   "desc": "Beryl on the ground leans her whole small body sideways against something soft and woolly on her right (not drawn), eyes closing, her crest settling down, very quiet and content.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 1562,
+   "who": "mate",
+   "action": "hand-close",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate (reference) standing; her eyes follow something being locked away; slowly her twiggy right hand closes over her left hand and holds it, her leaves drawing in a little. Secretive, thoughtful.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1563,
+   "who": "mate",
+   "action": "careful-question",
+   "desc": "Mate close-up (no mouth: she acts with her gumnut eyes and leaves): she asks a question too carefully; her eyes go still and wide, glance to the side, then back; her leaves hold perfectly still; one small leaf trembles. Hiding something.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1564,
+   "who": "mate",
+   "action": "bloom-and-droop",
+   "desc": "Mate close-up: at the same moment a small blossom opens on her head and a leaf beside it droops; her eyes look down, torn between happy and sad.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 1565,
+   "who": "beryl",
+   "action": "it-suits-you",
+   "desc": "Beryl close-up: very quiet and tender, she looks at a friend to her right, her crest softening, eyes shining; a tiny shy smile in her eyes ('It suits you'). Beak closed.",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1566,
+   "name": "pouilly-pen-closeup",
+   "desc": "Pouilly-le-Fort, 5 May 1881, morning: a close view of the wooden sheep pen from the JOB 12 field reference (same fence, farm and countryside): a rough wooden hurdle pen with straw underfoot, a trestle table beside it with a cloth, a wooden box of instruments, a bucket, the farm buildings and poplars behind. Bright spring morning sun from the left. Clear trodden ground in the lower middle.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1567,
+   "name": "pouilly-gate-approach",
+   "desc": "Pouilly-le-Fort, 2 June 1881, afternoon: looking down a muddy rutted track toward the farm gate and the pen, a long wooden fence on both sides where a crowd will stand (draw the fence empty), carriages parked in the distance. Warm, tense afternoon light from the right. The cold-open shot: the track runs from the lower middle to the gate.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1568,
+   "name": "pouilly-field-reverse",
+   "desc": "Pouilly-le-Fort, 2 June 1881: the reverse angle, from INSIDE the pen looking back toward the crowd's fence and the muddy carriage park beyond, poplars, the road to Melun. Same place as the reference. Afternoon sun. Clear grass in the lower middle.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1569,
+   "name": "pouilly-carriages",
+   "desc": "Pouilly-le-Fort, 2 June 1881: a muddy farmyard crowded with parked 1880s carriages, a closed black coach with a flat roof in the foreground middle (its roof will later hold a pile of top hats), horses unhitched in the distance. Afternoon light.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1570,
+   "name": "pouilly-fence-closeup",
+   "desc": "Pouilly-le-Fort: a close eye-level view along the long wooden fence where the crowd watches, the fence rail running from the left edge into the distance, trampled grass, the far pen out of sight to the right (we never see it). Afternoon light, a little grave.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1571,
+   "name": "ecole-normale-exterior",
+   "desc": "Establishing shot: the courtyard of the École Normale Supérieure, rue d'Ulm, Paris, 1880s, where Pasteur's laboratory was: pale stone buildings with tall windows, a gravel courtyard, gas lamps, a glimpse of Paris rooftops. Morning light.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1572,
+   "name": "pasteur-lab-blackboard",
+   "desc": "Pasteur's laboratory (same room as the JOB 12 reference): the angle with a large blackboard on the wall, a chalk doodle on it of little round beads joined in chains (no words, no letters), a lectern, benches of glassware. Daylight from high windows on the left.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1573,
+   "name": "pasteur-lab-flask-shelves",
+   "desc": "Pasteur's laboratory: a close view of tall wooden shelves of glass swan-neck flasks, dozens of them, broth inside still crystal clear after twenty years, dust on the shelves, a sunbeam from the left making the glass glow.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png",
+    "JOB12/1217_prop_swan-neck-flask.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1574,
+   "name": "pasteur-lab-reverse",
+   "desc": "Pasteur's laboratory, reverse angle: the panelled door side of the room (a plain wooden door the crew can step out of), a coat stand, a wash basin, the end of a long bench. Same room and light as the reference.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1575,
+   "name": "pasteur-lab-desk",
+   "desc": "Pasteur's desk in the corner of his laboratory: a heavy wooden desk with a drawer that has a small brass keyhole, a pile of notebooks, an inkwell, an oil lamp (unlit), a window. Daylight from the left.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1576,
+   "name": "pasteur-lab-night",
+   "desc": "Pasteur's laboratory at night, 1 June 1881: exactly the room of the reference but dark, the only light a single green-shaded oil lamp on the bench making a warm pool, the glassware glinting, deep blue shadows, moonlight at the high windows. Anxious and quiet.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1577,
+   "name": "pasteur-lab-night-desk",
+   "desc": "Pasteur's desk at night: the same desk as before, lit only by an oil lamp, a folded telegram lying under the lamp, a chair pushed back, deep shadows. Close angle.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1578,
+   "name": "geneva-congress-hall",
+   "desc": "The International Medical Congress, Geneva, September 1882: a grand lecture hall with tiers of wooden benches, a lectern on a stage, tall windows, a few flags with no emblems or words. Late summer light from the left. Clear stage floor in the lower middle.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1579,
+   "name": "library-reading-room",
+   "desc": "A grand Paris national library reading room in the 1970s (invented look): long wooden reading tables with green-shaded lamps, high arched windows and iron columns, tall bookcases, quiet golden afternoon light. Calm and studious.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1580,
+   "name": "micro-swan-neck",
+   "desc": "Science-beat world: INSIDE the neck of a swan-neck flask, seen as an enormous curved glass canyon of transparent glowing walls. In the U-bend at the bottom, drifting dust specks are stuck in a shallow puddle; beyond the bend, the glass opens out onto a still, crystal-clear golden lake of broth with nothing in it. Light glowing through the glass. Awe, not a lab diagram.",
+   "ref": [
+    "micro-bloodstream.jpg",
+    "JOB12/1217_prop_swan-neck-flask.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 1581,
+   "name": "micro-swan-neck-clouded",
+   "desc": "The same glass-canyon world as the previous swan-neck plate (same framing), but now the golden lake beyond the bend has turned cloudy, murky and milky, swirling, clearly full of something. Darker light.",
+   "ref": [
+    "micro-bloodstream.jpg",
+    "JOB12/1217_prop_swan-neck-flask.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1582,
+   "name": "top-hat-crowd",
+   "desc": "Foreground layer along the BOTTOM edge: the backs of a packed 1881 crowd's heads and shoulders, dark coats and a forest of tall black top hats, a few caps and one lady's hat, filling the bottom third, slightly out of focus. Everything above transparent.",
+   "ref": [
+    "1507 model sheet (1881 crowd)"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1583,
+   "name": "pen-fence",
+   "desc": "Foreground layer along the BOTTOM edge: a rough wooden hurdle fence of a sheep pen running across the whole width, tufts of grass and straw at its foot. Everything above transparent.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1584,
+   "name": "flock-vaccinated",
+   "desc": "Foreground layer along the BOTTOM third: a flock of ordinary ewes (the 1505 design) standing calmly side by side, chewing, healthy, several with a small neat hole in one ear. Everything above transparent.",
+   "ref": [
+    "1505 model sheet (Pouilly-le-Fort animals)"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 1585,
+   "name": "flock-milling",
+   "desc": "Foreground layer along the BOTTOM third: a flock of ordinary ewes (the 1505 design) milling about in a pen, jostling, heads in different directions, a cow's back and a goat among them. Everything above transparent.",
+   "ref": [
+    "1505 model sheet (Pouilly-le-Fort animals)"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1586,
+   "name": "swan-neck-flask-cloudy",
+   "desc": "The same glass swan-neck flask as the reference, but its broth is now cloudy and murky (after it touched the bend).",
+   "ref": [
+    "JOB12/1217_prop_swan-neck-flask.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1587,
+   "name": "telegram-1881",
+   "desc": "A folded French telegram of 1881, pale blue-grey paper, a few lines of pencil-scribble shapes (no readable letters), creased.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1588,
+   "name": "locked-notebook",
+   "desc": "Pasteur's small private laboratory notebook: worn black leather, a brass clasp with a tiny keyhole, closed.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1589,
+   "name": "notebook-page-open",
+   "desc": "Pasteur's laboratory notebook lying open: two yellowed pages of tiny dense handwriting shapes (no readable letters), a few small sketches of flasks and a hand-drawn table, one line underlined.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1590,
+   "name": "dichromate-bottle",
+   "desc": "A small glass-stoppered chemical bottle of bright orange crystals (potassium dichromate), 1880s, a blank paper label.",
+   "ref": [
+    "JOB12/1210_bg_pasteur-lab.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1591,
+   "name": "ear-punch",
+   "desc": "An 1880s livestock ear punch: a steel plier-like tool with a small round cutting die, worn wooden handle grips.",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1592,
+   "name": "brass-ear-tag",
+   "desc": "Craig's treasure: a small brass sheep ear tag, worn and shiny, with a simple stamped chevron notch mark on it (no letters).",
+   "ref": [
+    "mint-tin-open.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1593,
+   "name": "postulate-1",
+   "desc": "A small sketch in the style of a hand-drawn notebook doodle (ink and watercolour on cream paper): panel 1 of Koch's rules: a sick cartoon mouse with a magnifying circle showing little rod-shaped germs inside it. No words.",
+   "ref": [
+    "JOB11/1104_model_anthrax.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1594,
+   "name": "postulate-2",
+   "desc": "Same notebook-doodle style, panel 2: those rod-shaped germs growing on their own in a small glass dish, all the same kind, a pure culture. No words.",
+   "ref": [
+    "JOB11/1104_model_anthrax.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1595,
+   "name": "postulate-3",
+   "desc": "Same notebook-doodle style, panel 3: a tiny drop from the dish given to a healthy cartoon mouse, which then looks sick. No words.",
+   "ref": [
+    "JOB11/1104_model_anthrax.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1596,
+   "name": "postulate-4",
+   "desc": "Same notebook-doodle style, panel 4: a magnifying circle on the second sick mouse showing the SAME rod-shaped germs found again, with a small tick shape. No words.",
+   "ref": [
+    "JOB11/1104_model_anthrax.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 1597,
+   "name": "koala-top-hats",
+   "desc": "Season cameo: a koala fast asleep, curled up in a pile of tall black top hats on top of a carriage roof (just the hats and the koala), eyes shut, peaceful. Never awake.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1598,
+   "name": "thumb-ep5-bet-on-sheep",
+   "desc": "Thumbnail A: Pasteur's tense bearded face filling the left half, nose to nose with Agathe the sheep on the right, who stares back, a neat hole in her ear; sweat on his brow; spring field softly behind. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png",
+    "1504 model sheet (Agathe the sheep)"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 1599,
+   "name": "thumb-ep5-feud",
+   "desc": "Thumbnail C: split down the middle: Pasteur on the left glaring right, Koch on the right glaring left, each holding a glass flask or dish like a weapon, warm gold light on Pasteur's side and cool grey on Koch's. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "JOB12/1201_model_pasteur.png",
+    "JOB12/1202_model_koch.png"
+   ]
+  }
+ ]
+}

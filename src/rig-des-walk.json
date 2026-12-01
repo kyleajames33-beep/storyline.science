@@ -1,0 +1,85 @@
+{
+ "w": 514,
+ "h": 773,
+ "ground": 753,
+ "cx": 257,
+ "frames": [
+  {
+   "src": "des-tw-b:0",
+   "height": 704
+  },
+  {
+   "src": "des-tw-b:1",
+   "height": 705
+  },
+  {
+   "src": "des-tw-b:2",
+   "height": 706
+  },
+  {
+   "src": "des-tw-b:3",
+   "height": 705
+  },
+  {
+   "src": "des-tw-b:4",
+   "height": 705
+  },
+  {
+   "src": "des-tw-b:5",
+   "height": 706
+  },
+  {
+   "src": "des-tw-c:0",
+   "height": 704
+  },
+  {
+   "src": "des-tw-c:1",
+   "height": 706
+  },
+  {
+   "src": "des-tw-c:2",
+   "height": 706
+  },
+  {
+   "src": "des-tw-c:3",
+   "height": 706
+  },
+  {
+   "src": "des-tw-c:5",
+   "height": 706
+  },
+  {
+   "src": "des-tw-c:4",
+   "height": 705
+  }
+ ],
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "cycle": 320,
+ "steps": [
+  89,
+  0,
+  11,
+  66,
+  9,
+  48,
+  64,
+  0,
+  17,
+  21,
+  77,
+  0
+ ]
+}
