@@ -3,6 +3,8 @@ import {AbsoluteFill, Img, Series, interpolate, staticFile, useCurrentFrame} fro
 import {Action, actionLength} from '../../scene/Action';
 import {Camera, timeline} from '../../scene/engine';
 import {LightMatch, Plate, hasPlate} from '../../scene/Plate';
+import {closeUpRigFor} from '../../scene/closeUpRigs';
+import {Talker} from '../../scene/Talker';
 import {LibraryInsert} from './ep1LibraryInserts';
 import {shots, type Actor, type Shot} from './ep1LibraryShots';
 
@@ -23,7 +25,23 @@ export const ep1LibraryTimeline = shots.map((shot) => {
   );
   const lastLine = lines[lines.length - 1];
   const duration = Math.max(seconds(shot.seconds), lastLine ? lastLine.end + seconds(0.75) : 0);
-  return {...shot, lines, duration};
+  const talkCuts = lines.flatMap((line, i) => {
+    const setting = shot.talk?.[i];
+    if (!setting) return [];
+    const rig = closeUpRigFor(line.who);
+    if (!rig) return [];
+    const options = setting === true ? {} : setting;
+    const lead = seconds(options.reaction?.seconds ?? 0);
+    const from = Math.max(lines[i - 1]?.end ?? 0, line.start - lead);
+    const next = lines[i + 1];
+    const nextSetting = shot.talk?.[i + 1];
+    const nextFlip = nextSetting === true ? false : Boolean(nextSetting?.flip);
+    const holdThroughPause = next?.who === line.who && nextSetting && nextFlip === Boolean(options.flip);
+    const nextLead = nextSetting === true ? 0 : seconds(nextSetting?.reaction?.seconds ?? 0);
+    const until = holdThroughPause ? Math.max(line.end, next.start - nextLead) : line.end;
+    return [{line, rig, from, until, ...options}];
+  });
+  return {...shot, lines, talkCuts, duration};
 });
 
 export const EP1_LIBRARY_FRAMES = ep1LibraryTimeline.reduce((sum, shot) => sum + shot.duration, 0);
@@ -81,6 +99,7 @@ const ArtLayer: React.FC<{layer: NonNullable<Shot['layers']>[number]}> = ({layer
 const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({shot}) => {
   const f = useCurrentFrame();
   const line = shot.lines.find(({start, end}) => f >= start && f < end);
+  const talk = shot.talkCuts.find(({from, until}) => f >= from && f < until);
   const [x, y, z, endX, endY, endZ] = shot.camera ?? [960, 540, 1, 960, 540, 1.06];
   const keys = [{f: 0, x, y, z}, {f: shot.duration - 1, x: endX, y: endY, z: endZ}];
   const plate = shot.plate && hasPlate(shot.plate) ? shot.plate : undefined;
@@ -93,7 +112,19 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
 
   return (
     <AbsoluteFill style={{background: '#101415'}}>
-      <Camera keys={keys} f={f}>
+      {talk && plate ? <>
+        <AbsoluteFill style={{filter: 'blur(12px) brightness(.74)', transform: 'scale(1.16)'}}>
+          <Plate name={plate} f={f} cameo={false} />
+        </AbsoluteFill>
+        <LightMatch name={plate} f={f}>
+          <Talker rig={talk.rig} who={talk.line.who} f={f - talk.from}
+            lines={[{...talk.line, start: talk.line.start - talk.from, end: talk.line.end - talk.from}]}
+            x={talk.flip ? 1120 : 800} y={1160} height={1030} flip={talk.flip} breathe={0}
+            seed={shot.title + talk.line.start}
+            blinkAt={talk.blink === undefined ? undefined : talk.line.start - talk.from + seconds(talk.blink)}
+            expression={f < talk.line.start ? talk.reaction?.expression : undefined} />
+        </LightMatch>
+      </> : <Camera keys={keys} f={f}>
         {plate && <>
           <Plate name={plate} f={f} cameo={false} />
           {shot.detail && <AbsoluteFill style={{background: 'radial-gradient(ellipse, #131818b8 10%, #131818ee 82%)'}} />}
@@ -107,8 +138,8 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
         </>}
         {!plate && shot.card && <TextCard heading={shot.card[0]} detail={shot.card[1]} />}
         {!plate && missingArt && <TextCard placeholder heading={shot.title} detail={missingArt} />}
-      </Camera>
-      {plate && missingArt && <div style={{
+      </Camera>}
+      {plate && !talk && missingArt && <div style={{
         position: 'absolute', right: 32, top: 32, maxWidth: 1300, padding: '10px 18px',
         background: 'rgba(13,16,18,0.94)', color: '#ffe2b0', font: 'bold 25px system-ui',
       }}>PLACEHOLDER · {missingArt}</div>}
