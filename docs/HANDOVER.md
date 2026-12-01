@@ -19,7 +19,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 6. `docs/pipeline.md`: how the code fits together (scene engine, plates, rigs, renders).
 
 ## Where things live
-- **Repo:** `kyleajames33-beep/storyline.science` (private). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
+- **Repo:** `kyleajames33-beep/storyline.science` (**public on purpose**, so GitHub Actions minutes are free). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
   Commit and push after every task; commit messages end with the session attribution lines.
 - **Google Drive inbox (ChatGPT hand-off):** "Storyline Science – ChatGPT inbox" (id `1jy51rpuf4fubGbJvjAwq_nvdMJFAyjnN`)
   - `1 · Crew references`: the five crew 2D reference images
@@ -104,7 +104,9 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   **Merged from Codex:** PR 5 (`scripts/cut_mouths.py`, `src/scene/Talker.tsx`, `scripts/check_sheets.py`) and PR 6
   (`Ep1Library` composition: the whole Ep1 animatic from the motion library and plates).
   **Pulled ~09:25:** 627-637 (chairman sigh/stare, Board member doubt/raise-hand, group board-stare, official, workman x3,
-  londoner, policeman). Still to pull: 638-681, JOB 07, 08, 09 (none of 07-09 had landed at 09:25).
+  londoner, policeman). **Pulled ~09:50:** 638-658 (brewery barrel, brewer, sewer dig, push-cart; Des cupboard/stagger/hat-nose/peg/spanner/sniff;
+  Jayden oh-no/breathe-out/lean-look/glass-backaway; Mate whisper; Beryl raise-wing/shrink/thank-you). Still to pull:
+  659-681, JOB 07, 08, 09 (still none of 07-09 in Drive at 09:50).
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from

@@ -23,7 +23,8 @@
   "official": 100,
   "workman": 102,
   "londoner": 98,
-  "policeman": 103
+  "policeman": 103,
+  "brewer": 102
  },
  "pose": {
   "des/hinge-inspect": 0.63,
