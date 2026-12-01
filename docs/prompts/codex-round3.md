@@ -174,3 +174,28 @@ Verify with stills and a 0.25-scale render. Do NOT edit src/motion-library.json,
 public/motion/**, public/plates/**, public/props/**, docs/HANDOVER.md, scripts/ingest_motion.py, scripts/chatgpt_jobs.py
 or docs/prompts/items/** (read them freely). New branch, commit often, draft pull request with before/after stills.
 ```
+
+## 14 · Generic cast recolouring (one drawing -> dozens of people)
+```
+Repo: kyleajames33-beep/storyline.science (Remotion + TypeScript). Read CLAUDE.md, docs/pipeline.md, src/scene/Action.tsx,
+scripts/cut_action.py, scripts/compress_frames.py and docs/prompts/items/job36.json: JOB 36 draws generic people whose
+clothing regions are flat KEY COLOURS (coat #FF0000, trousers/skirt #0000FF, hat #00FF00, hair #FF00FF,
+apron/scarf #FFFF00, shoes #00FFFF) with ink outlines and normal skin, cut into the motion library as generic-<type>/<action>.
+
+Goal: a recolour system so each generic figure becomes many distinct period characters.
+1. scripts/key_masks.py: for every generic-* action frame, build per-key masks robust to anti-aliasing and the 256-colour
+   compression (nearest-key classification in Lab space with a tolerance, edge pixels blended), saved next to the frames.
+   Report any frame where a key region is missing or bleeds.
+2. src/scene/Outfit.ts + a GenericPerson component: props {type, action, outfit, seed}. An outfit maps each key to a
+   colour plus simple cloth shading (soft top-left light, darker toward the bottom, a little texture noise), so it doesn't
+   look flat. Hat key can be hidden (no hat) or recoloured.
+3. src/scene/wardrobes.ts: period wardrobes per era (Vienna 1847, London 1854, Gloucestershire 1796, France 1881,
+   Delft 1683, Glasgow 1865, Oxford 1941, Bangladesh 1975, Somalia 1977, Lagos 2014, Gumbowie today), each a list of
+   believable outfit palettes (muted period dyes, workwear vs gentry), so `wardrobe: 'london1854'` picks varied outfits by seed.
+4. Hook into the Crowd component from PR for prompt 13 if merged (or make Crowd accept generic people), so crowds mix
+   era extras (JOB 31) and recoloured generics.
+5. Composition GenericCastDemo: every type in 6 outfits from 3 eras, walking.
+Do NOT edit src/motion-library.json, src/plates.json, src/cast.json, public/motion/** originals, public/plates/**,
+docs/HANDOVER.md, scripts/ingest_motion.py, scripts/chatgpt_jobs.py or docs/prompts/items/** (read them freely).
+New branch, commit often, draft pull request with stills of the demo.
+```
