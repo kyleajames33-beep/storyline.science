@@ -413,9 +413,122 @@ for k, it in enumerate(_ep3):
     elif it[0] == 'closeup': JOB09.append(CU(n, it[1], it[2], it[3], it[4], loop=it[6]))
     else: JOB09.append(S(it[0], n, it[1], it[2], it[3]))
 
+# ---------------------------------------------------------------- JOB 10: Gumbowie world + locals (every episode; Ep3 bowls club)
+GU2 = ['gumbowie.jpg']; CREW = D + MA + J + B + C
+def _model(n, name, desc, ref): return dict(kind='model', n=n, name=name, desc=desc, ref=ref)
+_g = [
+ ('bg','bowls-green',"The Gumbowie Bowls Club green on a hot afternoon: a perfectly flat lawn bowling green with white boundary markers and a few bowls resting on it, a low fibro clubhouse with a tin roof and a wide verandah behind, gum trees, a faded scoreboard (blank, no words). Same palette and outback light as the reference.",GU2),
+ ('bg','bowls-clubhouse-inside',"Inside the Gumbowie Bowls Club clubhouse: wood-panelled walls covered in old team photos and trophies (no readable text), a bar with a bain-marie, laminex tables and plastic chairs, a ceiling fan, a raffle table with a meat tray (wrapped). Warm, slightly shabby, much loved.",GU2),
+ ('bg','bowls-kitchen',"The bowls club kitchen: a cramped old commercial kitchen with a big steel pot on the stove, a hatch through to the clubhouse, a fridge covered in magnets and notes (no readable text), a small sink. Afternoon light.",GU2),
+ ('bg','main-street',"Gumbowie main street: a quiet, fading country town, a wide empty road, a closed-down servo, a pub with an iron-lace verandah, a general store, a war memorial, a single bench, heat haze. Gently sad but warm.",GU2),
+ ('bg','clinic-outside',"The Gumbowie medical clinic: a small brick country clinic with a ramp and a hand-painted sign shape (no words), a flowering bottlebrush, a ute parked out front.",GU2),
+ ('bg','clinic-inside',"Inside the Gumbowie clinic: a small country GP's consulting room with an examination bed, a desk with a computer, anatomy posters (no readable text), a window onto paddocks.",GU2),
+ ('bg','jayden-house',"Jayden's family's house in Gumbowie: a modest rented brick-veneer house with a footy goal made from two poles in the front yard, a Hills Hoist washing line, an electrician's ute in the drive.",GU2),
+ ('bg','shed-inside',"Inside Des's corrugated-iron shed: a cluttered workbench, tools on a pegboard, jars of screws, an old radio, the framed 1989 newspaper clipping on the wall (blurred, no readable words), the pod's wooden door visible at the back. Warm dusty light through gaps in the iron.",['shed.jpg']),
+ ('bg','yard-dawn',"Des's yard at dawn: exactly the framing of the reference but at first light, pink and gold sky, long shadows, mist low on the ground, a few kookaburras' silhouettes in the gum tree (tiny, distant).",GU2),
+ ('bg','yard-rain',"Des's yard in a rare outback storm: exactly the framing of the reference but grey-purple sky, heavy rain, puddles in the red dirt, the shed lantern glowing.",GU2),
+ ('bg','verandah-night',"Des's verandah at night: the cane chair, a flyscreen door glowing yellow, moths around a bare bulb, a starry sky over paddocks. Quiet and a little lonely.",['yard-verandah.png'] if False else GU2),
+ _model(1012,'jayden-mum',"Dr Mele Moala, Jayden's mum, the town GP: Tongan-Australian, early 40s, warm and no-nonsense, practical clothes (blouse, slacks, comfortable shoes), a stethoscope round her neck, reading glasses pushed into her hair. Expressions: warm smile; tired at the end of a shift; 'don't you dare' look; laughing.",CREW),
+ _model(1013,'jayden-dad',"Sione Moala, Jayden's dad, an electrician (sparky): Tongan-Australian, mid 40s, big and gentle, hi-vis work shirt, shorts, work boots, a tool belt, a cap. Expressions: big grin; concentrating; proud; mock-stern.",CREW),
+ _model(1014,'bowls-regulars',"Three Gumbowie Bowls Club regulars on one sheet (front and three-quarter only, two expressions each): (1) Val, 70s, bowls whites and a sun visor, sharp and bossy, the club president; (2) Kevin, 80s, slow and kind, hearing aid, cardigan; (3) Sharon, 50s, runs the club kitchen, apron, big laugh. Original cartoon characters, Aussie country types, never mean caricatures.",CREW),
+ _model(1015,'typhoid-mary',"Mary Mallon (Typhoid Mary), about 1907: a sturdy Irish-born cook in her late thirties, strong arms, hair pinned up, a long white apron over a dark dress, an early-1900s hat with a small brim, a covered cooking pot. Proud, stubborn, never thinks she's sick. Expressions: indignant; proud of her cooking; suspicious; hurt.",CREW),
+ ('motion','mary','cook-stir',"Typhoid Mary (your saved 1015 model sheet) stirring a big pot on an unseen stove at waist height to her right, tasting from the spoon, satisfied. Loop.",['1015 model sheet (Typhoid Mary)'],'34R',True),
+ ('motion','mary','indignant',"Typhoid Mary (1015) folds her arms, chin up, utterly indignant ('I've never been sick a day in my life').",['1015 model sheet (Typhoid Mary)'],'34R',False),
+ ('motion','mary','serve-plate',"Typhoid Mary (1015) holds out a plate of food (draw it) to someone on her right with a proud smile.",['1015 model sheet (Typhoid Mary)'],'34R',False),
+ ('motion','val','bowl',"Val the bowls president (1014) bends and rolls a bowl along the ground to her right with perfect technique, holds the follow-through, watches it.",['1014 model sheet (bowls regulars)'],'34R',False),
+ ('motion','kevin','idle',"Kevin (1014) standing idle, leaning on a walking stick, kindly, one slow blink. Loop.",['1014 model sheet (bowls regulars)'],'34R',True),
+ ('motion','sharon','laugh',"Sharon (1014) in her apron throws her head back in a big warm laugh, hand on her chest.",['1014 model sheet (bowls regulars)'],'34R',False),
+ ('motion','mele','check-patient',"Dr Mele Moala (1012) listens with her stethoscope to an unseen patient's chest at her right, frowning, then nods.",['1012 model sheet (Jayden mum)'],'34R',False),
+ ('motion','mele','talk',"Dr Mele Moala (1012) talking loop, calm and clear, one hand gesturing. Mouth closed.",['1012 model sheet (Jayden mum)'],'34R',True),
+ ('motion','group','bowls-sick',"Group: three bowls club regulars (1014) sitting at a laminex table looking unwell: pale, one clutching his stomach, one fanning herself, one resting her head on her hand. Gentle, comic, never gross.",['1014 model sheet (bowls regulars)'],'wide',True),
+ ('prop','meat-tray',"A classic Aussie raffle meat tray wrapped in cling film with a bow (no text).",GU2),
+ ('prop','bowls-ball',"A single dark lawn bowl and a small white jack.",GU2),
+ ('prop','potato-salad',"A big bowl of creamy potato salad with a serving spoon.",GU2),
+ ('prop','cooking-pot',"Typhoid Mary's big enamel cooking pot with a lid.",GU2),
+ ('prop','peach-ice-cream',"A glass dish of homemade peach ice cream (Typhoid Mary's famous dish).",GU2),
+ ('art','thumb-ep3',"Thumbnail key art for Episode 3: Typhoid Mary (1015) in her apron proudly holding out a bowl of peach ice cream, while behind her the bowls club regulars look green and queasy; Jayden on the right staring at the bowl in horror. Leave the TOP THIRD empty for words.",['1015 model sheet (Typhoid Mary)']+J),
+]
+JOB10=[]
+for k,it in enumerate(_g):
+    n=1001+k
+    if isinstance(it,dict): it=dict(it); it['n']=n; JOB10.append(it)
+    elif it[0]=='motion': JOB10.append(M(n,it[1],it[2],it[3],it[4],view=it[5],loop=it[6]))
+    else: JOB10.append(S(it[0],n,it[1],it[2],it[3]))
+
+# ---------------------------------------------------------------- JOB 11: the germs and the immune system (science beats, all 10 episodes)
+GR = ['strep-chain.png']
+_m = [
+ _model(1101,'strep',"Streptococcus pyogenes, the SEASON 1 FINAL BOSS: a chain of round purple-violet bacteria linked like beads (same design as REFERENCE strep-chain), glossy, with a leader at the front who has a mean, clever face and the rest of the chain as his minions. Show: the full chain from the side, the leader's face in four expressions (smug, furious, sneaking, defeated), and the chain coiled up like a snake. Scientifically shaped (spheres in chains), cartoon villain personality.",GR),
+ _model(1102,'vibrio',"Vibrio cholerae (Ep2): a curved comma-shaped rod with one long whip-like tail, sickly yellow-green, glossy, fast and twitchy. Side view, front view, swimming pose, four expressions (sneaky, gleeful, startled, beaten). Scientifically shaped.",GR),
+ _model(1103,'typhoid',"Salmonella Typhi (Ep3): a short rod-shaped bacterium covered in many thin wavy hair-like flagella, mustard yellow with brown spots, smug and sly (it hides in people who feel fine). Views and four expressions (innocent, smug, hiding, caught).",GR),
+ _model(1104,'anthrax',"Bacillus anthracis (Ep5): long blocky rod-shaped bacteria joined end to end like a chain of boxcars, dark charcoal grey with a sinister red glow, plus its tough round spore form (an armoured little egg). Views and four expressions.",GR),
+ _model(1105,'smallpox',"Variola (smallpox) virus (Ep4 and Ep8): a brick-shaped virus with a dumbbell-shaped core visible inside, dark grey-purple, red glowing eyes, heavy and menacing. Plus its harmless cousin cowpox: the same brick shape, pale tan, dopey and friendly. Both on one sheet with four expressions each.",GR),
+ _model(1106,'ebola',"Ebola virus (Ep9): a long thin thread-like virus curled into a shepherd's crook / question-mark shape, pale sickly green-white, eerie and silent rather than cartoonish. Views and three expressions. Treat it with restraint: unsettling, not silly.",GR),
+ _model(1107,'penicillium',"Penicillium mould (Ep7), a HERO: a fuzzy blue-green mould colony with little brush-shaped spore stalks like tiny broccoli, kind and slightly scruffy, the good guy. Views and four expressions (sleepy, brave, pleased, heroic).",GR),
+ _model(1108,'immune-cast',"The immune system cast on one sheet: (1) a white blood cell (neutrophil), round, slightly blobby, determined, lilac; (2) a macrophage, big hungry blob that swallows germs; (3) Y-shaped antibodies, small, eager, glossy blue; (4) a memory cell that keeps a scrapbook of WANTED posters; (5) a red blood cell, red disc, a nervous bystander. Each in front view plus two expressions.",GR),
+ ('motion','strep','chain-swim',"The Strep chain (your saved 1101) undulating through liquid like a snake, swimming to the right in place, leader in front. Loop.",['1101 model sheet (Strep)'],'34R',True),
+ ('motion','strep','leader-laugh',"The Strep leader (1101) throws his head back in a villain laugh while the chain behind him wiggles with glee.",['1101 model sheet (Strep)'],'34R',False),
+ ('motion','strep','split-multiply',"One Strep sphere (1101) swells and pinches in the middle and splits into two, then four, adding to the chain: binary fission, scientifically correct, gleeful.",['1101 model sheet (Strep)'],'34R',False),
+ ('motion','strep','defeated',"The Strep chain (1101) sags, droops and breaks apart, the leader's face crumpling.",['1101 model sheet (Strep)'],'34R',False),
+ ('motion','vibrio','swim',"Vibrio (1102) darting forward in place with its whip tail lashing, like a tadpole. Loop.",['1102 model sheet (Vibrio)'],'34R',True),
+ ('motion','typhoid','hide',"Salmonella Typhi (1103) whistling innocently, then ducking behind something, then peeking out with a sly grin.",['1103 model sheet (Typhoid)'],'34R',False),
+ ('motion','anthrax','spore-wake',"An anthrax spore (1104) cracks open and a rod bacterium stretches out of it like waking from a long sleep.",['1104 model sheet (anthrax)'],'34R',False),
+ ('motion','smallpox','advance',"The smallpox virus (1105) floating forward menacingly, red eyes glowing, bobbing slowly. Loop.",['1105 model sheet (smallpox)'],'34R',True),
+ ('motion','penicillium','release',"The Penicillium mould (1107) takes a deep breath and puffs out a soft cloud of blue-green spores and a shimmering wave (penicillin), heroic.",['1107 model sheet (Penicillium)'],'34R',False),
+ ('motion','wbc','chase',"A white blood cell (1108) racing forward in place, blobby and determined, pseudopods reaching out. Loop.",['1108 model sheet (immune cast)'],'34R',True),
+ ('motion','wbc','engulf',"A macrophage (1108) stretches around a small purple germ, swallows it whole, gulps, pats its belly.",['1108 model sheet (immune cast)'],'34R',False),
+ ('motion','antibody','swarm',"A small cluster of Y-shaped antibodies (1108) flying forward eagerly in formation and latching onto something. Loop.",['1108 model sheet (immune cast)'],'wide',True),
+ ('bg','micro-throat',"Microscopic world: the back of a sore human throat seen as a huge red, swollen cave of soft tissue with glistening mucus and inflamed tonsils like hills. Painterly, dramatic light. No germs. Not gross, more awe than disgust.",['micro-bloodstream.png']),
+ ('bg','micro-skin',"Microscopic world: the surface of human skin as a landscape of overlapping flat cell 'tiles' and a deep sweat pore like a canyon, warm light. No germs.",['micro-bloodstream.png']),
+ ('bg','micro-lung',"Microscopic world: inside a lung, clusters of tiny air sacs like glowing pink balloons, thin blood vessels winding around them. No germs.",['micro-bloodstream.png']),
+ ('bg','micro-petri',"Microscopic world: the surface of a petri dish of agar seen up close: a golden jelly plain with cratered colonies of bacteria in the distance and a fuzzy blue-green mould forest on one side, a clear ring of empty ground between them (where the penicillin killed the bacteria).",['micro-bloodstream.png']),
+ ('bg','micro-soil',"Microscopic world: grains of farm soil like boulders with tiny gaps between them, a dark, damp underworld where anthrax spores sleep for decades. No germs.",['micro-bloodstream.png']),
+ ('bg','micro-wanted-wall',"The immune system's 'memory' as a place: a long gallery wall covered in old WANTED posters (blank pictures, no words), lit by warm lamps, like a sheriff's office in a body. No characters.",['micro-bloodstream.png']),
+]
+JOB11=[]
+for k,it in enumerate(_m):
+    n=1101+k
+    if isinstance(it,dict): it=dict(it); it['n']=n; JOB11.append(it)
+    elif it[0]=='motion': JOB11.append(M(n,it[1],it[2],it[3],it[4],view=it[5],loop=it[6]))
+    else: JOB11.append(S(it[0],n,it[1],it[2],it[3]))
+
+# ---------------------------------------------------------------- JOB 12: Season 1 historical heroes + their sets (Ep5, 7, 8, 9)
+HREF = ['C1 Semmelweis.png','C6 John Snow.png'] + D
+_h = [
+ _model(1201,'pasteur',"Louis Pasteur, 1881, aged 58: French chemist, square greying beard, receding hair, intense deep-set eyes, a slight stiffness on his left side (from a stroke years earlier), black frock coat, waistcoat with a watch chain, a bow tie. Proud, stubborn, a showman. Expressions: confident; furious; anxious waiting; triumphant.",HREF),
+ _model(1202,'koch',"Robert Koch, 1880s, aged about 38: German country doctor turned scientist, round wire spectacles, thinning hair, a full beard, neat dark suit, quietly precise and prickly. Expressions: cold stare; peering into a microscope; scornful; grudging respect.",HREF),
+ _model(1203,'florey',"Howard Florey, 1941, aged 42: Australian-born Oxford professor (from Adelaide), lean, dark hair parted, a lab coat over a shirt and tie, tough, practical, dry humour, drives everyone hard. Expressions: determined; dry half-smile; exhausted; quietly devastated.",HREF),
+ _model(1204,'oxford-team',"The Oxford penicillin team on one sheet (front and three-quarter, two expressions each): (1) Ernst Chain, 35, a brilliant excitable biochemist with wild dark hair and a big moustache, lab coat; (2) Norman Heatley, 30, a quiet inventive tinkerer with round glasses, sleeves rolled, holding a bedpan-shaped culture vessel; (3) one of the 'penicillin girls', a young woman lab assistant in 1940s overalls and headscarf.",HREF),
+ _model(1205,'albert-alexander',"Albert Alexander, 1941, an Oxford police constable, 43, in a hospital bed in pyjamas: kind, tired face, a bandage on his face and scalp (no wounds shown). Front and three-quarter in bed, plus expressions: very ill and pale; brightening; smiling and recovering; weak again. Handle with care and dignity.",HREF),
+ _model(1206,'fleming',"Alexander Fleming, 1928, aged 47: Scottish scientist, bow tie, lab coat, neat moustache, slightly messy, twinkly, a man whose untidy lab changed the world. Expressions: puzzled; delighted 'that's funny'; shrugging; smoking-pipe calm (no cigarette needed, pipe unlit).",HREF),
+ _model(1207,'smallpox-hunters',"Smallpox eradication, 1970s, on one sheet: (1) a WHO vaccinator in a short-sleeved field shirt with a satchel and a bifurcated needle, (2) a local health worker in a village-appropriate outfit carrying a wanted-style reward poster (blank), (3) Ali Maow Maalin, 23, a hospital cook in Merca, Somalia, 1977, the last person to catch natural smallpox, friendly and young (he later became a polio vaccinator). Respectful, warm, accurate dress. Two expressions each.",HREF),
+ _model(1208,'adadevoh',"Dr Ameyo Stella Adadevoh, 2014, aged 57: a Nigerian physician (endocrinologist) at a Lagos hospital, short natural hair, glasses, a white doctor's coat over professional clothes, calm, steely and kind. A real person who died recently: draw her with respect and dignity, never as a caricature. Expressions: focused; resolute ('He stays'); compassionate; tired but standing firm.",HREF),
+ ('bg','pouilly-field',"Pouilly-le-Fort, France, May 1881: a farm field with a wooden pen of sheep (draw sheep small and distant only as part of the set), a crowd's grandstand of benches (empty), a tent, French countryside, bright spring sun. The setting for a public experiment.",['gumbowie.jpg']),
+ ('bg','pasteur-lab',"Pasteur's laboratory, Paris, 1880s: wooden benches with swan-neck flasks, glassware, an incubator, a microscope, gas lamps, high windows. Warm and busy.",['gumbowie.jpg']),
+ ('bg','koch-lab',"Robert Koch's small home laboratory, Wollstein, 1876: a cramped room behind his doctor's surgery, a microscope by the window, petri dishes, a curtain dividing it from the waiting room. Quiet, precise, colder light than Pasteur's.",['gumbowie.jpg']),
+ ('bg','oxford-lab-1941',"The Sir William Dunn School of Pathology, Oxford, 1941: a wartime lab crammed with improvised equipment: rows of bedpan-shaped ceramic culture vessels, milk churns, bathtubs, copper tubing, a bookcase repurposed as a rack, blackout curtains. Busy, makeshift, heroic.",['gumbowie.jpg']),
+ ('bg','radcliffe-ward',"The Radcliffe Infirmary, Oxford, 1941: a long wartime hospital ward with iron beds, white sheets, tall windows with blackout tape crosses, a nurse's desk. Quiet, clean, hopeful.",['gumbowie.jpg']),
+ ('bg','fleming-lab',"Alexander Fleming's cluttered lab at St Mary's Hospital, London, 1928: a window over the street, a bench piled with stacked petri dishes, a microscope, a sink full of glassware. Untidy and charming.",['gumbowie.jpg']),
+ ('bg','somali-village',"A Somali coastal town, Merca, 1977: whitewashed low buildings, a sandy street, a hospital gate, palms and the Indian Ocean beyond, bright sun. Respectful, accurate, warm.",['gumbowie.jpg']),
+ ('bg','lagos-hospital',"A private hospital in Lagos, Nigeria, 2014: a clean modern reception and corridor with a nurses' station, plants, a security door at the end, afternoon light through blinds. Calm, professional, ordinary (the drama comes from what happens here).",['gumbowie.jpg']),
+ ('prop','swan-neck-flask',"A glass swan-neck flask with clear broth inside, the long S-shaped neck, 1860s.",['gumbowie.jpg']),
+ ('prop','bifurcated-needle',"A bifurcated smallpox vaccination needle (a small two-pronged steel needle), close up, plus a small vaccine vial.",['gumbowie.jpg']),
+ ('prop','bedpan-vessel',"Heatley's bedpan-shaped ceramic penicillin culture vessel (flat, rectangular, with a spout), cream glaze.",['gumbowie.jpg']),
+ ('prop','penicillin-bottle',"A small 1941 glass bottle of yellow penicillin with a rubber stopper and a handwritten label shape (no words).",['gumbowie.jpg']),
+]
+JOB12=[]
+for k,it in enumerate(_h):
+    n=1201+k
+    if isinstance(it,dict): it=dict(it); it['n']=n; JOB12.append(it)
+    elif it[0]=='motion': JOB12.append(M(n,it[1],it[2],it[3],it[4],view=it[5],loop=it[6]))
+    else: JOB12.append(S(it[0],n,it[1],it[2],it[3]))
+
 if __name__ == '__main__':
     write_job(5, 'ep1-finishing-kit', 'Episode 1 finishing kit', "Ep1 needs close-up dialogue (mouth charts), close-up acting beats, thumbnail art and channel key art.", JOB05)
     write_job(6, 'ep2-motion', 'Episode 2 motion list (John Snow, London 1854)', "Episode 2: cholera in Soho, 1854. The cast sheet REFERENCE – C7 1854 cast.png shows Reverend Whitehead (curly hair, dog collar), Lizzie (girl in a bonnet), the stout Board chairman (purple coat), a grey Board member/official with a book, and a burly workman with a spanner. Views marked 34R-seated: three-quarter right, sitting in the named chair. Views marked wide: a small group, same rules.", JOB06)
     write_job(8, 'crew-library-2', 'Crew library part 2 (reused every episode)', "More everyday actions for the five crew, reused in every episode. Views: front = facing the viewer; back = facing away; 34R-ground = Beryl standing on the ground; 34R-fly = hovering; 34R-seated = sitting on the named seat; wide = a group.", JOB08)
     write_job(9, 'ep3-jenner', 'Episode 3 (Jenner & smallpox, Gloucestershire 1796)', "Episode 3: Edward Jenner and the first vaccine, 1796. Items 901-905 are CHARACTER MODEL SHEETS: make them first, then use them as the reference for every later item that names them. Backgrounds referencing gumbowie.jpg use it for STYLE and palette only.", JOB09)
+    write_job(10, 'gumbowie-world', 'Gumbowie world, locals and Typhoid Mary (Ep3 and every episode)', "Des's home town, used in every episode, plus Ep3's bowls-club outbreak. Items marked model are CHARACTER MODEL SHEETS: make them first in their group and use your saved sheet as the reference for every later item that names it.", JOB10)
+    write_job(11, 'germs-immune-cast', 'The germs and the immune system (science beats, all of Season 1)', "Every episode has short science beats where we shrink down and see the germs. These are the recurring villains, heroes and microscopic places. Model sheets first, then use them for the motion items.", JOB11)
+    write_job(12, 'season1-heroes', 'Season 1 historical heroes and their places (Ep5, 7, 8, 9)', "Character model sheets and sets for later Season 1 episodes. These are real people: draw them accurately for their time and place, with respect, in our cartoon style.", JOB12)
     write_job(7, 'ep2-sets-props', 'Episode 2 sets & props (London 1854)', "Episode 2: cholera in Soho, 1854. Each new angle of an existing set must look like the SAME place as its reference: same buildings, materials, lamps and colours.", JOB07)

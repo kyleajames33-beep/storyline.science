@@ -1,0 +1,163 @@
+JOB 10 – Gumbowie world, locals and Typhoid Mary (Ep3 and every episode) (30 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Des's home town, used in every episode, plus Ep3's bowls-club outbreak. Items marked model are CHARACTER MODEL SHEETS: make them first in their group and use your saved sheet as the reference for every later item that names it.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1001 · 1001_bg_bowls-green.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The Gumbowie Bowls Club green on a hot afternoon: a perfectly flat lawn bowling green with white boundary markers and a few bowls resting on it, a low fibro clubhouse with a tin roof and a wide verandah behind, gum trees, a faded scoreboard (blank, no words). Same palette and outback light as the reference.
+
+1002 · 1002_bg_bowls-clubhouse-inside.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Inside the Gumbowie Bowls Club clubhouse: wood-panelled walls covered in old team photos and trophies (no readable text), a bar with a bain-marie, laminex tables and plastic chairs, a ceiling fan, a raffle table with a meat tray (wrapped). Warm, slightly shabby, much loved.
+
+1003 · 1003_bg_bowls-kitchen.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The bowls club kitchen: a cramped old commercial kitchen with a big steel pot on the stove, a hatch through to the clubhouse, a fridge covered in magnets and notes (no readable text), a small sink. Afternoon light.
+
+1004 · 1004_bg_main-street.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Gumbowie main street: a quiet, fading country town, a wide empty road, a closed-down servo, a pub with an iron-lace verandah, a general store, a war memorial, a single bench, heat haze. Gently sad but warm.
+
+1005 · 1005_bg_clinic-outside.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    The Gumbowie medical clinic: a small brick country clinic with a ramp and a hand-painted sign shape (no words), a flowering bottlebrush, a ute parked out front.
+
+1006 · 1006_bg_clinic-inside.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Inside the Gumbowie clinic: a small country GP's consulting room with an examination bed, a desk with a computer, anatomy posters (no readable text), a window onto paddocks.
+
+1007 · 1007_bg_jayden-house.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Jayden's family's house in Gumbowie: a modest rented brick-veneer house with a footy goal made from two poles in the front yard, a Hills Hoist washing line, an electrician's ute in the drive.
+
+1008 · 1008_bg_shed-inside.png  (bg)
+    Reference: REFERENCE – shed.jpg
+    Inside Des's corrugated-iron shed: a cluttered workbench, tools on a pegboard, jars of screws, an old radio, the framed 1989 newspaper clipping on the wall (blurred, no readable words), the pod's wooden door visible at the back. Warm dusty light through gaps in the iron.
+
+1009 · 1009_bg_yard-dawn.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Des's yard at dawn: exactly the framing of the reference but at first light, pink and gold sky, long shadows, mist low on the ground, a few kookaburras' silhouettes in the gum tree (tiny, distant).
+
+1010 · 1010_bg_yard-rain.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Des's yard in a rare outback storm: exactly the framing of the reference but grey-purple sky, heavy rain, puddles in the red dirt, the shed lantern glowing.
+
+1011 · 1011_bg_verandah-night.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg
+    Des's verandah at night: the cane chair, a flyscreen door glowing yellow, moths around a bare bulb, a starry sky over paddocks. Quiet and a little lonely.
+
+1012 · 1012_model_jayden-mum.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Dr Mele Moala, Jayden's mum, the town GP: Tongan-Australian, early 40s, warm and no-nonsense, practical clothes (blouse, slacks, comfortable shoes), a stethoscope round her neck, reading glasses pushed into her hair. Expressions: warm smile; tired at the end of a shift; 'don't you dare' look; laughing.
+
+1013 · 1013_model_jayden-dad.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Sione Moala, Jayden's dad, an electrician (sparky): Tongan-Australian, mid 40s, big and gentle, hi-vis work shirt, shorts, work boots, a tool belt, a cap. Expressions: big grin; concentrating; proud; mock-stern.
+
+1014 · 1014_model_bowls-regulars.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Three Gumbowie Bowls Club regulars on one sheet (front and three-quarter only, two expressions each): (1) Val, 70s, bowls whites and a sun visor, sharp and bossy, the club president; (2) Kevin, 80s, slow and kind, hearing aid, cardigan; (3) Sharon, 50s, runs the club kitchen, apron, big laugh. Original cartoon characters, Aussie country types, never mean caricatures.
+
+1015 · 1015_model_typhoid-mary.png  (model)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Mary Mallon (Typhoid Mary), about 1907: a sturdy Irish-born cook in her late thirties, strong arms, hair pinned up, a long white apron over a dark dress, an early-1900s hat with a small brim, a covered cooking pot. Proud, stubborn, never thinks she's sick. Expressions: indignant; proud of her cooking; suspicious; hurt.
+
+1016 · 1016_mary_34R_cook-stir_12f.png  (motion) [LOOP]
+    Reference: your saved image 1015 model sheet (Typhoid Mary)
+    Typhoid Mary (your saved 1015 model sheet) stirring a big pot on an unseen stove at waist height to her right, tasting from the spoon, satisfied. Loop.
+
+1017 · 1017_mary_34R_indignant_12f.png  (motion)
+    Reference: your saved image 1015 model sheet (Typhoid Mary)
+    Typhoid Mary (1015) folds her arms, chin up, utterly indignant ('I've never been sick a day in my life').
+
+1018 · 1018_mary_34R_serve-plate_12f.png  (motion)
+    Reference: your saved image 1015 model sheet (Typhoid Mary)
+    Typhoid Mary (1015) holds out a plate of food (draw it) to someone on her right with a proud smile.
+
+1019 · 1019_val_34R_bowl_12f.png  (motion)
+    Reference: your saved image 1014 model sheet (bowls regulars)
+    Val the bowls president (1014) bends and rolls a bowl along the ground to her right with perfect technique, holds the follow-through, watches it.
+
+1020 · 1020_kevin_34R_idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 1014 model sheet (bowls regulars)
+    Kevin (1014) standing idle, leaning on a walking stick, kindly, one slow blink. Loop.
+
+1021 · 1021_sharon_34R_laugh_12f.png  (motion)
+    Reference: your saved image 1014 model sheet (bowls regulars)
+    Sharon (1014) in her apron throws her head back in a big warm laugh, hand on her chest.
+
+1022 · 1022_mele_34R_check-patient_12f.png  (motion)
+    Reference: your saved image 1012 model sheet (Jayden mum)
+    Dr Mele Moala (1012) listens with her stethoscope to an unseen patient's chest at her right, frowning, then nods.
+
+1023 · 1023_mele_34R_talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1012 model sheet (Jayden mum)
+    Dr Mele Moala (1012) talking loop, calm and clear, one hand gesturing. Mouth closed.
+
+1024 · 1024_group_wide_bowls-sick_12f.png  (motion) [LOOP]
+    Reference: your saved image 1014 model sheet (bowls regulars)
+    Group: three bowls club regulars (1014) sitting at a laminex table looking unwell: pale, one clutching his stomach, one fanning herself, one resting her head on her hand. Gentle, comic, never gross.
+
+1025 · 1025_prop_meat-tray.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A classic Aussie raffle meat tray wrapped in cling film with a bow (no text).
+
+1026 · 1026_prop_bowls-ball.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A single dark lawn bowl and a small white jack.
+
+1027 · 1027_prop_potato-salad.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A big bowl of creamy potato salad with a serving spoon.
+
+1028 · 1028_prop_cooking-pot.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    Typhoid Mary's big enamel cooking pot with a lid.
+
+1029 · 1029_prop_peach-ice-cream.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg
+    A glass dish of homemade peach ice cream (Typhoid Mary's famous dish).
+
+1030 · 1030_art_thumb-ep3.png  (art)
+    Reference: your saved image 1015 model sheet (Typhoid Mary), REFERENCE – jayden-2d.png
+    Thumbnail key art for Episode 3: Typhoid Mary (1015) in her apron proudly holding out a bowl of peach ice cream, while behind her the bowls club regulars look green and queasy; Jayden on the right staring at the bowl in horror. Leave the TOP THIRD empty for words.
