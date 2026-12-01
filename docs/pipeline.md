@@ -99,6 +99,30 @@ in `src/Root.tsx` with the summed duration.
 3. Every code set is wrapped with `withPlate` (`src/scene/Plate.tsx`), so scenes switch to the plate automatically. Names: gumbowie, corridor, ward, morgue, grandroom, gates, dunny, broadstreet, broadstreet-nohandle, broadstreet-glow, snowroom, brewery, boardroom, sewers, lane, study, dairy, printshop.
 4. Code adds life on top: flickering light pools at the detected lights, drifting fog, dust motes, rain, heat haze.
 
+### Regrade an existing plate
+
+Run `python3 scripts/regrade_plate.py <plate> <variant>` with Pillow and NumPy.
+Variants are `night`, `dawn`, `dusk`, `sickly`, `sepia`, and `storm`.
+The script writes `public/plates/<plate>-<variant>.jpg` and adds a keyed entry
+with updated character lighting to `docs/plates-pending.json`. Review the art
+and copy the entry into the live manifest when approved. Night uses the plate's
+effective light points to protect the warm highlights. Storm adds the existing
+rain effect to the pending entry.
+
+### Check and correct light sources
+
+Open **LightsCheck** in Remotion Studio. It shows each registered plate for two
+seconds in manifest order, with numbered light centres and dashed glow radii.
+The `source` prop defaults to `effective`. Set it to `registered` to review the
+original points. To render a particular plate, use 60 times its zero-based
+index in `src/plates.json` as the still frame.
+
+Add the corrected array under its plate name in `src/plate-lights-overrides.json`.
+Use the same `x`, `y`, `r`, `color`, and optional `flicker` fields as the original
+lights. Coordinates and radii are in 1920 × 1080 plate pixels. Use an empty
+array when there are no light sources. Plates without an override use the
+registered array.
+
 ## 6. Swapping a stand-in for a real character
 1. Kyle runs the turnaround + talking-heads prompt (prompt pack A1/A3/A4/C1/C2).
 2. `cut_parts.py` the sheet; pick the base head and mouths; add a `lipsync.py` config; build.

@@ -1,3 +1,4 @@
+import {LightsCheck, LIGHTS_CHECK_FRAMES} from './scene/LightsCheck';
 import {TalkerDemo} from './TalkerDemo';
 import {shorts, ShortsReel, SHORTS_REEL_FRAMES} from './shorts/ShortsReel';
 import {SHORT_FORMAT} from './shorts/kit';
@@ -48,6 +49,7 @@ const PipClose: React.FC = () => (
 export const Root: React.FC = () => (
   <>
   <ReusableInserts />
+  <Composition id="LightsCheck" component={LightsCheck} durationInFrames={LIGHTS_CHECK_FRAMES} fps={30} width={1920} height={1080} defaultProps={{source: 'effective'}} />
   <Composition id="LampStudy" component={LampComp} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="PipStudy" component={PipComp} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="PipClose" component={PipClose} durationInFrames={1} fps={30} width={1080} height={1350} />
