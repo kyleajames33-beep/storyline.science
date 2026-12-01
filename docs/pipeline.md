@@ -115,6 +115,38 @@ instead of letters. The sound cue sheet is `docs/sound/ep1-sound-plan.md`.
 Original designs only (no look-alikes of existing characters) · historically accurate, with invented bits flagged
 in each episode file's fact sheet · no ElevenLabs or OpenArt spending without Kyle's OK · commit + push after each task.
 
+## 9. Reusable episode inserts
+
+Open **Reusable Inserts** in Remotion Studio. These compositions are 1920 × 1080 at 30 fps. Drop the exported
+component into a `Sequence`, or add it to the director as `{insert: Component, dur: frames}`.
+
+- **Science** lives in `src/science`. `ScalpelToBlood` (450 frames) uses the three painted Ep1 micro plates.
+  `GlassToGut` (750) and `CesspitToWell` (300) illustrate the cholera mechanism and the historical clue.
+  `Ep4WantedPosters` (1350) and `Ep4WeKnowYou` (900) follow the Jenner script. The seven `Rig*` compositions
+  preview the reusable SVG rigs. Set `transparent: true` to render just the specimen, or use the rig directly
+  inside a scene's SVG. The Strep rig samples the beads in `props/strep-chain.png`. Cholera picks up
+  `props/vibrio.png` when it is in Remotion's public files. Both have SVG fallback artwork.
+- **Snow map** lives in `src/scenes/ep2/SnowMap.tsx`. Use `SnowMapFilling` (245 frames), `SnowMapReveal` (150),
+  or `SnowMapThumbnail` (one frame). `snow-houses.json` defines each frontage, its local ink-bar direction,
+  count, and first bar's frame. The drawing is a simplified period map. The counts and timing are illustrative.
+  The street layout and landmarks refer to [Snow's 1855 map](https://wellcomecollection.org/works/uxgfjt62)
+  and [UCLA’s map of the original pump and brewery sites](https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_c.html).
+  The gut insert follows [the clinical description of cholera toxin and chloride secretion](https://www.ncbi.nlm.nih.gov/books/NBK526099/).
+- **Key art** lives in `src/thumbs`. Add `NNN_art_thumb-*.png` directly to `docs/art/` and rebundle. The nine
+  `KeyThumb*` compositions find their matching art by filename suffix (Jenner accepts Ep3 or Ep4 job naming).
+  Until the art lands, they use the existing mock-ups and temporary drawn artwork. Copy follows the Packaging
+  sections, including the concepts that use fewer or more than three words. Toggle `safeArea: true` to check
+  the margins and timestamp position. The final export hides guides. Render each composition at two-thirds
+  scale for 1280 × 720 output. The draft PR review sheets are in `docs/art/insert-review/`.
+
+  ```bash
+  npx remotion still src/index.ts KeyThumbEp2Pump out/KeyThumbEp2Pump.png --frame=0 --scale=0.6666666666666666
+  ```
+
+- **Cards** live in `src/brand/Cards.tsx`. `Ep1TitleCard` to `Ep4TitleCard` use the series title treatment.
+  The Typhoid Mary title uses the Ep2 tease as its working title. End teases follow the current running order.
+  Use `ThreeWeeksLater` and `MonthsLater` as intertitles, or pass another `text` to `ElapsedCard`.
+  `DateCaption` accepts an optional `date` and caption `text` and has a transparent background.
 ## 9. Talking close-ups from mouth charts
 
 Run `python3 scripts/cut_mouths.py <sheet.png> <name>` with Pillow, NumPy and
