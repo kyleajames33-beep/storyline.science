@@ -1018,7 +1018,9 @@
  "micro-scalpel-cliff": {
   "src": "plates/micro-scalpel-cliff.jpg",
   "lights": [],
-  "fx": []
+  "fx": [
+   "motes"
+  ]
  },
  "micro-fingertip-ridges": {
   "src": "plates/micro-fingertip-ridges.jpg",
@@ -1036,6 +1038,44 @@
   "src": "plates/micro-chlorine-flood.jpg",
   "lights": [],
   "fx": [
+   "motes"
+  ]
+ },
+ "yard-night": {
+  "src": "plates/yard-night.jpg",
+  "lights": [
+   {
+    "x": 357,
+    "y": 463,
+    "r": 200,
+    "color": "#F2B560",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "yard-night-crashed": {
+  "src": "plates/yard-night-crashed.jpg",
+  "lights": [
+   {
+    "x": 357,
+    "y": 463,
+    "r": 200,
+    "color": "#F2B560",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "veggie-patch": {
+  "src": "plates/veggie-patch.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
    "motes"
   ]
  }

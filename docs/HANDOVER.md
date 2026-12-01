@@ -81,14 +81,16 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   | 07 | 5 · Sets & props / JOB 07 – Episode 2 sets & props | 701-739 | new Broad St angles, pod interior, props, fg, micro-worlds, 3 thumbnails |
   | 08 | 4 · Motion library / JOB 08 – Crew library part 2 (62) | 801-862 | front/back views, runs, sits, startles, door actions, Craig's nudges, groups, front mouths |
   | 09 | 4 · Motion library / JOB 09 – Episode 3 Jenner (68) | 901-968 | model sheets first (Jenner, James, Sarah, Phipps + Fellow, Blossom), then motion, mouths, sets, props, science-beat characters, thumbnails |
-  **Progress check 2026-12-01 ~08:35 (in Drive, NOT yet downloaded or ingested):** JOB 02 redos all 7 (two copies
-  of each: two chats ran the list; keep the newer, check both), JOB 03 redo 247_v2, JOB 04 all 10 (301-310), JOB 05
-  501-510, JOB 06 601-612. JOB 07, 08, 09 not started. **JOB 06/07 extended for Ep2 script v2**
-  (the other session rewrote Ep2 as a map-detective story): 671-681 and 740-743 appended to the Drive docs
-  (Craig by the grate and flat on the letter, Jayden's look to camera, Beryl sliding along the shelf, the official
-  waiting for applause, the Typhoid Mary tease, grate close-up, Thames riverbank). **JOB 09 is now Episode 4**
-  (Jenner moved in the new running order and got a new genre, "the dare", Jayden's episode); its script hasn't
-  been rewritten yet, so the motion items in JOB 09 may need redoing; sets, props, model sheets are safe.
+  **Pulled in 2026-12-01 ~09:00:** JOB 02 redos (all 7, best of each pair; sheets replaced in `docs/motion/ep1/`
+  and re-cut), 247 redo (micro-scalpel-cliff plate replaced), JOB 04 all 10 (plates `yard-night`,
+  `yard-night-crashed`, `veggie-patch`; Des robe and hose actions; Mate crash-dazed, leaf-reach, hand-to-hull),
+  JOB 05 501-516 (7 close-up acting sheets cut into `public/motion/<who>/<action>`; 9 mouth charts kept as originals
+  in `docs/motion/ep1/50x_*_closeup_mouths.png`, waiting on a cutter: Codex prompt 2 builds `scripts/cut_mouths.py`),
+  JOB 06 601-615 (Snow and Whitehead, sheets in `docs/motion/ep2/`). Contact sheet
+  `docs/art/library-contact-redos-jobs04-06.jpg`, reel `docs/art/library-reel-redos-jobs04-06.mp4`.
+  Notes: redo sheets came on a painted background, the cutter keyed them cleanly anyway; Des's mouth chart has him
+  looking up in every cell (fine for reactions); Mate's crash-dazed sheet is a slightly greener/chunkier style.
+  Still to pull: 517-521, 616-681, JOB 07, 08, 09 as they land.
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
   `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
   `*_model_*.png` are cut by hand (`cut_parts.py`). bg → `add_plate.py`; fg/prop → `public/sets/fg/`, `public/props/`;
