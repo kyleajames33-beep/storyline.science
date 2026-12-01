@@ -1,6 +1,6 @@
 # Germ Wars · Episode 2 · John Snow — production file
 
-Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2** (2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
+Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2.1** (2026-12-02: cholera-belt sight gag, background quack remedies, map as scoreboard, classroom pause point, Lizzie's loop closed; 2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
 
 **Series premise:** Mate's report on humanity's greatest moments (entry two). Her secret (dying planet) stays hidden; the RECOMMENDATION box stays blank.
 
@@ -146,6 +146,8 @@ drains. Minimum.
 ### ACT 2 · BROAD STREET (1:10–2:20)
 *Broad Street. Shutters closed. Chalk crosses on doors. A man hurries past with a handkerchief over his face. Des
 gives him a nod, one professional to another.*
+*Background, never mentioned (for rewatches): a pasted-up bill for "ANTI-CHOLERA SMELLING SALTS", a hawker's tray
+of flannel "cholera belts", a shopkeeper burning tar in a bucket on his step to "clean the air".*
 **DES:** He knows.
 *Lizzie is back at the pump, filling her bucket. Mate drifts over.*
 **MATE:** Good morning. I am Mate.
@@ -180,12 +182,16 @@ map. Each death becomes a small black bar on a house. DR JOHN SNOW. He doesn't l
 *Beat. Nobody asked about a pod.*
 *Craig, in the corner, opens one eye.*
 **SNOW:** …Right.
+*(Production note: Snow's map is the episode's scoreboard. Show it at every act break with more bars on it, so
+the audience can see the outbreak growing, then stopping.)*
 *Jayden leans over the map. The lines are stacked high on the houses around one spot. In the middle: a tiny drawing
 of a pump.*
 **JAYDEN:** (slowly) They're all around the pump.
 **SNOW:** Yes.
-**DES:** (he's found a wooden clothes peg and put it on his nose) Well, that's where it smells the worst, isn't it?
+**DES:** (he's found a wooden clothes peg and put it on his nose, and is now also wearing a flannel cholera belt
+over his work shirt, bought from the hawker) Well, that's where it smells the worst, isn't it?
 **SNOW:** (patiently) Then why aren't the brewery men dead?
+*(Classroom pause point: teachers stop here and ask students to predict. On YouTube the beat just plays.)*
 *Everyone turns to ask Craig where he's gone. The door is open. He's already gone.*
 
 *CLUE ONE. The Lion Brewery, on Broad Street itself. Big, cheerful workers rolling barrels, perfectly healthy. Craig
@@ -268,6 +274,9 @@ peculiar character.
 *The pump. A workman screws the handle back on. Snow watches from across the street.*
 **JAYDEN:** They put it back?
 **SNOW:** (quietly) People don't like being told the thing they need is the thing that's killing them.
+*Lizzie trudges past with a full bucket from the far pump, perfectly healthy and furious about it.*
+**LIZZIE:** (to nobody) Two streets. Two whole streets.
+*Jayden watches her go, and lets out a breath he didn't know he was holding.*
 
 **CAPTION:** Months later.
 *Reverend Whitehead, out of breath, at Snow's door with his own notebook.*

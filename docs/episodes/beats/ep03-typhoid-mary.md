@@ -12,6 +12,18 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
 - **Thumbnail:** Mary's proud, unimpressed face, a bowl of peach ice cream held out. Text: "DON'T EAT IT"
 - **NSW outcome:** SC5-DIS-01 (Stage 5 Disease): how pathogens spread (faecal–oral, food), carriers without symptoms, and how understanding the cause is used to manage spread (hygiene, testing, treatment, and the ethics of isolation).
 
+## Mary's framing (Decided 2026-12-02, Kyle: "I'm happy with that with Mary")
+- The Mary who steps out of the door comes from **1907**, before anyone has told her she's a carrier: proud, prickly,
+  genuinely clueless, and a brilliant cook. Funny and sympathetic in Gumbowie.
+- Kyle's point lands in the **closing captions**: in 1910 she promised never to cook again; she went back to it under a
+  false name ("Mary Brown"), and in 1915 at least 25 people at a New York maternity hospital caught typhoid and two
+  died; she was isolated for the rest of her life. And the other side, in one line: hundreds of other carriers were
+  never locked up. The audience leaves torn, like Mate's RECOMMENDATION box. A grey character, not a villain or a saint.
+- **The learning point, shown, never lectured:** a healthy (asymptomatic) carrier. The bacteria live on in her
+  gallbladder, she feels fine, they get onto food from unwashed hands, and her peach ice cream is never cooked, so
+  nothing kills them. Craig eyes the ice cream while everyone goes back for seconds. (Kyle checked: this is a germ
+  carrier, not a genetics carrier from Punnett squares; keep the two meanings apart if the word "carrier" is used.)
+
 ## 1 · Facts (✓ = double-check before final script)
 - **Mary Mallon**, born 23 Sep 1869, Cookstown, Co. Tyrone, Ireland; to New York about 1883, aged ~15. Cook for wealthy families. ✓
 - **Summer 1906, Oyster Bay, Long Island:** she cooked for the household of banker Charles Henry Warren (some accounts, including Soper's, name the owner, George Thompson). Six of the eleven people in the house got typhoid from 27 August; all recovered. Typhoid was unusual there, so the owners hired sanitary engineer **George Soper** to investigate. ✓
