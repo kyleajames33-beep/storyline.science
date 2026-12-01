@@ -7,6 +7,7 @@ import {ShortEp2Taste, SHORT_EP2_FRAMES} from './shorts/ShortEp2Taste';
 import {Ep3Full, EP3_FULL_FRAMES} from './scenes/ep3/Ep3Full';
 import {THUMBS, ThumbSheet} from './brand/Thumbs';
 import React from 'react';
+import {ReusableInserts} from './ReusableInserts';
 import {Composition} from 'remotion';
 import {MateV1Study} from './MateV1';
 import {JaydenV1Study} from './JaydenV1';
@@ -45,6 +46,7 @@ const PipClose: React.FC = () => (
 
 export const Root: React.FC = () => (
   <>
+  <ReusableInserts />
   <Composition id="LampStudy" component={LampComp} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="PipStudy" component={PipComp} durationInFrames={1} fps={30} width={1080} height={1350} />
   <Composition id="PipClose" component={PipClose} durationInFrames={1} fps={30} width={1080} height={1350} />

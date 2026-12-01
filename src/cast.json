@@ -19,7 +19,11 @@
   "snow": 100,
   "whitehead": 97,
   "lizzie": 62,
-  "chairman": 102
+  "chairman": 102,
+  "official": 100,
+  "workman": 102,
+  "londoner": 98,
+  "policeman": 103
  },
  "pose": {
   "des/hinge-inspect": 0.63,
@@ -45,6 +49,10 @@
   "craig/talk": 0.9,
   "craig/tin-brush": 1.0,
   "beryl/fly": 0.8,
-  "chairman/seated-talk": 0.68
+  "chairman/seated-talk": 0.68,
+  "chairman/seated-sigh": 0.68,
+  "chairman/seated-stare": 0.68,
+  "member/seated-doubt": 0.68,
+  "member/seated-raise-hand": 0.68
  }
 }
