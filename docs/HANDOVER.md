@@ -90,7 +90,13 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   `docs/art/library-contact-redos-jobs04-06.jpg`, reel `docs/art/library-reel-redos-jobs04-06.mp4`.
   Notes: redo sheets came on a painted background, the cutter keyed them cleanly anyway; Des's mouth chart has him
   looking up in every cell (fine for reactions); Mate's crash-dazed sheet is a slightly greener/chunkier style.
-  Still to pull: 517-521, 616-681, JOB 07, 08, 09 as they land.
+  **Pulled 2026-12-01 ~09:20:** 517 (cut as `beryl/mortified-cu`), 518-521 key art in `docs/art/keyart/` (three
+  Ep1 thumbnails and the crew banner; in the banner Craig's mint tin is drawn without its lid, fine for a banner),
+  616-626 (Whitehead nod/arrive/hat, all 7 Lizzie actions, chairman seated-talk). **Close-ups are named `<action>-cu`**
+  (e.g. `des/double-take-cu`): the first batch had silently overwritten four full-body actions with same-named
+  close-ups (des/double-take, mate/pen-hovers, semmelweis/realisation, beryl/mortified); all four restored from
+  history. `ingest_motion.py` now adds `-cu` itself and refuses to overwrite an action cut from a different sheet.
+  Still to pull: 627-681, JOB 07, 08, 09 as they land.
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
   `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
   `*_model_*.png` are cut by hand (`cut_parts.py`). bg → `add_plate.py`; fg/prop → `public/sets/fg/`, `public/props/`;
