@@ -1,0 +1,252 @@
+{
+  "broadstreet-reverse-night": {
+    "src": "plates/broadstreet-reverse-night.jpg",
+    "lights": [
+      {
+        "x": 513,
+        "y": 99,
+        "r": 185,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1411,
+        "y": 395,
+        "r": 145,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 719,
+        "y": 486,
+        "r": 91,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1187,
+        "y": 557,
+        "r": 62,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 849,
+        "y": 586,
+        "r": 53,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1124,
+        "y": 608,
+        "r": 34,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 889,
+        "y": 622,
+        "r": 30,
+        "color": "#FFC058",
+        "flicker": 0.12
+      }
+    ],
+    "fx": [
+      "fog"
+    ],
+    "match": {
+      "tint": [
+        0.67,
+        0.67,
+        1.09
+      ],
+      "rim": [
+        206,
+        164,
+        48
+      ],
+      "side": -1,
+      "rimStrength": 0.62
+    }
+  },
+  "yard-verandah-dawn": {
+    "src": "plates/yard-verandah-dawn.jpg",
+    "lights": [],
+    "fx": [
+      "haze",
+      "motes"
+    ],
+    "match": {
+      "tint": [
+        0.901,
+        0.863,
+        1.09
+      ],
+      "rim": [
+        228,
+        156,
+        108
+      ],
+      "side": -1,
+      "rimStrength": 0.38
+    }
+  },
+  "vienna-street-leaving-dusk": {
+    "src": "plates/vienna-street-leaving-dusk.jpg",
+    "lights": [
+      {
+        "x": 291,
+        "y": 291,
+        "r": 220,
+        "color": "#D18022",
+        "flicker": 0.08
+      },
+      {
+        "x": 1299,
+        "y": 402,
+        "r": 160,
+        "color": "#D18022",
+        "flicker": 0.08
+      }
+    ],
+    "fx": [
+      "rain"
+    ],
+    "match": {
+      "tint": [
+        0.67,
+        0.67,
+        1.036
+      ],
+      "rim": [
+        115,
+        84,
+        95
+      ],
+      "side": -1,
+      "rimStrength": 0.63
+    }
+  },
+  "ward-bedside-morning-sickly": {
+    "src": "plates/ward-bedside-morning-sickly.jpg",
+    "lights": [],
+    "fx": [
+      "motes"
+    ],
+    "match": {
+      "tint": [
+        0.713,
+        0.908,
+        0.879
+      ],
+      "rim": [
+        199,
+        193,
+        82
+      ],
+      "side": -1,
+      "rimStrength": 0.48
+    }
+  },
+  "grandroom-table-closeup-sepia": {
+    "src": "plates/grandroom-table-closeup-sepia.jpg",
+    "lights": [
+      {
+        "x": 1794,
+        "y": 70,
+        "r": 200,
+        "color": "#E8A03E",
+        "flicker": 0.22
+      }
+    ],
+    "fx": [
+      "motes"
+    ],
+    "match": {
+      "tint": [
+        0.67,
+        0.827,
+        1.09
+      ],
+      "rim": [
+        237,
+        205,
+        161
+      ],
+      "side": -1,
+      "rimStrength": 0.54
+    }
+  },
+  "boardroom-window-storm": {
+    "src": "plates/boardroom-window-storm.jpg",
+    "lights": [
+      {
+        "x": 724,
+        "y": 418,
+        "r": 101,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 861,
+        "y": 451,
+        "r": 46,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 956,
+        "y": 458,
+        "r": 32,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1056,
+        "y": 460,
+        "r": 25,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1162,
+        "y": 366,
+        "r": 54,
+        "color": "#FFC058",
+        "flicker": 0.12
+      },
+      {
+        "x": 1300,
+        "y": 265,
+        "r": 56,
+        "color": "#FFB85D",
+        "flicker": 0.025
+      },
+      {
+        "x": 1266,
+        "y": 533,
+        "r": 68,
+        "color": "#FFB85D",
+        "flicker": 0.025
+      }
+    ],
+    "fx": [
+      "rain"
+    ],
+    "match": {
+      "tint": [
+        0.67,
+        0.694,
+        1.09
+      ],
+      "rim": [
+        130,
+        151,
+        178
+      ],
+      "side": 1,
+      "rimStrength": 0.58
+    }
+  }
+}
