@@ -162,3 +162,12 @@ grave-robbing era of anatomy. Candidate stories (Proposed, facts to check before
   homeostasis, non-infectious disease.
 - **Phineas Gage, 1848:** an iron rod through his skull, and what it taught about the brain. Nervous system.
 - **Aussie:** Graeme Clark's bionic ear (nervous system, Aussie technology); Fiona Wood's spray-on skin (trauma).
+- **Blood transfusions before blood groups (Kyle):** in 1667 Jean-Baptiste Denis transfused lamb's and calf's blood
+  into patients; one died, Denis was tried, and transfusion was banned for over a century. Nobody knew why some
+  transfusions killed until Karl Landsteiner found blood groups in 1901. Circulation, immune reaction.
+- **Lobotomies (Kyle):** Egas Moniz won a Nobel Prize for it (1949); Walter Freeman's "ice-pick" lobotomies in the US.
+  Nervous system, and ethics. Handle with care.
+- **Surgery at home / on yourself (Kyle: "home surgeries"):** e.g. Leonid Rogozov removing his own appendix in
+  Antarctica in 1961. Also John Hunter, the 1700s surgeon-anatomist and collector.
+- **Story-finding rule (Proposed):** Bryson's *The Body* is a great map of where the wild stories are. Use it to find
+  topics, then research each from primary and other sources and tell it our own way (never his wording or structure).
