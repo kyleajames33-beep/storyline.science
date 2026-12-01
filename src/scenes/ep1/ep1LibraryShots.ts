@@ -1,4 +1,4 @@
-type Step = {name: string; at?: number; hold?: number; holds?: Record<number, number>; once?: boolean; fallback?: string};
+type Step = {name: string; at?: number; hold?: number; holds?: Record<number, number>; once?: boolean};
 export type Actor = {
   x: number;
   y: number;
@@ -119,7 +119,7 @@ export const shots: Shot[] = [
   {
     title: 'Mate knows where to touch the pod', seconds: 5, plate: 'pod-door-crooked-closeup', unit: 490,
     camera: [1070, 570, 1.06, 1150, 578, 1.15], lead: 3,
-    actors: [cast(845, 1019, 'mate/idle-sway', {...pose('mate/hand-to-hull', 0.85, 5, {5: 20}), fallback: 'mate/listen'}),
+    actors: [cast(845, 1019, 'mate/idle-sway', pose('mate/hand-to-hull', 0.85, 5, {5: 20})),
       cast(1180, 1053, pose('des/jiggle-door', 0, 5)), size(cast(450, 1000, pose('craig/slow-blink', 0, 6)), 380)],
     lines: [['mate', 'Goodness. How does it do that?']],
   },
@@ -258,8 +258,9 @@ export const shots: Shot[] = [
     title: 'Beryl breaks the silence', seconds: 7, plate: 'morgue-reverse', unit: 500, lead: 3.25,
     camera: [905, 616, 1.13, 855, 632, 1.22],
     actors: [size(left(cast(1190, 887, pose('student/freeze', 0.6, 5))), 400),
-      cast(838, 912, pose('beryl/cackle', 0, 4, {6: 13}), pose('beryl/mortified', 1.7, 5),
-        pose('beryl/whisper', 3.25, 5), pose('beryl/cackle-exit', 5.8, 3))],
+      {...cast(838, 912, pose('beryl/cackle', 0, 4, {6: 13}), pose('beryl/mortified', 1.7, 5),
+        pose('beryl/whisper', 3.25, 5), pose('beryl/cackle-exit', 5.8, 3)),
+        travel: [838, 912, 1915, 968, 6.12, 6.95]}],
     lines: [['beryl', 'I’m going to wait outside.']],
   },
   {
@@ -311,7 +312,7 @@ export const shots: Shot[] = [
   {
     title: 'Something from the bodies', seconds: 8.9, plate: 'morgue-reverse', unit: 990,
     camera: [970, 553, 1.04, 962, 541, 1.13], lead: 1,
-    actors: [desk(cast(911, 1298, pose('semmelweis/realisation', 0, 6, {6: 24})))],
+    actors: [desk(cast(944, 1129, pose('semmelweis/realisation', 0, 6, {6: 24})))],
     lines: [
       ['semmelweis', 'Something from the bodies. Particles. On our hands.'],
       ['semmelweis', 'Jakob got it from a blade. The mothers get it from us.'],

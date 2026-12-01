@@ -32,14 +32,13 @@ const Performance: React.FC<{actor: Actor; f: number; unit: number}> = ({actor, 
   const step = [...actor.steps].reverse().find(({at}) => f >= seconds(at ?? 0));
   if (!step || (actor.until !== undefined && f >= seconds(actor.until))) return null;
   const start = seconds(step.at ?? 0);
-  const name = actionLength(step.name) ? step.name : step.fallback;
-  if (!name) return null;
-  const max = actionLength(name, step.hold, step.holds);
+  const max = actionLength(step.name, step.hold, step.holds);
+  if (!max) return null;
 
   const [x, y, endX, endY, from, to] = actor.travel ?? [actor.x, actor.y, actor.x, actor.y, 0, 1];
   const progress = interpolate(f, [seconds(from), seconds(to)], [0, 1], clamp);
   const startUnit = actor.unit ?? unit;
-  return <Action name={name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
+  return <Action name={step.name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
     y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow}
     f={step.once ? Math.min(f, start + max - 1) : f} from={start} hold={step.hold} holds={step.holds} />;
 };
