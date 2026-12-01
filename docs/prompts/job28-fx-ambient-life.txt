@@ -1,0 +1,415 @@
+JOB 28 – Effects and background life (FX department, every episode) (97 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+This is the effects department's list: hand-drawn effects and background life that sit ON TOP of our painted backgrounds and characters, in every episode. The code already adds big soft light pools, drifting mist, floating dust motes and simple rain streaks, so these sheets are for what code cannot fake well: shaped splashes, flames, smoke, the pod-door glow, sparks, comic effects and living animals. Every item is a 12-frame motion sheet on a TRANSPARENT background. For items with view fx: draw ONLY the effect, no characters, no ground and no objects except where the item names them; the effect's source point (the wick, the spout, the ground line) stays in exactly the same place in every cell; the effect fills about two thirds of the cell. Effects are painterly in the show's storybook style: clean shaped forms with brush texture and a few crisp highlights, like hand-drawn Disney effects animation, never photographic, never airbrushed blur, never flat clip art. Glowing effects (flames, the portal, sparks) keep their halo tight around them, because the big light is added in code. For animals and ambient objects: the same rules as character sheets (same size, anchored, walk cycles in place like a treadmill); view side = walking to the right in pure side view, side-left = walking to the left. Place references (*.jpg) are for palette, period and style only: do not draw the background.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+THE LIST
+
+2801 · 2801_fx_fx_dust-puff-landing_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A dusty puff where feet land after a jump on dry orange outback dirt. Frame 1: nothing but a few grains at the ground line in the lower middle. Frames 2-4: a low flat burst shoots out sideways both ways, hugging the ground, with a few pebbles kicked up. Frames 5-9: it rolls into soft round billows that rise and curl outward, lit warm on top, shadowed ochre underneath. Frames 10-12: the billows thin, spread and fade to nothing, the last specks settling. Wide and low, about twice as wide as tall.
+
+2802 · 2802_fx_fx_dust-trail-running_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The dust trail kicked up behind running feet on a dry dirt road, seen from the side with the runner (not drawn) heading RIGHT: a long low ribbon of ochre dust streaming out to the LEFT, fresh small puffs bursting at the right end on alternate frames (one per footfall), older billows swelling, rising and thinning toward the left edge. Should tile under a run cycle on a treadmill.
+
+2803 · 2803_fx_fx_dust-skid-stop_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A comic skid stop on dirt: frames 1-3 a wedge of dust and gravel sprays forward to the RIGHT along the ground as heels dig in, frames 4-7 it piles into a big rolling cloud that overtakes the (undrawn) feet, frames 8-12 the cloud hangs, slowly spreads and fades to a thin haze. Warm outback light.
+
+2804 · 2804_fx_fx_dust-devil_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A small outback willy-willy (dust devil): a slim twisting column of orange dust and a couple of dry gum leaves spiralling up, wider at the top, leaning slightly, wandering left and right a touch as it turns. The spiral bands rotate smoothly round the column across the 12 frames. Tall and narrow, about three times as tall as wide.
+
+2805 · 2805_fx_fx_puddle-footstep-splash_12f.png  (motion)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A boot stamping into a shallow puddle on wet London cobbles at night (the boot is NOT drawn; only the water). Frame 1: a flat dark puddle with a soft gaslight reflection. Frames 2-4: a crown of water bursts up and outward, droplets flying both ways, catching warm gaslight highlights. Frames 5-8: droplets arc and fall, the crown collapses. Frames 9-12: rings spread across the puddle and settle back to the flat puddle of frame 1.
+
+2806 · 2806_fx_fx_puddle-rain-rings_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A puddle on cobbles in the rain, seen at a low angle: small rings appear at different spots, expand and fade, two or three at a time, with tiny bounce-drops where each drop hits. Cool blue-grey water with a warm gaslight glint. Seamless loop.
+
+2807 · 2807_fx_fx_rain-splash-cobbles_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Rain hitting a strip of cobblestones (only the splashes are drawn, along a horizontal ground line across the cell): a scatter of tiny crown splashes popping up and vanishing at different places, each lasting 3-4 frames, about six visible at any moment, evenly spread so the strip can be tiled side by side. Cool silvery water, warm highlights. Seamless loop.
+
+2808 · 2808_fx_fx_water-drip-ripple_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A single water drip falling into still water in a stone basin or bucket, side view: frames 1-3 a drop swells and stretches at the top of the cell, frame 4 it lets go, frames 5-6 it falls, frame 7 it hits and a small rebound droplet pops up, frames 8-12 rings spread outward on the surface and fade as the next drop starts to swell. Seamless loop.
+
+2809 · 2809_fx_fx_pump-water-stream_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Water gushing from the spout of a Victorian cast-iron street pump (the pump is NOT drawn; the stream starts at the upper left of the cell where the spout would be): a thick clear stream arcing down and to the right, wobbling and twisting slightly, a splash and spray where it hits the stone trough at the bottom. Clear water with cool reflections and one warm highlight. Seamless loop.
+
+2810 · 2810_fx_fx_basin-hand-splash_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – ward-door-basin-dawn.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The water in a washbasin while hands scrub in it (hands NOT drawn; only the water): sloshing surface, little splashes and droplets flicking up left and right, soap suds foaming on the surface and a cloudy swirl of milky chlorinated water. Seamless loop. Period enamel/stone basin palette from the hospital ward.
+
+2811 · 2811_fx_fx_bucket-splash-big_12f.png  (motion)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A whole bucket of water thrown to the RIGHT: frames 1-3 a solid sheet of water flies out from the left, frames 4-7 it breaks into a big ragged wave with lots of droplets, frames 8-10 it crashes down at the bottom of the cell in a wide splash, frames 11-12 spray settles and runs flat. Comic, satisfying, clean shapes.
+
+2812 · 2812_fx_fx_river-water-ripple_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A strip of slow river water (the Thames in 1854 or the Danube canal) seen from the bank: low ripples and glints drifting slowly LEFT across the cell, a couple of brown-green swirls. Murky, muted, evening light. Seamless loop that tiles side by side.
+
+2813 · 2813_fx_fx_steam-cup_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Steam rising from a hot cup of tea (cup NOT drawn; the steam starts at the bottom centre of the cell): two or three soft white ribbons curl up, twist around each other, break into wisps and fade near the top. Gentle and slow. Seamless loop.
+
+2814 · 2814_fx_fx_steam-pot_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Steam billowing from a big pot or copper boiling on a stove (pot NOT drawn): fat rolling puffs of steam rise from a wide base at the bottom of the cell, swell, drift a little to the right and thin out at the top. Seamless loop.
+
+2815 · 2815_fx_fx_breath-cold_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A puff of cold breath on a freezing night (head NOT drawn; the breath starts at the left middle of the cell where the mouth is): frames 1-4 a soft white plume puffs out to the RIGHT, frames 5-9 it spreads and curls, frames 10-12 it fades as the next small puff begins. Seamless loop.
+
+2816 · 2816_fx_fx_candle-flame_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A single candle flame (no candle, only the flame and the tip of the wick at the bottom centre): a teardrop of light with a blue base, white-yellow core and warm orange edge, gently swaying, stretching and shrinking, one small flicker. Only a small tight glow around it (the big light pool is added in code). Seamless loop.
+
+2817 · 2817_fx_fx_candle-flame-gust_12f.png  (motion)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The same candle flame caught by a draught (a door opening): frames 1-2 calm, frames 3-6 it bends hard to the right, thins and almost goes out, a tiny blue bead left, frames 7-10 it struggles back up, frames 11-12 calm again exactly as frame 1.
+
+2818 · 2818_fx_fx_candle-snuff_12f.png  (motion)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The same candle flame going out: frames 1-2 calm flame, frames 3-4 it shrinks and dims, frame 5 a tiny blue bead, frame 6 gone with a red glowing wick tip, frames 7-12 a thin grey ribbon of smoke rises from the wick, curls and fades. Not a loop.
+
+2819 · 2819_fx_fx_oil-lamp-flame_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The flat flame of an oil lamp seen through its glass chimney (draw only the flame and a soft hint of the glass chimney's glow, no lamp base): a broad steady fan-shaped flame, warm amber, breathing slowly, a faint shimmer of heat above. Small tight glow only. Seamless loop.
+
+2820 · 2820_fx_fx_gas-lamp-flame_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A Victorian street gas-lamp flame (fishtail burner) seen through its glass panes: a pale yellow-white butterfly-shaped flame with a blue root, hissing steadily, a gentle flutter, the glass panes glowing softly around it. Only the flame and the glow inside the lantern box outline; no post. Seamless loop.
+
+2821 · 2821_fx_fx_gas-lamp-ignite_12f.png  (motion)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The same gas lamp being lit: frames 1-2 dark glass, frame 3 a small blue pop, frames 4-6 the flame catches and flares too big and bright, frames 7-10 it settles down, frames 11-12 the steady flame of the previous item.
+
+2822 · 2822_fx_fx_fireplace-fire_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – grandroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A coal-and-wood fire in a hearth (no fireplace, only the fire sitting on a low bed of glowing coals at the bottom of the cell): several tongues of orange and yellow flame lick up, split and rejoin, a few sparks rise and wink out, coals pulse red. Painterly, warm, never photographic. Seamless loop.
+
+2823 · 2823_fx_fx_fire-embers-low_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The same fire burned down late at night: a bed of glowing coals that slowly pulse from deep red to orange, one or two small blue-yellow flames flicker up and vanish, a single spark drifts up. Seamless loop.
+
+2824 · 2824_fx_fx_chimney-smoke_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Thick coal smoke rising from a London chimney pot (pot NOT drawn; smoke starts at the bottom centre): grey-brown puffs swell up and lean to the right with the wind, merging into a long sooty plume that thins toward the upper right. Seamless loop. Muted, smoggy palette.
+
+2825 · 2825_fx_fx_chimney-smoke-thin_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A thin wisp of wood smoke from a country chimney or a tin flue on a clear outback morning (flue NOT drawn): a pale blue-grey thread rising, wavering lazily and breaking into curls near the top. Seamless loop.
+
+2826 · 2826_fx_fx_fog-wisp-low_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A ground-hugging wisp of fog drifting slowly to the LEFT along the bottom of the cell: a long soft layered ribbon that curls up at its leading edge, thinning and thickening as it goes. Pale, cool, semi-transparent painterly strokes (not an airbrush blur). Seamless loop that tiles side by side.
+
+2827 · 2827_fx_fx_fog-wisp-curl_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A taller curl of fog in a night street or alley: a soft column that slowly rolls over on itself like a wave, stretching sideways, then curls again. Semi-transparent, cool, catching a little warm gaslight on one edge. Seamless loop.
+
+2828 · 2828_fx_fx_sewer-mist_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Damp mist rising off dark sewer water or out of a drain grate (grate NOT drawn): slow greenish-grey wisps curling upward and fading, slightly sinister. Seamless loop.
+
+2829 · 2829_fx_fx_portal-opening_12f.png  (motion)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Opening: frame 1 dark with a thin bright line where the door edge would be, frames 2-4 a sheet of blue light floods out from the gap, frames 5-8 the swirl spins up from the centre, tight and bright, throwing gold sparks outward, frames 9-12 it widens to fill the door rectangle and settles into a steady spin (frame 12 matches frame 1 of the next item).
+
+2830 · 2830_fx_fx_portal-steady_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Steady: the swirl turns smoothly clockwise, bands of light rippling inward toward a soft bright centre, a few gold flecks orbiting, the rim shimmering. Calm and inviting. Seamless loop.
+
+2831 · 2831_fx_fx_portal-closing_12f.png  (motion)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Closing: frame 1 the steady swirl, frames 2-5 it spins faster and shrinks toward the centre, frames 6-8 a tight bright knot, frame 9 a small flash, frames 10-12 a few gold sparks drift and fade, nothing left.
+
+2832 · 2832_fx_fx_portal-malfunction_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Malfunctioning (Des has fine-tuned the hinge): the swirl stutters, jerks backwards for a frame, splits briefly into two lopsided spirals, the colour flickers between blue and an uneasy orange, a few crackles of light at the rim. Comic, not scary. Seamless loop.
+
+2833 · 2833_fx_fx_portal-edge-hum_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door SHUT, humming: draw only thin lines of cool blue light leaking through the gaps around the edges of a closed door-shaped rectangle (tall, centred) and under it, pulsing gently, with a faint haze spilling onto the floor line. The door itself is NOT drawn. Seamless loop.
+
+2834 · 2834_fx_fx_portal-arrival-burst_12f.png  (motion)
+    Reference: REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The burst of light and air when the crew tumble OUT of the pod door into the past (seen from the history side): frame 1 a bright door-shaped rectangle, frames 2-4 a ring of blue-white light and a gust of glittering dust blasts outward toward the viewer, frames 5-8 the ring expands and fades, gold flecks scatter, frames 9-12 a few sparkles drift down. Not a loop.
+
+2835 · 2835_fx_fx_console-sparks_12f.png  (motion)
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A burst of sparks from a damaged alien pod console when Des pokes it: frame 1 a tiny white flash at the centre, frames 2-5 bright yellow-white sparks spray out in arcs, bouncing down, frames 6-9 they fall and wink out, a small puff of grey smoke rises, frames 10-12 smoke drifts and fades.
+
+2836 · 2836_fx_fx_console-fizz_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Small ongoing fizzing from a loose wire on the pod console: a few short sparks spit out at irregular moments, a tiny blue crackle of electricity jumps between two points, a thread of smoke. Seamless loop.
+
+2837 · 2837_fx_fx_hinge-zap_12f.png  (motion)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A little electric zap that jumps from the pod door's hinge to a screwdriver (neither drawn): frames 1-2 a crackle, frame 3 a bright jagged blue arc, frames 4-6 the arc forks and fades, frames 7-12 a puff of smoke and a few blue motes drift away. Comic.
+
+2838 · 2838_fx_fx_smoke-puff-small_12f.png  (motion)
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A comic little puff of grey smoke, as from a machine that has just given up or a scorched hat: frames 1-3 a round puff pops up, frames 4-8 it rises in two or three balls, frames 9-12 they fade. Neat cartoon shapes, painterly.
+
+2839 · 2839_fx_fx_mate-blossom-sparkle_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The magic-ish sparkle when Mate's blossoms open (Mate NOT drawn; the effect sits where her canopy would be, a rough dome in the upper half of the cell): frames 1-3 tiny points of light twinkle, frames 4-7 they burst softly outward with a few pale petals and pollen glitter in Mate's blossom colours, frames 8-12 the glitter drifts down and fades. Gentle, warm, a little wonder. Match Mate's colours in her reference.
+
+2840 · 2840_fx_fx_mate-petals-drift_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A few of Mate's petals and pollen sparkles floating down and drifting to the right, turning over as they fall, in her blossom colours. Seamless loop: as one leaves the bottom another enters at the top.
+
+2841 · 2841_fx_fx_mate-leaves-droop_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Two or three of Mate's leaves dropping off when she droops with confusion or sadness: frames 1-3 they let go from the top of the cell, frames 4-10 they see-saw down slowly, tilting side to side, frames 11-12 they settle at the bottom line and lie still. Match her leaf shape and colour.
+
+2842 · 2842_fx_fx_gum-leaves-falling_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Several long, narrow sickle-shaped gum leaves (eucalyptus: grey-green, some yellowed, one red-brown) tumbling down slowly and drifting to the right, spinning on their long axis. Seamless loop: the cell can be tiled across the screen.
+
+2843 · 2843_fx_fx_gum-leaf-spiral_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. ONE dry gum leaf spiralling down on its own in a lazy corkscrew, turning edge-on and flat again, catching the sun on each turn. Seamless loop (it exits the bottom as it re-enters the top).
+
+2844 · 2844_fx_fx_germ-glow-pulse_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A pulsing sickly glow around a germ (the germ itself is NOT drawn; leave a clear blob-shaped space in the centre): a soft green-yellow aura that breathes in and out, with a few tiny mean-looking motes orbiting. Used to show what nobody at the time could see. Seamless loop.
+
+2845 · 2845_fx_fx_germ-glow-shimmer_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), REFERENCE – micro-fingertip-ridges.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A patch of invisible germs made visible on a surface (hands, a scalpel, a door handle, a cup): a rough flat oval of tiny green-yellow glints and specks crawling, twinkling and swarming across it. Lay it over any object. Seamless loop. Creepy-funny, not gross.
+
+2846 · 2846_fx_fx_germ-cloud-spread_12f.png  (motion)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A cloud of glowing germ specks drifting out from a source on the left (a cough, a dirty bucket) and spreading to the right: frames 1-3 a small dense cluster, frames 4-9 it billows out wider and thinner, frames 10-12 it dissipates into scattered glints.
+
+2847 · 2847_fx_fx_sneeze-spray_12f.png  (motion)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A big comic sneeze spray (nose NOT drawn; it comes from the left middle of the cell): frame 1 nothing, frame 2 a tiny pop, frames 3-5 a wide fan of fine droplets and a puff of mist shoots out to the RIGHT like a cartoon blast, frames 6-9 the cloud hangs, a few glowing green germ specks twinkle inside it, frames 10-12 it drifts down and fades. Comic, clean, light-coloured mist, never slimy or gross.
+
+2848 · 2848_fx_fx_tears-stream_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Comic-sad tears (no face drawn): two small streams of clear tears running down from two points near the top of the cell and dripping off at the bottom, droplets catching the light. Seamless loop. Lay it over a character's cheeks.
+
+2849 · 2849_fx_fx_tear-single_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A single tear: frames 1-3 it wells up as a glinting bead at the top, frames 4-9 it rolls slowly down a short path, frames 10-12 it drops off the bottom and is gone. Quiet, touching.
+
+2850 · 2850_fx_fx_sweat-drop_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A single big cartoon nervous sweat drop (the comic kind that sits on a forehead, no face drawn): frames 1-3 it pops into place, frames 4-9 it slides slowly down, wobbling, frames 10-12 it drips off.
+
+2851 · 2851_fx_fx_sweat-flick_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A burst of three or four little sweat beads flicking outward in a fan when a character panics (no head drawn; beads fly out from a centre point in the middle of the cell): frames 1-2 they appear, frames 3-8 they fly out and arc down, frames 9-12 gone.
+
+2852 · 2852_fx_fx_blush-glow_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A soft pink blush glow (no face): two round warm patches that bloom in, hold, and gently fade, as for Beryl embarrassed or Jayden caught out. Frames 1-4 bloom, 5-9 hold with a tiny pulse, 10-12 fade.
+
+2853 · 2853_fx_fx_impact-stars_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Dazed stars and little birds circling round after a bonk on the head (no head drawn; the ring circles a clear space in the middle): four small gold stars and two tiny cartoon birds orbit in a tilted ellipse, twinkling. Seamless loop. Painterly, not flat clip art.
+
+2854 · 2854_fx_fx_impact-burst_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A quick painterly impact flash for a bonk or bump (a head on a doorframe, a trip): frame 1 a small white spark, frames 2-3 a jagged starburst of warm light with a ring of dust, frames 4-7 it fades and the dust drifts out, frames 8-12 a few specks settle. No lettering.
+
+2855 · 2855_fx_fx_whoosh-air_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A whoosh of moving air as someone dashes past or swings round, drawn WITHOUT speed lines: curling translucent swirls of air with a few bits of dust and one leaf caught in them, sweeping from left to right across the cell, then breaking into little eddies and fading (frames 1-4 sweep, 5-9 eddies, 10-12 fade).
+
+2856 · 2856_fx_fx_door-slam-gust_12f.png  (motion)
+    Reference: REFERENCE – corridor.jpg (in the folder '0 · Shared references'), REFERENCE – boardroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. The puff of air and dust when a heavy door slams shut (door NOT drawn; the gust comes out from a vertical line at the left of the cell): frames 1-2 a flat burst of dust shoots out sideways at floor level and along the line, frames 3-7 it billows and a couple of loose papers lift, frames 8-12 everything settles.
+
+2857 · 2857_fx_fx_chalk-dust-clap_12f.png  (motion)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Chalk dust clapped from a blackboard duster or wiped from hands (no hands drawn): frames 1-2 a sharp white puff from the centre, frames 3-8 it swells into a soft cloud that rises and spreads, frames 9-12 it thins to faint motes.
+
+2858 · 2858_fx_fx_ink-splash_12f.png  (motion)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – grandroom-table-closeup.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. An ink pot knocked over or a quill flicked: frames 1-3 a dark blue-black splash flies out to the right with flicked droplets, frames 4-7 it lands in a splatter with star-shaped edges, frames 8-12 droplets settle and the splatter glistens. Glossy, painterly.
+
+2859 · 2859_fx_fx_paper-flutter_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – grandroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A single loose sheet of old paper (blank, no writing) fluttering down through the air, rocking side to side like a falling leaf, curling and flattening, drifting left and right. Seamless loop.
+
+2860 · 2860_fx_fx_papers-scatter_12f.png  (motion)
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – boardroom.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A stack of loose papers (blank, no writing) blown or flung into the air: frames 1-3 they burst up from the bottom centre, frames 4-8 six or seven sheets spin and fan out at different speeds, frames 9-12 they flutter down and settle in a scatter on the floor line.
+
+2861 · 2861_fx_fx_heat-shimmer_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Outback heat shimmer above hot ground: a horizontal band of wavy, slightly brighter air with a pale mirage glint along the bottom, the ripples rising and wobbling. Very subtle and painterly, mostly transparent. Seamless loop that tiles side by side.
+
+2862 · 2862_fx_fx_flies-buzzing_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references'), REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. A few bush flies (three or four small black flies with glinting wings) buzzing in looping, erratic figure-eight paths around a central point, darting and hovering, one landing briefly and taking off again. Seamless loop. Tiny in the cell so they can circle a character's hat.
+
+2863 · 2863_chicken_34R_hen-peck_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references'), REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A plump brown backyard hen, three-quarter facing right, pecking the dirt: head bobs down to peck twice, comes up, cocks its head to look with one eye, a tail flick, then pecks again. Seamless loop.
+
+2864 · 2864_chicken_34R_hen-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. The same hen walking in place (treadmill), facing right: head bobbing forward and back with each step, feet lifting high and curling, a little side-to-side waddle. One full stride cycle. Seamless loop.
+
+2865 · 2865_chicken_34R_hen-scratch_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A speckled black-and-white hen (a second chicken, different colour) scratching the ground: two backward scratches with alternate feet, a hop back, a look down, peck. Seamless loop.
+
+2866 · 2866_galah_34R_galah-fence_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A galah (pink-chested, grey-backed cockatoo with a short pale pink crest) perched on a weathered timber fence rail (draw the short bit of rail it grips): shifts its weight, raises its crest a little, bobs its head, preens under one wing, settles. Seamless loop. Charming and slightly silly.
+
+2867 · 2867_cockatoo_34R_cockatoo-crest_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A sulphur-crested cockatoo (white, yellow crest) on a fence post (draw just the post top): sidesteps, flares its yellow crest up wide, bobs its head twice, lowers the crest, cocks its head at the viewer. Seamless loop. Cheeky.
+
+2868 · 2868_wagtail_34R_willy-wagtail_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A willy wagtail (small black-and-white fantail bird with white eyebrow and belly) on the ground: fans and wags its tail side to side, hops round a half turn, wags again, hops back. Quick, fidgety. Seamless loop.
+
+2869 · 2869_raven_34R_crow-on-post_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. An Australian raven (glossy black, pale eye) on a fence post (draw the post top): looks around slowly, ruffles its throat feathers as if calling a long drawn-out caw (beak opens wide for frames 5-8), shakes its feathers, settles. Seamless loop. Dry, deadpan character.
+
+2870 · 2870_lizard_34R_lizard-on-rock_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A bearded dragon lizard basking on a flat sun-warmed rock (draw the rock): mostly still, does a slow head-bob, lifts one front leg in a slow 'wave', blinks, puffs its beard slightly, settles. Seamless loop. Cool and unbothered.
+
+2871 · 2871_tree_fx_gum-branch-sway_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A drooping branch of a big river red gum with long narrow grey-green leaves hanging down from the TOP edge of the cell (for the top corner of a shot): the branch sways gently in a warm breeze, leaf clusters lag and flutter, light flickers through. Seamless loop.
+
+2872 · 2872_washing_fx_washing-line_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references'), REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A rotary-style or simple wire clothes line with washing pegged on it (a faded work shirt, two towels, a pair of shorts, a tea towel; NO brand logos), flapping and billowing in a warm breeze, the line bouncing a little. Seamless loop. Wide.
+
+2873 · 2873_windmill_34R_windmill-turn_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A classic outback windpump: the steel lattice tower top and the multi-bladed wheel with its tail vane, seen three-quarter; the wheel turns steadily clockwise (12 frames = one blade spacing so it loops perfectly), the tail vane wobbles slightly. Sun-faded galvanised metal, a little rust. Seamless loop.
+
+2874 · 2874_horse_side_horse-cart-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A brown draught horse pulling a two-wheeled wooden cart with a carter seated on it (a plain working man in cap and jacket, small, no face detail needed), walking in place to the RIGHT (treadmill), side view: one full four-beat walk cycle, the head nodding with each step, the cart wheels turning, the carter swaying. Seamless loop so code can slide it across the street.
+
+2875 · 2875_horse_side-left_horse-cart-walk-left_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same horse, cart and carter walking in place to the LEFT, side view: one full walk cycle, head nodding, wheels turning. Seamless loop.
+
+2876 · 2876_horse_34R_horse-idle-harness_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A tired cab horse standing in harness at the kerb, three-quarter facing right: shifts weight, swishes its tail, tosses its head and snorts (a little puff of breath), ear twitches, lowers its head. Seamless loop.
+
+2877 · 2877_pigeon_34R_pigeons-peck_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. Three grey London pigeons on cobbles pecking at crumbs, each moving at a different rhythm: heads bob, one waddles a step, one puffs its chest and turns. Seamless loop.
+
+2878 · 2878_pigeon_34R_pigeons-takeoff_12f.png  (motion)
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same three pigeons startled into flight: frames 1-2 they freeze, frames 3-6 they burst up with clapping wings, a loose feather, frames 7-12 they fly up and out of the top right of the cell. Not a loop.
+
+2879 · 2879_cat_34R_cat-on-wall_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A scruffy tabby alley cat lying on top of a brick wall (draw the short bit of wall top): tail dangling and flicking slowly, ear twitch, a slow blink, head turns to watch something, back again. Seamless loop. Judgemental.
+
+2880 · 2880_cat_side_cat-walk-wall_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same tabby cat walking along a wall top in place (treadmill) to the RIGHT, side view: one full slinky walk cycle, tail up with a hooked tip, shoulder blades rolling. Seamless loop.
+
+2881 · 2881_rat_side_rat-scurry_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A brown street rat scurrying in place (treadmill) to the RIGHT, side view, low to the ground: one quick bounding run cycle, tail trailing and whipping. Seamless loop. Quick and a little creepy, not gross.
+
+2882 · 2882_rat_34R_rat-sniff_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – sewers.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same rat sitting up by a drain, three-quarter right: sniffs the air with twitching whiskers, washes its face with its front paws, drops to all fours, sits up again. Seamless loop.
+
+2883 · 2883_group_side_londoners-walk-right_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A crowd of 1854 London passers-by as soft dark SILHOUETTES with only a faint warm rim light (top hats, bonnets, shawls, a man with a basket, a woman with a child by the hand): five or six figures at slightly different heights and paces walking in place to the RIGHT, side view, overlapping, a full walk cycle each. Seamless loop so code can scroll it as a background crowd.
+
+2884 · 2884_group_side-left_londoners-walk-left_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A different group of 1854 London passers-by as dark silhouettes with a faint rim light (a costermonger with a barrow, a gentleman with a cane, two women in bonnets and shawls, a running boy in a cap) walking in place to the LEFT, side view. Seamless loop.
+
+2885 · 2885_group_side_viennese-walk-right_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A crowd of 1847 Vienna passers-by as soft dark silhouettes with a faint warm rim light (a man in a tailcoat and top hat, a maid with a basket, a soldier in a shako, a woman in a bonnet and full skirt, a priest in a long cassock) walking in place to the RIGHT, side view. Seamless loop.
+
+2886 · 2886_group_side-left_viennese-walk-left_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references'), REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A different group of 1847 Vienna passers-by as dark silhouettes with a faint rim light (two students in caps, a washerwoman with a bundle, a gentleman with a cane, a boy with a hoop) walking in place to the LEFT, side view. Seamless loop.
+
+2887 · 2887_laundry_fx_laundry-flapping_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A line of washing strung across a narrow 1850s alley between two windows (draw the rope only, from the left edge to the right edge of the cell): shirts, a petticoat, sheets and a nightcap, all greyed and patched, billowing and flapping in a damp breeze, the rope sagging and bouncing. Seamless loop.
+
+2888 · 2888_curtain_fx_curtain-breeze_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – snowroom.jpg (in the folder '0 · Shared references'), REFERENCE – ward.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A pair of thin, worn muslin curtains at an open window (draw only the curtains, hanging from the top of the cell): they billow inward, belly out, ripple and fall back as a breeze comes and goes, light glowing through them. Seamless loop. Works for Snow's room or the hospital ward.
+
+2889 · 2889_barge_side_river-barge_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A Thames sailing barge of the 1850s (dark hull, tan-red sails, a small bargee at the tiller, no lettering) drifting slowly to the RIGHT, side view: the hull bobs gently on a strip of murky water, the sails ripple, a small wake at the bow. The barge stays in the centre of the cell (code slides it). Seamless loop.
+
+2890 · 2890_fx_fx_smog-drift_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet.jpg (in the folder '0 · Shared references'), REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. London smog drifting across a street at dusk: a band of yellow-brown, soot-flecked haze rolling slowly to the LEFT, thicker at the bottom. Seamless loop that tiles side by side. Painterly, not airbrushed.
+
+2891 · 2891_clock_fx_clock-pendulum_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references')
+    Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. The brass pendulum and weight of an 1840s wall clock (draw the pendulum rod, bob and the lower glass-fronted case it swings in; no dial numbers): the bob swings left to right and back once across the 12 frames, easing at each end, catching a warm highlight at the bottom of its arc. Seamless loop.
+
+2892 · 2892_clock_fx_clock-hands-spin_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A plain period clock face with NO numbers (just tick marks) and two ornate hands, for a time-passing montage: the minute hand sweeps a full turn across the 12 frames while the hour hand creeps forward one mark. Seamless loop.
+
+2893 · 2893_ledger_fx_page-turn_12f.png  (motion)
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – snowroom.jpg (in the folder '0 · Shared references')
+    Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A big open hospital ledger or book seen from slightly above (blank ruled pages, NO writing): frames 1-2 still, frames 3-9 the right-hand page lifts, curls over the spine and falls to the left, frames 10-12 it settles flat. Not a loop.
+
+2894 · 2894_bell_fx_bell-swing_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references')
+    Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A small brass hand bell, the kind the hospital priest's attendant rings walking through the ward (draw just the bell and its wooden handle, held from above out of frame): it swings out to the right, clangs, swings back, clangs. Seamless loop.
+
+2895 · 2895_lantern_fx_lantern-swing_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – hospital-exterior-night.jpg (in the folder '0 · Shared references'), REFERENCE – corridor.jpg (in the folder '0 · Shared references')
+    Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A carried iron hand lantern with a candle inside, swinging gently as someone walks with it (hand NOT drawn; the ring hangs from the top of the cell): the lantern sways forward and back, the flame inside leans and lags behind the swing, light flickering through the glass. Seamless loop.
+
+2896 · 2896_fx_fx_moths-lamp_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – broadstreet-glow.jpg (in the folder '0 · Shared references'), REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Three small moths fluttering in erratic circles around a light source in the centre (light NOT drawn), bumping into an invisible glass and spinning off. Seamless loop. For gas lamps at night and the Gumbowie verandah light.
+
+2897 · 2897_fx_fx_sun-dapple_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    FX sheet: the effect only, no characters, no ground, on a transparent background. Dappled sunlight through gum leaves falling on the ground: soft warm patches of light on a transparent field that shift and shimmer as the leaves above move. Seamless loop. Lay it over characters standing under a tree.
