@@ -6,7 +6,7 @@ from collections import defaultdict
 lib = json.load(open('src/motion-library.json'))
 cue = {}
 for k, e in lib.items():
-    a = np.array(Image.open(f"public/motion/{k}/f01.png"))[..., 3] > 128
+    a = np.array(Image.open(f"public/motion/{k}/f01.png").convert("RGBA"))[..., 3] > 128
     rows = np.nonzero(a.any(1))[0]; top = rows.min(); foot = e['footY']
     H = foot - top; e['restH'] = float(H)
     band = a[top: top + int(H * 0.14)]

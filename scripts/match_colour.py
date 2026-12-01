@@ -48,3 +48,5 @@ for d in dirs:
         a[..., :3] = a[..., :3] * (1 - w) + np.clip(rgb, 0, 255) * w
         Image.fromarray(a.astype(np.uint8), 'RGBA').save(f.replace('public/motion/_orig/', 'public/motion/'))
     print(os.path.basename(d.rstrip('/')), 'shift', np.round(tm - am, 1))
+# keep the library small: re-compress the frames just rewritten (see scripts/compress_frames.py)
+import subprocess; subprocess.run(['python3', 'scripts/compress_frames.py', f'public/motion/{who}'])
