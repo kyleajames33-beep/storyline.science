@@ -62,7 +62,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 
 ## Voices (briefs in the character bible)
 Aussie voices via ElevenLabs voice design, **but no audio until a script is properly ready**. Table reads happen on
-free voice calls. Des: warm, slightly nasal bowls-club bloke. Mate: bright, over-enunciated newsreader. Jayden: bright
+free voice calls. Des: warm, slightly nasal bowls-club bloke. Mate: bright, over-enunciated Oxford English (learnt at an alien university), earnestly trying to sound Aussie. Jayden: bright
 and warm. Beryl: soft, quick, trailing off. Craig: deep, slow, gravelly.
 
 ## Workflow and tools

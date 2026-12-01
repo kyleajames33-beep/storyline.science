@@ -185,6 +185,8 @@ move. Nobody notices. (Hold this shot for one beat longer than feels normal.)*
 *A cramped room, one candle. A quiet, serious man in his forties copies names from a long list onto a big street
 map. Each death becomes a small black bar on a house. DR JOHN SNOW. He doesn't look up when they all crowd in.*
 **SNOW:** Close the door. And don't touch the water jug.
+**MATE:** (crisp Oxford English) Good evening, Doctor Snow. (she glances at her notebook) …Evening, Snowy.
+**SNOW:** (not looking up) Doctor Snow is fine.
 **JAYDEN:** What are all the little lines?
 **SNOW:** The dead. One line each.
 **SNOW:** (finally looking up, at Mate) And you are?

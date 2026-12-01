@@ -43,6 +43,19 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,
   slightly too careful. Mispronunciations are written phonetically in the script ("pen-a-silly-um"); words she
   always gets wrong go in an ElevenLabs pronunciation dictionary.
+- **Accent: Oxford English, trying very hard to go Aussie (Decided 2026-12-02, Kyle).** She learnt English at university
+  on her home world, entirely from very proper, old-fashioned "Oxford" English, so she speaks it perfectly. Then she
+  crash-landed in Gumbowie, and she is sincerely, diligently adjusting herself to sound Australian: she starts a line
+  perfectly correct, then corrects it into what she believes is proper Aussie, in the same crisp accent. The irony
+  (Kyle): she was right, and she's working hard to make it wrong.
+  - Examples (Proposed): "Good evening, Doctor Snow." (checks her notebook) "…Evening, Snowy." · "How do you do?"
+    (catches herself) "…How ya goin'." (every consonant perfect) · a notebook rule, "Shorten the word and add an O",
+    so arvo is correct, then "Shall we proceed to the hospit-o?"
+  - Guardrails: the joke is always her earnest, rule-bound effort, never the Aussie or English accent itself, and never a
+    real culture's English (humour guide). Everyday Aussie only, no clichés (no "crikey", no "G'day" as the gag).
+    Sparingly: once or twice an episode.
+  - ElevenLabs brief (for when audio is allowed): "a bright, precise, old-fashioned Received Pronunciation English
+    voice, like a 1950s BBC announcer, young and female, very earnest".
 - **Running gag: the notebook of English rules (Decided).** English is ridiculous; Mate is logical. When she gets a
   word wrong, Jayden just says it right ("Nah, it's *rough*") and moves on. **He never explains a rule.** Mate
   invents the rule herself, writes it in her notebook, then later applies it somewhere it doesn't fit and gets it
