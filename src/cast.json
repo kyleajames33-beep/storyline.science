@@ -96,6 +96,14 @@
   "sarah/stool-idle": 0.72,
   "sarah/stool-talk": 0.72,
   "jenner/study-curious": 0.9,
-  "craig/run": 0.9
+  "craig/run": 0.9,
+  "des/crouch-to-idle-breathe": 0.65,
+  "jayden/kneel-to-idle": 0.67,
+  "des/run-to-idle-breathe": 0.61,
+  "jayden/stand-up": 0.79,
+  "des/run-away": 0.78,
+  "jayden/run-away": 0.84,
+  "jayden/side-run": 0.85,
+  "mate/stand-up": 0.66
  }
 }
