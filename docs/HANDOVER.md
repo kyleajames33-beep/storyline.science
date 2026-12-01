@@ -107,6 +107,19 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   londoner, policeman). **Pulled ~09:50:** 638-658 (brewery barrel, brewer, sewer dig, push-cart; Des cupboard/stagger/hat-nose/peg/spanner/sniff;
   Jayden oh-no/breathe-out/lean-look/glass-backaway; Mate whisper; Beryl raise-wing/shrink/thank-you). Still to pull:
   659-681, JOB 07, 08, 09 (still none of 07-09 in Drive at 09:50).
+  **Pulled ~10:50:** JOB 06 659-670 (beryl/hold-laugh, craig/pick-up-pin; close-ups snow/the-dead-cu,
+  lizzie/are-you-a-tree-cu, whitehead/you-were-right-cu, mate/she-liked-the-taste-cu, des/felt-like-the-smell-cu;
+  mouth charts 661-665 for Snow, Whitehead, Lizzie, chairman, Des-with-peg kept in `docs/motion/ep2/`).
+  JOB 07 701-718 are now plates: `broadstreet-reverse`, `pump-closeup`, `pump-closeup-nohandle` (handle removed),
+  `doorway-chalk`, `number-40`, `snowroom-map-closeup`, `brewery-yard`, `workhouse`, `hampstead-cottage`,
+  `boardroom-rafters`, `boardroom-window`, `committee-room` (the 1855 official's London room), `snow-front-door`,
+  `thames-great-stink`, `pod-interior`, `pod-interior-door-london`, `gumbowie-tap-septic`, `under-house`.
+  JOB 10 1001-1005 are plates too: `bowls-green`, `bowls-clubhouse-inside`, `bowls-kitchen`, `main-street`, `clinic-outside`.
+  Lamp positions were auto-detected, not hand-set (a few hit the trough water or the map paper; flicker is subtle).
+  **Flags for Kyle:** `pod-interior*` has a beer bottle in a kangaroo stubby holder on the console (the no-beer
+  rule; crop or redo); `clinic-outside`'s sign is a red cross on white, the protected Red Cross emblem (redo as a
+  green cross or a plain "CLINIC" sign before release). Still to pull: 671-681, 719+, JOB 08, 09, 11, 12, rest of 10.
+  `ingest_motion.py` now accepts 4-digit sheet numbers (JOB 10-12 use 1001+).
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
@@ -135,7 +148,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   Drive `download_file_content` saves each file under the session's `tool-results/` folder as an unnamed blob:
   match by byte size and *move* it into the repo (moving it is what clears the temp copy).
 - **Backgrounds:** 45 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
-  Ep2's 1855 official scene still borrows the Vienna Grand Room: needs its own London room.
+  Ep2's 1855 official scene can now use `committee-room` (was borrowing the Vienna Grand Room).
 - **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
   screen). They get replaced by motion-library actions too.
 - **Voices:** briefs for all five crew are in the character bible. Nothing generated yet.
