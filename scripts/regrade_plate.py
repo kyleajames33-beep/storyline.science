@@ -33,6 +33,10 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+def read_pending():
+    return read_json(PENDING) if PENDING.exists() else {}
+
+
 def warm_light_mask(rgb, luma, lights):
     """Keep warm highlights and their nearby falloff around annotated sources."""
     height, width = luma.shape
@@ -76,8 +80,7 @@ def atomic_write(path, write):
 def create_variant(plate, variant):
     plates = read_json(REGISTERED)
     overrides = read_json(OVERRIDES) if OVERRIDES.exists() else {}
-    pending = read_json(PENDING) if PENDING.exists() else {}
-    source = plates.get(plate, pending.get(plate))
+    source = plates.get(plate) or read_pending().get(plate)
     if source is None:
         raise ValueError(f'Unknown plate {plate!r}. Use a name from src/plates.json or docs/plates-pending.json.')
 
@@ -98,10 +101,20 @@ def create_variant(plate, variant):
     with Image.open(PUBLIC / plates['gumbowie']['src'].lstrip('/')) as reference:
         match = light_match(stats(graded), stats(reference))
 
-    pending[name] = {'src': src, 'lights': lights, 'fx': fx, 'match': match}
-    manifest = (json.dumps(pending, indent=2) + '\n').encode('utf-8')
-    atomic_write(PUBLIC / src, lambda stream: graded.save(stream, format='JPEG', quality=92))
-    atomic_write(PENDING, lambda stream: stream.write(manifest))
+    # Reload the pending entries under an exclusive lock so parallel runs cannot drop an entry.
+    lock = PENDING.with_suffix('.lock')
+    try:
+        lock.mkdir()
+    except FileExistsError as exc:
+        raise ValueError(f'{lock.name} is held. Retry when the other regrade finishes.') from exc
+    try:
+        pending = read_pending()
+        pending[name] = {'src': src, 'lights': lights, 'fx': fx, 'match': match}
+        manifest = (json.dumps(pending, indent=2) + '\n').encode('utf-8')
+        atomic_write(PUBLIC / src, lambda stream: graded.save(stream, format='JPEG', quality=92))
+        atomic_write(PENDING, lambda stream: stream.write(manifest))
+    finally:
+        lock.rmdir()
     return src
 
 
