@@ -272,5 +272,20 @@
  "public/sets/fg/gumbowie-near.png": "3092_fg_gumbowie-near.png",
  "public/sets/fg/yard-night-crashed-ground.png": "3093_fg_yard-night-crashed-ground.png",
  "public/sets/fg/yard-night-crashed-mid.png": "3094_fg_yard-night-crashed-mid.png",
- "public/sets/fg/yard-night-crashed-near.png": "3095_fg_yard-night-crashed-near.png"
+ "public/sets/fg/yard-night-crashed-near.png": "3095_fg_yard-night-crashed-near.png",
+ "public/motion/beryl/ground-idle-to-fly": "2364_beryl_34R-fly_ground-idle-to-fly_12f.png",
+ "public/motion/beryl/fly-to-ground-idle": "2365_beryl_34R-ground_fly-to-ground-idle_12f.png",
+ "public/motion/beryl/fly-to-flutter": "2366_beryl_34R-fly_fly-to-flutter_12f.png",
+ "public/motion/beryl/flutter-to-fly": "2367_beryl_34R-fly_flutter-to-fly_12f.png",
+ "public/motion/beryl/flutter-to-perch-idle": "2368_beryl_34R-perch_flutter-to-perch-idle_12f.png",
+ "public/motion/beryl/perch-idle-to-surprised-hold": "2369_beryl_34R-perch_perch-idle-to-surprised-hold_12f.png",
+ "public/motion/beryl/surprised-hold-to-perch-idle": "2370_beryl_34R-perch_surprised-hold-to-perch-idle_12f.png",
+ "public/motion/beryl/perch-idle-to-look-left": "2371_beryl_34R-perch_perch-idle-to-look-left_12f.png",
+ "public/motion/beryl/look-left-to-perch-idle": "2372_beryl_34R-perch_look-left-to-perch-idle_12f.png",
+ "public/motion/beryl/turn-to-back": "2373_beryl_turn_turn-to-back_12f.png",
+ "public/motion/craig/stand-to-walk": "2374_craig_34R_stand-to-walk_12f.png",
+ "public/motion/craig/walk-to-stand": "2375_craig_34R_walk-to-stand_12f.png",
+ "public/motion/craig/walk-to-sit": "2376_craig_34R_walk-to-sit_12f.png",
+ "public/motion/craig/sit-to-walk": "2377_craig_34R_sit-to-walk_12f.png",
+ "public/motion/craig/sit-to-asleep": "2378_craig_34R_sit-to-asleep_12f.png"
 }
