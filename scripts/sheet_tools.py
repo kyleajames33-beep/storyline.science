@@ -73,7 +73,7 @@ def split_sheet(rgba):
 def components(rgba):
     mask = np.asarray(rgba[..., 3] > 128, np.uint8)
     _, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
-    if len(stats) == 1:
+    if len(stats) == 1 or stats[1:, cv2.CC_STAT_AREA].max() < 14:
         return mask * 0, []
     order = sorted(range(1, len(stats)), key=lambda i: stats[i, cv2.CC_STAT_AREA], reverse=True)
     lead = order[0]
@@ -96,7 +96,7 @@ def face_box(box, mate=False):
     return (round(x + w * .24), round(y + h * top), round(x + w * .85), round(y + h * bottom))
 
 
-def register(base, frame, region, *, affine=False):
+def register(base, frame, region, *, refine=False, measure_residual=True):
     """Return base-to-source transform, patch agreement and residual displacement."""
     x0, y0, x1, y1 = region
     patch = base[y0:y1, x0:x1]
@@ -110,7 +110,7 @@ def register(base, frame, region, *, affine=False):
     score = cv2.matchTemplate(search, patch, cv2.TM_CCOEFF_NORMED)
     _, match, _, (mx, my) = cv2.minMaxLoc(score)
     warp = np.array([[1, 0, mx + search_x - x0], [0, 1, my + search_y - y0]], np.float32)
-    if match >= .36 and affine:
+    if match >= .36 and refine:
         # Run ECC directly on paired windows. Restrict the model to a rigid
         # motion: independent scale or skew would warp the eyes and costume.
         moving = cv2.getRectSubPix(frame, (x1 - x0, y1 - y0),
@@ -125,6 +125,8 @@ def register(base, frame, region, *, affine=False):
                 warp[:, :2] = fit[:, :2]
         except cv2.error:
             pass
+    if not measure_residual:
+        return warp, match, None
     aligned = cv2.warpAffine(frame, warp, base.shape[::-1],
                              flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderValue=235)
     # Re-track smaller patches after registration to measure leftover motion.

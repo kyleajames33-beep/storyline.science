@@ -33,7 +33,7 @@ def cut(sheet, name, stable=None, root=ROOT):
     base = gray(cells[0])
     transforms = [np.eye(2, 3, dtype=np.float32)]
     for i, cell in enumerate(cells[1:], 1):
-        warp, score, _ = register(base, gray(cell), region, affine=True)
+        warp, score, _ = register(base, gray(cell), region, refine=True, measure_residual=False)
         if score < .36:
             print(f'Warning: cell {i + 1} has a weak face match ({score:.2f}). Check the eye/nose box.')
             warp = transforms[0]
@@ -43,9 +43,10 @@ def cut(sheet, name, stable=None, root=ROOT):
     # common origin and dimensions let Remotion swap drawings without a jump.
     bounds = []
     for parts, warp in zip(boxes, transforms):
-        x, y, bw, bh = parts[0][:4]
-        corners = np.array([[[x, y], [x + bw, y], [x, y + bh], [x + bw, y + bh]]], np.float32)
-        bounds.append(cv2.transform(corners, cv2.invertAffineTransform(warp))[0])
+        inverse = cv2.invertAffineTransform(warp)
+        for x, y, bw, bh, _ in parts:
+            corners = np.array([[[x, y], [x + bw, y], [x, y + bh], [x + bw, y + bh]]], np.float32)
+            bounds.append(cv2.transform(corners, inverse)[0])
     points = np.concatenate(bounds)
     left, top = np.floor(points.min(0)).astype(int) - 4
     right, bottom = np.ceil(points.max(0)).astype(int) + 4
