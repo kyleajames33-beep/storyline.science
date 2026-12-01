@@ -24,7 +24,20 @@
   "workman": 102,
   "londoner": 98,
   "policeman": 103,
-  "brewer": 102
+  "brewer": 102,
+  "mary": 95,
+  "val": 88,
+  "kevin": 90,
+  "sharon": 88,
+  "mele": 94,
+  "strep": 70,
+  "vibrio": 65,
+  "typhoid": 70,
+  "anthrax": 65,
+  "smallpox": 72,
+  "penicillium": 70,
+  "wbc": 85,
+  "antibody": 55
  },
  "pose": {
   "des/hinge-inspect": 0.63,
@@ -54,6 +67,13 @@
   "chairman/seated-sigh": 0.68,
   "chairman/seated-stare": 0.68,
   "member/seated-doubt": 0.68,
-  "member/seated-raise-hand": 0.68
+  "member/seated-raise-hand": 0.68,
+  "des/sit-talk": 0.72,
+  "mary/cook-stir": 0.6,
+  "group/bowls-sick": 0.72,
+  "strep/chain-swim": 0.45,
+  "strep/split-multiply": 0.35,
+  "strep/leader-laugh": 0.8,
+  "anthrax/spore-wake": 0.5
  }
 }

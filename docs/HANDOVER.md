@@ -120,6 +120,28 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   rule; crop or redo); `clinic-outside`'s sign is a red cross on white, the protected Red Cross emblem (redo as a
   green cross or a plain "CLINIC" sign before release). Still to pull: 671-681, 719+, JOB 08, 09, 11, 12, rest of 10.
   `ingest_motion.py` now accepts 4-digit sheet numbers (JOB 10-12 use 1001+).
+  **Pulled ~11:00:** 82 files. JOB 08 801-830 (sheets in `docs/motion/crew/`): Des front-idle/front-talk/walk-away/run/
+  sit-crate/sit-talk/startle/gross-out/peer-door/step-through/tumble-in/wave/proud/carry-toolbox, Mate front-idle/
+  front-talk/walk-away/run/startle/aussie-thumbs-up/rain-delight/write-fast/notebook-check/step-through/sit/wilt-unwell,
+  Jayden front-idle/front-talk/walk-away/run (Des shirt colour-matched). Rest of JOB 10 1006-1030 (`docs/motion/gumbowie/`):
+  plates `clinic-inside`, `jayden-house`, `shed-inside`, `yard-dawn` (sun), `yard-rain` (rain), `verandah-night` (candle);
+  actions mary/cook-stir/indignant/serve-plate, val/bowl, kevin/idle, sharon/laugh, mele/check-patient/talk,
+  group/bowls-sick; props `meat-tray`, `bowls-ball`, `potato-salad`, `cooking-pot`, `peach-ice-cream` (faint fringe
+  pixels cleared); Ep3 thumbnail `docs/art/keyart/1030_art_thumb-ep3.png`; model sheets for Jayden's mum and dad, the
+  bowls regulars and Typhoid Mary in `docs/art/models/`. All of JOB 11 1101-1126 (`docs/motion/germs/`): model sheets
+  strep, vibrio, typhoid, anthrax, smallpox, ebola, penicillium, immune cast; actions strep/chain-swim/leader-laugh/
+  split-multiply/defeated, vibrio/swim, typhoid/hide, anthrax/spore-wake, smallpox/advance, penicillium/release,
+  wbc/chase/engulf, antibody/swarm; plates `micro-throat`, `micro-skin`, `micro-lung`, `micro-petri`, `micro-soil`,
+  `micro-wanted-wall` (preset none; the wanted posters are blank, ready for overlays). JOB 12: only 1201 Pasteur model
+  sheet so far. New heights and pose factors in `src/cast.json` (guesses: germs 55-72, wbc 85, locals 88-95).
+  Contact sheet: `docs/art/contact-batch-1100.jpg`. **Flags:** nothing off-limits seen (no beer, logos, Red Cross or
+  gore). `mary/cook-stir` is a waist-up mid-shot cut off at the pot (pose 0.6; use as a close shot, not full-body);
+  `mary/indignant` starts holding the pot, which vanishes from frame 2; `antibody/swarm` attacks a cell drawn clipped at
+  the frame edge (the first frames leave empty canvas on the left); `smallpox/advance` barely moves (an idle, really);
+  `wbc/chase` is a pointing stance rather than a chase; `typhoid/hide` and `group/bowls-sick` carry their own tissue/
+  table; `mate/aussie-thumbs-up` ends holding the notebook; `shed-inside` has a framed newspaper with blurred
+  pseudo-text; Jayden's jersey here reads slate grey-blue with white stripes rather than sky-blue (check against the
+  turnaround). Still to pull: 831-857 (rest of JOB 08), JOB 09, 1202-1220 (rest of JOB 12).
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,

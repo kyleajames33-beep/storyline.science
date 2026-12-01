@@ -1566,5 +1566,313 @@
    "haze",
    "motes"
   ]
+ },
+ "clinic-inside": {
+  "src": "plates/clinic-inside.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "jayden-house": {
+  "src": "plates/jayden-house.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "shed-inside": {
+  "src": "plates/shed-inside.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "yard-dawn": {
+  "src": "plates/yard-dawn.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "yard-rain": {
+  "src": "plates/yard-rain.jpg",
+  "lights": [
+   {
+    "x": 860,
+    "y": 179,
+    "r": 240,
+    "color": "#90604B",
+    "flicker": 0.08
+   },
+   {
+    "x": 1429,
+    "y": 471,
+    "r": 240,
+    "color": "#AA6745",
+    "flicker": 0.08
+   },
+   {
+    "x": 1706,
+    "y": 428,
+    "r": 240,
+    "color": "#BE6E40",
+    "flicker": 0.08
+   },
+   {
+    "x": 1181,
+    "y": 117,
+    "r": 240,
+    "color": "#D39384",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "verandah-night": {
+  "src": "plates/verandah-night.jpg",
+  "lights": [
+   {
+    "x": 383,
+    "y": 435,
+    "r": 240,
+    "color": "#F6B01D",
+    "flicker": 0.22
+   },
+   {
+    "x": 395,
+    "y": 602,
+    "r": 240,
+    "color": "#F3A817",
+    "flicker": 0.22
+   },
+   {
+    "x": 1797,
+    "y": 487,
+    "r": 240,
+    "color": "#DE8332",
+    "flicker": 0.22
+   },
+   {
+    "x": 719,
+    "y": 671,
+    "r": 240,
+    "color": "#D17422",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "micro-throat": {
+  "src": "plates/micro-throat.jpg",
+  "lights": [
+   {
+    "x": 1505,
+    "y": 479,
+    "r": 240,
+    "color": "#F56C23",
+    "flicker": 0.08
+   },
+   {
+    "x": 356,
+    "y": 309,
+    "r": 240,
+    "color": "#F05C2B",
+    "flicker": 0.08
+   },
+   {
+    "x": 1374,
+    "y": 370,
+    "r": 240,
+    "color": "#F06F26",
+    "flicker": 0.08
+   },
+   {
+    "x": 1028,
+    "y": 283,
+    "r": 240,
+    "color": "#EB6821",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-skin": {
+  "src": "plates/micro-skin.jpg",
+  "lights": [
+   {
+    "x": 1315,
+    "y": 488,
+    "r": 240,
+    "color": "#EC7A22",
+    "flicker": 0.08
+   },
+   {
+    "x": 1765,
+    "y": 215,
+    "r": 240,
+    "color": "#EF862A",
+    "flicker": 0.08
+   },
+   {
+    "x": 977,
+    "y": 472,
+    "r": 240,
+    "color": "#EA6B24",
+    "flicker": 0.08
+   },
+   {
+    "x": 1631,
+    "y": 392,
+    "r": 240,
+    "color": "#F28929",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-lung": {
+  "src": "plates/micro-lung.jpg",
+  "lights": [
+   {
+    "x": 1570,
+    "y": 279,
+    "r": 240,
+    "color": "#F3953E",
+    "flicker": 0.08
+   },
+   {
+    "x": 1391,
+    "y": 420,
+    "r": 240,
+    "color": "#EC893A",
+    "flicker": 0.08
+   },
+   {
+    "x": 1455,
+    "y": 445,
+    "r": 240,
+    "color": "#F89A48",
+    "flicker": 0.08
+   },
+   {
+    "x": 696,
+    "y": 379,
+    "r": 240,
+    "color": "#E67E3A",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-petri": {
+  "src": "plates/micro-petri.jpg",
+  "lights": [
+   {
+    "x": 1529,
+    "y": 141,
+    "r": 240,
+    "color": "#C8AB47",
+    "flicker": 0.08
+   },
+   {
+    "x": 1627,
+    "y": 528,
+    "r": 240,
+    "color": "#EFB43E",
+    "flicker": 0.08
+   },
+   {
+    "x": 1593,
+    "y": 374,
+    "r": 240,
+    "color": "#DAB247",
+    "flicker": 0.08
+   },
+   {
+    "x": 1350,
+    "y": 310,
+    "r": 240,
+    "color": "#E5B443",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-soil": {
+  "src": "plates/micro-soil.jpg",
+  "lights": [
+   {
+    "x": 1625,
+    "y": 344,
+    "r": 240,
+    "color": "#E46915",
+    "flicker": 0.08
+   },
+   {
+    "x": 326,
+    "y": 190,
+    "r": 240,
+    "color": "#EF5E12",
+    "flicker": 0.08
+   },
+   {
+    "x": 407,
+    "y": 308,
+    "r": 240,
+    "color": "#DF5610",
+    "flicker": 0.08
+   },
+   {
+    "x": 1274,
+    "y": 23,
+    "r": 204,
+    "color": "#E3670F",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-wanted-wall": {
+  "src": "plates/micro-wanted-wall.jpg",
+  "lights": [
+   {
+    "x": 302,
+    "y": 181,
+    "r": 240,
+    "color": "#F4B734",
+    "flicker": 0.08
+   },
+   {
+    "x": 1481,
+    "y": 368,
+    "r": 240,
+    "color": "#F0A42B",
+    "flicker": 0.08
+   },
+   {
+    "x": 287,
+    "y": 278,
+    "r": 225,
+    "color": "#F6A320",
+    "flicker": 0.08
+   },
+   {
+    "x": 1747,
+    "y": 482,
+    "r": 210,
+    "color": "#F29C25",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
  }
 }
