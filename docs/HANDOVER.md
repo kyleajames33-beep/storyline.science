@@ -19,7 +19,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 6. `docs/pipeline.md`: how the code fits together (scene engine, plates, rigs, renders).
 
 ## Where things live
-- **Repo:** `kyleajames33-beep/storyline.science` (private). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
+- **Repo:** `kyleajames33-beep/storyline.science` (**public on purpose**, so GitHub Actions minutes are free). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
   Commit and push after every task; commit messages end with the session attribution lines.
 - **Google Drive inbox (ChatGPT hand-off):** "Storyline Science – ChatGPT inbox" (id `1jy51rpuf4fubGbJvjAwq_nvdMJFAyjnN`)
   - `1 · Crew references`: the five crew 2D reference images
