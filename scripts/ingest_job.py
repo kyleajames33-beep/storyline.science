@@ -260,7 +260,9 @@ def stage_job(tasks, stage, job, contact):
     if motion or closeups:
         motion.update(closeups)
         write_json(stage / MOTION, motion)
-        if any(task.asset.who == 'des' for task in tasks):
+        if any(task.asset.kind == 'motion' and task.asset.who == 'des' for task in tasks):
+            # The matcher invokes the compressor via a path relative to its cwd.
+            copy_image(ROOT / 'scripts/compress_frames.py', stage / 'scripts/compress_frames.py')
             copy_image(ROOT / 'docs/concepts/des-2d.png', stage / 'docs/concepts/des-2d.png')
             run_script(stage, 'match_colour.py', 'des', 'shirt')
             backups = stage / 'public/motion/_orig/des'
@@ -347,10 +349,12 @@ def ingest(inputs, job, dry_run, force):
     for task in tasks:
         describe(task)
     if tasks:
-        if any(task.asset.who == 'des' for task in tasks) and any(task.asset.kind == 'motion' for task in tasks):
+        if any(task.asset.kind == 'motion' and task.asset.who == 'des' for task in tasks):
             print('Post-process: match_colour.py des shirt (new Des actions)')
         if any(task.asset.kind == 'motion' for task in tasks):
             print('Post-process: compress_frames.py (changed action frames)')
+        if any(task.asset.kind in ('motion', 'mouths') for task in tasks):
+            print(f'Source sheets: docs/motion/job{job:02d}/')
         print(f'Contact sheet: {contact}', flush=True)
         if not dry_run:
             with TemporaryDirectory(prefix='.ingest-job-', dir=ROOT) as temp:
