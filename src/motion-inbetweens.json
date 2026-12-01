@@ -32,7 +32,7 @@
     "craig/asleep": {"frames":24,"skipped":{},"source":["057_craig_34R_asleep_12f.png",12,368,224,194.0,216.0,true,"34R",189.0,200.0]},
     "craig/get-up": {"frames":23,"skipped":{"1":"flow","2":"flow","3":"flow","6":"flow"},"source":["061_craig_34R_get-up_12f.png",12,372,275,184.0,266.0,false,"34R",168.0,247.0]},
     "craig/one-eye": {"frames":23,"skipped":{},"source":["058_craig_34R_one-eye_12f.png",12,385,240,196.0,232.0,false,"34R",215.0,215.0]},
-    "craig/sit-up": {"frames":23,"skipped":{"5":"flow"},"source":["062_craig_34R_sit-up_12f.png",12,387,331,189.0,320.0,false,"34R",286.0,297.0],"eyes":[[[235,114],[322,114]],[[239.24,111.07],[326.28,112.67]],[[242.16,114.8],[329.94,118.01]],null,null,null,null,null,null,null,null,null]},
+    "craig/sit-up": {"frames":23,"skipped":{"5":"flow"},"source":["062_craig_34R_sit-up_12f.png",12,387,331,189.0,320.0,false,"34R",286.0,297.0],"eyes":[null,null,null,null,null,null,[[227.02,99.3],[315.0,98.09]],[[221.29,96.76],[307.95,94.42]],[[222.76,92.08],[306.22,86.07]],null,[[218.84,95.09],[302.98,87.85]],[[216,101],[303,98]]]},
     "craig/slow-blink": {"frames":23,"skipped":{},"source":["059_craig_34R_slow-blink_12f.png",12,372,302,183.0,292.0,false,"34R",271.0,271.0]},
     "craig/sniff": {"frames":23,"skipped":{"1":"flow","2":"flow","3":"flow","5":"flow","6":"flow","7":"flow","8":"flow","9":"flow"},"source":["063_craig_34R_sniff_12f.png",12,367,311,172.0,300.0,false,"34R",272.0,278.0]},
     "craig/talk": {"frames":24,"skipped":{},"source":["064_craig_34R_talk_12f.png",12,346,353,162.0,341.0,true,"34R",307.0,316.0]},
