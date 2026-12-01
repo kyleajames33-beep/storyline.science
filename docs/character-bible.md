@@ -102,6 +102,16 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Rule:** his blokiness comes through his voice, size and how unbothered he is, **not beer or barbecue jokes**
   (tired-cliché rule). The surprise is the brains.
 - Treasure tin, unused reading glasses, sleeps through chaos and wakes at the right moment (Decided earlier).
+- **His past (Decided 2026-12-01, Kyle: "sounds awesome"): a blend of two threads, never explained outright.**
+  - **The researcher.** Decades ago he lived at a university field station with an old researcher who talked to him
+    all day. The **gold glasses were hers**, and the **mint tin is where she kept spare screws**. That's where his
+    lifetime of science came from. He quietly misses her, which mirrors Des's loss without anyone saying so.
+  - **Not from now.** He came through the pod door on some earlier trip (nobody knows when) and has been waiting in
+    Gumbowie ever since. That's why he seems to know how history turns out.
+  - **The tin is the clue trail.** It holds small treasures from history that he has never explained, and each one is a
+    tiny clue across the season. Each episode he adds one (Ep1: Semmelweis's worn nail brush). The glimpse of "older
+    things" in the tin is where these clues live.
+  - Open (to decide later): who she was and when; when he came through the door; how and when the season reveals it.
 
 ---
 
