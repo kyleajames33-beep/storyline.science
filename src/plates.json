@@ -1078,5 +1078,1160 @@
    "haze",
    "motes"
   ]
+ },
+ "broadstreet-reverse": {
+  "src": "plates/broadstreet-reverse.jpg",
+  "lights": [
+   {
+    "x": 513,
+    "y": 104,
+    "r": 240,
+    "color": "#FBC226",
+    "flicker": 0.12
+   },
+   {
+    "x": 310,
+    "y": 160,
+    "r": 240,
+    "color": "#C06D12",
+    "flicker": 0.12
+   },
+   {
+    "x": 1416,
+    "y": 399,
+    "r": 228,
+    "color": "#F9BB24",
+    "flicker": 0.12
+   },
+   {
+    "x": 418,
+    "y": 182,
+    "r": 205,
+    "color": "#CB7D0D",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "pump-closeup": {
+  "src": "plates/pump-closeup.jpg",
+  "lights": [
+   {
+    "x": 1489,
+    "y": 65,
+    "r": 240,
+    "color": "#F7B228",
+    "flicker": 0.12
+   },
+   {
+    "x": 922,
+    "y": 394,
+    "r": 240,
+    "color": "#AD8025",
+    "flicker": 0.12
+   },
+   {
+    "x": 1075,
+    "y": 84,
+    "r": 240,
+    "color": "#A8731F",
+    "flicker": 0.12
+   },
+   {
+    "x": 1309,
+    "y": 158,
+    "r": 200,
+    "color": "#9F6E19",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "pump-closeup-nohandle": {
+  "src": "plates/pump-closeup-nohandle.jpg",
+  "lights": [
+   {
+    "x": 1487,
+    "y": 68,
+    "r": 240,
+    "color": "#FABB29",
+    "flicker": 0.12
+   },
+   {
+    "x": 939,
+    "y": 383,
+    "r": 240,
+    "color": "#B38622",
+    "flicker": 0.12
+   },
+   {
+    "x": 1075,
+    "y": 84,
+    "r": 240,
+    "color": "#AA741F",
+    "flicker": 0.12
+   },
+   {
+    "x": 970,
+    "y": 770,
+    "r": 204,
+    "color": "#BC7D19",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "doorway-chalk": {
+  "src": "plates/doorway-chalk.jpg",
+  "lights": [
+   {
+    "x": 597,
+    "y": 101,
+    "r": 240,
+    "color": "#F8B924",
+    "flicker": 0.12
+   },
+   {
+    "x": 1048,
+    "y": 286,
+    "r": 240,
+    "color": "#986C35",
+    "flicker": 0.12
+   },
+   {
+    "x": 771,
+    "y": 170,
+    "r": 240,
+    "color": "#E18413",
+    "flicker": 0.12
+   },
+   {
+    "x": 1568,
+    "y": 557,
+    "r": 240,
+    "color": "#A36820",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "number-40": {
+  "src": "plates/number-40.jpg",
+  "lights": [
+   {
+    "x": 1468,
+    "y": 348,
+    "r": 240,
+    "color": "#D1811A",
+    "flicker": 0.12
+   },
+   {
+    "x": 1307,
+    "y": 92,
+    "r": 240,
+    "color": "#E9A723",
+    "flicker": 0.12
+   },
+   {
+    "x": 340,
+    "y": 776,
+    "r": 240,
+    "color": "#A3701E",
+    "flicker": 0.12
+   },
+   {
+    "x": 1638,
+    "y": 164,
+    "r": 240,
+    "color": "#C0851D",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "snowroom-map-closeup": {
+  "src": "plates/snowroom-map-closeup.jpg",
+  "lights": [
+   {
+    "x": 1606,
+    "y": 707,
+    "r": 240,
+    "color": "#F09B3F",
+    "flicker": 0.22
+   },
+   {
+    "x": 313,
+    "y": 144,
+    "r": 240,
+    "color": "#F6BA45",
+    "flicker": 0.22
+   },
+   {
+    "x": 169,
+    "y": 462,
+    "r": 240,
+    "color": "#C67729",
+    "flicker": 0.22
+   },
+   {
+    "x": 142,
+    "y": 486,
+    "r": 240,
+    "color": "#DA822B",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "brewery-yard": {
+  "src": "plates/brewery-yard.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "workhouse": {
+  "src": "plates/workhouse.jpg",
+  "lights": [
+   {
+    "x": 248,
+    "y": 175,
+    "r": 240,
+    "color": "#ECA921",
+    "flicker": 0.12
+   },
+   {
+    "x": 1514,
+    "y": 778,
+    "r": 240,
+    "color": "#96631A",
+    "flicker": 0.12
+   },
+   {
+    "x": 68,
+    "y": 183,
+    "r": 221,
+    "color": "#C97F19",
+    "flicker": 0.12
+   },
+   {
+    "x": 1113,
+    "y": 692,
+    "r": 208,
+    "color": "#88561B",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "hampstead-cottage": {
+  "src": "plates/hampstead-cottage.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "boardroom-rafters": {
+  "src": "plates/boardroom-rafters.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "boardroom-window": {
+  "src": "plates/boardroom-window.jpg",
+  "lights": [
+   {
+    "x": 1147,
+    "y": 85,
+    "r": 240,
+    "color": "#B69567",
+    "flicker": 0.08
+   },
+   {
+    "x": 1073,
+    "y": 228,
+    "r": 240,
+    "color": "#A7885F",
+    "flicker": 0.08
+   },
+   {
+    "x": 1079,
+    "y": 666,
+    "r": 240,
+    "color": "#9D7549",
+    "flicker": 0.08
+   },
+   {
+    "x": 1306,
+    "y": 670,
+    "r": 240,
+    "color": "#9F7747",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "committee-room": {
+  "src": "plates/committee-room.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "snow-front-door": {
+  "src": "plates/snow-front-door.jpg",
+  "lights": [
+   {
+    "x": 1237,
+    "y": 206,
+    "r": 240,
+    "color": "#F3B225",
+    "flicker": 0.08
+   },
+   {
+    "x": 504,
+    "y": 118,
+    "r": 240,
+    "color": "#EEAD22",
+    "flicker": 0.08
+   },
+   {
+    "x": 720,
+    "y": 613,
+    "r": 240,
+    "color": "#D48823",
+    "flicker": 0.08
+   },
+   {
+    "x": 741,
+    "y": 346,
+    "r": 240,
+    "color": "#DC8D1E",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "thames-great-stink": {
+  "src": "plates/thames-great-stink.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pod-interior": {
+  "src": "plates/pod-interior.jpg",
+  "lights": [
+   {
+    "x": 224,
+    "y": 641,
+    "r": 240,
+    "color": "#DF8A29",
+    "flicker": 0.22
+   },
+   {
+    "x": 1242,
+    "y": 300,
+    "r": 240,
+    "color": "#D19C26",
+    "flicker": 0.22
+   },
+   {
+    "x": 260,
+    "y": 237,
+    "r": 240,
+    "color": "#DE8E29",
+    "flicker": 0.22
+   },
+   {
+    "x": 1017,
+    "y": 599,
+    "r": 240,
+    "color": "#D8701D",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "pod-interior-door-london": {
+  "src": "plates/pod-interior-door-london.jpg",
+  "lights": [
+   {
+    "x": 258,
+    "y": 640,
+    "r": 240,
+    "color": "#E08A27",
+    "flicker": 0.22
+   },
+   {
+    "x": 257,
+    "y": 239,
+    "r": 240,
+    "color": "#E4972B",
+    "flicker": 0.22
+   },
+   {
+    "x": 1820,
+    "y": 276,
+    "r": 240,
+    "color": "#CD9323",
+    "flicker": 0.22
+   },
+   {
+    "x": 981,
+    "y": 48,
+    "r": 240,
+    "color": "#F2BC40",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "gumbowie-tap-septic": {
+  "src": "plates/gumbowie-tap-septic.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "under-house": {
+  "src": "plates/under-house.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "bowls-green": {
+  "src": "plates/bowls-green.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "bowls-clubhouse-inside": {
+  "src": "plates/bowls-clubhouse-inside.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "bowls-kitchen": {
+  "src": "plates/bowls-kitchen.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "main-street": {
+  "src": "plates/main-street.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "clinic-outside": {
+  "src": "plates/clinic-outside.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "clinic-inside": {
+  "src": "plates/clinic-inside.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "jayden-house": {
+  "src": "plates/jayden-house.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "shed-inside": {
+  "src": "plates/shed-inside.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "yard-dawn": {
+  "src": "plates/yard-dawn.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "yard-rain": {
+  "src": "plates/yard-rain.jpg",
+  "lights": [
+   {
+    "x": 860,
+    "y": 179,
+    "r": 240,
+    "color": "#90604B",
+    "flicker": 0.08
+   },
+   {
+    "x": 1429,
+    "y": 471,
+    "r": 240,
+    "color": "#AA6745",
+    "flicker": 0.08
+   },
+   {
+    "x": 1706,
+    "y": 428,
+    "r": 240,
+    "color": "#BE6E40",
+    "flicker": 0.08
+   },
+   {
+    "x": 1181,
+    "y": 117,
+    "r": 240,
+    "color": "#D39384",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "verandah-night": {
+  "src": "plates/verandah-night.jpg",
+  "lights": [
+   {
+    "x": 383,
+    "y": 435,
+    "r": 240,
+    "color": "#F6B01D",
+    "flicker": 0.22
+   },
+   {
+    "x": 395,
+    "y": 602,
+    "r": 240,
+    "color": "#F3A817",
+    "flicker": 0.22
+   },
+   {
+    "x": 1797,
+    "y": 487,
+    "r": 240,
+    "color": "#DE8332",
+    "flicker": 0.22
+   },
+   {
+    "x": 719,
+    "y": 671,
+    "r": 240,
+    "color": "#D17422",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "micro-throat": {
+  "src": "plates/micro-throat.jpg",
+  "lights": [
+   {
+    "x": 1505,
+    "y": 479,
+    "r": 240,
+    "color": "#F56C23",
+    "flicker": 0.08
+   },
+   {
+    "x": 356,
+    "y": 309,
+    "r": 240,
+    "color": "#F05C2B",
+    "flicker": 0.08
+   },
+   {
+    "x": 1374,
+    "y": 370,
+    "r": 240,
+    "color": "#F06F26",
+    "flicker": 0.08
+   },
+   {
+    "x": 1028,
+    "y": 283,
+    "r": 240,
+    "color": "#EB6821",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-skin": {
+  "src": "plates/micro-skin.jpg",
+  "lights": [
+   {
+    "x": 1315,
+    "y": 488,
+    "r": 240,
+    "color": "#EC7A22",
+    "flicker": 0.08
+   },
+   {
+    "x": 1765,
+    "y": 215,
+    "r": 240,
+    "color": "#EF862A",
+    "flicker": 0.08
+   },
+   {
+    "x": 977,
+    "y": 472,
+    "r": 240,
+    "color": "#EA6B24",
+    "flicker": 0.08
+   },
+   {
+    "x": 1631,
+    "y": 392,
+    "r": 240,
+    "color": "#F28929",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-lung": {
+  "src": "plates/micro-lung.jpg",
+  "lights": [
+   {
+    "x": 1570,
+    "y": 279,
+    "r": 240,
+    "color": "#F3953E",
+    "flicker": 0.08
+   },
+   {
+    "x": 1391,
+    "y": 420,
+    "r": 240,
+    "color": "#EC893A",
+    "flicker": 0.08
+   },
+   {
+    "x": 1455,
+    "y": 445,
+    "r": 240,
+    "color": "#F89A48",
+    "flicker": 0.08
+   },
+   {
+    "x": 696,
+    "y": 379,
+    "r": 240,
+    "color": "#E67E3A",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-petri": {
+  "src": "plates/micro-petri.jpg",
+  "lights": [
+   {
+    "x": 1529,
+    "y": 141,
+    "r": 240,
+    "color": "#C8AB47",
+    "flicker": 0.08
+   },
+   {
+    "x": 1627,
+    "y": 528,
+    "r": 240,
+    "color": "#EFB43E",
+    "flicker": 0.08
+   },
+   {
+    "x": 1593,
+    "y": 374,
+    "r": 240,
+    "color": "#DAB247",
+    "flicker": 0.08
+   },
+   {
+    "x": 1350,
+    "y": 310,
+    "r": 240,
+    "color": "#E5B443",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-soil": {
+  "src": "plates/micro-soil.jpg",
+  "lights": [
+   {
+    "x": 1625,
+    "y": 344,
+    "r": 240,
+    "color": "#E46915",
+    "flicker": 0.08
+   },
+   {
+    "x": 326,
+    "y": 190,
+    "r": 240,
+    "color": "#EF5E12",
+    "flicker": 0.08
+   },
+   {
+    "x": 407,
+    "y": 308,
+    "r": 240,
+    "color": "#DF5610",
+    "flicker": 0.08
+   },
+   {
+    "x": 1274,
+    "y": 23,
+    "r": 204,
+    "color": "#E3670F",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-wanted-wall": {
+  "src": "plates/micro-wanted-wall.jpg",
+  "lights": [
+   {
+    "x": 302,
+    "y": 181,
+    "r": 240,
+    "color": "#F4B734",
+    "flicker": 0.08
+   },
+   {
+    "x": 1481,
+    "y": 368,
+    "r": 240,
+    "color": "#F0A42B",
+    "flicker": 0.08
+   },
+   {
+    "x": 287,
+    "y": 278,
+    "r": 225,
+    "color": "#F6A320",
+    "flicker": 0.08
+   },
+   {
+    "x": 1747,
+    "y": 482,
+    "r": 210,
+    "color": "#F29C25",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "pouilly-field": {
+  "src": "plates/pouilly-field.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pasteur-lab": {
+  "src": "plates/pasteur-lab.jpg",
+  "lights": [
+   {
+    "x": 1186,
+    "y": 379,
+    "r": 240,
+    "color": "#D58846",
+    "flicker": 0.12
+   },
+   {
+    "x": 1800,
+    "y": 382,
+    "r": 240,
+    "color": "#E7984D",
+    "flicker": 0.12
+   },
+   {
+    "x": 959,
+    "y": 135,
+    "r": 240,
+    "color": "#C98051",
+    "flicker": 0.12
+   },
+   {
+    "x": 1862,
+    "y": 527,
+    "r": 240,
+    "color": "#D18142",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "koch-lab": {
+  "src": "plates/koch-lab.jpg",
+  "lights": [
+   {
+    "x": 1735,
+    "y": 551,
+    "r": 240,
+    "color": "#B88960",
+    "flicker": 0.12
+   },
+   {
+    "x": 1818,
+    "y": 442,
+    "r": 240,
+    "color": "#A58A67",
+    "flicker": 0.12
+   },
+   {
+    "x": 1300,
+    "y": 499,
+    "r": 240,
+    "color": "#C9935C",
+    "flicker": 0.12
+   },
+   {
+    "x": 1437,
+    "y": 527,
+    "r": 240,
+    "color": "#DCA368",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "oxford-lab-1941": {
+  "src": "plates/oxford-lab-1941.jpg",
+  "lights": [
+   {
+    "x": 685,
+    "y": 516,
+    "r": 240,
+    "color": "#DD9442",
+    "flicker": 0.12
+   },
+   {
+    "x": 96,
+    "y": 67,
+    "r": 240,
+    "color": "#E29E59",
+    "flicker": 0.12
+   },
+   {
+    "x": 357,
+    "y": 479,
+    "r": 240,
+    "color": "#D98231",
+    "flicker": 0.12
+   },
+   {
+    "x": 157,
+    "y": 198,
+    "r": 240,
+    "color": "#EAA544",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "radcliffe-ward": {
+  "src": "plates/radcliffe-ward.jpg",
+  "lights": [
+   {
+    "x": 1615,
+    "y": 648,
+    "r": 240,
+    "color": "#ECB36A",
+    "flicker": 0.12
+   },
+   {
+    "x": 1704,
+    "y": 584,
+    "r": 240,
+    "color": "#F0B56D",
+    "flicker": 0.12
+   },
+   {
+    "x": 1393,
+    "y": 666,
+    "r": 240,
+    "color": "#D89446",
+    "flicker": 0.12
+   },
+   {
+    "x": 1268,
+    "y": 590,
+    "r": 240,
+    "color": "#E6AA66",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "fleming-lab": {
+  "src": "plates/fleming-lab.jpg",
+  "lights": [
+   {
+    "x": 1599,
+    "y": 460,
+    "r": 240,
+    "color": "#D78B48",
+    "flicker": 0.12
+   },
+   {
+    "x": 1134,
+    "y": 440,
+    "r": 240,
+    "color": "#E58D3D",
+    "flicker": 0.12
+   },
+   {
+    "x": 1641,
+    "y": 170,
+    "r": 240,
+    "color": "#EEB041",
+    "flicker": 0.12
+   },
+   {
+    "x": 1200,
+    "y": 338,
+    "r": 240,
+    "color": "#DB863B",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "somali-village": {
+  "src": "plates/somali-village.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "lagos-hospital": {
+  "src": "plates/lagos-hospital.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "lane-gate": {
+  "src": "plates/lane-gate.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "chantry-study": {
+  "src": "plates/chantry-study.jpg",
+  "lights": [
+   {
+    "x": 1784,
+    "y": 115,
+    "r": 240,
+    "color": "#EEC179",
+    "flicker": 0.22
+   },
+   {
+    "x": 1615,
+    "y": 140,
+    "r": 240,
+    "color": "#E5B25D",
+    "flicker": 0.22
+   },
+   {
+    "x": 1703,
+    "y": 137,
+    "r": 240,
+    "color": "#EABB74",
+    "flicker": 0.22
+   },
+   {
+    "x": 1770,
+    "y": 220,
+    "r": 240,
+    "color": "#EABA70",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "chantry-study-summer": {
+  "src": "plates/chantry-study-summer.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "dairy": {
+  "src": "plates/dairy.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "royal-society": {
+  "src": "plates/royal-society.jpg",
+  "lights": [
+   {
+    "x": 158,
+    "y": 172,
+    "r": 240,
+    "color": "#DB965E",
+    "flicker": 0.22
+   },
+   {
+    "x": 165,
+    "y": 338,
+    "r": 240,
+    "color": "#EAA75A",
+    "flicker": 0.22
+   },
+   {
+    "x": 198,
+    "y": 45,
+    "r": 240,
+    "color": "#C98A61",
+    "flicker": 0.22
+   },
+   {
+    "x": 110,
+    "y": 475,
+    "r": 240,
+    "color": "#E8A947",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "print-shop": {
+  "src": "plates/print-shop.jpg",
+  "lights": [
+   {
+    "x": 1768,
+    "y": 390,
+    "r": 240,
+    "color": "#F0BB50",
+    "flicker": 0.12
+   },
+   {
+    "x": 1634,
+    "y": 391,
+    "r": 240,
+    "color": "#EAB253",
+    "flicker": 0.12
+   },
+   {
+    "x": 1761,
+    "y": 306,
+    "r": 240,
+    "color": "#F7C851",
+    "flicker": 0.12
+   },
+   {
+    "x": 1657,
+    "y": 497,
+    "r": 240,
+    "color": "#D38841",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "dorset-field": {
+  "src": "plates/dorset-field.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "hospital-1980s": {
+  "src": "plates/hospital-1980s.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "gumbowie-fence": {
+  "src": "plates/gumbowie-fence.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
  }
 }

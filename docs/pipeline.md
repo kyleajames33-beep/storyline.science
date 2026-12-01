@@ -218,3 +218,39 @@ For a selected standing action, `--fix-mild` tries small scale and position
 corrections toward its median height and foot position. It skips major drift
 and any transform that would clip the cut canvas. Compare the paired rows in
 `docs/art/wobble-fixed.jpg`. The derived PNGs go to `public/motion-fixed/`.
+## 11. Science kit
+
+Open **Reusable Inserts → Science → ScienceKitDemo** in Remotion Studio. It plays all nine
+beats at 1920 × 1080, 30 fps, with seven seconds per beat. Import the components from
+`src/science/kit` and wrap each one in a `Sequence` for a shot. Set
+`durationInFrames` to the sequence length to retime the animation. When omitted,
+the animation uses seven seconds at the current frame rate. Pass text or a React node
+to `caption` to fill the shared lower caption slot.
+
+```tsx
+<Sequence from={start} durationInFrames={180}>
+  <TimelineJump durationInFrames={180} fromYear={1683} toYear={1865}
+    fromPlace="Delft" toPlace="Glasgow" caption="182 years later." />
+</Sequence>
+```
+
+| Component | Shot controls |
+| --- | --- |
+| `MicroZoom` | `worldPlate`, `microPlate`, `focus` (source point), `germ`, `action` |
+| `GermSpread` | `germ` (bacteria), `surfacePlate`, `locations` (one point per bacterium in birth order), `action` |
+| `WantedPosterWall` | `wanted` (up to five specimens), `match`, `wallPlate`, `memoryAction` |
+| `AntibodySwarm` | `germ`, `microPlate`, `germAction`, `swarmAction`, `antibodyCount` |
+| `RingVaccination` | `caseAt`, `ringSize` (horizontal and vertical radii), `contacts` (count), `mapPlate` |
+| `ContactTrace` | `contacts` (root first, each next node refers to an earlier parent by index), `mapPlate` |
+| `FeedBagMap` | `houseAt`, `otherMarks`, `mapPlate` |
+| `WallBreaker` | `dishPlate`, `mouldAction` |
+| `TimelineJump` | `fromYear`, `toYear`, `fromPlace`, `toPlace`, `fromPlate`, `toPlate` |
+
+Coordinates use the 1920 × 1080 stage. Plate and action names refer to the existing
+manifests. The kit uses bundled art when available and supplies drawn stand-ins for
+missing art. For the finale's pod-door version of `FeedBagMap`, use the `verandah-feedbag-topdown`
+plate and set `houseAt` to the painted door's position. The diagrams are story illustrations.
+
+```bash
+npx remotion still src/index.ts ScienceKitDemo out/wanted-poster.png --frame=589 --scale=0.5
+```

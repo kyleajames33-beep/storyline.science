@@ -1,0 +1,794 @@
+[
+ {
+  "n": 2601,
+  "who": "des-mate",
+  "action": "twoshot-des-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate (she is a head and a half taller than him) on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for DES: he explains something with total confidence, one hand chopping the air then opening palm-up, hat brim bobbing, moustache twitching; Mate listens with polite small nods, canopy dipping in time, notebook held ready at her chest. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2602,
+  "who": "des-mate",
+  "action": "twoshot-mate-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for MATE (no mouth): she makes precise little twig-hand gestures, canopy rustling in rhythm, eyes bright and earnest; Des listens, hands on hips, head tilting slowly, eyebrows doing the work of not understanding. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2603,
+  "who": "des-mate",
+  "action": "twoshot-listen",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Hold loop for a pause in conversation: both just breathing, Des shifts his weight once and scratches his neck, Mate's canopy sways and she blinks once. Nobody talks. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2604,
+  "who": "des-jayden",
+  "action": "twoshot-des-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Jayden (a little shorter than Des) on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for DES: chatty, a pointing finger that wanders, a little shrug at the end of each phrase; Jayden listens with arms folded, one eyebrow slowly rising, a tiny patient smirk. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2605,
+  "who": "des-jayden",
+  "action": "twoshot-jayden-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Jayden on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for JAYDEN: easy, confident gestures, one open hand explaining, a small nod to make the point; Des listens, hat pushed back, nodding along a fraction too eagerly. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2606,
+  "who": "des-jayden",
+  "action": "twoshot-listen",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Jayden on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Hold loop for a pause: both breathing, Des rocks once on his heels, Jayden puts his hands in his pockets and glances away and back; one blink each at different times. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2607,
+  "who": "mate-jayden",
+  "action": "twoshot-mate-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Jayden on the LEFT facing right (three-quarter), Mate (a head and a half taller; she bends her canopy slightly toward him) on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for MATE (no mouth): formal twig-hand gestures, eyes earnest, canopy rustling; Jayden listens with his head tipped back to look up at her, a small amused grin. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2608,
+  "who": "mate-jayden",
+  "action": "twoshot-jayden-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Jayden on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Talking loop for JAYDEN: patient, kind explaining (he's teaching her how something human works), hands shaping the idea; Mate listens hard, leaning in, notebook up, writing a word now and then. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2609,
+  "who": "mate-jayden",
+  "action": "twoshot-listen",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Jayden on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Hold loop for a pause: Jayden breathing, weight on one leg, one blink; Mate's canopy sways gently, her eyes blink at a different moment, one leaf turns over. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2610,
+  "who": "des-craig",
+  "action": "twoshot-des-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot: Des on the LEFT crouched on his heels so his face is nearer Craig's level, facing right; Craig (a big square wombat, only knee-high to Des) sitting on the RIGHT facing left, feet fixed every frame. Talking loop for DES: confiding, man-to-wombat, one forearm on his knee, the other hand gesturing small; Craig listens perfectly still except one ear turning and one slow blink. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2611,
+  "who": "des-craig",
+  "action": "twoshot-craig-dry-line",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Same two-shot as the Des-crouching-to-Craig sheet: Des crouched on the LEFT, Craig sitting on the RIGHT. Frame 1: Des has just finished talking, expectant. Craig slowly lifts his head, delivers one dry line (mouth closed, a tiny jaw movement only), lowers his head again. Des freezes, blinks twice, then slowly looks at the viewer. Frame 12 is Des looking at the viewer, Craig neutral."
+ },
+ {
+  "n": 2612,
+  "who": "des-beryl",
+  "action": "twoshot-chat",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing three-quarter right with his left forearm held out level in front of him like a falconer; Beryl perched ON his forearm (her feet gripping his sleeve) facing back toward his face, so they talk face to face at close range. Conversation loop, they take turns: Des talks (nods, eyebrows up), then Beryl talks (nervous head-bobs, one wing flick); his arm dips very slightly under her when she shuffles. Mouths and beak closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2613,
+  "who": "mate-beryl",
+  "action": "twoshot-chat",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Mate standing three-quarter right with one twig arm held out, Beryl perched on that twig arm facing Mate's eyes. Conversation loop, taking turns: Mate's eyes bright, canopy rustles as she 'talks'; then Beryl bobs and flicks a wing as she talks; the twig arm bends a little under Beryl's weight and springs back. Beak closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2614,
+  "who": "mate-craig",
+  "action": "twoshot-chat",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Mate on the LEFT sitting on the ground with her roots folded under her (like a sitting plant) so her eyes come closer to Craig's level, facing right; Craig sitting on the RIGHT facing left. Conversation loop: Mate 'talks' with small twig gestures and rustling leaves; Craig answers with one slow nod and a slow blink. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2615,
+  "who": "jayden-beryl",
+  "action": "shoulder-chat",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden standing three-quarter right, Beryl perched on his LEFT shoulder (feet gripping his sky-blue jersey). He turns his head toward her and they talk at close range, taking turns: Beryl's nervous head-bobs; Jayden's easy grin and small nod; she leans against his ear once for balance. Mouths and beak closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2616,
+  "who": "jayden-craig",
+  "action": "twoshot-chat",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden on the LEFT sitting cross-legged on the ground facing right, elbows on knees; Craig sitting on the RIGHT beside him, facing left. Easy conversation loop between mates: Jayden talks with one hand, Craig answers with one ear flick and one slow blink; Jayden nudges Craig's shoulder with his knuckles once, Craig rocks a fraction and settles. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2617,
+  "who": "beryl-craig",
+  "action": "twoshot-chat",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Beryl standing on the ground on the LEFT, facing right, right in front of Craig's nose; Craig sitting on the RIGHT facing left (he is bigger than her: her head reaches his eyes). Conversation loop: Beryl chatters, bobbing and hopping half a step; Craig answers with one slow blink and a single sniff that ruffles her chest feathers. Beak closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2618,
+  "who": "des-mate",
+  "action": "ots-on-mate-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Des's right shoulder; Des is seen from behind, large and cropped (back of head and hat brim and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Mate, further back, looking down at him faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Mate talks (no mouth) with twig-hand gestures and rustling canopy; Des's hat brim and shoulder shift slightly as he nods. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2619,
+  "who": "des-mate",
+  "action": "ots-on-des-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Mate's right shoulder; Mate is seen from behind, large and cropped (back of head (her leafy canopy) and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Des, looking up at her faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Des talks earnestly, hands gesturing at chest height, eyebrows busy; Mate's leaves in the foreground rustle a little. Mouth closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2620,
+  "who": "des-mate",
+  "action": "ots-on-mate-blooms",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Des's right shoulder; Des is seen from behind, large and cropped (back of head and hat brim and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Mate faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Reaction: Mate hears something wonderful: eyes widen, then soften into crescents, white gum blossoms pop open across her canopy one after another, leaves lift; Des's shoulder in the foreground lifts slightly (he's chuffed). Frame 12 she is settled and blooming."
+ },
+ {
+  "n": 2621,
+  "who": "des-mate",
+  "action": "ots-on-des-double-take",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Mate's right shoulder; Mate is seen from behind, large and cropped (back of head (her leafy canopy) and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Des faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Reaction: Des nods along, stops, then a big double-take: eyes pop, moustache bristles, hat jumps up a little off his head and lands; he stares up at her. Mouth closed. Frame 12 is the frozen stare."
+ },
+ {
+  "n": 2622,
+  "who": "des-jayden",
+  "action": "ots-on-jayden-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Des's right shoulder; Des is seen from behind, large and cropped (back of head and hat brim and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Jayden faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Jayden talks, calm and easy, one hand gesturing, a small nod; Des's foreground shoulder rises and falls as he breathes. Mouth closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2623,
+  "who": "des-jayden",
+  "action": "ots-on-des-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Jayden's right shoulder; Jayden is seen from behind, large and cropped (back of head (short dark hair) and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Des faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Des talks, confidently wrong, hand chopping the air, hat brim bobbing; Jayden's foreground head tilts once, sceptical. Mouth closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2624,
+  "who": "mate-jayden",
+  "action": "ots-on-jayden-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Mate's right shoulder; Mate is seen from behind, large and cropped (back of head (her leafy canopy) and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Jayden, looking up at her faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Jayden explains something patiently, hands shaping the idea, a kind grin; Mate's leaves in the foreground rustle as she nods. Mouth closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2625,
+  "who": "mate-jayden",
+  "action": "ots-on-mate-talks",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Over-the-shoulder shot: the camera is just behind Jayden's right shoulder; Jayden is seen from behind, large and cropped (back of head (short dark hair) and one shoulder filling the left third of the frame, cut off by the bottom edge), slightly soft; Mate, looking down at him faces the camera three-quarter, full upper body, sharp. Both fixed in place every frame. Loop: Mate talks (no mouth): precise twig gestures, notebook in the other hand, canopy rustling; Jayden's foreground head nods slowly once. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2626,
+  "who": "des-craig",
+  "action": "ots-on-des-from-craig",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Low over-the-shoulder shot from behind Craig: Craig's broad furry back, round ears and the gold glasses on his head fill the lower left of the frame (seen from behind, cropped by the bottom edge); Des stands beyond him looking DOWN at the camera, full figure, three-quarter, sharp. Loop: Des talks down to Craig, hands on knees, kindly; Craig's ears turn once. Mouth closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2627,
+  "who": "des-craig",
+  "action": "ots-on-craig-from-des",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. High over-the-shoulder shot from behind Des looking down: Des's shoulder, arm and hat brim fill the upper left of the frame (cropped by the edge); Craig sits below on the ground looking UP at the camera, three-quarter, sharp. Loop: Craig listens, one ear rotating, one slow blink, a small sniff. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2628,
+  "who": "des-mate",
+  "action": "walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Mate is on the far side (further from camera), Des nearer; her careful root-steps are slower and longer, his easy country walk shorter, so their feet fall out of step; her canopy bobs, his hat bobs. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2629,
+  "who": "des-jayden",
+  "action": "walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Jayden on the far side, Des nearer: Des's easy country walk, Jayden's relaxed teenage swagger, hands in pockets; they are roughly in step. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2630,
+  "who": "mate-jayden",
+  "action": "walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Mate on the far side, Jayden nearer: Jayden walks relaxed, glancing up at her once; Mate's slow root-steps. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2631,
+  "who": "des-craig",
+  "action": "walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Craig on the near side, low (knee-high), Des beyond him: Des shortens his stride to match; Craig's slow heavy waddle, ears bobbing. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2632,
+  "who": "jayden-craig",
+  "action": "walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Craig on the near side, low, Jayden beyond him: Jayden ambles, hands in pockets, looking down at Craig; Craig's steady heavy waddle. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2633,
+  "who": "des-mate",
+  "action": "walk-toward",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. FRONT VIEW: Des and Mate walking side by side TOWARD the viewer, walk cycle in place, one full stride each. Des on our left, Mate on our right (a head and a half taller). Des chatting, Mate's eyes on him. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2634,
+  "who": "des-jayden",
+  "action": "walk-toward",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. FRONT VIEW: Des and Jayden walking side by side TOWARD the viewer, walk cycle in place, one full stride each. Des on our left, Jayden on our right, hands in pockets. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2635,
+  "who": "des-jayden",
+  "action": "walk-talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Jayden on the far side, Des nearer: walk-and-talk: Des turns his head to Jayden and gestures with one hand while walking; Jayden glances back with a dry half-smile. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2636,
+  "who": "des-beryl",
+  "action": "hat-ride-idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing three-quarter right in his relaxed idle with Beryl perched on TOP of his hat (feet gripping the crown, brim dipped slightly under her). Loop: Des breathes and blinks; Beryl shifts her feet, looks left, looks right; when she shifts, his hat tilts a hair and he steadies it without thinking. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2637,
+  "who": "des-beryl",
+  "action": "hat-ride-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des walk cycle in place, three-quarter right, one full stride, Beryl riding on top of his hat: she bobs with every step a beat behind him (overlap), wings half-open for balance on the down-step, tail flicking. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2638,
+  "who": "des-beryl",
+  "action": "hat-ride-peer",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing, talking (mouth closed). Beryl, on top of his hat, leans further and further over the front of the brim to look at his face UPSIDE DOWN, her head appearing in front of his eyes; Des goes cross-eyed looking at her; she wobbles, flaps once, rights herself back on top. Frame 12 back to neutral."
+ },
+ {
+  "n": 2639,
+  "who": "jayden-beryl",
+  "action": "shoulder-ride-idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden standing three-quarter right, relaxed idle, hands in pockets, Beryl perched on his LEFT shoulder. Loop: they breathe at different rhythms; she fluffs once and settles; he blinks and glances at her. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2640,
+  "who": "jayden-beryl",
+  "action": "shoulder-ride-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden walk cycle in place, three-quarter right, one full stride, relaxed swagger, Beryl riding his LEFT shoulder: she sways on each step a beat late, gripping the jersey, one wing out for balance. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2641,
+  "who": "jayden-beryl",
+  "action": "shoulder-takeoff",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden standing, Beryl on his LEFT shoulder. She crouches (anticipation), launches upward and away to the upper right with two big wingbeats; her takeoff pushes his shoulder down and he ducks his head away from the wings, squints, then straightens and watches her go. Frame 12: Jayden alone, looking up right; Beryl just leaving the top right of the cell."
+ },
+ {
+  "n": 2642,
+  "who": "des-beryl",
+  "action": "hat-takeoff",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing, Beryl on top of his hat. She launches off upward to the right; the kick flips his hat up off his head; it spins in the air; Des fumbles, catches it against his chest, puts it back on, and gives the sky a small offended look. Frame 12 neutral, hat back on."
+ },
+ {
+  "n": 2643,
+  "who": "craig-beryl",
+  "action": "back-ride-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Craig walking, slow heavy waddle cycle in place, three-quarter right, one full stride, with Beryl riding on the middle of his broad back like a passenger, feet gripping his fur. She sways side to side with his waddle, perfectly content, eyes half closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2644,
+  "who": "craig-beryl",
+  "action": "back-ride-doze",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Craig lying on his belly, chin on his paws, dozing, Beryl perched on his back, also dozing, head tucked. Loop: his slow breathing lifts and lowers her; once her head dips, she jerks awake, looks around, settles again. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2645,
+  "who": "des-mate",
+  "action": "take-hand",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Mate, a bit unsure, slowly reaches down and wraps her twig fingers around Des's hand; Des looks down at their hands, surprised, eyebrows up; then he gives her hand a small kind squeeze and looks up at her with a soft grin; a single blossom opens on her canopy. Frame 12 holds hand in hand."
+ },
+ {
+  "n": 2646,
+  "who": "des-mate",
+  "action": "hand-in-hand-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Holding hands: Mate's twig fingers wrapped round Des's hand, arms swinging slightly between them; Mate on the far side, taller; her careful steps, his easy walk. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2647,
+  "who": "mate-craig",
+  "action": "lean-doze",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. HELD POSE LOOP that continues the end pose of the lean sheet (Mate sitting on the ground on the LEFT, trunk leaning sideways against the broad side of Craig, who sits on the RIGHT, three-quarter facing left). Both dozing: Craig's slow breathing gently lifts her; her leaves stir; one blossom closes and opens. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2648,
+  "who": "mate-craig",
+  "action": "lean-pat",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Mate sitting on the ground leaning against Craig's side (Craig on the RIGHT). She lifts one twig hand and pats the top of his head twice, carefully, as she has seen humans do with pets; Craig's eyes close slowly at the first pat, open at the second, and he gives her one long, deadpan look. Frame 12 back to leaning."
+ },
+ {
+  "n": 2649,
+  "who": "des-craig",
+  "action": "nudge-forward",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing three-quarter right, hesitating (hands clasped, leaning back); Craig behind him on the LEFT. Craig puts his head down and pushes into the back of Des's knees; Des's knees buckle, he stumbles one step forward, windmills an arm, steadies, looks back down at Craig, who is already sitting innocently. Frame 12 neutral."
+ },
+ {
+  "n": 2650,
+  "who": "jayden-craig",
+  "action": "nudge-attention",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden standing three-quarter right looking off right; Craig sits by his LEFT leg. Craig bumps his nose into Jayden's shin, twice; Jayden looks down, grins, crouches a little and scratches Craig behind the ear; Craig's eyes half close. Frame 12: Jayden straightening up, Craig content."
+ },
+ {
+  "n": 2651,
+  "who": "des-craig",
+  "action": "return-hat",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des standing three-quarter right WITHOUT his hat, looking around for it; Craig waddles in from the LEFT carrying Des's hat in his mouth by the brim. Des looks down, delighted, bends, takes the hat (a brief tug of war), puts it on, pats Craig's head once. Frame 12: Des upright, hat on; Craig sitting."
+ },
+ {
+  "n": 2652,
+  "who": "mate-craig",
+  "action": "rump-push",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Mate standing three-quarter right, hesitating with her roots dug in (leaves fluffed, nervous); Craig behind her on the LEFT turns and pushes his broad rump against the base of her trunk; she slides forward a root-step, then another, eyes wide; Craig sits down, job done. Frame 12: Mate one step further on, looking back at him."
+ },
+ {
+  "n": 2653,
+  "who": "jayden-craig",
+  "action": "lift-attempt",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden crouches, gets his arms under Craig's middle and tries to lift him: strains, knees bend, face screws up, Craig's feet leave the ground for one frame only; Jayden gives up and lets him down; Craig, unbothered throughout, slow-blinks. Jayden stands, hands on hips, breathing out. Mouths closed. Frame 12 neutral."
+ },
+ {
+  "n": 2654,
+  "who": "des-jayden",
+  "action": "side-hug",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Jayden on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Des steps in and throws an arm round Jayden's shoulders in a proud side-hug, gives him a gentle shake; Jayden rolls his eyes but grins and leans in for a beat; Des gives two pats on the back and lets go. Frame 12: both back to neutral, Jayden still grinning."
+ },
+ {
+  "n": 2655,
+  "who": "des-mate",
+  "action": "hug",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Mate wraps her branches round Des in a hug that is far too enthusiastic: leaves everywhere, his hat squashed down, feet briefly on tiptoe; he stands awkward, arms pinned, then frees one arm and pats her trunk twice; she lets go, blossoms open. Frame 12 neutral, Des's hat crooked."
+ },
+ {
+  "n": 2656,
+  "who": "mate-jayden",
+  "action": "hug",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Jayden on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. A real, quiet hug: Jayden steps in and hugs Mate round her trunk; she bends her canopy down over him like shelter, her twig arms around his back, eyes closed, a few blossoms opening; they hold it, then part with a small smile. Frame 12 standing apart, warm."
+ },
+ {
+  "n": 2657,
+  "who": "des-craig",
+  "action": "hug",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des kneels on one knee on the LEFT and hugs Craig (sitting on the RIGHT) round his neck, cheek pressed to Craig's head; Craig endures it with perfect stillness, eyes going slowly half closed, then one slow blink (he secretly likes it); Des lets go and pats him. Frame 12 Des kneeling back, Craig neutral."
+ },
+ {
+  "n": 2658,
+  "who": "mate-beryl",
+  "action": "nestle",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Mate standing three-quarter right; Beryl flutters into her canopy and snuggles down into the leaves like a nest, only her head and tail showing; Mate's eyes soften into crescents and white blossoms open around Beryl one by one. Frame 12: Beryl nestled, Mate blooming."
+ },
+ {
+  "n": 2659,
+  "who": "group",
+  "action": "crew-group-hug",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, three-quarter right: Des pulls Jayden into a hug, Mate wraps her branches round both of them, Craig leans his whole weight against their legs, Beryl drops onto the top of the pile and spreads her wings over them. A long held squeeze, a little sway, then they ease apart. Frame 12: standing close, all smiling."
+ },
+ {
+  "n": 2660,
+  "who": "des-jayden",
+  "action": "high-five",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Jayden on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Jayden lifts a hand for a high five; Des winds up far too big, swings, and the palms meet with a clear, satisfying contact in frame 7 (both hands flatten a little); Des shakes his stinging hand, grinning; Jayden laughs. Frame 12 neutral."
+ },
+ {
+  "n": 2661,
+  "who": "mate-jayden",
+  "action": "fist-bump",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Jayden on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Jayden offers a fist; Mate studies it, carefully curls her twig fingers into a knobbly fist and bumps it (contact in frame 6); Jayden pulls back and opens his fingers ('explode'); a beat later she copies, and her twig fingers spring open like a blossom, a little burst of white petals. Frame 12 both pleased."
+ },
+ {
+  "n": 2662,
+  "who": "des-mate",
+  "action": "high-five-wrong",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Mate on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. Des holds up his palm for a high five; Mate looks at it, takes his raised hand formally in her twig fingers and shakes it up and down three times like a diplomat; Des looks at the viewer, then shakes back. Frame 12 they let go."
+ },
+ {
+  "n": 2663,
+  "who": "jayden-beryl",
+  "action": "wing-five",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden standing three-quarter right, Beryl perched on his LEFT shoulder. He holds up his palm beside her; she looks at it, lifts one wing and taps her wingtip feathers against his palm (contact in frame 6), then fluffs up, delighted with herself; he grins. Frame 12 neutral."
+ },
+ {
+  "n": 2664,
+  "who": "jayden-craig",
+  "action": "paw-bump",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Jayden crouched on the LEFT facing right, holding his fist down low; Craig sitting on the RIGHT. Craig considers the fist for a long moment, then very slowly lifts one front paw and presses it to the fist (contact frame 8), lowers it; Jayden beams. Frame 12 neutral."
+ },
+ {
+  "n": 2665,
+  "who": "des-jayden",
+  "action": "des-grabs-collar",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Both three-quarter right, Des behind on the LEFT. Jayden steps forward toward something risky off right; Des's hand shoots out, grabs the back collar of his sky-blue jersey and hauls him back; the jersey stretches, Jayden's feet skid, arms flail once; he ends up back level with Des, turns to look at him. Frame 12 Des still holding the collar, both looking at each other."
+ },
+ {
+  "n": 2666,
+  "who": "des-jayden",
+  "action": "jayden-grabs-collar",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Both three-quarter right, Jayden behind on the LEFT. Des strides confidently toward something bad off right; Jayden grabs the back collar of his slate grey-blue shirt and pulls him back; Des tips back on his heels, hat slides over his eyes, arms out; he pushes the hat up and looks round sheepishly. Frame 12 Jayden letting go."
+ },
+ {
+  "n": 2667,
+  "who": "des-mate",
+  "action": "mate-hooks-collar",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Both three-quarter right, Mate behind on the LEFT. Des steps forward toward danger off right; Mate hooks one twig hand into his shirt collar and lifts him clean off the ground, legs still walking in the air for two frames; she sets him down gently behind her and gives a polite nod. Frame 12 Des standing, stunned."
+ },
+ {
+  "n": 2668,
+  "who": "des-craig",
+  "action": "sock-tug",
+  "view": "34R",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des three-quarter right about to step forward off right; Craig behind his LEFT leg takes the top of Des's grey sock in his teeth and holds on; Des's step stalls, the sock stretches long and comic, Des looks down, Craig looks up, unblinking; Des steps back and the sock snaps back. Frame 12 neutral."
+ },
+ {
+  "n": 2669,
+  "who": "group",
+  "action": "pod-pile-p1",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. The round-cornered riveted metal pod door frame (as in the pod-door REFERENCE plate, open, glowing pale light inside) is drawn in the CENTRE of every cell, same size and place every frame; it is just big enough for one adult. HERO SEQUENCE part 1 of 3, seen from the front-side, three-quarter right. All five crew try to go through the door at once: Des (hat first), Mate (canopy), Jayden (shoulder), Craig (low, head down) and Beryl (flapping above) converge and jam in the frame together; the frame is full of elbows, leaves and fur; everyone stops dead. Frame 12: the wedged pile, everyone frozen, eyes swivelling to each other."
+ },
+ {
+  "n": 2670,
+  "who": "group",
+  "action": "pod-pile-p2",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. The round-cornered riveted metal pod door frame (as in the pod-door REFERENCE plate, open, glowing pale light inside) is drawn in the CENTRE of every cell, same size and place every frame; it is just big enough for one adult. HERO SEQUENCE part 2 of 3: continues EXACTLY from the last frame of your saved image 2669: frame 1 here is the very next drawing after that frame. Still wedged: Des tries to back out and can't, Mate's leaves rustle, Jayden twists; then Craig, at the bottom, slowly lowers his head (anticipation), braces, and shoves forward. Everyone compresses; leaves fly; Beryl squeezes up tight. Frame 12: the moment just before they pop."
+ },
+ {
+  "n": 2671,
+  "who": "group",
+  "action": "pod-pile-p3",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. The round-cornered riveted metal pod door frame (as in the pod-door REFERENCE plate, open, glowing pale light inside) is drawn in the CENTRE of every cell, same size and place every frame; it is just big enough for one adult. HERO SEQUENCE part 3 of 3: continues EXACTLY from the last frame of your saved image 2670: frame 1 here is the very next drawing after that frame. They POP through the door in a tumble to the right: a rolling heap of crew landing on the floor in front of the door; Des's hat flies off and lands on Craig's head; Mate's canopy shakes out a shower of leaves; Beryl lands last on top of the heap, wings spread; final frames, a beat of stillness, Beryl folds her wings. Frame 12: the finished heap, everyone dazed."
+ },
+ {
+  "n": 2672,
+  "who": "group",
+  "action": "pod-tumble-out",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. FRONT VIEW: the whole crew tumbles OUT of an unseen doorway behind them toward the viewer: Des trips forward first, Jayden lands on him, Mate topples over the pair like a falling tree and catches herself with her twig arms, Craig rolls out between their legs, Beryl flaps out last and lands on Des's back. Frame 12: everyone in a heap looking up at the viewer."
+ },
+ {
+  "n": 2673,
+  "who": "des-mate",
+  "action": "after-you",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Des on the RIGHT holding an unseen door open with one hand (do NOT draw the door), Mate on the LEFT facing him. He bows and gestures 'after you'; she bows back formally; he bows again lower; she bows lower; both are now bowing deeply; they both straighten up at the same time and both step forward together and bump. Frame 12 both stopped, looking at each other."
+ },
+ {
+  "n": 2674,
+  "who": "group",
+  "action": "crew-gasp-front",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. FRONT VIEW facing the viewer: all gasp together at something just behind the camera: anticipation dip, then heads snap back, eyes wide; Des's hat jumps, Mate's leaves fluff out, Jayden's hands go to his head, Craig's eyes open fully, Beryl's crest shoots up. Frame 12 frozen staring."
+ },
+ {
+  "n": 2675,
+  "who": "group",
+  "action": "crew-laugh-front",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. FRONT VIEW: the crew crack up at once facing the viewer: Des wheezes with his head back, Jayden doubles over, Mate's eyes crescent and canopy shakes in bursts, Beryl's whole body bobs with the laugh, Craig does a single nose-huff. Each laughs on their own rhythm. Frame 12 settling, wiping eyes."
+ },
+ {
+  "n": 2676,
+  "who": "group",
+  "action": "crew-cheer",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: they cheer someone off to the right: arms up, Des waves his hat over his head, Jayden whistles with two fingers (mouth closed shape), Mate throws her twig arms up and bursts into blossom, Beryl flaps on Jayden's shoulder, Craig gives one bounce of his front paws. Frame 12 arms still up, winding down."
+ },
+ {
+  "n": 2677,
+  "who": "group",
+  "action": "crew-flinch",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: a loud bang off right: everybody flinches at once, then each in their own way: Des ducks and clamps his hat down, Jayden throws an arm up, Mate's leaves slam flat, Beryl leaps off Jayden's shoulder and back on, Craig only blinks. Then they slowly straighten and look at each other. Frame 12 neutral."
+ },
+ {
+  "n": 2678,
+  "who": "group",
+  "action": "crew-huddle-whisper",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. HELD HUDDLE LOOP (continues the end pose of the crew huddle sheet): three-quarter view from slightly above; Des, Mate and Jayden bent in a tight circle, heads together, Craig's head poking in between their legs, Beryl on Jayden's shoulder leaning in. Whispering loop: small head turns from one to the next, Des's hat brim bumps Mate's canopy, nods. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2679,
+  "who": "group",
+  "action": "crew-huddle-break",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Starting in the tight huddle (heads together, as the huddle sheet ends): they break apart all at once, straighten, and turn in unison to face the viewer with determined faces, Des tugs his hat brim down, Jayden nods, Mate's leaves lift, Beryl puffs up, Craig sits up straight. Frame 12: the five in a row facing the viewer, ready."
+ },
+ {
+  "n": 2680,
+  "who": "group",
+  "action": "crew-look-up",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: the crew notice something ENORMOUS above them: heads tilt back further and further in a slow ripple from left to right, mouths fall open (closed is fine for Mate), Des's hat slides off the back of his head and he catches it without looking. Frame 12 all staring straight up."
+ },
+ {
+  "n": 2681,
+  "who": "group",
+  "action": "crew-recoil-smell",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: a terrible smell reaches them from the right: Craig's nose twitches first, then Beryl's eyes water, then Jayden pulls his jersey over his nose, Des's moustache curls and he fans with his hat, Mate's leaves curl inward. They lean away together. Frame 12 leaning back, faces screwed up."
+ },
+ {
+  "n": 2682,
+  "who": "group",
+  "action": "crew-freeze-shush",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: Jayden suddenly lifts a finger to his lips; everyone freezes mid-movement (Des on one foot, Mate mid-rustle, Beryl's wing half up), eyes swivelling right to listen, holding still, very still; then they let out a breath and lower slowly. Frame 12 neutral but tense."
+ },
+ {
+  "n": 2683,
+  "who": "group",
+  "action": "crew-back-away",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: something menacing approaches from the right; the crew back away slowly in step (feet sliding back each frame but kept in place like a treadmill), Des's arm out in front of Jayden protectively, Mate's leaves fluffed, Beryl ducking behind Jayden's head, Craig shuffling backwards. Frame 12 still facing it, tense."
+ },
+ {
+  "n": 2684,
+  "who": "group",
+  "action": "crew-sad",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: a quiet, sad moment: heads bow slowly one after another, Des takes off his hat and holds it to his chest, Jayden's hands go into his pockets, Mate's leaves droop cluster by cluster, Beryl's crest flattens, Craig's chin sinks. Hold. Frame 12 all still."
+ },
+ {
+  "n": 2685,
+  "who": "group",
+  "action": "crew-wave-goodbye",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. FRONT VIEW: waving goodbye to the viewer: Des waves his hat, Jayden a casual two-finger salute, Mate a too-formal royal wave with a blossom opening, Beryl a wing wave, Craig lifts one paw a tiny bit. Each waves twice in their own rhythm. Frame 12 arms coming down."
+ },
+ {
+  "n": 2686,
+  "who": "group",
+  "action": "crew-listen",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right: the crew listening attentively to someone off right: Des hands on hips nodding slowly, Jayden arms folded, Mate notebook up and writing, Beryl head tilting, Craig one ear turning. Small offset movements so nobody moves in sync. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2687,
+  "who": "group",
+  "action": "crew-run",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW running together to the right, run cycle in place, one full stride: Des gangly and flat-footed holding his hat on, Jayden fast and athletic, Mate's long root-strides with canopy streaming, Craig a surprisingly fast wombat trot at the front, Beryl flapping just above Des's hat. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2688,
+  "who": "group",
+  "action": "crew-turn-to-camera",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. WHOLE CREW, the five together: Des, Mate (tallest), Jayden, Craig sitting on the ground in front, Beryl perched on Jayden's shoulder. Three-quarter right, looking off right at something absurd; then, one after another from left to right, each slowly turns their head to look straight at the viewer, deadpan; Craig last and slowest. Hold. Frame 12 all five staring at the viewer."
+ },
+ {
+  "n": 2689,
+  "who": "des-semmelweis",
+  "action": "handshake-p1",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Dr Ignaz Semmelweis (as his REFERENCE: dark frock coat, cravat, tired intense eyes) on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. HERO SEQUENCE part 1 of 2. Des beams, grabs Semmelweis's hand and pumps it enthusiastically, up-down, up-down; Semmelweis is rigid, eyes lowering slowly to the hand Des is shaking. Frame 12: Des mid-pump, still beaming; Semmelweis staring at their joined hands."
+ },
+ {
+  "n": 2690,
+  "who": "des-semmelweis",
+  "action": "handshake-p2",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Two-shot, face to face: Des on the LEFT facing right (three-quarter), Semmelweis on the RIGHT facing left (three-quarter), about one arm's length apart, both full figure, feet fixed in the same spot every frame. HERO SEQUENCE part 2 of 2: continues EXACTLY from the last frame of your saved image 2689: frame 1 here is the very next drawing after that frame. Semmelweis slowly withdraws his hand, holds it away from himself and stares at it; then turns, stern, and points firmly off to the right (toward the wash basin); Des looks at his own palm, sniffs it, winces, and nods meekly. Frame 12: Semmelweis still pointing, Des heading right."
+ },
+ {
+  "n": 2691,
+  "who": "mate-anna",
+  "action": "bedside",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Anna (as her REFERENCE, a young mother in a white nightgown) lying back on pillows in a plain iron hospital bed with white sheets (draw the bed, same in every frame), on the RIGHT; Mate kneels down on the LEFT beside the bed, her canopy bent low so her eyes are near Anna's. Anna, tired and pale but kind, slowly reaches out and touches one of Mate's leaves; Mate's eyes soften; a single white blossom opens where Anna touched. Gentle, never sad-gruesome. Frame 12 held."
+ },
+ {
+  "n": 2692,
+  "who": "mate-anna",
+  "action": "baby-show",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Same bed set-up: Anna in the iron hospital bed on the RIGHT, cradling her swaddled baby (only a bundle of white cloth and a tiny face); Mate standing on the LEFT. Anna tilts the bundle toward Mate; Mate leans down slowly, eyes growing huge with wonder, leaves lifting, blossoms opening; Anna smiles, tired and proud. Frame 12 held."
+ },
+ {
+  "n": 2693,
+  "who": "crew-snow",
+  "action": "map-crowd",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Dr John Snow (as his REFERENCE) sitting at a plain wooden table, three-quarter right, his hand-drawn street map of Soho spread in front of him (the map is streets drawn as lines with small black bars stacked along them; NO letters or words). Des, Mate and Jayden crowd round behind and beside him leaning over his shoulders, Beryl on Jayden's shoulder craning, Craig's head and front paws up on the table edge. Loop: Snow traces a street with his finger; heads follow the finger; Mate leans closer; Snow doesn't mind. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2694,
+  "who": "crew-snow",
+  "action": "map-point",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Same set-up: Snow at the table with the map, the crew crowded round him. Snow lifts one finger, pauses (anticipation) and taps the one spot where the black bars are thickest (the pump); every head leans in at once; a beat; then they all look up at each other, then at Snow, who looks up calmly. Frame 12 held."
+ },
+ {
+  "n": 2695,
+  "who": "jayden-lizzie",
+  "action": "bucket-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Walking side by side, walk cycle in place (treadmill), one full stride for each, both facing right, three-quarter. Lizzie (as her REFERENCE: a young girl, 1854 Soho, bonnet, shawl, plain dress, about two-thirds Jayden's height) on the near side skipping along beside Jayden, who carries her heavy wooden bucket in one hand on the far side, leaning a little against the weight; she chatters up at him, he grins down. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2696,
+  "who": "jayden-lizzie",
+  "action": "twoshot-talk",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Lizzie (REFERENCE) standing on the RIGHT facing left; Jayden on the LEFT crouched on his heels to her height, facing right. Talking loop for LIZZIE: she chatters, counting on her fingers, bonnet bobbing; Jayden listens, forearms on knees, nodding and grinning. Mouths closed. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2697,
+  "who": "beryl-jenner",
+  "action": "bow-exchange",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Dr Edward Jenner (as his model sheet: country doctor and keen naturalist, 1796) standing on the RIGHT, three-quarter left; Beryl perched on a plain wooden fence rail on the LEFT at his chest height (draw the rail, same every frame). Beryl bows to him, compulsively, three times; Jenner, fascinated as a bird man, bows back gravely; then he offers one finger like a perch; she hesitates, then hops onto it; he lifts her a little to look closer, delighted. Frame 12 held, Beryl on his finger."
+ },
+ {
+  "n": 2698,
+  "who": "des-florey",
+  "action": "night-watch",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Night, two plain wooden stools side by side, both three-quarter right: Des on the LEFT stool, Professor Howard Florey (as his model sheet, 1940, lab coat, Australian) on the RIGHT, both sitting with arms folded watching something off right. Understatement loop: almost nothing happens; Des glances at Florey, Florey glances at Des, a single slow nod each at different times, one shared sniff. Frame 12 flows into frame 1."
+ },
+ {
+  "n": 2699,
+  "who": "mate-adadevoh",
+  "action": "the-question",
+  "view": "wide",
+  "loop": false,
+  "desc": "ONE drawing per frame containing every named character together (never separate cut-outs pasted side by side): where they touch, they really touch, with weight. Dr Ameyo Adadevoh (as her model sheet: white coat, glasses, calm and dignified; draw her with full respect, warm likeness, never a caricature) standing on the RIGHT, three-quarter left, pulling on blue medical gloves; Mate on the LEFT stopped behind a strip of tape on the floor (draw only the tape line), a careful distance away. Mate asks her question (no mouth: a slow, careful tilt of the canopy, eyes very still); Adadevoh, not looking up, finishes the first glove, then the second, answers calmly, and lifts her eyes to Mate in one steady, kind look. Mate's leaves go quiet. Frame 12 held, both still. Serious and gentle, no humour."
+ }
+]

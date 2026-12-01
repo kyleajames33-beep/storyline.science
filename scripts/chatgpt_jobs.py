@@ -62,6 +62,8 @@ def write_job(num, slug, title, intro, items, show_rules=('motion', 'closeup', '
          "4. One image per item. Never put two items in one image."]
     if intro: L += ["", intro]
     if kinds & {'motion'}: L += ["", "ACTION SHEETS (items marked motion):", MOTION_RULES]
+    if any(i.get('who') == 'fx' or i.get('view') == 'fx' for i in items):
+        L += ["", "EFFECT SHEETS (items whose view is fx): these are not characters. Ignore 'same character in every frame' and 'neutral pose' above: draw the named effect changing naturally across the 12 cells, its source point (wick, spout, ground line, door edge) fixed in the same place in every cell, painterly hand-drawn shapes in the show style, transparent background, no airbrushed blur."]
     if kinds & {'closeup', 'mouths'}: L += ["", CLOSEUP_RULES]
     if kinds & {'model'}: L += ["", MODEL_RULES]
     if kinds & {'bg', 'art'}: L += ["", SET_RULES]
