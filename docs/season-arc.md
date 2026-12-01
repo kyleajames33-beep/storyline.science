@@ -71,3 +71,77 @@ the causes of disease can be used to prevent and manage the spread of disease").
 Gaps to decide on (Claude's suggestions, Proposed): homeostasis and non-infectious disease don't fit "Germ Wars".
 Either a second series about the body (e.g. insulin: Banting and Best's 1922 children's ward = endocrine system +
 non-infectious disease; Graeme Clark's bionic ear = nervous system + Aussie technology), or one or two specials.
+
+## Season 1 running order (Kyle: "Good", 2026-12-01)
+1. Semmelweis: wash your hands (Vienna 1847)
+2. Snow: the Broad Street pump (London 1854)
+3. Wildcard: a bug spreads through the Gumbowie bowls club; the crew use what they've learned
+4. Jenner: cowpox and James Phipps (1796)
+5. Pasteur: proving germs are real (vindicates Semmelweis)
+6. Wildcard: the door malfunctions and splits the crew between two eras
+7. Fleming and Florey: penicillin, with an Aussie hero
+8. Finale: Mate catches Strep
+The finale's toolkit then arrives in order: hygiene, find the source, immunity, proof, antibiotics.
+
+## Every episode its own flavour (Kyle liked it, 2026-12-01)
+Same door, different genre, and a different crew member in the spotlight each time. Options per episode (Kyle compares):
+| Ep | Option A | Option B | Option C | Status |
+|---|---|---|---|---|
+| 1 Semmelweis | Tragedy: the man nobody believed | | | In script |
+| 2 Snow | **Detective story with a map; Craig the quiet sleuth** | Siege: London under attack, Snow the lone defender | Courtroom: Snow vs the Board, the pump handle as evidence | **Decided: map detective** |
+| 4 Jenner | **The dare: Jayden's episode, horrified a doctor is testing on a kid** | Gossip: Mate and Beryl overhear milkmaids' chatter that's really science | Outsider's revenge: Benjamin Jesty did it first and got no credit | **Decided: the dare** |
+| 5 Pasteur | Race against the clock (the rabies boy) | Rivalry: Pasteur vs Koch | **Showdown: the public sheep experiment** | **Decided: C with a thread of B** |
+| 7 Fleming/Florey | Heist comedy: the crew ruin then save the mouldy dish, then rush to make enough | Happy accident: a messy lab saves the world (very Des) | **Wartime race: Florey's Oxford team making penicillin in bedpans and milk churns** | **Decided: wartime race** |
+
+### Ep5 Pasteur (Decided 2026-12-01, Kyle)
+The **sheep showdown**: Pasteur bets his reputation on a public anthrax vaccine trial in front of a crowd, with a
+running thread of his **rivalry with Robert Koch**, because Koch (and Koch's postulates) matter for HSC Biology
+Module 7. Facts to check before scripting: Pouilly-le-Fort, May–June 1881, about 50 sheep (plus some cattle and
+goats), half vaccinated, all then given anthrax; the vaccinated lived and the rest died, with journalists watching.
+Koch had shown in 1876 that a bacterium causes anthrax; the two clashed publicly (Franco-Prussian War bitterness) and
+Koch attacked Pasteur's vaccine work. Possible twist: historians later found from Pasteur's private notebooks that he
+quietly used a rival's chemical method to make the vaccine rather than his own. A swan-neck flask beat could open the
+episode (germ theory proof, also in Module 7).
+
+### Ep7 Fleming/Florey (Decided 2026-12-01, Kyle)
+The **wartime race**: Florey (Australian) and Chain's Oxford team trying to make enough penicillin during World War II.
+Centrepiece: **Albert Alexander** (1941), an Oxford policeman with a terrible infection (usually said to have started
+from a rose-thorn scratch; some historians doubt that detail). Penicillin pulls him back within days; they're so short
+they recover it from his urine to reuse; it runs out, and he relapses and dies. Kyle asked if it's too mature; agreed to
+keep it, handled with care: no deathbed, the recovery and the cheers, then the empty bottle, then Mate quietly writing.
+The loss happens off-screen, and it drives the second half (they need to make it by the tonne). Facts to check before
+scripting.
+
+### Typhoid Mary joins Germ Wars (Decided 2026-12-01, Kyle: "Let's do that one for sure")
+Mary Mallon, a healthy cook in early-1900s New York who spread typhoid without ever feeling sick and refused to believe
+it. Teaches carriers (asymptomatic infection). Also an injustice story: an Irish immigrant woman isolated on an island
+for decades, while other carriers went free. Where it goes: still to decide (a 9th episode, or folded into the Ep3
+bowls-club wildcard).
+
+## Season 1 is 10 episodes (Decided 2026-12-01, Kyle: "Yeah, cool")
+Two extra slots, both Kyle's picks: **Ebola 2014** (Dr Ameyo Adadevoh in Lagos, who refused to let a man with Ebola
+leave hospital, which contained the outbreak; she caught it and died: a hero story, recent, handle with care) and **the
+hunt that wiped out smallpox** (the follow-on to Jenner; the only human disease ever eradicated). Facts to check.
+**Line-up locked (Kyle: "we're good with the ten")**; running order below (adjustable):
+1 Semmelweis · 2 Snow · 3 Typhoid Mary at the bowls club (wildcard) · 4 Jenner · 5 Pasteur's sheep showdown ·
+6 door malfunction (wildcard) · 7 Florey's wartime penicillin · 8 smallpox eradication · 9 Ebola · 10 finale: Mate and Strep.
+Also from the session (Proposed): the Dancing Plague of 1518 as a Short; rabies (Pasteur's boy, Joseph Meister) as a
+cold open or Short; the 1918 flu "maybe" (Kyle).
+
+## A later germs season (Kyle, 2026-12-01)
+Season 1 stays at the 10 above. If there's a second disease season, it can take the big ones left over: COVID, plague
+(the Sydney 1900 outbreak as the Aussie way into the Black Death), the 1918 "Spanish" flu, tuberculosis, Legionnaires'
+(Philadelphia 1976 / Melbourne Aquarium 2000), plus Walter Reed, Elizabeth Kenny and Hendra once fact-checked.
+
+## Genres for the last three (Decided 2026-12-01, Kyle: "Yeah, good")
+| Ep | Genre |
+|---|---|
+| 6 Door malfunction (wildcard) | Split-screen farce: the crew stuck in two eras at once |
+| 8 Smallpox eradication | Manhunt: vaccinators racing village to village to trap the last case |
+| 9 Ebola | A hero's last stand: Dr Ameyo Adadevoh blocking the hospital door. A real person who died recently: tell it with respect, no jokes at her expense |
+
+Notes from the same call:
+- Ep4 correction: James Phipps was 8, younger than Jayden, so Jayden watches a doctor expose a little kid to smallpox.
+- Self-experimenters (Kyle asked): Jenner didn't test on himself. Max von Pettenkofer drank cholera in 1892 to prove
+  Koch wrong and only got mildly sick: a possible beat in the Pasteur/Koch thread (to check). Barry Marshall drinking
+  bacteria (1984) stays the top pick for a later germs season.

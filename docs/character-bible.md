@@ -35,9 +35,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   mattering ever since. It mirrors the show's theme: Des is celebrated for being right by accident, while Semmelweis,
   Snow and co. are ignored for being right properly. Des never notices the irony; the audience does. Use sparingly
   (e.g. he mentions it when a scientist is doubted; a shot of the clipping in the shed; maybe a season payoff).
-- **His wife (Decided 2026-12-01):** she was the sensible one ("Leave it, Des" whenever he started fiddling). They moved
+- **His wife, Lorraine (Decided 2026-12-01; name chosen by Kyle):** she was the sensible one ("Leave it, Des" whenever he started fiddling). They moved
   to Gumbowie because of her family; he stayed after she died because it's where she is. So his endless fine-tuning
-  is a tiny bit of rebellion and a tiny bit of missing her. **Still open:** her name.
+  is a tiny bit of rebellion and a tiny bit of missing her.
 
 ## Mate (the alien)
 - **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,

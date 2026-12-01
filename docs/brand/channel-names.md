@@ -1,6 +1,8 @@
 # Channel name and brand options (Proposed, overnight 2026-11-30)
 
-> **Update 2026-12-01 (Kyle, by voice): the channel is "Des and Mate".** Kyle felt "science" in the name would be a
+> **Update 2026-12-01 (Kyle, by voice): the channel is "Des & Mate"** (written with the ampersand; handle @DesAndMate,
+> since handles can't take symbols). Singular "Mate", not "Mates": it's her name and she's his mate, and "Mates" would
+> lose that joke. Said aloud it sounds a bit like "desert mate", which suits an outback show. Kyle felt "science" in the name would be a
 > mistake (it reads as homework and scares off adults and curious kids). Seasons sit underneath as subtitles:
 > "Des and Mate: Germ Wars", then the body series. Two quick web searches found nothing by that name, but it isn't
 > locked until Kyle checks YouTube itself and that the @DesAndMate handle and the Instagram and TikTok names are free.

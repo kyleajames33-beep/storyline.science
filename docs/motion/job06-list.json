@@ -518,5 +518,93 @@
   "view": "closeup",
   "loop": false,
   "desc": "Close-up: Des, peg in hand, nods slowly for a long time, eyebrows rising and falling, finally accepting he was wrong but not quite."
+ },
+ {
+  "n": 671,
+  "who": "snow",
+  "action": "present-map",
+  "view": "34R",
+  "loop": false,
+  "desc": "Snow holds up his big street map (draw it, streets only, no marks or words) to show a room, steady and serious, then lowers it."
+ },
+ {
+  "n": 672,
+  "who": "chairman",
+  "action": "seated-sniff",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "The stout Board chairman in his armchair (draw it): a long disdainful sniff down his nose, chins wobbling, then a pleased little smile at his own speech."
+ },
+ {
+  "n": 673,
+  "who": "official",
+  "action": "wait-applause",
+  "view": "34R",
+  "loop": false,
+  "desc": "The official finishes reading his report (draw it) triumphantly, looks up, and waits for applause that never comes; his smile slowly fades."
+ },
+ {
+  "n": 674,
+  "who": "craig",
+  "action": "sit-watch",
+  "view": "34R",
+  "loop": true,
+  "desc": "Craig sitting very still, facing something small on the ground just to his right, watching it patiently; one slow blink. Loop."
+ },
+ {
+  "n": 675,
+  "who": "craig",
+  "action": "lie-flat",
+  "view": "34R",
+  "loop": true,
+  "desc": "Craig lying flat on his belly, legs spread out, completely relaxed and asleep, as if sprawled across a tabletop (do not draw the table); slow breathing. Loop."
+ },
+ {
+  "n": 676,
+  "who": "mate",
+  "action": "draw-asterisk",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate looks at her notebook (draw it), draws one small mark with her pencil, unhappy; one leaf droops."
+ },
+ {
+  "n": 677,
+  "who": "jayden",
+  "action": "glance-camera",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden glances straight at the viewer, deadpan, holds for a beat, glances back. Just the eyes and a tiny head turn."
+ },
+ {
+  "n": 678,
+  "who": "beryl",
+  "action": "slide-away",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl perched, eyes fixed on something on her right, shuffles sideways along her perch to the left as far as she can, inch by inch."
+ },
+ {
+  "n": 679,
+  "who": "des",
+  "action": "sniff-expert",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des sniffs the air slowly like a wine expert, eyes half closed, then nods knowingly to himself."
+ },
+ {
+  "n": 680,
+  "who": "mary",
+  "action": "step-out",
+  "view": "34R",
+  "loop": false,
+  "desc": "Typhoid Mary (Mary Mallon, about 1907): a sturdy Irish cook in her late thirties, a long white apron over a dark dress, an early-1900s hat with a small brim, holding a covered cooking pot. She steps forward out of a doorway (not drawn), stops, and looks around at the dust, unimpressed. Same cartoon style as the crew references."
+ },
+ {
+  "n": 681,
+  "who": "mary",
+  "action": "idle-pot",
+  "view": "34R",
+  "loop": true,
+  "desc": "Typhoid Mary (as in item 680) standing idle holding her covered pot, practical and unimpressed, one blink. Loop."
  }
 ]

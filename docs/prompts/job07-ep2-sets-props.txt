@@ -1,4 +1,4 @@
-JOB 07 – Episode 2 sets & props (London 1854) (39 images)
+JOB 07 – Episode 2 sets & props (London 1854) (43 images)
 Des and Mate · Season 1: Germ Wars
 
 HOW TO WORK THROUGH THIS LIST
@@ -176,3 +176,19 @@ THE LIST
 739 · 739_art_thumb-ep2-des.png  (art)
     Reference: REFERENCE – des-2d.png, REFERENCE – broadstreet.png
     Thumbnail key art C: Des holding his hat over his nose, eyes watering, face filling the right half of the frame, the foggy pump behind him. Leave the LEFT THIRD empty for words.
+
+740 · 740_bg_grate-closeup.png  (bg)
+    Reference: REFERENCE – broadstreet.png
+    Close-up at number 40: a small cracked iron drain grate in the pavement beside a worn front step, wet cobbles, fog. Leave room beside it for a sitting wombat.
+
+741 · 741_prop_whitehead-notebook.png  (prop)
+    Reference: REFERENCE – broadstreet.png
+    Reverend Whitehead's small battered black notebook, open, pages of tiny scribble.
+
+742 · 742_prop_widow-letter.png  (prop)
+    Reference: REFERENCE – snowroom.png
+    A folded letter on cream paper with a black mourning border, no readable words.
+
+743 · 743_bg_thames-riverbank.png  (bg)
+    Reference: REFERENCE – sewers.png
+    The bank of the River Thames, 1858, eye level: grey mud and filthy brown water, rubbish, bridges in the haze, hot yellow light. Clear ground in the lower middle for characters.

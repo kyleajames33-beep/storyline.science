@@ -16,6 +16,8 @@ How to plant a clue (Proposed):
 | 1 | The blank RECOMMENDATION box at the bottom of her report page | Watching her pen hover | In script |
 | 1 | When the door first opens, Mate's hand goes straight to the right spot on the pod hull, then she pretends she has no idea how it works | Slow blink | Decided (Act 1) |
 | 1 | She sees Des water the garden and a leaf on her branch reaches toward the hose | One eye opens | Decided (opens the shed scene) |
-| 2+ | (Ideas) knows a pod word the "tour company" wouldn't use; a sketch of a dry forest in the back of her notebook; asks a too-careful question about how humans treat newcomers | | Proposed |
+| 2 | In Snow's room, unasked: "I am a tourist. On a hired pod. I do not know how it works." | Opens one eye | In script v2 |
+| 2 | At the Thames: "At home we would…" then "The brochure had a lot of rivers." (her planet is drying out) | Blinks, without looking at her | In script v2 |
+| 3+ | (Ideas) knows a pod word the "tour company" wouldn't use; a sketch of a dry forest in the back of her notebook; asks a too-careful question about how humans treat newcomers | | Proposed |
 
 Reveal: late in Season 1 (episode to decide), a quick montage of these moments from Craig's point of view.

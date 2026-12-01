@@ -184,6 +184,18 @@ _ep2 = [
  ('closeup', 'whitehead', 'you-were-right', "Close-up: Whitehead, out of breath, swallows, his face softens; he looks down then up, humble, eyes shining.", C7, None, False),
  ('closeup', 'mate', 'she-liked-the-taste', "Close-up: Mate's eyes lower slowly, her leaves droop one by one, a blossom closes. Quiet sadness.", MA, None, False),
  ('closeup', 'des', 'felt-like-the-smell', "Close-up: Des, peg in hand, nods slowly for a long time, eyebrows rising and falling, finally accepting he was wrong but not quite.", D, None, False),
+ # Added after Ep2 script v2 (map detective) — appended so earlier numbers don't move
+ ('motion', 'snow', 'present-map', "Snow holds up his big street map (draw it, streets only, no marks or words) to show a room, steady and serious, then lowers it.", SNOW, '34R', False),
+ ('motion', 'chairman', 'seated-sniff', "The stout Board chairman in his armchair (draw it): a long disdainful sniff down his nose, chins wobbling, then a pleased little smile at his own speech.", C7, '34R-seated', False),
+ ('motion', 'official', 'wait-applause', "The official finishes reading his report (draw it) triumphantly, looks up, and waits for applause that never comes; his smile slowly fades.", C7, '34R', False),
+ ('motion', 'craig', 'sit-watch', "Craig sitting very still, facing something small on the ground just to his right, watching it patiently; one slow blink. Loop.", C, '34R', True),
+ ('motion', 'craig', 'lie-flat', "Craig lying flat on his belly, legs spread out, completely relaxed and asleep, as if sprawled across a tabletop (do not draw the table); slow breathing. Loop.", C, '34R', True),
+ ('motion', 'mate', 'draw-asterisk', "Mate looks at her notebook (draw it), draws one small mark with her pencil, unhappy; one leaf droops.", MA, '34R', False),
+ ('motion', 'jayden', 'glance-camera', "Jayden glances straight at the viewer, deadpan, holds for a beat, glances back. Just the eyes and a tiny head turn.", J, '34R', False),
+ ('motion', 'beryl', 'slide-away', "Beryl perched, eyes fixed on something on her right, shuffles sideways along her perch to the left as far as she can, inch by inch.", B, '34R-perch', False),
+ ('motion', 'des', 'sniff-expert', "Des sniffs the air slowly like a wine expert, eyes half closed, then nods knowingly to himself.", D, '34R', False),
+ ('motion', 'mary', 'step-out', "Typhoid Mary (Mary Mallon, about 1907): a sturdy Irish cook in her late thirties, a long white apron over a dark dress, an early-1900s hat with a small brim, holding a covered cooking pot. She steps forward out of a doorway (not drawn), stops, and looks around at the dust, unimpressed. Same cartoon style as the crew references.", D, '34R', False),
+ ('motion', 'mary', 'idle-pot', "Typhoid Mary (as in item 680) standing idle holding her covered pot, practical and unimpressed, one blink. Loop.", D, '34R', True),
 ]
 JOB06 = []
 for k, it in enumerate(_ep2):
@@ -234,6 +246,10 @@ _sets = [
  ('art', 'thumb-ep2-pump', "Thumbnail key art A: the old iron Broad Street pump glowing sickly green in thick fog, a drip from the spout falling. Bold and simple, readable at phone size. Leave the LEFT THIRD empty for words.", BS),
  ('art', 'thumb-ep2-map', "Thumbnail key art B: Snow's street map seen close, with dozens of small RED marks swarming around one pump in the middle, candlelight. No words or numbers. Leave the TOP THIRD clear.", SR),
  ('art', 'thumb-ep2-des', "Thumbnail key art C: Des holding his hat over his nose, eyes watering, face filling the right half of the frame, the foggy pump behind him. Leave the LEFT THIRD empty for words.", D + BS),
+ ('bg', 'grate-closeup', "Close-up at number 40: a small cracked iron drain grate in the pavement beside a worn front step, wet cobbles, fog. Leave room beside it for a sitting wombat.", BS),
+ ('prop', 'whitehead-notebook', "Reverend Whitehead's small battered black notebook, open, pages of tiny scribble.", BS),
+ ('prop', 'widow-letter', "A folded letter on cream paper with a black mourning border, no readable words.", SR),
+ ('bg', 'thames-riverbank', "The bank of the River Thames, 1858, eye level: grey mud and filthy brown water, rubbish, bridges in the haze, hot yellow light. Clear ground in the lower middle for characters.", SW),
 ]
 JOB07 = [S(k, 701 + i, name, desc, ref) for i, (k, name, desc, ref) in enumerate(_sets)]
 

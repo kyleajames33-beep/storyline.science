@@ -1,6 +1,6 @@
 # Germ Wars · Episode 2 · John Snow — production file
 
-Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v1, for a voice table read.
+Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2** (2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
 
 **Series premise:** Mate's report on humanity's greatest moments (entry two). Her secret (dying planet) stays hidden; the RECOMMENDATION box stays blank.
 
@@ -98,144 +98,255 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v1, fo
 
 ---
 
-## 5 · Script v1 (≈8 min) · for table read
+## 5 · Script v2 (≈8 min) · for table read
+
+**What changed from v1 (archived in `docs/archive/ep2-script-v1.md`), and the assumptions Claude made (Kyle: "you
+make the decision"):**
+- **Genre: map detective** (Decided). The episode is structured as a case: the clues arrive one at a time and
+  Snow's map fills up. **Craig is the quiet sleuth.** He never says a word until the tag, but he's always one clue
+  ahead. He walks to the brewery before anyone asks, he sits on the widow's letter, and from his very first scene he
+  sits staring at a cracked drain grate outside number 40. That pays off months later when Whitehead finds the
+  cesspit there.
+- **The humour engines Kyle named, mapped onto the crew:**
+  - *Russell Coight / Darryl Kerrigan:* Des is sincerely, confidently wrong all episode (Team Bad Air). He brings
+    full professional pride to his nose and his 1989 leak clipping.
+  - *The Office:* **Jayden's look to camera**, used 3 times only, when Des says something wrong with total
+    confidence. Never mugging, just a glance and back.
+  - *Kel / Kath & Kim:* Mate's notebook rule ("CH says K"), learnt from "cholera" and misapplied all episode.
+  - *Mr G:* the pompous Board chairman and the official who reads out "an atmosphere of a peculiar character" as
+    if it's a triumph. He gets gently deflated, never with a zinger.
+- **Standalone first:** a 10-second re-introduction in Act 1 for anyone landing here first.
+- **Season clue (`docs/season-clues.md`):** Mate's too-insistent "I am a tourist. On a hired pod. I do not know how
+  it works." Craig opens one eye. A second, smaller slip comes at the Thames in Act 7.
+- **Next-episode tease changed:** Season 1 Ep3 is now Typhoid Mary at the bowls club (not Jenner), so the door
+  opens the other way: someone steps *out* of it into Gumbowie.
+- Beryl: no big laugh this episode (per the humour guide); her accidental vote and her "Thank you" stay.
 
 ### COLD OPEN (0:00–0:30)
-*London, 1854. A narrow Soho street, early morning, thick yellow fog. A girl of about ten, LIZZIE, works the long iron handle of a street pump. Water gushes into her bucket. She cups a hand and drinks.*
+*London, 1854. A narrow Soho street at dawn, thick yellow fog. A girl of about ten, LIZZIE, works the long iron
+handle of a street pump. Water gushes into her bucket. She cups a hand and drinks.*
 **CAPTION:** In 1854, this was the most dangerous thing on the street.
-*A window shutter bangs. Somewhere, someone is crying. A cart passes, piled with something under a sheet.*
+*A shutter bangs. A cart rolls past, piled with something under a sheet.*
 *Title card: GERM WARS — "Take the Handle Off"*
 
 ### ACT 1 · THE SMELL (0:30–1:10)
-*Gumbowie, inside the pod, straight after Ep1. Des has his head in a cupboard. Everyone else is standing very still.*
-**DES:** (muffled) Something's crook in here. (emerges) Smells like something died.
-**JAYDEN:** That's Craig.
-*Craig opens one eye.*
-**MATE:** (writing) "Report, entry two." (looks up) Desmond, the door is still open.
-*They turn. Through the door: fog, cobblestones and that pump. The smell rolls in. Des actually staggers.*
-**DES:** (hat over his nose, deeply impressed) Now that's a smell.
-*Craig walks straight through. The others follow.*
+*Gumbowie. The pod, straight after last time. Des has his head inside a panel. Everyone else stands very still,
+looking at the open door: fog, cobblestones, that pump.*
+**MATE:** (writing, to herself) "Report, entry two. Crew: Desmond, a handyman. Jayden, a boy. Beryl, a bird.
+Craig." (looks at Craig) "…Craig."
+*Craig, asleep in the sun, doesn't stir.*
+*The smell rolls in through the door. Des emerges from the panel, sniffing. He stops. He takes his hat off,
+slowly, like he's in church.*
+**DES:** Now that… is a smell.
+**JAYDEN:** Is that a good thing?
+**DES:** Lorraine reckoned I could smell a blocked drain from the highway. (sniffs again, professional) That's three
+drains. Minimum.
+*Craig gets up, walks past all of them and straight through the door. The others follow.*
 
-### ACT 2 · BROAD STREET (1:10–2:30)
-*Broad Street. Shutters closed. Chalk crosses on doors. A man hurries past with a handkerchief over his face. Des nods at him, a fellow professional.*
+### ACT 2 · BROAD STREET (1:10–2:20)
+*Broad Street. Shutters closed. Chalk crosses on doors. A man hurries past with a handkerchief over his face. Des
+gives him a nod, one professional to another.*
 **DES:** He knows.
-*Lizzie is at the pump again, bucket in hand. Mate drifts over.*
+*Lizzie is back at the pump, filling her bucket. Mate drifts over.*
 **MATE:** Good morning. I am Mate.
 **LIZZIE:** (squinting up at her) …Are you a tree?
 **MATE:** (delighted, to the others) She can tell.
-**LIZZIE:** Mum says this pump's got the best water in Soho. Nice and cold. (she skips off with the full bucket)
+**LIZZIE:** Mum says this pump's the best water in Soho. Nice and cold. *(she skips off)*
+
+*Craig has stopped outside number 40. He sits, facing a small cracked drain grate by the front step, and doesn't
+move. Nobody notices. (Hold this shot for one beat longer than feels normal.)*
 
 *A kind, flustered young clergyman in a dog collar is going door to door: REVEREND HENRY WHITEHEAD.*
-**WHITEHEAD:** Seven on this street since Thursday. It's the air, you see. The smell from the drains. A poison in the air.
-**DES:** (hat still over his nose, nodding hard) That's what I said.
+**WHITEHEAD:** Seven on this street since Thursday. It's the air, you see. Poison in the air, from the drains.
+**DES:** (hat over his nose, nodding hard) That's what I said.
 **WHITEHEAD:** You can smell it.
 **DES:** You can smell it.
 *They look at each other with deep mutual respect.*
-**MATE:** (writing) "Cause of death: smell."
+**JAYDEN:** (quietly) What's this sickness called?
+**WHITEHEAD:** Cholera.
+**MATE:** (writing) "Chol-era." (Jayden leans over and taps the page) "…KOL-ra?"
+**JAYDEN:** Yeah. The C-H says K.
+**MATE:** (writing, satisfied) "New rule: C-H says K."
+*Jayden glances at camera. Just a glance.*
 
-### ACT 3 · THE MAP (2:30–4:00)
-*A cramped room. A quiet, serious man in his forties sits by a candle, copying names from a long list onto a big map of the streets. Each name becomes a small black bar on a house. DR JOHN SNOW.*
+### ACT 3 · THE MAP (2:20–3:50)
+*A cramped room, one candle. A quiet, serious man in his forties copies names from a long list onto a big street
+map. Each death becomes a small black bar on a house. DR JOHN SNOW. He doesn't look up when they all crowd in.*
+**SNOW:** Close the door. And don't touch the water jug.
 **JAYDEN:** What are all the little lines?
-**SNOW:** (not looking up) The dead. One line each.
-*Jayden looks closer. The lines are stacked high on every house near one spot. In the middle: a tiny drawing of a pump.*
+**SNOW:** The dead. One line each.
+**SNOW:** (finally looking up, at Mate) And you are?
+**MATE:** (very fast, very precise) I am a tourist. On a hired pod. I do not know how it works.
+*Beat. Nobody asked about a pod.*
+*Craig, in the corner, opens one eye.*
+**SNOW:** …Right.
+*Jayden leans over the map. The lines are stacked high on the houses around one spot. In the middle: a tiny drawing
+of a pump.*
 **JAYDEN:** (slowly) They're all around the pump.
 **SNOW:** Yes.
-**DES:** (peg now on his nose; he's found a peg) Well, that's where it smells worst, isn't it?
+**DES:** (he's found a wooden clothes peg and put it on his nose) Well, that's where it smells the worst, isn't it?
 **SNOW:** (patiently) Then why aren't the brewery men dead?
+*Everyone turns to ask Craig where he's gone. The door is open. He's already gone.*
 
-*Cut to: the Lion Brewery on Broad Street. Big, cheerful workers, rolling barrels, perfectly healthy.*
-**SNOW (V.O.):** Seventy men, right next to the pump. Hardly a case. The brewery gives them beer, so they never touch the pump. (beat) And the workhouse round the corner has its own well. Five hundred people. Almost nobody sick.
+*CLUE ONE. The Lion Brewery, on Broad Street itself. Big, cheerful workers rolling barrels, perfectly healthy. Craig
+is sitting in the yard among the barrels, as if he's always worked there.*
+**SNOW (V.O.):** Seventy men, right next to the pump. Hardly a case. The brewery gives them beer, so they never touch
+the pump water.
+*CLUE TWO. The workhouse round the corner. A queue of people at its own well.*
+**SNOW (V.O.):** The workhouse has its own well. Five hundred people. Almost nobody sick.
 **JAYDEN:** So it's not the street. It's the water.
-**DES:** (thinks about it) Or the beer's keeping the smell out.
-*Craig, from under the table, slow blink.*
+**DES:** (thinks about it, peg still on) Or the beer's keeping the smell out.
+*Jayden glances at camera.*
 
-**SNOW:** And then there's this. (he holds up a letter) A widow in Hampstead. Miles away. Clean air, open fields. She died of cholera last week.
+*Back in Snow's room. Craig is lying on the desk, flat across a letter. Snow gently slides it out from under him.*
+**SNOW:** CLUE THREE. A widow. Hampstead. Miles from here. Clean air, open fields. She died of cholera last week.
 **JAYDEN:** How?
-**SNOW:** She'd lived on Broad Street once. She liked the taste of the water from that pump so much she had a cart bring her a bottle of it every day.
+**SNOW:** She used to live on Broad Street. She liked the taste of that pump's water so much, she had a cart bring her
+some every day.
 *Silence.*
 **MATE:** (very quietly) She liked the taste.
+**DES:** (taking the peg off, for a second, sincere) In '89 I found the whole town's water leak by listening to the
+pipes. Made the paper. (puts the peg back on) Nobody listened at first.
+**SNOW:** (looks at him, for the first time with something like warmth) …No. They don't.
 
-### ACT 4 · INSIDE THE WATER (4:00–5:00)
-*Snow holds a glass of pump water to the candle. It looks perfectly clear.*
-**SNOW:** I've looked at it under the microscope. Some specks. Nothing I can prove.
-*SCIENCE BEAT (≈25 s). Mate leans in. Her seed-pod eyes narrow, and the glass becomes an ocean. Swimming through it: small curved rods, each with a whip of a tail, darting like tadpoles.*
+### ACT 4 · INSIDE THE WATER (3:50–4:50)
+*Snow holds a glass of pump water up to the candle. It looks perfectly clear.*
+**SNOW:** Under the microscope: a few specks. Nothing I can prove.
+*SCIENCE BEAT (≈25 s). Mate leans in. Her seed-pod eyes narrow, and the glass becomes an ocean. Swimming through it:
+small curved rods with whip tails, darting like tadpoles.*
 **CAPTION (small):** *Vibrio cholerae*. Bacteria. Not identified until 1883.
 **JAYDEN:** They look like little commas.
 **MATE:** (writing) "Small villains. Very fast. Excellent swimmers."
-*Down the throat, into the gut. The commas grab hold of the gut wall and release a toxin. The gut cells start pumping water out, faster and faster, until the body empties like a pulled plug.*
-**SNOW (V.O.):** It empties a person out. Water and salt, all of it. A healthy man at breakfast can be dead by supper.
-*Beryl, perched on a shelf, has gone very still. She does not laugh. She looks like she might.*
+*Down a throat, into the gut. The commas grab the gut wall and release a toxin. The gut cells start pumping out
+water and salt, faster and faster, until the body empties like a pulled plug.*
+**SNOW (V.O.):** It empties a person out. Water and salt, all of it. Well at breakfast, dead by supper.
+*Beryl, on a shelf, has gone very still. She doesn't laugh. She looks like she might.*
+**BERYL:** (tiny) Is it in the jug?
+**SNOW:** Very possibly.
+*Beryl slides along the shelf, as far from the jug as the shelf allows.*
 
-### ACT 5 · THE BOARD (5:00–6:10)
-*A wood-panelled room. The parish Board of Guardians: comfortable men in comfortable chairs. Snow lays out his list.*
-**BOARD MEMBER:** You are asking us to disable a public pump. On the basis of… a list.
+### ACT 5 · THE BOARD (4:50–6:00)
+*A wood-panelled room. The parish Board of Guardians in comfortable chairs. At the head, the CHAIRMAN, a large man
+who enjoys being the chairman. Snow lays out his map.*
+**CHAIRMAN:** Dr Snow. You are asking this Board to disable a public pump. (he turns to the room, pleased with the
+phrase) On the basis of… a list.
 **SNOW:** On the basis of where people are dying.
+**CHAIRMAN:** Every man of science in London knows cholera is carried on the air. (he sniffs, meaningfully) One can
+practically taste it.
+*Des, at the back, nods solemnly. Jayden doesn't look at the camera this time. He looks at Des. Des keeps nodding.*
+**MATE:** (writing, whispering) "Kief Guardian. C-H says K."
+**JAYDEN:** (whispering) Not that one.
+*Mate looks at the rule. Looks at the word. Draws a small, unhappy asterisk.*
 *A long, tight silence. Everyone stares at Snow.*
 **CHAIRMAN:** Those in favour of removing the handle?
 *Nobody moves. Then, high in the rafters, one small wing goes up. Every head turns.*
-**BERYL:** (tiny) Oh. Sorry. I thought… sorry. (she lowers it very slowly)
-*Beat. Then, slowly, one guardian at the end of the table raises his hand too. Then another.*
+**BERYL:** (tiny) Oh. Sorry. I thought it was… sorry. (she lowers it very slowly)
+*Beat. One guardian at the end of the table raises his hand too. Then another.*
 
-*Outside, at the same moment: Lizzie, bucket in hand, heading back to the pump.*
+*Out the window: Lizzie, bucket in hand, heading back towards the pump.*
 **JAYDEN:** (at the window) Oh no. Oh no, no, no.
-*Inside, the chairman sighs.*
 **CHAIRMAN:** (sighs) …Very well. Remove the handle. For now.
-*Cut to the street. A workman has the pump half dismantled. Des has, without being asked, handed him exactly the right spanner. It comes free. Lizzie arrives, pumps at the empty socket, frowns, and heads off to the next street's pump.*
+*The street. A workman wrestles with the pump. Des, without being asked, hands him exactly the right spanner. The
+handle comes free. Lizzie arrives, pumps at the empty socket, frowns, and heads off to the next street's pump.*
 **JAYDEN:** (breathing out) Bro.
-*Craig picks up the tiny iron pin that held the handle on, inspects it, and keeps it.*
+*Craig picks up the little iron pin that held the handle on, inspects it, and keeps it.*
 **CAPTION:** 8 September 1854. The handle comes off.
-*Across the street, at number 40, a policeman coughs in a doorway.*
-**CAPTION:** The outbreak was already slowing. But the man at number 40 had just fallen ill, right next to the well. Without that handle off, it could have started all over again.
+*Across the street, at number 40, a policeman coughs in a doorway. Craig is still sitting by the cracked grate.*
+**CAPTION:** The outbreak was already slowing. But the man at number 40 had just fallen ill. Without the handle off,
+it could have started again.
 
-### ACT 6 · THE HANDLE GOES BACK ON (6:10–7:10)
-*Weeks later. Snow stands in front of an official committee. Pages of a report flutter onto a table.*
-**OFFICIAL:** After careful study, we find the outbreak was caused by… (reads) …an atmosphere of a peculiar character.
+### ACT 6 · THE HANDLE GOES BACK ON (6:00–7:10)
+*Weeks later. An official committee room. An OFFICIAL in a fine waistcoat reads from a bound report as if it's the
+best news he's ever had.*
+**OFFICIAL:** After careful study… (beat for effect) …we find the outbreak was caused by… an atmosphere of a
+peculiar character.
+*He looks up, waiting for applause.*
 **BERYL:** (automatically) Thank you.
 *Snow turns and looks at her. She shrinks into her feathers.*
-**MATE:** (to Des, whispering) The smell.
-**DES:** (to Mate, whispering, still in his peg) The smell.
-*Cut to the pump. A workman screws the handle back on. Snow watches from across the street.*
+**MATE:** (whispering to Des) The smell.
+**DES:** (whispering back, peg on) The smell.
+*The pump. A workman screws the handle back on. Snow watches from across the street.*
 **JAYDEN:** They put it back?
 **SNOW:** (quietly) People don't like being told the thing they need is the thing that's killing them.
 
 **CAPTION:** Months later.
-*Reverend Whitehead, out of breath, at Snow's door, holding his own notebook.*
-**WHITEHEAD:** I set out to prove you wrong. (beat) I went to every house again. Number forty. A baby. The first one to fall ill. Her mother washed the nappies and tipped the water in the cesspit by the front door. (beat) It's three feet from the well. The bricks are cracked.
-*SCIENCE BEAT (≈10 s). Mate's zoom: through the cracked brick of the cesspit, a slow trickle seeps through the soil, a metre at most, into the well. The commas swim with it.*
-*Whitehead takes off his hat.*
-**WHITEHEAD:** You were right.
+*Reverend Whitehead, out of breath, at Snow's door with his own notebook.*
+**WHITEHEAD:** I set out to prove you wrong. I went to every house again. (beat) Number forty. A baby. The first one
+to fall ill. Her mother washed the nappies and tipped the water into the cesspit by the front step. (beat) It's three
+feet from the well. The bricks are cracked.
+*Everyone turns, very slowly, to look at Craig. He is sitting by the door, exactly as he was by that grate. He blinks
+once.*
+**JAYDEN:** (to camera, barely) He sat on that drain the first morning.
+*SCIENCE BEAT (≈10 s). Mate's zoom: through the cracked brick, a slow trickle seeps through the soil, a metre at
+most, into the well. The commas swim with it.*
+**WHITEHEAD:** (taking off his hat) You were right.
 *Des slowly takes the peg off his nose.*
 **DES:** (thinks about it properly) …It wasn't the smell, was it.
 **MATE:** No, Desmond.
 **DES:** (nods for a long time) Felt like it was the smell.
 
 ### ACT 7 · THE STINK (7:10–7:40)
-*Montage. London, 1858, a blazing summer. The Thames so foul that Parliament hangs curtains soaked in lime over its windows. Workers digging enormous brick tunnels under the city.*
+*Montage. London, 1858, a blazing summer. The Thames so foul that Parliament hangs lime-soaked curtains over its
+windows. Workers dig enormous brick tunnels under the city.*
 **CAPTION:** In 1858, London stank so badly that Parliament built new sewers to get rid of the smell.
-**CAPTION:** The sewers carried the sewage away from the drinking water. Cholera stopped coming back to the parts of London they reached.
+**CAPTION:** The sewers carried the waste away from the drinking water. Cholera stopped coming back to the parts of
+London they reached.
+*On the riverbank, Mate looks at the filthy Thames. A leaf on her branch curls in.*
+**MATE:** (half to herself) All this water. And they made it poison. At home we would… (she stops) …The brochure
+had a lot of rivers.
+*Craig, a little way off, doesn't look at her. He blinks.*
 *Hold on Snow's map.*
-**CAPTION:** John Snow died in 1858, before anyone admitted he was right. Today he's called the father of epidemiology: the science of tracking where disease comes from.
+**CAPTION:** John Snow died in 1858, before anyone admitted he was right. Today he's called the father of
+epidemiology: the science of tracking where disease comes from.
 
 ### TAG (7:40–8:20)
-*The pod. Craig opens his mint tin and puts the little iron pin beside the nail brush. Click.*
+*The pod. Craig opens his mint tin and puts the little iron pin in beside the nail brush. Click.*
 **CRAIG:** (looking at the pin) Should've kept the handle.
-**MATE:** (writing) "Report, entry two. A man drew a map and found the killer. Humans put the handle back." (pause) "Then they built a whole new city underneath, to get rid of a smell. It worked anyway."
+**MATE:** (writing) "Report, entry two. A man drew a map and found the killer. Humans put the handle back." (pause)
+"Then they built a whole new city underneath, to get rid of a smell. It worked anyway."
 *Her pen hovers over RECOMMENDATION. A leaf droops. She writes one letter. Rubs it out.*
 **MATE:** "More research needed."
 *Des sniffs the air of the pod. Pauses. Decides not to say anything.*
 **DES:** Righto. Next one.
-*He fine-tunes. The door opens onto a country lane, a cow, and a man in a wig holding a small knife and a very worried boy.*
-**JAYDEN:** …Is that a cow?
-*Pull back: in the empty Board room, the koala is asleep on top of the chairman's portrait.*
-**CAPTION:** Next time: the doctor who stopped smallpox with a milkmaid and a cow.
+*He fine-tunes. The door swings open, and this time something comes the other way. A sturdy woman in a long
+apron and an early-1900s hat steps out into the Gumbowie sun, holding a covered pot, and looks around at the dust.*
+**WOMAN:** I was told there's a dinner wants cooking.
+**DES:** (delighted) Bowls club's got a function Saturday!
+*Jayden looks at the woman. Looks at the pot. Looks at camera.*
+**CAPTION:** Next time: the cook who never got sick.
+*Pull back: in the empty Board room in London, the koala is asleep on top of the chairman's portrait.*
 
 ### STINGER · AFTER THE CREDITS (≈15 s)
-*Gumbowie. Jayden pours a glass from the outdoor tap and is about to drink. He stops. Looks at the glass. Looks at the tap. Looks at the old septic tank lid, a few metres away.*
+*Gumbowie. Jayden pours a glass from the outdoor tap and is about to drink. He stops. Looks at the glass. Looks at the
+tap. Looks at the old septic tank lid a few metres away.*
 **JAYDEN:** …Des, how far's the septic from the tank?
-*Des, under the house, oiling something, doesn't hear. Jayden puts the glass down very gently and backs away.*
+*Des, under the house oiling something, doesn't hear. Jayden puts the glass down very gently and backs away.*
 *Cut to black.*
 
----
+## 5b · How we make it (production plan)
+- **Backgrounds ready:** `broadstreet`, `broadstreet-nohandle`, `broadstreet-glow`, `snowroom`, `brewery`,
+  `boardroom`, `sewers` are live plates. Still needed: the workhouse well, the Thames riverbank (1858), a close-up of
+  the cracked grate and cesspit at number 40, the committee room (or reuse `boardroom`), and Ep2 micro-worlds (a glass
+  of water as an ocean, the gut wall, soil seeping into a well).
+- **Cast designs exist** as stills (`public/scene/hist/snow*.png`, `whitehead.png`, `lizzie*.png`, `chairman.png`,
+  `official.png`, `workman.png`), so they can be the REFERENCE images for their motion sheets.
+- **Motion library:** reuses many crew actions from Ep1. New Ep2 actions go into a JOB 04 list:
+  - Snow: writes on the map, looks up, holds a glass to the light, presents the map, watches.
+  - Whitehead: knocks door to door, the out-of-breath arrival, takes off his hat.
+  - Lizzie: pumps, drinks from her hand, skips off with the bucket, pumps an empty socket and frowns.
+  - The Chairman: the pleased speech, the sniff, the sigh.
+  - The Official: reads triumphantly, then waits for applause.
+  - Brewery workers: roll barrels.
+  - The workman: unscrews the handle, then screws it back on.
+  - Des: hat over his nose, sniffing professionally, peg on and off his nose, handing over the spanner.
+  - Craig: sits facing the grate, lies flat on a letter.
+  - Mate: writing, then drawing the unhappy asterisk.
+  - Jayden: a look to camera.
+  - Beryl: slides along the shelf.
+  - Typhoid Mary's tease: she steps out of the door holding the pot.
+- **Props:** the pump handle and pin, Snow's map (it fills up across the episode, which is good to build in code), a
+  glass of water, the widow's letter, a wooden peg, the spanner, Whitehead's notebook, the bound report.
+- **Shorts** (section 6) cut from the finished episode as before.
 
 ## 6 · Shorts to cut (Editor)
 1. **"The beer drinkers who survived"** (Act 3): hook = "In 1854, the safest place on this street was the brewery."
@@ -246,5 +357,5 @@ Run through the 12-role playbook (`docs/team-playbook.md`). Status: draft v1, fo
 ## 7 · Still to do
 - Table read with Kyle, then line edits against `docs/humour-guide.md`.
 - Double-check the ✓ facts (death toll, brewery and workhouse numbers, the widow, the handle being replaced, Whitehead's timeline).
-- Kyle to OK the next-episode tease (Jenner and smallpox) and the stinger.
+- Kyle to OK the new next-episode tease (Typhoid Mary steps out of the door) and the stinger.
 - New characters: Snow, Whitehead, Lizzie, the Board; new sets: foggy Soho street with the pump (gas lamps through fog), Snow's candlelit room, the Board room, the Lion Brewery.
