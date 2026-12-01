@@ -1,0 +1,290 @@
+import {actor, prop, scene, type Shot} from '../animatic/shots';
+
+export const ep06Shots: Shot[] = [
+  ...scene("COLD OPEN: TWO WINDOWS", 0, 25, [
+    {at: 0,
+      stage: {
+        plate: "delft-shop-bench-closeup", description: "A pin scrapes a tooth. Leeuwenhoek brings the lens to his eye.",
+        actions: [actor("leeuwenhoek/scrape-teeth", 960, 929, 480)],
+        props: [prop("leeuwenhoek-microscope", 1380, 670, 300, 250)],
+      },
+    },
+    {at: 7,
+      stage: {
+        plate: "micro-lens-view", description: "The lens reveals a swarm of little animals.",
+        actions: [actor("animalcules/merry-swim", 960, 845, 480, false, 0, false)],
+      },
+      right: {
+        plate: "glasgow-corridor-night", description: "Porters hurry James into the infirmary.",
+        actions: [actor("group/porters-stretcher", 960, 930, 540)],
+      },
+    },
+    {at: 20,
+      title: "Two Hinges",
+    },
+  ]),
+  ...scene("TWICE THE DOOR", 25, 80, [
+    {at: 0,
+      stage: {
+        plate: "shed", description: "Des inspects the second hinge and stands back proudly.",
+        actions: [actor("des/proud", 1250, 886), actor("jayden/listen", 595, 921)],
+        props: [prop("second-hinge", 850, 625, 220, 230)],
+      },
+      lines: [["DES", "Two hinges. Twice the door."], ["JAYDEN", "That's… not how doors work."]],
+    },
+    {at: 15,
+      stage: {
+        plate: "shed-open-split", description: "The door opens half onto Delft and half onto Glasgow.",
+        actions: [actor("des/open-door", 1210, 881, 370), actor("mate/alarmed", 660, 927, 370)],
+      },
+      lines: [["MATE", "The phase hinge has decoupled— …is what it says in the brochure."]],
+    },
+    {at: 34,
+      stage: {
+        plate: "shed-open-split", description: "The split doorway pulls the crew apart.",
+        actions: [actor("des/tumble-in", 1240, 887, 390), actor("jayden/startle", 770), actor("beryl/startle", 440, 735, 365)],
+      },
+    },
+    {at: 45,
+      stage: {
+        plate: "pod-interior-two-doors", description: "The crew disappear through the doors. Craig watches.",
+        actions: [actor("mate/step-through", 715, 917, 350), actor("craig/slow-blink", 1310, 953, 470, true)],
+      },
+    },
+  ]),
+  ...scene("LEFT: THE DRAPER", 80, 98, [
+    {at: 0,
+      stage: {
+        plate: "delft-shop", description: "Leeuwenhoek counts the threads, then inspects Mate's leaf.",
+        actions: [actor("leeuwenhoek/count-threads", 635), actor("mate/bloom-happy", 1260, 934, 380, true)],
+      },
+      lines: [["LEEUWENHOEK", "Everything is more interesting closer."], ["MATE", "Yes."]],
+    },
+  ]),
+  ...scene("RIGHT: THE GOOD OLD STINK", 98, 115, [
+    {at: 0,
+      stage: {
+        plate: "glasgow-ward", description: "Boyd explains what usually happens to an injured leg.",
+        actions: [actor("des/sniff-coat", 580), actor("boyd/talk-proud", 1260, 934, 380, true), actor("lister/read", 1600, 934, 380, true)],
+      },
+      lines: [["DES", "Now that is a smell."], ["BOYD", "Good, laudable pus. The body cleaning itself."], ["DES", "Makes sense."]],
+    },
+  ]),
+  ...scene("LEFT: THE DRAPER", 115, 140, [
+    {at: 0,
+      stage: {
+        plate: "delft-shop-reverse", description: "Leeuwenhoek asks where Mate is from.",
+        actions: [actor("leeuwenhoek/talk", 640), actor("mate/brochure-slip-cu", 1280, 933, 480, true, 0, false)],
+      },
+      lines: [["LEEUWENHOEK", "And where are you from?"], ["MATE", "Somewhere very dry."], ["MATE", "…ish."]],
+    },
+    {at: 14,
+      stage: {
+        plate: "delft-shop-bench-closeup", description: "Mate signs the witness paper. Craig leaves a paw print.",
+        actions: [actor("mate/sign-paper", 560), actor("craig/paw-print", 1310, 950, 430, true)],
+        props: [prop("witness-paper", 845, 615, 260, 240)],
+      },
+    },
+  ]),
+  ...scene("RIGHT: THE GOOD OLD STINK", 140, 150, [
+    {at: 0,
+      stage: {
+        plate: "glasgow-ward-bedside", description: "Beryl tries to comfort James, who heard Boyd.",
+        actions: [actor("james-g/bed-scared", 680, 903, 420, false, 0, false), actor("beryl/perch-idle", 1260, 740, 410, true)],
+      },
+      lines: [["BERYL", "Sorry. About the leg. And the… sorry."]],
+    },
+  ]),
+  ...scene("THE MESSENGER", 150, 190, [
+    {at: 0,
+      stage: {
+        plate: "pod-interior-two-doors", description: "Beryl times her take-off to the squeak of the hinges.",
+        actions: [actor("beryl/take-off", 745, 810, 460, false, 0, false, {x: 1070, seconds: 4})],
+      },
+    },
+    {at: 14,
+      stage: {
+        plate: "glasgow-ward", description: "Beryl arrives out of breath with half a message.",
+        actions: [actor("beryl/breathless-arrive", 690, 810, 450), actor("jayden/listen", 1290, 934, 380, true)],
+      },
+      lines: [["BERYL", "Message. From Mate. It's… I've lost it. Sorry. It was nice."]],
+    },
+    {at: 27,
+      stage: {
+        plate: "delft-shop", description: "Beryl returns to Delft with the other half mixed up.",
+        actions: [actor("beryl/land", 1235, 835, 440, true, 0, false), actor("mate/droop-confused", 650)],
+      },
+    },
+  ]),
+  ...scene("LEFT: THE MAN WHO NEVER WASHED HIS MOUTH", 190, 240, [
+    {at: 0,
+      stage: {
+        plate: "delft-shop", description: "The old man grins and opens his mouth for Leeuwenhoek.",
+        actions: [actor("oldman/proud-grin", 650), actor("leeuwenhoek/scrape-other", 1280, 934, 380, true, 2)],
+      },
+      lines: [["OLD MAN", "Never once. Rinse with wine, that's all."], ["LEEUWENHOEK", "More of them in his mouth than people in the Netherlands."]],
+    },
+    {at: 17,
+      stage: {
+        plate: "micro-plaque", description: "The lens shows rods, spirals and beads in the plaque.",
+        actions: [actor("animalcules/merry-swim", 960, 830, 515, false, 0, false)],
+      },
+    },
+    {at: 37,
+      stage: {
+        plate: "delft-shop-bench-closeup", description: "Mate asks if the little animals could make someone ill.",
+        actions: [actor("mate/lean-close", 635), actor("leeuwenhoek/laugh", 1290, 934, 380, true)],
+      },
+      lines: [["MATE", "Could they make a person sick?"], ["LEEUWENHOEK", "These? They are very merry."]],
+    },
+  ]),
+  ...scene("THE SWAP", 240, 300, [
+    {at: 0,
+      stage: {
+        plate: "delft-shop", description: "Des looks through the lens mount.",
+        actions: [actor("des/lens-peer", 960, 930, 460)],
+      },
+      right: {
+        plate: "glasgow-theatre", description: "Mate appears beside James.",
+        actions: [actor("mate/alarmed", 680), actor("james-g/bed-scared", 1275, 900, 380, true, 0, false)],
+      },
+      lines: [["DES", "Look at 'em go."]],
+    },
+    {at: 14,
+      stage: {
+        plate: "micro-wound", description: "The shapes from the plaque are multiplying in the wound.",
+        actions: [actor("animalcules/split-multiply", 960, 840, 520, false, 0, false)],
+      },
+      lines: [["MATE", "They are not merry."]],
+    },
+    {at: 34,
+      stage: {
+        plate: "glasgow-ward-bedside", description: "Mate understands what the shapes are doing.",
+        actions: [actor("mate/not-merry-cu", 960, 880, 690, false, 0, false)],
+      },
+    },
+    {at: 45,
+      stage: {
+        plate: "delft-shop-reverse", description: "Back in Delft, Mate asks Leeuwenhoek to keep looking.",
+        actions: [actor("mate/urgent", 640), actor("leeuwenhoek/idle", 1260, 934, 380, true)],
+      },
+      lines: [["MATE", "Mr Leeuwenhoek… please keep looking."]],
+    },
+  ]),
+  ...scene("RIGHT: SEWAGE MEDICINE", 300, 370, [
+    {at: 0,
+      stage: {
+        plate: "glasgow-theatre", description: "Lister presents his idea and Boyd scoffs.",
+        actions: [actor("lister/talk", 620), actor("boyd/scoff", 1260, 934, 380, true, 4)],
+        props: [prop("french-pamphlet", 825, 670, 260, 190)],
+      },
+      lines: [["LISTER", "They use it on the sewage in Carlisle. The smell goes, and so do the worms."], ["BOYD", "Sewage medicine."]],
+    },
+    {at: 21,
+      stage: {
+        plate: "glasgow-theatre-reverse", description: "Des compares the wound to rust. Jayden backs him.",
+        actions: [actor("des/talk-gesture-a", 640), actor("jayden/talk-gesture-a", 1250, 934, 380, true)],
+      },
+      lines: [["DES", "You don't paint over rust. You treat it first. Then you seal it."], ["JAYDEN", "Yeah, what Des said."]],
+    },
+    {at: 42,
+      stage: {
+        plate: "glasgow-theatre", description: "Beryl's laugh escapes. James laughs too.",
+        actions: [actor("beryl/cackle", 600, 750, 430), actor("james-g/bed-laugh", 1280, 911, 435, true, 2, false)],
+      },
+      lines: [["BERYL", "Sorry."], ["JAMES", "Do it again."]],
+    },
+    {at: 56,
+      stage: {
+        plate: "glasgow-theatre-table", description: "Lister gets to work with the carbolic lint.",
+        actions: [actor("lister/hands-lint", 970, 925, 515, false, 0, false)],
+        props: [prop("carbolic-bottle", 1400, 660, 255, 240)],
+      },
+    },
+  ]),
+  ...scene("SPLIT SCREEN: 182 YEARS", 370, 410, [
+    {at: 0,
+      stage: {
+        plate: "micro-plaque", description: "Delft: the little animals swim under the lens.",
+        actions: [actor("animalcules/merry-swim", 955, 844, 480, false, 0, false)],
+      },
+      right: {
+        plate: "micro-wound-carbolic", description: "Glasgow: the shapes go still as carbolic floods in.",
+        actions: [actor("animalcules/crumple", 960, 844, 480, false, 2, false)],
+      },
+    },
+    {at: 20,
+      stage: {
+        plate: "glasgow-ward-morning", description: "Lister removes the dressing and Boyd sniffs twice.",
+        actions: [actor("lister/lift-dressing", 640), actor("boyd/sniff", 1270, 934, 380, true, 2)],
+      },
+      lines: [["BOYD", "…It doesn't smell of anything."], ["DES", "No."]],
+    },
+    {at: 31,
+      stage: {
+        plate: "glasgow-ward", description: "James walks on crutches. Jayden smiles at him.",
+        actions: [actor("james-g/walk-crutch", 630, 928, 300, false, 0, true, {x: 880, seconds: 5}), actor("jayden/grin-nod", 1390, 934, 380, true)],
+      },
+    },
+  ]),
+  ...scene("REJOINING", 410, 450, [
+    {at: 0,
+      stage: {
+        plate: "pod-interior-two-doors", description: "Des jiggles the hinges and makes things worse.",
+        actions: [actor("des/jiggle-door", 1250, 912, 440), actor("mate/reach-stop", 635, 923, 390)],
+      },
+      lines: [["DES", "She'll come good."]],
+    },
+    {at: 16,
+      stage: {
+        plate: "pod-door-hinges-closeup", description: "Craig nudges the frame and the doors click into one.",
+        actions: [actor("craig/rump-nudge", 1190, 979, 580, true), actor("mate/hand-to-hull", 665, 976, 400)],
+      },
+    },
+    {at: 29,
+      stage: {
+        plate: "shed-open", description: "Only Mate saw Craig fix the door.",
+        actions: [actor("mate/look-up", 650), actor("craig/look-away-cu", 1270, 920, 590, true, 0, false)],
+      },
+    },
+  ]),
+  ...scene("TAG", 450, 495, [
+    {at: 0,
+      stage: {
+        plate: "shed-hinge-nail", description: "Des hangs the second hinge up. Craig keeps a glass bead.",
+        actions: [actor("des/swap-hinge", 620), actor("craig/tin-brush", 1260, 952, 460, true)],
+        props: [prop("glass-bead", 820, 710, 250, 170)],
+      },
+      lines: [["CRAIG", "Took 'em long enough."]],
+    },
+    {at: 15,
+      stage: {
+        plate: "shed", description: "Mate records what happened a century and a half apart.",
+        actions: [actor("mate/writing", 640), actor("craig/slow-blink", 1300, 955, 430, true)],
+        props: [prop("mate-notebook-open", 860, 680, 245, 175)],
+      },
+      lines: [["MATE", "Report, entry six. Humans saw the small villains in 1683, and called them merry. In 1865, a man poured sewage medicine on a boy's leg, and the boy kept it."], ["MATE", "More research needed."]],
+    },
+    {at: 34,
+      stage: {
+        plate: "pod-door-fixed-closeup", description: "Des returns to his single hinge.",
+        actions: [actor("des/fine-tune", 1090, 940, 455)],
+      },
+      lines: [["DES", "Righto. Next one."]],
+    },
+  ]),
+  ...scene("STINGER", 495, 510, [
+    {at: 0,
+      stage: {
+        plate: "dunny-sink-closeup", description: "Jayden squints at a scraping from his tooth.",
+        actions: [actor("jayden/scrape-tooth-squint", 955, 941, 455)],
+      },
+    },
+    {at: 7,
+      stage: {
+        plate: "dunny-sink-closeup", description: "Jayden brushes his teeth.",
+        actions: [actor("jayden/brush-teeth", 956, 941, 455)],
+      },
+    },
+  ]),
+];
