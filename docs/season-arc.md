@@ -30,7 +30,13 @@
 - **Season length:** Claude suggested 8 episodes, about one a fortnight with Shorts in between (Proposed).
 - **Vaccines get their own episode (Kyle, Decided):** Jenner and cowpox (already drafted as Ep3). Kyle is also keen on
   Pasteur (germ theory and the rabies vaccine), possibly as its own episode.
-- **The finale pathogen (open).** Claude suggested *Streptococcus pyogenes* (Ep1's villain returning, full circle;
+- **The finale pathogen: *Streptococcus pyogenes* (Decided 2026-12-01, Kyle: "Yeah, cool").** Ep1's villain comes
+  back as the final boss. The crew shrug it off as "just a sore throat", but Mate's body has never met it and it spreads
+  through her fast. The drama is realising something ordinary to humans is deadly to her; the science is why (human
+  immune systems have been training on it all their lives, hers never has). The cure path can run through immunity
+  (Jenner/Pasteur) to antibiotics (Fleming/Florey) as the last step. Real stakes to lean on: it caused the childbed
+  fever in Ep1, scarlet fever killed many children in the 1800s, and at its worst it causes flesh-eating infection and
+  blood poisoning. Earlier discussion, kept for reference: Claude suggested *Streptococcus pyogenes* (Ep1's villain returning, full circle;
   a bacterium, so penicillin can be the last step). Kyle's worry: Strep doesn't sound dangerous enough. Kyle's own twist
   on it: the humans shrug ("it's just a sore throat, who cares?"), so why is Mate so sick? That forces the crew to learn
   how the immune system works: human bodies have met it before, hers never has. The alternative was measles (a virus,
