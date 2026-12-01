@@ -671,5 +671,218 @@
    "side": -1,
    "rimStrength": 0.5
   }
+ },
+ "ward-reverse-night": {
+  "src": "plates/ward-reverse-night.jpg",
+  "lights": [
+   {
+    "x": 1022,
+    "y": 450,
+    "r": 240,
+    "color": "#D7751A",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-bedside-night": {
+  "src": "plates/ward-bedside-night.jpg",
+  "lights": [
+   {
+    "x": 1650,
+    "y": 470,
+    "r": 240,
+    "color": "#E67E1F",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-bedside-morning": {
+  "src": "plates/ward-bedside-morning.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-window-desk-night": {
+  "src": "plates/ward-window-desk-night.jpg",
+  "lights": [
+   {
+    "x": 1631,
+    "y": 460,
+    "r": 240,
+    "color": "#D17833",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-board-closeup": {
+  "src": "plates/ward-board-closeup.jpg",
+  "lights": [
+   {
+    "x": 1737,
+    "y": 856,
+    "r": 220,
+    "color": "#DA600D",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "ward-door-basin-dawn": {
+  "src": "plates/ward-door-basin-dawn.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "corridor-reverse": {
+  "src": "plates/corridor-reverse.jpg",
+  "lights": [
+   {
+    "x": 1737,
+    "y": 100,
+    "r": 240,
+    "color": "#E18F29",
+    "flicker": 0.12
+   },
+   {
+    "x": 531,
+    "y": 150,
+    "r": 240,
+    "color": "#E18F29",
+    "flicker": 0.12
+   },
+   {
+    "x": 843,
+    "y": 331,
+    "r": 160,
+    "color": "#E18F29",
+    "flicker": 0.12
+   },
+   {
+    "x": 1518,
+    "y": 312,
+    "r": 160,
+    "color": "#E18F29",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "corridor-brass-closeup": {
+  "src": "plates/corridor-brass-closeup.jpg",
+  "lights": [
+   {
+    "x": 1831,
+    "y": 88,
+    "r": 240,
+    "color": "#E98E0C",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "hospital-exterior-night": {
+  "src": "plates/hospital-exterior-night.jpg",
+  "lights": [
+   {
+    "x": 206,
+    "y": 319,
+    "r": 240,
+    "color": "#D67E1B",
+    "flicker": 0.12
+   },
+   {
+    "x": 362,
+    "y": 543,
+    "r": 170,
+    "color": "#D67E1B",
+    "flicker": 0.12
+   },
+   {
+    "x": 968,
+    "y": 594,
+    "r": 170,
+    "color": "#D67E1B",
+    "flicker": 0.12
+   },
+   {
+    "x": 1222,
+    "y": 594,
+    "r": 170,
+    "color": "#D67E1B",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "stairwell-up": {
+  "src": "plates/stairwell-up.jpg",
+  "lights": [
+   {
+    "x": 391,
+    "y": 200,
+    "r": 240,
+    "color": "#DA8322",
+    "flicker": 0.22
+   },
+   {
+    "x": 1250,
+    "y": 90,
+    "r": 150,
+    "color": "#DA8322",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "morgue-reverse": {
+  "src": "plates/morgue-reverse.jpg",
+  "lights": [
+   {
+    "x": 1662,
+    "y": 135,
+    "r": 240,
+    "color": "#BE5E11",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "morgue-door-hinge-closeup": {
+  "src": "plates/morgue-door-hinge-closeup.jpg",
+  "lights": [
+   {
+    "x": 156,
+    "y": 125,
+    "r": 240,
+    "color": "#E0901F",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
  }
 }

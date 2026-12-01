@@ -19,11 +19,12 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 6. `docs/pipeline.md`: how the code fits together (scene engine, plates, rigs, renders).
 
 ## Where things live
-- **Repo:** `kyleajames33-beep/storyline.science` (private). Working copy in past sessions: `/home/claude/heist`.
+- **Repo:** `kyleajames33-beep/storyline.science` (private). Working copy in past sessions: `/home/claude/heist` or `/home/user/storyline.science`.
   Commit and push after every task; commit messages end with the session attribution lines.
 - **Google Drive inbox (ChatGPT hand-off):** "Storyline Science – ChatGPT inbox" (id `1jy51rpuf4fubGbJvjAwq_nvdMJFAyjnN`)
   - `1 · Crew references`: the five crew 2D reference images
   - `3 · Finished images` (id `1oBV63Gb8JTh-Zq9cTZ6s_O0bK_lF80Bx`): backgrounds and character sheets already used
+  - `5 · Sets & props` (id `1WHLAvaF6PS0wflOBTea4Rgp_dkM3CKMY`): JOB 03 lives here
   - `4 · Motion library` (id `1c-XiT-mXdAxRyh44PpcLrbF14KHli7d-`): one `JOB NN – ...` folder per ChatGPT job, each with
     an INSTRUCTIONS doc and REFERENCE image copies. Kyle tells ChatGPT to open the folder and follow it.
 - Read Drive files with the Google Drive connector (download_file_content), then copy them into the repo.
@@ -41,11 +42,34 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 - **JOB 01 done (hat tip came back on-model; clip `docs/art/motion-test-des-hat-tip.mp4`). Kyle approved it ("so much better").** Next: JOB 02 = Des's 12 core actions. Was: JOB 01 (Des hat tip, 12 frames) in `4 · Motion library / JOB 01 – Des hat tip`. When the sheet
   `des_34R_hat-tip_12f.png` lands there: download it, run `python3 scripts/cut_action.py <sheet> des hat-tip 4 3`,
   play it back on the painted yard plate, render a short clip and send it to Kyle.
-- **JOB 02 is fully drawn (all 137 in Drive). Ingested: 001-067 and 075-134. Still to download + ingest: 068-074 and 135-137** (this session hit its download limit; fetch them in a fresh session, then ingest only the new files: symlink them into an empty folder and run ingest on that, so earlier actions aren't re-cut). Redo list for ChatGPT: 067 (wrong content/off-model), 080 (stray arm), 088 (waist-up crop), 118 (no cackle/exit), 040. Consistency: doctor shirt varies 094-097, Anna has no shawl in 081-083. Reel `docs/art/library-reel-043-134.mp4`. **Queued next for ChatGPT: JOB 03 – Episode 1 sets & props (51 images, 201-251)** in Drive `5 · Sets & props` (folder id 1LsTkAJLtRhBY3PLLjm-W3LmcwG4tEd_Q; list `docs/sets/ep1-chatgpt-instructions.txt`). When they land: backgrounds go in as plates (`scripts/add_plate.py`), fg layers and props as transparent PNGs. **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors live in `src/cast.json` (add a pose factor for any new crouch/sit/lying action). In progress (Kyle running it in ChatGPT): JOB 02 – Episode 1 motion list (137 sheets)** in `4 · Motion library`.
-  When sheets land there: download them (Drive connector) into a folder, run `python3 scripts/ingest_motion.py <folder>`,
-  check each with an onion-skin/contact sheet, flag off-model ones for a redo, then start swapping actions into the
-  Ep1 scenes (`src/scene/Action.tsx`).
-- **Backgrounds:** 18 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
+- **JOB 02 (motion library): all 137 sheets are ingested** (last ten, 068-074 and 135-137, done 2026-12-01; reel
+  `docs/art/library-reel-068-137.mp4`). **Still waiting on ChatGPT redos:** 067 (wrong content/off-model), 080 (stray
+  arm), 088 (waist-up crop), 118 (no cackle/exit), 040 (drawn larger/different style). As of this session the Drive
+  copies of those five were byte-identical to the repo copies and there were no `_v2` files, so nothing was replaced.
+  When redos land: save into `docs/motion/ep1/` under the exact original file name, symlink only those files into an
+  empty folder, run `python3 scripts/ingest_motion.py <folder>`, then `python3 scripts/match_colour.py des shirt`.
+  Optional redos from the last ten: 137 hello-hinge (came back portrait 1024x1536 on a painted brown background, no
+  "turn"; the cutter keyed it cleanly so it is usable) and 136 almost-washes (a tub and tap are drawn in, instead of
+  the tin sink). 074 point-basin and 136 have their furniture baked into the frames, so don't also place props 231
+  or the 223 sink in the same shot. Older consistency notes stand: doctor shirt varies 094-097, Anna has no shawl
+  in 081-083.
+- **JOB 03 (sets & props, 201-251) is in progress in ChatGPT.** Drive `5 · Sets & props / JOB 03 – Episode 1 sets &
+  props (51)` (folder id 1LsTkAJLtRhBY3PLLjm-W3LmcwG4tEd_Q; list `docs/sets/ep1-chatgpt-instructions.txt`).
+  **Landed and added: 201-212** (12 backgrounds; originals in `docs/sets/ep1/`, plates in `public/plates/` named
+  after the file, e.g. `ward-reverse-night`; contact sheet `docs/art/sets-contact-201-212.jpg`). All 12 match their
+  reference sets; only 204 is soft on the brief (a wide ward view with a desk, not a medium shot by the window).
+  **Still to come: 213-251** (11 more backgrounds, 6 foreground layers, 17 props, 4 micro-worlds, strep chain).
+  When they land: backgrounds via `python3 scripts/add_plate.py docs/sets/ep1/<file> <name> <preset>`, then fix the
+  lamp positions by hand in `src/plates.json` (the auto-detect picks up brass, pillows and wall glow); fg layers and
+  props are transparent PNGs (nowhere decided for them yet: suggest `public/sets/fg/` and `public/props/`).
+- **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
+  live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
+  lying, and leaning runs: `semmelweis/run` is 0.78).
+- **Preview tool:** `LibraryPreview` takes `"who/action@plate"` to stage an action on any plate.
+- **Session setup notes:** a fresh cloud container needs `pip install opencv-python-headless scipy` and `npm ci`.
+  Drive `download_file_content` saves each file under the session's `tool-results/` folder as an unnamed blob:
+  match by byte size and *move* it into the repo (moving it is what clears the temp copy).
+- **Backgrounds:** 30 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
   Ep2's 1855 official scene still borrows the Vienna Grand Room: needs its own London room.
 - **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
   screen). They get replaced by motion-library actions too.
