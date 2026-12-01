@@ -1,0 +1,447 @@
+JOB 14 – Episode 4: Jenner and the Dare (Gloucestershire 1796) (99 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 4: Edward Jenner, the milkmaid Sarah Nelmes, Blossom the cow and 8-year-old James Phipps, 1796. Jayden's episode: he sees the experiment for what it is, a dare the kid never chose. Most of the cast and sets were made in JOB 09 (Jenner, James, Sarah, Phipps and the Fellow, Blossom, the lane, study, dairy, Royal Society, print shop); the germs and immune cells in JOB 11; copies of those saved images are in this folder; match them exactly. Items 1401-1404 are new CHARACTER MODEL SHEETS: make them first and use them for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk / 34R-run = cycle in place; 34R-seated = sitting on the named seat; wide = a small group. Items marked storybook (flashback, montage, cutaway) are softer and more like a picture-book page than the rest. Real historical people are drawn accurately for their time and place, with dignity, never as caricatures. No blood, no sores, no gore.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1401 · 1401_model_jesty-family.png  (model)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    The Jesty family of Yetminster, Dorset, 1774, for one storybook cutaway: (1) Benjamin Jesty, a sturdy farmer of about 38, ruddy, practical, a brown coat, waistcoat, breeches, a battered tricorn hat; (2) his wife Elizabeth, about 30, plain working dress, shawl, white cap, brave and steady; (3) and (4) their two sons, about 3 and 2, in little smocks. Front and three-quarter views, two expressions each (calm and determined; looking at the jeering neighbours). Respectful, warm, a little softer than the main cast, like a picture book.
+
+1402 · 1402_model_boy-jenner.png  (model)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Edward Jenner as a boy of 8, about 1757, for the flashback: a thin, serious, curious schoolboy with a mop of light brown hair, a too-big grey woollen coat and waistcoat, breeches, a loose white shirt, stockings and buckled shoes. Recognisably the young version of the JOB 09 Jenner (same eyes and nose). Expressions: hungry and pale; frightened; bravely trying not to cry; quietly curious (watching a bird). Soft and sympathetic.
+
+1403 · 1403_model_neighbour-cow.png  (model)
+    Reference: the saved image 905_model_blossom.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    The neighbour's cow in Gumbowie, Australia: a placid Murray Grey cow (an Australian breed), soft silver-grey all over, a broad gentle face, curious wet nose, a long tongue she likes to use, no horns, an ear tag with no writing. Turnaround (front, three-quarter right, side, back) plus four head expressions: chewing, nosy, blissful (being scratched), licking. A different cow from Blossom, same show style.
+
+1404 · 1404_model_hen.png  (model)
+    Reference: the saved image 905_model_blossom.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    A plump 1796 English farmyard hen that James chases: speckled brown and russet, a small red comb, bright offended eyes, fluffy legs, very busy. Turnaround (front, three-quarter right, side, back) plus four expressions: pecking, alarmed, indignant, smug. Same show style as the crew.
+
+1405 · 1405_fellow_closeup_mouths.png  (mouths)
+    Reference: the saved image 904_model_phipps-fellow.png in the folder JOB 09 (make that job's item first if it is missing)
+    The Royal Society Fellow (from the 904 Phipps and Fellow sheet: elderly, grand powdered wig, black silk coat) mouth chart. Polite and condescending. Cell 11 is a thin, kindly, pitying smile.
+
+1406 · 1406_jenner_34R_remember_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) stops mid-gesture as a question lands; his hand slowly lowers; he looks away into the distance, remembering something from long ago; his face goes quiet and sad; one slow blink; he turns back.
+
+1407 · 1407_jenner_34R_listen-grave_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) listening loop: hands clasped behind his back, head slightly bowed, grave and honest, a small slow nod, eyes on someone on his right. Mouth closed.
+
+1408 · 1408_jenner_34R_spin-globe_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) gives a 1790s globe on a wooden stand (draw it, no lettering) a slow spin with two fingers, stops it with one fingertip on a spot, and taps it, explaining.
+
+1409 · 1409_jenner_34R_prepare-second-lancet_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) at an unseen table at waist height to his right: lifts the lid off a small sealed glass dish (draw it), carefully touches the tip of his lancet (draw it) into it, closes the lid, and holds the lancet up, very still and serious.
+
+1410 · 1410_jenner_34R_explain-gentle_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) talking loop, gentle and honest: he leans down a little toward someone shorter on his right, one open hand low, explaining something hard kindly. Mouth closed.
+
+1411 · 1411_jenner_34R-seated_desk-write_12f.png  (motion) [LOOP]
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) sitting at his writing desk (draw the chair and the desk edge), writing fast with a quill (draw it), dipping it in an inkwell, pages piling up, late at night, absorbed. Loop.
+
+1412 · 1412_jenner_34R_hold-up-book_12f.png  (motion)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Jenner (901) holds up a small freshly printed book (draw it, plain brown cover, no lettering), turns it over, smiles quietly to himself, proud and a little defiant, tucks it under his arm.
+
+1413 · 1413_james_34R_stare-pocket_12f.png  (motion) [LOOP]
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    James (902) standing, barefoot, hands behind his back, staring fixedly at something at waist height to his right (a doctor's pocket), worried, trying to look like he isn't. Loop.
+
+1414 · 1414_james_34R_dare-point_12f.png  (motion)
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    James (902), trying to be big, puffs up his chest, points at something to his right (a cow's nose) and then at someone taller beside him, cheeky challenge on his face: 'Dare you.'
+
+1415 · 1415_james_34R_laugh-first_12f.png  (motion)
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    James (902) sees something funny on his right, his hand flies to his mouth, then he bursts into his first real laugh, doubling over, gap-toothed grin, then straightens, wiping his eyes.
+
+1416 · 1416_james_34R-seated_roll-sleeve_12f.png  (motion)
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    James (902) sitting on a plain wooden chair (draw it), legs dangling, slowly rolls up the sleeve of his big shirt above the elbow, looks at his bare arm, swallows, and holds it out to his right.
+
+1417 · 1417_james_34R-seated_eyes-on-jayden_12f.png  (motion) [LOOP]
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    James (902) on the wooden chair (draw it), arm held out to his right, his eyes locked firmly UP and to his LEFT on someone crouched beside him, not on his arm; jaw set, one blink, tiny wince, still looking. Loop.
+
+1418 · 1418_jayden_34R_touch-nose-sneezed_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden reaches out very gingerly with one finger toward a cow's nose (not drawn) at shoulder height to his right, touches it, a beat, then jerks back as he is sneezed on: eyes squeezed shut, face screwed up, he wipes his face slowly with his jersey sleeve.
+
+1419 · 1419_jayden_34R_did-anyone-ask_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden looks from one adult to another to another (head turns left, right, up), arms half open, waiting for an answer that doesn't come; his arms slowly drop. Quiet, not angry.
+
+1420 · 1420_jayden_34R_step-forward-volunteer_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden takes a firm step forward to his right, pulls up his own jersey sleeve and holds his bare arm out, chin up, steady: 'Do me. I'm older.' Then holds it.
+
+1421 · 1421_jayden_34R_lean-doorframe-smile_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden leaning one shoulder against an unseen doorframe, arms folded, watching something happy in the distance to his right, a slow proud smile, shaking his head in admiration. Loop.
+
+1422 · 1422_des_34R_volunteer-hand-up_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des, a beat late, slowly raises his hand like a schoolboy, then thinks and also starts rolling up his shirt sleeve, sincere and brave: 'Or me.'
+
+1423 · 1423_des_34R_regard-cow_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des stands face to face with a cow (not drawn) at his head height to his right: a long, deep, mutually respectful look; he slowly tips his hat; one slow nod.
+
+1424 · 1424_des_34R_pat-blossom-goodbye_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des reaches out at shoulder height to his right and gives an unseen cow a fond pat on the neck, then a scratch behind the ear, then steps back, a little choked, and touches his hat brim ('You too, love.').
+
+1425 · 1425_mate_34R_underline-twice_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate looks at her notebook (draw it), finds a line, underlines it once firmly with her pencil, pauses, then underlines it a second time; her leaves lift slightly and hold.
+
+1426 · 1426_mate_34R_notebook-licked_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate holds her notebook (draw it) out proudly at shoulder height to her right; a big cow tongue (draw just the tongue coming in from the right edge) licks it; she freezes, slowly draws the wet notebook back, looks at it, eyes blinking, leaves half up, half drooping: she doesn't know if this is good.
+
+1427 · 1427_craig_34R_sleep-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig lying on his belly fast asleep, eyes firmly CLOSED the whole time, chin on his paws, his mouth moving slightly as he says something dry without waking, then a small snore. Loop.
+
+1428 · 1428_craig_34R_sniff-cow_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig waddles a step forward, lifts his nose and sniffs at something big on his right (a cow's nose, not drawn), sniffs again, unimpressed, and sits down.
+
+1429 · 1429_blossom_34R_sneeze_12f.png  (motion)
+    Reference: the saved image 905_model_blossom.png in the folder JOB 09 (make that job's item first if it is missing)
+    Blossom (905) placidly chewing, then her nostrils twitch, her head rears back, eyes squeezing shut, and a huge sneeze blasts forward to her right (a little puff of mist); she blinks, unbothered, and goes back to chewing.
+
+1430 · 1430_blossom_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 905_model_blossom.png in the folder JOB 09 (make that job's item first if it is missing)
+    Blossom (905) walk cycle in place, one full stride, slow and stately, head nodding, tail swishing, udder swaying slightly. Loop.
+
+1431 · 1431_blossom_34R_nuzzle-goodbye_12f.png  (motion)
+    Reference: the saved image 905_model_blossom.png in the folder JOB 09 (make that job's item first if it is missing)
+    Blossom (905) leans her big head forward to her right and gently nuzzles someone's shoulder (not drawn), a slow blink, ears relaxed, then lifts her head and looks back calmly.
+
+1432 · 1432_sarah_34R-seated_unwrap-hand_12f.png  (motion)
+    Reference: the saved image 903_model_sarah.png in the folder JOB 09 (make that job's item first if it is missing)
+    Sarah (903) sitting on her three-legged milking stool (draw it) unwinds the cloth bandage from her hand and holds the hand out, palm up, to her right, matter-of-fact (the blisters are tiny pale bumps, nothing gross).
+
+1433 · 1433_phipps_34R_nudge-son_12f.png  (motion)
+    Reference: the saved image 904_model_phipps-fellow.png in the folder JOB 09 (make that job's item first if it is missing)
+    Christopher Phipps (904) puts one big earthy hand on the shoulder of an unseen small boy in front of him to his right, gives the gentlest nudge forward, then lets go and twists his cap in both hands, looking away.
+
+1434 · 1434_group_wide_fellows-walk-past_12f.png  (motion) [LOOP]
+    Reference: the saved image 904_model_phipps-fellow.png in the folder JOB 09 (make that job's item first if it is missing)
+    Group: three elderly Fellows of the Royal Society (wigs, black and plum silk coats, canes, as in the 904 sheet's Fellow) walking past in place in a stately line, noses up, ignoring something small at their feet. Loop.
+
+1435 · 1435_cow_34R_idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 1403 model sheet (neighbour cow)
+    The neighbour's Murray Grey cow (1403) standing behind an unseen fence, chewing, ears flicking, nosy, one slow blink. Loop.
+
+1436 · 1436_cow_34R_lean-scratch_12f.png  (motion)
+    Reference: your saved image 1403 model sheet (neighbour cow)
+    The neighbour's cow (1403) leans her head into an unseen scratch behind her ear, eyes closing in bliss, neck stretching further and further, one back leg lifting.
+
+1437 · 1437_cow_34R_lick-notebook_12f.png  (motion)
+    Reference: your saved image 1403 model sheet (neighbour cow)
+    The neighbour's cow (1403) stretches her neck forward to her right, out comes a long tongue, she gives a big slow lick at something held out to her (not drawn), then chews thoughtfully, pleased.
+
+1438 · 1438_hen_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: your saved image 1404 model sheet (hen)
+    The hen (1404) running in place, flapping and outraged, neck out, feathers flying. One full stride. Loop.
+
+1439 · 1439_hen_34R_peck_12f.png  (motion) [LOOP]
+    Reference: your saved image 1404 model sheet (hen)
+    The hen (1404) pecking at the ground, scratching with one foot, looking up with one beady eye. Loop.
+
+1440 · 1440_cowpox_34R_drift_12f.png  (motion) [LOOP]
+    Reference: the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: the harmless cowpox virus (pale tan brick shape from the 1105 sheet) drifting forward dopily in place, bobbing, looking around with mild interest, totally unthreatening. Loop.
+
+1441 · 1441_wbc_34R_print-poster_12f.png  (motion)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: a sheriff-like white blood cell (1108 immune cast) studies a cowpox virus (not drawn) to its right very closely, narrows its eyes, then slaps a blank WANTED poster (draw it, no words, a simple brick outline in the picture box) up onto an unseen wall, satisfied.
+
+1442 · 1442_antibody_34R_lock-on_12f.png  (motion)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing), the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: three Y-shaped antibodies (1108) zoom in from the left and clamp their arms onto a brick-shaped virus (draw the virus, pale tan cowpox from 1105), which looks surprised and then sheepish.
+
+1443 · 1443_cowpox_34R_cleared_12f.png  (motion)
+    Reference: the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing), the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: a cowpox virus (1105) covered in little Y-shaped antibodies (1108) gives a dopy little wave and dissolves away into sparkles, leaving nothing.
+
+1444 · 1444_memory_34R_wake-snap_12f.png  (motion)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: a memory cell (1108 immune cast) dozing in an armchair (draw it) with a scrapbook of WANTED posters on its lap; it snaps awake, eyes wide, looks at a picture in the scrapbook, looks up, and leaps to its feet.
+
+1445 · 1445_smallpox_34R_surrender_12f.png  (motion)
+    Reference: the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: the dark smallpox virus (1105, red eyes) advancing menacingly, stops, looks at something on a wall to its right (a poster of itself), its red eyes go wide, and it slowly raises two little stubby arms in surrender.
+
+1446 · 1446_jayden_closeup_do-me-instead_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden, very serious for once, jaw set, eyes steady and wet but determined; he says his line (mouth open frames 4-8), then waits, breathing, refusing to look away.
+
+1447 · 1447_jayden_closeup_thats-a-dare_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden quiet and not angry, working it out: his eyes narrow slightly, he shakes his head slowly once, then looks straight at someone on his right and says it plainly (mouth open frames 6-9). Firm, sad.
+
+1448 · 1448_jayden_closeup_eyes-on-me_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up, Jayden crouched low, looking slightly down and to his right at a small boy (not drawn): a warm, steady, confident face, one eyebrow up, a small encouraging nod, holding the gaze, a tiny grin to keep him brave.
+
+1449 · 1449_jayden_closeup_little-man_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden lets out a long, shaky breath, his eyes glisten, a small, quiet, proud smile spreads; he shakes his head in disbelief. Not hype: relief.
+
+1450 · 1450_james_closeup_dare-you-to-watch_12f.png  (closeup)
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up: James (902), frightened, gathers himself, looks up at someone on his right, lifts his chin, and says his dare (mouth open frames 5-8), then a small brave nod.
+
+1451 · 1451_jenner_closeup_i-was-eight_12f.png  (closeup)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up: Jenner (901), honest and quiet: he looks down, then up, his eyes far away for a moment, a small sad breath; he speaks (mouth open frames 5-8) and holds a steady look.
+
+1452 · 1452_jenner_closeup_own-boy_12f.png  (closeup)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up: Jenner (901) says one short line (mouth open frames 3-5), then hears the reply: his face stills, his eyes lower, a long silence, one slow blink. He has no answer.
+
+1453 · 1453_jenner_closeup_let-us-try_12f.png  (closeup)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up: Jenner (901) considers a strange question, his eyebrows lift, a hopeful, determined small smile; he answers (mouth open frames 6-8) with quiet conviction.
+
+1454 · 1454_mate_closeup_eye-glow_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up: Mate's seed-pod eyes narrow, focus, and begin to glow a soft pale gold from within, brighter and brighter, her leaves lifting as if in a breeze (the zoom into a montage begins from here).
+
+1455 · 1455_mate_closeup_whole-people_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up: Mate asks a question too carefully: her eyes slide away, then back to someone on her right, leaves held very still, a single blossom trembles. Then she hears the answer and her leaves lift, just slightly, hopeful.
+
+1456 · 1456_mate_closeup_blossom-open-close_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up: Mate looks down at her notebook (just its top edge visible at the bottom of each cell); one white gum blossom on her canopy slowly opens fully (frames 3-7), holds, then slowly closes again (frames 8-12). Her eyes stay on the page.
+
+1457 · 1457_des_closeup_lot-of-beef_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: Des holds his forearm up beside his face and studies it very closely, eyes narrowing, turning it, eyebrows rising slowly in genuine worry, moustache twitching.
+
+1458 · 1458_bg_flashback-room-1757.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    Storybook flashback: a bare room in an English inoculation house, 1757, for a boy's memory: four narrow wooden cots with grey blankets, a small barred window high up, an empty bowl and a jug on a stool, bare boards. ONE light: a single cold beam through the small window. Soft, grey, muted, faded edges like an old picture book. No people. NOT a stable. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1459 · 1459_bg_village-speckled-monster.png  (bg)
+    Reference: the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    Storybook montage plate: an English village street in a smallpox year, 1700s, grey and silent: thatched cottages with shutters half closed, a cart left in the road, a church tower beyond, a door with a bunch of herbs hung on it. ONE light: a pale overcast glow. No people, no bodies, quietly frightening. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1460 · 1460_bg_lane-gate-reverse.png  (bg)
+    Reference: the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    The SAME Gloucestershire lane as the JOB 09 lane-gate reference, May 1796, camera turned to look back the other way: the lane winding toward the village of Berkeley with the church tower and the castle roofs in the distance, hawthorn hedges in blossom both sides. ONE light: soft morning sun. Clear lane in the lower middle.
+
+1461 · 1461_bg_chantry-exterior.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing), the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    The Chantry, Jenner's house in Berkeley, 1796: a handsome Georgian house of pale stone with tall sash windows, a front garden with clipped hedges, flower beds and a gravel path, the church tower right behind it. ONE light: bright May morning sun. Clear path in front.
+
+1462 · 1462_bg_chantry-garden.png  (bg)
+    Reference: the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    The Chantry's working kitchen garden, 1796, where James's father is gardener: neat rows of vegetables, a wheelbarrow, a potting shed, a brick wall with fruit trees trained flat against it, a gate. ONE light: warm afternoon sun. Clear path in the middle for a running boy and a hen.
+
+1463 · 1463_bg_chantry-study-reverse.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    The SAME study as the JOB 09 chantry-study reference, camera turned around: from beside the window looking toward the study door (where a father would stand with his cap), bookshelves, a plain wooden chair in the middle of the floor for a boy, a side table with a small glass dish. ONE light: morning sun from the window behind camera. Same furniture, same colours.
+
+1464 · 1464_bg_chantry-study-night.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    EXACTLY the same study as the JOB 09 chantry-study reference, but late at night: curtains drawn, the room in deep blue shadow, the writing desk lit by ONE candle, papers piled high, the stuffed cuckoo's case glinting. Quiet, obsessive, cosy. Clear space at the desk chair.
+
+1465 · 1465_bg_chantry-desk-closeup.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up insert on Jenner's writing desk, 1796: an open notebook (lines of scribble, nothing readable), a quill in an inkwell, a small open lancet, a small sealed glass dish, a candle stub. ONE light: morning window light from the left. Calm and serious.
+
+1466 · 1466_bg_cuckoo-case-closeup.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up of the stuffed cuckoo in its glass case in Jenner's study: a domed glass case on a wooden base, a grey-barred cuckoo on a branch with moss, and a clear empty space on the base beside the branch (a sleeping koala is added there later). Bookshelves soft behind. ONE light: morning window light. Faintly comic in its seriousness.
+
+1467 · 1467_bg_study-calendar-wall.png  (bg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    Close-up of a wall in Jenner's study: a hanging 1796-style printed paper almanac calendar on a nail (completely blank, no numbers or words: they are added later), a barometer, a framed botanical print beside it. ONE light: summer afternoon sun across the wall.
+
+1468 · 1468_bg_dairy-yard.png  (bg)
+    Reference: the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The farmyard outside the stone dairy, Gloucestershire 1796: a cobbled yard, the dairy's open door, wooden milk pails on a bench, a water trough, a muddy gate, chickens' feathers on the ground, green hills beyond. ONE light: soft morning sun. Clear yard in the middle. No animals.
+
+1469 · 1469_bg_royal-society-stairs.png  (bg)
+    Reference: the saved image 951_bg_royal-society.png in the folder JOB 09 (make that job's item first if it is missing)
+    The grand stone staircase and landing outside the Royal Society's rooms, London 1797: a sweeping staircase, a carved banister, portraits in gilt frames (faces blurred), a tall arched window. ONE light: cold grey London daylight from the window. Imposing. Space on the landing for passing Fellows and a small bird on the banister.
+
+1470 · 1470_bg_print-shop-inside.png  (bg)
+    Reference: the saved image 952_bg_print-shop.png in the folder JOB 09 (make that job's item first if it is missing)
+    Inside a small London printer's shop, 1798: a wooden hand press, trays of type, sheets of paper hanging to dry on strings (blank), ink balls, stacks of freshly printed pages. ONE light: a big shop window behind. Busy and inky. Clear floor in front of the press.
+
+1471 · 1471_bg_world-map.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A beautiful antique-style painted world map filling the frame, as if on old parchment, with the continents in soft greens and ochres and the oceans in blue, decorative compass rose, NO place names, no lettering, no borders drawn as lines, no dots (dots are added later in code). Warm lamplight on the paper.
+
+1472 · 1472_bg_geneva-1980-hall.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A big international assembly hall in Geneva, 1980: tiers of curved desks with microphones, rows of empty seats, flags as plain colour blocks with no symbols or text, a long top table under a high wall. ONE light: warm stage light on the top table. No people. A moment of history about to happen.
+
+1473 · 1473_bg_micro-scratch-entry.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), the saved image 1122_bg_micro-skin.png in the folder JOB 11 (make that job's item first if it is missing)
+    Microscopic world: looking up from inside a person's arm at a tiny scratch in the skin, seen as a glowing canyon opening in the flat skin-tile landscape above, with soft pink tissue and a red blood vessel winding below. ONE light: daylight pouring down through the scratch. No germs.
+
+1474 · 1474_bg_pod-door-open-lane.png  (bg)
+    Reference: REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it the green Gloucestershire lane of 1796 on a summer evening, hawthorn hedges, a wooden gate, a field beyond, golden light spilling into the shed. ONE light: the golden evening light through the door. No people, no animals.
+
+1475 · 1475_bg_pod-door-open-pouilly.png  (bg)
+    Reference: REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it the French field at Pouilly-le-Fort, May 1881 (as in the JOB 12 pouilly-field reference): a wooden pen of sheep in the distance, empty benches for a crowd, a tent, bright spring sun spilling into the shed. No people.
+
+1476 · 1476_fg_hawthorn-hedge.png  (fg)
+    Reference: the saved image 947_bg_lane-gate.png in the folder JOB 09 (make that job's item first if it is missing)
+    Foreground layer along the BOTTOM and LEFT edges: a frothy white-flowering hawthorn hedge, English May 1796, close to camera and slightly soft. Everything else transparent.
+
+1477 · 1477_fg_study-desk-edge.png  (fg)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    Foreground layer along the BOTTOM-RIGHT corner: the corner of Jenner's writing desk with a stack of books, a specimen jar with a fern and a candlestick, close to camera (for over-the-shoulder shots). Everything else transparent.
+
+1478 · 1478_fg_dairy-stall-rail.png  (fg)
+    Reference: the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    Foreground layer along the BOTTOM edge: the rough wooden rail of a cow stall with straw tufts and a hanging rope, close to camera. Everything else transparent.
+
+1479 · 1479_fg_shop-window-frame.png  (fg)
+    Reference: the saved image 952_bg_print-shop.png in the folder JOB 09 (make that job's item first if it is missing)
+    Foreground layer along the TOP, LEFT and RIGHT edges: the dark painted wooden frame and small glass panes of a 1797 London print-shop window, seen from inside looking out, slightly reflective. Everything else transparent.
+
+1480 · 1480_prop_sealed-dish.png  (prop)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    A small 1790s glass dish with a fitted glass lid, sealed with a little wax round the rim, a faint cloudy smear inside.
+
+1481 · 1481_prop_darning-needle.png  (prop)
+    Reference: the saved image 953_bg_dorset-field.png in the folder JOB 09 (make that job's item first if it is missing)
+    A long 1770s steel stocking-darning needle with a short length of wool thread through its eye.
+
+1482 · 1482_prop_inquiry-book.png  (prop)
+    Reference: the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing)
+    A small 1798 book bound in plain brown board covers with a cloth spine, closed, NO lettering on it.
+
+1483 · 1483_prop_globe-1790s.png  (prop)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    A 1790s terrestrial globe on a turned wooden stand with a brass meridian ring, the continents painted in faded colours, no lettering.
+
+1484 · 1484_prop_quill-inkwell.png  (prop)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    A white goose-feather quill standing in a pewter inkwell with a little sand shaker beside it.
+
+1485 · 1485_prop_calendar-page.png  (prop)
+    Reference: the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    A single loose page of a 1790s paper wall calendar, slightly curling, ruled into small boxes, completely BLANK (no numbers, no words).
+
+1486 · 1486_prop_koala-in-cuckoo-case.png  (prop)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), the saved image 948_bg_chantry-study.png in the folder JOB 09 (make that job's item first if it is missing)
+    The show's koala cameo: a small fluffy grey koala curled up FAST ASLEEP inside a domed glass specimen case, next to a stuffed grey cuckoo on a mossy branch, perfectly content. Never awake.
+
+1487 · 1487_art_boy-jenner-hungry.png  (art)
+    Reference: your saved image 1402 model sheet (Jenner aged 8)
+    Storybook flashback still: boy Jenner (1402) aged 8 sitting on a narrow cot in the bare inoculation-house room, 1757, a small empty bowl in his hands, thin and pale, two other boys on cots behind in soft shadow, a single cold beam of light. Grey, soft, sad, never cruel or gory. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1488 · 1488_art_boy-jenner-waiting.png  (art)
+    Reference: your saved image 1402 model sheet (Jenner aged 8)
+    Storybook flashback still: boy Jenner (1402) and three other small boys sitting together on the floor of the bare room, knees hugged, waiting, frightened but brave, one boy's arm with a small bandage. Grey, soft, gentle, picture-book. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1489 · 1489_art_jesty-needle.png  (art)
+    Reference: your saved image 1401 model sheet (Jesty family), the saved image 953_bg_dorset-field.png in the folder JOB 09 (make that job's item first if it is missing)
+    Storybook cutaway still: Dorset farmyard, 1774. Benjamin Jesty (1401) kneels by his calm wife Elizabeth, holding a darning needle to her arm; their two little boys watch wide-eyed, one holding their father's coat; a brown-and-white dairy cow looks on from the gate. Warm, brave, gentle; no blood. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1490 · 1490_art_jesty-jeers.png  (art)
+    Reference: your saved image 1401 model sheet (Jesty family), the saved image 953_bg_dorset-field.png in the folder JOB 09 (make that job's item first if it is missing)
+    Storybook cutaway still: the Jesty family (1401) standing together by their farm gate while a small crowd of 1770s village neighbours on the lane point, jeer and shake fists (comic, not violent). The Jestys look calm and stubborn. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1491 · 1491_art_variolation-china.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Storybook montage still: China, around 1700. A kind physician in Qing-dynasty robes gently blows dried powder through a slender silver tube toward a child's nose while the mother holds the child. Accurate, respectful dress and setting, warm lamplight, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1492 · 1492_art_variolation-india.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Storybook montage still: Bengal, India, 1700s. A travelling inoculator in white cotton dhoti and shawl makes a tiny scratch on a young person's arm on a village verandah while the family watches calmly. Accurate, respectful, warm morning light, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1493 · 1493_art_variolation-west-africa.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Storybook montage still: a West African village, early 1700s. An elder makes a small careful scratch on a boy's arm in the shade of a great tree while the community watches; the boy is the young Onesimus. Accurate, respectful clothing and setting, dignified, warm light, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1494 · 1494_art_variolation-istanbul.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Storybook montage still: Constantinople, 1717. Lady Mary Wortley Montagu, an English aristocrat in Ottoman-style dress, watches an old Turkish woman inoculator with a nutshell of matter and a needle at a gathering of women and children in a courtyard with a fountain. Accurate, respectful, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1495 · 1495_art_variolation-boston.png  (art)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Storybook montage still: Boston, 1721. Onesimus, an enslaved African man, dignified and knowledgeable, explains with his own arm held out (showing a small old scar) to the Puritan minister Cotton Mather in a dark coat and white bands, who listens intently, in a wood-panelled room. Draw Onesimus with full dignity and intelligence. No lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1496 · 1496_art_vaccine-ship.png  (art)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Storybook montage still: a three-masted sailing ship of the early 1800s crossing a wide ocean under a dawn sky, carrying the vaccine to the world, a warm glow from a cabin window. Hopeful and grand, no flags with symbols, no lettering. Storybook style: softer, like a picture-book illustration, gentle edges, muted colours, the same show characters.
+
+1497 · 1497_art_vaccinators-1970s.png  (art)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Storybook montage still: the smallpox eradication campaign, 1970s: a vaccinator and a local health worker (as in the JOB 12 smallpox-hunters sheet) vaccinating a line of smiling villagers with a bifurcated needle under a big tree, families waiting, warm sun. Respectful, accurate, joyful, no lettering, no logos.
+
+1498 · 1498_art_thumb-ep4-do-me.png  (art)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing), the saved image 956_prop_lancet.png in the folder JOB 09 (make that job's item first if it is missing)
+    Thumbnail key art A: Jayden stepping in front of little James (902) with his own arm held out, fierce and protective, while a doctor's lancet glints in the foreground. Leave the TOP THIRD empty for words.
+
+1499 · 1499_art_thumb-ep4-dare.png  (art)
+    Reference: the saved image 902_model_james.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Thumbnail key art B: tight on little James (902) on a chair, his bare arm held out, eyes locked bravely on Jayden crouched beside him (Jayden's face in profile on the right, a small encouraging grin), the lancet a blur at the edge. Warm, tense, readable at phone size. Leave the LEFT THIRD empty for words.

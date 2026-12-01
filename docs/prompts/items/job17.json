@@ -1,0 +1,1088 @@
+{
+ "num": 17,
+ "slug": "ep07-florey",
+ "title": "Episode 7 (Florey and penicillin, Oxford 1940-45)",
+ "intro": "Episode 7: Howard Florey's Oxford team turns Fleming's mould into a medicine in wartime, 1940-45: the mouse test, a factory built from bedpans and biscuit tins, the first patient Albert Alexander, then mass production in America and the Nobel Prize. Items 1701-1707 are CHARACTER MODEL SHEETS: make them first, then use them as the reference for every later item that names them. Florey, Chain, Heatley, Albert Alexander, Fleming, the Oxford lab, the Radcliffe ward and the culture vessel were made in JOB 12 and the germs in JOB 11; copies are in this folder as REFERENCE images. These are real people: draw them accurately for 1940s England and America, with respect. Albert Alexander is always shown gently, in bed, never at his death; no needles, wounds or animal suffering are ever shown. Views: bed = lying or sitting in a hospital bed (draw the bed, it never moves); 34R-seated = sitting on the named seat; 34R-walk = walking in place; back = seen from behind; 34R-perch = Beryl perched; wide = a small group. Backgrounds referencing gumbowie.jpg use it for STYLE and palette only.",
+ "ref_sources": {
+  "1101_model_strep.png": "JOB11/1101_model_strep.png",
+  "1107_model_penicillium.png": "JOB11/1107_model_penicillium.png",
+  "1108_model_immune-cast.png": "JOB11/1108_model_immune-cast.png",
+  "1124_bg_micro-petri.png": "JOB11/1124_bg_micro-petri.png",
+  "1203_model_florey.png": "JOB12/1203_model_florey.png",
+  "1204_model_oxford-team.png": "JOB12/1204_model_oxford-team.png",
+  "1205_model_albert-alexander.png": "JOB12/1205_model_albert-alexander.png",
+  "1206_model_fleming.png": "JOB12/1206_model_fleming.png",
+  "1212_bg_oxford-lab-1941.png": "JOB12/1212_bg_oxford-lab-1941.png",
+  "1213_bg_radcliffe-ward.png": "JOB12/1213_bg_radcliffe-ward.png",
+  "1214_bg_fleming-lab.png": "JOB12/1214_bg_fleming-lab.png",
+  "1219_prop_bedpan-vessel.png": "JOB12/1219_prop_bedpan-vessel.png",
+  "1220_prop_penicillin-bottle.png": "JOB12/1220_prop_penicillin-bottle.png",
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "des-2d.png": "docs/concepts/des-2d.png",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "jayden-2d.png": "docs/concepts/jayden-2d.png",
+  "mate-2d.png": "docs/concepts/mate-2d.png",
+  "mate-notebook-open.png": "public/props/mate-notebook-open.png",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg",
+  "shed.jpg": "public/plates/shed.jpg"
+ },
+ "items": [
+  {
+   "n": 1701,
+   "kind": "model",
+   "name": "fletcher",
+   "desc": "Dr Charles Fletcher, Oxford, February 1941, aged about 29: the young Radcliffe Infirmary doctor who gave the first penicillin injection to a patient. Tall, lanky, boyish face, neat short brown hair with a side parting, a white doctor's coat over a 1940s shirt, tie and knitted pullover, a stethoscope in the coat pocket. Gentle, careful, a little nervous at making history. Expressions: concentrating; reassuring smile; hopeful; quietly sad.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1702,
+   "kind": "model",
+   "name": "mary-hunt",
+   "desc": "Mary Hunt, Peoria, Illinois, 1943: a cheerful young American lab assistant at the USDA Northern Regional Research Laboratory, early 20s, wavy shoulder-length hair pinned back at the sides, a 1940s print cotton dress under a white lab coat, sensible shoes, a wicker shopping basket on her arm. Bright, practical, delighted by anything mouldy (her nickname was 'Moldy Mary'). Expressions: delighted 'look at this one!'; sniffing a melon thoughtfully; proud grin; laughing.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1703,
+   "kind": "model",
+   "name": "moyer",
+   "desc": "Andrew J. Moyer, Peoria, 1941: an American government microbiologist in his mid-40s, round face, small round glasses, receding hair, a white lab coat over a waistcoat and tie, sleeves pushed up, quiet and a little guarded. He is mostly shown in SILHOUETTE in the episode, so in the turnaround draw him once lit, then repeat the three-quarter view as a dark backlit silhouette with only the rim of light on his glasses and shoulders. Expressions (lit): sceptical; surprised; grudging '...he's right'; pleased.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1704,
+   "kind": "model",
+   "name": "penicillin-girls",
+   "desc": "The 'penicillin girls' of Oxford, 1941: SIX young women who farmed the mould, drawn as a line-up (front view and three-quarter facing right only, full body), all in the same 1940s work clothes as the penicillin girl on the reference (pale blue cotton overalls or overall coats, hair tied up in headscarves or pinned rolls, flat shoes), but each clearly different so they read as six people: one tall and fair, one short with dark curls, one with glasses, one freckled with red-brown hair, one older and motherly, one very young and shy. Ordinary, capable, warm; no glamour poses. Then on the right, two expressions for each as small heads: focused; laughing.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1705,
+   "kind": "model",
+   "name": "staph",
+   "desc": "Staphylococcus aureus, a NEW germ villain (Ep7 and the finale): round golden-yellow bacteria clumped together like a bunch of grapes, glossy, a gang that moves as one cluster. Same cartoon germ style as the Strep model sheet reference. Show: the cluster from the side, the cluster from the front, one single sphere close-up with its own face, and four expressions (greedy, smug, panicking, popping). Scientifically shaped: grape-like clusters of spheres, nothing else.",
+   "ref": [
+    "JOB11/1101_model_strep.png"
+   ]
+  },
+  {
+   "n": 1706,
+   "kind": "model",
+   "name": "nobel-dress",
+   "desc": "COSTUME VARIANT sheet: Alexander Fleming, Howard Florey and Ernst Chain as they looked at the Nobel Prize ceremony in Stockholm, December 1945. Same faces as their references, now in formal white-tie evening dress: black tailcoats, white waistcoats, stiff white shirt fronts, white bow ties, polished black shoes. Front and three-quarter facing right, full body, for each man, plus one head each: Fleming twinkly and pleased, Florey uncomfortable and deadpan, Chain proud and emotional.",
+   "ref": [
+    "JOB12/1206_model_fleming.png",
+    "JOB12/1203_model_florey.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1707,
+   "kind": "model",
+   "name": "travel-coats",
+   "desc": "COSTUME VARIANT sheet: Howard Florey and Norman Heatley in their 1941 travel clothes for the flight to America: long dark wool overcoats with the collars turned up, felt trilby hats, scarves, each carrying a small leather attache case. Same faces as their references. Front, three-quarter facing right and back view for each, plus one head each: Florey grim and determined, Heatley mild and curious.",
+   "ref": [
+    "JOB12/1203_model_florey.png",
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1708,
+   "kind": "mouths",
+   "who": "florey",
+   "desc": "Howard Florey, mouth chart, in his lab coat, shirt and tie. He speaks in a flat, dry Australian deadpan, so keep the mouth shapes small and economical. Cell 11 is his rare dry half-smile.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1709,
+   "kind": "mouths",
+   "who": "chain",
+   "desc": "Ernst Chain, mouth chart: wild dark hair, big moustache (it moves with his mouth), lab coat. He is excitable and loud, so his shapes are big and open. Cell 11 is a huge delighted grin under the moustache.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1710,
+   "kind": "mouths",
+   "who": "heatley",
+   "desc": "Norman Heatley, mouth chart: quiet, mild, round glasses, sleeves rolled. Small, gentle mouth shapes. Cell 11 is a shy, pleased smile.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1711,
+   "kind": "mouths",
+   "who": "albert",
+   "desc": "Albert Alexander, mouth chart, propped on a pillow in his hospital bed in striped pyjamas, the bandage across one eye and his scalp exactly as on the reference (no wound visible). Tired but polite and warm. Cell 11 is his tired half-smile.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1712,
+   "kind": "mouths",
+   "who": "fletcher",
+   "desc": "Dr Charles Fletcher, mouth chart, in his white doctor's coat. Gentle, careful. Cell 11 is a reassuring smile.",
+   "ref": [
+    "1701 model sheet (Fletcher)"
+   ]
+  },
+  {
+   "n": 1713,
+   "kind": "mouths",
+   "who": "mary-hunt",
+   "desc": "Mary Hunt, mouth chart, in her lab coat over a print dress. Cheerful and bright. Cell 11 is a big delighted grin.",
+   "ref": [
+    "1702 model sheet (Mary Hunt)"
+   ]
+  },
+  {
+   "n": 1714,
+   "kind": "motion",
+   "who": "fleming",
+   "action": "sort-dishes",
+   "view": "34R",
+   "loop": true,
+   "desc": "Fleming, just back from holiday, standing at a bench at waist height to his right, sorting a pile of glass petri dishes (draw the dishes): he picks one up, glances at it, puts it on a second pile, picks up the next. Absent-minded, humming. Loop.",
+   "ref": [
+    "JOB12/1206_model_fleming.png"
+   ]
+  },
+  {
+   "n": 1715,
+   "kind": "motion",
+   "who": "fleming",
+   "action": "peer-dish",
+   "view": "34R",
+   "loop": false,
+   "desc": "Fleming stops with one petri dish in his hand (draw it: a fuzzy blue-green mould blob with a clear ring around it), lifts it to eye level, peers, tilts his head, eyebrows go up in mild interest, a small 'huh'.",
+   "ref": [
+    "JOB12/1206_model_fleming.png"
+   ]
+  },
+  {
+   "n": 1716,
+   "kind": "motion",
+   "who": "fleming",
+   "action": "shelve",
+   "view": "34R",
+   "loop": false,
+   "desc": "Fleming shrugs at the dish in his hand, turns and slides it onto an unseen shelf at shoulder height to his right, pats it once, turns back, dusting his hands. Ends relaxed.",
+   "ref": [
+    "JOB12/1206_model_fleming.png"
+   ]
+  },
+  {
+   "n": 1717,
+   "kind": "motion",
+   "who": "fleming",
+   "action": "bow-flash",
+   "view": "34R",
+   "loop": false,
+   "desc": "Fleming in white-tie evening dress takes a small proud bow and straightens up, squinting and blinking as flashbulbs go off (no cameras drawn, just a brief flinch and blink at frames 6 and 9), then beams.",
+   "ref": [
+    "1706 model sheet (Nobel evening dress)"
+   ]
+  },
+  {
+   "n": 1718,
+   "kind": "motion",
+   "who": "florey",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Florey standing idle: lean, hands in his lab-coat pockets, weight on one leg, one slow blink, utterly unflappable. Loop.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1719,
+   "kind": "motion",
+   "who": "florey",
+   "action": "talk-flat",
+   "view": "34R",
+   "loop": true,
+   "desc": "Florey talking loop: dry, flat, very few gestures; one small flick of the hand from the pocket, a slight tilt of the head. Understatement in body form. Mouth closed.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1720,
+   "kind": "motion",
+   "who": "florey",
+   "action": "inject-offscreen",
+   "view": "34R",
+   "loop": false,
+   "desc": "Florey bends to an unseen bench at waist height to his right, his hands below the bottom of the cell doing careful precise work (we never see the needle or the mouse), straightens up, sets something down, wipes his hands on a cloth.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1721,
+   "kind": "motion",
+   "who": "florey",
+   "action": "look-long",
+   "view": "34R",
+   "loop": false,
+   "desc": "Florey, standing at an unseen mouse cage at chest height to his right, looks at it for a long time: absolutely still, then one slow blink, his jaw softens a little, a breath out. Tiny movements only; the stillness is the point.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1722,
+   "kind": "motion",
+   "who": "florey",
+   "action": "rub-coat",
+   "view": "34R",
+   "loop": false,
+   "desc": "Florey takes off his overcoat (draw it), turns the lining out, rubs a small brown smear of mould spores into the lining with his thumb, quick and practical, folds it and puts it back on.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1723,
+   "kind": "motion",
+   "who": "florey",
+   "action": "walk-away",
+   "view": "back",
+   "loop": true,
+   "desc": "Florey walking away from the camera down a corridor, seen from BEHIND, hands in pockets, shoulders a little lower than usual. Walk cycle in place. Loop.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1724,
+   "kind": "motion",
+   "who": "florey",
+   "action": "collar-up",
+   "view": "34R",
+   "loop": false,
+   "desc": "Florey in his 1941 travel overcoat and trilby: turns up his coat collar against the cold with both hands, picks up his attache case (draw it), sets his jaw, looks off to the right: decision made.",
+   "ref": [
+    "1707 model sheet (travel coats)"
+   ]
+  },
+  {
+   "n": 1725,
+   "kind": "motion",
+   "who": "florey",
+   "action": "step-aside",
+   "view": "34R",
+   "loop": false,
+   "desc": "Florey in white-tie evening dress takes one deliberate step backwards and to the left, out of the spotlight, hands behind his back, and looks relieved to be in the shadow.",
+   "ref": [
+    "1706 model sheet (Nobel evening dress)"
+   ]
+  },
+  {
+   "n": 1726,
+   "kind": "motion",
+   "who": "chain",
+   "action": "pace",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Ernst Chain pacing in place (walk cycle on the spot), hands clasped behind his back, then running one hand through his wild hair, too anxious to stand still. Loop.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1727,
+   "kind": "motion",
+   "who": "chain",
+   "action": "exclaim",
+   "view": "34R",
+   "loop": false,
+   "desc": "Chain throws both arms up and out, eyes huge, moustache bristling, as he bursts out 'IT IS a miracle!' (mouth wide open in frames 5-10), then clasps his hands together at his chest.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1728,
+   "kind": "motion",
+   "who": "chain",
+   "action": "talk-excited",
+   "view": "34R",
+   "loop": true,
+   "desc": "Chain talking loop: fast, passionate, both hands chopping the air, leaning forward, hair bouncing. Mouth closed.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1729,
+   "kind": "motion",
+   "who": "chain",
+   "action": "handshake",
+   "view": "34R",
+   "loop": false,
+   "desc": "Chain grabs an unseen person's hand on his right with both of his and pumps it up and down enthusiastically, beaming, then lets go and turns to grab the next one.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1730,
+   "kind": "motion",
+   "who": "chain",
+   "action": "bow",
+   "view": "34R",
+   "loop": false,
+   "desc": "Chain in white-tie evening dress bows deeply, a hand on his heart, straightens slowly, eyes glistening with pride.",
+   "ref": [
+    "1706 model sheet (Nobel evening dress)"
+   ]
+  },
+  {
+   "n": 1731,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Norman Heatley standing idle, sleeves rolled, polishing his round glasses on his shirt, putting them back on, one blink. Quiet, mild. Loop.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1732,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Heatley talking loop: mild, modest, explaining something practical with small precise hand shapes, like describing a gadget. Mouth closed.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1733,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "sit-watch",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Heatley sitting on a wooden lab stool (draw the stool), elbows on his knees, chin on his fists, watching something at eye level to his right through the night; he blinks slowly, nods off for a moment, jerks awake, keeps watching. Loop.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1734,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "rub-coat",
+   "view": "34R",
+   "loop": false,
+   "desc": "Heatley holds his lab coat open, rubs a smear of brown mould spores into the inside lining with two fingers, buttons it up and pats the spot, quietly satisfied.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1735,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "sketch",
+   "view": "34R",
+   "loop": false,
+   "desc": "Heatley bends over an unseen drawing board at chest height to his right, sketching with a pencil (draw the pencil), stops, tilts his head to the left to consider, rubs something out, sketches again.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1736,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "rig-check",
+   "view": "34R",
+   "loop": false,
+   "desc": "Heatley checks his home-made extraction rig: taps an unseen glass tube at eye level to his right with a fingernail, listens, adjusts an unseen tap a quarter turn, nods.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1737,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "bicycle-crate",
+   "view": "34R",
+   "loop": true,
+   "desc": "Heatley riding a black 1940s upright bicycle (draw it) in place, pedalling steadily, a wooden crate of corked glass bottles of pale yellow liquid strapped on the rack behind him (draw it), coat tails flapping, very determined. Loop.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1738,
+   "kind": "motion",
+   "who": "heatley",
+   "action": "bottle-to-light",
+   "view": "34R",
+   "loop": false,
+   "desc": "Heatley lifts a small glass penicillin bottle (draw it, as on the second reference) up to the light at eye level, turns it slowly: it is EMPTY. He lowers it very slowly. Tiny movements, no tears.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png",
+    "JOB12/1220_prop_penicillin-bottle.png"
+   ]
+  },
+  {
+   "n": 1739,
+   "kind": "motion",
+   "who": "albert",
+   "action": "bed-weak",
+   "view": "bed",
+   "loop": true,
+   "desc": "Albert Alexander lying back on the pillow in his hospital bed (draw the bed end, sheets and pillow; the bed never moves), flushed and very tired, bandage over one eye; slow breathing, one weak blink. Gentle and dignified. Loop.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1740,
+   "kind": "motion",
+   "who": "albert",
+   "action": "bed-talk",
+   "view": "bed",
+   "loop": true,
+   "desc": "Albert in bed, propped up a little, talking loop: polite as a policeman, a small tired gesture of one hand on the blanket. Mouth closed.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1741,
+   "kind": "motion",
+   "who": "albert",
+   "action": "sit-up",
+   "view": "bed",
+   "loop": false,
+   "desc": "Albert in bed pushes himself up to sit, a bit wobbly, then sits up straight against the pillows, looks surprised at himself, a small smile.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1742,
+   "kind": "motion",
+   "who": "albert",
+   "action": "eat-toast",
+   "view": "bed",
+   "loop": false,
+   "desc": "Albert sitting up in bed with a tray on his lap (draw it), takes a bite of a slice of toast (draw it), chews, closes his good eye in pleasure, holds the toast up a little as if toasting.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1743,
+   "kind": "motion",
+   "who": "albert",
+   "action": "garden-talk",
+   "view": "bed",
+   "loop": true,
+   "desc": "Albert sitting up in bed, much brighter, talking about his garden: his hands shape the size of a marrow and the height of his roses, eager and warm. Mouth closed. Loop.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1744,
+   "kind": "motion",
+   "who": "fletcher",
+   "action": "drip",
+   "view": "34R",
+   "loop": false,
+   "desc": "Dr Fletcher at an unseen bedside to his right: checks the glass drip bottle hanging on its stand at head height (draw the stand and bottle with its rubber tube running down out of the cell), adjusts the clamp on the tube, looks down at the patient with a reassuring nod. No needle shown.",
+   "ref": [
+    "1701 model sheet (Fletcher)"
+   ]
+  },
+  {
+   "n": 1745,
+   "kind": "motion",
+   "who": "fletcher",
+   "action": "talk",
+   "view": "34R",
+   "loop": true,
+   "desc": "Dr Fletcher talking loop: gentle, careful, one hand holding a clipboard (draw it) against his chest, the other making small calming gestures. Mouth closed.",
+   "ref": [
+    "1701 model sheet (Fletcher)"
+   ]
+  },
+  {
+   "n": 1746,
+   "kind": "motion",
+   "who": "moyer",
+   "action": "pour-sludge",
+   "view": "34R",
+   "loop": false,
+   "desc": "Andrew Moyer, in silhouette as on his model sheet, pours a big enamel jug of thick brown corn-steep liquor sludge (draw the jug and the gloopy pour) into an unseen vat at waist height to his right, then straightens and gives a small grudging nod.",
+   "ref": [
+    "1703 model sheet (Moyer)"
+   ]
+  },
+  {
+   "n": 1747,
+   "kind": "motion",
+   "who": "mary",
+   "action": "hold-melon",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mary Hunt lifts a cantaloupe melon covered in fuzzy golden mould out of her wicker basket (draw both), holds it up high at arm's length, delighted, turns it to show all sides. Mouth open on 'Look at this one!' in frames 5-9.",
+   "ref": [
+    "1702 model sheet (Mary Hunt)"
+   ]
+  },
+  {
+   "n": 1748,
+   "kind": "motion",
+   "who": "girls",
+   "action": "tend-vessels",
+   "view": "wide",
+   "loop": true,
+   "desc": "Two of the penicillin girls side by side (wide view), working along a row of stacked ceramic culture vessels at waist height (draw the vessels as on the second reference): one tilts a vessel and checks the mould mat inside, the other pours broth from a jug into the next. Steady, practised rhythm. Loop.",
+   "ref": [
+    "1704 model sheet (penicillin girls)",
+    "JOB12/1219_prop_bedpan-vessel.png"
+   ]
+  },
+  {
+   "n": 1749,
+   "kind": "motion",
+   "who": "group",
+   "action": "crates-load",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, wide view: three dockworkers in 1944 work clothes and caps pass plain wooden crates hand to hand into an unseen lorry at the right, in a steady chain. Crates plain wood with no markings. Loop.",
+   "ref": [
+    "des-2d.png",
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "n": 1750,
+   "kind": "motion",
+   "who": "group",
+   "action": "nobel-applaud",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, wide view: a row of seated audience members in 1945 formal evening dress at the Nobel ceremony, mostly in soft shadow, applauding politely, one leaning to whisper to another. Loop.",
+   "ref": [
+    "1706 model sheet (Nobel evening dress)"
+   ]
+  },
+  {
+   "n": 1751,
+   "kind": "motion",
+   "who": "strep",
+   "action": "build-wall",
+   "view": "34R",
+   "loop": true,
+   "desc": "Science beat: one Strep sphere (as on the reference) building its own cell wall like a tiny bricklayer: it lays a glowing curved brick, slaps it with a trowel-like pseudopod, lays the next, pleased with itself. Loop.",
+   "ref": [
+    "JOB11/1101_model_strep.png"
+   ]
+  },
+  {
+   "n": 1752,
+   "kind": "motion",
+   "who": "strep",
+   "action": "wall-burst",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat: a Strep sphere whose wall bricks have been jammed (small glowing blue-green penicillin pellets stuck in the gaps): it swells, the gaps in the wall widen, it looks down in alarm, then POPS like a soap bubble into a few drifting sparkles. Cartoon, not gross: no splatter.",
+   "ref": [
+    "JOB11/1101_model_strep.png",
+    "JOB11/1107_model_penicillium.png"
+   ]
+  },
+  {
+   "n": 1753,
+   "kind": "motion",
+   "who": "strep",
+   "action": "resist-survive",
+   "view": "34R",
+   "loop": false,
+   "desc": "Science beat (Fleming's warning): a small group of Strep spheres sitting in a thin blue-green haze of penicillin; most shrivel and pop, but two tough ones with thicker, darker walls shrug it off, grin at each other and each split into two (binary fission). Ominous rather than funny.",
+   "ref": [
+    "JOB11/1101_model_strep.png"
+   ]
+  },
+  {
+   "n": 1754,
+   "kind": "motion",
+   "who": "des",
+   "action": "offer-pocket",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des pulls out the pocket of his khaki shorts with one hand, holds it open helpfully toward someone on his right (offering it for the mould spores), eyebrows up, sincere: 'Got room.'",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "n": 1755,
+   "kind": "motion",
+   "who": "des",
+   "action": "tin-take-down",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des reaches up to an unseen high shelf at head height to his right, carefully takes down a round old biscuit tin (draw it: faded floral pattern, no text), holds it in both hands against his chest a moment, then opens the lid gently.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "n": 1756,
+   "kind": "motion",
+   "who": "des",
+   "action": "head-tilt",
+   "view": "34R",
+   "loop": false,
+   "desc": "Des leans in to look at a drawing on an unseen bench at chest height to his right, and slowly tilts his head to the left, considering, mouth pursed under the moustache; holds the tilt, then nods approvingly.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "n": 1757,
+   "kind": "motion",
+   "who": "mate",
+   "action": "seedpod-touch",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate's hand drifts up to a gumnut seed-pod on her own branch near her shoulder and rests on it, her eyes go far away for a moment, one leaf droops; then she lowers her hand and looks back to the right as if nothing happened.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "n": 1758,
+   "kind": "motion",
+   "who": "mate",
+   "action": "notebook-falls-open",
+   "view": "34R",
+   "loop": false,
+   "desc": "Mate is writing slowly in her small notebook (draw it); it slips and falls open at the back page (we see only a pencil sketch shape on it, nothing readable); her eyes widen, she quickly flips it back to the front and holds it close, leaves curling in.",
+   "ref": [
+    "mate-2d.png"
+   ]
+  },
+  {
+   "n": 1759,
+   "kind": "motion",
+   "who": "beryl",
+   "action": "apologise-bell",
+   "view": "34R-perch",
+   "loop": false,
+   "desc": "Beryl perched: a bell rings off-screen to her right; she jumps, feathers puffing out, then smooths her feathers, leans toward the right and gives a small apologetic bow, very sincere ('Sorry. You're doing a good job.').",
+   "ref": [
+    "beryl-2d.png"
+   ]
+  },
+  {
+   "n": 1760,
+   "kind": "motion",
+   "who": "jayden",
+   "action": "mouth-along",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Jayden sitting at a kitchen table (draw a simple stool or chair), eating cereal from a bowl with a spoon (draw them), rolling his eyes and mouthing words along with someone off-screen: his mouth moves in exaggerated silent shapes in frames 3-10 between spoonfuls. Loop.",
+   "ref": [
+    "jayden-2d.png"
+   ]
+  },
+  {
+   "n": 1761,
+   "kind": "closeup",
+   "who": "florey",
+   "action": "miracle-flat",
+   "desc": "Close-up: Florey looking down at the mouse cage (below the cell), completely deadpan; a long hold; then very slightly his eyebrows lift and the corner of his mouth moves as he says, flat, 'It looks like a miracle' (mouth moves a little in frames 6-10); back to deadpan.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1762,
+   "kind": "closeup",
+   "who": "chain",
+   "action": "miracle-shout",
+   "desc": "Close-up: Chain beside him, eyes widening, a huge breath in, then bursting out 'IT IS a miracle!' (mouth wide open frames 4-10), moustache flying, hair bouncing, tears of joy starting.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1763,
+   "kind": "closeup",
+   "who": "albert",
+   "action": "southampton",
+   "desc": "Close-up: Albert propped on his pillow, a tired half-smile; his good eye slides to one side ('some say a rose bush'), then back to the viewer, steady and a little wry ('I say Southampton'). Gentle; bandage as on the reference, no wound.",
+   "ref": [
+    "JOB12/1205_model_albert-alexander.png"
+   ]
+  },
+  {
+   "n": 1764,
+   "kind": "closeup",
+   "who": "heatley",
+   "action": "empty-bottle",
+   "desc": "Close-up: Heatley's face lit from the window on the right, looking at the empty bottle held just below the bottom of the cell; his face falls very slowly, his glasses catch the light, he swallows, looks down. No tears, no music face; tiny changes.",
+   "ref": [
+    "JOB12/1204_model_oxford-team.png"
+   ]
+  },
+  {
+   "n": 1765,
+   "kind": "closeup",
+   "who": "des",
+   "action": "fifty-note",
+   "desc": "Close-up: Des looking down at an old banknote held in his hands just below the cell; his face slowly softens, his moustache twitches, he blinks twice, a small surprised quiet smile ('Didn't know that was you').",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "n": 1766,
+   "kind": "bg",
+   "name": "pod-door-open-oxford",
+   "desc": "Exactly the framing of the reference (Des's repaired pod door, close up), but the door is open and through it we see Oxford, 1940: a wall of sandbags, a window crossed with blackout tape and heavy blackout curtains, a searchlight beam in a night sky, a faint drift of smoke. Cold blue night through the door, warm shed light around it.",
+   "ref": [
+    "pod-door-fixed-closeup.jpg"
+   ]
+  },
+  {
+   "n": 1767,
+   "kind": "bg",
+   "name": "fleming-bench-closeup",
+   "desc": "Insert angle of the same lab as the reference: a close view of Fleming's cluttered bench under the window, stacks of glass petri dishes, a microscope, a bunsen burner, a high wooden shelf above with old dishes on it, grey London daylight from the window (the one light). Clear bench space in the middle for a dish to be placed.",
+   "ref": [
+    "JOB12/1214_bg_fleming-lab.png"
+   ]
+  },
+  {
+   "n": 1768,
+   "kind": "bg",
+   "name": "dunn-lab-night",
+   "desc": "The SAME Oxford lab as the reference, same angle and every object in place, but at night, 25 May 1940: blackout curtains drawn, the room dark except for ONE green-shaded desk lamp on the bench in the middle, pooling warm light where two mouse cages will sit; deep shadows around the improvised equipment, a wall clock (no numbers needed). Two wooden stools near the bench.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1769,
+   "kind": "bg",
+   "name": "vessel-corridor",
+   "desc": "A narrow corridor of the same Oxford lab building, 1940-41, lined floor to ceiling on both sides with stacked cream ceramic culture vessels (same design as the prop reference), shelves made of planks and an old bookcase, a single bare bulb overhead (the one light), a scrubbed floor. Clear floor down the middle for people to walk.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png",
+    "JOB12/1219_prop_bedpan-vessel.png"
+   ]
+  },
+  {
+   "n": 1770,
+   "kind": "bg",
+   "name": "extraction-rig",
+   "desc": "Heatley's home-made extraction room, Oxford 1941: a wall-sized contraption of glass tubes, copper pipes, rubber hoses, glass bottles and a milk churn on a wooden frame, a small brass bell on a bracket at the end of the line, a tiled wall behind, one window with blackout tape. Ingenious, makeshift, faintly glowing. Clear floor in front.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1771,
+   "kind": "bg",
+   "name": "radcliffe-bedside",
+   "desc": "A closer angle of the same ward as the reference: one iron hospital bed in the middle with white sheets, a grey blanket and pillows (empty, no one in it), a bedside locker, a drip stand, a tall window behind with blackout-tape crosses, pale winter morning light coming through (the one light). Calm, clean, hopeful.",
+   "ref": [
+    "JOB12/1213_bg_radcliffe-ward.png"
+   ]
+  },
+  {
+   "n": 1772,
+   "kind": "bg",
+   "name": "radcliffe-bedside-evening",
+   "desc": "Exactly the same framing as the bedside angle of the reference ward, but at evening in March: the window is dark blue, the bed made and empty, a single small lamp on the locker gives the only light. Quiet and sad, not frightening.",
+   "ref": [
+    "JOB12/1213_bg_radcliffe-ward.png"
+   ]
+  },
+  {
+   "n": 1773,
+   "kind": "bg",
+   "name": "ward-corridor-evening",
+   "desc": "The corridor outside the same hospital ward, 1941, evening: long polished floor, tiled walls, a row of windows down one side showing a dusky blue sky, a bench against the wall, one ceiling lamp lit halfway down (the one light). Empty and very quiet.",
+   "ref": [
+    "JOB12/1213_bg_radcliffe-ward.png"
+   ]
+  },
+  {
+   "n": 1774,
+   "kind": "bg",
+   "name": "oxford-street-1941",
+   "desc": "An Oxford street, February 1941: old stone college walls, a lamppost with its glass painted for the blackout, sandbags at a doorway, bicycles leaning on railings, a pale winter sun low at the end of the street (the one light), wet cobbles. Clear road in the lower middle for a bicycle to ride through.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1775,
+   "kind": "bg",
+   "name": "peoria-lab",
+   "desc": "The USDA Northern Regional Research Laboratory, Peoria, Illinois, 1941: a bright, modern American lab, long white-tiled benches, rows of glass flasks of broth, big steel vats with ladders, tall windows with flat Midwest light (the one light), a big enamel jug on a bench. Clean and roomy, the opposite of wartime Oxford.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1776,
+   "kind": "bg",
+   "name": "peoria-market",
+   "desc": "A fruit and vegetable market in Peoria, Illinois, 1943: wooden stalls under striped awnings, crates of melons, apples and corn, a brick street, a 1940s truck at the kerb, warm late-afternoon sun (the one light). No readable signs. Clear pavement in the lower middle.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1777,
+   "kind": "bg",
+   "name": "deep-tank-hall",
+   "desc": "A 1943-44 American penicillin factory hall: enormous steel deep fermentation tanks the size of houses, rows of them receding, ladders and catwalks, pipes and pressure gauges (no numbers), hard white industrial lights from above, a tiny gantry at the front where people can stand. Awe-inspiring scale.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1778,
+   "kind": "bg",
+   "name": "port-warehouse-1944",
+   "desc": "A south-of-England port warehouse, early June 1944: a high brick warehouse with big open doors onto a grey dawn quay, stacks of plain wooden crates, a parked army lorry with its tailgate down (no insignia), cranes beyond the doors. Grey-gold dawn light from the open doors (the one light). No soldiers, no weapons, no text.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1779,
+   "kind": "bg",
+   "name": "nobel-stage",
+   "desc": "Stockholm, 10 December 1945, the Nobel Prize ceremony simplified: a stage with a deep blue backdrop and tall flower arrangements, three empty chairs on the stage, a lectern at one side, one strong warm spotlight on the centre of the stage and soft darkness around it. Grand but simple. Clear stage floor for three men to stand.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1780,
+   "kind": "bg",
+   "name": "des-kitchen",
+   "desc": "Inside Des's house in Gumbowie: a small, tidy old country kitchen with a laminex table and two chairs, a high wooden shelf with an old floral biscuit tin, a teapot and a framed photo (no faces readable), a second cup on a hook that no one uses, a flyscreen window with late afternoon light (the one light). Lived-in, quiet, a widower's kitchen kept just so.",
+   "ref": [
+    "gumbowie.jpg",
+    "shed.jpg"
+   ]
+  },
+  {
+   "n": 1781,
+   "kind": "bg",
+   "name": "jayden-kitchen",
+   "desc": "Jayden's family's kitchen in Gumbowie, evening: a modern rented-house kitchen with a breakfast bench and stools, a fridge covered in school notes and footy fixtures (no readable text), a Tongan woven mat (fala) on the wall, a family photo frame, a phone charger on the bench, warm overhead light (the one light), dark window. Busy family home.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1782,
+   "kind": "bg",
+   "name": "micro-cell-wall",
+   "desc": "Microscopic world: the surface of a bacterium seen up close as a building site: a curved wall made of glowing interlocking bricks (the cell wall) with gaps where new bricks are being laid, soft violet light from inside the cell, a watery blue background. Painterly, same style as the reference. No germs or characters.",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "n": 1783,
+   "kind": "bg",
+   "name": "micro-albert-blood",
+   "desc": "Microscopic world: the SAME bloodstream as the reference but feverish: hotter, redder, more crowded, the light flickering orange-red, red blood cells pushed against the vessel walls, an angry glow. No germs drawn (they are added later).",
+   "ref": [
+    "micro-bloodstream.jpg"
+   ]
+  },
+  {
+   "n": 1784,
+   "kind": "bg",
+   "name": "micro-resistance-dish",
+   "desc": "Microscopic world: the surface of a petri dish (like the reference) in a thin blue-green haze of penicillin that is too weak, a wide plain of golden agar with faint shrivelled colonies everywhere, and in the middle a small cluster of tough survivors' space left clear. Ominous greenish light. No germs or characters drawn.",
+   "ref": [
+    "JOB11/1124_bg_micro-petri.png"
+   ]
+  },
+  {
+   "n": 1785,
+   "kind": "prop",
+   "name": "fleming-dish",
+   "desc": "Fleming's famous petri dish, 1928: a round glass dish of yellowish agar with many small cream bacterial colonies, a fuzzy blue-green mould blob near one edge, and a clear empty ring around the mould where no bacteria grow.",
+   "ref": [
+    "JOB12/1214_bg_fleming-lab.png"
+   ]
+  },
+  {
+   "n": 1786,
+   "kind": "prop",
+   "name": "mouse-cages",
+   "desc": "Two small 1940 laboratory mouse cages side by side: wire-mesh boxes with wooden bases and a little straw (no mice drawn).",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1787,
+   "kind": "prop",
+   "name": "covered-cage",
+   "desc": "One small 1940 wire mouse cage completely covered by a plain grey cloth draped over it. Still and quiet.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1788,
+   "kind": "prop",
+   "name": "culture-tin",
+   "desc": "A makeshift 1940 penicillin culture vessel: a square old biscuit tin with its lid off (plain, no brand), holding a thick fuzzy blue-green mould mat floating on yellow broth.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1789,
+   "kind": "prop",
+   "name": "rig-bell",
+   "desc": "A small brass bell on a curved iron bracket with a little wire trigger, part of Heatley's extraction rig.",
+   "ref": [
+    "JOB12/1212_bg_oxford-lab-1941.png"
+   ]
+  },
+  {
+   "n": 1790,
+   "kind": "prop",
+   "name": "mouldy-cantaloupe",
+   "desc": "A cantaloupe melon with a netted rind, half covered in fuzzy golden mould, slightly soft and squashed, glorious and disgusting.",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1791,
+   "kind": "prop",
+   "name": "fifty-note",
+   "desc": "A clearly STYLISED, cartoon, PARTIAL old Australian-style paper banknote, folded once and soft with age: muted mustard-gold and green tones, an oval portrait area with a simple drawing of a lean man with parted hair (Howard Florey, as on the reference) and an abstract microscope shape. No numbers, no words, not a real note design: it must never pass as real money.",
+   "ref": [
+    "JOB12/1203_model_florey.png"
+   ]
+  },
+  {
+   "n": 1792,
+   "kind": "prop",
+   "name": "lorraine-biscuit-tin",
+   "desc": "Lorraine's 'rainy day' biscuit tin: a round, old, faded floral tin with a dented lid, lovingly kept, the paint rubbed at the edges (no words or brand).",
+   "ref": [
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "n": 1793,
+   "kind": "prop",
+   "name": "ceramic-shard",
+   "desc": "A small curved shard of a cracked cream-glazed ceramic penicillin culture vessel (same glaze as the reference), about the size of a coin, worn smooth at the edges.",
+   "ref": [
+    "JOB12/1219_prop_bedpan-vessel.png"
+   ]
+  },
+  {
+   "n": 1794,
+   "kind": "prop",
+   "name": "notebook-dry-forest",
+   "desc": "Mate's small notebook open at the very back page: a pencil sketch of a forest of dry, leafless trees under a hard sun, the ground cracked. Nothing written, no letters. Hand-drawn, a little sad.",
+   "ref": [
+    "mate-notebook-open.png"
+   ]
+  },
+  {
+   "n": 1795,
+   "kind": "prop",
+   "name": "human-cell",
+   "desc": "A friendly round human body cell for the science beat: a soft peach-pink sphere with a smooth membrane and NO hard wall, a nucleus inside, sleepy content eyes, untouched and floating calmly.",
+   "ref": [
+    "JOB11/1108_model_immune-cast.png"
+   ]
+  },
+  {
+   "n": 1796,
+   "kind": "prop",
+   "name": "koala-vessels",
+   "desc": "Cameo: a sleepy koala curled up fast asleep on top of a stack of three cream ceramic culture vessels (as on the reference). Eyes shut, never awake.",
+   "ref": [
+    "JOB12/1219_prop_bedpan-vessel.png"
+   ]
+  },
+  {
+   "n": 1797,
+   "kind": "art",
+   "name": "thumb-ep7-bedpans",
+   "desc": "Thumbnail key art A: Howard Florey, deadpan, holding up a cream ceramic culture vessel (bedpan-shaped, glowing fuzzy green mould inside) to the camera at chest height, face filling the right half of the frame, a dark wartime lab behind him lit by one lamp. Leave the LEFT THIRD empty and dark for big words.",
+   "ref": [
+    "JOB12/1203_model_florey.png",
+    "JOB12/1219_prop_bedpan-vessel.png"
+   ]
+  },
+  {
+   "n": 1798,
+   "kind": "art",
+   "name": "thumb-ep7-mouldy-melon",
+   "desc": "Thumbnail key art B: a huge cantaloupe furry with golden mould, glowing like treasure on a dark background, with Des's face peering at it in awe from the right edge, hat pushed back. Bold and simple. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "des-2d.png"
+   ]
+  },
+  {
+   "n": 1799,
+   "kind": "art",
+   "name": "thumb-ep7-aussie",
+   "desc": "Thumbnail key art C: Florey (left of centre) and Des (right) side by side, both deadpan, both with arms folded, the same expression, an Oxford lab glowing behind them, a single bedpan of glowing mould on the bench between them. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "JOB12/1203_model_florey.png",
+    "des-2d.png"
+   ]
+  }
+ ]
+}

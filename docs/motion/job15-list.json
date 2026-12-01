@@ -1,0 +1,434 @@
+[
+ {
+  "n": 1512,
+  "who": "pasteur",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Louis Pasteur (JOB 12 model sheet REFERENCE) standing idle with his walking cane in his right hand, a slight lean to his weaker left side, breathing, a small blink, eyes alert. Loop."
+ },
+ {
+  "n": 1513,
+  "who": "pasteur",
+  "action": "limp-walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Pasteur walking in place with a limp: his left leg a little stiff and dragging slightly, his weight leaning on the cane in his right hand, chin up, determined. A full walk cycle on a treadmill. Loop."
+ },
+ {
+  "n": 1514,
+  "who": "pasteur",
+  "action": "limp-walk-away",
+  "view": "back",
+  "loop": true,
+  "desc": "Pasteur seen from BEHIND, walking away from the camera in place with his limp (left leg stiff, cane in his right hand), frock coat tails swinging, shoulders set. The cold-open shot: a lone man walking toward a crowd. Loop."
+ },
+ {
+  "n": 1515,
+  "who": "pasteur",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "Pasteur talking loop: precise, lecturing, his right hand making small sharp gestures with one finger raised, the cane hooked over his left forearm. Mouth closed. Loop."
+ },
+ {
+  "n": 1516,
+  "who": "pasteur",
+  "action": "refuse-handshake",
+  "view": "34R",
+  "loop": false,
+  "desc": "Someone offers a hand from the right (do not draw it). Pasteur looks down at it as if it were a dead rat, leans back a little in distaste, then after a beat stiffly offers his ELBOW instead, holding it out sideways, eyebrows raised."
+ },
+ {
+  "n": 1517,
+  "who": "pasteur",
+  "action": "tilt-flask",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur holds a glass swan-neck flask (the JOB 12 flask prop, clear broth inside) up at chest height in both hands, then slowly tilts it so the broth runs up into the bend of the S-shaped neck, then rights it and watches it closely."
+ },
+ {
+  "n": 1518,
+  "who": "pasteur",
+  "action": "fume",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur reading an insult: his face darkens, his beard bristles, he grips his cane hard, puffs up and turns pink, then snorts and turns his head away in a huff."
+ },
+ {
+  "n": 1519,
+  "who": "pasteur",
+  "action": "announce",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur raises his right index finger high like a showman making a grand announcement, chest out, chin up ('What worked in the laboratory will work on fifty sheep'), then lowers it with a satisfied nod."
+ },
+ {
+  "n": 1520,
+  "who": "pasteur",
+  "action": "write-lock-drawer",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur at an unseen desk at waist height to his right: he snaps a small leather notebook shut, slides it into a drawer, pushes the drawer closed, turns a small key, and slips the key into his waistcoat pocket, glancing over his shoulder."
+ },
+ {
+  "n": 1521,
+  "who": "pasteur",
+  "action": "telegram-read",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur at night unfolds a small paper telegram in both hands, reads it, and goes pale and still; his hands begin to tremble slightly; his eyes widen with dread."
+ },
+ {
+  "n": 1522,
+  "who": "pasteur",
+  "action": "blame-roux",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur rounds on someone to his right: he jabs the folded telegram toward them, face furious and frightened ('If one of those sheep dies, it is your vaccine, not mine'), then turns away stiffly."
+ },
+ {
+  "n": 1523,
+  "who": "pasteur",
+  "action": "laugh-into-sleeve",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur, tense and grim, tries hard not to laugh: his shoulders twitch, then he laughs once into his raised sleeve, hiding his mouth behind his forearm, eyes crinkling, then lowers it and composes himself, a little warmer."
+ },
+ {
+  "n": 1524,
+  "who": "pasteur",
+  "action": "microscope",
+  "view": "34R",
+  "loop": true,
+  "desc": "Pasteur seated on an unseen stool, bent over a brass microscope on an unseen bench in front of him to the right, one eye at the eyepiece, his right hand slowly turning the focus knob. Absorbed. Loop."
+ },
+ {
+  "n": 1525,
+  "who": "pasteur",
+  "action": "acknowledge-crowd",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pasteur in triumph but restrained: he stops, lifts his cane a little in acknowledgement to an applauding crowd on his right, gives one small proud bow of the head, eyes shining."
+ },
+ {
+  "n": 1526,
+  "who": "pasteur",
+  "action": "right-too-early",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Pasteur close-up, Scene 3: he hears about Semmelweis. Starts brisk and dismissive, then stops; his eyes go distant and soft; a long pause; he looks down, quieter, sad ('Then he was right too early. It is the worst thing to be'). Mouth closed."
+ },
+ {
+  "n": 1527,
+  "who": "roux",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "\u00c9mile Roux (your saved 1501 model sheet) standing idle in his apron, hands clasped behind his back, alert and quiet, a small blink. Loop."
+ },
+ {
+  "n": 1528,
+  "who": "roux",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Roux talking loop: calm and serious, explaining, one hand open, small nods. Mouth closed. Loop."
+ },
+ {
+  "n": 1529,
+  "who": "roux",
+  "action": "read-journal",
+  "view": "34R",
+  "loop": false,
+  "desc": "Roux holding open a German scientific journal (draw a plain grey-covered journal, no readable text) in both hands, reading, his eyebrows rising, then he lowers it and looks up with a pained expression."
+ },
+ {
+  "n": 1530,
+  "who": "roux",
+  "action": "look-to-chamberland",
+  "view": "34R",
+  "loop": false,
+  "desc": "Roux turns his head slowly toward someone on his right, gives a long meaningful sideways look, eyebrows slightly raised, then looks back to the front. A secret worry."
+ },
+ {
+  "n": 1531,
+  "who": "roux",
+  "action": "ear-punch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Roux bends to waist height and, gently and quickly, clips a small metal ear punch on the ear of an unseen sheep at his right (draw only the tool in his hands, no sheep), then straightens. Practical, kind, no pain shown."
+ },
+ {
+  "n": 1532,
+  "who": "roux",
+  "action": "take-it",
+  "view": "34R",
+  "loop": false,
+  "desc": "Roux being blamed: he stands very still, eyes down, jaw tight, absorbs the telling-off without a word, then lifts his chin and nods once, quietly."
+ },
+ {
+  "n": 1533,
+  "who": "roux",
+  "action": "which-vaccine",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Roux close-up: quiet and worried, he glances sideways (to his right), lowers his voice, eyebrows pinched ('Which vaccine is he going to use?'). Mouth closed."
+ },
+ {
+  "n": 1534,
+  "who": "chamberland",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Charles Chamberland (your saved 1502 model sheet) standing idle, cleaning his round spectacles with a handkerchief, putting them back on, blinking. Loop."
+ },
+ {
+  "n": 1535,
+  "who": "chamberland",
+  "action": "swap-look",
+  "view": "34R",
+  "loop": false,
+  "desc": "Chamberland catches a look from someone on his right: he glances over, holds it, gives a tiny guilty shrug of the shoulders, then looks down at his shoes."
+ },
+ {
+  "n": 1536,
+  "who": "chamberland",
+  "action": "inject-sheep",
+  "view": "34R",
+  "loop": false,
+  "desc": "Chamberland bends at waist height holding an 1880s brass-and-glass syringe, gives a quick gentle jab to the shoulder of an unseen sheep to his right (only the syringe drawn, no sheep, no needle close-up), and straightens, nodding."
+ },
+ {
+  "n": 1537,
+  "who": "rossignol",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Hippolyte Rossignol (your saved 1503 model sheet) standing idle, thumbs in his waistcoat pockets, rocking on his heels, very pleased with himself. Loop."
+ },
+ {
+  "n": 1538,
+  "who": "rossignol",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Rossignol talking loop: loud and jolly, one big hand waving, belly shaking a little. Mouth closed. Loop."
+ },
+ {
+  "n": 1539,
+  "who": "rossignol",
+  "action": "count",
+  "view": "34R",
+  "loop": false,
+  "desc": "Rossignol counting off animals along a fence to his right: he points with a stubby finger, one, two, three, moving his finger along in jumps, nodding with each one."
+ },
+ {
+  "n": 1540,
+  "who": "rossignol",
+  "action": "hat-off",
+  "view": "34R",
+  "loop": false,
+  "desc": "Rossignol, stunned and sincere, slowly lifts off his tall top hat with both hands and holds it against his chest, head bowed a little, humbled."
+ },
+ {
+  "n": 1541,
+  "who": "agathe",
+  "action": "idle-chew",
+  "view": "34R",
+  "loop": true,
+  "desc": "Agathe the ewe (your saved 1504 model sheet) standing four-square, chewing slowly side to side, an ear flicking, a slow blink. Loop."
+ },
+ {
+  "n": 1542,
+  "who": "agathe",
+  "action": "stare",
+  "view": "34R",
+  "loop": false,
+  "desc": "Agathe stops chewing and stares, unblinking, at someone on her right, for a long time, her head slowly tilting, wool fringe slipping over one eye. Deadpan."
+ },
+ {
+  "n": 1543,
+  "who": "agathe",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Agathe walking in place, a calm trotting sheep walk, wool bouncing, head nodding with each step. Loop."
+ },
+ {
+  "n": 1544,
+  "who": "agathe",
+  "action": "head-turn",
+  "view": "34R",
+  "loop": false,
+  "desc": "Agathe walks up and stops, then slowly turns her head to show her right ear: a neat round hole punched in it (no blood). She holds the pose, proud and calm, then blinks."
+ },
+ {
+  "n": 1545,
+  "who": "group",
+  "action": "flock-chew",
+  "view": "wide",
+  "loop": true,
+  "desc": "A wide row of five ordinary flock ewes (your saved 1505 sheet, the plain ewe) standing in a loose line, all chewing at slightly different rhythms, one ear flick here, one head lift there. No Agathe. Loop."
+ },
+ {
+  "n": 1546,
+  "who": "koch",
+  "action": "microscope",
+  "view": "34R",
+  "loop": true,
+  "desc": "Robert Koch (JOB 12 model sheet REFERENCE) seated at an unseen bench, bent to a brass microscope in front of him to the right, adjusting the focus with precise fingers, a tiny satisfied twitch of his beard. Loop."
+ },
+ {
+  "n": 1547,
+  "who": "koch",
+  "action": "write-angry",
+  "view": "34R",
+  "loop": false,
+  "desc": "Koch seated at an unseen desk writing a reply at speed with a dip pen, scratching hard, dipping the pen, writing again, then stabbing a full stop. Cold fury."
+ },
+ {
+  "n": 1548,
+  "who": "koch",
+  "action": "outrage",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Koch close-up, Geneva 1882: he hears a translated word; his eyes narrow behind his spectacles, his face slowly goes from pale to red to deep purple, his beard bristles, his nostrils flare. Mouth closed."
+ },
+ {
+  "n": 1549,
+  "who": "journalist",
+  "action": "scribble",
+  "view": "34R",
+  "loop": true,
+  "desc": "The journalist (your saved 1506 sheet) scribbling furiously in a small notebook with a pencil, licking the pencil tip, scribbling again. Loop."
+ },
+ {
+  "n": 1550,
+  "who": "journalist",
+  "action": "lean-whisper",
+  "view": "34R",
+  "loop": false,
+  "desc": "The journalist leans sideways to whisper behind his hand to someone on his right ('If they're dead, he's finished'), eyebrows waggling, then straightens."
+ },
+ {
+  "n": 1551,
+  "who": "translator",
+  "action": "whisper",
+  "view": "34R",
+  "loop": false,
+  "desc": "The translator (your saved 1506 sheet) leans down to whisper behind his papers to someone seated on his right, then straightens up, sees their reaction, and freezes in horror."
+ },
+ {
+  "n": 1552,
+  "who": "historian",
+  "action": "open-book",
+  "view": "back",
+  "loop": false,
+  "desc": "The historian (your saved 1506 sheet) seen from BEHIND over his shoulder, seated at a reading desk: his white-gloved hands lift the cover of an old leather notebook and open it, then smooth the page flat. No face shown."
+ },
+ {
+  "n": 1553,
+  "who": "group",
+  "action": "crowd-hush",
+  "view": "wide",
+  "loop": false,
+  "desc": "Wide shot of the 1881 crowd (your saved 1507 sheet) standing behind a wooden fence, seen waist up: chattering and gesturing at first, then one by one they fall silent and turn to look to the right, a forest of top hats going still."
+ },
+ {
+  "n": 1554,
+  "who": "group",
+  "action": "crowd-applaud",
+  "view": "wide",
+  "loop": true,
+  "desc": "Wide shot of the 1881 crowd behind a wooden fence, waist up: clapping, some lifting top hats in the air, a farmer waving his cap. Loop."
+ },
+ {
+  "n": 1555,
+  "who": "group",
+  "action": "crowd-hats-off",
+  "view": "wide",
+  "loop": false,
+  "desc": "Wide shot of the crowd along a fence, waist up, looking solemnly toward the right: hats come off one by one from left to right, a slow wave of bared heads, faces grave and amazed."
+ },
+ {
+  "n": 1556,
+  "who": "des",
+  "action": "offer-hand-wipe",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des holds out his right hand for a hearty handshake to someone on his right, grinning; it is not taken; he slowly looks down at his own hand, considers it ('\u2026fair question'), and wipes it on the side of his khaki shorts."
+ },
+ {
+  "n": 1557,
+  "who": "des",
+  "action": "elbow-offer",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des, very pleased with his new manners, sticks his elbow out sideways toward someone on his right instead of a hand, holds it there with a hopeful nod, waits, then slowly lowers it."
+ },
+ {
+  "n": 1558,
+  "who": "jayden",
+  "action": "look-to-camera",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden (reference) hears something absurd: he stops, slowly turns his head to look straight into the camera, deadpan, eyebrows slightly raised, holds the look, then turns back. The sitcom glance. Mouth closed."
+ },
+ {
+  "n": 1559,
+  "who": "beryl",
+  "action": "calm-breathing",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl (reference) perched on a beam practising calm breathing: she puffs her chest in slowly, eyes closed, holds it\u2026 and a tiny titter escapes, then another, her feathers shaking, and she tries again."
+ },
+ {
+  "n": 1560,
+  "who": "beryl",
+  "action": "eyes-shut-turn",
+  "view": "34R-ground",
+  "loop": false,
+  "desc": "Beryl standing on the ground squeezes her eyes shut and turns her big fluffy head right away to the left, wings pressed to her sides, as something unpleasant happens on her right, then peeks back with one eye."
+ },
+ {
+  "n": 1561,
+  "who": "beryl",
+  "action": "lean-against",
+  "view": "34R-ground",
+  "loop": false,
+  "desc": "Beryl on the ground leans her whole small body sideways against something soft and woolly on her right (not drawn), eyes closing, her crest settling down, very quiet and content."
+ },
+ {
+  "n": 1562,
+  "who": "mate",
+  "action": "hand-close",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate (reference) standing; her eyes follow something being locked away; slowly her twiggy right hand closes over her left hand and holds it, her leaves drawing in a little. Secretive, thoughtful."
+ },
+ {
+  "n": 1563,
+  "who": "mate",
+  "action": "careful-question",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Mate close-up (no mouth: she acts with her gumnut eyes and leaves): she asks a question too carefully; her eyes go still and wide, glance to the side, then back; her leaves hold perfectly still; one small leaf trembles. Hiding something."
+ },
+ {
+  "n": 1564,
+  "who": "mate",
+  "action": "bloom-and-droop",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Mate close-up: at the same moment a small blossom opens on her head and a leaf beside it droops; her eyes look down, torn between happy and sad."
+ },
+ {
+  "n": 1565,
+  "who": "beryl",
+  "action": "it-suits-you",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Beryl close-up: very quiet and tender, she looks at a friend to her right, her crest softening, eyes shining; a tiny shy smile in her eyes ('It suits you'). Beak closed."
+ }
+]

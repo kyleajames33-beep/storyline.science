@@ -1,0 +1,143 @@
+JOB 11 – The germs and the immune system (science beats, all of Season 1) (26 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Every episode has short science beats where we shrink down and see the germs. These are the recurring villains, heroes and microscopic places. Model sheets first, then use them for the motion items.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+THE LIST
+
+1101 · 1101_model_strep.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Streptococcus pyogenes, the SEASON 1 FINAL BOSS: a chain of round purple-violet bacteria linked like beads (same design as REFERENCE strep-chain), glossy, with a leader at the front who has a mean, clever face and the rest of the chain as his minions. Show: the full chain from the side, the leader's face in four expressions (smug, furious, sneaking, defeated), and the chain coiled up like a snake. Scientifically shaped (spheres in chains), cartoon villain personality.
+
+1102 · 1102_model_vibrio.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Vibrio cholerae (Ep2): a curved comma-shaped rod with one long whip-like tail, sickly yellow-green, glossy, fast and twitchy. Side view, front view, swimming pose, four expressions (sneaky, gleeful, startled, beaten). Scientifically shaped.
+
+1103 · 1103_model_typhoid.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Salmonella Typhi (Ep3): a short rod-shaped bacterium covered in many thin wavy hair-like flagella, mustard yellow with brown spots, smug and sly (it hides in people who feel fine). Views and four expressions (innocent, smug, hiding, caught).
+
+1104 · 1104_model_anthrax.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Bacillus anthracis (Ep5): long blocky rod-shaped bacteria joined end to end like a chain of boxcars, dark charcoal grey with a sinister red glow, plus its tough round spore form (an armoured little egg). Views and four expressions.
+
+1105 · 1105_model_smallpox.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Variola (smallpox) virus (Ep4 and Ep8): a brick-shaped virus with a dumbbell-shaped core visible inside, dark grey-purple, red glowing eyes, heavy and menacing. Plus its harmless cousin cowpox: the same brick shape, pale tan, dopey and friendly. Both on one sheet with four expressions each.
+
+1106 · 1106_model_ebola.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Ebola virus (Ep9): a long thin thread-like virus curled into a shepherd's crook / question-mark shape, pale sickly green-white, eerie and silent rather than cartoonish. Views and three expressions. Treat it with restraint: unsettling, not silly.
+
+1107 · 1107_model_penicillium.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    Penicillium mould (Ep7), a HERO: a fuzzy blue-green mould colony with little brush-shaped spore stalks like tiny broccoli, kind and slightly scruffy, the good guy. Views and four expressions (sleepy, brave, pleased, heroic).
+
+1108 · 1108_model_immune-cast.png  (model)
+    Reference: REFERENCE – strep-chain.png
+    The immune system cast on one sheet: (1) a white blood cell (neutrophil), round, slightly blobby, determined, lilac; (2) a macrophage, big hungry blob that swallows germs; (3) Y-shaped antibodies, small, eager, glossy blue; (4) a memory cell that keeps a scrapbook of WANTED posters; (5) a red blood cell, red disc, a nervous bystander. Each in front view plus two expressions.
+
+1109 · 1109_strep_34R_chain-swim_12f.png  (motion) [LOOP]
+    Reference: your saved image 1101 model sheet (Strep)
+    The Strep chain (your saved 1101) undulating through liquid like a snake, swimming to the right in place, leader in front. Loop.
+
+1110 · 1110_strep_34R_leader-laugh_12f.png  (motion)
+    Reference: your saved image 1101 model sheet (Strep)
+    The Strep leader (1101) throws his head back in a villain laugh while the chain behind him wiggles with glee.
+
+1111 · 1111_strep_34R_split-multiply_12f.png  (motion)
+    Reference: your saved image 1101 model sheet (Strep)
+    One Strep sphere (1101) swells and pinches in the middle and splits into two, then four, adding to the chain: binary fission, scientifically correct, gleeful.
+
+1112 · 1112_strep_34R_defeated_12f.png  (motion)
+    Reference: your saved image 1101 model sheet (Strep)
+    The Strep chain (1101) sags, droops and breaks apart, the leader's face crumpling.
+
+1113 · 1113_vibrio_34R_swim_12f.png  (motion) [LOOP]
+    Reference: your saved image 1102 model sheet (Vibrio)
+    Vibrio (1102) darting forward in place with its whip tail lashing, like a tadpole. Loop.
+
+1114 · 1114_typhoid_34R_hide_12f.png  (motion)
+    Reference: your saved image 1103 model sheet (Typhoid)
+    Salmonella Typhi (1103) whistling innocently, then ducking behind something, then peeking out with a sly grin.
+
+1115 · 1115_anthrax_34R_spore-wake_12f.png  (motion)
+    Reference: your saved image 1104 model sheet (anthrax)
+    An anthrax spore (1104) cracks open and a rod bacterium stretches out of it like waking from a long sleep.
+
+1116 · 1116_smallpox_34R_advance_12f.png  (motion) [LOOP]
+    Reference: your saved image 1105 model sheet (smallpox)
+    The smallpox virus (1105) floating forward menacingly, red eyes glowing, bobbing slowly. Loop.
+
+1117 · 1117_penicillium_34R_release_12f.png  (motion)
+    Reference: your saved image 1107 model sheet (Penicillium)
+    The Penicillium mould (1107) takes a deep breath and puffs out a soft cloud of blue-green spores and a shimmering wave (penicillin), heroic.
+
+1118 · 1118_wbc_34R_chase_12f.png  (motion) [LOOP]
+    Reference: your saved image 1108 model sheet (immune cast)
+    A white blood cell (1108) racing forward in place, blobby and determined, pseudopods reaching out. Loop.
+
+1119 · 1119_wbc_34R_engulf_12f.png  (motion)
+    Reference: your saved image 1108 model sheet (immune cast)
+    A macrophage (1108) stretches around a small purple germ, swallows it whole, gulps, pats its belly.
+
+1120 · 1120_antibody_wide_swarm_12f.png  (motion) [LOOP]
+    Reference: your saved image 1108 model sheet (immune cast)
+    A small cluster of Y-shaped antibodies (1108) flying forward eagerly in formation and latching onto something. Loop.
+
+1121 · 1121_bg_micro-throat.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    Microscopic world: the back of a sore human throat seen as a huge red, swollen cave of soft tissue with glistening mucus and inflamed tonsils like hills. Painterly, dramatic light. No germs. Not gross, more awe than disgust.
+
+1122 · 1122_bg_micro-skin.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    Microscopic world: the surface of human skin as a landscape of overlapping flat cell 'tiles' and a deep sweat pore like a canyon, warm light. No germs.
+
+1123 · 1123_bg_micro-lung.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    Microscopic world: inside a lung, clusters of tiny air sacs like glowing pink balloons, thin blood vessels winding around them. No germs.
+
+1124 · 1124_bg_micro-petri.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    Microscopic world: the surface of a petri dish of agar seen up close: a golden jelly plain with cratered colonies of bacteria in the distance and a fuzzy blue-green mould forest on one side, a clear ring of empty ground between them (where the penicillin killed the bacteria).
+
+1125 · 1125_bg_micro-soil.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    Microscopic world: grains of farm soil like boulders with tiny gaps between them, a dark, damp underworld where anthrax spores sleep for decades. No germs.
+
+1126 · 1126_bg_micro-wanted-wall.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.png
+    The immune system's 'memory' as a place: a long gallery wall covered in old WANTED posters (blank pictures, no words), lit by warm lamps, like a sheriff's office in a body. No characters.

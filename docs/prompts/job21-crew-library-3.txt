@@ -1,0 +1,427 @@
+JOB 21 – Crew library part 3 (reused every episode) (98 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Everyday movement every episode needs, for the five crew. Reused in every episode, so the drawings must match the crew REFERENCE images exactly (des-2d, mate-2d, jayden-2d, beryl-2d, craig-2d-clean). For front, back, side and turn items also use the crew turnaround references (des-turnaround etc.) to get those views right. Views: 34R = three-quarter facing right; front = facing the viewer; back = facing away; side-walk / side-run = exact profile facing right; back-run = running away from the viewer; front-walk / back-walk = walking toward / away from the viewer; turn = turning on the spot between the two views named; 34R-seated = sitting on the named seat; 34R-perch / front-perch = Beryl perched (perch not drawn); front-fly / back-fly = Beryl flying toward / away; 34R-ground = Beryl standing on the ground; wide = the group. Mate has no mouth: she acts with her eyes, leaves and blossoms. Craig's gold glasses always stay pushed up on his head. Beryl wears nothing.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+THE LIST
+
+2101 · 2101_des_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Easy, slightly bow-legged country walk, arms swinging loose, hat brim bobbing a beat behind his head, boots flat-footed. Frames 1 and 7 are the two contact poses (opposite legs forward), 4 and 10 the passing poses.
+
+2102 · 2102_des_side-run_side-run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: run cycle in place, one full stride. Gangly and flappy, one hand clamped on his hat, the other arm windmilling, skinny legs reaching, moustache streaming back. Both feet off the ground in frames 3 and 9.
+
+2103 · 2103_des_back-run_run-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW, running AWAY from the viewer: run cycle in place, one full stride. One hand holding his hat on, elbows flapping, boot soles flicking up toward the viewer, shirt tail bouncing.
+
+2104 · 2104_des_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his three-quarter-right neutral pose; he turns on the spot to face the viewer, head leading, shoulders following, feet shuffling round last; frames 9 to 12 hold the FRONT-view neutral pose (exactly matching his front idle). Hat brim swings a little and settles.
+
+2105 · 2105_des_turn_turn-to-back_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his FRONT-view neutral pose facing the viewer; he turns on the spot away from the viewer (turning to his left, our right), head first, then shoulders, then feet; frames 9 to 12 hold the BACK-view neutral pose (we see his hat, shirt back and belt).
+
+2106 · 2106_des_34R-seated_stand-up_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Starts sitting on an upturned wooden crate (draw it, same crate every frame), hands on knees. Leans forward, pushes on his knees with a small grunt, straightens his back with a hand on it, stands, gives his shorts a brush-down. Ends standing beside the crate in his relaxed neutral pose.
+
+2107 · 2107_des_front_front-listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    FRONT view facing the viewer: listening loop. Arms folded loosely, weight on one leg, small thoughtful nod in frames 4 to 7, one slow blink. Mouth closed.
+
+2108 · 2108_des_front_front-point_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    FRONT view facing the viewer: notices something, lifts his arm and points confidently off to OUR right with his whole arm, eyebrows up, holds the point (frames 6 to 10), drops the arm.
+
+2109 · 2109_des_front_front-laugh_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    FRONT view facing the viewer: a big honest wheezy laugh, head tipping back, shoulders shaking, one hand slapping his thigh, eyes squeezed shut, then wipes one eye and settles. Mouth open in frames 3 to 9 only.
+
+2110 · 2110_des_34R_listen-nod_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Listening loop: hands on hips, slow agreeable nods, as if hearing something very sensible ("Yep. Yep."). Mouth closed.
+
+2111 · 2111_des_34R_sad-sigh_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    A quiet, sad moment: shoulders sink, he takes his hat off slowly and holds it against his chest, looks down, a long sigh (chest rises then falls), one slow blink. Ends still holding the hat at his chest.
+
+2112 · 2112_des_34R_celebrate_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Small-town celebration: a tight little fist pump at hip height, then he whips off his hat and waves it once over his head, grinning under the moustache, puts the hat back on, slightly embarrassed at himself.
+
+2113 · 2113_des_34R_wash-hands_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Washing his hands at an unseen basin at waist height to his right (do NOT draw the basin): hands rub together, lather between fingers, backs of hands, thumbs, a proper careful scrub, head bent watching his hands. Loop.
+
+2114 · 2114_des_34R_wipe-hands-shorts_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    His running habit: wipes both palms down the front of his khaki shorts, front then back of the hands, inspects them, satisfied ("good as"). Small, casual, unbothered.
+
+2115 · 2115_des_34R_open-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    Opens an unseen door on his right (do NOT draw the door): reaches out, grips an imaginary handle, gives a gentle professional jiggle, then pulls it toward himself and steps back half a pace as it swings, peering into the gap, lit on the face as if by new light from beyond.
+
+2116 · 2116_des_back_enter-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW, facing away: walks two steps forward into an unseen doorway in front of him, ducks his head under the lintel, holds his hat on, and the last frames show him smaller and further away as he goes through (ends with him small in the centre of the cell).
+
+2117 · 2117_des_front_emerge-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – des-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: steps out toward the viewer through an unseen doorway, ducking under the lintel in frames 1 to 3, straightens up, squints and blinks at the new light, has a slow look left and right, then settles in his front neutral pose.
+
+2118 · 2118_des_closeup_smile_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: a slow warm grin spreads under the moustache, eyes crinkle, cheeks lift, the hat brim lifts slightly. Mouth closed. Ends in a contented, kind smile.
+
+2119 · 2119_des_closeup_worry_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: his face clouds over, eyebrows knit up in the middle, he chews the side of his moustache, eyes flick left and right. Ends worried but trying to look fine.
+
+2120 · 2120_des_closeup_eye-roll_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: a fond, good-natured eye-roll (at a mate who's being a smart-alec): eyes roll up and around, a small puff of breath lifts the moustache, then a reluctant half-grin.
+
+2121 · 2121_des_closeup_realise_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: the penny drops, slowly: blank, then his eyebrows climb, eyes widen, mouth falls a little open (frames 7 to 11), one finger rises into frame at chin height. Ends on 'oh'.
+
+2122 · 2122_mate_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Careful root-like steps, her trunk-body upright, canopy swaying a beat behind, notebook hand held neatly at her chest.
+
+2123 · 2123_mate_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is her three-quarter-right neutral pose; she rotates on the spot to face the viewer, eyes leading, canopy rustling round after her, roots shuffling last; frames 9 to 12 hold her FRONT-view neutral pose.
+
+2124 · 2124_mate_turn_turn-to-back_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is her FRONT-view neutral pose; she turns on the spot away from the viewer, eyes first, then canopy, then roots; frames 9 to 12 hold the BACK view (bark back and the back of her canopy).
+
+2125 · 2125_mate_34R_stand-up_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Starts sitting on the ground with her roots folded under her like a sitting plant. Her roots unfold, she rises up like a sapling growing in fast motion, shakes out her leaves, and ends in her standing neutral pose.
+
+2126 · 2126_mate_front_front-listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    FRONT view facing the viewer: listening loop, very attentive: eyes wide and earnest, a little forward lean, two leaves twitch like ears, one blink. No mouth.
+
+2127 · 2127_mate_front_front-point_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    FRONT view: raises a twig-arm and points precisely off to OUR right with one twig finger, exactly like a polite tour guide, holds (frames 6 to 10), lowers it neatly.
+
+2128 · 2128_mate_front_front-laugh_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    FRONT view: Mate laughs (no mouth): her eyes squeeze into happy crescents, her whole canopy shakes in bursts, a few white gum blossoms pop open, she covers where a mouth would be with one twig hand as if polite. Settles.
+
+2129 · 2129_mate_34R_listen-nod_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Listening loop: small precise nods, her canopy bobbing with each nod, notebook held ready at her chest, eyes bright. No mouth.
+
+2130 · 2130_mate_34R_laugh_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Mate laughs (no mouth): eyes crinkle into crescents, canopy shakes in little bursts, blossoms pop open along her branch, she presses her notebook to her chest. Settles, blossoms stay open.
+
+2131 · 2131_mate_34R_point_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Points to her right with one twig finger, arm very straight and formal, glances back over her shoulder to the viewer as if checking she's doing it right, holds, lowers.
+
+2132 · 2132_mate_34R_shrug_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    A careful, slightly wrong human shrug: both twig shoulders lift too high and stay up too long, her leaves lift with them, eyes uncertain, then everything drops back down at once.
+
+2133 · 2133_mate_34R_sad_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Quiet sadness: her eyes lower, her leaves slowly droop one cluster at a time, two small leaves drift down and off the bottom of the cell, she holds her closed notebook against her trunk. Ends drooped and still.
+
+2134 · 2134_mate_34R_celebrate_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Pure joy: she does a small spin on her roots, her canopy flares out, a burst of white gum blossoms opens all over her, both twig arms up; she lands facing right, blossoms staying open, a little out of breath.
+
+2135 · 2135_mate_34R_wash-hands_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    Washing her twig hands at an unseen basin at waist height to her right (do NOT draw the basin): she rubs her twig fingers together, delighted by the water, leaves perking up and turning a slightly brighter green while she washes. Loop.
+
+2136 · 2136_mate_back_enter-door_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW, facing away: steps two root-steps forward into an unseen doorway, ducking her canopy under the lintel, and gets smaller as she goes through (ends small in the centre of the cell).
+
+2137 · 2137_mate_front_emerge-door_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: steps out toward the viewer through an unseen doorway, canopy ducking under the lintel in frames 1 to 3, then rises tall, eyes go wide with wonder at the new place, a few blossoms open. Settles in her front neutral pose.
+
+2138 · 2138_mate_closeup_smile_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up (Mate has no mouth): her seed-pod eyes soften into warm crescents, the leaves around her face lift, and three small white gum blossoms open one after another. Ends glowing.
+
+2139 · 2139_mate_closeup_worry_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up (no mouth): her eyes widen and flick between two points, the leaves around her face curl inward and tremble slightly, one blossom closes. Ends anxious.
+
+2140 · 2140_mate_closeup_side-glance_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up (no mouth; her version of an eye-roll): she slides her eyes sideways at someone just off to her left, holds the suspicious look, her leaves flatten a little, then she looks back to the front, very polite.
+
+2141 · 2141_mate_closeup_realise_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up (no mouth): a long blank stare, then her eyes slowly widen, every leaf around her face stands up one wave at a time, and in the last frames one leaf droops (she has understood something sad). Ends wide-eyed.
+
+2142 · 2142_jayden_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: walk cycle in place, one full stride. Relaxed teenage swagger, hands loose, slight bounce, jersey moving with him.
+
+2143 · 2143_jayden_side-run_side-run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: fast athletic footy run in place, one full stride, arms pumping, leaning forward. Both feet off the ground in frames 3 and 9.
+
+2144 · 2144_jayden_back-run_run-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW, running AWAY from the viewer: fast run cycle in place, one full stride, arms pumping, sneaker soles flicking up.
+
+2145 · 2145_jayden_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his three-quarter-right neutral pose; he turns on the spot to face the viewer, head first, then shoulders, then feet; frames 9 to 12 hold his FRONT-view neutral pose (matching his front idle).
+
+2146 · 2146_jayden_turn_turn-to-back_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his FRONT-view neutral pose; he turns on the spot away from the viewer, head first, then shoulders, then feet; frames 9 to 12 hold the BACK view (the back of his sky-blue jersey).
+
+2147 · 2147_jayden_34R-seated_stand-up_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Starts sitting on a simple wooden step (draw it, same step every frame), elbows on knees. Slaps his knees, springs up in one easy athletic move, stretches his back briefly. Ends standing beside the step in his neutral pose.
+
+2148 · 2148_jayden_front_front-listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    FRONT view facing the viewer: listening loop, hands in his pockets, a small slow nod, eyebrows slightly raised, one blink. Mouth closed.
+
+2149 · 2149_jayden_front_front-point_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    FRONT view: spots something and points off to OUR right with an outstretched arm, eyebrows up, a quick look back at the viewer, holds, drops it.
+
+2150 · 2150_jayden_front_front-laugh_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    FRONT view: cracks up properly: doubles over a little, hand on his stomach, shoulders shaking, straightens up wiping his eye, still grinning. Mouth open in frames 3 to 9 only.
+
+2151 · 2151_jayden_34R_listen-nod_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Listening loop: arms folded, slow, cool nods, eyes on the speaker. Mouth closed.
+
+2152 · 2152_jayden_34R_sad_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Quiet sadness: his shoulders drop, his hands go into his pockets, he looks down at the ground, a slow breath out, one slow blink. No crying. Ends looking down.
+
+2153 · 2153_jayden_34R_celebrate_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Footy try celebration: both arms shoot up, a little jump, lands, both fists pumped down at his sides, big grin, points up at the sky briefly. Settles grinning.
+
+2154 · 2154_jayden_34R_wash-hands_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Washing his hands at an unseen basin at waist height to his right (do NOT draw the basin): quick efficient rub, fingers interlaced, backs of hands, a flick of water off his fingers. Loop.
+
+2155 · 2155_jayden_34R_open-door_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    Opens an unseen door on his right (do NOT draw the door): grabs the handle, pulls it toward himself cautiously, leans back and peers into the gap, face lit as if by new light from beyond.
+
+2156 · 2156_jayden_back_enter-door_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW, facing away: steps forward into an unseen doorway, glances back over his shoulder once, then goes through, getting smaller (ends small in the centre of the cell).
+
+2157 · 2157_jayden_front_emerge-door_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: steps out toward the viewer through an unseen doorway, squints at the new light, looks around slowly, eyebrows up ("...that's not Gumbowie"). Settles in his front neutral pose.
+
+2158 · 2158_jayden_closeup_smile_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: a slow, warm grin breaks across his face, eyebrows lift, a small nod. Mouth closed (a closed-mouth grin). Ends beaming.
+
+2159 · 2159_jayden_closeup_worry_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: his grin fades, eyebrows draw together, he bites his lip, eyes flick toward something off-screen right and back. Ends worried.
+
+2160 · 2160_jayden_closeup_eye-roll_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: a classic teenage eye-roll: eyes roll up and around, head tilts back a little, a small sigh through the nose, then a dry half-smile. Mouth closed.
+
+2161 · 2161_jayden_closeup_realise_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: thinking, then the penny drops: eyes widen, head pulls back slightly, mouth falls open (frames 7 to 11) as in 'wait...'. Ends on the realisation.
+
+2162 · 2162_beryl_front-perch_front-perch-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW, perched facing the viewer (perch not drawn, feet gripping as if on a rail): idle loop, little feather fluffs, head tilts slightly, one blink.
+
+2163 · 2163_beryl_front-perch_front-perch-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW, perched facing the viewer: talking loop, nervous little head bobs and a wing half-lifting for emphasis. Beak closed.
+
+2164 · 2164_beryl_34R-perch_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Perched: frame 1 is her three-quarter-right perched pose; she shuffles her feet round on the perch to face the viewer, head first; frames 9 to 12 hold her FRONT-view perched pose.
+
+2165 · 2165_beryl_back-fly_fly-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW: flying AWAY from the viewer, flapping cycle in place, one full wingbeat, tail spread, wings seen from behind.
+
+2166 · 2166_beryl_front-fly_fly-toward_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: flying TOWARD the viewer, flapping cycle in place, one full wingbeat, wings spreading wide to both sides, worried eyes.
+
+2167 · 2167_beryl_34R-perch_wing-point_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Perched: lifts one wing and points to her right with the wingtip, holds it there a little too long, then tucks it back, unsure she should have.
+
+2168 · 2168_beryl_34R-perch_wing-shrug_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Perched: a feathery shrug: both wings lift slightly from her body, head tilts, eyes apologetic, then the wings settle.
+
+2169 · 2169_beryl_34R-perch_sad_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Perched: quiet sadness: her crest flattens, her head sinks into her shoulders, her feathers droop, she looks down. Ends small and still.
+
+2170 · 2170_beryl_34R-perch_celebrate_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Perched: thrilled: a little side-to-side dance on her perch, wings flick up twice, crest pops up, then she remembers people are watching and stops, pleased.
+
+2171 · 2171_beryl_34R-ground_splash-wash_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-turnaround.png (in the folder '0 · Shared references')
+    Standing on the ground in a shallow basin of water (draw the basin, same every frame): a bird-bath wash: dips her head, ruffles, wings flicking water drops up, shakes herself off, fluffs up twice her size, then smooths down.
+
+2172 · 2172_beryl_closeup_smile_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: her eyes soften and crinkle with shy happiness, her cheek feathers fluff, crest lifts a little. Beak closed. Ends glowing.
+
+2173 · 2173_beryl_closeup_worry_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: eyes go wide and darting, crest flattens, she tucks her beak down slightly, feathers trembling. Beak closed. Ends anxious.
+
+2174 · 2174_beryl_closeup_look-away_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up (Beryl's version of an eye-roll: an awkward look away): she glances away to her left, embarrassed for someone else, holds, then sneaks a look back. Beak closed.
+
+2175 · 2175_beryl_closeup_realise_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: blank, then her eyes widen, crest rises one feather at a time, beak slowly parts (frames 8 to 11). Ends on the realisation.
+
+2176 · 2176_craig_front-walk_front-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: walking TOWARD the viewer, a slow heavy wombat waddle cycle in place, one full stride, shoulders rolling, sleepy face, glasses on his head.
+
+2177 · 2177_craig_back-walk_back-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    BACK VIEW: walking AWAY from the viewer, a slow heavy waddle cycle in place, one full stride, his square rump swaying.
+
+2178 · 2178_craig_side-walk_side-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: a slow deliberate wombat walk cycle in place, one full stride, low and cube-shaped, head steady.
+
+2179 · 2179_craig_turn_turn-to-front_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his three-quarter-right standing pose; he slowly pivots on the spot to face the viewer, head first; frames 9 to 12 hold the FRONT view (standing on all fours, looking at the viewer, unimpressed).
+
+2180 · 2180_craig_turn_turn-to-back_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Turn: frame 1 is his FRONT-view standing pose; he slowly pivots on the spot to face away; frames 9 to 12 hold the BACK view (rump toward the viewer).
+
+2181 · 2181_craig_front_front-sit-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    FRONT VIEW: sitting facing the viewer, idle loop: slow breathing, one very slow blink, ears twitch once. Glasses on his head.
+
+2182 · 2182_craig_34R_lie-down_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Standing on all fours, he flops down onto his belly in one heavy, unhurried movement, chin onto his front paws, eyes half closed, settles. Ends lying flat.
+
+2183 · 2183_craig_34R_listen_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Sitting, listening loop: perfectly still except one ear rotating toward the speaker and back, one slow blink. Mouth closed.
+
+2184 · 2184_craig_34R_laugh_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Sitting: Craig's laugh: one single silent huff through the nose, his shoulders shake once, the corner of his mouth twitches, then straight back to deadpan.
+
+2185 · 2185_craig_34R_nose-point_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Sitting: points with his nose: slowly lifts his head and aims his nose at something off to his right, holds, looks back at the viewer as if to say 'there', lowers his head.
+
+2186 · 2186_craig_34R_flinch_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Sitting: Craig's version of a scared jump: a tiny flinch (eyes open slightly wider for two frames, one ear flicks), then immediately back to calm as if nothing happened.
+
+2187 · 2187_craig_34R_sad_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Lying down: a slow, heavy sigh, his chin sinks onto his paws, eyes look down, one slow blink. Quiet and still.
+
+2188 · 2188_craig_34R_celebrate_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Sitting: Craig celebrates: one slow satisfied nod and the smallest bounce of his front paws, then deadpan again.
+
+2189 · 2189_craig_34R_wash-paws_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references'), REFERENCE – craig-turnaround.png (in the folder '0 · Shared references')
+    Standing in a shallow puddle (draw the puddle, same every frame): lifts one front paw, looks at it, dips it, then the other, gives both a slow shake, looks at the viewer. Unbothered.
+
+2190 · 2190_craig_closeup_smile_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: barely a smile: his heavy eyelids lower contentedly, the corners of his mouth lift a tiny bit. Glasses stay on his head. Ends warm and sleepy.
+
+2191 · 2191_craig_closeup_worry_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: his eyes open fully for once, ears turn back, a small furrow between his eyes. Glasses stay on his head. Ends quietly concerned.
+
+2192 · 2192_craig_closeup_eye-roll_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: a very slow, very heavy eye-roll, eyes travelling up and round, then a long slow blink. Glasses stay on his head. Mouth closed.
+
+2193 · 2193_craig_closeup_realise_12f.png  (closeup)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Close-up: sleepy eyes slowly open wide, ears lift, he looks straight at the viewer for a beat as if he already knew. Glasses stay on his head.
+
+2194 · 2194_group_wide_crew-walk-toward_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group, FRONT VIEW: all five crew walking TOWARD the viewer, walk cycle in place, one full stride: Des in the middle, Mate and Jayden either side, Craig waddling at the front, Beryl perched on Des's hat.
+
+2195 · 2195_group_wide_crew-enter-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group, BACK VIEW: the crew walking AWAY from the viewer through an unseen doorway in the centre (do NOT draw the door): Craig first, then Des (ducking, Beryl on his hat), Mate, Jayden last, glancing back once. They get smaller as they go.
+
+2196 · 2196_group_wide_crew-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group, three-quarter right: the five crew standing together, idle loop: Des hands on hips, Mate holding her notebook, Jayden arms folded, Craig sitting, Beryl perched on Des's shoulder; small breathing, one blink each at different times.
+
+2197 · 2197_group_wide_crew-laugh_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group, three-quarter right: the crew all crack up at once: Des slaps his knee, Jayden doubles over, Mate's blossoms pop open, Beryl cackles (beak open), Craig gives one huff. Then they settle.
+
+2198 · 2198_group_wide_crew-celebrate_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group, three-quarter right: the crew celebrate together: Jayden and Des high-five, Mate spins with blossoms, Beryl flutters up and lands, Craig gives one slow nod.

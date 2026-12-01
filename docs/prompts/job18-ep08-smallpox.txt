@@ -1,0 +1,447 @@
+JOB 18 – Episode 8 (The Last Case: smallpox eradication, Bangladesh 1975 and Somalia 1977) (99 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 8: the manhunt for the last case of smallpox. Bhola Island, Bangladesh, 1975 (Bilkisunnessa, the girl who reported the last case of the deadly form and got the reward) and Merca, Somalia, 1977 (Ali Maow Maalin, a hospital cook and the last person to catch smallpox naturally; he recovered and later became a polio vaccinator). Items 1801-1807 are CHARACTER MODEL SHEETS: make them first, then use them as the reference for every later item that names them. Ali, the WHO vaccinator and the local health worker were made in JOB 12, the smallpox virus and immune cells in JOB 11, and the Gumbowie clinic in JOB 10; copies are in this folder as REFERENCE images. These are real people and real places: draw Bangladeshi and Somali people, dress and buildings accurately for the 1970s, warmly and with respect, never as caricatures or objects of pity. Never show a sick child's face or rash; illness is shown only through tired faces. Views: 34R-seated = sitting on the named seat; 34R-walk / 34R-run = moving in place; 34R-perch = Beryl perched; 34R-ground = Beryl on the ground; wide = a small group. Backgrounds referencing gumbowie.jpg use it for STYLE and palette only.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1801 · 1801_model_bd-healthworker.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    A Bangladeshi smallpox health worker, Bhola Island, 1975: a man of about 30, slim, neat moustache, short black hair, a checked cotton lungi and a pale short-sleeved shirt, rubber sandals, a cloth shoulder satchel, holding a small card (the recognition card, its picture side facing him). Patient, friendly, tireless; he walks house to house all day. Respectful, accurate, never a caricature. Expressions: friendly greeting; asking 'have you seen this?'; patient; glad.
+
+1802 · 1802_model_bilkis.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Bilkisunnessa, aged 8, Kuralia village, Bhola Island, 1975: a small, serious, sharp-eyed girl with black hair in a plait, a simple faded cotton frock, bare feet. Shy but brave; she is the one who told. Accurate, warm, never a caricature. Expressions: watching very hard; determined running face; shy 'I only told'; holding her breath with joy.
+
+1803 · 1803_model_mother-child.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    A young village mother, Bhola Island, 1975, holding a small child of about three wrapped completely in a shawl so that the child's face and skin are NEVER visible (only a small shape in the shawl and a bit of dark hair). The mother wears a plain cotton sari with the end drawn over her head, bare feet. Quiet, protective, dignified. This pair is only ever seen from a distance: draw them simply, full figure, front, three-quarter right and side, plus two head close-ups of the mother only: worried; calm and relieved. No illness is shown.
+
+1804 · 1804_model_bhola-villagers.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Three Bhola Island villagers, 1975, on one sheet (front and three-quarter only, two expressions each): (1) an elderly man with a white beard, white cap, lungi and vest; (2) a woman in her thirties in a printed cotton sari carrying a clay water pot; (3) a boy of about ten in shorts and a worn shirt. Ordinary, warm, accurate, never caricatures. Expressions: shaking head 'no'; curious.
+
+1805 · 1805_model_merca-locals.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Merca, Somalia, 1977, on one sheet (front and three-quarter only, two expressions each): (1) the team's Land Cruiser driver, a wiry man in his forties in a short-sleeved shirt and trousers, a cap; (2) a Somali police officer at a checkpoint in a 1970s khaki uniform and beret, no insignia text; (3) a townswoman in a colourful guntiino wrap and headscarf; (4) an old man in a macawis sarong and white shirt with a walking stick. Respectful and accurate. Expressions: patient; smiling.
+
+1806 · 1806_model_ali-variants.png  (model)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    COSTUME AND STATE VARIANTS for Ali Maow Maalin (same face and build as on the reference): (1) feverish, 22-26 October 1977: in a plain sarong (macawis) and white vest, sweating, tired eyes, a cloth over his shoulder; (2) recovering in the isolation camp, November 1977: sitting relaxed in a loose shirt and macawis, a very faint pattern of small healing marks on his forearms only (gentle, never gruesome), grinning; (3) older Ali, 2013, about 59, as a polio vaccinator: greying short hair, glasses, a vest with pockets over a shirt, a cool box on a strap, kind and proud. Full body front and three-quarter right for each, plus one head each.
+
+1807 · 1807_model_geneva-delegates.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Delegates at the World Health Assembly, Geneva, May 1980, on one sheet (front and three-quarter only): six simple, mostly-shadowed figures of different nationalities in 1980 suits, dresses and national dress, seated behind a desk and standing, applauding. Simplified, almost silhouette, the lit edges warm; no faces need detail; one older chairman with a wooden gavel.
+
+1808 · 1808_ali_closeup_mouths.png  (mouths)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali Maow Maalin, mouth chart, in his hospital-cook outfit as on the reference. Chatty, cheerful, quick. Cell 11 is his big quick grin.
+
+1809 · 1809_vaccinator_closeup_mouths.png  (mouths)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator from the reference sheet, mouth chart, in his short-sleeved field shirt. Calm, dry, tired. Cell 11 is a small wry smile.
+
+1810 · 1810_bd-healthworker_closeup_mouths.png  (mouths)
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker)
+    The Bangladeshi health worker, mouth chart, in his pale shirt. Friendly and patient. Cell 11 is a warm smile.
+
+1811 · 1811_bilkis_closeup_mouths.png  (mouths)
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa, mouth chart. Small, shy, serious. Keep the shapes small. Cell 11 is a shy proud smile.
+
+1812 · 1812_vaccinator_34R_idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator standing idle, satchel on his shoulder, wiping his forehead with the back of his wrist in the heat, one blink. Loop.
+
+1813 · 1813_vaccinator_34R_talk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator talking loop: calm, dry, practical, counting points on his fingers. Mouth closed.
+
+1814 · 1814_vaccinator_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator walk cycle in place, one full stride, satchel bouncing, purposeful in the heat. Loop.
+
+1815 · 1815_vaccinator_34R_slap-poster_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator lifts a paper poster (draw it, blank paper with a simple drawing of a child's face, no words) and slaps it flat onto an unseen wall at head height to his right, smooths the corners with both palms, steps back to check it.
+
+1816 · 1816_vaccinator_34R_pull-pin_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The WHO vaccinator reaches up to an unseen wall map at head height to his right, pinches a red map pin (draw the pin), pulls it out, looks at it in his palm, drops it in his shirt pocket with quiet satisfaction.
+
+1817 · 1817_vaccinator_34R_checkpoint-jab_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1218_prop_bifurcated-needle.png in the folder JOB 12 (make that job's item first if it is missing)
+    At a checkpoint: the vaccinator dips a small two-pronged bifurcated needle (draw it, as on the second reference) into a small vial, then taps it quickly several times on an unseen upper arm at chest height to his right, kindly, and nods the person on.
+
+1818 · 1818_healthworker_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker)
+    The Bangladeshi health worker walk cycle in place along a village path, satchel on his shoulder, card in hand, one full stride, steady. Loop.
+
+1819 · 1819_healthworker_34R_talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker)
+    The Bangladeshi health worker talking loop: patient, friendly, one open hand. Mouth closed.
+
+1820 · 1820_healthworker_34R_show-card_12f.png  (motion)
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker)
+    The health worker holds up a small card (draw it: the back is plain, the picture side faces away from us toward the person on his right), moves it slowly so they can see it properly, tilts his head ('Have you seen this?'), waits, then lowers it.
+
+1821 · 1821_healthworker_34R_vaccinate_12f.png  (motion)
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker), the saved image 1218_prop_bifurcated-needle.png in the folder JOB 12 (make that job's item first if it is missing)
+    The health worker dips a two-pronged bifurcated needle (draw it, as on the second reference) into a small vial, steadies an unseen upper arm at chest height to his right with his other hand and taps quickly several times, then gives a reassuring smile. Quick and gentle; no blood.
+
+1822 · 1822_healthworker_34R_knock-call_12f.png  (motion)
+    Reference: your saved image 1801 model sheet (Bangladeshi health worker)
+    The health worker stops at an unseen doorway to his right, calls a polite greeting through the cloth curtain, waits with the card ready, smiles as someone appears.
+
+1823 · 1823_bilkis_34R_watch-card_12f.png  (motion)
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa stands half-hidden, watching a card held by someone off to her right VERY hard: she leans forward on her toes, eyes narrowing, lips pressed, her plait swinging, then her eyes widen as she recognises something.
+
+1824 · 1824_bilkis_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa running in place, bare feet, plait flying, frock fluttering, fast and determined. Loop.
+
+1825 · 1825_bilkis_34R_beckon_12f.png  (motion)
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa stops, turns back to the left, and beckons urgently with her whole arm ('This way!'), then points ahead to the right.
+
+1826 · 1826_bilkis_34R_receive-reward_12f.png  (motion)
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa holds out both cupped hands; a few folded paper notes (draw them, plain, no numbers) are placed in them from the right; she draws them to her chest and holds them tight in both hands, as if they might fly away, eyes shining.
+
+1827 · 1827_bilkis_34R_talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Bilkisunnessa talking loop: shy and quiet, twisting the end of her plait in one hand. Mouth closed.
+
+1828 · 1828_ali_34R_idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali standing idle in his hospital-cook outfit, a tea towel over his shoulder, rocking slightly on his heels, looking around, cheerful. Loop.
+
+1829 · 1829_ali_34R_talk-gesture_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali talking loop: chatty, quick, both hands busy, a laugh in his shoulders, nodding along with himself. Mouth closed.
+
+1830 · 1830_ali_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali walk cycle in place, one full stride, easy and bouncy, tea towel over his shoulder. Loop.
+
+1831 · 1831_ali_34R_cook-stir_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali at a big pot on an unseen charcoal stove at waist height to his right, stirring rice with a long wooden spoon (draw the spoon), tasting, adding a pinch of salt, chatting over his shoulder. Loop.
+
+1832 · 1832_ali_34R_dodge-needle_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali sees the needle coming (off-screen right), freezes mid-stir, then suddenly finds an urgent reason to check a pot on the other side: he spins away to the left, lifts an unseen lid, peers in very seriously, glances back over his shoulder.
+
+1833 · 1833_ali_34R-seated_point-directions_12f.png  (motion) [LOOP]
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali sitting in the front passenger seat of a car (draw a simple seat back), pointing ahead out of the windscreen to the right, changing his mind and pointing the other way ('No, the other big tree'), laughing. Loop.
+
+1834 · 1834_ali_34R-seated_fever-sit_12f.png  (motion) [LOOP]
+    Reference: your saved image 1806 model sheet (Ali variants)
+    Ali (feverish variant) sitting on a low wooden stool (draw it), elbows on knees, wiping his forehead with a cloth, tired, slow breathing, one heavy blink. Gentle. Loop.
+
+1835 · 1835_ali_34R_look-poster_12f.png  (motion)
+    Reference: your saved image 1806 model sheet (Ali variants)
+    Ali (feverish variant) stands looking at a poster on an unseen wall at head height to his right for a long time: very still, his hand rises halfway to his face, stops, drops; he swallows, looks down, walks his eyes away. Says nothing.
+
+1836 · 1836_ali_34R-seated_sit-doorway-talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1806 model sheet (Ali variants)
+    Ali (recovering variant) sitting in a hut doorway on the step, elbows on knees, talking easily to someone small on the ground to his right, grinning, one hand gesturing. Mouth closed. Loop.
+
+1837 · 1837_ali_34R_look-at-sky_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali stands in the hospital yard with hands in his pockets, whistling, deliberately looking up at the sky as if it's very interesting, glances sideways, back up at the sky.
+
+1838 · 1838_nurse_34R_report_12f.png  (motion)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    The local health worker from the reference sheet (here a nurse colleague at Merca hospital) hurries in from the left, stops, speaks quietly and urgently to someone on her right, points back over her shoulder, worried but sure.
+
+1839 · 1839_mother_34R_hold-child-distance_12f.png  (motion) [LOOP]
+    Reference: your saved image 1803 model sheet (mother and child)
+    The village mother (far view) standing in a doorway holding the small child wrapped in the shawl, rocking gently, looking down at the child, then up at the visitors. The child's face is never visible. Loop.
+
+1840 · 1840_driver_34R-seated_drive_12f.png  (motion) [LOOP]
+    Reference: your saved image 1805 model sheet (Merca locals)
+    The Land Cruiser driver seated, both hands on a steering wheel (draw the wheel only), jolting over bumps, glancing at the passenger beside him with mild patience. Loop.
+
+1841 · 1841_group_wide_shake-heads_12f.png  (motion)
+    Reference: your saved image 1804 model sheet (Bhola villagers)
+    Group, wide view: the three Bhola villagers (from the sheet) look at a card held off to the right, then one by one shake their heads 'no', politely.
+
+1842 · 1842_group_wide_vaccination-line_12f.png  (motion) [LOOP]
+    Reference: your saved image 1805 model sheet (Merca locals)
+    Group, wide view: a line of Merca townspeople (from the locals sheet) shuffling forward one step at a time in the heat, chatting, one rolling up a sleeve. Loop.
+
+1843 · 1843_group_wide_delegates-applaud_12f.png  (motion) [LOOP]
+    Reference: your saved image 1807 model sheet (Geneva delegates)
+    Group, wide view: the Geneva delegates (from the sheet) seated behind a long desk, rising to their feet and applauding, warm and moved. Loop on the applause.
+
+1844 · 1844_smallpox_34R_bump-ring_12f.png  (motion)
+    Reference: the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: the smallpox virus (as on the reference) drifts forward, bumps into an invisible wall, bounces back, looks around confused, tries again to one side, bumps again, and starts to shrink and fade, deflated.
+
+1845 · 1845_memorycell_34R_copy-wall_12f.png  (motion)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: a memory cell (as on the reference) wakes up with a start, copies itself (splits into two, then four), and the copies link arms side by side in a line like a wall, chests out, ready.
+
+1846 · 1846_beryl_34R-perch_lookout-scan_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched high, as a lookout: her head swivels slowly from left to right taking in the whole view below, stops, leans forward, eyes narrowing on something small, crest lifting.
+
+1847 · 1847_beryl_34R-ground_brave-approach_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl on the ground: she hops forward toward the right one small hop at a time, trembling, stops, wants to turn back, plants her feet and stays, chest puffed out bravely.
+
+1848 · 1848_beryl_34R-perch_roof-ride_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched on a moving car's roof rack (no rack drawn), gripping on, feathers and crest blown back by the wind, squinting forward, bobbing with the bumps. Loop.
+
+1849 · 1849_mate_34R-seated_roof-ride_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate sitting on a moving car's roof rack (no rack drawn), holding on with both hands, leaves streaming back in the wind, eyes bright with delight then narrowing as she peers down. Loop.
+
+1850 · 1850_mate_34R_tape-poster_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate flips to the back of her small notebook (draw it), presses a small folded paper poster onto the page and runs her finger along the edges to tape it in; for a moment the back page shows a pencil sketch shape (nothing readable); she turns the page quickly and holds the notebook closed.
+
+1851 · 1851_mate_34R_write-recommendation_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate writing in her notebook (draw it): she writes slowly, stops, the pencil lifts and hovers; she looks at what she has written for a long moment, her leaves lift slightly, one tiny blossom opens; she does NOT rub it out and closes the notebook gently.
+
+1852 · 1852_des_34R_peer-needle_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1218_prop_bifurcated-needle.png in the folder JOB 12 (make that job's item first if it is missing)
+    Des holds a tiny two-pronged needle (draw it, as on the second reference) up very close to his eye between finger and thumb, squints at it with deep sincere interest, turns it, nods wisely ('That's a fork. For very small peas.').
+
+1853 · 1853_des_34R_look-at-sky_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des in a hospital yard, hands in the pockets of his shorts, whistling silently, deliberately looking up at the sky as if it's fascinating, glances sideways to the right, back up at the sky. (The mirror of Ali's.)
+
+1854 · 1854_des_34R-seated_sleeve-stare_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des sitting, his shirt sleeve rolled up high, staring very hard straight ahead at something on the wall to his right, jaw clenched, moustache stiff; then his eyes slide left, spot something, and his whole face lights up with interest.
+
+1855 · 1855_ali_closeup_small-needle_12f.png  (closeup)
+    Reference: your saved image 1806 model sheet (Ali variants)
+    Close-up: Ali (recovering) looking down to his right at someone small, a rueful grin, he shakes his head at himself, then a warm, wise look ('Everyone has their small needle'), mouth moving a little in frames 6-10.
+
+1856 · 1856_ali_closeup_look-poster_12f.png  (closeup)
+    Reference: your saved image 1806 model sheet (Ali variants)
+    Close-up: Ali (feverish) staring at the reward poster just off to the right: his eyes read it, his jaw tightens, he swallows, a flicker of fear, he looks away. Silent and human, never villainous.
+
+1857 · 1857_bilkis_closeup_only-told_12f.png  (closeup)
+    Reference: your saved image 1802 model sheet (Bilkisunnessa)
+    Close-up: Bilkisunnessa looking up at someone above her on the right, shy, then a small determined lift of her chin ('I only told'), mouth moving slightly in frames 6-9, then a shy proud smile.
+
+1858 · 1858_beryl_closeup_mine-is-laughing_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: Beryl, head low, shy and quiet ('...Mine's laughing'), beak barely moving; then her eyes lift, she hears she is allowed, and a warm little chuckle shakes her (beak open in frames 8-11), eyes squeezed happy.
+
+1859 · 1859_beryl_closeup_i-see-them_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: Beryl on the roof rack, wind in her feathers, staring down at something tiny and terrible; eyes wide, crest flat, the quietest whisper ('I see them'), beak barely parted in frames 5-8.
+
+1860 · 1860_des_closeup_next-time_12f.png  (closeup)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Close-up: Des, looking up at the sky, then turning his head to the right with a sincere, slightly sheepish look ('Same. I've been saying next time since about 1994'), mouth moving under the moustache in frames 5-10, then a small shrug of the eyebrows.
+
+1861 · 1861_mate_closeup_gone-from-a-planet_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up: Mate looking at a big map off to the right; very carefully she tilts her head (asking 'Can a thing really be gone from a whole planet?'), her seed-pod eyes huge and hopeful, leaves lifting slightly, then one blossom trembling open.
+
+1862 · 1862_bg_pod-door-open-bhola.png  (bg)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references')
+    Exactly the framing of the reference (Des's repaired pod door, close up), but the door is open and through it we see Bhola Island, Bangladesh, 1975: a wide brown river, bright green rice paddies, a small wooden country boat, a far line of palms under a hot hazy sky. Bright humid daylight through the door, warm shed light around it.
+
+1863 · 1863_bg_bhola-village.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Kuralia village, Bhola Island, Bangladesh, 1975: houses of woven bamboo and corrugated iron on raised earth plinths, thatched roofs, banana trees and a coconut palm, a packed-earth path winding through, a pond, a glimpse of the wide river beyond. Hot, humid morning sun from the left (the one light). Accurate, warm, never poor-for-pity. Clear path in the lower middle. The reference is for painting STYLE and palette only.
+
+1864 · 1864_bg_bhola-river-path.png  (bg)
+    Reference: your saved image 1863 background (bhola-village)
+    A reverse angle of the same village: a raised earth path between green rice paddies leading to the river bank, a wooden country boat pulled up, a few houses behind on their plinths, wide flat sky. Bright morning sun.
+
+1865 · 1865_bg_bhola-from-tree.png  (bg)
+    Reference: your saved image 1863 background (bhola-village)
+    A high bird's-eye view of the same village from the top of a banana tree: all the paths, roofs, ponds and doorways laid out below like a map, banana leaves framing the top corners. This is what Beryl sees. Bright sun.
+
+1866 · 1866_bg_bhola-courtyard.png  (bg)
+    Reference: your saved image 1863 background (bhola-village)
+    A family courtyard in the same village: a packed-earth yard swept clean, a house on a raised plinth with a doorway covered by a cloth curtain, a small wooden stool by the door (for a guard), a clay water pot, a banana tree, chickens' feathers but no animals. Late morning light. Clear ground in the middle.
+
+1867 · 1867_bg_bhola-aerial.png  (bg)
+    Reference: your saved image 1863 background (bhola-village)
+    A high aerial view of the same village and its neighbours at late afternoon, seen from far above: dozens of small houses scattered among paddies and ponds, the river curving past, long shadows. Simple and readable: this is the plate on which a glowing ring of protected houses is drawn later in code.
+
+1868 · 1868_bg_merca-wall-closeup.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    A close angle on a whitewashed wall in the same Merca street as the reference, 1977: rough white plaster glaring in the sun, a blue-painted wooden door to one side, a strip of hard shadow at the bottom, a glimpse of the turquoise ocean at the end of the street. Blank wall space in the middle where a poster will go.
+
+1869 · 1869_bg_merca-hospital-yard.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The yard of Merca hospital, 1977: a sandy courtyard enclosed by low whitewashed buildings with blue shutters, a big neem tree giving a pool of shade, a water tap, a bench, a bright blue sky. Hot noon light. Clear ground in the middle for two people to stand.
+
+1870 · 1870_bg_merca-kitchen.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Merca hospital kitchen, 1977: whitewashed walls blackened above a long charcoal stove with three huge aluminium cooking pots, sacks of rice and flour, a window to the sunny yard (the one light, shafts of light through smoke), wooden spoons and ladles on hooks. Busy and warm.
+
+1871 · 1871_bg_who-map-room.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A WHO smallpox programme operations room, 1977: a big world map on a corkboard wall with only a few red pins left (on the Horn of Africa), a desk covered in files, a 1970s telex machine, a desk fan, a window with venetian blinds throwing striped afternoon light (the one light). No readable text.
+
+1872 · 1872_bg_who-map-closeup.png  (bg)
+    Reference: your saved image 1871 background (who-map-room)
+    Insert: close-up of the same world map on the corkboard, centred on the Horn of Africa and the Arabian Sea, two or three red pins left in Somalia, empty pinholes everywhere else, striped light across it. No text or place names.
+
+1873 · 1873_bg_land-cruiser-interior.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Inside a 1970s white Toyota-style Land Cruiser (no badges or logos) seen from the back seat looking forward: two front seats, a dusty dashboard, a cracked windscreen showing a dusty track and acacia trees in bright sun, a mother's shawl on the back seat edge. Hot, close air, sunlight through dust. No people (added later).
+
+1874 · 1874_bg_land-cruiser-roof-view.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The view from the roof rack of the same Land Cruiser looking forward over the bonnet: a red-brown dusty track through scrub and acacia trees, two big trees in the distance, heat shimmer, jerry cans strapped either side of the rack at the bottom edge. Bright sun.
+
+1875 · 1875_bg_isolation-camp.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Merca isolation camp, 1977: a few small round huts of branches and woven mats behind a simple stick-and-wire fence, sandy ground, a water drum, a thorn tree, the town's white walls in the distance. Late afternoon golden light. Clear ground in front of the fence.
+
+1876 · 1876_bg_isolation-camp-dusk.png  (bg)
+    Reference: your saved image 1875 background (isolation-camp)
+    Exactly the same isolation camp framing, at dusk: purple-orange sky, the huts dark shapes, one small lamp glowing in a doorway, completely still. No people. Sad and quiet, not frightening.
+
+1877 · 1877_bg_hut-doorway.png  (bg)
+    Reference: your saved image 1875 background (isolation-camp)
+    A close angle on one hut in the same isolation camp: a low doorway with a rolled-up mat, a step of packed earth, a fence post in the foreground to the right, late afternoon sun on the sand. Space on the step for someone to sit and on the ground in front for a small bird.
+
+1878 · 1878_bg_merca-street-dusk.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Exactly the same Merca street as the reference, same framing, at dusk on the night of the manhunt: deep blue sky, the ocean dark at the end of the street, warm lamplight spilling from open doorways (the light sources), long shadows on the whitewashed walls. No people.
+
+1879 · 1879_bg_merca-checkpoint.png  (bg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    A police checkpoint at the edge of Merca town, 1977: a striped wooden barrier across a dusty road, a small table with a cool box under a canvas awning, whitewashed walls behind, open scrub ahead. Hard midday sun. Clear road in the middle for a queue.
+
+1880 · 1880_bg_geneva-hall.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The World Health Assembly hall, Geneva, 8 May 1980, simplified: a grand modern assembly room with rows of curved wooden desks rising in tiers, a raised platform with a long top table, tall windows, a great flag-blue wall behind (no emblems or text). Warm, solemn light from above. Empty, people added later.
+
+1881 · 1881_bg_clinic-waiting.png  (bg)
+    Reference: the saved image 1006_bg_clinic-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    The Gumbowie clinic waiting room (same building as the reference): a row of plastic chairs, a low table of old magazines (no readable text), health posters on the wall (pictures only, no text), a standing fan, a water cooler, and a NEW door with a shiny soft-close hinge. Afternoon light through the window.
+
+1882 · 1882_bg_pod-door-open-airport.png  (bg)
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references')
+    Exactly the framing of the pod door reference, but the door is open and through it we see a busy 2014 international airport departure hall: a big departures board glowing (blank rectangles, no letters or numbers), people's shapes in the distance, hard white fluorescent light pouring through the door, warm shed light around it.
+
+1883 · 1883_bg_micro-cab-air.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    Microscopic world: the hot air inside a car cab seen up close: a haze of tiny glistening droplets floating in shafts of sunlight like slow snow, dust motes, a soft out-of-focus seat back in the distance. Eerie and beautiful. No viruses or characters (they are added later).
+
+1884 · 1884_fg_banana-leaves.png  (fg)
+    Reference: your saved image 1863 background (bhola-village)
+    Big glossy banana leaves along the TOP and RIGHT edges of the frame (as if seen from inside a banana tree), everything else transparent.
+
+1885 · 1885_fg_camp-fence.png  (fg)
+    Reference: your saved image 1875 background (isolation-camp)
+    The isolation camp's simple fence of wooden stakes and slack wire along the BOTTOM edge of the frame, with one taller fence post on the right where a bird can perch, everything else transparent.
+
+1886 · 1886_fg_cab-back-window.png  (fg)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The dusty rear window frame of a 1970s Land Cruiser filling the frame edges (the metal frame, the rubber seal, a crack in one corner of the glass), the glass area itself transparent so a scene can be seen through it. The car is a white 1970s Land Cruiser-style four-wheel drive with no badges.
+
+1887 · 1887_prop_reward-poster.png  (prop)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    A 1977-style printed reward poster on rough paper: a simple drawn portrait of a smiling child's face with a few small round dots on the cheeks (gentle, a drawing, not a photo), and empty blank bands above and below where words will be added in code. Slightly sun-faded, corners curling. No letters or numbers.
+
+1888 · 1888_prop_recognition-card.png  (prop)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    A smallpox recognition card, 1970s: a small, worn, laminated card with a simple DRAWN picture (never a photo) of a child with a few round spots on the face and arms, gentle and not gruesome, rounded corners, a thumb-worn edge. No text.
+
+1889 · 1889_prop_needle-tube.png  (prop)
+    Reference: the saved image 1218_prop_bifurcated-needle.png in the folder JOB 12 (make that job's item first if it is missing)
+    Craig's tin treasure: a tiny glass tube with a cork stopper, and inside it one small steel bifurcated needle (two-pronged), same design as the reference.
+
+1890 · 1890_prop_land-cruiser.png  (prop)
+    Reference: the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    A 1970s white Land Cruiser-style four-wheel drive (no badges, logos or emblems), dusty, side view facing right, a roof rack with two jerry cans, a spare wheel on the back.
+
+1891 · 1891_prop_reward-notes.png  (prop)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    A small bundle of folded paper banknotes for a reward: soft, worn, generic cartoon notes in muted green and brown with no numbers, no text and no real design.
+
+1892 · 1892_prop_jenner-card.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    An old 1801 sheet of cream laid paper with an ink quill pen beside it, a few faint ruled lines and an ink blot, ready for handwriting to be added in code (no letters drawn).
+
+1893 · 1893_prop_oil-can-new.png  (prop)
+    Reference: REFERENCE – oil-can.png (in the folder '0 · Shared references')
+    Des's NEW oil can: a shiny small pump-action oil can with a long thin spout, bright red paint with no brand or text, still with a tiny paper price tag (blank).
+
+1894 · 1894_prop_gavel.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A polished wooden chairman's gavel resting on its round wooden block.
+
+1895 · 1895_prop_rice-pot.png  (prop)
+    Reference: the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing)
+    Ali's huge dented aluminium cooking pot full of steaming rice, a long wooden spoon standing in it.
+
+1896 · 1896_prop_koala-roof-rack.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Cameo: a sleepy koala curled up fast asleep on a car roof rack between two jerry cans, dusty and completely unbothered. Eyes shut, never awake.
+
+1897 · 1897_art_thumb-ep8-wanted.png  (art)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), the saved image 1105_model_smallpox.png in the folder JOB 11 (make that job's item first if it is missing)
+    Thumbnail key art A: Beryl's wide eyes peering round the edge of a wanted-style poster on a white wall; the poster shows our cartoon smallpox virus (dark grey-purple brick shape, red eyes) with blank bands for text. Hot sun, hard shadow. Leave the TOP THIRD empty for words.
+
+1898 · 1898_art_thumb-ep8-last-man.png  (art)
+    Reference: your saved image 1806 model sheet (Ali variants), REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Thumbnail key art B: Ali Maow Maalin (recovering variant) sitting in the hut doorway, grinning, Beryl perched on the fence post beside him, warm golden light, a red map pin stuck in the ground in front of them like a flag. Leave the LEFT THIRD empty for words.
+
+1899 · 1899_art_thumb-ep8-map.png  (art)
+    Reference: your saved image 1871 background (who-map-room)
+    Thumbnail key art C: a world map on a corkboard with one single red pin left on the Horn of Africa, a hand reaching in to pull it out, dramatic striped light. Bold and simple. Leave the TOP THIRD empty for words.

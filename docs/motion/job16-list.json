@@ -1,0 +1,378 @@
+[
+ {
+  "n": 1613,
+  "who": "leeuwenhoek",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Antonie van Leeuwenhoek (your saved 1601 model sheet) standing idle holding his tiny brass microscope in his right hand, turning it in the light, a small content smile, a blink. Loop."
+ },
+ {
+  "n": 1614,
+  "who": "leeuwenhoek",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Leeuwenhoek talking loop: warm and enthusiastic, his free left hand opening outward, the tiny microscope held up in his right like a treasure. Mouth closed. Loop."
+ },
+ {
+  "n": 1615,
+  "who": "leeuwenhoek",
+  "action": "lens-to-eye",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leeuwenhoek lifts his tiny brass microscope right up close to his eye, the plate almost touching his face, one eye shut, squints, holds very still, then his eyebrows shoot up in delight."
+ },
+ {
+  "n": 1616,
+  "who": "leeuwenhoek",
+  "action": "scrape-teeth",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leeuwenhoek, facing a little toward us, scrapes a little white gunk from his own front tooth with a fine pin, bares his teeth briefly to do it, looks at the speck on the pin tip, pleased. Gentle, not gross."
+ },
+ {
+  "n": 1617,
+  "who": "leeuwenhoek",
+  "action": "count-threads",
+  "view": "34R",
+  "loop": true,
+  "desc": "Leeuwenhoek bent over a square of cloth held at chest height, peering at it through a small hand lens, his lips moving silently as he counts threads, nodding at each one. Loop."
+ },
+ {
+  "n": 1618,
+  "who": "leeuwenhoek",
+  "action": "study-leaf",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leeuwenhoek leans toward something at head height on his right (a leaf on a tall sapling, not drawn), holds his lens up to it, peers, and lights up with pure delight, not at all surprised that it is a talking tree."
+ },
+ {
+  "n": 1619,
+  "who": "leeuwenhoek",
+  "action": "scrape-other",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leeuwenhoek leans toward a seated person's open mouth at his right (not drawn) and gently scrapes with a fine pin, then straightens and holds the pin up to the light, eyebrows rising at the amount on it."
+ },
+ {
+  "n": 1620,
+  "who": "leeuwenhoek",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Leeuwenhoek laughs warmly and fondly ('These? They are very merry'), shaking his head, his periwig curls bouncing, a hand on his chest."
+ },
+ {
+  "n": 1621,
+  "who": "leeuwenhoek",
+  "action": "eye-at-lens",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up of Leeuwenhoek's face behind his tiny brass microscope: the brass plate fills the right of the frame, his eye huge and bright behind the bead lens; across the frames the eye focuses, widens, and crinkles with joy. Mouth closed."
+ },
+ {
+  "n": 1622,
+  "who": "lister",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Joseph Lister (your saved 1602 model sheet) standing idle, hands behind his back, quiet and watchful, a slow blink. Loop."
+ },
+ {
+  "n": 1623,
+  "who": "lister",
+  "action": "read",
+  "view": "34R",
+  "loop": true,
+  "desc": "Lister standing in a corner reading a thin French pamphlet (plain cover, no readable text) held in both hands, absorbed, turning a page, nodding slightly. Loop."
+ },
+ {
+  "n": 1624,
+  "who": "lister",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Lister talking loop: calm, clear and persuasive, one hand making a small precise gesture. Mouth closed. Loop."
+ },
+ {
+  "n": 1625,
+  "who": "lister",
+  "action": "look-at-des",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lister hears something unexpectedly sensible from someone on his right: he stops, turns his head and studies them properly, then gives a small appreciative nod."
+ },
+ {
+  "n": 1626,
+  "who": "lister",
+  "action": "pour-carbolic",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lister, sleeves rolled, pours a little liquid from a brown glass bottle onto a folded square of white lint held over a china dish, carefully, then sets the bottle down."
+ },
+ {
+  "n": 1627,
+  "who": "lister",
+  "action": "dress-wound",
+  "view": "34R",
+  "loop": false,
+  "desc": "Lister, sleeves rolled, bends over an unseen bed at waist height to his right and gently lays a folded square of white lint on a leg we never see (keep the bed and leg out of frame), smooths it, and straightens. Calm and kind."
+ },
+ {
+  "n": 1628,
+  "who": "lister",
+  "action": "lift-dressing",
+  "view": "34R",
+  "loop": false,
+  "desc": "Days later: Lister bends over an unseen bed to his right, carefully peels back a dressing, pauses, leans in and sniffs, and a small relieved smile spreads over his face."
+ },
+ {
+  "n": 1629,
+  "who": "lister",
+  "action": "hands-lint",
+  "view": "insert",
+  "loop": true,
+  "desc": "INSERT, hands only, filling the frame (no face): Lister's clean hands with rolled white shirt cuffs folding a square of white lint soaked in amber carbolic over a china dish, pressing it, folding again. Calm and careful. Loop."
+ },
+ {
+  "n": 1630,
+  "who": "boyd",
+  "action": "idle-proud",
+  "view": "34R",
+  "loop": true,
+  "desc": "Mr Boyd (your saved 1604 model sheet) standing idle, thumbs hooked in his waistcoat, chest out, rocking on his heels, very proud of his stained coat. Loop."
+ },
+ {
+  "n": 1631,
+  "who": "boyd",
+  "action": "talk-proud",
+  "view": "34R",
+  "loop": true,
+  "desc": "Boyd lecturing loop: booming and certain, one finger raised, then patting the stiff front of his coat proudly. Mouth closed. Loop."
+ },
+ {
+  "n": 1632,
+  "who": "boyd",
+  "action": "scoff",
+  "view": "34R",
+  "loop": false,
+  "desc": "Boyd scoffs: throws his head back with a loud 'Ha!', waves a big hand dismissively at someone on his right, then folds his arms."
+ },
+ {
+  "n": 1633,
+  "who": "boyd",
+  "action": "sniff",
+  "view": "34R",
+  "loop": false,
+  "desc": "Boyd bends toward an unseen bed at his right and sniffs suspiciously, sniffs again, straightens with a baffled frown ('It doesn't smell of anything'), sniffs the air once more."
+ },
+ {
+  "n": 1634,
+  "who": "james-g",
+  "action": "bed-scared",
+  "view": "34R-bed",
+  "loop": true,
+  "desc": "James Greenlees (your saved 1603 model sheet) sitting up in a narrow iron hospital bed under a grey blanket (his legs under the blanket), clutching the blanket, eyes wide and scared, small fast breaths, glancing left and right. Loop."
+ },
+ {
+  "n": 1635,
+  "who": "james-g",
+  "action": "bed-brave",
+  "view": "34R-bed",
+  "loop": false,
+  "desc": "James in the iron hospital bed: takes a deep breath, sets his jaw, grips the blanket and gives a small brave nod to someone on his right."
+ },
+ {
+  "n": 1636,
+  "who": "james-g",
+  "action": "bed-laugh",
+  "view": "34R-bed",
+  "loop": false,
+  "desc": "James in the iron hospital bed, scared, hears a ridiculous laugh: his face cracks, he giggles, then laughs out loud, flopping back on the pillow ('Do it again')."
+ },
+ {
+  "n": 1637,
+  "who": "james-g",
+  "action": "walk-crutch",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "James walking in place on a wooden crutch under his right arm, the bandaged left leg swinging carefully, a growing grin. Loop."
+ },
+ {
+  "n": 1638,
+  "who": "james-g",
+  "action": "laugh",
+  "view": "closeup",
+  "loop": false,
+  "desc": "James close-up: from scared and tearful to a surprised giggle to a full laugh, eyes squeezed shut, freckles bunched. Mouth OPEN in the laughing frames."
+ },
+ {
+  "n": 1639,
+  "who": "james-g",
+  "action": "scared",
+  "view": "closeup",
+  "loop": false,
+  "desc": "James close-up: listening to grown-ups decide about his leg; his lip trembles, he swallows, his eyes fill, he tries hard to be brave. Mouth closed."
+ },
+ {
+  "n": 1640,
+  "who": "oldman",
+  "action": "proud-grin",
+  "view": "34R",
+  "loop": false,
+  "desc": "The old Delft man (your saved 1605 model sheet) puffs up proudly and gives a huge gappy grin ('Never once!'), raising his pewter cup."
+ },
+ {
+  "n": 1641,
+  "who": "oldman",
+  "action": "open-wide",
+  "view": "34R",
+  "loop": true,
+  "desc": "The old Delft man sitting on an unseen stool, head tipped back, mouth wide open for inspection, eyes rolling to watch someone on his right. Loop."
+ },
+ {
+  "n": 1642,
+  "who": "group",
+  "action": "porters-stretcher",
+  "view": "wide",
+  "loop": true,
+  "desc": "Two Glasgow porters (your saved 1607 sheet) carry a canvas stretcher between them, walking in place in the rain, a boy lying on it under a blanket (James, 1603: only his scared face visible). Loop."
+ },
+ {
+  "n": 1643,
+  "who": "group",
+  "action": "students-theatre",
+  "view": "wide",
+  "loop": true,
+  "desc": "Medical students (1607 sheet) packed shoulder to shoulder on steep wooden tiers, seen waist up, murmuring, craning to look down to the right, one taking notes. Loop."
+ },
+ {
+  "n": 1644,
+  "who": "group",
+  "action": "students-laugh",
+  "view": "wide",
+  "loop": false,
+  "desc": "The tiers of medical students, tense and silent, then one sniggers, then the whole tier bursts into laughter, then they settle."
+ },
+ {
+  "n": 1645,
+  "who": "animalcules",
+  "action": "merry-swim",
+  "view": "wide",
+  "loop": true,
+  "desc": "A small swarm of the animalcules (your saved 1606 sheet: rods, spirals, beads) tumbling and dancing in place in liquid, merry and bouncy, spirals corkscrewing. Loop."
+ },
+ {
+  "n": 1646,
+  "who": "animalcules",
+  "action": "split-multiply",
+  "view": "34R",
+  "loop": false,
+  "desc": "One rod animalcule (1606), now sly and greedy, swells, pinches in the middle and splits into two, then four, then eight, grinning: binary fission, scientifically correct."
+ },
+ {
+  "n": 1647,
+  "who": "animalcules",
+  "action": "crumple",
+  "view": "wide",
+  "loop": false,
+  "desc": "A cluster of sly animalcules (1606) is hit by a wave of clear amber liquid from the left: they wobble, crumple, their outlines going wrinkled and grey, and drift still. Not gory, more like deflating balloons."
+ },
+ {
+  "n": 1648,
+  "who": "des",
+  "action": "lens-peer",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des (reference) holds a tiny brass microscope plate right up to one eye, other eye screwed shut, tongue poking out in concentration, then grins hugely ('They're having a lovely time')."
+ },
+ {
+  "n": 1649,
+  "who": "des",
+  "action": "sniff-coat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des leans toward a big man's coat on his right (not drawn), takes a long connoisseur's sniff, then takes his hat off and holds it to his chest in reverent respect ('Now that is a smell')."
+ },
+ {
+  "n": 1650,
+  "who": "mate",
+  "action": "sign-paper",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate (reference) bends over a sheet of paper at waist height on her right and signs it carefully with a quill held in her twiggy fingers, then straightens, leaves lifting with pride."
+ },
+ {
+  "n": 1651,
+  "who": "mate",
+  "action": "reach-stop",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate reaches her twiggy hand toward a control panel on her right (not drawn), stops a finger's width away, freezes, then slowly pulls her hand back and hides it behind her, eyes darting."
+ },
+ {
+  "n": 1652,
+  "who": "mate",
+  "action": "brochure-slip",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Mate close-up (no mouth: eyes and leaves only): she starts explaining something technical with total confidence, her eyes bright, then freezes mid-thought, her leaves stiffen, her eyes slide sideways, then she blinks innocently."
+ },
+ {
+  "n": 1653,
+  "who": "mate",
+  "action": "not-merry",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Mate close-up: she watches something terrible through a zoom; her bright happy eyes slowly darken and narrow, her leaves droop one by one, a dawning horrified understanding."
+ },
+ {
+  "n": 1654,
+  "who": "craig",
+  "action": "look-away",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Craig close-up (gold glasses on his head, never on his eyes): he holds someone's gaze steadily on his right for a long beat, then is the first to look away, slowly, chewing on nothing."
+ },
+ {
+  "n": 1655,
+  "who": "craig",
+  "action": "paw-print",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig (reference) waddles up to a sheet of paper on a low table at his right, presses one muddy front paw firmly onto it beside a signature, lifts it, inspects his print, satisfied."
+ },
+ {
+  "n": 1656,
+  "who": "jayden",
+  "action": "scrape-tooth-squint",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden scrapes a front tooth with his fingernail, holds the fingernail up to the light, squints at it closely, frowns, slowly lowers it, disturbed."
+ },
+ {
+  "n": 1657,
+  "who": "jayden",
+  "action": "brush-teeth",
+  "view": "34R",
+  "loop": true,
+  "desc": "Jayden brushing his teeth hard and fast with a plain toothbrush (no brand), foam at the corners of his mouth, eyes wide with grim determination. Loop."
+ },
+ {
+  "n": 1658,
+  "who": "beryl",
+  "action": "breathless-arrive",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "Beryl (reference) lands on a perch out of breath, chest heaving, crest askew, opens her beak to deliver a message, stops, looks blank, and her crest droops ('I've lost it. Sorry')."
+ },
+ {
+  "n": 1659,
+  "who": "beryl",
+  "action": "bedhead-sorry",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Beryl perched on the iron rail of a bedhead, bobbing anxious little apologetic bows toward someone on her right, wings fidgeting. Loop."
+ }
+]

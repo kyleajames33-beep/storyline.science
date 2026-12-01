@@ -1,0 +1,443 @@
+JOB 19 – Episode 9 (The Doctor Who Wouldn't Let Him Leave: Ebola, Lagos 2014) (98 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 9: in July 2014 Dr Ameyo Adadevoh, a Lagos physician, refused to release a patient with Ebola, kept him isolated behind a makeshift barricade, and so stopped the outbreak in Africa's biggest city; she caught the virus and died on 19 August 2014. She and Dr Ada Igonoh are real people: draw them exactly as their model sheets, warm and dignified, never a caricature, never shown ill. The patient (a real man who also died) is NEVER shown as a face: only from behind, in silhouette, or as a shadow under a door. No gore, no illness shown on anyone, no hospital symbols or logos, no text. Lagos dress, streets and buildings must be accurate for 2014. Items 1901-1907 are CHARACTER MODEL SHEETS: make them first and use them for every later item that names them. Dr Adadevoh's main design is the saved 1208 model sheet in the JOB 12 folder. Views: back = seen from behind; 34R-seated = sitting; 34R-fly = flying; 34R-perch = perched; 34R-ride = riding; wide = a small group. Background items that reference another numbered background in this list must show the SAME place, same walls, doors and fittings. Backgrounds referencing gumbowie.jpg use it for STYLE and palette only.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1901 · 1901_model_igonoh.png  (model)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Dr Ada Igonoh, Lagos, July 2014: a young Nigerian doctor in her early thirties, the doctor on call at a private hospital. Neat braided hair tied back, a white doctor's coat over a plain blouse and dark trousers, a stethoscope round her neck, flat practical shoes, a pen in her coat pocket. A real person (she survived and wrote about it): warm, respectful, accurate, never a caricature. Expressions: concerned; reporting carefully; doubtful ("it isn't malaria"); quietly determined. (The Dr Adadevoh sheet is a reference for STYLE and the hospital setting only: these are different people with their own faces.)
+
+1902 · 1902_model_maintenance-worker.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    The hospital maintenance worker (invented for the show), Lagos 2014: a strong, steady Nigerian man in his forties in navy work overalls with the sleeves rolled, a short-brimmed work cap, work boots, a carpenter's pencil behind one ear, a hammer in a loop at his hip. Calm and capable, few words. Expressions: concentrating; a small respectful nod; wiping his brow; serious.
+
+1903 · 1903_model_contact-tracers.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Lagos contact tracers, August 2014, on one sheet: (1) a young woman tracer in a plain bright high-visibility vest over everyday clothes, a clipboard and a handheld infrared forehead thermometer; (2) an older man tracer in a vest with a shoulder bag and a mobile phone; (3) a motorbike-taxi rider in a helmet who carries tracers between streets (no bike, just the rider standing with helmet on). No logos or words on the vests. Each standing front and three-quarter right; right third: two expressions each (attentive and kind; tired but determined). Respectful, accurate Lagos dress.
+
+1904 · 1904_model_patient-silhouette.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    The patient (a real man who died in 2014; he is NEVER shown as a face or a villain): a tall man about forty in a dark suit jacket and trousers, travel-worn. EXCEPTION to the usual turnaround: draw him ONLY from behind and in soft dark silhouette: back view standing; back view leaning on someone's shoulder; back three-quarter view seen through frosted glass (blurred); and in the right third, instead of faces, four shapes of his shadow as it would fall under a closed door (standing, shifting, a hand on the door, sitting). Sad and human, not sinister.
+
+1905 · 1905_model_hospital-staff.png  (model)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Staff of a private Lagos hospital, 2014, on one sheet: (1) a senior nurse in a white uniform dress and cap-less neat hair; (2) a young male nurse in light blue scrubs; (3) a doctor colleague in his fifties in a shirt and tie with a white coat (he brings the test result); (4) a protocol officer in a smart dark suit and tie with an ID lanyard (no readable card). Nigerian, warm, professional, accurate dress. Two expressions each: calm at work; worried. (The Dr Adadevoh sheet is a reference for STYLE and the hospital setting only: these are different people with their own faces.)
+
+1906 · 1906_model_lagos-extras.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Background extras for Lagos, 2014, on one sheet, each figure drawn once standing three-quarter right and once walking: a businesswoman in a bright Ankara-print dress pulling a wheelie bag; an older man in a white agbada and cap; a student with a backpack; a market trader in a head wrap; two school children in neat uniforms; a man selling bottled water from a tray on his head. Warm, everyday, dignified and accurate. No logos or words. No expression heads needed.
+
+1907 · 1907_model_adadevoh-ppe.png  (model)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Costume variant of Dr Ameyo Adadevoh (exactly the face, hair and build of her REFERENCE model sheet): the same white coat with a disposable clear plastic apron over it, blue disposable gloves, a surgical mask hanging loose at her neck. Same four turnaround views. Right third: her hands in four glove states (bare; pulling one glove on; both gloved, palms out; peeling a glove off inside out). A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1908 · 1908_adadevoh_closeup_mouths.png  (mouths)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Ameyo Adadevoh, mouth chart, white coat, calm and kind. Cell 11 is a very small, tired, kind smile. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1909 · 1909_igonoh_closeup_mouths.png  (mouths)
+    Reference: your saved image 1901 model sheet
+    Dr Ada Igonoh, mouth chart, white coat and stethoscope. Cell 11 is a small reassuring smile.
+
+1910 · 1910_adadevoh_34R_idle_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Standing idle: calm, upright, hands loosely in her coat pockets, one slow blink, a small breath. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1911 · 1911_adadevoh_34R_talk-calm_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Talking loop: calm, quick, clear, one hand making small precise gestures at waist height, the other holding a pen. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1912 · 1912_adadevoh_34R_listen_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Listening loop: head slightly bowed toward someone on her right, arms folded loosely, a small thoughtful nod. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1913 · 1913_adadevoh_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Walk cycle in place: one full stride, brisk and purposeful, coat tails swinging. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1914 · 1914_adadevoh_back_hand-on-door_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Seen FROM BEHIND: she stands in front of a closed door (do not draw the door) with one hand raised and laid flat on it at shoulder height; she doesn't move, only a slow breath in her shoulders and the coat settling. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1915 · 1915_adadevoh_34R-seated_phone-firm_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Seated at an unseen desk in an office chair (draw the chair), receiver to her ear, courteous and immovable: listens, shakes her head very slightly once, answers. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1916 · 1916_adadevoh_34R-seated_dial-calls_12f.png  (motion) [LOOP]
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Seated in her office chair (draw it), working fast: lifts a receiver (draw it), dials with one finger on an unseen keypad, speaks briefly, puts it down, lifts it again. Urgent but calm. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1917 · 1917_adadevoh_34R_read-chart_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Holding a patient's clipboard chart (draw it, no readable writing), she reads, flips the top page, reads again, and goes very still; her eyes lift slowly from the page. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1918 · 1918_adadevoh_34R-seated_read-result_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Seated in her office chair (draw it): takes a single printed page (draw it, lines only, no words) from someone to her right, reads it once, very still, then folds it neatly in half and sets it down. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1919 · 1919_adadevoh_34R_stop-palm_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Steps forward and raises one open palm, firm but polite, stopping people in front of her; then points down at a line on the floor. Holds. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1920 · 1920_adadevoh_34R_glove-on_12f.png  (motion)
+    Reference: your saved image 1907 model sheet
+    Pulls on a pair of blue disposable gloves (draw them), one then the other, snaps the cuff, flexes her fingers, eyes down on her hands. Wearing her plastic apron as in the costume sheet. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1921 · 1921_adadevoh_34R_gloves-off_12f.png  (motion)
+    Reference: your saved image 1907 model sheet
+    End of a long day: peels off her blue gloves (draw them) carefully inside out, one into the other, without touching the outside, and drops them into an unseen bin to her right. Tired, careful. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1922 · 1922_adadevoh_34R_check-sign_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Reaches up to a paper sign on an unseen door to her right, presses its tape corners flat one by one, and steps back to look at it. Quiet, thorough. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1923 · 1923_adadevoh_34R_kind-nod_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Tired at the end of the day, she notices someone small to her right watching her; she gives a tired, kind little nod and the smallest smile. Mouth closed. This is the last time we see her: warm and dignified. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1924 · 1924_adadevoh_34R_turn-back-to-door_12f.png  (motion)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    After a kind nod to someone on her right, she turns calmly back toward an unseen door on her left, one hand rising to rest on it. Ends facing away three-quarter. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1925 · 1925_adadevoh_closeup_no_12f.png  (closeup)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Close-up, night: she looks steadily at the viewer, calm; in frames 6-7 she says one short word (mouth opens slightly: "No."), then closes her mouth and holds the look, unmoved. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1926 · 1926_adadevoh_closeup_goes-still_12f.png  (closeup)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Close-up: reading a chart (just below the frame), she asks a question, hears the answer, and goes very still; her eyes narrow very slightly as she understands; one slow blink; calm returns. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1927 · 1927_adadevoh_closeup_phone-listen_12f.png  (closeup)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Close-up, a receiver at her ear (draw it): listening to someone important trying to persuade her; polite patience, a tiny breath out through the nose, eyes steady, not moved at all. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1928 · 1928_adadevoh_closeup_tired-kind_12f.png  (closeup)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing)
+    Close-up, warm dusk light: tired at the end of the day, she looks down at someone small, her face softens into a tired, kind nod. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes.
+
+1929 · 1929_igonoh_34R_idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 1901 model sheet
+    Dr Ada Igonoh (1901) standing idle holding a clipboard to her chest, one blink. Loop.
+
+1930 · 1930_igonoh_34R_report_12f.png  (motion)
+    Reference: your saved image 1901 model sheet
+    Dr Igonoh (1901) reports to someone on her right on the morning ward round: reading from her clipboard (draw it), looks up, worried, a small open-handed shrug. Mouth closed.
+
+1931 · 1931_igonoh_34R_talk_12f.png  (motion) [LOOP]
+    Reference: your saved image 1901 model sheet
+    Dr Igonoh (1901) talking loop, careful and a little worried, one hand moving. Mouth closed.
+
+1932 · 1932_igonoh_closeup_doubt_12f.png  (closeup)
+    Reference: your saved image 1901 model sheet
+    Close-up: Dr Igonoh (1901) looks at a chart below frame, then up at the viewer with a worried frown: it isn't working. Mouth closed.
+
+1933 · 1933_worker_34R-walk_carry-timber_12f.png  (motion) [LOOP]
+    Reference: your saved image 1902 model sheet
+    The maintenance worker (1902) walks in place carrying a long wooden plank (draw it) on his shoulder, steady.
+
+1934 · 1934_worker_34R_nail-barricade_12f.png  (motion) [LOOP]
+    Reference: your saved image 1902 model sheet
+    The maintenance worker (1902) hammers a nail into an unseen upright timber at chest height: three firm strokes with a claw hammer (draw it), checks it, takes another nail from his lips. Mouth closed. Loop.
+
+1935 · 1935_des_34R_hold-timber_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des holds a long timber plank (draw it) steady at chest height with both hands, braced, jaw set, without being asked, while someone hammers on his right; small judders on each hammer stroke. Loop.
+
+1936 · 1936_des_34R_hinge-search_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des runs his fingertips down the edge of an unseen glass sliding door to his right looking for hinges, bends to check low, straightens up, deeply troubled: there are none.
+
+1937 · 1937_des_34R_hammer-still_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des stands holding a hammer (draw it) lowered at his side, very still, looking at a door on his right; a slow understanding nod ("That's what a door's for"). Mouth closed.
+
+1938 · 1938_jayden_34R_lower-hat_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden reaches up gently to someone taller on his right and lowers a hat away from that person's face (draw only Jayden and the hat brim in his hand), kind, a small reassuring look.
+
+1939 · 1939_jayden_34R-seated_read-newspaper_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden sitting on an airport seat (draw the seat) reading a folded newspaper (draw it, columns of grey lines, no words), turns a page, stops, lowers it thoughtfully.
+
+1940 · 1940_jayden_34R_kettle_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden fills an electric kettle (draw it, no brand) at a tap, sets it down to his right and flicks it on, then, without quite deciding to, takes two mugs (draw them) down from an unseen shelf and sets them side by side.
+
+1941 · 1941_jayden_closeup_mum-face_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden watching a doctor make a decision off-screen to his right; his eyes widen slightly, then soften with quiet recognition ("my mum does that face"). Mouth closed.
+
+1942 · 1942_jayden_closeup_shes-the-door_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden looking out of a window at a huge city, the light on his face; his jaw tightens, he swallows, quiet and moved. Mouth closed.
+
+1943 · 1943_beryl_34R-fly_fly-thank-you_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl flying through a doorway: mid-flight she bobs her head in a quick polite little bow to the door as she passes ("thank you"), then flies on.
+
+1944 · 1944_beryl_34R-perch_perch-still_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched on a doorframe, very still and quiet, feathers smooth and flat, eyes lowered; only a tiny breath. No laugh. Loop.
+
+1945 · 1945_mate_34R_ask-carefully_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate holds her notebook to her chest with both hands and leans down a little toward someone to her right, eyes very careful and serious, leaves held still: asking an important question.
+
+1946 · 1946_mate_34R_rub-branch_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Mate rubs her own arm-branch with her other hand, absent-mindedly, and glances down at one leaf that has a small brown spot; then lifts her eyes, polite, as if nothing is wrong.
+
+1947 · 1947_mate_closeup_flower-closes_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up of Mate's eyes and canopy: her single open white blossom closes very slowly, petal by petal, while her eyes stay on someone off-screen to her right. Very quiet.
+
+1948 · 1948_craig_34R_wedge-in-tin_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig sitting with his mint tin open (draw it) holds a small wooden wedge (draw it) in his paw, looks at it for a long moment, places it in the tin, closes the lid (click).
+
+1949 · 1949_patient_back_helped-to-car_12f.png  (motion) [LOOP]
+    Reference: your saved image 1904 model sheet, your saved image 1905 model sheet
+    Seen FROM BEHIND only, at a distance: the patient (1904, back view only, never his face) leans on a protocol officer in a dark suit (1905) and the two walk slowly away to the right, as if toward a car. Walk in place.
+
+1950 · 1950_patient_wide_shadow-under-door_12f.png  (motion) [LOOP]
+    Reference: your saved image 1904 model sheet
+    ONLY the shadow shapes of the patient (1904) as they fall through the gap under a closed door: a thin flat strip of warm light, and the dark shadows of two feet shifting, pacing a step, stopping. Draw just the light strip and shadows on transparent. Loop.
+
+1951 · 1951_nurse_34R-walk_carry-sample_12f.png  (motion) [LOOP]
+    Reference: your saved image 1905 model sheet
+    The young male nurse (1905) in blue gloves walks in place carrying a small sealed sample tube in a clear plastic bag (draw it) held carefully away from his body.
+
+1952 · 1952_colleague_34R_bring-printout_12f.png  (motion)
+    Reference: your saved image 1905 model sheet
+    The doctor colleague (1905) walks in from the left holding a single printed page (draw it, no words), stops, and holds it out to someone seated on his right, grave.
+
+1953 · 1953_group_wide_travellers-pass_12f.png  (motion) [LOOP]
+    Reference: your saved image 1906 model sheet
+    Group of airport travellers (the extras sheet 1906) walking past in place in a loose line, wheelie bags rolling, one checking a phone. Loop.
+
+1954 · 1954_group_wide_tracers-door_12f.png  (motion)
+    Reference: your saved image 1903 model sheet
+    Group: two contact tracers (1903) at an unseen front door on their right: one knocks, waits, then raises the infrared thermometer (draw it) toward someone's forehead at the door; the other writes on a clipboard (draw it).
+
+1955 · 1955_tracer_34R_temp-check_12f.png  (motion)
+    Reference: your saved image 1903 model sheet
+    The young woman tracer (1903) raises a handheld infrared thermometer (draw it) and points it carefully at the forehead of someone unseen on her right, reads it, smiles kindly, lowers it.
+
+1956 · 1956_tracer_34R-ride_okada-ride_12f.png  (motion) [LOOP]
+    Reference: your saved image 1903 model sheet
+    The okada rider (1903) riding a small motorbike (draw a plain unbranded motorbike) with a tracer in a vest sitting behind him, in place, wind in their clothes. Loop.
+
+1957 · 1957_group_wide_ops-room-phones_12f.png  (motion) [LOOP]
+    Reference: your saved image 1903 model sheet, your saved image 1905 model sheet
+    Group of three responders at desks in an operations room (draw the desks and phones simply): one on a phone, one typing, one standing to pin a card onto an unseen wall. Busy, focused. Loop.
+
+1958 · 1958_group_wide_street-life_12f.png  (motion) [LOOP]
+    Reference: your saved image 1906 model sheet
+    Group of ordinary Lagosians (the extras sheet 1906) going about their day, in place: the water seller walks with his tray on his head, the two school children skip past, the market trader waves. Bright and ordinary. Loop.
+
+1959 · 1959_group_back_crew-at-window_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group: the whole crew seen FROM BEHIND, standing at an unseen window looking out at a city: Des, Mate, Jayden, Craig sitting, Beryl on Jayden's shoulder; very still, a small breath, Des slowly takes off his hat. Loop.
+
+1960 · 1960_group_back_crew-doorway-still_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Group: the whole crew from behind, standing in a doorway looking into an empty room (not drawn), nobody stepping in; Des holds his hat in both hands; Mate's leaves hang; Beryl perched on Jayden's shoulder; Craig sitting. Silent, almost still. Loop.
+
+1961 · 1961_ebola_34R_thread-drift_12f.png  (motion) [LOOP]
+    Reference: the saved image 1106_model_ebola.png in the folder JOB 11 (make that job's item first if it is missing)
+    The Ebola virus (exactly as its REFERENCE model sheet: a long pale thread curled like a shepherd's crook) drifting slowly through liquid, curling and uncurling, silent and eerie. Loop. Restrained, not silly.
+
+1962 · 1962_ebola_34R_slip-inside_12f.png  (motion)
+    Reference: the saved image 1106_model_ebola.png in the folder JOB 11 (make that job's item first if it is missing), the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    The Ebola thread (REFERENCE) glides up to a big round guard cell (a macrophage as in the immune-cast REFERENCE), touches its surface, and slips smoothly inside it until it vanishes. Quiet, unsettling.
+
+1963 · 1963_macrophage_34R_go-quiet_12f.png  (motion)
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    A macrophage guard cell (as in the immune-cast REFERENCE) on alert, looking around; something hidden inside it makes it falter: its eyes go glassy and heavy-lidded, its colour dulls, it sags and goes quiet. Not gruesome.
+
+1964 · 1964_bg_fcmc-corridor-night.png  (bg)
+    Reference: the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The hospital's upstairs corridor at night, July 2014 (same hospital as the reference): cool fluorescent strip lights (the one motivated light, slightly flickery), cream walls, a speckled terrazzo floor, a closed wooden patient-room door at the right with a blank white paper sign taped on it, a nurses' station with an old corded phone in the background. Quiet, tense. Clear floor in the lower middle.
+
+1965 · 1965_bg_fcmc-corridor-day.png  (bg)
+    Reference: your saved image 1964 (fcmc-corridor-night), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    EXACTLY the same corridor and framing as the night corridor (its reference), on a bright morning: daylight through a window at the far end is the main light; the patient-room door closed with its paper sign; no barricade yet. Ordinary and calm.
+
+1966 · 1966_bg_fcmc-corridor-barricade.png  (bg)
+    Reference: your saved image 1965 (fcmc-corridor-day)
+    EXACTLY the same corridor and framing as the day corridor (its reference), day, but a rough wooden barricade of new planks now stands across the corridor in front of the patient's door (waist-high rails nailed to uprights), and a line of tape runs across the floor in the foreground. Makeshift, serious.
+
+1967 · 1967_bg_fcmc-corridor-dusk.png  (bg)
+    Reference: your saved image 1966 (fcmc-corridor-barricade)
+    EXACTLY the same corridor and framing as the barricade corridor (its reference, with the barricade and tape line), at dusk: warm orange low sun through the far window, the strip lights just coming on, long shadows. Quiet, the end of a long day.
+
+1968 · 1968_bg_fcmc-door-closeup-night.png  (bg)
+    Reference: your saved image 1964 (fcmc-corridor-night)
+    Close insert of the patient-room door at night: plain painted wooden door with a metal lever handle, a blank paper sign taped at eye level, a thin strip of warm light along the gap under the door. Cool corridor light. Room for a hand to rest flat on the door.
+
+1969 · 1969_bg_fcmc-nurses-station-night.png  (bg)
+    Reference: your saved image 1964 (fcmc-corridor-night)
+    Reverse angle of the night corridor: the nurses' station desk with an old corded phone, a folder rack, a desk lamp (motivated light), a wall clock (no numbers visible), a plant; the corridor runs away behind it. No people.
+
+1970 · 1970_bg_fcmc-corridor-reverse-barricade.png  (bg)
+    Reference: your saved image 1966 (fcmc-corridor-barricade)
+    Reverse angle by day: standing behind the barricade near the patient's door, looking back down the corridor toward the tape line on the floor and the nurses' station. Clear floor beyond the tape line where the crew can stand.
+
+1971 · 1971_bg_fcmc-waiting-area.png  (bg)
+    Reference: the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The hospital's ground-floor waiting area, morning, 2014: white walls, rows of joined plastic chairs, a standing electric fan, a reception counter, a framed group photo on the wall (its picture soft and indistinct), potted plants, morning light through louvred windows. Clean and ordinary.
+
+1972 · 1972_bg_fcmc-ward-doorway.png  (bg)
+    Reference: your saved image 1971 (fcmc-waiting-area), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Looking through an open doorway from the waiting area into a ward corridor where the morning ward round happens: a chart trolley, a hand-wash basin on the wall, a closed patient door down the corridor. Daylight. Clear floor in the doorway foreground.
+
+1973 · 1973_bg_adadevoh-office-day.png  (bg)
+    Reference: the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Dr Adadevoh's office, July 2014: a wooden desk with neat stacks of files, an old corded desk phone, a desktop computer, a framed certificate (blank), a bookshelf of medical books, a coat hook by the door, and a big window behind the desk over the busy Obalende streets (yellow minibuses, motorbikes, market umbrellas). Afternoon sun through the window is the light. Calm, busy, lived-in.
+
+1974 · 1974_bg_adadevoh-office-window.png  (bg)
+    Reference: your saved image 1973 (adadevoh-office-day)
+    Reverse angle: from inside the office looking out of the big window over Obalende, Lagos Island, 2014: crowded streets, yellow danfo minibuses, okada motorbikes, market stalls, rooftops and water tanks stretching away, the lagoon glinting far off. Late afternoon haze. The window frame and sill in the foreground.
+
+1975 · 1975_bg_adadevoh-office-empty.png  (bg)
+    Reference: your saved image 1973 (adadevoh-office-day)
+    EXACTLY the same office and framing as the office by day (its reference), but empty and still on an August morning: cooler pale light, the desk tidied, the phone silent, her white coat hanging alone on the hook by the door, the chair pushed in. No people. Quiet and respectful, not dark.
+
+1976 · 1976_bg_office-coat-hook-closeup.png  (bg)
+    Reference: your saved image 1975 (adadevoh-office-empty)
+    Close insert: a white doctor's coat hanging on a simple wall hook beside the office door, soft morning light from the side, the door frame edge. Still and dignified.
+
+1977 · 1977_bg_ops-room.png  (bg)
+    Reference: the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The Lagos Ebola emergency operations room, August 2014: a converted office with rows of desks, laptops, phones and charging cables, a big wall covered in rows of small blank cards and a large map of Lagos (no labels), two wall screens showing blank charts, fluorescent light, a whiteboard with no writing. Busy, improvised, determined. Clear floor in the lower middle.
+
+1978 · 1978_bg_ops-map-wall-closeup.png  (bg)
+    Reference: your saved image 1977 (ops-room)
+    Close insert of the operations-room wall: a large unlabelled street map of Lagos with coloured pins and string lines between them, one long string running off the edge of the map (toward Port Harcourt), rows of small blank cards beside it. Even office light.
+
+1979 · 1979_bg_lagos-street-tracers.png  (bg)
+    Reference: your saved image 1974 (adadevoh-office-window)
+    A residential street in Lagos, August 2014, morning: two-storey houses with painted walls and iron gates, a corner kiosk, a parked motorbike, washing on a balcony, a gutter and a puddle, palm trees. Hot, hazy light. Clear road in the lower middle.
+
+1980 · 1980_bg_lagos-street-ebola-free.png  (bg)
+    Reference: your saved image 1974 (adadevoh-office-window)
+    A bright, busy Lagos market street, 20 October 2014: colourful umbrellas over stalls of fruit and fabric, yellow danfo buses, okadas, a school gate, overhead cables, a clear blue sky. Joyful and completely ordinary. Clear pavement in the lower middle.
+
+1981 · 1981_bg_airport-arrivals-hall.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The arrivals hall at Murtala Muhammed International Airport, Lagos, July 2014, evening: polished floor, rows of metal seats, a big blank arrivals board on the wall (no letters), glass automatic sliding doors at the right with the dark forecourt beyond, ceiling lights. Busy-looking but empty of people. Clear floor in the lower middle.
+
+1982 · 1982_bg_airport-sliding-doors-closeup.png  (bg)
+    Reference: your saved image 1981 (airport-arrivals-hall)
+    Close insert of the airport's glass automatic sliding doors (two glass panels, metal frames, a sensor box above, no hinges anywhere), slightly parted; beyond them the night forecourt under sodium street lights, palm trees, and far off at the kerb a dark unbadged saloon car waiting with its rear door open (no people). Clear floor in front.
+
+1983 · 1983_bg_jayden-kitchen-night.png  (bg)
+    Reference: the saved image 1007_bg_jayden-house.png in the folder JOB 10 (make that job's item first if it is missing), REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Jayden's family kitchen in Gumbowie at night: a modest country kitchen, laminate benchtop, an electric kettle, a mug tree, a fridge with kids' drawings (no words), a window onto the dark yard, one warm pendant light over the bench. Homely and a little quiet. Clear floor in the lower middle.
+
+1984 · 1984_bg_micro-sample-tube.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    Microscopic world inside a drop of blood in a sealed sample tube: curved glass walls glinting at the edges, red blood cells floating like soft red discs, pale plasma, a cold lab light from above. Eerie and quiet. No germs drawn.
+
+1985 · 1985_bg_micro-guard-post.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Microscopic world: the body's alarm post in a bloodstream, drawn as a little watchtower of soft tissue with a bell at the top and the doorway of a big guard cell's home at its base, warm red channels around it. The bell is silent. No characters.
+
+1986 · 1986_bg_micro-glove-handle.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    Microscopic world: the surface of a blue disposable glove as a smooth blue landscape meeting the shining metal of a door handle like a cliff; tiny droplets on the metal; a clean, bright light. Shows how touch carries germs. No germs drawn.
+
+1987 · 1987_bg_micro-contact-web.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    An abstract dark-blue night space for a science beat: very faint glowing lines of Lagos streets far below, like a map seen from the sky, with empty space above for a web of tiny lights (added in code). Calm, starry, hopeful.
+
+1988 · 1988_fg_barricade-front.png  (fg)
+    Reference: your saved image 1966 (fcmc-corridor-barricade)
+    Foreground: the rough wooden barricade (new planks, waist-high rails nailed to two uprights, nail heads) across the full width of the bottom third of the frame, seen from the crew's side, slightly out of focus.
+
+1989 · 1989_fg_office-doorframe.png  (fg)
+    Reference: your saved image 1973 (adadevoh-office-day)
+    Foreground: the left and right edges of a painted office doorframe (cream wood, a light switch on the right edge), framing the view in from the corridor; everything in the middle transparent.
+
+1990 · 1990_fg_lagos-traffic.png  (fg)
+    Reference: your saved image 1979 (lagos-street-tracers)
+    Foreground: yellow danfo minibuses and an okada motorbike passing along the bottom edge (blurred with movement, no faces), unbranded.
+
+1991 · 1991_prop_wooden-barricade.png  (prop)
+    Reference: your saved image 1966 (fcmc-corridor-barricade)
+    The makeshift wooden barricade on its own: two uprights and three rough new planks nailed across, fresh nail heads, a hammer mark or two. Seen three-quarter.
+
+1992 · 1992_prop_result-printout.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A single printed sheet of paper with grey lines of type (no readable words), folded once down the middle and slightly opened.
+
+1993 · 1993_prop_wooden-wedge.png  (prop)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    A small triangular wooden wedge, an offcut of new pale timber, a little rough at one end: small enough to fit in a mint tin.
+
+1994 · 1994_prop_sample-bag.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A small sealed blood sample tube with a coloured cap inside a clear sealed plastic specimen bag, no labels or symbols.
+
+1995 · 1995_prop_blue-gloves.png  (prop)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    A pair of blue disposable nitrile gloves, one lying flat, one half inside out.
+
+1996 · 1996_prop_koala-arrivals-board.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The show's sleepy koala cameo: a small grey koala curled up fast asleep, eyes shut, lying flat along the top edge of a thin black arrivals-board frame (draw just a short section of the board's top edge). Never awake.
+
+1997 · 1997_art_thumb-ep9-she-said-no.png  (art)
+    Reference: the saved image 1208_model_adadevoh.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), your saved image 1964 (fcmc-corridor-night)
+    Thumbnail key art A: Dr Ameyo Adadevoh (exactly as in her model sheet, warm, calm and dignified, never a caricature) standing in front of a closed hospital door in a night corridor, one hand resting on it, looking steadily at the viewer; Mate small and watchful beside her, notebook held to her chest. One cool strip light above. Leave the LEFT THIRD empty and dark for words. (For Kyle's sign-off on likeness.)
+
+1998 · 1998_art_thumb-ep9-the-door.png  (art)
+    Reference: your saved image 1964 (fcmc-corridor-night), your saved image 1966 (fcmc-corridor-barricade)
+    Thumbnail key art B: a closed hospital door at night filling the centre, a thin line of light under it, a rough wooden barricade across it, and a single gloved hand pressed flat on the door. Stark and simple, readable at phone size. Leave the TOP THIRD empty for words. No faces.

@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1016,
+  "who": "mary",
+  "action": "cook-stir",
+  "view": "34R",
+  "loop": true,
+  "desc": "Typhoid Mary (your saved 1015 model sheet) stirring a big pot on an unseen stove at waist height to her right, tasting from the spoon, satisfied. Loop."
+ },
+ {
+  "n": 1017,
+  "who": "mary",
+  "action": "indignant",
+  "view": "34R",
+  "loop": false,
+  "desc": "Typhoid Mary (1015) folds her arms, chin up, utterly indignant ('I've never been sick a day in my life')."
+ },
+ {
+  "n": 1018,
+  "who": "mary",
+  "action": "serve-plate",
+  "view": "34R",
+  "loop": false,
+  "desc": "Typhoid Mary (1015) holds out a plate of food (draw it) to someone on her right with a proud smile."
+ },
+ {
+  "n": 1019,
+  "who": "val",
+  "action": "bowl",
+  "view": "34R",
+  "loop": false,
+  "desc": "Val the bowls president (1014) bends and rolls a bowl along the ground to her right with perfect technique, holds the follow-through, watches it."
+ },
+ {
+  "n": 1020,
+  "who": "kevin",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Kevin (1014) standing idle, leaning on a walking stick, kindly, one slow blink. Loop."
+ },
+ {
+  "n": 1021,
+  "who": "sharon",
+  "action": "laugh",
+  "view": "34R",
+  "loop": false,
+  "desc": "Sharon (1014) in her apron throws her head back in a big warm laugh, hand on her chest."
+ },
+ {
+  "n": 1022,
+  "who": "mele",
+  "action": "check-patient",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Mele Moala (1012) listens with her stethoscope to an unseen patient's chest at her right, frowning, then nods."
+ },
+ {
+  "n": 1023,
+  "who": "mele",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Mele Moala (1012) talking loop, calm and clear, one hand gesturing. Mouth closed."
+ },
+ {
+  "n": 1024,
+  "who": "group",
+  "action": "bowls-sick",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group: three bowls club regulars (1014) sitting at a laminex table looking unwell: pale, one clutching his stomach, one fanning herself, one resting her head on her hand. Gentle, comic, never gross."
+ }
+]

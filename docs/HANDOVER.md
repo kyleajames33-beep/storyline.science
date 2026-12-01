@@ -109,10 +109,24 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   659-681, JOB 07, 08, 09 (still none of 07-09 in Drive at 09:50).
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
+  **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
+  clinic, Jayden's house, shed interior, yard dawn/rain/night; Jayden's mum and dad, three bowls regulars, Typhoid Mary
+  model sheets and actions; Ep3 thumbnail), JOB 11 germs & immune cast (1101-1126: model sheets for Strep (finale boss),
+  Vibrio, Typhi, anthrax, smallpox/cowpox, Ebola, Penicillium (hero), immune cells; actions; micro-world plates),
+  JOB 12 Season 1 heroes & places (1201-1220: Pasteur, Koch, Florey, the Oxford team, Albert Alexander, Fleming, smallpox
+  hunters incl. Ali Maow Maalin, Dr Adadevoh; their labs/wards/places; key props). All in `4 · Motion library`.
+  These were chosen because they don't depend on unwritten scripts. Names proposed by Claude (not yet Kyle's):
+  Jayden's parents Dr Mele and Sione Moala; bowls regulars Val, Kevin, Sharon.
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
   `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
   `*_model_*.png` are cut by hand (`cut_parts.py`). bg → `add_plate.py`; fg/prop → `public/sets/fg/`, `public/props/`;
   art → `docs/art/`. Ep3 is a draft script, so its sheets may need redoing after the table read.
+- **JOB 13-22 queued (2026-12-01 ~10:30), 982 images:** one job per episode from the beat sheets (13 Ep3 Typhoid
+  Mary, 14 Ep4 Jenner, 15 Ep5 Pasteur, 16 Ep6 Two Hinges, 17 Ep7 Florey, 18 Ep8 smallpox, 19 Ep9 Ebola, 20 Ep10 finale),
+  21 crew library part 3, 22 Ep1/Ep2 extra coverage. Items live as data in `docs/prompts/items/jobNN.json` (rendered by
+  `chatgpt_jobs.py`). Their reference images are in ONE Drive folder, `4 · Motion library / 0 · Shared references`
+  (64 files), not copied per job; cross-job references name the other job's folder, so JOB 09-12 must finish first.
+  Codex round 3 prompts: `docs/prompts/codex-round3.md`.
 - **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
   live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
   lying, and leaning runs: `semmelweis/run` is 0.78).
