@@ -55,6 +55,11 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   - Good word families: -ough (rough, though, through, cough, bough), silent letters (sword, knife, knee, island),
     great/steak vs streak, wind/wind, read/read, tear/tear, lead/lead.
   - Visual: a leaf droops when the rule fails; the notebook page is a shot in itself.
+- **Mate narrates (Decided 2026-12-02, Kyle):** her report doubles as the show's narrator. Instead of silent
+  captions, Mate reads facts aloud in voice-over, bright and over-enunciated ("Report, entry two. London. Eighteen
+  fifty-four."). **Now and then (not every episode)** the narration gets interrupted: hard cut to the real scene, a crew
+  member cuts in ("Oi, Mate. Who are you talking to?"), she says "One moment, Jayden," and we cut back as she carries on,
+  slightly quieter. Short on-screen cards stay only for dates and places; science labels stay small.
 - Intelligent but gullible; believes everything Des tells her. Secret (Decided earlier): her planet is dying and the
   report is really a scouting mission.
 - **Her planet and what the report is really asking (Decided 2026-12-01, Kyle by voice):**

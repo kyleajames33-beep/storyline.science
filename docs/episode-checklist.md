@@ -30,6 +30,12 @@ Simpsons (density), South Park (story logic), plus how learning works best. Our 
 - [ ] The koala cameo, and one season clue (`docs/season-clues.md`).
 - [ ] Running gags pay off within the episode (Des's peg comes off at the truth).
 
+## Narration
+- [ ] Facts are spoken by Mate in voice-over (her report), not shown as silent captions. Short cards only for dates
+      and places.
+- [ ] At most one narration interruption per episode (a crew member cuts in, "One moment, Jayden"), and not in every
+      episode.
+
 ## Comedy (ours)
 - [ ] Every line passes the humour-guide test: a real person would say it, it's funny from character, kind underneath.
 - [ ] Jayden's look to camera: 3 times at most.

@@ -1,6 +1,6 @@
 # Germ Wars · Episode 2 · John Snow — production file
 
-Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2.1** (2026-12-02: cholera-belt sight gag, background quack remedies, map as scoreboard, classroom pause point, Lizzie's loop closed; 2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
+Run through the 12-role playbook (`docs/team-playbook.md`). Status: **script v2.2** (2026-12-02: Mate narrates instead of silent captions, cold open and Act 7 with Jayden interrupting; v2.1: cholera-belt sight gag, background quack remedies, map as scoreboard, classroom pause point, Lizzie's loop closed; 2026-12-01: map-detective genre, Craig the quiet sleuth, humour pass, Typhoid Mary tease), for a voice table read.
 
 **Series premise:** Mate's report on humanity's greatest moments (entry two). Her secret (dying planet) stays hidden; the RECOMMENDATION box stays blank.
 
@@ -124,8 +124,10 @@ make the decision"):**
 
 ### COLD OPEN (0:00–0:30)
 *London, 1854. A narrow Soho street at dawn, thick yellow fog. A girl of about ten, LIZZIE, works the long iron
-handle of a street pump. Water gushes into her bucket. She cups a hand and drinks.*
-**CAPTION:** In 1854, this was the most dangerous thing on the street.
+handle of a street pump. Water gushes into her bucket.*
+**LIZZIE'S MUM:** (O.S., from an upstairs window) Best water in Soho, love! Bring us up a jug!
+**MATE (V.O.):** (bright, over-enunciated, reading from her report) Report, entry two. London. Eighteen fifty-four.
+On this street, the most dangerous thing… *(Lizzie cups a hand and drinks)* …was a drink of water.
 *A shutter bangs. A cart rolls past, piled with something under a sheet.*
 *Title card: GERM WARS — "Take the Handle Off"*
 
@@ -297,9 +299,13 @@ most, into the well. The commas swim with it.*
 ### ACT 7 · THE STINK (7:10–7:40)
 *Montage. London, 1858, a blazing summer. The Thames so foul that Parliament hangs lime-soaked curtains over its
 windows. Workers dig enormous brick tunnels under the city.*
-**CAPTION:** In 1858, London stank so badly that Parliament built new sewers to get rid of the smell.
-**CAPTION:** The sewers carried the waste away from the drinking water. Cholera stopped coming back to the parts of
-London they reached.
+**MATE (V.O.):** In eighteen fifty-eight, London smelled so terrible that Parliament—
+*Hard cut: the pod. Mate at her notebook, mid-sentence. Jayden leaning over her shoulder, eating an apple.*
+**JAYDEN:** Oi, Mate. Who are you talking to?
+**MATE:** (politely) One moment, Jayden.
+*Hard cut back to the montage.*
+**MATE (V.O.):** (slightly quieter) …that Parliament built new sewers, to get rid of the smell. The sewers carried the
+waste away from the drinking water. And cholera stopped coming back to the parts of London they reached.
 *On the riverbank, Mate looks at the filthy Thames. A leaf on her branch curls in.*
 **MATE:** (half to herself) All this water. And they made it poison. At home we would… (she stops) …The brochure
 had a lot of rivers.

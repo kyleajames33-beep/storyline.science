@@ -104,7 +104,7 @@ v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs th
 *Vienna General Hospital, 1847. Night. A young mother, ANNA, heavily pregnant, is being wheeled toward a door marked CLINIC 1. She grabs the nurse's arm.*
 **ANNA:** Not that one. Please. The other one.
 *The door closes behind her.*
-**CAPTION:** In 1847, women would rather give birth in the street than in this ward.
+**MATE (V.O.):** (bright, over-enunciated, reading from her report) Report, entry one. Vienna. Eighteen forty-seven. In this hospital, women would rather give birth in the street… than in this ward.
 *Title card: GERM WARS — "Wash Your Hands"*
 
 ### ACT 1 · THE SHED (0:30–1:00)
