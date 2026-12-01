@@ -6,7 +6,7 @@ folder = sys.argv[1]
 # loop flags from every motion list (ep1-motion-list.json, job04-list.json, ...)
 loops = {(i['who'], i['action']): i['loop'] for f in sorted(glob.glob('docs/motion/*-list.json')) for i in json.load(open(f))}
 for f in sorted(os.listdir(folder)):
-    m = re.match(r'(\d{3,4})_([a-z]+)_([\w-]+?)_([a-z0-9-]+)_12f\.png$', f)
+    m = re.match(r'(\d{3,4})_([a-z-]+)_([\w-]+?)_([a-z0-9-]+)_12f\.png$', f)
     if not m: continue
     n, who, view, action = m.groups()
     base = action
