@@ -22,6 +22,9 @@ import {Ep1Shed, EP1_SHED_FRAMES} from './scenes/Ep1Shed';
 import {BEATS, ScienceReel} from './science/Beats';
 import {Ep1Library, EP1_LIBRARY_FPS, EP1_LIBRARY_FRAMES} from './scenes/ep1/Ep1Library';
 import {Ep2Library, EP2_LIBRARY_FPS, EP2_LIBRARY_FRAMES} from './scenes/ep2/Ep2Library';
+import {EpisodeAnimatic} from './scenes/animatic/EpisodeAnimatic';
+import {animaticEpisodes} from './scenes/animatic/episodes';
+import {ANIMATIC_FPS} from './scenes/animatic/shots';
 import {Ep1Full, EP1_FULL_FRAMES} from './scenes/ep1/Ep1Full';
 import {GermWarsTitle, BerylSting} from './brand/TitleCard';
 import {ReportEp1, ReportEp2, reportDuration, EP1_REPORT, EP2_REPORT} from './brand/Report';
@@ -74,6 +77,10 @@ export const Root: React.FC = () => (
   <Composition id="ShortsReel" component={ShortsReel} durationInFrames={SHORTS_REEL_FRAMES} {...SHORT_FORMAT} />
   <Composition id="Ep1Library" component={Ep1Library} durationInFrames={EP1_LIBRARY_FRAMES} fps={EP1_LIBRARY_FPS} width={1920} height={1080} />
   <Composition id="Ep2Library" component={Ep2Library} durationInFrames={EP2_LIBRARY_FRAMES} fps={EP2_LIBRARY_FPS} width={1920} height={1080} />
+  {animaticEpisodes.map(({id, shots, durationInFrames}) => (
+    <Composition key={id} id={id} component={EpisodeAnimatic} defaultProps={{shots}}
+      durationInFrames={durationInFrames} fps={ANIMATIC_FPS} width={1920} height={1080} />
+  ))}
   <Composition id="Ep1Full" component={Ep1Full} durationInFrames={EP1_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
   {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}

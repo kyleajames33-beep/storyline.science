@@ -1,0 +1,276 @@
+import {actor, prop, scene, type Shot} from '../animatic/shots';
+
+export const ep09Shots: Shot[] = [
+  ...scene("COLD OPEN: THE DOOR", 0, 25, [
+    {at: 0,
+      stage: {
+        plate: "fcmc-door-closeup-night", description: "Adadevoh puts her hand on the isolation-room door.",
+        actions: [actor("adadevoh/hand-on-door", 960, 930, 490)],
+      },
+    },
+    {at: 6,
+      stage: {
+        plate: "fcmc-corridor-night", description: "Adadevoh refuses to let the patient leave.",
+        actions: [actor("adadevoh/no-cu", 960, 880, 690, false, 0, false)],
+      },
+      lines: [["DR ADADEVOH", "No."], ["", "Lagos, Nigeria. July 2014."]],
+    },
+    {at: 17,
+      stage: {
+        plate: "fcmc-nurses-station-night", description: "The hospital goes on working as the outbreak arrives.",
+        actions: [actor("adadevoh/phone-firm", 980, 940, 440)],
+      },
+      lines: [["", "The deadliest Ebola outbreak in history had just arrived in Africa's biggest city."]],
+    },
+  ]),
+  ...scene("Title", 25, 30, [
+    {at: 0,
+      title: "The Door",
+    },
+  ]),
+  ...scene("ARRIVALS", 30, 80, [
+    {at: 0,
+      stage: {
+        plate: "airport-arrivals-hall", description: "Passengers pass through the terminal.",
+        actions: [actor("group/travellers-pass", 1330, 913, 415, true), actor("beryl/fly-thank-you", 520, 820, 420, false, 1, false)],
+      },
+    },
+    {at: 13,
+      stage: {
+        plate: "airport-sliding-doors-closeup", description: "Des looks for a hinge. Mate writes about the doors.",
+        actions: [actor("des/hinge-search", 640), actor("mate/writing", 1250, 934, 380, true)],
+      },
+      lines: [["DES", "No hinges, Mate. No hinges at all."], ["MATE", "Report, entry nine. Doors here are… shy."]],
+    },
+    {at: 29,
+      stage: {
+        plate: "airport-arrivals-hall", description: "Jayden dates the visit from a discarded newspaper.",
+        actions: [actor("jayden/read-newspaper", 645, 914, 325, false, 0, false), actor("patient/helped-to-car", 1360, 867, 303)],
+      },
+      lines: [["JAYDEN", "July twenty-fourteen."], ["JAYDEN", "Mum was still training."]],
+    },
+  ]),
+  ...scene("NOT MALARIA", 80, 140, [
+    {at: 0,
+      stage: {
+        plate: "fcmc-waiting-area", description: "The crew wait as staff discuss the new patient.",
+        actions: [actor("group/crew-at-window", 960, 933, 500)],
+      },
+    },
+    {at: 14,
+      stage: {
+        plate: "fcmc-ward-doorway", description: "Igonoh reports the man's account and Adadevoh orders a test.",
+        actions: [actor("igonoh/report", 635), actor("adadevoh/read-chart", 1270, 934, 380, true)],
+      },
+      lines: [["DR IGONOH", "He says it's malaria. He says he's had no contact with Ebola."], ["DR ADADEVOH", "He came from Monrovia. We test him."]],
+    },
+    {at: 33,
+      stage: {
+        plate: "fcmc-corridor-day", description: "Jayden recognises the look on the doctor's face.",
+        actions: [actor("jayden/mum-face-cu", 960, 880, 690, false, 0, false)],
+      },
+      lines: [["JAYDEN", "My mum does that face."]],
+    },
+    {at: 47,
+      stage: {
+        plate: "fcmc-waiting-area", description: "A nurse carries away the sample.",
+        actions: [actor("nurse/carry-sample", 600, 920, 375, false, 0, true, {x: 1060, seconds: 5})],
+      },
+    },
+  ]),
+  ...scene("SCIENCE BEAT 1: THE THREAD", 140, 170, [
+    {at: 0,
+      stage: {
+        plate: "micro-sample-tube", description: "A thread-shaped virus drifts in the blood sample.",
+        actions: [actor("ebola/thread-drift", 960, 840, 470, false, 0, false)],
+      },
+      lines: [["", "Ebola virus. It hides inside the body's own guards."]],
+    },
+    {at: 12,
+      stage: {
+        plate: "micro-guard-post", description: "The virus slips inside one of the body's guards.",
+        actions: [actor("ebola/slip-inside", 625, 790, 400, false, 0, false), actor("macrophage/go-quiet", 1290, 831, 423, true, 2, false)],
+      },
+      lines: [["MATE", "Small villain. Attacks the ones who warn the others."]],
+    },
+  ]),
+  ...scene("THE BARRICADE", 170, 240, [
+    {at: 0,
+      stage: {
+        plate: "fcmc-ward-doorway", description: "The patient asks to leave and his shadow crosses the doorway.",
+        actions: [actor("patient/shadow-under-door", 960, 900, 570, false, 0, false)],
+      },
+      lines: [["PATIENT", "I have a meeting. I have to go."]],
+    },
+    {at: 14,
+      stage: {
+        plate: "fcmc-corridor-day", description: "A worker brings timber. Des holds it steady.",
+        actions: [actor("worker/carry-timber", 600, 930, 385, false, 0, true, {x: 810, seconds: 4}), actor("des/hold-timber", 1320, 934, 380, true)],
+      },
+    },
+    {at: 29,
+      stage: {
+        plate: "fcmc-corridor-reverse-barricade", description: "Mate asks what happens to a sick stranger.",
+        actions: [actor("mate/ask-carefully", 645), actor("adadevoh/glove-on", 1270, 934, 380, true)],
+      },
+      lines: [["MATE", "When a stranger arrives sick, what do humans do with them?"], ["DR ADADEVOH", "We look after them. And we keep everyone else safe."]],
+    },
+    {at: 51,
+      stage: {
+        plate: "fcmc-corridor-barricade", description: "Des stills the hammer while the barricade is finished.",
+        actions: [actor("worker/nail-barricade", 610), actor("des/hammer-still", 1280, 934, 380, true)],
+      },
+      lines: [["DES", "That's what a door's for."]],
+    },
+  ]),
+  ...scene("SCIENCE BEAT 2: NOT THE AIR", 240, 270, [
+    {at: 0,
+      stage: {
+        plate: "fcmc-corridor-day", description: "Jayden explains that this time the danger is touch.",
+        actions: [actor("jayden/talk-gesture-b", 645), actor("des/hat-nose-idle", 1280, 934, 380, true)],
+      },
+      lines: [["JAYDEN", "It's not the air this time, Des. It's touch."], ["DES", "Right. Hands, then."], ["DES", "Same as Vienna."]],
+    },
+    {at: 15,
+      stage: {
+        plate: "micro-glove-handle", description: "A gloved hand reaches for the handle.",
+        actions: [actor("ebola/thread-drift", 975, 812, 510, false, 0, false)],
+      },
+      lines: [["", "Ebola spreads by contact with body fluids, not through the air."]],
+    },
+  ]),
+  ...scene("THE PHONE CALLS", 270, 310, [
+    {at: 0,
+      stage: {
+        plate: "adadevoh-office-day", description: "A colleague brings the result and Adadevoh reads it.",
+        actions: [actor("colleague/bring-printout", 630), actor("adadevoh/read-result", 1280, 934, 380, true)],
+        props: [prop("result-printout", 845, 655, 240, 175)],
+      },
+    },
+    {at: 13,
+      stage: {
+        plate: "adadevoh-office-window", description: "Adadevoh makes her refusal clear on the phone.",
+        actions: [actor("adadevoh/phone-firm", 970, 931, 445)],
+      },
+      lines: [["DR ADADEVOH", "For the greater public good, I will not release him."]],
+    },
+    {at: 26,
+      stage: {
+        plate: "fcmc-corridor-barricade", description: "Jayden watches her hold the line.",
+        actions: [actor("jayden/shes-the-door-cu", 960, 880, 690, false, 0, false)],
+      },
+      lines: [["JAYDEN", "Everyone out there. And she's the door."]],
+    },
+  ]),
+  ...scene("THE LAST SHIFT", 310, 340, [
+    {at: 0,
+      stage: {
+        plate: "fcmc-corridor-dusk", description: "Adadevoh takes off her gloves after her shift.",
+        actions: [actor("adadevoh/gloves-off", 635), actor("mate/pen-hovers", 1260, 934, 380, true)],
+      },
+    },
+    {at: 12,
+      stage: {
+        plate: "fcmc-corridor-dusk", description: "Adadevoh tells Mate to go home safe.",
+        actions: [actor("adadevoh/tired-kind-cu", 670, 900, 585, false, 0, false), actor("mate/flower-closes-cu", 1280, 900, 540, true, 0, false)],
+      },
+      lines: [["DR ADADEVOH", "Go home safe."]],
+    },
+  ]),
+  ...scene("THE HUNT", 340, 400, [
+    {at: 0,
+      stage: {
+        plate: "ops-room", description: "Contact tracers work the phones and the map.",
+        actions: [actor("group/ops-room-phones", 960, 933, 500)],
+      },
+      lines: [["", "894 contacts traced. About 18,500 home visits."]],
+    },
+    {at: 16,
+      stage: {
+        plate: "lagos-street-tracers", description: "Tracers ride through Lagos to make home visits.",
+        actions: [actor("tracer/okada-ride", 555, 926, 400, false, 0, true, {x: 1125, seconds: 5})],
+      },
+    },
+    {at: 32,
+      stage: {
+        plate: "lagos-street-tracers", description: "The team knocks on another door.",
+        actions: [actor("group/tracers-door", 960, 927, 510)],
+      },
+    },
+    {at: 46,
+      stage: {
+        plate: "ops-map-wall-closeup", description: "Mate counts the days of follow-up.",
+        actions: [actor("mate/stare-map", 945, 931, 405)],
+      },
+      lines: [["MATE", "Count to twenty-one. Then count again."]],
+    },
+  ]),
+  ...scene("19 AUGUST", 400, 430, [
+    {at: 0,
+      stage: {
+        plate: "adadevoh-office-empty", description: "The crew stays at the doorway of the empty office.",
+        actions: [actor("group/crew-doorway-still", 960, 934, 465)],
+      },
+    },
+    {at: 13,
+      stage: {
+        plate: "office-coat-hook-closeup", description: "The camera rests on the empty office.",
+      },
+      lines: [["", "Dr Ameyo Adadevoh died on 19 August 2014. She was 57. She left a husband and a son."]],
+    },
+  ]),
+  ...scene("EBOLA-FREE", 430, 460, [
+    {at: 0,
+      stage: {
+        plate: "lagos-street-ebola-free", description: "An ordinary day returns to the street.",
+        actions: [actor("group/street-life", 960, 933, 515)],
+      },
+      lines: [["", "20 October 2014. Nigeria was declared free of Ebola: 20 cases, 8 deaths."]],
+    },
+    {at: 9,
+      stage: {
+        plate: "fcmc-door-closeup-night", description: "The closed door marks where transmission stopped.",
+      },
+      lines: [["", "In West Africa the outbreak infected more than 28,000 people. In a city of millions, it stopped at one door."]],
+    },
+    {at: 20,
+      stage: {
+        plate: "lagos-street-ebola-free", description: "The city remembers Adadevoh.",
+        actions: [actor("mate/look-up", 930, 928, 425)],
+      },
+      lines: [["", "Nigeria later made her an Officer of the Order of the Niger. A health trust carries her name."]],
+    },
+  ]),
+  ...scene("TAG", 460, 490, [
+    {at: 0,
+      stage: {
+        plate: "shed", description: "Craig keeps a wooden wedge. Mate puts the cost into words.",
+        actions: [actor("craig/wedge-in-tin", 635, 951, 460), actor("mate/writing", 1280, 934, 380, true)],
+        props: [prop("wooden-wedge", 850, 685, 230, 170)],
+      },
+      lines: [["CRAIG", "She knew."], ["MATE", "Report, entry nine. A stranger arrived sick. A doctor looked after him, and kept everyone else safe. It cost her everything."]],
+    },
+    {at: 17,
+      stage: {
+        plate: "yard-verandah", description: "Jayden checks on Mate as she starts to wilt.",
+        actions: [actor("jayden/listen", 645), actor("mate/wilt-unwell", 1260, 926, 375, true)],
+      },
+      lines: [["JAYDEN", "You right?"], ["MATE", "Quite right."]],
+    },
+  ]),
+  ...scene("STINGER", 490, 505, [
+    {at: 0,
+      stage: {
+        plate: "jayden-kitchen-night", description: "Jayden rings his mum and asks if she's coming home.",
+        actions: [actor("jayden/phone-call", 960, 934, 420)],
+      },
+      lines: [["JAYDEN", "Nah, nothing's wrong. Just… you coming home for tea?"], ["MUM", "Late one, love."], ["JAYDEN", "Yeah. All good."]],
+    },
+    {at: 9,
+      stage: {
+        plate: "jayden-kitchen-night", description: "Jayden puts the kettle on and sets out two cups.",
+        actions: [actor("jayden/kettle", 960, 932, 440)],
+      },
+    },
+  ]),
+];
