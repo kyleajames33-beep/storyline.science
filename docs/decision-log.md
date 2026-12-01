@@ -190,3 +190,8 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 | 2026-12-02 | **Table read note (Kyle):** Jayden never explains the rule; he just says 'Yeah' and Mate makes up 'C-H says K' herself (matches the notebook-gag rule) |
 | 2026-12-02 | **Jayden vs Craig prank war (Kyle: 'I love that'):** Jayden pranks Craig most episodes, trying to bond; Craig never reacts; late in the season Craig gets him back, a surprise that is also their bonding moment. Planted in Ep2 (peg on Craig's ear, which Des later wears). Des = Michael Scott but motivated by helping, not being liked; Mate is the show's Drax |
 | 2026-12-02 | **New Girl touches (Kyle):** a Schmidt-style recurring Gumbowie local (council bloke or bowls club president, laminated five-year plan, vain and fussy, loyal underneath; name and running gag to decide); Jayden gets Nick-style silliness around the crew (silly voices, made-up names, a terrible excited run) and Winston-style committed-but-rubbish pranks. Our own bits only, nothing copied |
+
+- 2026-12-01 (Kyle): Craig reads feminine (the winged eyeliner-like upper lid on every drawing, rosy ears). Redesign his face only:
+  heavy droopy lids with no flick or lashes, bushy grey eyebrows, grizzled grey muzzle and whiskers, a bit of jowl, broader nose, no blush.
+  JOB 34 makes the new reference (3 options); once Kyle approves one it replaces craig-2d-clean.png in "0 · Shared references" and his
+  existing actions get redrawn as a fix job.
