@@ -14,7 +14,7 @@
 - The crew have to go through different things to work out how to get rid of it.
 
 ### Proposed shape (Claude, for Kyle to decide)
-- **Who gets sick: Mate.** An alien with no defences against Earth's germs. It answers her secret question in the
+- **Who gets sick: Mate (Decided 2026-12-01, Kyle: "I like Mate because that's got that cool science in it").** An alien with no defences against Earth's germs. It answers her secret question in the
   worst way: humans themselves weren't the danger to her people; the invisible things they carry are. And the only
   reason she survives is everything humans worked out across the season. It also lets the RECOMMENDATION box finally
   get filled in. (Alternatives: Jayden, which brings in his mum the GP; or Beryl.)
@@ -25,3 +25,13 @@
   what Mate is.
 - Season 1 line-up after Ep1–3 is still open (backlog: `docs/episodes/backlog.md`); the finale's cure decides what the
   season needs to have covered.
+
+## Still being decided (2026-12-01 voice session)
+- **Season length:** Claude suggested 8 episodes, about one a fortnight with Shorts in between (Proposed).
+- **Vaccines get their own episode (Kyle, Decided):** Jenner and cowpox (already drafted as Ep3). Kyle is also keen on
+  Pasteur (germ theory and the rabies vaccine), possibly as its own episode.
+- **The finale pathogen (open).** Claude suggested *Streptococcus pyogenes* (Ep1's villain returning, full circle;
+  a bacterium, so penicillin can be the last step). Kyle's worry: Strep doesn't sound dangerous enough. Kyle's own twist
+  on it: the humans shrug ("it's just a sore throat, who cares?"), so why is Mate so sick? That forces the crew to learn
+  how the immune system works: human bodies have met it before, hers never has. The alternative was measles (a virus,
+  closer to the real history of new diseases hitting people who'd never met them, but antibiotics don't work on it).
