@@ -141,7 +141,11 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   clinic), bored, and the pod is the most interesting thing for 200 km, so he keeps turning up after school.
   Underneath, they're all a bit lonely (Des widowed, Beryl out of place in her family, Mate far from home, Jayden new),
   and the pod gives them an excuse to hang out. Never said aloud.
-- Open (to decide later): does Craig know Mate's secret? Why does it keep opening onto great, ignored moments in
+- **Does Craig know Mate's secret? (Decided 2026-12-01, Kyle by voice):** not at first. He works it out himself,
+  purely by being clever, from small clues Mate lets slip along the way. Later in the season the show replays the clues
+  he picked up, as an Easter egg for people who've watched it all ("oh yeah, we should have picked that up"). Clue
+  tracker: `docs/season-clues.md`.
+- Open (to decide later): Why does it keep opening onto great, ignored moments in
   science? Can it get them home whenever they like, or only sometimes (useful for tension)?
 
 ---

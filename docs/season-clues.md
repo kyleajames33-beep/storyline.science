@@ -1,0 +1,21 @@
+# Season clue tracker: Mate's secret (and what Craig notices)
+
+**Rule (Decided 2026-12-01, Kyle):** Craig doesn't know Mate's secret at the start. He works it out from small clues
+Mate lets slip, one or two per episode. Late in the season the show replays the clues he caught, as an Easter egg for
+regular viewers ("oh yeah, we should have picked that up").
+
+How to plant a clue (Proposed):
+- Every clue is visible on screen but never pointed at: no music sting, no close-up hold, no dialogue about it.
+- Craig is in the shot and reacts only with a look or a slow blink, so the replay can show he saw it.
+- It must also read as normal Mate weirdness to a newcomer.
+- What the secret is: her planet (a drying forest world) is dying; the pod is her people's scouting craft, not a hired
+  tour pod; the report asks whether humans would let her people live alongside them, or are dangerous.
+
+| Ep | Clue (what Mate lets slip) | Craig's reaction | Status |
+|---|---|---|---|
+| 1 | The blank RECOMMENDATION box at the bottom of her report page | Watching her pen hover | In script |
+| 1 | (Candidate) When the door first opens, Mate's hand goes straight to the right spot on the pod hull, then she pretends she has no idea how it works | Slow blink | Proposed |
+| 1 | (Candidate) She sees Des water the garden and a leaf on her branch reaches toward the hose | One eye opens | Proposed |
+| 2+ | (Ideas) knows a pod word the "tour company" wouldn't use; a sketch of a dry forest in the back of her notebook; asks a too-careful question about how humans treat newcomers | | Proposed |
+
+Reveal: late in Season 1 (episode to decide), a quick montage of these moments from Craig's point of view.
