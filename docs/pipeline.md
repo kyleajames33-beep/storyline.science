@@ -130,14 +130,14 @@ component into a `Sequence`, or add it to the director as `{insert: Component, d
   or `SnowMapThumbnail` (one frame). `snow-houses.json` defines each frontage, its local ink-bar direction,
   count, and first bar's frame. The drawing is a simplified period map. The counts and timing are illustrative.
   The street layout and landmarks refer to [Snow's 1855 map](https://wellcomecollection.org/works/uxgfjt62)
-  and [Koch's discussion of the original map and two institutions](https://www.ph.ucla.edu/epi/snow/cartographica39%284%291_14_2004.pdf).
+  and [UCLA’s map of the original pump and brewery sites](https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_c.html).
   The gut insert follows [the clinical description of cholera toxin and chloride secretion](https://www.ncbi.nlm.nih.gov/books/NBK526099/).
 - **Key art** lives in `src/thumbs`. Add `NNN_art_thumb-*.png` directly to `docs/art/` and rebundle. The nine
   `KeyThumb*` compositions find their matching art by filename suffix (Jenner accepts Ep3 or Ep4 job naming).
   Until the art lands, they use the existing mock-ups and temporary drawn artwork. Copy follows the Packaging
   sections, including the concepts that use fewer or more than three words. Toggle `safeArea: true` to check
-  the margins and timestamp position. The final export hides guides. For each composition, render at two-thirds
-  scale or use the matching exports in `docs/art/insert-review/thumbnails/`.
+  the margins and timestamp position. The final export hides guides. Render each composition at two-thirds
+  scale for 1280 × 720 output. The draft PR review sheets are in `docs/art/insert-review/`.
 
   ```bash
   npx remotion still src/index.ts KeyThumbEp2Pump out/KeyThumbEp2Pump.png --frame=0 --scale=0.6666666666666666

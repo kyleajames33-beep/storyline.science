@@ -247,13 +247,13 @@ export const CesspitToWell: React.FC = () => {
   );
 };
 
-const Wanted: React.FC = () => <BeatPosters duration={1350} />;
-const KnowYou: React.FC = () => <BeatKnowYou duration={900} />;
+export const Ep4WantedPosters: React.FC = () => <BeatPosters duration={1350} />;
+export const Ep4WeKnowYou: React.FC = () => <BeatKnowYou duration={900} />;
 
 export const scienceInserts = [
   {id: 'ScalpelToBlood', component: ScalpelToBlood, duration: 450},
   {id: 'GlassToGut', component: GlassToGut, duration: 750},
   {id: 'CesspitToWell', component: CesspitToWell, duration: 300},
-  {id: 'Ep4WantedPosters', component: Wanted, duration: 1350},
-  {id: 'Ep4WeKnowYou', component: KnowYou, duration: 900},
+  {id: 'Ep4WantedPosters', component: Ep4WantedPosters, duration: 1350},
+  {id: 'Ep4WeKnowYou', component: Ep4WeKnowYou, duration: 900},
 ];
