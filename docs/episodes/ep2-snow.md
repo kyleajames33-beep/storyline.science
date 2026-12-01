@@ -179,8 +179,8 @@ move. Nobody notices. (Hold this shot for one beat longer than feels normal.)*
 **JAYDEN:** (quietly) What's this sickness called?
 **WHITEHEAD:** Cholera.
 **MATE:** (writing) "Chol-era." (Jayden leans over and taps the page) "…KOL-ra?"
-**JAYDEN:** Yeah. The C-H says K.
-**MATE:** (writing, satisfied) "New rule: C-H says K."
+**JAYDEN:** Yeah.
+**MATE:** (writing, satisfied, working it out herself) "New rule: C-H says K."
 *Jayden glances at camera. Just a glance.*
 
 ### ACT 3 · THE MAP (2:20–3:50)
