@@ -65,6 +65,14 @@
  },
  {
   "n": 3110,
+  "who": "viennese",
+  "action": "husband-idle-wait",
+  "view": "34R",
+  "loop": true,
+  "desc": "The anxious young husband (sheet 3101, figure 3) standing and waiting, idle loop: shifts his weight, glances to the right toward a door, looks down at his hat, sighs. Loop."
+ },
+ {
+  "n": 3111,
   "who": "group",
   "action": "vienna-turn-stare",
   "view": "wide",
@@ -72,643 +80,643 @@
   "desc": "Small group, wide view: three Viennese street folk (the chestnut seller, the laundress with her basket, the grandmother; sheet 3101) go about their business, then all slowly turn their heads to stare at something odd off to the right (the crew), freeze for a beat, then the grandmother crosses herself and they look politely away. Gentle comedy."
  },
  {
-  "n": 3112,
+  "n": 3113,
   "who": "londoner",
   "action": "bucket-walk",
   "view": "34R-walk",
   "loop": true,
-  "desc": "The washerwoman (sheet 3111, figure 5) walk cycle in place, one full stride, a full wooden bucket in each hand (draw them), arms straight with the weight, shoulders working, water slopping a little. Loop."
- },
- {
-  "n": 3113,
-  "who": "londoner",
-  "action": "costermonger-barrow-walk",
-  "view": "side-walk",
-  "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the costermonger (sheet 3111, figure 1) pushing his barrow of vegetables (draw it, wheels turning), walk cycle in place, one full stride, leaning into it. Loop."
+  "desc": "The washerwoman (sheet 3112, figure 5) walk cycle in place, one full stride, a full wooden bucket in each hand (draw them), arms straight with the weight, shoulders working, water slopping a little. Loop."
  },
  {
   "n": 3114,
   "who": "londoner",
-  "action": "factory-girl-walk",
-  "view": "side-left",
+  "action": "costermonger-barrow-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the young factory worker (sheet 3111, figure 2) walk cycle in place, one full stride, brisk, a shawl over her shoulders and a tin lunch can in one hand (draw it). Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the costermonger (sheet 3112, figure 1) pushing his barrow of vegetables (draw it, wheels turning), walk cycle in place, one full stride, leaning into it. Loop."
  },
  {
   "n": 3115,
-  "who": "group",
-  "action": "london-doorstep-gossip",
-  "view": "wide",
+  "who": "londoner",
+  "action": "factory-girl-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the washerwoman and the factory girl (sheet 3111) chatting on a doorstep, buckets set down, one with hands on hips, the other leaning in and nodding, a shake of the head, a short laugh. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the young factory worker (sheet 3112, figure 2) walk cycle in place, one full stride, brisk, a shawl over her shoulders and a tin lunch can in one hand (draw it). Loop."
  },
  {
   "n": 3116,
   "who": "group",
-  "action": "london-children-play",
+  "action": "london-doorstep-gossip",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: three or four 1854 Soho children (the crossing-sweeper boy and the watercress girl from sheet 3111, plus two more in caps and pinafores) playing in the street in place: one bowling a wooden hoop with a stick, two playing tag round each other, one jumping. Lively, ordinary. Loop."
+  "desc": "Pair, three-quarter right: the washerwoman and the factory girl (sheet 3112) chatting on a doorstep, buckets set down, one with hands on hips, the other leaning in and nodding, a shake of the head, a short laugh. Loop."
  },
  {
   "n": 3117,
-  "who": "londoner",
-  "action": "sweeper-sweep",
-  "view": "34R",
+  "who": "group",
+  "action": "london-children-play",
+  "view": "wide",
   "loop": true,
-  "desc": "The crossing-sweeper boy (sheet 3111, figure 3) sweeping a path across the street with his worn broom, big swinging strokes left and right, glancing up for a tip, sweeping on. Loop."
+  "desc": "Small group, wide view: three or four 1854 Soho children (the crossing-sweeper boy and the watercress girl from sheet 3112, plus two more in caps and pinafores) playing in the street in place: one bowling a wooden hoop with a stick, two playing tag round each other, one jumping. Lively, ordinary. Loop."
  },
  {
   "n": 3118,
   "who": "londoner",
-  "action": "costermonger-call",
+  "action": "sweeper-sweep",
   "view": "34R",
   "loop": true,
-  "desc": "The costermonger (sheet 3111, figure 1) standing behind his barrow, holding up a cabbage to passers-by, mouth open calling his wares, putting it back, picking up an onion, calling again. Loop."
+  "desc": "The crossing-sweeper boy (sheet 3112, figure 3) sweeping a path across the street with his worn broom, big swinging strokes left and right, glancing up for a tip, sweeping on. Loop."
  },
  {
   "n": 3119,
   "who": "londoner",
-  "action": "watercress-girl-offer",
+  "action": "costermonger-call",
   "view": "34R",
   "loop": true,
-  "desc": "The watercress girl (sheet 3111, figure 4) standing with her flat basket, holding a bunch of watercress up toward passers-by on the right, lowering it when they pass, trying again, hopeful. Loop."
+  "desc": "The costermonger (sheet 3112, figure 1) standing behind his barrow, holding up a cabbage to passers-by, mouth open calling his wares, putting it back, picking up an onion, calling again. Loop."
  },
  {
   "n": 3120,
+  "who": "londoner",
+  "action": "watercress-girl-offer",
+  "view": "34R",
+  "loop": true,
+  "desc": "The watercress girl (sheet 3112, figure 4) standing with her flat basket, holding a bunch of watercress up toward passers-by on the right, lowering it when they pass, trying again, hopeful. Loop."
+ },
+ {
+  "n": 3121,
   "who": "group",
   "action": "london-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the costermonger, the washerwoman and the crossing-sweeper boy (sheet 3111) going about their work, then stopping and slowly turning to stare at something odd off to the right (the crew), mouths falling open; the boy points; the washerwoman swats his hand down. Gentle comedy."
+  "desc": "Small group, wide view: the costermonger, the washerwoman and the crossing-sweeper boy (sheet 3112) going about their work, then stopping and slowly turning to stare at something odd off to the right (the crew), mouths falling open; the boy points; the washerwoman swats his hand down. Gentle comedy."
  },
  {
-  "n": 3121,
+  "n": 3122,
   "who": "londoner",
   "action": "washerwoman-tub",
   "view": "34R",
   "loop": true,
-  "desc": "The washerwoman (sheet 3111, figure 5) bent over a wooden wash tub (draw it), scrubbing a shirt up and down a washboard, wringing it out, dropping it in a basket, taking the next. Loop."
- },
- {
-  "n": 3123,
-  "who": "villager-1796",
-  "action": "milkmaid-yoke-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The tall milkmaid (sheet 3122, figure 2) walk cycle in place, one full stride, a wooden yoke across her shoulders with a full pail hanging from each end (draw them), pails swinging a beat behind her steps. Loop."
+  "desc": "The washerwoman (sheet 3112, figure 5) bent over a wooden wash tub (draw it), scrubbing a shirt up and down a washboard, wringing it out, dropping it in a basket, taking the next. Loop."
  },
  {
   "n": 3124,
   "who": "villager-1796",
-  "action": "farmhand-walk",
-  "view": "side-walk",
+  "action": "milkmaid-yoke-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the farmhand (sheet 3122, figure 1) walk cycle in place, one full stride, the hay fork over his shoulder, a slow heavy country walk. Loop."
+  "desc": "The tall milkmaid (sheet 3123, figure 2) walk cycle in place, one full stride, a wooden yoke across her shoulders with a full pail hanging from each end (draw them), pails swinging a beat behind her steps. Loop."
  },
  {
   "n": 3125,
   "who": "villager-1796",
-  "action": "village-wife-walk",
-  "view": "side-left",
+  "action": "farmhand-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the village wife (sheet 3122, figure 5) walk cycle in place, one full stride, basket of eggs on her arm held carefully, brisk. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the farmhand (sheet 3123, figure 1) walk cycle in place, one full stride, the hay fork over his shoulder, a slow heavy country walk. Loop."
  },
  {
   "n": 3126,
-  "who": "group",
-  "action": "glos-milkmaids-chat",
-  "view": "wide",
+  "who": "villager-1796",
+  "action": "village-wife-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the two milkmaids (sheet 3122) leaning on a wooden gate side by side, pails at their feet, gossiping: one whispers behind her hand, the other gasps and laughs, they both nod. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the village wife (sheet 3123, figure 5) walk cycle in place, one full stride, basket of eggs on her arm held carefully, brisk. Loop."
  },
  {
   "n": 3127,
   "who": "group",
-  "action": "glos-village-green",
+  "action": "glos-milkmaids-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: four or five 1796 villagers (from sheet 3122: the shepherd, the village wife, the farmhand and the boy, plus one more) chatting on a village green in place, the boy fidgeting, the shepherd leaning on his crook, small nods and gestures. Loop."
+  "desc": "Pair, three-quarter right: the two milkmaids (sheet 3123) leaning on a wooden gate side by side, pails at their feet, gossiping: one whispers behind her hand, the other gasps and laughs, they both nod. Loop."
  },
  {
   "n": 3128,
-  "who": "villager-1796",
-  "action": "milkmaid-milking",
-  "view": "34R",
+  "who": "group",
+  "action": "glos-village-green",
+  "view": "wide",
   "loop": true,
-  "desc": "The small older milkmaid (sheet 3122, figure 3) sitting on a three-legged stool, milking an unseen cow just off frame to the right, a pail between her knees (draw it): rhythmic two-handed milking, a little shoulder bob, a pause to push her cap back. Loop."
+  "desc": "Small group, wide view: four or five 1796 villagers (from sheet 3123: the shepherd, the village wife, the farmhand and the boy, plus one more) chatting on a village green in place, the boy fidgeting, the shepherd leaning on his crook, small nods and gestures. Loop."
  },
  {
   "n": 3129,
   "who": "villager-1796",
-  "action": "farmhand-pitch-hay",
+  "action": "milkmaid-milking",
   "view": "34R",
   "loop": true,
-  "desc": "The farmhand (sheet 3122, figure 1) pitching hay: dig the fork into a pile at his feet, heave, swing a forkful up and over to the right, release, swing back. Loop."
+  "desc": "The small older milkmaid (sheet 3123, figure 3) sitting on a three-legged stool, milking an unseen cow just off frame to the right, a pail between her knees (draw it): rhythmic two-handed milking, a little shoulder bob, a pause to push her cap back. Loop."
  },
  {
   "n": 3130,
   "who": "villager-1796",
-  "action": "wife-churn-butter",
+  "action": "farmhand-pitch-hay",
   "view": "34R",
   "loop": true,
-  "desc": "The village wife (sheet 3122, figure 5) standing at a tall wooden butter churn (draw it), working the plunger up and down with both hands, steady, blowing a strand of hair out of her eyes. Loop."
+  "desc": "The farmhand (sheet 3123, figure 1) pitching hay: dig the fork into a pile at his feet, heave, swing a forkful up and over to the right, release, swing back. Loop."
  },
  {
   "n": 3131,
+  "who": "villager-1796",
+  "action": "wife-churn-butter",
+  "view": "34R",
+  "loop": true,
+  "desc": "The village wife (sheet 3123, figure 5) standing at a tall wooden butter churn (draw it), working the plunger up and down with both hands, steady, blowing a strand of hair out of her eyes. Loop."
+ },
+ {
+  "n": 3132,
   "who": "group",
   "action": "glos-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the two milkmaids and the farmhand (sheet 3122) stop what they are doing and slowly turn to stare at something odd off to the right (the crew), then the farmhand takes his hat off and scratches his head and one milkmaid giggles. Gentle comedy."
+  "desc": "Small group, wide view: the two milkmaids and the farmhand (sheet 3123) stop what they are doing and slowly turn to stare at something odd off to the right (the crew), then the farmhand takes his hat off and scratches his head and one milkmaid giggles. Gentle comedy."
  },
  {
-  "n": 3132,
+  "n": 3133,
   "who": "villager-1796",
   "action": "boy-chase-geese",
   "view": "34R",
   "loop": true,
-  "desc": "The village boy (sheet 3122, figure 6) running in place, flapping his arms and shooing two white geese (draw them small at his feet) ahead of him, geese honking and waddling. Loop."
- },
- {
-  "n": 3134,
-  "who": "french-1881",
-  "action": "gentleman-arrive-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The stout gentleman spectator (sheet 3133, figure 4) walk cycle in place, one full stride, swinging a cane, belly forward, self-important, checking his pocket watch mid-stride. Loop."
+  "desc": "The village boy (sheet 3123, figure 6) running in place, flapping his arms and shooing two white geese (draw them small at his feet) ahead of him, geese honking and waddling. Loop."
  },
  {
   "n": 3135,
   "who": "french-1881",
-  "action": "farm-wife-walk",
-  "view": "side-walk",
+  "action": "gentleman-arrive-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the farmer's wife (sheet 3133, figure 1) walk cycle in place, one full stride, basket of bread on her arm, cap ribbons bouncing. Loop."
+  "desc": "The stout gentleman spectator (sheet 3134, figure 4) walk cycle in place, one full stride, swinging a cane, belly forward, self-important, checking his pocket watch mid-stride. Loop."
  },
  {
   "n": 3136,
   "who": "french-1881",
-  "action": "vet-student-walk",
-  "view": "side-left",
+  "action": "farm-wife-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the young veterinary student (sheet 3133, figure 6) walk cycle in place, one full stride, eager, a notebook under his arm, bowler hat bobbing. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the farmer's wife (sheet 3134, figure 1) walk cycle in place, one full stride, basket of bread on her arm, cap ribbons bouncing. Loop."
  },
  {
   "n": 3137,
-  "who": "group",
-  "action": "france-gentlemen-argue",
-  "view": "wide",
+  "who": "french-1881",
+  "action": "vet-student-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the stout gentleman spectator and the vet student (sheet 3133) arguing politely about the experiment: the gentleman taps his cane and shakes his head, the student counts points on his fingers, the gentleman huffs, they both look to the right. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the young veterinary student (sheet 3134, figure 6) walk cycle in place, one full stride, eager, a notebook under his arm, bowler hat bobbing. Loop."
  },
  {
   "n": 3138,
   "who": "group",
-  "action": "france-fence-murmur",
+  "action": "france-gentlemen-argue",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: four or five spectators (the farmer's wife, the shepherd, the sketch artist and two gentlemen in top hats, style of sheet 3133) leaning on a wooden fence rail in place, murmuring, pointing toward the pen off to the right, a hat lifted, a shrug. Different from the 1507 crowd's hush and applause. Loop."
+  "desc": "Pair, three-quarter right: the stout gentleman spectator and the vet student (sheet 3134) arguing politely about the experiment: the gentleman taps his cane and shakes his head, the student counts points on his fingers, the gentleman huffs, they both look to the right. Loop."
  },
  {
   "n": 3139,
-  "who": "french-1881",
-  "action": "sketch-artist-draw",
-  "view": "34R",
+  "who": "group",
+  "action": "france-fence-murmur",
+  "view": "wide",
   "loop": true,
-  "desc": "The newspaper sketch artist (sheet 3133, figure 3) standing, sketch pad propped on his forearm, looking up to the right at the scene, drawing quickly with a pencil, looking up again, licking the pencil tip, drawing. Loop."
+  "desc": "Small group, wide view: four or five spectators (the farmer's wife, the shepherd, the sketch artist and two gentlemen in top hats, style of sheet 3134) leaning on a wooden fence rail in place, murmuring, pointing toward the pen off to the right, a hat lifted, a shrug. Different from the 1507 crowd's hush and applause. Loop."
  },
  {
   "n": 3140,
   "who": "french-1881",
-  "action": "shepherd-herd",
+  "action": "sketch-artist-draw",
   "view": "34R",
   "loop": true,
-  "desc": "The old shepherd (sheet 3133, figure 5) gently herding: stepping forward, sweeping his crook low to the right to guide unseen sheep, a soft whistle, stepping back. Loop."
+  "desc": "The newspaper sketch artist (sheet 3134, figure 3) standing, sketch pad propped on his forearm, looking up to the right at the scene, drawing quickly with a pencil, looking up again, licking the pencil tip, drawing. Loop."
  },
  {
   "n": 3141,
   "who": "french-1881",
-  "action": "gendarme-idle",
+  "action": "shepherd-herd",
   "view": "34R",
   "loop": true,
-  "desc": "The gendarme (sheet 3133, figure 2) standing on duty, idle loop: hands behind his back, rocking on his heels, glancing left and right, twirling his moustache once, resettling. Loop."
+  "desc": "The old shepherd (sheet 3134, figure 5) gently herding: stepping forward, sweeping his crook low to the right to guide unseen sheep, a soft whistle, stepping back. Loop."
  },
  {
   "n": 3142,
   "who": "french-1881",
-  "action": "farm-wife-sell-bread",
+  "action": "gendarme-idle",
   "view": "34R",
   "loop": true,
-  "desc": "The farmer's wife (sheet 3133, figure 1) offering bread from her basket to spectators on the right, holding out a small loaf, taking a coin, tucking it into her apron pocket, offering the next. Loop."
+  "desc": "The gendarme (sheet 3134, figure 2) standing on duty, idle loop: hands behind his back, rocking on his heels, glancing left and right, twirling his moustache once, resettling. Loop."
  },
  {
   "n": 3143,
+  "who": "french-1881",
+  "action": "farm-wife-sell-bread",
+  "view": "34R",
+  "loop": true,
+  "desc": "The farmer's wife (sheet 3134, figure 1) offering bread from her basket to spectators on the right, holding out a small loaf, taking a coin, tucking it into her apron pocket, offering the next. Loop."
+ },
+ {
+  "n": 3144,
   "who": "group",
   "action": "france-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the gendarme, the farmer's wife and the stout gentleman (sheet 3133) turn their heads to stare at something odd off to the right (the crew); the gentleman lifts a monocle, the gendarme straightens up suspiciously, then they decide it is none of their business and look away. Gentle comedy."
- },
- {
-  "n": 3145,
-  "who": "oxford-1941",
-  "action": "nurse-walk-tray",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The student nurse (sheet 3144, figure 3) walk cycle in place, one full stride, brisk ward walk carrying a small enamel tray with a jug and glasses (draw it), careful not to spill. Loop."
+  "desc": "Small group, wide view: the gendarme, the farmer's wife and the stout gentleman (sheet 3134) turn their heads to stare at something odd off to the right (the crew); the gentleman lifts a monocle, the gendarme straightens up suspiciously, then they decide it is none of their business and look away. Gentle comedy."
  },
  {
   "n": 3146,
   "who": "oxford-1941",
-  "action": "technician-walk",
-  "view": "side-walk",
+  "action": "nurse-walk-tray",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the lab technician (sheet 3144, figure 1) walk cycle in place, one full stride, carrying a wire rack of glass bottles (draw it) in both hands, steady. Loop."
+  "desc": "The student nurse (sheet 3145, figure 3) walk cycle in place, one full stride, brisk ward walk carrying a small enamel tray with a jug and glasses (draw it), careful not to spill. Loop."
  },
  {
   "n": 3147,
   "who": "oxford-1941",
-  "action": "cyclist-ride",
-  "view": "side-left",
+  "action": "technician-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the woman shopper (sheet 3144, figure 5) riding a black 1940s upright bicycle (draw it, a wicker basket on the front, no logos) in place, one full pedal cycle, headscarf fluttering, wheels turning. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the lab technician (sheet 3145, figure 1) walk cycle in place, one full stride, carrying a wire rack of glass bottles (draw it) in both hands, steady. Loop."
  },
  {
   "n": 3148,
-  "who": "group",
-  "action": "oxford-nurses-chat",
-  "view": "wide",
+  "who": "oxford-1941",
+  "action": "cyclist-ride",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the ward sister and the student nurse (sheet 3144) standing at a ward desk talking quietly: the sister gives instructions with a small pointing gesture, the student nods, makes a note on a clipboard, nods again. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the woman shopper (sheet 3145, figure 5) riding a black 1940s upright bicycle (draw it, a wicker basket on the front, no logos) in place, one full pedal cycle, headscarf fluttering, wheels turning. Loop."
  },
  {
   "n": 3149,
   "who": "group",
-  "action": "oxford-ration-queue",
+  "action": "oxford-nurses-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: five 1941 Oxford civilians (the woman shopper, the schoolboy and three more in coats and hats, style of sheet 3144) standing in a shop queue in place, shuffling forward one small step, chatting, the boy swinging his gas-mask box. Loop."
+  "desc": "Pair, three-quarter right: the ward sister and the student nurse (sheet 3145) standing at a ward desk talking quietly: the sister gives instructions with a small pointing gesture, the student nods, makes a note on a clipboard, nods again. Loop."
  },
  {
   "n": 3150,
-  "who": "oxford-1941",
-  "action": "technician-wash-glass",
-  "view": "34R",
+  "who": "group",
+  "action": "oxford-ration-queue",
+  "view": "wide",
   "loop": true,
-  "desc": "The lab technician (sheet 3144, figure 1) at a deep sink (draw it), washing glass bottles with a long bottle brush, rinsing, holding one up to the light, setting it on a drying rack. Loop."
+  "desc": "Small group, wide view: five 1941 Oxford civilians (the woman shopper, the schoolboy and three more in coats and hats, style of sheet 3145) standing in a shop queue in place, shuffling forward one small step, chatting, the boy swinging his gas-mask box. Loop."
  },
  {
   "n": 3151,
   "who": "oxford-1941",
-  "action": "warden-patrol-idle",
+  "action": "technician-wash-glass",
   "view": "34R",
   "loop": true,
-  "desc": "The air-raid warden (sheet 3144, figure 4) standing on patrol, idle loop: looks up at the sky, checks the windows to the right for chinks of light, tucks his thumbs into his strap, rocks on his heels. Loop."
+  "desc": "The lab technician (sheet 3145, figure 1) at a deep sink (draw it), washing glass bottles with a long bottle brush, rinsing, holding one up to the light, setting it on a drying rack. Loop."
  },
  {
   "n": 3152,
   "who": "oxford-1941",
-  "action": "sister-fold-linen",
+  "action": "warden-patrol-idle",
   "view": "34R",
   "loop": true,
-  "desc": "The ward sister (sheet 3144, figure 2) at a bed end, briskly folding a white sheet into perfect hospital corners: shake, fold, smooth, fold, tuck, pat it flat. Loop."
+  "desc": "The air-raid warden (sheet 3145, figure 4) standing on patrol, idle loop: looks up at the sky, checks the windows to the right for chinks of light, tucks his thumbs into his strap, rocks on his heels. Loop."
  },
  {
   "n": 3153,
+  "who": "oxford-1941",
+  "action": "sister-fold-linen",
+  "view": "34R",
+  "loop": true,
+  "desc": "The ward sister (sheet 3145, figure 2) at a bed end, briskly folding a white sheet into perfect hospital corners: shake, fold, smooth, fold, tuck, pat it flat. Loop."
+ },
+ {
+  "n": 3154,
   "who": "group",
   "action": "oxford-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the warden, the woman shopper and the schoolboy (sheet 3144) turn to stare at something odd off to the right (the crew); the warden frowns and reaches for his whistle, the woman pulls the boy closer, then the boy waves cheerfully. Gentle comedy."
+  "desc": "Small group, wide view: the warden, the woman shopper and the schoolboy (sheet 3145) turn to stare at something odd off to the right (the crew); the warden frowns and reaches for his whistle, the woman pulls the boy closer, then the boy waves cheerfully. Gentle comedy."
  },
  {
-  "n": 3154,
+  "n": 3155,
   "who": "oxford-1941",
   "action": "technician-push-trolley",
   "view": "34R-walk",
   "loop": true,
-  "desc": "The lab technician (sheet 3144, figure 1) walk cycle in place pushing a low wooden trolley stacked with cream ceramic bedpan-shaped culture vessels (draw them, like the 1204 Heatley vessel), one full stride, careful. Loop."
- },
- {
-  "n": 3156,
-  "who": "bhola",
-  "action": "fisherman-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The fisherman (sheet 3155, figure 1) walk cycle in place, one full stride, barefoot, a rolled fishing net over his shoulder (draw it), relaxed. Loop."
+  "desc": "The lab technician (sheet 3145, figure 1) walk cycle in place pushing a low wooden trolley stacked with cream ceramic bedpan-shaped culture vessels (draw them, like the 1204 Heatley vessel), one full stride, careful. Loop."
  },
  {
   "n": 3157,
   "who": "bhola",
-  "action": "health-assistant-walk",
-  "view": "side-walk",
+  "action": "fisherman-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the woman health assistant (sheet 3155, figure 3) walk cycle in place, one full stride, satchel on her shoulder, notebook in hand, purposeful. Loop."
+  "desc": "The fisherman (sheet 3156, figure 1) walk cycle in place, one full stride, barefoot, a rolled fishing net over his shoulder (draw it), relaxed. Loop."
  },
  {
   "n": 3158,
   "who": "bhola",
-  "action": "girl-carry-brother-walk",
-  "view": "side-left",
+  "action": "health-assistant-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the girl (sheet 3155, figure 5) walk cycle in place, one full stride, her little brother on her hip, his legs swinging. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the woman health assistant (sheet 3156, figure 3) walk cycle in place, one full stride, satchel on her shoulder, notebook in hand, purposeful. Loop."
  },
  {
   "n": 3159,
-  "who": "group",
-  "action": "bhola-neighbours-chat",
-  "view": "wide",
+  "who": "bhola",
+  "action": "girl-carry-brother-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the young mother and the health assistant (sheet 3155) talking in a courtyard: the health assistant asks a question and makes a small gesture, the mother thinks, points off to the right and nods. Respectful, ordinary. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the girl (sheet 3156, figure 5) walk cycle in place, one full stride, her little brother on her hip, his legs swinging. Loop."
  },
  {
   "n": 3160,
   "who": "group",
-  "action": "bhola-market",
+  "action": "bhola-neighbours-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: four or five Bhola villagers (the market trader, the rice farmer and others from sheet 3155 and the 1804 sheet) at a small village market in place: the trader weighs rice on a hand scale (draw it), a customer leans in, one counts coins, one walks through. Warm and ordinary. Loop."
+  "desc": "Pair, three-quarter right: the young mother and the health assistant (sheet 3156) talking in a courtyard: the health assistant asks a question and makes a small gesture, the mother thinks, points off to the right and nods. Respectful, ordinary. Loop."
  },
  {
   "n": 3161,
-  "who": "bhola",
-  "action": "fisherman-mend-net",
-  "view": "34R",
+  "who": "group",
+  "action": "bhola-market",
+  "view": "wide",
   "loop": true,
-  "desc": "The fisherman (sheet 3155, figure 1) sitting cross-legged, mending a fishing net spread over his knees (draw it), working a wooden netting needle in and out, pulling knots tight. Loop."
+  "desc": "Small group, wide view: four or five Bhola villagers (the market trader, the rice farmer and others from sheet 3156 and the 1804 sheet) at a small village market in place: the trader weighs rice on a hand scale (draw it), a customer leans in, one counts coins, one walks through. Warm and ordinary. Loop."
  },
  {
   "n": 3162,
   "who": "bhola",
-  "action": "women-husk-rice",
+  "action": "fisherman-mend-net",
   "view": "34R",
   "loop": true,
-  "desc": "The young mother (sheet 3155, figure 2) working a dheki, the wooden foot-operated rice-husking lever (draw it): stepping down on the end, letting it rise, stepping again, a steady rhythm, holding a post for balance. Loop."
+  "desc": "The fisherman (sheet 3156, figure 1) sitting cross-legged, mending a fishing net spread over his knees (draw it), working a wooden netting needle in and out, pulling knots tight. Loop."
  },
  {
   "n": 3163,
   "who": "bhola",
-  "action": "farmer-harvest",
+  "action": "women-husk-rice",
   "view": "34R",
   "loop": true,
-  "desc": "The rice farmer (sheet 3155, figure 4) bent in a paddy, gathering a bunch of rice stalks in one hand and cutting them with his sickle, laying them aside, reaching for the next. Loop."
+  "desc": "The young mother (sheet 3156, figure 2) working a dheki, the wooden foot-operated rice-husking lever (draw it): stepping down on the end, letting it rise, stepping again, a steady rhythm, holding a post for balance. Loop."
  },
  {
   "n": 3164,
+  "who": "bhola",
+  "action": "farmer-harvest",
+  "view": "34R",
+  "loop": true,
+  "desc": "The rice farmer (sheet 3156, figure 4) bent in a paddy, gathering a bunch of rice stalks in one hand and cutting them with his sickle, laying them aside, reaching for the next. Loop."
+ },
+ {
+  "n": 3165,
   "who": "group",
   "action": "bhola-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: three villagers (the fisherman, the girl with her brother, the market trader; sheet 3155) turn to look at something odd off to the right (the crew); the little brother points and laughs, the girl smiles shyly, the trader raises his eyebrows and goes back to his fan. Gentle, never mocking anyone."
+  "desc": "Small group, wide view: three villagers (the fisherman, the girl with her brother, the market trader; sheet 3156) turn to look at something odd off to the right (the crew); the little brother points and laughs, the girl smiles shyly, the trader raises his eyebrows and goes back to his fan. Gentle, never mocking anyone."
  },
  {
-  "n": 3165,
+  "n": 3166,
   "who": "bhola",
   "action": "children-play",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: three Bhola children (style of sheet 3155: shorts, frocks, bare feet) playing in place: one spinning a bicycle-wheel rim along with a stick, two chasing after it, laughing. Loop."
- },
- {
-  "n": 3167,
-  "who": "merca",
-  "action": "market-woman-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The market woman (sheet 3166, figure 1) walk cycle in place, one full stride, a woven basket of limes balanced on her head with one hand steadying it, garbasaar shawl swaying. Loop."
+  "desc": "Small group, wide view: three Bhola children (style of sheet 3156: shorts, frocks, bare feet) playing in place: one spinning a bicycle-wheel rim along with a stick, two chasing after it, laughing. Loop."
  },
  {
   "n": 3168,
   "who": "merca",
-  "action": "young-man-walk",
-  "view": "side-walk",
+  "action": "market-woman-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the young man (sheet 3166, figure 2) walk cycle in place, one full stride, easy and unhurried in the heat, macawis swinging. Loop."
+  "desc": "The market woman (sheet 3167, figure 1) walk cycle in place, one full stride, a woven basket of limes balanced on her head with one hand steadying it, garbasaar shawl swaying. Loop."
  },
  {
   "n": 3169,
   "who": "merca",
-  "action": "herder-walk",
-  "view": "side-left",
+  "action": "young-man-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the camel herder (sheet 3166, figure 4) walk cycle in place, one full stride, his herding stick across his shoulders with his wrists draped over it, a long loping stride. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the young man (sheet 3167, figure 2) walk cycle in place, one full stride, easy and unhurried in the heat, macawis swinging. Loop."
  },
  {
   "n": 3170,
-  "who": "group",
-  "action": "merca-tea-chat",
-  "view": "wide",
+  "who": "merca",
+  "action": "herder-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the young man and the camel herder (sheet 3166) sitting on a low bench in the shade, drinking sweet tea from small glasses, talking, the herder laughing at something, the young man gesturing. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the camel herder (sheet 3167, figure 4) walk cycle in place, one full stride, his herding stick across his shoulders with his wrists draped over it, a long loping stride. Loop."
  },
  {
   "n": 3171,
   "who": "group",
-  "action": "merca-market",
+  "action": "merca-tea-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: four or five Merca townspeople (from sheet 3166 and the 1805 sheet) at a street market in place: the market woman lays out limes and mangoes on a cloth, a customer haggles with a friendly hand gesture, the boy carries the teapot through, one walks by with a basket. Loop."
+  "desc": "Pair, three-quarter right: the young man and the camel herder (sheet 3167) sitting on a low bench in the shade, drinking sweet tea from small glasses, talking, the herder laughing at something, the young man gesturing. Loop."
  },
  {
   "n": 3172,
-  "who": "merca",
-  "action": "vaccinator-vaccinate",
-  "view": "34R",
+  "who": "group",
+  "action": "merca-market",
+  "view": "wide",
   "loop": true,
-  "desc": "The Somali vaccinator (sheet 3166, figure 3) seated on a stool, vaccinating an unseen person just off frame to the right: dips the small two-pronged needle into a vial, leans in, gentle quick taps on the upper arm, a reassuring nod, reaches for the vial again. No blood. Loop."
+  "desc": "Small group, wide view: four or five Merca townspeople (from sheet 3167 and the 1805 sheet) at a street market in place: the market woman lays out limes and mangoes on a cloth, a customer haggles with a friendly hand gesture, the boy carries the teapot through, one walks by with a basket. Loop."
  },
  {
   "n": 3173,
   "who": "merca",
-  "action": "fisherman-carry-catch",
-  "view": "34R-walk",
+  "action": "vaccinator-vaccinate",
+  "view": "34R",
   "loop": true,
-  "desc": "The fisherman (sheet 3166, figure 5) walk cycle in place, one full stride, a string of fish over one shoulder and a coil of rope on the other, barefoot on sand. Loop."
+  "desc": "The Somali vaccinator (sheet 3167, figure 3) seated on a stool, vaccinating an unseen person just off frame to the right: dips the small two-pronged needle into a vial, leans in, gentle quick taps on the upper arm, a reassuring nod, reaches for the vial again. No blood. Loop."
  },
  {
   "n": 3174,
   "who": "merca",
-  "action": "boy-pour-tea",
-  "view": "34R",
+  "action": "fisherman-carry-catch",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "The boy (sheet 3166, figure 6) pouring tea from the enamel teapot into a small glass held high and low to cool it, the stream stretching long, handing the glass to the right, picking up the next. Loop."
+  "desc": "The fisherman (sheet 3167, figure 5) walk cycle in place, one full stride, a string of fish over one shoulder and a coil of rope on the other, barefoot on sand. Loop."
  },
  {
   "n": 3175,
-  "who": "group",
-  "action": "merca-turn-stare",
-  "view": "wide",
-  "loop": false,
-  "desc": "Small group, wide view: the young man, the market woman and the boy (sheet 3166) turn to look at something odd off to the right (the crew); the boy grins and nudges the young man, who raises a hand in a puzzled greeting; the woman shakes her head with a smile. Gentle, never mocking anyone."
+  "who": "merca",
+  "action": "boy-pour-tea",
+  "view": "34R",
+  "loop": true,
+  "desc": "The boy (sheet 3167, figure 6) pouring tea from the enamel teapot into a small glass held high and low to cool it, the stream stretching long, handing the glass to the right, picking up the next. Loop."
  },
  {
   "n": 3176,
   "who": "group",
+  "action": "merca-turn-stare",
+  "view": "wide",
+  "loop": false,
+  "desc": "Small group, wide view: the young man, the market woman and the boy (sheet 3167) turn to look at something odd off to the right (the crew); the boy grins and nudges the young man, who raises a hand in a puzzled greeting; the woman shakes her head with a smile. Gentle, never mocking anyone."
+ },
+ {
+  "n": 3177,
+  "who": "group",
   "action": "merca-vaccination-wait",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: three or four Merca women and children (sheet 3166 style) sitting and standing patiently in the shade waiting to be vaccinated, a child on a lap, a mother rolling up the child's sleeve, chatting quietly. Calm and dignified. Loop."
- },
- {
-  "n": 3178,
-  "who": "lagos",
-  "action": "commuter-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The commuter (sheet 3177, figure 4) walk cycle in place, one full stride, briefcase swinging, quick city pace, checking the time on his wristwatch. Loop."
+  "desc": "Small group, wide view: three or four Merca women and children (sheet 3167 style) sitting and standing patiently in the shade waiting to be vaccinated, a child on a lap, a mother rolling up the child's sleeve, chatting quietly. Calm and dignified. Loop."
  },
  {
   "n": 3179,
   "who": "lagos",
-  "action": "young-woman-walk",
-  "view": "side-walk",
+  "action": "commuter-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the young woman (sheet 3177, figure 5) walk cycle in place, one full stride, tote bag on her shoulder, glancing at her phone (blank screen). Loop."
+  "desc": "The commuter (sheet 3178, figure 4) walk cycle in place, one full stride, briefcase swinging, quick city pace, checking the time on his wristwatch. Loop."
  },
  {
   "n": 3180,
   "who": "lagos",
-  "action": "visitor-walk",
-  "view": "side-left",
+  "action": "young-woman-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the older woman visitor (sheet 3177, figure 6) walk cycle in place, one full stride, dignified and steady, the covered food flask in both hands. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the young woman (sheet 3178, figure 5) walk cycle in place, one full stride, tote bag on her shoulder, glancing at her phone (blank screen). Loop."
  },
  {
   "n": 3181,
-  "who": "group",
-  "action": "lagos-street-chat",
-  "view": "wide",
+  "who": "lagos",
+  "action": "visitor-walk",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the commuter and the young woman (sheet 3177) standing at a roadside chatting, she laughs and shows him something on her phone, he shakes his head smiling, checks his watch. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the older woman visitor (sheet 3178, figure 6) walk cycle in place, one full stride, dignified and steady, the covered food flask in both hands. Loop."
  },
  {
   "n": 3182,
   "who": "group",
-  "action": "lagos-bus-stop",
+  "action": "lagos-street-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: five Lagos commuters (style of sheet 3177: shirts, Ankara prints, a backpack, a briefcase) waiting at a roadside bus stop in place, leaning to look down the road to the right, one fanning herself with a folded paper, small chats. Loop."
+  "desc": "Pair, three-quarter right: the commuter and the young woman (sheet 3178) standing at a roadside chatting, she laughs and shows him something on her phone, he shakes his head smiling, checks his watch. Loop."
  },
  {
   "n": 3183,
-  "who": "lagos",
-  "action": "guard-temperature-check",
-  "view": "34R",
+  "who": "group",
+  "action": "lagos-bus-stop",
+  "view": "wide",
   "loop": true,
-  "desc": "The security guard (sheet 3177, figure 2) at a hospital entrance in 2014 doing Ebola temperature checks: raises the infrared thermometer toward an unseen visitor's forehead to the right, reads it, nods them through, points to the hand-washing station, raises it for the next. Calm and courteous. Loop."
+  "desc": "Small group, wide view: five Lagos commuters (style of sheet 3178: shirts, Ankara prints, a backpack, a briefcase) waiting at a roadside bus stop in place, leaning to look down the road to the right, one fanning herself with a folded paper, small chats. Loop."
  },
  {
   "n": 3184,
   "who": "lagos",
-  "action": "cleaner-mop",
+  "action": "guard-temperature-check",
   "view": "34R",
   "loop": true,
-  "desc": "The hospital cleaner (sheet 3177, figure 1) mopping a corridor floor in wide figure-of-eight strokes, wringing the mop in the bucket (draw it), carrying on. Loop."
+  "desc": "The security guard (sheet 3178, figure 2) at a hospital entrance in 2014 doing Ebola temperature checks: raises the infrared thermometer toward an unseen visitor's forehead to the right, reads it, nods them through, points to the hand-washing station, raises it for the next. Calm and courteous. Loop."
  },
  {
   "n": 3185,
   "who": "lagos",
-  "action": "corn-seller-roast",
+  "action": "cleaner-mop",
   "view": "34R",
   "loop": true,
-  "desc": "The roasted-corn seller (sheet 3177, figure 3) sitting at her small charcoal grill (draw it, a little smoke), turning cobs of corn, fanning the coals with a woven fan, turning again. Loop."
+  "desc": "The hospital cleaner (sheet 3178, figure 1) mopping a corridor floor in wide figure-of-eight strokes, wringing the mop in the bucket (draw it), carrying on. Loop."
  },
  {
   "n": 3186,
   "who": "lagos",
-  "action": "handwash-station",
+  "action": "corn-seller-roast",
   "view": "34R",
   "loop": true,
-  "desc": "The young woman (sheet 3177, figure 5) at a 2014 hand-washing station (a plastic bucket with a tap on a stand, draw it, plain, no logos): turns the tap, washes her hands thoroughly, shakes them dry, walks on. Make frame 12 match frame 1 so it loops. Loop."
+  "desc": "The roasted-corn seller (sheet 3178, figure 3) sitting at her small charcoal grill (draw it, a little smoke), turning cobs of corn, fanning the coals with a woven fan, turning again. Loop."
  },
  {
   "n": 3187,
+  "who": "lagos",
+  "action": "handwash-station",
+  "view": "34R",
+  "loop": true,
+  "desc": "The young woman (sheet 3178, figure 5) at a 2014 hand-washing station (a plastic bucket with a tap on a stand, draw it, plain, no logos): turns the tap, washes her hands thoroughly, shakes them dry, walks on. Make frame 12 match frame 1 so it loops. Loop."
+ },
+ {
+  "n": 3188,
   "who": "group",
   "action": "lagos-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the corn seller, the commuter and the security guard (sheet 3177) turn to look at something odd off to the right (the crew); the guard raises his thermometer gun in their direction, the commuter takes half a step back, the corn seller laughs. Gentle comedy, nobody mocked."
- },
- {
-  "n": 3189,
-  "who": "gumbowie-local",
-  "action": "farmer-walk",
-  "view": "34R-walk",
-  "loop": true,
-  "desc": "The farmer (sheet 3188, figure 4) walk cycle in place, one full stride, a slow loose-limbed country walk, the kelpie trotting at his heel (draw it). Loop."
+  "desc": "Small group, wide view: the corn seller, the commuter and the security guard (sheet 3178) turn to look at something odd off to the right (the crew); the guard raises his thermometer gun in their direction, the commuter takes half a step back, the corn seller laughs. Gentle comedy, nobody mocked."
  },
  {
   "n": 3190,
   "who": "gumbowie-local",
-  "action": "dad-pram-walk",
-  "view": "side-walk",
+  "action": "farmer-walk",
+  "view": "34R-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing right: the young dad (sheet 3188, figure 3) walk cycle in place, one full stride, pushing the pram (draw it, plain, no logos), a coffee cup in one hand. Loop."
+  "desc": "The farmer (sheet 3189, figure 4) walk cycle in place, one full stride, a slow loose-limbed country walk, the kelpie trotting at his heel (draw it). Loop."
  },
  {
   "n": 3191,
   "who": "gumbowie-local",
-  "action": "kid-bike-ride",
-  "view": "side-left",
+  "action": "dad-pram-walk",
+  "view": "side-walk",
   "loop": true,
-  "desc": "SIDE VIEW, exact profile facing LEFT: the kid (sheet 3188, figure 5) riding the BMX in place, one full pedal cycle, standing on the pedals, wheels turning, a lazy wobble. Loop."
+  "desc": "SIDE VIEW, exact profile facing right: the young dad (sheet 3189, figure 3) walk cycle in place, one full stride, pushing the pram (draw it, plain, no logos), a coffee cup in one hand. Loop."
  },
  {
   "n": 3192,
-  "who": "group",
-  "action": "gumbowie-footpath-chat",
-  "view": "wide",
+  "who": "gumbowie-local",
+  "action": "kid-bike-ride",
+  "view": "side-left",
   "loop": true,
-  "desc": "Pair, three-quarter right: the farmer and the older Aboriginal woman (sheet 3188) yarning on the footpath, the shopping bag at her feet: she tells a story with one hand, he chuckles and pushes his hat back, nods slowly. Loop."
+  "desc": "SIDE VIEW, exact profile facing LEFT: the kid (sheet 3189, figure 5) riding the BMX in place, one full pedal cycle, standing on the pedals, wheels turning, a lazy wobble. Loop."
  },
  {
   "n": 3193,
   "who": "group",
-  "action": "gumbowie-main-street",
+  "action": "gumbowie-footpath-chat",
   "view": "wide",
   "loop": true,
-  "desc": "Small group, wide view: four or five Gumbowie locals (from sheet 3188: the caf\u00e9 owner, the tradie, the young dad with the pram and one more) gathered outside the caf\u00e9 in place, chatting, a wave to someone across the road, a laugh, the dad rocking the pram. Loop."
+  "desc": "Pair, three-quarter right: the farmer and the older Aboriginal woman (sheet 3189) yarning on the footpath, the shopping bag at her feet: she tells a story with one hand, he chuckles and pushes his hat back, nods slowly. Loop."
  },
  {
   "n": 3194,
-  "who": "gumbowie-local",
-  "action": "cafe-owner-wipe-tables",
-  "view": "34R",
+  "who": "group",
+  "action": "gumbowie-main-street",
+  "view": "wide",
   "loop": true,
-  "desc": "The caf\u00e9 owner (sheet 3188, figure 1) wiping down an outdoor caf\u00e9 table with her tea towel (draw the table), straightening a chair, flicking the towel over her shoulder, calling a greeting to the right. Loop."
+  "desc": "Small group, wide view: four or five Gumbowie locals (from sheet 3189: the caf\u00e9 owner, the tradie, the young dad with the pram and one more) gathered outside the caf\u00e9 in place, chatting, a wave to someone across the road, a laugh, the dad rocking the pram. Loop."
  },
  {
   "n": 3195,
   "who": "gumbowie-local",
-  "action": "tradie-whipper-snip",
+  "action": "cafe-owner-wipe-tables",
   "view": "34R",
   "loop": true,
-  "desc": "The tradie (sheet 3188, figure 2) whipper-snipping a verge, sweeping the trimmer (draw it, plain, no logos) left and right low to the ground, little bits of dry grass flying, earmuffs on. Loop."
+  "desc": "The caf\u00e9 owner (sheet 3189, figure 1) wiping down an outdoor caf\u00e9 table with her tea towel (draw the table), straightening a chair, flicking the towel over her shoulder, calling a greeting to the right. Loop."
  },
  {
   "n": 3196,
   "who": "gumbowie-local",
-  "action": "farmer-lean-ute",
+  "action": "tradie-whipper-snip",
   "view": "34R",
   "loop": true,
-  "desc": "The farmer (sheet 3188, figure 4) leaning on the tray of an unseen ute to his right, idle loop: chewing a match, squinting at the sky for rain, shaking his head, the kelpie scratching an ear at his feet. Loop."
+  "desc": "The tradie (sheet 3189, figure 2) whipper-snipping a verge, sweeping the trimmer (draw it, plain, no logos) left and right low to the ground, little bits of dry grass flying, earmuffs on. Loop."
  },
  {
   "n": 3197,
+  "who": "gumbowie-local",
+  "action": "farmer-lean-ute",
+  "view": "34R",
+  "loop": true,
+  "desc": "The farmer (sheet 3189, figure 4) leaning on the tray of an unseen ute to his right, idle loop: chewing a match, squinting at the sky for rain, shaking his head, the kelpie scratching an ear at his feet. Loop."
+ },
+ {
+  "n": 3198,
   "who": "group",
   "action": "gumbowie-turn-stare",
   "view": "wide",
   "loop": false,
-  "desc": "Small group, wide view: the caf\u00e9 owner, the tradie and the young dad (sheet 3188) turn to see something odd off to the right (Mate, the walking tree), pause, then shrug and wave as if this happens every week, and carry on. Gentle 'a bit odd, not that odd' comedy."
+  "desc": "Small group, wide view: the caf\u00e9 owner, the tradie and the young dad (sheet 3189) turn to see something odd off to the right (Mate, the walking tree), pause, then shrug and wave as if this happens every week, and carry on. Gentle 'a bit odd, not that odd' comedy."
  },
  {
-  "n": 3198,
+  "n": 3199,
   "who": "gumbowie-local",
   "action": "woman-shopping-walk",
   "view": "34R-walk",
   "loop": true,
-  "desc": "The older Aboriginal woman (sheet 3188, figure 6) walk cycle in place, one full stride, unhurried, a full shopping bag in one hand, nodding hello to someone she passes. Respectful, ordinary. Loop."
+  "desc": "The older Aboriginal woman (sheet 3189, figure 6) walk cycle in place, one full stride, unhurried, a full shopping bag in one hand, nodding hello to someone she passes. Respectful, ordinary. Loop."
  }
 ]
