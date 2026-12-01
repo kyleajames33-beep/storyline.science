@@ -34,7 +34,7 @@ export const MicroZoom: React.FC<MicroZoomProps> = ({
   const {f, p} = useBeat(durationInFrames);
   const push = smooth(p, .08, .62);
   const reveal = smooth(p, .37, .66);
-  const radius = reveal * 1240;
+  const radius = reveal * Math.hypot(Math.max(focus[0], 1920 - focus[0]), Math.max(focus[1], 1080 - focus[1]));
   const worldScale = 1 + 2.1 * push;
   return <Stage f={f} p={p} caption={caption}>
     {reveal < 1 && <AbsoluteFill style={{transformOrigin: `${focus[0]}px ${focus[1]}px`, transform: `scale(${worldScale})`}}>
@@ -74,14 +74,15 @@ export const GermSpread: React.FC<GermSpreadProps> = ({
 }) => {
   const {f, p} = useBeat(durationInFrames);
   const generations = Math.max(1, Math.ceil(Math.log2(locations.length)));
+  const interval = .66 / generations;
   const positioned = locations.map(([x, y], i) => {
     if (i === 0) return {at: [x, y] as Point, born: 1};
     // Each doubling puts a daughter beside a different cell from the previous generation.
     const generation = Math.floor(Math.log2(i));
     const parent = i - 2 ** generation;
     const origin = locations[parent];
-    const start = .17 + generation * .54 / generations;
-    const born = smooth(p, start, start + .18);
+    const start = .17 + generation * interval;
+    const born = smooth(p, start, start + interval);
     return {at: [mix(origin[0], x, born), mix(origin[1], y, born)] as Point, born};
   });
   return <Stage f={f} p={p} caption={caption}>
@@ -123,7 +124,9 @@ export const WantedPosterWall: React.FC<WantedPosterWallProps> = ({
   match = 'smallpox', wallPlate = 'micro-wanted-wall', memoryAction = 'memorycell/pin-poster',
 }) => {
   const {f, p} = useBeat(durationInFrames);
-  const found = wanted.findIndex((germ) => germ === match || (germ === 'cowpox' && match === 'smallpox'));
+  const visible = wanted.slice(0, posterSlots.length);
+  const exact = visible.indexOf(match);
+  const found = exact < 0 && match === 'smallpox' ? visible.indexOf('cowpox') : exact;
   const glow = smooth(p, .60, .76);
   const arriving = smooth(p, .40, .68);
   const id = useId();
@@ -132,7 +135,7 @@ export const WantedPosterWall: React.FC<WantedPosterWallProps> = ({
     <Canvas>
       <defs><linearGradient id={id} x2=".33" y2="1"><stop stopColor="#ffe1a8" />
         <stop offset=".55" stopColor="#dfb57b" /><stop offset="1" stopColor="#b78259" /></linearGradient></defs>
-      {posterSlots.slice(0, wanted.length).map(([[x, y], angle], i) => {
+      {posterSlots.slice(0, visible.length).map(([[x, y], angle], i) => {
         const pinned = smooth(p, i * .045, .20 + i * .045);
         const lit = i === found ? glow : 0;
         const page = 'M-115-155L116-150 119 151Q35 145-118 157Z';
@@ -142,7 +145,7 @@ export const WantedPosterWall: React.FC<WantedPosterWallProps> = ({
           <path d={page} fill={`url(#${id})`} stroke={ink} strokeWidth="5" />
           <path d="M-102-138L101-134 103 134-103 139Z" fill="none" stroke="#795138" strokeWidth="2" />
           <text y="-79" textAnchor="middle" fill={ink} fontFamily={F.title} fontSize="54">WANTED</text>
-          <Germ kind={wanted[i]} action="" at={[0, 7]} f={0} size={46} beads={2} />
+          <Germ kind={visible[i]} action="" at={[0, 7]} f={0} size={46} beads={2} />
           <path d="M-73 80h146M-55 101h110" stroke="#856044" strokeWidth="4" opacity=".73" />
           <circle cy="-147" r="11" fill="#71352e" stroke={ink} strokeWidth="4" />
           <circle cx="-2" cy="-150" r="3" fill={gold} />

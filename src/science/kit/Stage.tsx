@@ -19,7 +19,8 @@ export const mix = (a: number, b: number, p: number) => a + (b - a) * p;
 export function useBeat(durationInFrames?: number) {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  return {f, p: f / Math.max(1, (durationInFrames ?? 7 * fps) - 1)};
+  const frames = Math.max(1, durationInFrames ?? 7 * fps);
+  return {f, p: Math.min(1, f / Math.max(1, frames - 1)), frames};
 }
 
 export const Canvas: React.FC<{children: React.ReactNode}> = ({children}) => (

@@ -30,13 +30,13 @@ export type WallBreakerProps = BeatProps & {dishPlate?: string; mouldAction?: st
 export const WallBreaker: React.FC<WallBreakerProps> = ({
   caption, durationInFrames, dishPlate = 'micro-petri', mouldAction = 'penicillium/release',
 }) => {
-  const {f, p} = useBeat(durationInFrames);
+  const {f, p, frames} = useBeat(durationInFrames);
   const id = useId();
   const arriving = smooth(p, .29, .55);
   const jam = smooth(p, .49, .60);
   const fail = smooth(p, .67, .88);
   const grow = smooth(p, .08, .51);
-  const releaseFrame = f - Math.round((durationInFrames ?? 210) * .25);
+  const releaseFrame = f - Math.round(frames * .25);
   return <Stage f={f} p={p} caption={caption}>
     <Backdrop name={dishPlate} f={f}><MicroTerrain kind="agar" /></Backdrop>
     <Canvas>
