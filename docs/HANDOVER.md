@@ -96,6 +96,13 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   (e.g. `des/double-take-cu`): the first batch had silently overwritten four full-body actions with same-named
   close-ups (des/double-take, mate/pen-hovers, semmelweis/realisation, beryl/mortified); all four restored from
   history. `ingest_motion.py` now adds `-cu` itself and refuses to overwrite an action cut from a different sheet.
+  **Frames are compressed (2026-12-01):** every cut frame in `public/motion` is a dithered 256-colour PNG
+  (238 MB -> 52 MB). Run `python3 scripts/compress_frames.py` after each ingest (`match_colour.py` already calls it).
+  Source sheets in `docs/motion/` and `public/motion/_orig/` stay lossless, so any action can be re-cut at full
+  quality. All close-up actions are named `<action>-cu` (semmelweis/grief-cu, anna/fever-cu, anna/beg-cu,
+  kolletschka/nick-cu renamed too; no code used the old names).
+  **Merged from Codex:** PR 5 (`scripts/cut_mouths.py`, `src/scene/Talker.tsx`, `scripts/check_sheets.py`) and PR 6
+  (`Ep1Library` composition: the whole Ep1 animatic from the motion library and plates).
   Still to pull: 627-681, JOB 07, 08, 09 as they land.
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
   `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
