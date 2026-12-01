@@ -24,6 +24,8 @@ SHARED RULES (every item):
 - Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
 - Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
 
+EFFECT SHEETS (items whose view is fx): these are not characters. Ignore 'same character in every frame' and 'neutral pose' above: draw the named effect changing naturally across the 12 cells, its source point (wick, spout, ground line, door edge) fixed in the same place in every cell, painterly hand-drawn shapes in the show style, transparent background, no airbrushed blur.
+
 THE LIST
 
 2801 · 2801_fx_fx_dust-puff-landing_12f.png  (motion)
