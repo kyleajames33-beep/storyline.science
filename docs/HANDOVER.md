@@ -207,6 +207,14 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   `chatgpt_jobs.py`). Their reference images are in ONE Drive folder, `4 · Motion library / 0 · Shared references`
   (64 files), not copied per job; cross-job references name the other job's folder, so JOB 09-12 must finish first.
   Codex round 3 prompts: `docs/prompts/codex-round3.md`.
+- **Status 2026-12-01 ~14:00 (all PRs merged):** art made 310 of 1,333 items in JOBs 05-22 (`docs/art-status.md`,
+  regenerate with `python3 scripts/art_status.py`); JOBs 13-28 not started; ChatGPT idle since 12:02. Codex round 3/4
+  merged: `scripts/ingest_job.py` (one-command ingest) + `art_status.py` (#20), plate regrades + `LightsCheck` (#22),
+  smooth in-betweens + `Performance` blending + `SmoothCompare` (#23), science kit (#24), Ep3-Ep10 animatics that fill in
+  as art lands (#25, `npx tsx scripts/animatic_coverage.ts`), wobble checker (#26, `docs/art/wobble-report.md`, 3 redraws
+  in `docs/prompts/redo-wobble.txt`). Open flags for Kyle: Jayden's jersey drawn slate/hooped not sky-blue; gum trees
+  in `dairy`, `pouilly-field`, `dorset-field`; WHO emblem on `1207_model_smallpox-hunters`; beer stubby in `pod-interior*`;
+  Red Cross sign on `clinic-outside`.
 - **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
   live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
   lying, and leaning runs: `semmelweis/run` is 0.78).
