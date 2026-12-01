@@ -41,3 +41,33 @@
   on it: the humans shrug ("it's just a sore throat, who cares?"), so why is Mate so sick? That forces the crew to learn
   how the immune system works: human bodies have met it before, hers never has. The alternative was measles (a virus,
   closer to the real history of new diseases hitting people who'd never met them, but antibiotics don't work on it).
+
+## Keeping it fresh: episode formats (Decided 2026-12-01, Kyle: "I like all of it")
+Not every episode is "open door, meet scientist". Roughly half trips, half wildcards, science in every one:
+1. **History comes to us:** someone comes back through the door (e.g. Semmelweis lost in modern Gumbowie).
+2. **Home episodes, no trip:** a bug spreads through Gumbowie (the bowls club) and the crew use what they've learned.
+3. **Door malfunctions:** it opens somewhere useless, or splits the crew between two eras.
+4. **Character episodes:** e.g. Beryl's family turn up.
+5. **Mate's inspection:** someone from her planet checks her report.
+
+## Classroom coverage: checked against the NSW syllabus (2026-12-01)
+Teachers use these as 7-minute lesson hooks, not whole units, so the test is whether the season hits the big ideas.
+Checked against NSW Science 7–10 (2023), Stage 5 Disease, outcome **SC5-DIS-01** ("explains how an understanding of
+the causes of disease can be used to prevent and manage the spread of disease"). Content groups and our coverage:
+
+| Syllabus content | Covered by | Status |
+|---|---|---|
+| Homeostasis: stable internal conditions, nervous vs endocrine systems, coordinating responses | nothing yet | **Gap** |
+| Infectious vs non-infectious disease; causes | Semmelweis, Marshall (germ vs "stress" ulcers) | Partly |
+| A common non-infectious disease affecting Australians today (data) | nothing yet | **Gap** |
+| Modelling how infectious diseases spread | Snow (the pump map), finale | Covered |
+| Body's barriers and response to pathogens | Finale (Mate's immune system) | Covered |
+| How a vaccine stimulates antibodies | Jenner (and Pasteur) | Covered |
+| Reducing incidence and spread of infectious disease | Semmelweis, Snow, public health episode | Covered |
+| Aboriginal and/or Torres Strait Islander Peoples' use of plants to prevent or control disease | not used (no consultant yet) | Parked |
+| Immunisation programs vs disease occurrence (data) | Jenner episode's closing data beat | Covered |
+| Australian technological advances for disease or physical trauma | Marshall (Perth); Florey (Adelaide-born) | Partly |
+
+Gaps to decide on (Claude's suggestions, Proposed): homeostasis and non-infectious disease don't fit "Germ Wars".
+Either a second series about the body (e.g. insulin: Banting and Best's 1922 children's ward = endocrine system +
+non-infectious disease; Graeme Clark's bionic ear = nervous system + Aussie technology), or one or two specials.
