@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "warped detail",
+    "9": "warped detail",
+    "10": "warped detail"
+  },
+  "source": [
+    "010_des_34R_think_12f.png",
+    12,
+    169,
+    392,
+    87.0,
+    378.0,
+    false,
+    "34R",
+    349.0,
+    350.0
+  ]
+}

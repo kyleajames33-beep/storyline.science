@@ -1,0 +1,21 @@
+{
+  "frames": 23,
+  "skipped": {
+    "5": "warped detail",
+    "6": "flow",
+    "8": "flow",
+    "9": "flow"
+  },
+  "source": [
+    "039_jayden_34R_laugh_12f.png",
+    12,
+    201,
+    386,
+    111.0,
+    373.0,
+    false,
+    "34R",
+    346.0,
+    346.0
+  ]
+}

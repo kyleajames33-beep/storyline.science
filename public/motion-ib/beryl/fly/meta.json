@@ -1,0 +1,26 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "3": "silhouette",
+    "5": "flow",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "silhouette",
+    "9": "silhouette",
+    "10": "flow"
+  },
+  "source": [
+    "055_beryl_34R-fly_fly_12f.png",
+    12,
+    521,
+    308,
+    256.0,
+    297.0,
+    true,
+    "34R-fly",
+    235.0,
+    275.0
+  ]
+}

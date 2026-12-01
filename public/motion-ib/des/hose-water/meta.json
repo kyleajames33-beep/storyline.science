@@ -1,0 +1,23 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "warped detail",
+    "2": "warped detail",
+    "6": "warped detail",
+    "7": "flow",
+    "8": "warped detail",
+    "11": "warped detail"
+  },
+  "source": [
+    "308_des_34R_hose-water_12f.png",
+    12,
+    261,
+    386,
+    96.0,
+    373.0,
+    true,
+    "34R",
+    343.0,
+    346.0
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "4": "warped detail",
+    "8": "warped detail",
+    "9": "warped detail"
+  },
+  "source": [
+    "002_des_34R_explain_12f.png",
+    12,
+    207,
+    442,
+    115.0,
+    427.0,
+    false,
+    "34R",
+    396.0,
+    396.0
+  ]
+}

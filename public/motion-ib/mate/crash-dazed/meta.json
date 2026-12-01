@@ -1,0 +1,24 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "5": "flow",
+    "6": "warped detail",
+    "7": "silhouette"
+  },
+  "source": [
+    "307_mate_34R_crash-dazed_12f.png",
+    12,
+    336,
+    352,
+    182.0,
+    340.0,
+    false,
+    "34R",
+    234.0,
+    315.0
+  ]
+}

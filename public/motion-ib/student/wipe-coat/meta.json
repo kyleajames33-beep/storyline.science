@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "warped detail",
+    "4": "flow",
+    "8": "silhouette"
+  },
+  "source": [
+    "099_student_34R_wipe-coat_12f.png",
+    12,
+    235,
+    380,
+    117.0,
+    367.0,
+    false,
+    "34R",
+    340.0,
+    340.0
+  ]
+}

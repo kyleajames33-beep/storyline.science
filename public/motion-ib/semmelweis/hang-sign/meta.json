@@ -1,0 +1,19 @@
+{
+  "frames": 23,
+  "skipped": {
+    "3": "flow",
+    "10": "flow"
+  },
+  "source": [
+    "125_semmelweis_34R_hang-sign_12f.png",
+    12,
+    273,
+    386,
+    84.0,
+    373.0,
+    false,
+    "34R",
+    346.0,
+    346.0
+  ]
+}

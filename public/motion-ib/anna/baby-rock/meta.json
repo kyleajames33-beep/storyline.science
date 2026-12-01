@@ -1,0 +1,21 @@
+{
+  "frames": 24,
+  "skipped": {
+    "2": "flow",
+    "5": "flow",
+    "7": "flow",
+    "9": "flow"
+  },
+  "source": [
+    "085_anna_bed_baby-rock_12f.png",
+    12,
+    372,
+    374,
+    186.0,
+    361.0,
+    true,
+    "bed",
+    333.0,
+    335.0
+  ]
+}

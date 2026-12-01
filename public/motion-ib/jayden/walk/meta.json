@@ -1,0 +1,25 @@
+{
+  "frames": 24,
+  "skipped": {
+    "2": "silhouette",
+    "3": "warped detail",
+    "4": "silhouette",
+    "5": "flow",
+    "7": "silhouette",
+    "8": "flow",
+    "9": "silhouette",
+    "10": "silhouette"
+  },
+  "source": [
+    "045_jayden_34R-walk_walk_12f.png",
+    12,
+    254,
+    376,
+    118.0,
+    363.0,
+    true,
+    "34R-walk",
+    336.0,
+    337.0
+  ]
+}

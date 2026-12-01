@@ -1,0 +1,24 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "warped detail",
+    "2": "warped detail",
+    "3": "flow",
+    "8": "flow",
+    "9": "flow",
+    "10": "warped detail",
+    "11": "warped detail"
+  },
+  "source": [
+    "040_jayden_34R_hands-on-head_12f.png",
+    12,
+    191,
+    355,
+    97.0,
+    343.0,
+    false,
+    "34R",
+    317.0,
+    318.0
+  ]
+}

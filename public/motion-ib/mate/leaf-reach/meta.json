@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette"
+  },
+  "source": [
+    "309_mate_34R_leaf-reach_12f.png",
+    12,
+    260,
+    373,
+    119.0,
+    360.0,
+    false,
+    "34R",
+    334.0,
+    334.0
+  ]
+}

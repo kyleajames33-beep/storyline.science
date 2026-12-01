@@ -1,0 +1,27 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "flow",
+    "5": "flow",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "flow",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "079_semmelweis_34R-walk_walk_12f.png",
+    12,
+    296,
+    385,
+    144.0,
+    372.0,
+    true,
+    "34R-walk",
+    345.0,
+    345.0
+  ]
+}

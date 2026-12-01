@@ -1,0 +1,28 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "warped detail",
+    "3": "warped detail",
+    "5": "silhouette",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "silhouette",
+    "9": "silhouette",
+    "10": "warped detail",
+    "11": "warped detail",
+    "12": "silhouette"
+  },
+  "source": [
+    "640_group_wide_sewer-dig_12f.png",
+    12,
+    447,
+    294,
+    217.0,
+    284.0,
+    true,
+    "wide",
+    206.0,
+    263.0
+  ]
+}

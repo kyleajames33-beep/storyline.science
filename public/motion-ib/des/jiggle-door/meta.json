@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "6": "silhouette",
+    "7": "flow"
+  },
+  "source": [
+    "116_des_34R_jiggle-door_12f.png",
+    12,
+    228,
+    378,
+    117.0,
+    365.0,
+    false,
+    "34R",
+    337.0,
+    338.0
+  ]
+}

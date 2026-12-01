@@ -1,0 +1,27 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "flow",
+    "3": "flow",
+    "4": "flow",
+    "5": "warped detail",
+    "6": "warped detail",
+    "7": "flow",
+    "8": "warped detail",
+    "9": "warped detail",
+    "10": "flow",
+    "11": "warped detail"
+  },
+  "source": [
+    "624_lizzie_34R_empty-pump_12f.png",
+    12,
+    271,
+    384,
+    99.0,
+    371.0,
+    false,
+    "34R",
+    338.0,
+    344.0
+  ]
+}

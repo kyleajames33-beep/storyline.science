@@ -1,0 +1,24 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "5": "silhouette",
+    "6": "silhouette",
+    "8": "silhouette"
+  },
+  "source": [
+    "032_mate_34R_turn-page_12f.png",
+    12,
+    251,
+    373,
+    121.0,
+    360.0,
+    false,
+    "34R",
+    334.0,
+    334.0
+  ]
+}

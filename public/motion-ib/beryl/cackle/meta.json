@@ -1,0 +1,24 @@
+{
+  "frames": 23,
+  "skipped": {
+    "3": "flow",
+    "4": "flow",
+    "5": "flow",
+    "6": "flow",
+    "7": "flow",
+    "8": "silhouette",
+    "9": "warped detail"
+  },
+  "source": [
+    "050_beryl_34R-perch_cackle_12f.png",
+    12,
+    397,
+    382,
+    170.0,
+    369.0,
+    false,
+    "34R-perch",
+    335.0,
+    342.0
+  ]
+}
