@@ -40,6 +40,7 @@ type Cut = {
 export type Shot = Cut & {
   scene: string;
   duration: number;
+  caption?: string;
 };
 
 export const actor = (
@@ -50,13 +51,16 @@ export const actor = (
 export const prop = (name: string, x: number, y: number, width: number, height: number): PropCue =>
   ({path: `props/${name}.png`, x, y, width, height});
 
-export const scene = (name: string, start: number, end: number, cuts: Cut[]): Shot[] =>
-  cuts.map((cut, i) => ({
+export const scene = (name: string, start: number, end: number, cuts: Cut[]): Shot[] => {
+  const hasLines = cuts.some((cut) => cut.lines?.length);
+  return cuts.map((cut, i) => ({
     ...cut,
     scene: name,
     at: frames(start + cut.at),
     duration: frames((cuts[i + 1]?.at ?? end - start) - cut.at),
+    caption: hasLines || cut.title ? undefined : name,
   }));
+};
 
 export const episodeLength = (shots: Shot[]) => {
   let end = 0;

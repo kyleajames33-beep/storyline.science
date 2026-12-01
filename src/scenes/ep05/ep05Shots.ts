@@ -311,13 +311,13 @@ export const ep05Shots: Shot[] = [
   ...scene("STINGER", 500, 512, [
     {at: 0,
       stage: {
-        plate: "gumbowie", description: "Beryl checks a local sheep's ears.",
+        plate: "gumbowie-fence", description: "Beryl checks a local sheep's ears.",
         actions: [actor("beryl/head-tilt", 600, 775, 430), actor("agathe/stare", 1220, 921, 420, true)],
       },
     },
     {at: 6,
       stage: {
-        plate: "gumbowie", description: "Des offers a neighbour his elbow.",
+        plate: "gumbowie-fence", description: "Des offers a neighbour his elbow.",
         actions: [actor("des/elbow-offer", 890, 914, 420)],
       },
     },

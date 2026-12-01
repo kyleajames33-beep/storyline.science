@@ -28,46 +28,58 @@ const Performance: React.FC<{cue: ActionCue; stage: Stage; f: number; assets: Re
   const entry = assets.action(cue.name);
 
   if (!entry) {
-    const width = Math.max(265, Math.min(410, cue.unit));
+    const width = Math.max(260, Math.min(320, cue.unit));
     return <Label name={cue.name} detail={stage.description} style={{
       position: 'absolute', width, left: Math.max(24, Math.min(1896 - width, x - width / 2)),
-      bottom: Math.max(155, 1080 - cue.y),
+      bottom: Math.max(205, 1080 - cue.y),
     }} />;
   }
 
-  // Keep the registered anchor in place. Trim transparent canvas margins out
-  // of the scaling calculation only when the source has usable rest sizing.
+  // Fit the whole sheet inside the frame at both ends of the move,
+  // keeping its size and registered anchor steady during travel.
   const footX = cue.flip ? entry.w - entry.footX : entry.footX;
+  const restHeight = entry.restH ?? entry.figureH;
+  const targetHeight = castHeight(cue.name, cue.unit);
+  const endX = cue.travel?.x ?? cue.x;
   const scale = Math.min(
-    castHeight(cue.name, cue.unit) / (entry.restH ?? entry.figureH),
-    (x - 20) / Math.max(1, footX),
-    (1900 - x) / Math.max(1, entry.w - footX),
+    targetHeight / restHeight,
+    (Math.min(cue.x, endX) - 20) / Math.max(1, footX),
+    (1900 - Math.max(cue.x, endX)) / Math.max(1, entry.w - footX),
     (cue.y - 20) / Math.max(1, entry.footY),
     (1060 - cue.y) / Math.max(1, entry.h - entry.footY),
   );
-  const unit = cue.unit * scale * (entry.restH ?? entry.figureH) / castHeight(cue.name, cue.unit);
+  const unit = cue.unit * scale * restHeight / targetHeight;
   return <Action name={cue.name} x={x} y={cue.y} unit={unit}
     f={f} from={start} flip={cue.flip} shadow={cue.shadow} />;
 };
 
 const ShotStage: React.FC<{stage: Stage; f: number; assets: Resolver}> = ({stage, f, assets}) => {
   const plate = assets.plate(stage.plate) ? stage.plate : undefined;
+  const artwork = <>
+    {stage.actions?.map((cue) => <Performance key={cue.name} cue={cue} stage={stage} f={f} assets={assets} />)}
+    {stage.props?.filter(({path}) => assets.prop(path)).map(({path, x, y, width, height}) => (
+      <Img key={path} src={staticFile(path)} style={{
+        position: 'absolute', left: x, top: y, width, height, objectFit: 'contain', objectPosition: 'center bottom',
+      }} />
+    ))}
+  </>;
   return <AbsoluteFill style={{overflow: 'hidden', background: 'radial-gradient(ellipse at center, #353c32, #121b1a 75%)'}}>
-    {plate
-      ? <Plate name={plate} f={f} cameo={false} />
-      : <Label name={stage.plate} detail={stage.description} style={{
-        position: 'absolute', top: 48, left: 48, maxWidth: 870, textAlign: 'left',
-      }} />}
-    <LightMatch name={plate} f={f}>
-      {stage.actions?.map((cue) => <Performance key={cue.name} cue={cue} stage={stage} f={f} assets={assets} />)}
-      {stage.props?.map(({path, x, y, width, height}) => assets.prop(path)
-        ? <Img key={path} src={staticFile(path)} style={{
-          position: 'absolute', left: x, top: y, width, height, objectFit: 'contain', objectPosition: 'center bottom',
-        }} />
-        : <Label key={path} name={path} detail={stage.description} style={{
-          position: 'absolute', top: Math.min(y, 700), left: Math.min(x, 1570), width: Math.max(260, Math.min(400, width)),
-        }} />)}
-    </LightMatch>
+    {plate ? <>
+      <Plate name={plate} f={f} cameo={false} />
+      <LightMatch name={plate} f={f}>{artwork}</LightMatch>
+    </> : <>
+      <Label name={stage.plate} detail={stage.description} style={{
+        position: 'absolute', top: 56, left: '50%', transform: 'translateX(-50%)',
+        width: 'max-content', maxWidth: 1400, padding: '20px 36px', fontSize: 40,
+      }} />
+      {artwork}
+    </>}
+    {stage.props?.filter(({path}) => !assets.prop(path)).map(({path, x, y}) => (
+      <Label key={path} name={path} detail={stage.description} style={{
+        position: 'absolute', top: Math.max(240, Math.min(y, 380)),
+        left: Math.min(x, 1604), width: 280,
+      }} />
+    ))}
   </AbsoluteFill>;
 };
 
@@ -86,7 +98,7 @@ const AnimaticShot: React.FC<{shot: Shot; assets: Resolver}> = ({shot, assets}) 
     from += span;
     return active;
   });
-  const caption = line?.[1] ?? (lines.length === 0 && !shot.title ? shot.scene : undefined);
+  const caption = line?.[1] ?? shot.caption;
 
   return <AbsoluteFill style={{background: '#131b1b', overflow: 'hidden'}}>
     {shot.stage && (shot.right ? <>
@@ -109,9 +121,9 @@ const AnimaticShot: React.FC<{shot: Shot; assets: Resolver}> = ({shot, assets}) 
       <div style={{fontSize: 60, maxWidth: 1520}}>{shot.title}</div>
     </AbsoluteFill>}
     {caption && <div style={{
-      position: 'absolute', bottom: 35, left: '50%', transform: 'translateX(-50%)', width: 'max-content',
-      boxSizing: 'border-box', maxWidth: 1460, padding: '12px 24px', borderRadius: 8, textAlign: 'center',
-      color: '#fff8ec', background: '#101818f0', font: '42px/1.18 system-ui, sans-serif',
+      position: 'absolute', bottom: 22, left: '50%', transform: 'translateX(-50%)', width: 'max-content',
+      boxSizing: 'border-box', maxWidth: 1600, padding: '12px 24px', borderRadius: 8, textAlign: 'center',
+      color: '#fff8ec', background: '#101818f0', font: '38px/1.18 system-ui, sans-serif',
     }}>
       {line?.[0] && <div style={{fontSize: 22, fontWeight: 700, color: '#efbd77', marginBottom: 4}}>{line[0]}</div>}
       {caption}

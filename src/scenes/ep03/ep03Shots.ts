@@ -40,9 +40,14 @@ export const ep03Shots: Shot[] = [
     },
     {at: 35,
       stage: {
-        plate: "yard-verandah", description: "Mary cooks while Jayden tries a spoonful.",
-        actions: [actor("mary/cook-stir", 1180, 913, 390, true), actor("jayden/eat-mouth-full", 625, 938), actor("beryl/hop", 900, 900, 340)],
-        props: [prop("peach-ice-cream", 750, 655, 230, 200)],
+        plate: "des-kitchen", description: "Mary takes over the kitchen and cooks dinner.",
+        actions: [actor("mary/cook-stir", 960, 923, 435)],
+      },
+    },
+    {at: 43,
+      stage: {
+        plate: "yard-verandah", description: "Jayden eats dinner and Beryl gets the crusts.",
+        actions: [actor("jayden/eat-mouth-full", 645, 927, 395), actor("beryl/perch-idle", 1260, 758, 390, true)],
       },
       lines: [["JAYDEN", "Bro. This is unreal."]],
     },
@@ -297,7 +302,7 @@ export const ep03Shots: Shot[] = [
     {at: 6,
       stage: {
         plate: "dunny-sink-closeup", description: "Des washes his hands and hums.",
-        actions: [actor("des/wash-hands-hum", 1000, 934, 455)],
+        actions: [actor("des/wash-hands-hum", 1340, 1041, 640, true)],
       },
     },
   ]),

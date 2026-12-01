@@ -11,13 +11,13 @@ export const ep10Shots: Shot[] = [
     {at: 12,
       stage: {
         plate: "dunny-sink-closeup", description: "Des gargles at the tin sink.",
-        actions: [actor("des/gargle", 950, 933, 450)],
+        actions: [actor("des/gargle", 1340, 1041, 635, true)],
       },
     },
     {at: 19,
       stage: {
         plate: "dunny-sink-closeup", description: "Des coughs into his hand.",
-        actions: [actor("des/cough-into-hand", 950, 933, 450, false, 2)],
+        actions: [actor("des/cough-into-hand", 1340, 1041, 635, true, 2)],
       },
       lines: [["DES", "Just a sore throat."]],
     },
@@ -128,7 +128,7 @@ export const ep10Shots: Shot[] = [
     },
     {at: 29,
       stage: {
-        plate: "yard-verandah", description: "Des tells hinge stories through the closed door.",
+        plate: "shed-door-wash-station", description: "Des tells hinge stories through the closed door.",
         actions: [actor("des/sit-against-door", 960, 931)],
       },
       lines: [["DES", "…and that's why you never buy a cheap hinge."]],
@@ -325,7 +325,7 @@ export const ep10Shots: Shot[] = [
     {at: 7,
       stage: {
         plate: "dunny-sink-closeup", description: "Des washes, rinses and dries his hands properly.",
-        actions: [actor("des/wash-rinse-dry", 960, 932, 470)],
+        actions: [actor("des/wash-rinse-dry", 1340, 1041, 640, true)],
       },
     },
     {at: 17,

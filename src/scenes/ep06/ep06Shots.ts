@@ -277,13 +277,13 @@ export const ep06Shots: Shot[] = [
     {at: 0,
       stage: {
         plate: "dunny-sink-closeup", description: "Jayden squints at a scraping from his tooth.",
-        actions: [actor("jayden/scrape-tooth-squint", 955, 941, 455)],
+        actions: [actor("jayden/scrape-tooth-squint", 1340, 1041, 590, true)],
       },
     },
     {at: 7,
       stage: {
         plate: "dunny-sink-closeup", description: "Jayden brushes his teeth.",
-        actions: [actor("jayden/brush-teeth", 956, 941, 455)],
+        actions: [actor("jayden/brush-teeth", 1340, 1041, 590, true)],
       },
     },
   ]),
