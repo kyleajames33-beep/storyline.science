@@ -126,6 +126,20 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 
 ---
 
+## The pod door: how the trips work (Decided 2026-12-01, Kyle by voice: "all three are worth putting together")
+- **It's Mate's pod, and it's broken.** Her craft crashed at Des's place. Des patched it with an old wooden door and his
+  own hinge, and now the door opens onto moments in history, never quite reliably.
+- **Des's fine-tuning steers it, by accident.** Every fiddle with the hinge or the door shifts where it opens. Nobody
+  means to choose a destination; every arrival is an accident he takes credit for ("Should do. Probably.").
+- **Mate won't explain it.** She knows more about how the pod works than she lets on, but explaining would give away
+  why she's really here (the scouting mission). So she deflects, or changes the subject to her report.
+- **Craig is onto it.** He's been through the door before (his own past), quietly knows how it works, and sometimes
+  nudges it: a shove of the door with his rump, a hinge he "happens" to sit on. Nobody notices. He never explains.
+- Open (to decide later): does Craig know Mate's secret? Why does it keep opening onto great, ignored moments in
+  science? Can it get them home whenever they like, or only sometimes (useful for tension)?
+
+---
+
 ## Do / don't (series-wide)
 - Do: let character create the joke; one character's flaw becomes another's moment to be kind.
 - Do: quiet heart beats with no speeches (the Bluey effect).
