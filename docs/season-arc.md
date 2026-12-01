@@ -122,8 +122,13 @@ bowls-club wildcard).
 Two extra slots, both Kyle's picks: **Ebola 2014** (Dr Ameyo Adadevoh in Lagos, who refused to let a man with Ebola
 leave hospital, which contained the outbreak; she caught it and died: a hero story, recent, handle with care) and **the
 hunt that wiped out smallpox** (the follow-on to Jenner; the only human disease ever eradicated). Facts to check.
-Proposed order (Claude, not yet agreed):
+**Line-up locked (Kyle: "we're good with the ten")**; running order below (adjustable):
 1 Semmelweis · 2 Snow · 3 Typhoid Mary at the bowls club (wildcard) · 4 Jenner · 5 Pasteur's sheep showdown ·
 6 door malfunction (wildcard) · 7 Florey's wartime penicillin · 8 smallpox eradication · 9 Ebola · 10 finale: Mate and Strep.
 Also from the session (Proposed): the Dancing Plague of 1518 as a Short; rabies (Pasteur's boy, Joseph Meister) as a
 cold open or Short; the 1918 flu "maybe" (Kyle).
+
+## A later germs season (Kyle, 2026-12-01)
+Season 1 stays at the 10 above. If there's a second disease season, it can take the big ones left over: COVID, plague
+(the Sydney 1900 outbreak as the Aussie way into the Black Death), the 1918 "Spanish" flu, tuberculosis, Legionnaires'
+(Philadelphia 1976 / Melbourne Aquarium 2000), plus Walter Reed, Elizabeth Kenny and Hendra once fact-checked.
