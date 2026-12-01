@@ -1,0 +1,429 @@
+JOB 31 – Background extras for every era (99 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Background extras for every era of Season 1, so the worlds never look empty: ordinary people who live in each place and time, walking past, chatting, working and occasionally turning to stare at the odd visitors. For each era there is first a MODEL SHEET of six extras (front and three-quarter right only, full body, one neutral expression; this replaces the four-view turnaround and the expression heads in the model sheet rules), then motion sheets that use those people. Extras must sit BEHIND the leads: keep them simpler and less detailed than the main characters (fewer folds and accessories, flatter colour, a slightly softer, more muted palette), but in exactly the same show style. Period and place accuracy matters: real clothes of that year and country, ordinary dignified people, never caricatures of anyone's ethnicity or poverty. No text, logos, badges or emblems anywhere (no Red Cross: if a medical symbol is ever needed, use a plain green cross). Views: 34R-walk = walk cycle in place three-quarter facing right (treadmill); side-walk = exact side profile walking to the RIGHT in place; side-left = exact side profile walking to the LEFT in place; wide = a pair or small group in one cell, same size and position in every cell; 34R-seated = sitting. Walks are one full stride, frames 1 and 7 the contact poses. Place references (bg images and *.jpg) are for period, palette and style only: do not draw the background, keep the sheet's background transparent. Items marked LOOP must have frame 12 flow straight back into frame 1.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+THE LIST
+
+3101 · 3101_model_extras-vienna.png  (model)
+    Reference: REFERENCE – C5 1847 cast.png (in the folder '0 · Shared references'), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Vienna, 1847: six background extras for the General Hospital and the streets outside it, drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each (no expression heads needed): (1) a hospital orderly, a stocky man in his forties in a grey linen work smock, sleeves rolled, a wooden bucket and scrubbing brush; (2) a hospital laundress, a strong young woman in a brown work dress, a white apron and a headscarf; (3) a patient's visitor, an anxious young husband in his best brown Sunday coat, holding his hat in both hands; (4) an old grandmother visitor in a dark shawl and bonnet with a small covered basket; (5) a chestnut seller, a weathered old man in a long patched coat, a woollen cap and fingerless gloves; (6) a lamplighter, a thin man in a short dark jacket and cap carrying a long lighting pole. Biedermeier-era Vienna clothes, accurate to 1847. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3102 · 3102_viennese_34R-walk_laundress-basket-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The 1847 hospital laundress (sheet 3101, figure 2) walk cycle in place, one full stride, carrying a big wicker basket of folded white linen (draw it) on her hip, steady and practical, skirt swinging. Loop.
+
+3103 · 3103_viennese_side-walk_visitor-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: the anxious young husband visitor (sheet 3101, figure 3) walk cycle in place, one full stride, hat turning in his hands, quick nervous steps. Loop.
+
+3104 · 3104_viennese_side-left_grandmother-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing LEFT: the old grandmother visitor (sheet 3101, figure 4) walk cycle in place, one full stride, small slow steps, a little stooped, basket on her arm, shawl held closed. Loop.
+
+3105 · 3105_group_wide_vienna-visitors-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Pair, three-quarter right: the old grandmother and the young husband visitors (sheet 3101) standing side by side waiting outside the ward, talking quietly: she pats his arm, he nods and fiddles with his hat, small natural shifts of weight. Gentle, worried, never melodramatic. Loop.
+
+3106 · 3106_group_wide_vienna-hospital-gate_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Small group, wide view: four or five 1847 Viennese visitors and street folk in period dress (in the style of sheet 3101: shawls, bonnets, brown and grey coats, a cap) waiting at a hospital gate, shifting their weight, one stepping up on tiptoe to look, one turning to murmur to another. Loop.
+
+3107 · 3107_viennese_34R_orderly-scrub_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The hospital orderly (sheet 3101, figure 1) on his knees scrubbing a stone floor with a wooden brush, the bucket beside him (draw it): lean forward, scrub, scrub, sit back, dip the brush, lean forward again. Loop.
+
+3108 · 3108_viennese_34R_lamplighter-light_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The lamplighter (sheet 3101, figure 6) standing at the foot of an unseen street lamp to his right, raising his long pole, reaching up, a small flame catching at its tip, lowering the pole and stepping on. Make frame 12 match frame 1 so it can loop. Loop.
+
+3109 · 3109_viennese_34R_chestnut-seller-roast_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The chestnut seller (sheet 3101, figure 5) at a small iron roasting brazier (draw it, a glow of coals, a little smoke), turning chestnuts with a flat scoop, blowing on his gloved fingers, stamping his feet against the cold. Loop.
+
+3110 · 3110_viennese_34R_husband-idle-wait_12f.png  (motion) [LOOP]
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    The anxious young husband (sheet 3101, figure 3) standing and waiting, idle loop: shifts his weight, glances to the right toward a door, looks down at his hat, sighs. Loop.
+
+3111 · 3111_group_wide_vienna-turn-stare_12f.png  (motion)
+    Reference: your saved image 3101 model sheet (Vienna 1847 extras), REFERENCE – vienna-street-leaving.jpg (in the folder '0 · Shared references')
+    Small group, wide view: three Viennese street folk (the chestnut seller, the laundress with her basket, the grandmother; sheet 3101) go about their business, then all slowly turn their heads to stare at something odd off to the right (the crew), freeze for a beat, then the grandmother crosses herself and they look politely away. Gentle comedy.
+
+3112 · 3112_model_extras-london.png  (model)
+    Reference: REFERENCE – C7 1854 cast.png (in the folder '0 · Shared references'), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Soho, London, 1854: six background extras for Broad Street, drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a costermonger, a wiry man in a patterned neckerchief, a corduroy jacket and a cap, with a hand barrow of cabbages and onions; (2) a young woman factory worker from the percussion-cap works, a plain dark dress, a work apron and her hair tied up; (3) a crossing-sweeper boy of about eleven in an oversized jacket and cap with a worn broom; (4) a watercress girl of about nine in a ragged shawl with a flat basket of watercress bunches; (5) a strong washerwoman in a rolled-sleeve print dress and apron carrying two wooden buckets; (6) a shopkeeper in a waistcoat and long apron with ink-stained sleeve covers. Working Soho, poor but lively and proud, never grotesque. Different people from the C7 cast. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3113 · 3113_londoner_34R-walk_bucket-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The washerwoman (sheet 3112, figure 5) walk cycle in place, one full stride, a full wooden bucket in each hand (draw them), arms straight with the weight, shoulders working, water slopping a little. Loop.
+
+3114 · 3114_londoner_side-walk_costermonger-barrow-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing right: the costermonger (sheet 3112, figure 1) pushing his barrow of vegetables (draw it, wheels turning), walk cycle in place, one full stride, leaning into it. Loop.
+
+3115 · 3115_londoner_side-left_factory-girl-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    SIDE VIEW, exact profile facing LEFT: the young factory worker (sheet 3112, figure 2) walk cycle in place, one full stride, brisk, a shawl over her shoulders and a tin lunch can in one hand (draw it). Loop.
+
+3116 · 3116_group_wide_london-doorstep-gossip_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Pair, three-quarter right: the washerwoman and the factory girl (sheet 3112) chatting on a doorstep, buckets set down, one with hands on hips, the other leaning in and nodding, a shake of the head, a short laugh. Loop.
+
+3117 · 3117_group_wide_london-children-play_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Small group, wide view: three or four 1854 Soho children (the crossing-sweeper boy and the watercress girl from sheet 3112, plus two more in caps and pinafores) playing in the street in place: one bowling a wooden hoop with a stick, two playing tag round each other, one jumping. Lively, ordinary. Loop.
+
+3118 · 3118_londoner_34R_sweeper-sweep_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The crossing-sweeper boy (sheet 3112, figure 3) sweeping a path across the street with his worn broom, big swinging strokes left and right, glancing up for a tip, sweeping on. Loop.
+
+3119 · 3119_londoner_34R_costermonger-call_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The costermonger (sheet 3112, figure 1) standing behind his barrow, holding up a cabbage to passers-by, mouth open calling his wares, putting it back, picking up an onion, calling again. Loop.
+
+3120 · 3120_londoner_34R_watercress-girl-offer_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The watercress girl (sheet 3112, figure 4) standing with her flat basket, holding a bunch of watercress up toward passers-by on the right, lowering it when they pass, trying again, hopeful. Loop.
+
+3121 · 3121_group_wide_london-turn-stare_12f.png  (motion)
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    Small group, wide view: the costermonger, the washerwoman and the crossing-sweeper boy (sheet 3112) going about their work, then stopping and slowly turning to stare at something odd off to the right (the crew), mouths falling open; the boy points; the washerwoman swats his hand down. Gentle comedy.
+
+3122 · 3122_londoner_34R_washerwoman-tub_12f.png  (motion) [LOOP]
+    Reference: your saved image 3112 model sheet (London 1854 extras), REFERENCE – broadstreet.jpg (in the folder '0 · Shared references')
+    The washerwoman (sheet 3112, figure 5) bent over a wooden wash tub (draw it), scrubbing a shirt up and down a washboard, wringing it out, dropping it in a basket, taking the next. Loop.
+
+3123 · 3123_model_extras-glos.png  (model)
+    Reference: the saved image 903_model_sarah.png in the folder JOB 09 (make that job's item first if it is missing), the saved image 901_model_jenner.png in the folder JOB 09 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    Berkeley, Gloucestershire, 1796: six country background extras, drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a farmhand, a broad young man in a linen shirt, a long waistcoat, breeches, gaiters and a battered felt hat, a hay fork; (2) and (3) two milkmaids, one tall with red cheeks and one small and older, in short gowns, petticoats, aprons, linen caps and straw hats, each with a wooden pail; (4) an old shepherd in a long smock frock and a wide hat with a crook; (5) a village wife in a printed gown, a shawl and a mob cap with a basket of eggs; (6) a village boy of about eight in a smock and bare feet. Georgian country dress accurate to the 1790s. These are DIFFERENT people from Sarah Nelmes and the Phipps family. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3124 · 3124_villager-1796_34R-walk_milkmaid-yoke-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The tall milkmaid (sheet 3123, figure 2) walk cycle in place, one full stride, a wooden yoke across her shoulders with a full pail hanging from each end (draw them), pails swinging a beat behind her steps. Loop.
+
+3125 · 3125_villager-1796_side-walk_farmhand-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the farmhand (sheet 3123, figure 1) walk cycle in place, one full stride, the hay fork over his shoulder, a slow heavy country walk. Loop.
+
+3126 · 3126_villager-1796_side-left_village-wife-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the village wife (sheet 3123, figure 5) walk cycle in place, one full stride, basket of eggs on her arm held carefully, brisk. Loop.
+
+3127 · 3127_group_wide_glos-milkmaids-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    Pair, three-quarter right: the two milkmaids (sheet 3123) leaning on a wooden gate side by side, pails at their feet, gossiping: one whispers behind her hand, the other gasps and laughs, they both nod. Loop.
+
+3128 · 3128_group_wide_glos-village-green_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    Small group, wide view: four or five 1796 villagers (from sheet 3123: the shepherd, the village wife, the farmhand and the boy, plus one more) chatting on a village green in place, the boy fidgeting, the shepherd leaning on his crook, small nods and gestures. Loop.
+
+3129 · 3129_villager-1796_34R_milkmaid-milking_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The small older milkmaid (sheet 3123, figure 3) sitting on a three-legged stool, milking an unseen cow just off frame to the right, a pail between her knees (draw it): rhythmic two-handed milking, a little shoulder bob, a pause to push her cap back. Loop.
+
+3130 · 3130_villager-1796_34R_farmhand-pitch-hay_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The farmhand (sheet 3123, figure 1) pitching hay: dig the fork into a pile at his feet, heave, swing a forkful up and over to the right, release, swing back. Loop.
+
+3131 · 3131_villager-1796_34R_wife-churn-butter_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The village wife (sheet 3123, figure 5) standing at a tall wooden butter churn (draw it), working the plunger up and down with both hands, steady, blowing a strand of hair out of her eyes. Loop.
+
+3132 · 3132_group_wide_glos-turn-stare_12f.png  (motion)
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    Small group, wide view: the two milkmaids and the farmhand (sheet 3123) stop what they are doing and slowly turn to stare at something odd off to the right (the crew), then the farmhand takes his hat off and scratches his head and one milkmaid giggles. Gentle comedy.
+
+3133 · 3133_villager-1796_34R_boy-chase-geese_12f.png  (motion) [LOOP]
+    Reference: your saved image 3123 model sheet (Gloucestershire 1796 extras), the saved image 950_bg_dairy.png in the folder JOB 09 (make that job's item first if it is missing)
+    The village boy (sheet 3123, figure 6) running in place, flapping his arms and shooing two white geese (draw them small at his feet) ahead of him, geese honking and waddling. Loop.
+
+3134 · 3134_model_extras-france.png  (model)
+    Reference: the saved image 1507_model_crowd-1881.png in the folder JOB 15 (make that job's item first if it is missing), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    Pouilly-le-Fort, near Melun, June 1881: six more background extras for the farm field (DIFFERENT people from the 1507 crowd sheet), drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a farmer's wife in a dark dress, an apron and a white lace country cap (coiffe), a basket of bread; (2) a country gendarme in a dark blue tunic, white belts and a bicorne hat (no badge text); (3) a newspaper sketch artist, a thin young man in a checked suit and a straw boater with a sketch pad; (4) a stout gentleman spectator in a grey frock coat and top hat with a pocket watch on a chain; (5) an old shepherd in a blue smock and a wide black hat with a crook; (6) a young veterinary student in a dark suit and a bowler hat, sleeves a little short. French 1880s country and town dress, accurate. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3135 · 3135_french-1881_34R-walk_gentleman-arrive-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    The stout gentleman spectator (sheet 3134, figure 4) walk cycle in place, one full stride, swinging a cane, belly forward, self-important, checking his pocket watch mid-stride. Loop.
+
+3136 · 3136_french-1881_side-walk_farm-wife-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the farmer's wife (sheet 3134, figure 1) walk cycle in place, one full stride, basket of bread on her arm, cap ribbons bouncing. Loop.
+
+3137 · 3137_french-1881_side-left_vet-student-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the young veterinary student (sheet 3134, figure 6) walk cycle in place, one full stride, eager, a notebook under his arm, bowler hat bobbing. Loop.
+
+3138 · 3138_group_wide_france-gentlemen-argue_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    Pair, three-quarter right: the stout gentleman spectator and the vet student (sheet 3134) arguing politely about the experiment: the gentleman taps his cane and shakes his head, the student counts points on his fingers, the gentleman huffs, they both look to the right. Loop.
+
+3139 · 3139_group_wide_france-fence-murmur_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: four or five spectators (the farmer's wife, the shepherd, the sketch artist and two gentlemen in top hats, style of sheet 3134) leaning on a wooden fence rail in place, murmuring, pointing toward the pen off to the right, a hat lifted, a shrug. Different from the 1507 crowd's hush and applause. Loop.
+
+3140 · 3140_french-1881_34R_sketch-artist-draw_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    The newspaper sketch artist (sheet 3134, figure 3) standing, sketch pad propped on his forearm, looking up to the right at the scene, drawing quickly with a pencil, looking up again, licking the pencil tip, drawing. Loop.
+
+3141 · 3141_french-1881_34R_shepherd-herd_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    The old shepherd (sheet 3134, figure 5) gently herding: stepping forward, sweeping his crook low to the right to guide unseen sheep, a soft whistle, stepping back. Loop.
+
+3142 · 3142_french-1881_34R_gendarme-idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    The gendarme (sheet 3134, figure 2) standing on duty, idle loop: hands behind his back, rocking on his heels, glancing left and right, twirling his moustache once, resettling. Loop.
+
+3143 · 3143_french-1881_34R_farm-wife-sell-bread_12f.png  (motion) [LOOP]
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    The farmer's wife (sheet 3134, figure 1) offering bread from her basket to spectators on the right, holding out a small loaf, taking a coin, tucking it into her apron pocket, offering the next. Loop.
+
+3144 · 3144_group_wide_france-turn-stare_12f.png  (motion)
+    Reference: your saved image 3134 model sheet (France 1881 extras), the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: the gendarme, the farmer's wife and the stout gentleman (sheet 3134) turn their heads to stare at something odd off to the right (the crew); the gentleman lifts a monocle, the gendarme straightens up suspiciously, then they decide it is none of their business and look away. Gentle comedy.
+
+3145 · 3145_model_extras-oxford.png  (model)
+    Reference: the saved image 1704_model_penicillin-girls.png in the folder JOB 17 (make that job's item first if it is missing), the saved image 1204_model_oxford-team.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    Oxford, 1941 (wartime): six background extras for the Dunn School, the Radcliffe Infirmary and the streets, drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a lab technician, a middle-aged man in a long brown warehouse coat with a pencil behind his ear; (2) a ward sister in a dark blue dress, white apron, white cuffs and a starched white cap; (3) a student nurse in a pale striped dress, white apron and small cap; (4) an air-raid warden in dark overalls with a plain steel helmet (no letters), a gas-mask bag on a strap; (5) a woman shopper in a belted wool coat and a headscarf with a string bag and a ration-queue look; (6) a schoolboy of about ten in shorts, long socks, a cap and a cardboard gas-mask box on a string. Plain, make-do-and-mend 1941 Britain, accurate, no insignia text. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3146 · 3146_oxford-1941_34R-walk_nurse-walk-tray_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    The student nurse (sheet 3145, figure 3) walk cycle in place, one full stride, brisk ward walk carrying a small enamel tray with a jug and glasses (draw it), careful not to spill. Loop.
+
+3147 · 3147_oxford-1941_side-walk_technician-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the lab technician (sheet 3145, figure 1) walk cycle in place, one full stride, carrying a wire rack of glass bottles (draw it) in both hands, steady. Loop.
+
+3148 · 3148_oxford-1941_side-left_cyclist-ride_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the woman shopper (sheet 3145, figure 5) riding a black 1940s upright bicycle (draw it, a wicker basket on the front, no logos) in place, one full pedal cycle, headscarf fluttering, wheels turning. Loop.
+
+3149 · 3149_group_wide_oxford-nurses-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    Pair, three-quarter right: the ward sister and the student nurse (sheet 3145) standing at a ward desk talking quietly: the sister gives instructions with a small pointing gesture, the student nods, makes a note on a clipboard, nods again. Loop.
+
+3150 · 3150_group_wide_oxford-ration-queue_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: five 1941 Oxford civilians (the woman shopper, the schoolboy and three more in coats and hats, style of sheet 3145) standing in a shop queue in place, shuffling forward one small step, chatting, the boy swinging his gas-mask box. Loop.
+
+3151 · 3151_oxford-1941_34R_technician-wash-glass_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    The lab technician (sheet 3145, figure 1) at a deep sink (draw it), washing glass bottles with a long bottle brush, rinsing, holding one up to the light, setting it on a drying rack. Loop.
+
+3152 · 3152_oxford-1941_34R_warden-patrol-idle_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    The air-raid warden (sheet 3145, figure 4) standing on patrol, idle loop: looks up at the sky, checks the windows to the right for chinks of light, tucks his thumbs into his strap, rocks on his heels. Loop.
+
+3153 · 3153_oxford-1941_34R_sister-fold-linen_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    The ward sister (sheet 3145, figure 2) at a bed end, briskly folding a white sheet into perfect hospital corners: shake, fold, smooth, fold, tuck, pat it flat. Loop.
+
+3154 · 3154_group_wide_oxford-turn-stare_12f.png  (motion)
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: the warden, the woman shopper and the schoolboy (sheet 3145) turn to stare at something odd off to the right (the crew); the warden frowns and reaches for his whistle, the woman pulls the boy closer, then the boy waves cheerfully. Gentle comedy.
+
+3155 · 3155_oxford-1941_34R-walk_technician-push-trolley_12f.png  (motion) [LOOP]
+    Reference: your saved image 3145 model sheet (Oxford 1941 extras), the saved image 1212_bg_oxford-lab-1941.png in the folder JOB 12 (make that job's item first if it is missing)
+    The lab technician (sheet 3145, figure 1) walk cycle in place pushing a low wooden trolley stacked with cream ceramic bedpan-shaped culture vessels (draw them, like the 1204 Heatley vessel), one full stride, careful. Loop.
+
+3156 · 3156_model_extras-bhola.png  (model)
+    Reference: the saved image 1804_model_bhola-villagers.png in the folder JOB 18 (make that job's item first if it is missing), the saved image 1801_model_bd-healthworker.png in the folder JOB 18 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    Bhola Island, Bangladesh, 1975: six more everyday background extras (DIFFERENT people from the 1804 villagers and the 1801 health worker), drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a fisherman of about forty in a checked lungi and a vest, a gamchha cloth on his shoulder; (2) a young mother in a plain cotton sari with the end over her head; (3) a woman health assistant in a cotton sari with a cloth satchel and a small notebook, who works with the eradication teams; (4) a rice farmer in a lungi with a conical bamboo hat (mathal) and a sickle; (5) a girl of about twelve in a long frock and a scarf carrying a younger brother on her hip; (6) a market trader, an older man in a white panjabi shirt and lungi with a prayer cap. Accurate 1970s rural Bangladesh dress; ordinary, warm, dignified people; never caricatures, never shown as pitiful. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3157 · 3157_bhola_34R-walk_fisherman-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    The fisherman (sheet 3156, figure 1) walk cycle in place, one full stride, barefoot, a rolled fishing net over his shoulder (draw it), relaxed. Loop.
+
+3158 · 3158_bhola_side-walk_health-assistant-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the woman health assistant (sheet 3156, figure 3) walk cycle in place, one full stride, satchel on her shoulder, notebook in hand, purposeful. Loop.
+
+3159 · 3159_bhola_side-left_girl-carry-brother-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the girl (sheet 3156, figure 5) walk cycle in place, one full stride, her little brother on her hip, his legs swinging. Loop.
+
+3160 · 3160_group_wide_bhola-neighbours-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    Pair, three-quarter right: the young mother and the health assistant (sheet 3156) talking in a courtyard: the health assistant asks a question and makes a small gesture, the mother thinks, points off to the right and nods. Respectful, ordinary. Loop.
+
+3161 · 3161_group_wide_bhola-market_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    Small group, wide view: four or five Bhola villagers (the market trader, the rice farmer and others from sheet 3156 and the 1804 sheet) at a small village market in place: the trader weighs rice on a hand scale (draw it), a customer leans in, one counts coins, one walks through. Warm and ordinary. Loop.
+
+3162 · 3162_bhola_34R_fisherman-mend-net_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    The fisherman (sheet 3156, figure 1) sitting cross-legged, mending a fishing net spread over his knees (draw it), working a wooden netting needle in and out, pulling knots tight. Loop.
+
+3163 · 3163_bhola_34R_women-husk-rice_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    The young mother (sheet 3156, figure 2) working a dheki, the wooden foot-operated rice-husking lever (draw it): stepping down on the end, letting it rise, stepping again, a steady rhythm, holding a post for balance. Loop.
+
+3164 · 3164_bhola_34R_farmer-harvest_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    The rice farmer (sheet 3156, figure 4) bent in a paddy, gathering a bunch of rice stalks in one hand and cutting them with his sickle, laying them aside, reaching for the next. Loop.
+
+3165 · 3165_group_wide_bhola-turn-stare_12f.png  (motion)
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    Small group, wide view: three villagers (the fisherman, the girl with her brother, the market trader; sheet 3156) turn to look at something odd off to the right (the crew); the little brother points and laughs, the girl smiles shyly, the trader raises his eyebrows and goes back to his fan. Gentle, never mocking anyone.
+
+3166 · 3166_bhola_wide_children-play_12f.png  (motion) [LOOP]
+    Reference: your saved image 3156 model sheet (Bangladesh 1975 extras), the saved image 1863_bg_bhola-village.png in the folder JOB 18 (make that job's item first if it is missing)
+    Small group, wide view: three Bhola children (style of sheet 3156: shorts, frocks, bare feet) playing in place: one spinning a bicycle-wheel rim along with a stick, two chasing after it, laughing. Loop.
+
+3167 · 3167_model_extras-merca.png  (model)
+    Reference: the saved image 1805_model_merca-locals.png in the folder JOB 18 (make that job's item first if it is missing), the saved image 1207_model_smallpox-hunters.png in the folder JOB 12 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Merca, Somalia, 1977: six more everyday background extras (DIFFERENT people from the 1805 locals sheet), drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a market woman in a bright printed dirac dress with a garbasaar shawl over her head and shoulders; (2) a young man in a macawis sarong, a short-sleeved shirt and a kufi cap; (3) a Somali vaccinator, a woman in her twenties in a plain dress and headscarf with a cloth satchel; (4) a camel herder, a lean older man in a light macawis and a cloth over his shoulder with a herding stick; (5) a fisherman in a rolled sarong and vest carrying a fish on a cord; (6) a boy of about ten in shorts and a shirt with a small enamel teapot. Accurate 1970s coastal Somali dress; ordinary, warm, dignified people; never caricatures. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3168 · 3168_merca_34R-walk_market-woman-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The market woman (sheet 3167, figure 1) walk cycle in place, one full stride, a woven basket of limes balanced on her head with one hand steadying it, garbasaar shawl swaying. Loop.
+
+3169 · 3169_merca_side-walk_young-man-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the young man (sheet 3167, figure 2) walk cycle in place, one full stride, easy and unhurried in the heat, macawis swinging. Loop.
+
+3170 · 3170_merca_side-left_herder-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the camel herder (sheet 3167, figure 4) walk cycle in place, one full stride, his herding stick across his shoulders with his wrists draped over it, a long loping stride. Loop.
+
+3171 · 3171_group_wide_merca-tea-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Pair, three-quarter right: the young man and the camel herder (sheet 3167) sitting on a low bench in the shade, drinking sweet tea from small glasses, talking, the herder laughing at something, the young man gesturing. Loop.
+
+3172 · 3172_group_wide_merca-market_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: four or five Merca townspeople (from sheet 3167 and the 1805 sheet) at a street market in place: the market woman lays out limes and mangoes on a cloth, a customer haggles with a friendly hand gesture, the boy carries the teapot through, one walks by with a basket. Loop.
+
+3173 · 3173_merca_34R_vaccinator-vaccinate_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The Somali vaccinator (sheet 3167, figure 3) seated on a stool, vaccinating an unseen person just off frame to the right: dips the small two-pronged needle into a vial, leans in, gentle quick taps on the upper arm, a reassuring nod, reaches for the vial again. No blood. Loop.
+
+3174 · 3174_merca_34R-walk_fisherman-carry-catch_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The fisherman (sheet 3167, figure 5) walk cycle in place, one full stride, a string of fish over one shoulder and a coil of rope on the other, barefoot on sand. Loop.
+
+3175 · 3175_merca_34R_boy-pour-tea_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    The boy (sheet 3167, figure 6) pouring tea from the enamel teapot into a small glass held high and low to cool it, the stream stretching long, handing the glass to the right, picking up the next. Loop.
+
+3176 · 3176_group_wide_merca-turn-stare_12f.png  (motion)
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: the young man, the market woman and the boy (sheet 3167) turn to look at something odd off to the right (the crew); the boy grins and nudges the young man, who raises a hand in a puzzled greeting; the woman shakes her head with a smile. Gentle, never mocking anyone.
+
+3177 · 3177_group_wide_merca-vaccination-wait_12f.png  (motion) [LOOP]
+    Reference: your saved image 3167 model sheet (Somalia 1977 extras), the saved image 1215_bg_somali-village.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: three or four Merca women and children (sheet 3167 style) sitting and standing patiently in the shade waiting to be vaccinated, a child on a lap, a mother rolling up the child's sleeve, chatting quietly. Calm and dignified. Loop.
+
+3178 · 3178_model_extras-lagos.png  (model)
+    Reference: the saved image 1906_model_lagos-extras.png in the folder JOB 19 (make that job's item first if it is missing), the saved image 1905_model_hospital-staff.png in the folder JOB 19 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Lagos, Nigeria, 2014: six more background extras (DIFFERENT people from the 1906 extras and 1905 staff sheets), drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) a hospital cleaner in a pale green tunic and trousers with a mop and bucket; (2) a security guard in a plain dark blue uniform shirt and cap (no badges or text) with an infrared thermometer gun; (3) a roasted-corn seller, a woman in a head wrap and wrapper skirt with a small charcoal grill; (4) a commuter in a short-sleeved shirt and tie with a briefcase; (5) a young woman in a bright Ankara-print blouse with a phone and a tote bag; (6) an older woman visitor in a gele head tie and a lace blouse carrying a covered food flask. Everyday 2014 Lagos, accurate, dignified. No logos or words anywhere. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3179 · 3179_lagos_34R-walk_commuter-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The commuter (sheet 3178, figure 4) walk cycle in place, one full stride, briefcase swinging, quick city pace, checking the time on his wristwatch. Loop.
+
+3180 · 3180_lagos_side-walk_young-woman-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the young woman (sheet 3178, figure 5) walk cycle in place, one full stride, tote bag on her shoulder, glancing at her phone (blank screen). Loop.
+
+3181 · 3181_lagos_side-left_visitor-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the older woman visitor (sheet 3178, figure 6) walk cycle in place, one full stride, dignified and steady, the covered food flask in both hands. Loop.
+
+3182 · 3182_group_wide_lagos-street-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Pair, three-quarter right: the commuter and the young woman (sheet 3178) standing at a roadside chatting, she laughs and shows him something on her phone, he shakes his head smiling, checks his watch. Loop.
+
+3183 · 3183_group_wide_lagos-bus-stop_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: five Lagos commuters (style of sheet 3178: shirts, Ankara prints, a backpack, a briefcase) waiting at a roadside bus stop in place, leaning to look down the road to the right, one fanning herself with a folded paper, small chats. Loop.
+
+3184 · 3184_lagos_34R_guard-temperature-check_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The security guard (sheet 3178, figure 2) at a hospital entrance in 2014 doing Ebola temperature checks: raises the infrared thermometer toward an unseen visitor's forehead to the right, reads it, nods them through, points to the hand-washing station, raises it for the next. Calm and courteous. Loop.
+
+3185 · 3185_lagos_34R_cleaner-mop_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The hospital cleaner (sheet 3178, figure 1) mopping a corridor floor in wide figure-of-eight strokes, wringing the mop in the bucket (draw it), carrying on. Loop.
+
+3186 · 3186_lagos_34R_corn-seller-roast_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The roasted-corn seller (sheet 3178, figure 3) sitting at her small charcoal grill (draw it, a little smoke), turning cobs of corn, fanning the coals with a woven fan, turning again. Loop.
+
+3187 · 3187_lagos_34R_handwash-station_12f.png  (motion) [LOOP]
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    The young woman (sheet 3178, figure 5) at a 2014 hand-washing station (a plastic bucket with a tap on a stand, draw it, plain, no logos): turns the tap, washes her hands thoroughly, shakes them dry, walks on. Make frame 12 match frame 1 so it loops. Loop.
+
+3188 · 3188_group_wide_lagos-turn-stare_12f.png  (motion)
+    Reference: your saved image 3178 model sheet (Lagos 2014 extras), the saved image 1216_bg_lagos-hospital.png in the folder JOB 12 (make that job's item first if it is missing)
+    Small group, wide view: the corn seller, the commuter and the security guard (sheet 3178) turn to look at something odd off to the right (the crew); the guard raises his thermometer gun in their direction, the commuter takes half a step back, the corn seller laughs. Gentle comedy, nobody mocked.
+
+3189 · 3189_model_extras-gumbowie.png  (model)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing), the saved image 1304_model_bowls-extras.png in the folder JOB 13 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    Gumbowie, outback South Australia, today: six background locals for the main street (DIFFERENT people from the bowls regulars and bowls extras sheets), drawn in a row, each figure once facing front and once three-quarter facing right, full body, one neutral expression each: (1) the café owner, a cheerful Greek-Australian woman in her fifties in an apron with a tea towel; (2) a young tradie in plain hi-vis orange work shirt (no logos), shorts and work boots; (3) a young dad pushing a pram; (4) a farmer in his sixties in a dusty wide-brimmed hat, a long-sleeved work shirt and moleskins, a kelpie dog at his heel; (5) a kid of about ten on a BMX bike with a helmet; (6) an older Aboriginal woman, a respected local, in a comfortable floral dress and a cardigan with a shopping bag. Sunny, dusty, warm, ordinary country Australians, never mean caricatures; no beer, no barbecues, no slang clichés. Background extras: simpler and less detailed than the leads (fewer folds and details, flatter colour, a slightly softer and more muted palette) so they sit back behind the crew, but the same show style.
+
+3190 · 3190_gumbowie-local_34R-walk_farmer-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    The farmer (sheet 3189, figure 4) walk cycle in place, one full stride, a slow loose-limbed country walk, the kelpie trotting at his heel (draw it). Loop.
+
+3191 · 3191_gumbowie-local_side-walk_dad-pram-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing right: the young dad (sheet 3189, figure 3) walk cycle in place, one full stride, pushing the pram (draw it, plain, no logos), a coffee cup in one hand. Loop.
+
+3192 · 3192_gumbowie-local_side-left_kid-bike-ride_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    SIDE VIEW, exact profile facing LEFT: the kid (sheet 3189, figure 5) riding the BMX in place, one full pedal cycle, standing on the pedals, wheels turning, a lazy wobble. Loop.
+
+3193 · 3193_group_wide_gumbowie-footpath-chat_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    Pair, three-quarter right: the farmer and the older Aboriginal woman (sheet 3189) yarning on the footpath, the shopping bag at her feet: she tells a story with one hand, he chuckles and pushes his hat back, nods slowly. Loop.
+
+3194 · 3194_group_wide_gumbowie-main-street_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    Small group, wide view: four or five Gumbowie locals (from sheet 3189: the café owner, the tradie, the young dad with the pram and one more) gathered outside the café in place, chatting, a wave to someone across the road, a laugh, the dad rocking the pram. Loop.
+
+3195 · 3195_gumbowie-local_34R_cafe-owner-wipe-tables_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    The café owner (sheet 3189, figure 1) wiping down an outdoor café table with her tea towel (draw the table), straightening a chair, flicking the towel over her shoulder, calling a greeting to the right. Loop.
+
+3196 · 3196_gumbowie-local_34R_tradie-whipper-snip_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    The tradie (sheet 3189, figure 2) whipper-snipping a verge, sweeping the trimmer (draw it, plain, no logos) left and right low to the ground, little bits of dry grass flying, earmuffs on. Loop.
+
+3197 · 3197_gumbowie-local_34R_farmer-lean-ute_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    The farmer (sheet 3189, figure 4) leaning on the tray of an unseen ute to his right, idle loop: chewing a match, squinting at the sky for rain, shaking his head, the kelpie scratching an ear at his feet. Loop.
+
+3198 · 3198_group_wide_gumbowie-turn-stare_12f.png  (motion)
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    Small group, wide view: the café owner, the tradie and the young dad (sheet 3189) turn to see something odd off to the right (Mate, the walking tree), pause, then shrug and wave as if this happens every week, and carry on. Gentle 'a bit odd, not that odd' comedy.
+
+3199 · 3199_gumbowie-local_34R-walk_woman-shopping-walk_12f.png  (motion) [LOOP]
+    Reference: your saved image 3189 model sheet (Gumbowie locals (today)), the saved image 1004_bg_main-street.png in the folder JOB 10 (make that job's item first if it is missing)
+    The older Aboriginal woman (sheet 3189, figure 6) walk cycle in place, one full stride, unhurried, a full shopping bag in one hand, nodding hello to someone she passes. Respectful, ordinary. Loop.

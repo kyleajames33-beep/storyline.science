@@ -148,3 +148,29 @@ which makes animation read as drawings, and produce a redraw list.
 Calibrate thresholds by looking at 10 good and 10 bad examples by eye, and say which in the PR. New branch, commit
 often, draft pull request with the report summary and the contact sheet.
 ```
+
+# Codex prompts, round 5: depth and life (2026-12-01)
+
+## 13 · Multiplane camera + living crowds
+```
+Repo: kyleajames33-beep/storyline.science (Remotion + TypeScript). Read CLAUDE.md, docs/pipeline.md, src/scene/Plate.tsx,
+src/plates.json, src/scene/Action.tsx and the Performance/smoothing work from PR #23, and docs/prompts/items/job30.json
+(multiplane layers being drawn: <plate>-far as a plate, <plate>-mid / -near / -ground as transparent layers in
+public/sets/fg/) and job31.json (background extras per era: walk loops, chat pairs, crowds).
+
+Goal A, multiplane: a MultiplanePlate component that, when layers for a plate exist, stacks far / mid / ground /
+characters / near and moves them at different rates for every camera move (pan, push-in, truck, slow drift), Disney
+multiplane style, with optional depth-of-field blur on far and near layers and atmospheric haze on far. Falls back to the
+flat plate when layers don't exist. Make Plate.tsx use it automatically so every existing shot gains depth without edits.
+Add a `camera` prop to shots (pan/push/truck with start/end and easing) and give every Ep1Library/Ep2Library shot a
+gentle default drift. Composition MultiplaneDemo showing 4 plates flat vs layered.
+
+Goal B, living backgrounds: a Crowd component that scatters background extras (any motion-library actions under the era's
+who-names) at depth on a plate: walkers crossing at varied speeds and scales (smaller and hazier further back), idle chat
+pairs, queues; seeded random so renders are stable; never overlapping the lead characters' area (a keep-clear box per
+shot). An `extras: {era, density}` shot option. Demo composition CrowdDemo.
+
+Verify with stills and a 0.25-scale render. Do NOT edit src/motion-library.json, src/plates.json, src/cast.json,
+public/motion/**, public/plates/**, public/props/**, docs/HANDOVER.md, scripts/ingest_motion.py, scripts/chatgpt_jobs.py
+or docs/prompts/items/** (read them freely). New branch, commit often, draft pull request with before/after stills.
+```
