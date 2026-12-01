@@ -110,6 +110,10 @@
   "craig/side-walk": 0.84,
   "mate/run-to-idle-sway": 0.83,
   "beryl/fly-to-perch-idle": 0.71,
-  "beryl/ground-hop-to-ground-idle": 0.78
+  "beryl/ground-hop-to-ground-idle": 0.78,
+  "beryl/fly-to-ground-idle": 0.71,
+  "beryl/fly-to-flutter": 0.71,
+  "beryl/flutter-to-fly": 0.71,
+  "beryl/flutter-to-perch-idle": 0.71
  }
 }

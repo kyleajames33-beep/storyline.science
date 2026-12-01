@@ -253,6 +253,17 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   2358/2360/2361 have the **red speckle fringe** around the figures (check cut edges); `ward-reverse-night-mid` (3071)
   has a soft grey fog veil in its alpha. No logos, Red Cross, gore or out-of-place gum trees seen (gums only in Gumbowie
   sets). Nothing missing.
+  **Pulled ~21:30:** 15 files (contact sheet `docs/art/contact-batch-2130.jpg`). JOB 23 2364-2378: 10 Beryl transitions
+  (`ground-idle-to-fly`, `fly-to-ground-idle`, `fly-to-flutter`, `flutter-to-fly`, `flutter-to-perch-idle`,
+  `perch-idle-to-surprised-hold`, `surprised-hold-to-perch-idle`, `perch-idle-to-look-left`, `look-left-to-perch-idle`,
+  `turn-to-back`) and 5 Craig (`stand-to-walk`, `walk-to-stand`, `walk-to-sit`, `sit-to-walk`, `sit-to-asleep`).
+  Sources in `docs/motion/crew/`; frames compressed. Pose factors 0.71 added in `src/cast.json` for
+  `beryl/fly-to-ground-idle`, `fly-to-flutter`, `flutter-to-fly`, `flutter-to-perch-idle` (flying first frames).
+  **Flags:** every sheet except 2373 carries the **red low-alpha speckle fringe** in the source (cut frames look clean on
+  white; worst on 2370 and Craig 2374-2376); `beryl/turn-to-back` (2373) is drawn in a slightly cleaner, heavier-line
+  style than the other Beryl sheets; `beryl/look-left` (2371/2372) turns the head with the beak flipping to screen left
+  rather than a true look-over, fine for a quick glance. All on model (Craig glasses on head, Beryl no accessory).
+  Nothing missing.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
