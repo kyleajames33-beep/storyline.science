@@ -199,6 +199,25 @@ when a 2D concept is missing. An empty reference or low-confidence match is
 marked as unscored. Counts estimate separate silhouettes, so attached limbs,
 overlapping characters, props, and poses still need a visual check.
 
+## 11. Motion smoothness after cutting
+
+Run `python3 scripts/wobble_check.py` with Pillow, NumPy and SciPy. The full
+run scores cut actions and writes `docs/art/wobble-report.md`,
+`docs/art/wobble-worst.jpg` and `docs/prompts/redo-wobble.txt`. For a focused
+run, pass action keys, character or action folders, frame paths or source sheets.
+Use `--output-root out/wobble-check` to keep those reports separate from the full
+run.
+
+Open the contact sheet alongside the original sheets before commissioning
+redraws. Feet alignment can introduce a jump on a foot swap, and moving wings
+and props can trigger shape metrics. The calibration notes record the visual
+verdicts for the reviewed cuts. Their fingerprints let new cuts receive a fresh
+automatic review. Attach the original sheet named in each redraw item.
+
+For a selected standing action, `--fix-mild` tries small scale and position
+corrections toward its median height and foot position. It skips major drift
+and any transform that would clip the cut canvas. Compare the paired rows in
+`docs/art/wobble-fixed.jpg`. The derived PNGs go to `public/motion-fixed/`.
 ## 11. Science kit
 
 Open **Reusable Inserts → Science → ScienceKitDemo** in Remotion Studio. It plays all nine

@@ -1,0 +1,170 @@
+{
+  "anna/bed-half-smile": {
+    "verdict": "good",
+    "frames": [],
+    "note": "Bed rails, blanket and head scale hold through the smile.",
+    "cut_sha256": "adef6834e921a98cfd853e8827f90f8738c828867cc474dcf1ea4dcd738c74d0"
+  },
+  "beryl/cackle": {
+    "verdict": "redraw",
+    "frames": [
+      8,
+      9
+    ],
+    "note": "Between f08 and f09 both spread wings snap flat against the body. Draw an intermediate wing fold, preserving the wing length, blue feather patches and cream chest throughout the laugh.",
+    "cut_sha256": "a89816355152a613e0ad3676605dfb9920bb10a45402e1976a5fdd19a0f20f16"
+  },
+  "beryl/cackle-exit": {
+    "verdict": "recut",
+    "frames": [
+      11,
+      12
+    ],
+    "note": "The planned exit clips Beryl at the right edge, and the cut adds a stray piece on the left in f12. Inspect the last two cell bounds before redrawing.",
+    "cut_sha256": "103a2ba144a9b66c45a8705f84f3607266a43b86746bc4b914cd925ddec8ef07"
+  },
+  "beryl/fly": {
+    "verdict": "recut",
+    "frames": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "Beryl’s whole body jumps sideways as the wings sweep down and up. The feet band is picking up moving feathers. Align on the torso for this flight cycle.",
+    "cut_sha256": "796970b4fc2f86abb9d6dc3bbee5171a53096c93d5a2aaf753e4c083933b9421"
+  },
+  "beryl/mortified-cu": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The crest flattens and the head sinks as scripted. Plumage markings stay consistent.",
+    "cut_sha256": "e722d23ba996644fa7759b6de5906ef5865f823c5baa3cd191506d049ec9e941"
+  },
+  "beryl/thank-you": {
+    "verdict": "redraw",
+    "frames": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "note": "From f04 the beak shrinks into the expanding breast feathers and the standing bird turns into a ball. Keep the beak, legs, body proportions and blue wing patch visible through a small bow and embarrassed freeze.",
+    "cut_sha256": "dbcfaab6e23d1a5a8ef2b3aded20ce676da7aa08b328f5d964e72e25880c4977"
+  },
+  "chairman/seated-talk": {
+    "verdict": "good",
+    "frames": [],
+    "note": "Chair, coat and body scale hold through the small gestures.",
+    "cut_sha256": "9acbfab08d01363ef3ea74731ca761aabda768904361a23324ba57a8fb7bacef"
+  },
+  "craig/one-eye": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The eye opens and closes without a change in body mass or coat colour.",
+    "cut_sha256": "d33a8d043bb7c511135b440a17358702e1939b8077f374651da2ddcff2bbe6a4"
+  },
+  "craig/slow-blink": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The glasses and outline stay fixed through the blink.",
+    "cut_sha256": "accd857ca4413e7cc221fd3168f3b3e7ecd02ebbfdc4dc33497983a4c0c7219a"
+  },
+  "des/cupboard-emerge": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The brief hides the head and shoulders in f01. The low score reflects that planned reveal.",
+    "cut_sha256": "60985a2acf3f5fddacfc55d1a1772f043c8aa739a6b20e0d0ade78d7ec26486f"
+  },
+  "des/hat-tip": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The hat lifts while the body proportions and costume stay consistent.",
+    "cut_sha256": "f32c3fe71e3e46834589f377ac17896ebcfda37e584c8f2ea19feb205cd57f86"
+  },
+  "group/sewer-dig": {
+    "verdict": "redraw",
+    "frames": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      12
+    ],
+    "note": "The left worker’s head and shirt and the middle worker’s cap change as the group snaps between the raised-pick and bent poses. Keep the same three faces, garments, builds and individual tools in the same order. Add in-betweens through f02–f03 and f05–f07 and carry the loop smoothly from f12 to f01.",
+    "cut_sha256": "e2f5574e0043058d920c8edfd7a581da774366f8a5abbff255875d6cb451e7ab"
+  },
+  "jayden/hold-chart": {
+    "verdict": "recut",
+    "frames": [
+      3,
+      4
+    ],
+    "note": "The whole figure shifts sideways on the foot swap, while head and jersey remain on model. Preserve the planned forward step with a stable root.",
+    "cut_sha256": "045fa5b5ce52ae8aa93fa6da3d11ed86c0655cc43411996bfaa49fafebfedc24"
+  },
+  "jayden/phone-scroll": {
+    "verdict": "good",
+    "frames": [],
+    "note": "Jersey stripes, stance and body proportions stay steady.",
+    "cut_sha256": "34800b3bf6135c15345d8c2fa46fdd2af4312dbf085cf5f6ae1f41c909d0f8f0"
+  },
+  "lizzie/skip-off": {
+    "verdict": "recut",
+    "frames": [
+      5,
+      6,
+      10,
+      11
+    ],
+    "note": "The head and pail jump together at the two airborne steps. Preserve the skip while anchoring the figure relative to its hips.",
+    "cut_sha256": "2c9a855e4cf2710b79fb0923b0c731f9552fd61305f9312c4d28571cdc5d41f7"
+  },
+  "londoner/push-cart": {
+    "verdict": "recut",
+    "frames": [
+      11,
+      12
+    ],
+    "note": "The wheel and the man shift together at the final foot swap. Use the cart axle as a stable registration reference.",
+    "cut_sha256": "a4a4fde9aef637cf7585d77904011271075714ee25be1e35b2f6a26820e0a387"
+  },
+  "mate/pen-hovers-cu": {
+    "verdict": "good",
+    "frames": [],
+    "note": "Eye acting and pen movement preserve the canopy and neck proportions.",
+    "cut_sha256": "2f6d291c931c4b5bcd9f1710c8a741116ceec125e6c7f7350b768cb213d5f179"
+  },
+  "semmelweis/run": {
+    "verdict": "recut",
+    "frames": [
+      7,
+      8
+    ],
+    "note": "The entire coat and face jump sideways when the anchoring foot changes. Register the run on the torso while keeping the leg motion.",
+    "cut_sha256": "d82e0509412488a765476c2aafb1a0db5e38ecc4914d1a747b092f29d37eff64"
+  },
+  "snow/walk": {
+    "verdict": "recut",
+    "frames": [
+      6,
+      7,
+      10,
+      11
+    ],
+    "note": "The head and coat snap sideways at the boot swaps. Keep the stride and check torso registration before requesting a redraw.",
+    "cut_sha256": "bbfa6d3c229e56cab124c188558f6eb6615dd5e750db368aff6b29b222db5b7e"
+  },
+  "snow/write-map": {
+    "verdict": "good",
+    "frames": [],
+    "note": "The head and coat hold scale as the writing arm moves.",
+    "cut_sha256": "4423a8bb9c6a1d4527da456c54c1fc0d2f9e46935a120acbb04976a9ec99d47a"
+  }
+}
