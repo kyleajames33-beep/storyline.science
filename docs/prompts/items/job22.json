@@ -1,0 +1,1069 @@
+{
+ "num": 22,
+ "slug": "ep1-ep2-coverage",
+ "title": "Episode 1 and 2 extra coverage (Vienna 1847, London 1854)",
+ "intro": "Extra coverage for the first two episodes: reverse angles, inserts, foreground layers, props, extras' actions and crowds that the animatics still need. Episode 1 is Semmelweis at the Vienna General Hospital, 1847; Episode 2 is John Snow and the Broad Street pump, Soho, 1854. Cast references: C1/C2 Semmelweis, C3 Anna, C4 Kolletschka, C5 the 1847 cast (doctor, student, senior physician, nurse, midwife, priest), C6 John Snow, C7 the 1854 cast (Whitehead, Lizzie, chairman, official, workman), C8 the sleeping koala cameo, plus single hist-* stills of the extras. Every new angle of an existing set must look like the SAME place as its plate reference (*.jpg): same architecture, materials, lamps and colours. Views: 34R = three-quarter facing right; front = facing the viewer; turn = turning on the spot; 34R-walk = walk cycle in place; 34R-seated = sitting in the named chair; trolley = lying on the hospital trolley; wide = a small group; cameo = the koala on the named object. Keep it family-friendly: illness only through pale faces, nothing under sheets, no bodies, no gore.",
+ "ref_sources": {
+  "C1 Semmelweis.png": "docs/concepts/sheets/C1.png",
+  "C2 Semmelweis poses.png": "docs/concepts/sheets/C2.png",
+  "C3 Anna.png": "docs/concepts/sheets/C3.png",
+  "C4 Kolletschka.png": "docs/concepts/sheets/C4.png",
+  "C5 1847 cast.png": "docs/concepts/sheets/C5.png",
+  "C6 John Snow.png": "docs/concepts/sheets/C6.png",
+  "C7 1854 cast.png": "docs/concepts/sheets/C7.png",
+  "C8 Koala cameo.png": "docs/concepts/sheets/C8.png",
+  "prop-hospital-trolley.png": "public/props/hospital-trolley.png",
+  "prop-lime-basin.png": "public/props/lime-basin.png",
+  "hist-nurse.png": "public/scene/hist/nurse.png",
+  "hist-midwife.png": "public/scene/hist/midwife.png",
+  "hist-senior.png": "public/scene/hist/senior.png",
+  "hist-doctor.png": "public/scene/hist/doctor.png",
+  "hist-student.png": "public/scene/hist/student.png",
+  "hist-priest.png": "public/scene/hist/priest.png",
+  "hist-member.png": "public/scene/hist/member.png",
+  "hist-official.png": "public/scene/hist/official.png",
+  "hist-chairman.png": "public/scene/hist/chairman.png",
+  "hist-whitehead.png": "public/scene/hist/whitehead.png",
+  "hist-lizzie.png": "public/scene/hist/lizzie.png",
+  "gates-lock-closeup.jpg": "public/plates/gates-lock-closeup.jpg",
+  "hospital-exterior-night.jpg": "public/plates/hospital-exterior-night.jpg",
+  "corridor-brass-closeup.jpg": "public/plates/corridor-brass-closeup.jpg",
+  "broadstreet-glow.jpg": "public/plates/broadstreet-glow.jpg",
+  "micro-bloodstream.jpg": "public/plates/micro-bloodstream.jpg",
+  "snowroom.jpg": "public/plates/snowroom.jpg",
+  "micro-fingertip-ridges.jpg": "public/plates/micro-fingertip-ridges.jpg",
+  "yard-verandah.jpg": "public/plates/yard-verandah.jpg",
+  "vienna-street-leaving.jpg": "public/plates/vienna-street-leaving.jpg",
+  "gumbowie.jpg": "public/plates/gumbowie.jpg",
+  "grandroom.jpg": "public/plates/grandroom.jpg",
+  "ward.jpg": "public/plates/ward.jpg",
+  "stairwell-up.jpg": "public/plates/stairwell-up.jpg",
+  "shed-open.jpg": "public/plates/shed-open.jpg",
+  "ward-door-basin-dawn.jpg": "public/plates/ward-door-basin-dawn.jpg",
+  "micro-scalpel-cliff.jpg": "public/plates/micro-scalpel-cliff.jpg",
+  "broadstreet.jpg": "public/plates/broadstreet.jpg",
+  "grandroom-table-closeup.jpg": "public/plates/grandroom-table-closeup.jpg",
+  "broadstreet-nohandle.jpg": "public/plates/broadstreet-nohandle.jpg",
+  "corridor.jpg": "public/plates/corridor.jpg",
+  "boardroom.jpg": "public/plates/boardroom.jpg",
+  "shed.jpg": "public/plates/shed.jpg",
+  "sewers.jpg": "public/plates/sewers.jpg",
+  "pod-door-open-london.jpg": "public/plates/pod-door-open-london.jpg",
+  "gates.jpg": "public/plates/gates.jpg",
+  "morgue-door-hinge-closeup.jpg": "public/plates/morgue-door-hinge-closeup.jpg",
+  "morgue.jpg": "public/plates/morgue.jpg",
+  "morgue-reverse.jpg": "public/plates/morgue-reverse.jpg",
+  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg"
+ },
+ "items": [
+  {
+   "kind": "mouths",
+   "n": 2201,
+   "who": "doctor",
+   "desc": "The young Clinic 1 doctor who hurries past drying his hands on his coat (cast sheet REFERENCE and hist-doctor), mouth chart. Polite, rushed, a bit baffled. Cell 11 is a puzzled polite smile.",
+   "ref": [
+    "hist-doctor.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 2202,
+   "who": "official",
+   "desc": "The 1854 government OFFICIAL in the fine waistcoat (cast sheet: the grey man with the book; hist-official), mouth chart. Pompous and pleased with himself. Cell 11 is a smug, satisfied closed-mouth smile.",
+   "ref": [
+    "hist-official.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 2203,
+   "who": "semmelweis-front",
+   "desc": "Ignaz Semmelweis mouth chart, FRONT view (facing the viewer) instead of three-quarter, for reverse-angle dialogue. Tired, intense eyes, dark frock coat and cravat. Cell 11 is a rare small relieved smile.",
+   "ref": [
+    "C1 Semmelweis.png"
+   ]
+  },
+  {
+   "kind": "mouths",
+   "n": 2204,
+   "who": "snow-front",
+   "desc": "Dr John Snow mouth chart, FRONT view (facing the viewer) instead of three-quarter, for reverse-angle dialogue. Calm, patient, serious. Cell 11 is a very small, warm smile.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2205,
+   "who": "anna",
+   "action": "trolley-ride",
+   "view": "trolley",
+   "loop": true,
+   "desc": "Anna (heavily pregnant, plain nightgown and grey shawl) half sitting up on a wooden 1847 hospital trolley with a thin mattress (DRAW the trolley exactly like prop-hospital-trolley, same position every frame), being wheeled along: she sways gently with the motion, clutching her shawl, frightened eyes on something ahead. Loop.",
+   "ref": [
+    "C3 Anna.png",
+    "prop-hospital-trolley.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2206,
+   "who": "anna",
+   "action": "trolley-grab",
+   "view": "trolley",
+   "loop": false,
+   "desc": "Anna on the same wooden hospital trolley (draw it, same every frame): she sees the Clinic 1 door ahead, panics, twists and reaches out to grab the arm of someone walking beside her on the right (only her hand gripping air), pleading (mouth open in frames 6 to 10: \"Not that one. Please.\"), then sinks back as the trolley keeps going.",
+   "ref": [
+    "C3 Anna.png",
+    "prop-hospital-trolley.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2207,
+   "who": "nurse",
+   "action": "push-trolley",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "The 1847 ward nurse (grey dress, white apron and cap; hist-nurse) walking in place pushing an empty wooden hospital trolley (draw it like prop-hospital-trolley), one full stride, brisk and businesslike, eyes ahead.",
+   "ref": [
+    "hist-nurse.png",
+    "C5 1847 cast.png",
+    "prop-hospital-trolley.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2208,
+   "who": "semmelweis",
+   "action": "listen",
+   "view": "34R",
+   "loop": true,
+   "desc": "Semmelweis listening loop: hands clasped behind his back, head slightly bowed, intense eyes on the speaker, one slow blink, a tiny nod. Mouth closed.",
+   "ref": [
+    "C1 Semmelweis.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2209,
+   "who": "semmelweis",
+   "action": "scrub-hands",
+   "view": "34R",
+   "loop": true,
+   "desc": "Semmelweis demonstrates hand-washing at an unseen basin of chlorinated lime at waist height to his right (do NOT draw the basin): sleeves pushed up, a hard, thorough scrub, fingers, nails, backs of hands, wrists, jaw set, as if to say 'like this'. Loop.",
+   "ref": [
+    "C1 Semmelweis.png",
+    "C2 Semmelweis poses.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2210,
+   "who": "semmelweis",
+   "action": "turn-to-front",
+   "view": "turn",
+   "loop": false,
+   "desc": "Semmelweis turns on the spot from his three-quarter-right pose to FACE THE VIEWER (frames 9 to 12 hold the front view), coat tails swinging and settling, a weary intensity.",
+   "ref": [
+    "C1 Semmelweis.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2211,
+   "who": "semmelweis",
+   "action": "front-talk",
+   "view": "front",
+   "loop": true,
+   "desc": "Semmelweis FRONT view facing the viewer: talking loop, urgent but controlled, one hand opening toward the viewer, the other tapping his own palm (making a point). Mouth closed.",
+   "ref": [
+    "C1 Semmelweis.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2212,
+   "who": "semmelweis",
+   "action": "walk-bag",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Semmelweis leaving Vienna: walk cycle in place, one full stride, carrying a worn leather travel bag (draw it) in one hand, a long coat and hat on, head down, shoulders heavy.",
+   "ref": [
+    "C1 Semmelweis.png",
+    "C2 Semmelweis poses.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2213,
+   "who": "semmelweis",
+   "action": "seated-write-angry",
+   "view": "34R-seated",
+   "loop": true,
+   "desc": "Semmelweis seated at a small wooden writing desk (draw the desk and chair, same every frame), writing a furious letter with a dip pen: hard fast strokes, dips the pen, scratches out a line, keeps going, jaw clenched. Loop.",
+   "ref": [
+    "C1 Semmelweis.png",
+    "C2 Semmelweis poses.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2214,
+   "who": "kolletschka",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "Professor Kolletschka (warm, grey beard, laugh lines, sleeves rolled): standing idle loop, relaxed and kindly, small breath, one blink, a half smile.",
+   "ref": [
+    "C4 Kolletschka.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2215,
+   "who": "kolletschka",
+   "action": "walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "Kolletschka walk cycle in place, one full stride, an easy, friendly professor's stroll, sleeves rolled, hands loose.",
+   "ref": [
+    "C4 Kolletschka.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2216,
+   "who": "midwife",
+   "action": "walk-linen",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "A Clinic 2 midwife (plump, kind, blue dress, white apron; hist-midwife) walk cycle in place carrying a neat folded stack of clean white linen (draw it), one full stride, calm and capable.",
+   "ref": [
+    "hist-midwife.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2217,
+   "who": "midwife",
+   "action": "idle",
+   "view": "34R",
+   "loop": true,
+   "desc": "The Clinic 2 midwife standing by her ward door: idle loop, hands on hips, calm, a small warm smile, one blink.",
+   "ref": [
+    "hist-midwife.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2218,
+   "who": "senior",
+   "action": "seated-scoff",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "The stern Senior Physician seated in a high-backed carved chair (draw it, same every frame): leans back, a disbelieving scoff, eyebrows up, one hand flicks dismissively, he looks around the table for agreement.",
+   "ref": [
+    "hist-senior.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2219,
+   "who": "group",
+   "action": "students-climb",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, BACK VIEW: three or four 1847 medical students in dark coats climbing a stone staircase away from the viewer (draw just the steps under their feet), chatting, wiping their hands on their coats as they go. Walk-up cycle in place, one full stride. Faces not visible.",
+   "ref": [
+    "hist-student.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2220,
+   "who": "group",
+   "action": "doctors-queue-basin",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, three-quarter right: three 1847 doctors in frock coats queue at a basin on a stand (draw the basin like prop-lime-basin), grumbling: the front one scrubs reluctantly, the next taps his foot and checks a pocket watch, the third rolls his eyes. Loop.",
+   "ref": [
+    "hist-doctor.png",
+    "C5 1847 cast.png",
+    "prop-lime-basin.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2221,
+   "who": "group",
+   "action": "women-street",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, three-quarter right, night: two or three young 1840s Viennese women in shawls and long skirts, one heavily pregnant, walking slowly together along a street, the others supporting her arm, worried glances back over their shoulders (away from the hospital). Walk cycle in place. Respectful, never gruesome.",
+   "ref": [
+    "C3 Anna.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2222,
+   "who": "koala",
+   "action": "sleep-rail",
+   "view": "cameo",
+   "loop": true,
+   "desc": "The cameo koala ASLEEP hugging a brass ward curtain rail (draw the short section of rail and curtain rings, same every frame) exactly as in the koala reference: a slow sleeping-breath loop, one ear twitches in frames 6 to 7, eyes stay shut the whole time. The koala NEVER wakes.",
+   "ref": [
+    "C8 Koala cameo.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2223,
+   "who": "group",
+   "action": "workhouse-queue",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, three-quarter right: a queue of four 1854 workhouse inmates in plain grey institutional clothes waiting at a well with a wooden bucket, healthy and patient, shuffling forward slightly, one drinks from a ladle. Loop. Faces kind, no caricature.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2224,
+   "who": "group",
+   "action": "pump-crowd",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, three-quarter right, foggy dawn: five or six 1854 Londoners (shawls, caps, aprons, a child with a jug) gathered round an unseen street pump, waiting their turn with buckets and jugs, chatting, shifting their weight. Loop.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2225,
+   "who": "snow",
+   "action": "front-talk",
+   "view": "front",
+   "loop": true,
+   "desc": "Dr John Snow FRONT view facing the viewer: calm, precise talking loop, one hand making small exact gestures at chest height. Mouth closed.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2226,
+   "who": "snow",
+   "action": "look-up",
+   "view": "34R",
+   "loop": false,
+   "desc": "Snow bent over an unseen table writing; he pauses, slowly lifts his head and looks up at someone in front of him over the top of the work, a level, assessing look; holds.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2227,
+   "who": "snow",
+   "action": "slide-letter",
+   "view": "34R",
+   "loop": false,
+   "desc": "Snow bends and very gently slides a folded letter (draw the letter) out from under something heavy at waist height to his right (not drawn), careful not to wake it, straightens and looks at the letter.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2228,
+   "who": "snow",
+   "action": "microscope",
+   "view": "34R",
+   "loop": true,
+   "desc": "Snow bent over a small brass 1850s microscope on an unseen table (draw the microscope), one eye to the eyepiece, adjusting the focus wheel slowly, frowning slightly. Loop.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2229,
+   "who": "whitehead",
+   "action": "listen",
+   "view": "34R",
+   "loop": true,
+   "desc": "Reverend Whitehead listening loop: earnest, anxious, his list of names held to his chest, eager small nods. Mouth closed.",
+   "ref": [
+    "hist-whitehead.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2230,
+   "who": "chairman",
+   "action": "seated-vote-call",
+   "view": "34R-seated",
+   "loop": false,
+   "desc": "The stout Board chairman (purple coat, gold waistcoat) in his red leather armchair (draw it): straightens, raises one hand to call the vote (\"Those in favour?\"), looks round the room expectantly, eyebrows up, lowers the hand.",
+   "ref": [
+    "hist-chairman.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2231,
+   "who": "group",
+   "action": "board-vote",
+   "view": "wide",
+   "loop": false,
+   "desc": "Group, three-quarter right: four parish Board guardians in 1854 suits seated in a row of leather chairs (draw the chair backs): nobody moves, then the one at the end slowly raises his hand, then another, then a third reluctantly, then they hold.",
+   "ref": [
+    "hist-member.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2232,
+   "who": "londoner",
+   "action": "close-shutter",
+   "view": "34R",
+   "loop": false,
+   "desc": "An 1854 Soho shopkeeper (shirtsleeves, waistcoat, apron) swings a wooden window shutter closed with a bang (draw the shutter panel), then bolts it and hurries out of frame left. Grim, quick.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2233,
+   "who": "londoner",
+   "action": "shawl-walk",
+   "view": "34R-walk",
+   "loop": true,
+   "desc": "An 1854 Soho woman in a dark shawl and bonnet, a covered basket on her arm, walk cycle in place, one full stride, hurrying, the shawl held over her nose and mouth against the smell.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2234,
+   "who": "group",
+   "action": "parliament-noses",
+   "view": "wide",
+   "loop": true,
+   "desc": "Group, three-quarter right: three 1858 Members of Parliament in top hats and frock coats standing by tall windows hung with damp sheets, each pressing a handkerchief to his nose, one fanning the air, one gagging politely. Loop. Comic, not gross.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "motion",
+   "n": 2235,
+   "who": "koala",
+   "action": "sleep-portrait",
+   "view": "cameo",
+   "loop": true,
+   "desc": "The cameo koala ASLEEP draped over the top edge of a big gilt-framed portrait (draw the top part of the gold frame, same every frame) exactly as in the koala reference: sleeping-breath loop, one paw dangling, eyes shut the whole time. The koala NEVER wakes.",
+   "ref": [
+    "C8 Koala cameo.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2236,
+   "who": "semmelweis",
+   "action": "first-smile",
+   "desc": "Close-up: Semmelweis, tired and serious, slowly breaks into a real smile at his old friend (the first time we see him smile): eyes warm, cheeks lift. Mouth closed. Ends smiling.",
+   "ref": [
+    "C1 Semmelweis.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2237,
+   "who": "kolletschka",
+   "action": "laugh",
+   "desc": "Close-up: Kolletschka laughs warmly: head tips back, eyes crinkle, beard shakes (mouth open frames 4 to 9), then he settles into a kindly grin.",
+   "ref": [
+    "C4 Kolletschka.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2238,
+   "who": "senior",
+   "action": "scoff",
+   "desc": "Close-up: the stern Senior Physician: a cold, amused scoff, one eyebrow rises, lips purse, he looks down his nose. Ends smug.",
+   "ref": [
+    "hist-senior.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2239,
+   "who": "doctor",
+   "action": "puzzled",
+   "desc": "Close-up: the young Clinic 1 doctor, stopped in his tracks: polite confusion, a slow blink, head tilts (\"...Good evening, mate?\"), mouth open briefly in frames 5 to 8.",
+   "ref": [
+    "hist-doctor.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2240,
+   "who": "anna",
+   "action": "you-stayed",
+   "desc": "Close-up: Anna in bed in the morning, alive and tired, holding her swaddled newborn (only the top of the bundle visible at the bottom of the cell): she looks up from the baby toward someone on her right, eyes wet and grateful, a soft smile. Mouth closed.",
+   "ref": [
+    "C3 Anna.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2241,
+   "who": "snow",
+   "action": "warmth",
+   "desc": "Close-up: Snow, usually guarded, looks at someone and for the first time his face softens: eyes warm, a tiny nod, the corner of his mouth lifts. Mouth closed.",
+   "ref": [
+    "C6 John Snow.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2242,
+   "who": "chairman",
+   "action": "pompous-sniff",
+   "desc": "Close-up: the Board chairman lifts his chin and takes a long, meaningful sniff of the air, eyes half closed as if tasting it, then a satisfied, superior look.",
+   "ref": [
+    "hist-chairman.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2243,
+   "who": "official",
+   "action": "triumph",
+   "desc": "Close-up: the official looks up from his report, beaming, eyebrows high, waiting for applause; holds; his smile slowly stiffens when none comes.",
+   "ref": [
+    "hist-official.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "closeup",
+   "n": 2244,
+   "who": "lizzie",
+   "action": "cold-water",
+   "desc": "Close-up: Lizzie (bonnet, patched dress) sips cold water from her cupped hand, eyes close with pleasure, she wipes her mouth on her sleeve and grins.",
+   "ref": [
+    "hist-lizzie.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2245,
+   "name": "clinic2-ward",
+   "desc": "The Clinic 2 ward (the midwives' ward), Vienna General Hospital, 1847, night: the same long ward architecture as the Clinic 1 ward reference (iron beds, tall windows, stone floor), but calmer and cosier: clean folded linen, a midwife's table with a lamp and a jug, curtains half drawn. One warm oil lamp on the table is the light. Clear floor in the lower middle.",
+   "ref": [
+    "ward.jpg",
+    "corridor.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2246,
+   "name": "clinic2-door-closeup",
+   "desc": "Close-up of the Clinic 2 door in the same 1847 hospital corridor as the reference: tall wooden door, warm lamplight glowing from the gap beneath, polished brass handle and hinges, scrubbed floor tiles. Feels safe. The one light is the warm glow under the door.",
+   "ref": [
+    "corridor.jpg",
+    "corridor-brass-closeup.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2247,
+   "name": "morgue-door-corridor",
+   "desc": "The corridor SIDE of the morgue door, 1847: a heavy old wooden door with big brass strap hinges at the bottom of a stone stair, the stair leading up out of frame on the left (to the wards). One wall lamp. Clear floor in front of the door.",
+   "ref": [
+    "morgue.jpg",
+    "morgue-door-hinge-closeup.jpg",
+    "stairwell-up.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2248,
+   "name": "morgue-instruments-closeup",
+   "desc": "Insert: the edge of the morgue's stone teaching slab, a white sheet draped over it (nothing visible beneath, just folds), a tray of 1840s instruments (scalpels, probes) and a folded cloth beside it. One lantern from the upper left. No body, no blood.",
+   "ref": [
+    "morgue.jpg",
+    "morgue-reverse.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2249,
+   "name": "basin-closeup",
+   "desc": "Insert: a basin of chlorinated lime solution on a wooden stand beside the Clinic 1 door, 1847: cloudy water, a nail brush on the rim, a folded towel hanging from the stand, a blank paper sign pinned above (no writing). Dawn light from a window on the left.",
+   "ref": [
+    "ward-door-basin-dawn.jpg",
+    "prop-lime-basin.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2250,
+   "name": "grandroom-window",
+   "desc": "A second angle of the grand room (the physicians' meeting room), 1847: a tall window with heavy curtains, rain on the glass, the end of the long polished table with Semmelweis's papers spread on it, empty chairs pushed back. Cold grey window light. Lonely.",
+   "ref": [
+    "grandroom.jpg",
+    "grandroom-table-closeup.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2251,
+   "name": "hospital-courtyard-day",
+   "desc": "The Vienna General Hospital, 1847, by day: a big plain courtyard of long pale yellow-ochre buildings with rows of windows, a tree, gravel paths, a carriage gate. Overcast morning light. Clear ground in the lower middle.",
+   "ref": [
+    "hospital-exterior-night.jpg",
+    "vienna-street-leaving.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2252,
+   "name": "vienna-street-night",
+   "desc": "A Vienna street outside the hospital walls at night, 1847: cobbles, the hospital's long wall with a lit gate in the distance, shuttered houses, one gas lamp the only light, a stone step and doorway. Lonely and cold. Clear ground in the lower middle.",
+   "ref": [
+    "vienna-street-leaving.jpg",
+    "hospital-exterior-night.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2253,
+   "name": "gates-open",
+   "desc": "EXACTLY the same asylum gates as the reference, same camera, same rain and lamp, but with the iron gates standing OPEN toward the viewer (so code can animate them closing). No people.",
+   "ref": [
+    "gates.jpg",
+    "gates-lock-closeup.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2254,
+   "name": "stairwell-down",
+   "desc": "Reverse of the reference stairwell: from the TOP of the stone stairs looking DOWN toward the morgue level, a wall lamp below lighting the steps, the iron rail, shadows. Clear landing in the lower middle.",
+   "ref": [
+    "stairwell-up.jpg",
+    "morgue-reverse.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2255,
+   "name": "shed-reverse",
+   "desc": "Des's shed from the OPPOSITE angle: looking out from beside the pod's wooden door toward the shed's open doorway, sunny dusty orange Gumbowie yard beyond, tools on the walls, the workbench. Warm afternoon light through the doorway. Clear floor in the lower middle.",
+   "ref": [
+    "shed.jpg",
+    "shed-open.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2256,
+   "name": "pod-door-open-vienna",
+   "desc": "The same pod door close-up as the reference (old wooden door on the battered pod in Des's shed), but standing OPEN, and through it a long gaslit 1847 hospital corridor with cold blue air and candle glow. Matches the London version in framing.",
+   "ref": [
+    "pod-door-open-london.jpg",
+    "corridor.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2257,
+   "name": "micro-finger-nick",
+   "desc": "Microscopic world: the skin of a fingertip with a fresh tiny cut as a deep narrow canyon between ridged skin plains, soft pink-red glow at the bottom (no gore), the scalpel's edge just leaving at the top of frame. Same micro style as the references. No germs.",
+   "ref": [
+    "micro-fingertip-ridges.jpg",
+    "micro-scalpel-cliff.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2258,
+   "name": "micro-wound-tissue",
+   "desc": "Microscopic world, gentle and abstract: soft, raw pink tissue as a sore, swollen landscape with a shallow open valley, fine blood vessels like red rivers just beneath the surface, glowing warmly. Not gory, no blood pools, no anatomy. No germs.",
+   "ref": [
+    "micro-bloodstream.jpg",
+    "micro-fingertip-ridges.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2259,
+   "name": "gumbowie-pod-open",
+   "desc": "Gumbowie in the sun: the battered pod in Des's dusty orange yard with its old wooden door standing OPEN toward the viewer, cool London fog and dim lamplight spilling out of the doorway onto the dust. Bright afternoon sun from the upper left. Clear ground in front of the door.",
+   "ref": [
+    "gumbowie.jpg",
+    "pod-door-open-london.jpg",
+    "yard-verandah.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2260,
+   "name": "pod-interior-door-gumbowie",
+   "desc": "Inside the pod looking at its old wooden door standing OPEN: through it, bright sunny dusty orange Gumbowie (gum trees, Des's yard). The pod interior is the cosy patched-together space of the shed references, lit by the sunlight pouring in.",
+   "ref": [
+    "pod-door-fixed-closeup.jpg",
+    "shed.jpg",
+    "gumbowie.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2261,
+   "name": "snowroom-reverse",
+   "desc": "Reverse angle of Snow's cramped 1854 room: from behind his desk looking toward the door, a coat on a hook, a shelf of books, a narrow window with fog outside, the candle on the desk in the foreground edge as the one light. Clear floor by the door for the crew to crowd in.",
+   "ref": [
+    "snowroom.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2262,
+   "name": "snowroom-shelf",
+   "desc": "Close-up of a long wooden shelf in Snow's room: medical books, a few bottles, and at one end a stoneware water jug; plenty of empty shelf along the rest (Beryl perches and slides along it). Candlelight from below left.",
+   "ref": [
+    "snowroom.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2263,
+   "name": "broadstreet-high-angle",
+   "desc": "High angle looking DOWN on Broad Street, Soho, 1854, at dawn: the iron pump in the middle of the street, cobbles, chalk-crossed doors, shuttered shops, yellow fog drifting, gas lamps still lit. Same street as the references.",
+   "ref": [
+    "broadstreet.jpg",
+    "broadstreet-glow.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2264,
+   "name": "other-pump-street",
+   "desc": "A different, narrower Soho street, 1854: another old iron street pump against a brick wall, a water trough, laundry lines overhead, fog. Daylight through fog. Clear cobbles in the lower middle.",
+   "ref": [
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2265,
+   "name": "soho-rooftops-dawn",
+   "desc": "Establishing shot: Soho rooftops at dawn, 1854: chimney pots, slate roofs, smoke and thick yellow fog, a church spire, the sun a pale disc. No people.",
+   "ref": [
+    "broadstreet-glow.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2266,
+   "name": "boardroom-reverse",
+   "desc": "Reverse angle of the Board room: from behind the chairman's red leather armchair at the head of the table, looking down the long table toward the door where Snow would stand, guardians' empty chairs either side, a big map-sized space on the table. Same panelling and window light as the reference.",
+   "ref": [
+    "boardroom.jpg"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2267,
+   "name": "boardroom-empty-portrait",
+   "desc": "The Board room at night, empty: chairs pushed in, one candle burning low, and on the wall a big gilt-framed portrait of the stout chairman (purple coat) with plenty of space above the frame. Quiet and a little funny.",
+   "ref": [
+    "boardroom.jpg",
+    "hist-chairman.png"
+   ]
+  },
+  {
+   "kind": "bg",
+   "n": 2268,
+   "name": "parliament-curtains",
+   "desc": "The Houses of Parliament by the Thames, summer 1858: tall Gothic windows hung with dripping sheets soaked in chlorinated lime, the river brown and steaming below, heat haze, a blazing hot sun. Clear terrace in the lower middle.",
+   "ref": [
+    "sewers.jpg",
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2269,
+   "name": "morgue-students-backs",
+   "desc": "Along the BOTTOM edge: the backs of heads and shoulders of four 1847 medical students in dark coats, watching a lesson (we look past them). Everything else transparent.",
+   "ref": [
+    "hist-student.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2270,
+   "name": "grandroom-physicians-backs",
+   "desc": "Along the BOTTOM edge: the backs and shoulders of three seated senior physicians in fine dark frock coats, grey whiskers, the carved tops of their chairs. Everything else transparent.",
+   "ref": [
+    "hist-member.png",
+    "hist-senior.png",
+    "C5 1847 cast.png"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2271,
+   "name": "gate-bars-rain",
+   "desc": "Across the whole frame: tall black iron asylum gate bars close to the camera, wet, with raindrops running down, out-of-focus feel. Gaps between bars transparent.",
+   "ref": [
+    "gates.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2272,
+   "name": "basin-stand",
+   "desc": "Along the LEFT edge: the lime basin on its wooden stand with a towel hanging from it, close to camera. Everything else transparent.",
+   "ref": [
+    "prop-lime-basin.png",
+    "ward-door-basin-dawn.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2273,
+   "name": "london-pump-crowd",
+   "desc": "Along the BOTTOM half: a small crowd of 1854 Londoners in caps, bonnets and shawls, seen from behind and side-on, gathered round an iron street pump in fog. Everything else transparent.",
+   "ref": [
+    "C7 1854 cast.png",
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2274,
+   "name": "broadstreet-passersby",
+   "desc": "Along the BOTTOM edge: dark silhouetted heads and shoulders of passing 1854 Londoners in fog (hats, bonnets, a handkerchief to a face). Everything else transparent.",
+   "ref": [
+    "C7 1854 cast.png",
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2275,
+   "name": "snowroom-desk-edge",
+   "desc": "Along the BOTTOM edge: the near edge of Snow's desk close to camera: an inkwell, a dip pen, a stack of papers, the candle in its holder glowing. Everything else transparent.",
+   "ref": [
+    "snowroom.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2276,
+   "name": "boardroom-guardians-backs",
+   "desc": "Along the BOTTOM edge: the backs of three seated 1854 Board guardians (top hats on the table beside them, leather chair backs). Everything else transparent.",
+   "ref": [
+    "hist-member.png",
+    "C7 1854 cast.png",
+    "boardroom.jpg"
+   ]
+  },
+  {
+   "kind": "fg",
+   "n": 2277,
+   "name": "fog-bank",
+   "desc": "A soft drifting bank of thick yellow London fog across the lower third, semi-transparent and wispy at the top edge. Everything else transparent.",
+   "ref": [
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2278,
+   "name": "baby-swaddled",
+   "desc": "Anna's newborn baby, 1847, tightly swaddled in a plain white cloth, only a tiny sleeping face showing.",
+   "ref": [
+    "C3 Anna.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2279,
+   "name": "lime-crock",
+   "desc": "A stoneware crock of chlorinated lime powder with a wooden scoop, 1840s, chalky white powder at the top.",
+   "ref": [
+    "prop-lime-basin.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2280,
+   "name": "priest-bell",
+   "desc": "The priest's small brass handbell with a wooden handle, 1840s.",
+   "ref": [
+    "hist-priest.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2281,
+   "name": "gate-leaf",
+   "desc": "ONE leaf of the asylum's tall black wrought-iron gate on its own, wet with rain, exactly matching the gates reference (so code can swing it shut).",
+   "ref": [
+    "gates.jpg",
+    "gates-lock-closeup.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2282,
+   "name": "travel-bag",
+   "desc": "Semmelweis's worn brown leather doctor's travel bag, 1850s, clasp closed.",
+   "ref": [
+    "C1 Semmelweis.png",
+    "C2 Semmelweis poses.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2283,
+   "name": "hand-lamp",
+   "desc": "A small brass 1840s hand-held oil lamp with a glass chimney, lit, warm glow.",
+   "ref": [
+    "ward.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2284,
+   "name": "towel",
+   "desc": "A plain folded linen hand towel, slightly damp and creased.",
+   "ref": [
+    "prop-lime-basin.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2285,
+   "name": "water-jug",
+   "desc": "Snow's stoneware water jug, 1850s, cream with a brown rim, full of water.",
+   "ref": [
+    "snowroom.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2286,
+   "name": "shutter",
+   "desc": "A single wooden window shutter panel from an 1854 Soho shopfront, dark green paint peeling, iron hinges on the left edge (so code can swing it).",
+   "ref": [
+    "broadstreet.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2287,
+   "name": "covered-cart",
+   "desc": "A wooden 1854 handcart with two big wheels, its load hidden under a plain grey sheet (nothing visible under it). Discreet, grim, not gory.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2288,
+   "name": "pump-whole",
+   "desc": "The Broad Street iron street pump on its own, whole, with its long curved handle attached, exactly matching the street reference.",
+   "ref": [
+    "broadstreet.jpg",
+    "broadstreet-nohandle.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2289,
+   "name": "chairman-portrait",
+   "desc": "A big gilt-framed oil portrait of the stout Board chairman (purple coat, gold waistcoat, pompous pose), seen straight on.",
+   "ref": [
+    "hist-chairman.png",
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2290,
+   "name": "lime-sheet",
+   "desc": "A large sheet soaked in chlorinated lime, hanging from a rail, dripping, faintly yellowed, 1858.",
+   "ref": [
+    "sewers.jpg"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2291,
+   "name": "wash-pail",
+   "desc": "A wooden washing pail of grey soapy water with a cloth draped over the rim, 1854.",
+   "ref": [
+    "C7 1854 cast.png"
+   ]
+  },
+  {
+   "kind": "prop",
+   "n": 2292,
+   "name": "candlestick",
+   "desc": "A brass chamber candlestick with a half-burnt candle, lit, 1850s.",
+   "ref": [
+    "snowroom.jpg"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 2293,
+   "name": "thumb-ep1-street",
+   "desc": "Thumbnail option D (Short: 'Why women gave birth in the street'): a young 1847 Viennese mother in a shawl standing in the dark street, looking back in fear at a huge looming hospital door glowing red behind her. One strong rim light. Leave the TOP THIRD empty for words.",
+   "ref": [
+    "C3 Anna.png",
+    "corridor.jpg",
+    "vienna-street-leaving.jpg"
+   ]
+  },
+  {
+   "kind": "art",
+   "n": 2294,
+   "name": "thumb-ep2-handle",
+   "desc": "Thumbnail option D: Dr John Snow, grave and determined, holding up the long iron pump handle like evidence, the fog-bound pump behind him with a sickly green glow. Leave the LEFT THIRD empty for words.",
+   "ref": [
+    "C6 John Snow.png",
+    "broadstreet-glow.jpg"
+   ]
+  }
+ ]
+}
