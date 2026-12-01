@@ -244,6 +244,21 @@ v3 changes: shed trimmed to ~30 s; Anna (the cold-open mother, invented) runs th
 3. **"Locked up for being right"** (Acts 5–6): hook = "They locked him up for telling doctors to wash their hands."
 4. **"What was on their hands"** (the two science beats): hook = "Doctors in 1847 had THIS on their hands." 
 
+## 6b · Crash cold open (Decided 2026-12-01, Kyle by voice; script not yet written)
+A ~30 s scene of how the crew began, so Ep1 also starts the season thread: night in Gumbowie, a streak across the sky,
+the pod ploughs into Des's yard, Des wanders out in his dressing gown with a torch: "You right there, mate?" (that's how
+Mate gets her name). Smash cut: THREE WEEKS LATER → the shed. The longer how-they-all-met story can be a Short or a
+special later. **Order (Decided 2026-12-01, Kyle):** Anna hook → title card → crash → THREE WEEKS LATER → the shed, so the title's
+promise lands in the first seconds and the season thread starts right after.
+
+**Season clues planted in Ep1 (Decided 2026-12-01, Kyle: "Yeah. Both."; see `docs/season-clues.md`):**
+- *Three weeks later, opening the shed scene:* Des waters the veggie patch with the hose; a leaf on Mate's branch
+  reaches toward the water, she tucks it back. Craig, dozing, opens one eye.
+- *Act 1, as the door hums and swings open:* Mate's hand goes straight to the right spot on the pod hull, then she
+  quickly pulls it back and looks politely baffled ("Goodness. How does it do that?"). Craig slow-blinks.
+- *Tag:* the blank RECOMMENDATION box (already in the script).
+- New art needed for these: Des watering with a hose, Mate's leaf-reach, Mate's hand-to-hull (add to the next motion job).
+
 ## 7 · Still to do (later stages)
 - Table read with Kyle (voice), then line edits against `docs/humour-guide.md`.
 - Storyboard and shot list, sets (Vienna hospital corridor, morgue, grand room, asylum gates), new characters (Semmelweis, Senior Physician).

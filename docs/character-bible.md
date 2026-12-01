@@ -57,6 +57,17 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   - Visual: a leaf droops when the rule fails; the notebook page is a shot in itself.
 - Intelligent but gullible; believes everything Des tells her. Secret (Decided earlier): her planet is dying and the
   report is really a scouting mission.
+- **Her planet and what the report is really asking (Decided 2026-12-01, Kyle by voice):**
+  - Home is a **forest world that is drying out**; her people are walking saplings like her. That's why Earth's green
+    places and rain delight her.
+  - They aren't choosing between planets: **Earth is one of their only options**. The report isn't judging whether
+    humans are "worth" living with. It's asking **whether humans would let them live side by side, or whether humans
+    are dangerous** to them.
+  - That's why the RECOMMENDATION box stays blank: every episode shows humans being both kind and frightening. Ep1
+    gives her a hard case: up close a human is kind (Des treated her crash like a neighbour's flat tyre), but humans
+    together locked up the man who brought them something new.
+  - Liked but secondary (Proposed): her people stopped asking questions long ago, so watching how humans work things
+    out is something she quietly wants to take home.
 
 ## Jayden Moala (the glue)
 - **Voice (Decided):** bright and warm, a grin in his voice, quick to laugh. Western Sydney, full Aussie accent, 14-15.
@@ -102,6 +113,40 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Rule:** his blokiness comes through his voice, size and how unbothered he is, **not beer or barbecue jokes**
   (tired-cliché rule). The surprise is the brains.
 - Treasure tin, unused reading glasses, sleeps through chaos and wakes at the right moment (Decided earlier).
+- **His past (Decided 2026-12-01, Kyle: "sounds awesome"): a blend of two threads, never explained outright.**
+  - **The researcher.** Decades ago he lived at a university field station with an old researcher who talked to him
+    all day. The **gold glasses were hers**, and the **mint tin is where she kept spare screws**. That's where his
+    lifetime of science came from. He quietly misses her, which mirrors Des's loss without anyone saying so.
+  - **Not from now.** He came through the pod door on some earlier trip (nobody knows when) and has been waiting in
+    Gumbowie ever since. That's why he seems to know how history turns out.
+  - **The tin is the clue trail.** It holds small treasures from history that he has never explained, and each one is a
+    tiny clue across the season. Each episode he adds one (Ep1: Semmelweis's worn nail brush). The glimpse of "older
+    things" in the tin is where these clues live.
+  - Open (to decide later): who she was and when; when he came through the door; how and when the season reveals it.
+
+---
+
+## The pod door: how the trips work (Decided 2026-12-01, Kyle by voice: "all three are worth putting together")
+- **It's Mate's pod, and it's broken.** Her craft crashed at Des's place. Des patched it with an old wooden door and his
+  own hinge, and now the door opens onto moments in history, never quite reliably.
+- **Des's fine-tuning steers it, by accident.** Every fiddle with the hinge or the door shifts where it opens. Nobody
+  means to choose a destination; every arrival is an accident he takes credit for ("Should do. Probably.").
+- **Mate won't admit it's hers (Kyle, by voice).** She tells the crew she's just a tourist on a hired tour pod, a
+  passenger who doesn't know how it works. Really it's her people's scouting craft and she could explain far more,
+  but that would give away why she's here. So she plays the clueless tourist and steers talk back to her report.
+- **Craig is onto it.** He's been through the door before (his own past), quietly knows how it works, and sometimes
+  nudges it: a shove of the door with his rump, a hinge he "happens" to sit on. Nobody notices. He never explains.
+- **Why they're all at Des's (Proposed, Kyle didn't object):** it's Des's yard and Mate crashed there; Beryl nests on
+  the shed and Craig lives under it (they've always been there); Jayden is the new kid in town (his mum took on the
+  clinic), bored, and the pod is the most interesting thing for 200 km, so he keeps turning up after school.
+  Underneath, they're all a bit lonely (Des widowed, Beryl out of place in her family, Mate far from home, Jayden new),
+  and the pod gives them an excuse to hang out. Never said aloud.
+- **Does Craig know Mate's secret? (Decided 2026-12-01, Kyle by voice):** not at first. He works it out himself,
+  purely by being clever, from small clues Mate lets slip along the way. Later in the season the show replays the clues
+  he picked up, as an Easter egg for people who've watched it all ("oh yeah, we should have picked that up"). Clue
+  tracker: `docs/season-clues.md`.
+- Open (to decide later): Why does it keep opening onto great, ignored moments in
+  science? Can it get them home whenever they like, or only sometimes (useful for tension)?
 
 ---
 

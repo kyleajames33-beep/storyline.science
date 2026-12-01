@@ -144,3 +144,30 @@ Facts marked ✓ must be double-checked before scripting. Nothing here is decide
 **Suggested Germ Wars running order:** Ep1 Semmelweis → Ep2 Snow → Ep3 Jenner → Ep4 Marshall → Ep5 Florey →
 then Lister / yellow fever / Pasteur. Five mains is the "commit to ~5 before judging" milestone, and it
 mixes two Aussie stories into the first five.
+
+---
+
+## Series 2 (Decided 2026-12-01, Kyle by voice): a series about the body
+Homeostasis and non-infectious disease get their own series rather than being squeezed into Germ Wars. Kyle's
+inspiration: the sheer number of wild true stories in the history of the body (in the spirit of Bill Bryson's *The
+Body*; working title to be our own). Kyle named: cancer and the people who cut cancers out, radiation injuries, and the
+grave-robbing era of anatomy. Candidate stories (Proposed, facts to check before scripting):
+- **Body snatchers:** the "resurrection men" who dug up fresh graves to sell to anatomy schools; Burke and Hare
+  (Edinburgh, 1828) skipped the digging. Anatomy, and why medicine needed bodies.
+- **Radiation:** Marie Curie carrying radium in her pockets; the Radium Girls painting watch dials and licking their
+  brushes. Cancer, radiation, a court fight.
+- **Cutting out cancer:** surgery before anaesthesia (e.g. Fanny Burney's 1811 mastectomy letter), through to modern
+  cancer surgery. Handle with care.
+- **Insulin, 1922:** Banting and Best; children dying of diabetes waking up after the first injections. Endocrine system,
+  homeostasis, non-infectious disease.
+- **Phineas Gage, 1848:** an iron rod through his skull, and what it taught about the brain. Nervous system.
+- **Aussie:** Graeme Clark's bionic ear (nervous system, Aussie technology); Fiona Wood's spray-on skin (trauma).
+- **Blood transfusions before blood groups (Kyle):** in 1667 Jean-Baptiste Denis transfused lamb's and calf's blood
+  into patients; one died, Denis was tried, and transfusion was banned for over a century. Nobody knew why some
+  transfusions killed until Karl Landsteiner found blood groups in 1901. Circulation, immune reaction.
+- **Lobotomies (Kyle):** Egas Moniz won a Nobel Prize for it (1949); Walter Freeman's "ice-pick" lobotomies in the US.
+  Nervous system, and ethics. Handle with care.
+- **Surgery at home / on yourself (Kyle: "home surgeries"):** e.g. Leonid Rogozov removing his own appendix in
+  Antarctica in 1961. Also John Hunter, the 1700s surgeon-anatomist and collector.
+- **Story-finding rule (Proposed):** Bryson's *The Body* is a great map of where the wild stories are. Use it to find
+  topics, then research each from primary and other sources and tell it our own way (never his wording or structure).

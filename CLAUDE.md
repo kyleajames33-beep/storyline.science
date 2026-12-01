@@ -1,4 +1,4 @@
-# Germ Wars (Storyline Science): project brief
+# Des and Mate (Season 1: Germ Wars): project brief
 
 > **New chat? Read `docs/HANDOVER.md` first** (status, where everything lives, what's waiting).
 > This file is the **current truth** in short form. History and reasons: `docs/decision-log.md`
@@ -19,6 +19,9 @@ ChatGPT (images). Main episodes 6–10 min plus 45–60 s Shorts cut from each.
 - **Content rules:** packaging first (title + thumbnail before making it); first seconds deliver the title's promise;
   hero, villain (the germ), rising stakes, twist, payoff; every episode has short **science beats** showing what nobody
   at the time could see (germs as villains); historically accurate; invented characters are clearly part of the fun.
+- **Series vs episode (Decided 2026-12-01):** weighted to the episode. Most viewers land mid-season from a thumbnail, so
+  every episode is one complete wild true story. The season arc (Mate's secret, Craig's tin, Beryl's family) moves a few
+  seconds per episode as a reward for regulars (the Simpsons/Bluey model). Newcomers never need it.
 - Production roles: `docs/team-playbook.md`.
 
 ## The crew (full personalities, voices, running gags: `docs/character-bible.md`)
@@ -73,4 +76,5 @@ and warm. Beryl: soft, quick, trailing off. Craig: deep, slow, gravelly.
 - How the code fits together: `docs/pipeline.md`.
 
 ## Open questions
-Channel name and brand (proposals: `docs/brand/channel-names.md`, leaning Storyline Science); posting cadence.
+Channel name **Des and Mate** chosen (2026-12-01) but not locked until Kyle checks YouTube, the @DesAndMate handle,
+Instagram and TikTok are free; posting cadence; season length (8 proposed).
