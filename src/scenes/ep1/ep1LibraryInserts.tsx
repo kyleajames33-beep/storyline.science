@@ -36,10 +36,10 @@ export const LibraryInsert: React.FC<{kind: NonNullable<Shot['insert']>; f: numb
       }} />;
     case 'torch':
       return <div style={{
-        position: 'absolute', left: 1195, top: 554, width: 415, height: 290,
-        opacity: interpolate(f, [18, 32, 97, 130], [0, 0.55, 0.55, 0], clamp),
-        clipPath: 'polygon(0 4%, 100% 25%, 96% 100%)',
-        background: 'linear-gradient(123deg, #ffdd9f, #ffcd77a1 23%, transparent 80%)',
+        position: 'absolute', left: 1182, top: 535, width: 390, height: 248,
+        opacity: interpolate(f, [18, 32, 97, 130], [0, 0.42, 0.42, 0], clamp),
+        clipPath: 'polygon(0 66%, 100% 13%, 100% 84%)', filter: 'blur(5px)',
+        background: 'linear-gradient(90deg, #ffdd9f, #ffcd77a1 26%, transparent 97%)',
       }} />;
     case 'scalpel':
       return <>
