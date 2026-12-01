@@ -169,4 +169,3 @@ export const Antibody: React.FC<{x: number; y: number; a?: number; s?: number}> 
     <circle cx="-17" cy="-19" r="5" fill="#fff0ab" /><circle cx="17" cy="-19" r="5" fill="#fff0ab" />
   </g>
 );
-
