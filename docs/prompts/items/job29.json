@@ -1,0 +1,123 @@
+{
+ "num": 29,
+ "slug": "fixes",
+ "title": "Fixes and redraws (logos, gum trees, beer, Red Cross, wobbly sheets)",
+ "intro": "Small redo list. Each item is a corrected version of an image you made before: open the original named in Reference (in the other JOB folder) and keep EVERYTHING the same except what the item says to fix. Save the new version in THIS folder with the new file name.",
+ "ref_sources": {
+  "beryl-2d.png": "docs/concepts/beryl-2d.png",
+  "640_group_wide_sewer-dig_12f.png": "JOB06/640_group_wide_sewer-dig_12f.png",
+  "050_beryl_34R-perch_cackle_12f.png": "JOB02/050_beryl_34R-perch_cackle_12f.png",
+  "658_beryl_34R-perch_thank-you_12f.png": "JOB06/658_beryl_34R-perch_thank-you_12f.png",
+  "950_bg_dairy.png": "JOB09/950_bg_dairy.png",
+  "1209_bg_pouilly-field.png": "JOB12/1209_bg_pouilly-field.png",
+  "953_bg_dorset-field.png": "JOB09/953_bg_dorset-field.png",
+  "715_bg_pod-interior.png": "JOB07/715_bg_pod-interior.png",
+  "716_bg_pod-interior-door-london.png": "JOB07/716_bg_pod-interior-door-london.png",
+  "1005_bg_clinic-outside.png": "JOB10/1005_bg_clinic-outside.png",
+  "1207_model_smallpox-hunters.png": "JOB12/1207_model_smallpox-hunters.png"
+ },
+ "items": [
+  {
+   "kind": "motion",
+   "n": 2901,
+   "who": "group",
+   "action": "sewer-dig",
+   "view": "wide",
+   "loop": true,
+   "ref": [
+    "JOB06/640_group_wide_sewer-dig_12f.png"
+   ],
+   "desc": "REDO of 640. Group, 1858: three navvies in shirtsleeves and caps digging with picks and shovels in a rhythm (draw the tools, not the ground), in place. FIX: The left worker\u2019s head and shirt and the middle worker\u2019s cap change as the group snaps between the raised-pick and bent poses. Keep the same three faces, garments, builds and individual tools in the same order. Add in-betweens through f02\u2013f03 and f05\u2013f07 and carry the loop smoothly from f12 to f01."
+  },
+  {
+   "kind": "motion",
+   "n": 2902,
+   "who": "beryl",
+   "action": "cackle",
+   "view": "34R-perch",
+   "loop": false,
+   "ref": [
+    "beryl-2d.png",
+    "JOB02/050_beryl_34R-perch_cackle_12f.png"
+   ],
+   "desc": "REDO of 050. Full uncontrollable kookaburra cackle: head thrown back, beak wide, wings out, body shaking (peak frames 5-8), then freezes, horrified. FIX: Between f08 and f09 both spread wings snap flat against the body. Draw an intermediate wing fold, preserving the wing length, blue feather patches and cream chest throughout the laugh."
+  },
+  {
+   "kind": "motion",
+   "n": 2903,
+   "who": "beryl",
+   "action": "thank-you",
+   "view": "34R-perch",
+   "loop": false,
+   "ref": [
+    "beryl-2d.png",
+    "JOB06/658_beryl_34R-perch_thank-you_12f.png"
+   ],
+   "desc": "REDO of 658. Beryl perched gives a polite automatic little bow (\"Thank you.\"), then freezes as she realises it was the wrong moment. FIX: From f04 the beak shrinks into the expanding breast feathers and the standing bird turns into a ball. Keep the beak, legs, body proportions and blue wing patch visible through a small bow and embarrassed freeze."
+  },
+  {
+   "kind": "bg",
+   "n": 2904,
+   "name": "dairy",
+   "ref": [
+    "JOB09/950_bg_dairy.png"
+   ],
+   "desc": "REDO of 950: EXACTLY the same 1796 Gloucestershire dairy, same camera, light and props, but every tree and hill seen through the door must be ENGLISH (oak, elm, hawthorn hedges, soft green rolling hills). No eucalyptus/gum trees, no peeling white bark, no Australian landscape."
+  },
+  {
+   "kind": "bg",
+   "n": 2905,
+   "name": "pouilly-field",
+   "ref": [
+    "JOB12/1209_bg_pouilly-field.png"
+   ],
+   "desc": "REDO of 1209: EXACTLY the same 1881 French farm field at Pouilly-le-Fort, same camera and light, but replace the gum tree on the left with a French tree (plane tree, poplar or oak). No eucalyptus anywhere."
+  },
+  {
+   "kind": "bg",
+   "n": 2906,
+   "name": "dorset-field",
+   "ref": [
+    "JOB09/953_bg_dorset-field.png"
+   ],
+   "desc": "REDO of 953: EXACTLY the same 1774 Dorset field, same camera and light, but the tree on the left must be an English oak or ash (rough dark bark). No eucalyptus, no smooth mottled peeling bark."
+  },
+  {
+   "kind": "bg",
+   "n": 2907,
+   "name": "pod-interior",
+   "ref": [
+    "JOB07/715_bg_pod-interior.png"
+   ],
+   "desc": "REDO of 715: EXACTLY the same pod interior, same camera, lamps and props, but REMOVE the brown bottle in the kangaroo stubby holder on the console; put a chipped enamel tea mug there instead. No beer, no bottles, no logos."
+  },
+  {
+   "kind": "bg",
+   "n": 2908,
+   "name": "pod-interior-door-london",
+   "ref": [
+    "JOB07/716_bg_pod-interior-door-london.png",
+    "2907"
+   ],
+   "desc": "REDO of 716: EXACTLY the same pod interior with the door open onto foggy London, matching your new 2907 (enamel mug on the console, NO bottle, no stubby holder, no logos)."
+  },
+  {
+   "kind": "bg",
+   "n": 2909,
+   "name": "clinic-outside",
+   "ref": [
+    "JOB10/1005_bg_clinic-outside.png"
+   ],
+   "desc": "REDO of 1005: EXACTLY the same outback clinic, same camera and light, but the hanging sign shows a plain GREEN cross on cream (not red on white: the red cross is a protected emblem). No text."
+  },
+  {
+   "kind": "model",
+   "n": 2910,
+   "name": "smallpox-hunters",
+   "ref": [
+    "JOB12/1207_model_smallpox-hunters.png"
+   ],
+   "desc": "REDO of 1207: EXACTLY the same three 1970s smallpox eradication workers (designs, clothes, colours, poses), but remove the emblem from the satchel: plain canvas satchel, no logos, badges or symbols of any real organisation anywhere."
+  }
+ ]
+}
