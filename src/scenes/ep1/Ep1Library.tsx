@@ -39,10 +39,9 @@ const Performance: React.FC<{actor: Actor; f: number; unit: number}> = ({actor, 
   const [x, y, endX, endY, from, to] = actor.travel ?? [actor.x, actor.y, actor.x, actor.y, 0, 1];
   const progress = interpolate(f, [seconds(from), seconds(to)], [0, 1], clamp);
   const startUnit = actor.unit ?? unit;
-  const drawing = <Action name={name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
+  return <Action name={name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
     y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow}
     f={step.once ? Math.min(f, start + max - 1) : f} from={start} hold={step.hold} holds={step.holds} />;
-  return actor.mask ? <AbsoluteFill style={{clipPath: actor.mask}}>{drawing}</AbsoluteFill> : drawing;
 };
 
 const TextCard: React.FC<{heading: string; detail?: string; placeholder?: boolean}> = ({
@@ -101,7 +100,9 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
           {shot.detail && <AbsoluteFill style={{background: 'radial-gradient(ellipse, #131818b8 10%, #131818ee 82%)'}} />}
           {shot.insert && <LibraryInsert kind={shot.insert} f={f} duration={shot.duration} />}
           <LightMatch name={plate} f={f}>
-            {(shot.actors ?? []).map((actor, i) => <Performance key={i} actor={actor} f={f} unit={shot.unit ?? 400} />)}
+            <AbsoluteFill style={{filter: plate === 'yard-night-crashed' ? 'brightness(0.76) saturate(0.85)' : undefined}}>
+              {(shot.actors ?? []).map((actor, i) => <Performance key={i} actor={actor} f={f} unit={shot.unit ?? 400} />)}
+            </AbsoluteFill>
             {(shot.layers ?? []).map((layer) => <ArtLayer key={layer[0]} layer={layer} />)}
           </LightMatch>
         </>}
