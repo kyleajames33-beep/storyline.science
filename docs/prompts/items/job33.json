@@ -29,12 +29,13 @@
   "1664_bg_glasgow-street-rain.png": "JOB16/1664_bg_glasgow-street-rain.png",
   "1666_bg_glasgow-ward.png": "JOB16/1666_bg_glasgow-ward.png",
   "1665_bg_glasgow-corridor-night.png": "JOB16/1665_bg_glasgow-corridor-night.png",
+  "1672_bg_shed-open-split.png": "JOB16/1672_bg_shed-open-split.png",
   "1774_bg_oxford-street-1941.png": "JOB17/1774_bg_oxford-street-1941.png",
   "1212_bg_oxford-lab-1941.png": "JOB12/1212_bg_oxford-lab-1941.png",
   "1213_bg_radcliffe-ward.png": "JOB12/1213_bg_radcliffe-ward.png",
   "1766_bg_pod-door-open-oxford.png": "JOB17/1766_bg_pod-door-open-oxford.png",
   "1863_bg_bhola-village.png": "JOB18/1863_bg_bhola-village.png",
-  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg",
+  "1862_bg_pod-door-open-bhola.png": "JOB18/1862_bg_pod-door-open-bhola.png",
   "1215_bg_somali-village.png": "JOB12/1215_bg_somali-village.png",
   "1878_bg_merca-street-dusk.png": "JOB18/1878_bg_merca-street-dusk.png",
   "1869_bg_merca-hospital-yard.png": "JOB18/1869_bg_merca-hospital-yard.png",
@@ -47,6 +48,7 @@
   "yard-night-crashed.jpg": "public/plates/yard-night-crashed.jpg",
   "1009_bg_yard-dawn.png": "JOB10/1009_bg_yard-dawn.png",
   "1374_bg_yard-verandah-dusk.png": "JOB13/1374_bg_yard-verandah-dusk.png",
+  "pod-door-fixed-closeup.jpg": "public/plates/pod-door-fixed-closeup.jpg",
   "old-hinge.png": "public/props/old-hinge.png",
   "mate-notebook-open.png": "public/props/mate-notebook-open.png",
   "C8 Koala cameo.png": "docs/concepts/sheets/C8.png",
@@ -365,13 +367,23 @@
   },
   {
    "kind": "bg",
+   "name": "spill-split",
+   "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: the light out of the doorway is SPLIT down a sharp shimmering line: the LEFT half of the fan is warm honey-gold Delft light with rippling water reflections, the RIGHT half is cold grey-green Glasgow rain-light with smoky haze, and where they meet on the floor the dust crackles with tiny sparks. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
+   "ref": [
+    "3304 transition framing",
+    "JOB16/1672_bg_shed-open-split.png"
+   ],
+   "n": 3332
+  },
+  {
+   "kind": "bg",
    "name": "oxford-vista-1940",
    "desc": "Oxford, a summer evening in 1940, seen from the hills to the south-west: across meadows and a river with willows, the city's famous skyline of honey-coloured stone spires, domes and college towers glowing in the last low sun (the one light); a single silver barrage balloon hangs far off in the sky. No lights in any window (wartime blackout). Long grass and a field gate in the foreground. Beautiful, but with war in the air. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
    "ref": [
     "JOB17/1774_bg_oxford-street-1941.png",
     "JOB12/1212_bg_oxford-lab-1941.png"
    ],
-   "n": 3332
+   "n": 3333
   },
   {
    "kind": "bg",
@@ -381,7 +393,7 @@
     "JOB12/1212_bg_oxford-lab-1941.png",
     "JOB17/1774_bg_oxford-street-1941.png"
    ],
-   "n": 3333
+   "n": 3334
   },
   {
    "kind": "bg",
@@ -391,7 +403,7 @@
     "JOB12/1213_bg_radcliffe-ward.png",
     "JOB17/1774_bg_oxford-street-1941.png"
    ],
-   "n": 3334
+   "n": 3335
   },
   {
    "kind": "bg",
@@ -400,7 +412,7 @@
    "ref": [
     "JOB17/1774_bg_oxford-street-1941.png"
    ],
-   "n": 3335
+   "n": 3336
   },
   {
    "kind": "bg",
@@ -410,7 +422,7 @@
     "3304 transition framing",
     "JOB17/1766_bg_pod-door-open-oxford.png"
    ],
-   "n": 3336
+   "n": 3337
   },
   {
    "kind": "bg",
@@ -418,9 +430,9 @@
    "desc": "The wide Meghna river at Bhola Island, Bangladesh, dawn in 1975: flat silver-pink water to the horizon, a long low island shore of palms, banana trees and rice fields, a couple of wooden country boats with high curved bows and patched sails drifting in mist, a muddy bank with a bamboo landing jetty in the foreground. The sun just rising, huge and soft, on the horizon (the one light). Calm and enormous. ESTABLISHING SHOT (see the intro: wide, no clear ground needed). No people, no animals, no text, no signs.",
    "ref": [
     "JOB18/1863_bg_bhola-village.png",
-    "pod-door-fixed-closeup.jpg"
+    "JOB18/1862_bg_pod-door-open-bhola.png"
    ],
-   "n": 3337
+   "n": 3338
   },
   {
    "kind": "bg",
@@ -429,7 +441,7 @@
    "ref": [
     "JOB18/1863_bg_bhola-village.png"
    ],
-   "n": 3338
+   "n": 3339
   },
   {
    "kind": "bg",
@@ -439,7 +451,7 @@
     "JOB12/1215_bg_somali-village.png",
     "JOB18/1878_bg_merca-street-dusk.png"
    ],
-   "n": 3339
+   "n": 3340
   },
   {
    "kind": "bg",
@@ -449,7 +461,7 @@
     "JOB18/1869_bg_merca-hospital-yard.png",
     "JOB12/1215_bg_somali-village.png"
    ],
-   "n": 3340
+   "n": 3341
   },
   {
    "kind": "bg",
@@ -458,7 +470,7 @@
    "ref": [
     "JOB18/1878_bg_merca-street-dusk.png"
    ],
-   "n": 3341
+   "n": 3342
   },
   {
    "kind": "bg",
@@ -468,7 +480,7 @@
     "pod-door-open-london.jpg",
     "JOB12/1215_bg_somali-village.png"
    ],
-   "n": 3342
+   "n": 3343
   },
   {
    "kind": "bg",
@@ -476,10 +488,9 @@
    "desc": "EXACTLY the same framing, camera, shed, bench and pod as your saved image 3304 (the pod side-on on the right, its door open away from us, the doorway itself hidden), only the light changes: humid green-gold river light pours out of the doorway, the air in the beam thick and steamy, a few green rice-paddy grass seeds and a banana-leaf scrap blowing in across the floor. The shed's own warm orange stays only in the far left corner around the lantern. Wide empty dirt floor in the lower middle. No people.",
    "ref": [
     "3304 transition framing",
-    "pod-door-fixed-closeup.jpg",
-    "JOB18/1863_bg_bhola-village.png"
+    "JOB18/1862_bg_pod-door-open-bhola.png"
    ],
-   "n": 3343
+   "n": 3344
   },
   {
    "kind": "bg",
@@ -489,7 +500,7 @@
     "3304 transition framing",
     "JOB12/1215_bg_somali-village.png"
    ],
-   "n": 3344
+   "n": 3345
   },
   {
    "kind": "bg",
@@ -499,7 +510,7 @@
     "JOB19/1979_bg_lagos-street-tracers.png",
     "JOB12/1216_bg_lagos-hospital.png"
    ],
-   "n": 3345
+   "n": 3346
   },
   {
    "kind": "bg",
@@ -509,7 +520,7 @@
     "JOB12/1216_bg_lagos-hospital.png",
     "JOB19/1979_bg_lagos-street-tracers.png"
    ],
-   "n": 3346
+   "n": 3347
   },
   {
    "kind": "bg",
@@ -518,7 +529,7 @@
    "ref": [
     "JOB19/1979_bg_lagos-street-tracers.png"
    ],
-   "n": 3347
+   "n": 3348
   },
   {
    "kind": "bg",
@@ -528,7 +539,7 @@
     "3304 transition framing",
     "JOB12/1216_bg_lagos-hospital.png"
    ],
-   "n": 3348
+   "n": 3349
   },
   {
    "kind": "bg",
@@ -539,7 +550,7 @@
     "JOB10/1004_bg_main-street.png",
     "JOB10/1001_bg_bowls-green.png"
    ],
-   "n": 3349
+   "n": 3350
   },
   {
    "kind": "bg",
@@ -549,7 +560,7 @@
     "gumbowie.jpg",
     "yard-verandah.jpg"
    ],
-   "n": 3350
+   "n": 3351
   },
   {
    "kind": "bg",
@@ -559,7 +570,7 @@
     "gumbowie.jpg",
     "JOB10/1004_bg_main-street.png"
    ],
-   "n": 3351
+   "n": 3352
   },
   {
    "kind": "bg",
@@ -569,7 +580,7 @@
     "3304 transition framing",
     "yard-night-crashed.jpg"
    ],
-   "n": 3352
+   "n": 3353
   },
   {
    "kind": "bg",
@@ -579,7 +590,7 @@
     "gumbowie.jpg",
     "JOB10/1009_bg_yard-dawn.png"
    ],
-   "n": 3353
+   "n": 3354
   },
   {
    "kind": "bg",
@@ -588,7 +599,7 @@
    "ref": [
     "gumbowie.jpg"
    ],
-   "n": 3354
+   "n": 3355
   },
   {
    "kind": "bg",
@@ -598,7 +609,7 @@
     "gumbowie.jpg",
     "JOB13/1374_bg_yard-verandah-dusk.png"
    ],
-   "n": 3355
+   "n": 3356
   },
   {
    "kind": "bg",
@@ -608,7 +619,7 @@
     "yard-night-crashed.jpg",
     "gumbowie.jpg"
    ],
-   "n": 3356
+   "n": 3357
   },
   {
    "kind": "fg",
@@ -617,7 +628,7 @@
    "ref": [
     "3303 source plate"
    ],
-   "n": 3357
+   "n": 3358
   },
   {
    "kind": "fg",
@@ -626,7 +637,7 @@
    "ref": [
     "3305 source plate"
    ],
-   "n": 3358
+   "n": 3359
   },
   {
    "kind": "fg",
@@ -635,7 +646,7 @@
    "ref": [
     "3309 source plate"
    ],
-   "n": 3359
+   "n": 3360
   },
   {
    "kind": "fg",
@@ -644,7 +655,7 @@
    "ref": [
     "3314 source plate"
    ],
-   "n": 3360
+   "n": 3361
   },
   {
    "kind": "fg",
@@ -653,7 +664,7 @@
    "ref": [
     "3320 source plate"
    ],
-   "n": 3361
+   "n": 3362
   },
   {
    "kind": "fg",
@@ -662,7 +673,7 @@
    "ref": [
     "3323 source plate"
    ],
-   "n": 3362
+   "n": 3363
   },
   {
    "kind": "fg",
@@ -671,52 +682,52 @@
    "ref": [
     "3326 source plate"
    ],
-   "n": 3363
-  },
-  {
-   "kind": "fg",
-   "name": "oxford-oak-leaves",
-   "desc": "Foreground layer for the Oxford 1940 vista: a heavy dark-green oak bough with leaves hanging down from the TOP edge and tall summer grass with a wooden field gate post along the BOTTOM-LEFT corner, low gold back-light. Transparent everywhere else. Same camera and lighting as your saved image 3332 so it can float in front of it as a separate layer.",
-   "ref": [
-    "3332 source plate"
-   ],
    "n": 3364
   },
   {
    "kind": "fg",
-   "name": "bhola-palm-reeds",
-   "desc": "Foreground layer for the Bhola river dawn: a leaning coconut palm trunk and fronds along the RIGHT edge and river reeds with a bamboo jetty post along the BOTTOM edge, silhouetted against the pink dawn. Transparent everywhere else. Same camera and lighting as your saved image 3337 so it can float in front of it as a separate layer.",
+   "name": "oxford-oak-leaves",
+   "desc": "Foreground layer for the Oxford 1940 vista: a heavy dark-green oak bough with leaves hanging down from the TOP edge and tall summer grass with a wooden field gate post along the BOTTOM-LEFT corner, low gold back-light. Transparent everywhere else. Same camera and lighting as your saved image 3333 so it can float in front of it as a separate layer.",
    "ref": [
-    "3337 source plate"
+    "3333 source plate"
    ],
    "n": 3365
   },
   {
    "kind": "fg",
-   "name": "merca-palm-fronds",
-   "desc": "Foreground layer for the Merca coast vista: big sunlit palm fronds hanging in from the TOP-RIGHT corner and a weathered wooden fishing-boat hull resting on sand along the BOTTOM-LEFT corner, hard bright light. Transparent everywhere else. Same camera and lighting as your saved image 3341 so it can float in front of it as a separate layer.",
+   "name": "bhola-palm-reeds",
+   "desc": "Foreground layer for the Bhola river dawn: a leaning coconut palm trunk and fronds along the RIGHT edge and river reeds with a bamboo jetty post along the BOTTOM edge, silhouetted against the pink dawn. Transparent everywhere else. Same camera and lighting as your saved image 3338 so it can float in front of it as a separate layer.",
    "ref": [
-    "3341 source plate"
+    "3338 source plate"
    ],
    "n": 3366
   },
   {
    "kind": "fg",
-   "name": "lagos-bridge-rail",
-   "desc": "Foreground layer for the Lagos lagoon skyline: a concrete bridge railing with lamp posts running along the BOTTOM edge and a lamp post rising up the LEFT edge, warm dusk glow. Transparent everywhere else. Same camera and lighting as your saved image 3345 so it can float in front of it as a separate layer.",
+   "name": "merca-palm-fronds",
+   "desc": "Foreground layer for the Merca coast vista: big sunlit palm fronds hanging in from the TOP-RIGHT corner and a weathered wooden fishing-boat hull resting on sand along the BOTTOM-LEFT corner, hard bright light. Transparent everywhere else. Same camera and lighting as your saved image 3340 so it can float in front of it as a separate layer.",
    "ref": [
-    "3345 source plate"
+    "3340 source plate"
    ],
    "n": 3367
   },
   {
    "kind": "fg",
-   "name": "gumbowie-gum-fence",
-   "desc": "Foreground layer for the Gumbowie township dawn vista: a white-trunked gum tree branch with drooping leaves from the TOP-LEFT corner and a leaning old fence post with rusty barbed wire and dry spinifex along the BOTTOM edge, pink dawn light. Transparent everywhere else. Same camera and lighting as your saved image 3349 so it can float in front of it as a separate layer.",
+   "name": "lagos-bridge-rail",
+   "desc": "Foreground layer for the Lagos lagoon skyline: a concrete bridge railing with lamp posts running along the BOTTOM edge and a lamp post rising up the LEFT edge, warm dusk glow. Transparent everywhere else. Same camera and lighting as your saved image 3346 so it can float in front of it as a separate layer.",
    "ref": [
-    "3349 source plate"
+    "3346 source plate"
    ],
    "n": 3368
+  },
+  {
+   "kind": "fg",
+   "name": "gumbowie-gum-fence",
+   "desc": "Foreground layer for the Gumbowie township dawn vista: a white-trunked gum tree branch with drooping leaves from the TOP-LEFT corner and a leaning old fence post with rusty barbed wire and dry spinifex along the BOTTOM edge, pink dawn light. Transparent everywhere else. Same camera and lighting as your saved image 3350 so it can float in front of it as a separate layer.",
+   "ref": [
+    "3350 source plate"
+   ],
+   "n": 3369
   },
   {
    "kind": "prop",
@@ -726,17 +737,17 @@
     "pod-door-fixed-closeup.jpg",
     "old-hinge.png"
    ],
-   "n": 3369
+   "n": 3370
   },
   {
    "kind": "prop",
    "name": "pod-door-flat-light-edges",
-   "desc": "The same pod door as your saved image 3369, front-on and flat in exactly the same position, but bright light leaking out around all its edges and through the gaps between the planks as if something glowing is right behind it; the light rays are pale gold-white.",
+   "desc": "The same pod door as your saved image 3370, front-on and flat in exactly the same position, but bright light leaking out around all its edges and through the gaps between the planks as if something glowing is right behind it; the light rays are pale gold-white.",
    "ref": [
-    "3369 previous prop",
+    "3370 previous prop",
     "pod-door-fixed-closeup.jpg"
    ],
-   "n": 3370
+   "n": 3371
   },
   {
    "kind": "prop",
@@ -745,7 +756,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3371
+   "n": 3372
   },
   {
    "kind": "prop",
@@ -754,7 +765,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3372
+   "n": 3373
   },
   {
    "kind": "prop",
@@ -763,7 +774,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3373
+   "n": 3374
   },
   {
    "kind": "prop",
@@ -772,7 +783,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3374
+   "n": 3375
   },
   {
    "kind": "prop",
@@ -781,16 +792,16 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3375
+   "n": 3376
   },
   {
    "kind": "prop",
    "name": "map-pin-gold",
-   "desc": "A single map pin with a round shiny gold-brass head and a short steel point, seen from slightly above, pushed in at an angle (the same size and angle as the red one, your saved image 3375).",
+   "desc": "A single map pin with a round shiny gold-brass head and a short steel point, seen from slightly above, pushed in at an angle (the same size and angle as the red one, your saved image 3376).",
    "ref": [
-    "3375 previous prop"
+    "3376 previous prop"
    ],
-   "n": 3376
+   "n": 3377
   },
   {
    "kind": "prop",
@@ -799,7 +810,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3377
+   "n": 3378
   },
   {
    "kind": "prop",
@@ -808,7 +819,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3378
+   "n": 3379
   },
   {
    "kind": "art",
@@ -819,7 +830,7 @@
     "pod-door-open-london.jpg",
     "C8 Koala cameo.png"
    ],
-   "n": 3379
+   "n": 3380
   },
   {
    "kind": "art",
@@ -833,7 +844,7 @@
     "craig-2d-clean.png",
     "shed-open.jpg"
    ],
-   "n": 3380
+   "n": 3381
   },
   {
    "kind": "art",
@@ -842,7 +853,7 @@
    "ref": [
     "yard-night-crashed.jpg"
    ],
-   "n": 3381
+   "n": 3382
   },
   {
    "kind": "art",
@@ -853,7 +864,7 @@
     "beryl-2d.png",
     "shed.jpg"
    ],
-   "n": 3382
+   "n": 3383
   },
   {
    "kind": "art",
@@ -864,7 +875,7 @@
     "mate-2d.png",
     "mint-tin-open.png"
    ],
-   "n": 3383
+   "n": 3384
   },
   {
    "kind": "art",
@@ -873,7 +884,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3384
+   "n": 3385
   },
   {
    "kind": "art",
@@ -882,7 +893,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3385
+   "n": 3386
   },
   {
    "kind": "art",
@@ -891,7 +902,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3386
+   "n": 3387
   },
   {
    "kind": "art",
@@ -900,7 +911,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3387
+   "n": 3388
   },
   {
    "kind": "art",
@@ -909,7 +920,7 @@
    "ref": [
     "mate-notebook-open.png"
    ],
-   "n": 3388
+   "n": 3389
   }
  ]
 }
