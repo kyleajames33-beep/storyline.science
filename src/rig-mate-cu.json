@@ -1,0 +1,20 @@
+{
+  "dir": "mate-cu",
+  "w": 365,
+  "h": 332,
+  "names": [
+    "neutral",
+    "curious",
+    "delighted",
+    "confused",
+    "alarmed",
+    "focused",
+    "sad",
+    "formal",
+    "suspicious",
+    "embarrassed",
+    "warm",
+    "blink"
+  ],
+  "kind": "leaves"
+}
