@@ -71,3 +71,34 @@ the causes of disease can be used to prevent and manage the spread of disease").
 Gaps to decide on (Claude's suggestions, Proposed): homeostasis and non-infectious disease don't fit "Germ Wars".
 Either a second series about the body (e.g. insulin: Banting and Best's 1922 children's ward = endocrine system +
 non-infectious disease; Graeme Clark's bionic ear = nervous system + Aussie technology), or one or two specials.
+
+## Season 1 running order (Kyle: "Good", 2026-12-01)
+1. Semmelweis: wash your hands (Vienna 1847)
+2. Snow: the Broad Street pump (London 1854)
+3. Wildcard: a bug spreads through the Gumbowie bowls club; the crew use what they've learned
+4. Jenner: cowpox and James Phipps (1796)
+5. Pasteur: proving germs are real (vindicates Semmelweis)
+6. Wildcard: the door malfunctions and splits the crew between two eras
+7. Fleming and Florey: penicillin, with an Aussie hero
+8. Finale: Mate catches Strep
+The finale's toolkit then arrives in order: hygiene, find the source, immunity, proof, antibiotics.
+
+## Every episode its own flavour (Kyle liked it, 2026-12-01)
+Same door, different genre, and a different crew member in the spotlight each time. Options per episode (Kyle compares):
+| Ep | Option A | Option B | Option C | Status |
+|---|---|---|---|---|
+| 1 Semmelweis | Tragedy: the man nobody believed | | | In script |
+| 2 Snow | Detective story with a map; Craig the quiet sleuth | Siege: London under attack, Snow the lone defender | Courtroom: Snow vs the Board, the pump handle as evidence | Open |
+| 4 Jenner | The dare: Jayden's episode, horrified a doctor is testing on a kid | Gossip: Mate and Beryl overhear milkmaids' chatter that's really science | Outsider's revenge: Benjamin Jesty did it first and got no credit | Open |
+| 5 Pasteur | Race against the clock (the rabies boy) | Rivalry: Pasteur vs Koch | **Showdown: the public sheep experiment** | **Decided: C with a thread of B** |
+| 7 Fleming/Florey | Heist comedy: the crew ruin then save the mouldy dish, then rush to make enough | Happy accident: a messy lab saves the world (very Des) | The forgotten team: Florey does the hard part, Fleming gets the fame | Open |
+
+### Ep5 Pasteur (Decided 2026-12-01, Kyle)
+The **sheep showdown**: Pasteur bets his reputation on a public anthrax vaccine trial in front of a crowd, with a
+running thread of his **rivalry with Robert Koch**, because Koch (and Koch's postulates) matter for HSC Biology
+Module 7. Facts to check before scripting: Pouilly-le-Fort, May–June 1881, about 50 sheep (plus some cattle and
+goats), half vaccinated, all then given anthrax; the vaccinated lived and the rest died, with journalists watching.
+Koch had shown in 1876 that a bacterium causes anthrax; the two clashed publicly (Franco-Prussian War bitterness) and
+Koch attacked Pasteur's vaccine work. Possible twist: historians later found from Pasteur's private notebooks that he
+quietly used a rival's chemical method to make the vaccine rather than his own. A swan-neck flask beat could open the
+episode (germ theory proof, also in Module 7).
