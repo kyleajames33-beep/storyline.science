@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "warped detail",
+    "7": "warped detail",
+    "8": "flow",
+    "9": "warped detail",
+    "10": "silhouette",
+    "11": "warped detail"
+  },
+  "source": [
+    "654_jayden_34R_glass-backaway_12f.png",
+    12,
+    285,
+    383,
+    96.0,
+    370.0,
+    false,
+    "34R",
+    340.0,
+    343.0
+  ]
+}

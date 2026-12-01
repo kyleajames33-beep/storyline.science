@@ -1,0 +1,28 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "5": "silhouette",
+    "6": "flow",
+    "7": "silhouette",
+    "8": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "072_semmelweis_34R-run_run_12f.png",
+    12,
+    405,
+    382,
+    188.0,
+    369.0,
+    true,
+    "34R-run",
+    341.0,
+    342.0
+  ]
+}

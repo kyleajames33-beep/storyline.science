@@ -1,0 +1,25 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "silhouette",
+    "5": "silhouette",
+    "6": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "025_mate_34R_lean-close_12f.png",
+    12,
+    341,
+    367,
+    169.0,
+    354.0,
+    false,
+    "34R",
+    328.0,
+    328.0
+  ]
+}

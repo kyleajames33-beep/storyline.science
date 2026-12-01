@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "9": "flow"
+  },
+  "source": [
+    "305_des_34R_robe-torch-call_12f.png",
+    12,
+    262,
+    380,
+    120.0,
+    367.0,
+    false,
+    "34R",
+    340.0,
+    340.0
+  ]
+}

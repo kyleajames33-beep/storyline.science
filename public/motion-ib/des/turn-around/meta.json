@@ -1,0 +1,19 @@
+{
+  "frames": 23,
+  "skipped": {
+    "7": "silhouette",
+    "8": "silhouette"
+  },
+  "source": [
+    "017_des_turn_turn-around_12f.png",
+    12,
+    193,
+    382,
+    100.0,
+    369.0,
+    false,
+    "turn",
+    340.0,
+    342.0
+  ]
+}

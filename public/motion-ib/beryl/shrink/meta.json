@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "3": "flow",
+    "5": "flow",
+    "6": "flow",
+    "7": "flow"
+  },
+  "source": [
+    "657_beryl_34R-perch_shrink_12f.png",
+    12,
+    295,
+    370,
+    144.0,
+    357.0,
+    false,
+    "34R-perch",
+    323.0,
+    331.0
+  ]
+}

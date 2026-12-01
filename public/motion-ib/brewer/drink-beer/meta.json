@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "flow",
+    "2": "flow",
+    "3": "flow",
+    "7": "flow",
+    "9": "flow",
+    "10": "flow"
+  },
+  "source": [
+    "639_brewer_34R_drink-beer_12f.png",
+    12,
+    290,
+    389,
+    160.0,
+    376.0,
+    false,
+    "34R",
+    341.0,
+    349.0
+  ]
+}

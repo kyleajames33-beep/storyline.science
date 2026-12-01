@@ -1,0 +1,20 @@
+{
+  "frames": 23,
+  "skipped": {
+    "3": "warped detail",
+    "4": "flow",
+    "5": "flow"
+  },
+  "source": [
+    "132_des_34R_swap-hinge_12f.png",
+    12,
+    316,
+    385,
+    104.0,
+    372.0,
+    false,
+    "34R",
+    345.0,
+    345.0
+  ]
+}

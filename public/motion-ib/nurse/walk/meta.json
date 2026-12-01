@@ -1,0 +1,26 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "flow",
+    "3": "flow",
+    "4": "silhouette",
+    "5": "silhouette",
+    "6": "silhouette",
+    "7": "flow",
+    "8": "flow",
+    "9": "flow",
+    "11": "flow"
+  },
+  "source": [
+    "109_nurse_34R-walk_walk_12f.png",
+    12,
+    249,
+    387,
+    128.0,
+    374.0,
+    true,
+    "34R-walk",
+    344.0,
+    347.0
+  ]
+}

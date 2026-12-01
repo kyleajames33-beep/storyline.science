@@ -1,0 +1,23 @@
+{
+  "frames": 24,
+  "skipped": {
+    "4": "silhouette",
+    "5": "silhouette",
+    "8": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "020_mate_34R_writing_12f.png",
+    12,
+    275,
+    383,
+    134.5,
+    370.0,
+    true,
+    "34R",
+    342.0,
+    343.0
+  ]
+}

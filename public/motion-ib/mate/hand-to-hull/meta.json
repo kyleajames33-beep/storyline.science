@@ -1,0 +1,22 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "5": "silhouette",
+    "6": "silhouette",
+    "10": "flow"
+  },
+  "source": [
+    "310_mate_34R_hand-to-hull_12f.png",
+    12,
+    270,
+    378,
+    123.0,
+    365.0,
+    false,
+    "34R",
+    336.0,
+    338.0
+  ]
+}

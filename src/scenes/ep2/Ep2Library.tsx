@@ -1,6 +1,6 @@
 import React, {useMemo} from 'react';
 import {AbsoluteFill, Freeze, Img, Series, getStaticFiles, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {Action, actionLength} from '../../scene/Action';
+import {hasPerformanceAction, Performance} from '../../scene/Performance';
 import {LightMatch, Plate, hasPlate} from '../../scene/Plate';
 import {Camera, timeline} from '../../scene/engine';
 import {CesspitToWell, GlassToGut} from '../../science/Inserts';
@@ -30,24 +30,21 @@ export const ep2LibraryTimeline = shots.map((shot) => {
 export const EP2_LIBRARY_FRAMES = ep2LibraryTimeline.reduce((total, shot) => total + shot.duration, 0);
 
 const resolveAction = ({name, fallback}: Actor['steps'][number]) =>
-  actionLength(name) ? name : fallback && actionLength(fallback) ? fallback : undefined;
+  hasPerformanceAction(name) ? name : fallback && hasPerformanceAction(fallback) ? fallback : undefined;
 
-const Performance: React.FC<{actor: Actor; frame: number; unit: number}> = ({actor, frame, unit}) => {
-  const step = [...actor.steps].reverse().find(({at}) => frame >= frames(at ?? 0));
-  if (!step || (actor.until !== undefined && frame >= frames(actor.until))) return null;
+const ActorPerformance: React.FC<{actor: Actor; frame: number; unit: number}> = ({actor, frame, unit}) => {
+  const actions = useMemo(() => actor.steps.map((step) => ({
+    action: resolveAction(step) ?? step.name, start: frames(step.at ?? 0), hold: step.hold, loop: !step.once,
+  })), [actor]);
+  if (actor.until !== undefined && frame >= frames(actor.until)) return null;
 
-  const name = resolveAction(step);
-  if (!name) return null;
-  const start = frames(step.at ?? 0);
-  const end = start + actionLength(name, step.hold) - 1;
   const travel = actor.travel;
   const progress = travel ? interpolate(frame, [frames(travel.start), frames(travel.end)], [0, 1], clamp) : 0;
   const size = actor.unit ?? unit;
-  return <Action name={name} from={start} f={step.once ? Math.min(frame, end) : frame}
+  return <Performance actions={actions} f={frame}
     x={actor.x + ((travel?.x ?? actor.x) - actor.x) * progress}
     y={actor.y + ((travel?.y ?? actor.y) - actor.y) * progress}
-    unit={size + ((travel?.unit ?? size) - size) * progress}
-    flip={actor.flip} shadow={actor.shadow} hold={step.hold} />;
+    unit={size + ((travel?.unit ?? size) - size) * progress} flip={actor.flip} shadow={actor.shadow} />;
 };
 
 const Card: React.FC<{title: string; detail?: string; placeholder?: boolean}> = ({title, detail, placeholder}) => (
@@ -126,7 +123,7 @@ const LibraryShot: React.FC<{shot: (typeof ep2LibraryTimeline)[number]}> = ({sho
       <LightMatch name={plate} f={f}>
         {layers.map(({asset, path, x: left, y: top, width, transform}) => path &&
           <Img key={asset} src={staticFile(path)} style={{position: 'absolute', left, top, width, transform}} />)}
-        {(shot.actors ?? []).map((actor, i) => <Performance key={i} actor={actor} frame={f} unit={shot.unit ?? 400} />)}
+        {(shot.actors ?? []).map((actor, i) => <ActorPerformance key={i} actor={actor} frame={f} unit={shot.unit ?? 400} />)}
       </LightMatch>
     </Camera>}
     {shot.card && <Card title={shot.card[0]} detail={shot.card[1]} />}

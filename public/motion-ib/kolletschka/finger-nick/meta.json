@@ -1,0 +1,19 @@
+{
+  "frames": 23,
+  "skipped": {
+    "1": "warped detail",
+    "6": "flow"
+  },
+  "source": [
+    "091_kolletschka_34R_finger-nick_12f.png",
+    12,
+    223,
+    389,
+    115.0,
+    376.0,
+    false,
+    "34R",
+    347.0,
+    349.0
+  ]
+}

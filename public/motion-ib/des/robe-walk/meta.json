@@ -1,0 +1,28 @@
+{
+  "frames": 24,
+  "skipped": {
+    "1": "silhouette",
+    "2": "silhouette",
+    "3": "flow",
+    "4": "flow",
+    "5": "silhouette",
+    "6": "warped detail",
+    "7": "silhouette",
+    "9": "flow",
+    "10": "silhouette",
+    "11": "silhouette",
+    "12": "silhouette"
+  },
+  "source": [
+    "304_des_34R-walk_robe-walk_12f.png",
+    12,
+    338,
+    379,
+    152.0,
+    366.0,
+    true,
+    "34R-walk",
+    338.0,
+    339.0
+  ]
+}

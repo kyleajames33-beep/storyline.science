@@ -1,0 +1,22 @@
+{
+  "frames": 23,
+  "skipped": {
+    "3": "flow",
+    "4": "flow",
+    "8": "silhouette",
+    "9": "warped detail",
+    "10": "flow"
+  },
+  "source": [
+    "652_jayden_34R_breathe-out_12f.png",
+    12,
+    260,
+    476,
+    114.0,
+    459.0,
+    false,
+    "34R",
+    417.0,
+    425.0
+  ]
+}

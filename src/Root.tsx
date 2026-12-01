@@ -37,6 +37,7 @@ import {BerylV2Study} from './BerylV2';
 import {MotionTest, MOTION_TEST_FRAMES} from './MotionTest';
 import {LibraryPreview, libraryPreviewFrames} from './LibraryPreview';
 import {CastLineup} from './CastLineup';
+import {SmoothCompare, SMOOTH_COMPARE_FRAMES} from './SmoothCompare';
 const LampComp: React.FC = () => <LampStudy />;
 const PipComp: React.FC = () => (
   <LampStudy>
@@ -85,6 +86,7 @@ export const Root: React.FC = () => (
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
   {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
   <Composition id="LibraryPreview" component={LibraryPreview} durationInFrames={libraryPreviewFrames()} fps={30} width={1920} height={1080} />
+  <Composition id="SmoothCompare" component={SmoothCompare} durationInFrames={SMOOTH_COMPARE_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="CastLineup" component={CastLineup} durationInFrames={30} fps={30} width={1920} height={1080} />
   <Composition id="MotionTest" component={MotionTest} durationInFrames={MOTION_TEST_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="Ep1Shed" component={Ep1Shed} durationInFrames={EP1_SHED_FRAMES} fps={30} width={1920} height={1080} />

@@ -1,0 +1,21 @@
+{
+  "frames": 23,
+  "skipped": {
+    "4": "flow",
+    "5": "flow",
+    "10": "flow",
+    "11": "flow"
+  },
+  "source": [
+    "071_semmelweis_34R_realisation_12f.png",
+    12,
+    170,
+    382,
+    87.0,
+    369.0,
+    false,
+    "34R",
+    340.0,
+    342.0
+  ]
+}

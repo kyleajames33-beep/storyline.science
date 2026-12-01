@@ -1,0 +1,23 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "silhouette",
+    "3": "silhouette",
+    "4": "flow",
+    "6": "silhouette",
+    "7": "silhouette",
+    "8": "silhouette"
+  },
+  "source": [
+    "026_mate_34R_introduce_12f.png",
+    12,
+    287,
+    384,
+    172.0,
+    371.0,
+    false,
+    "34R",
+    343.0,
+    344.0
+  ]
+}

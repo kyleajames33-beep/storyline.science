@@ -1,0 +1,22 @@
+{
+  "frames": 23,
+  "skipped": {
+    "2": "silhouette",
+    "3": "silhouette",
+    "9": "silhouette",
+    "10": "silhouette",
+    "11": "silhouette"
+  },
+  "source": [
+    "655_mate_34R_whisper_12f.png",
+    12,
+    275,
+    378,
+    113.0,
+    365.0,
+    false,
+    "34R",
+    338.0,
+    338.0
+  ]
+}
