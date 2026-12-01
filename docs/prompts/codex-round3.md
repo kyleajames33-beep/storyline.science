@@ -93,3 +93,58 @@ using motion-library actions and plates when they exist and clean code-drawn sta
 Make a composition ScienceKitDemo that plays each one for 6-8 s with sample captions. Keep the look: painterly storybook,
 warm, no gore. Verify with stills of every component. New branch, commit often, draft pull request with the stills.
 ```
+
+# Codex prompts, round 4: smooth motion (2026-12-01)
+Same shared rule as above (read but never edit src/motion-library.json, src/plates.json, src/cast.json, public/motion/**
+originals, public/plates/**, public/props/**, docs/HANDOVER.md, docs/decision-log.md, scripts/ingest_motion.py,
+scripts/chatgpt_jobs.py, scripts/compress_frames.py, docs/prompts/items/**).
+
+## 11 · In-betweens, action blending and automatic secondary motion
+```
+Repo: kyleajames33-beep/storyline.science (Remotion + TypeScript). Read CLAUDE.md, docs/pipeline.md, docs/motion-library.md,
+src/scene/Action.tsx, src/scene/Talker.tsx, src/scene/engine.tsx, scripts/inbetween.py (an existing optical-flow
+in-betweener used for Des's walk), scripts/cut_action.py and src/motion-library.json (each action = 12 drawn frames played
+on threes at 30 fps, ~10 drawings a second, which reads as "drawings moving").
+
+Goal: make every library action play smoother without new drawings, and stop actions popping into each other.
+1. scripts/inbetween_library.py [who[/action] ...]: for each action, generate one in-between drawing between every pair
+   of neighbouring drawings (and between 12 and 1 for loops) into public/motion-ib/<who>/<action>/fNN.png (23 or 24
+   frames), using inbetween.py's optical-flow warp + blend. Skip pairs whose flow is too large or whose silhouettes
+   differ too much (a big pose jump), and record skips in public/motion-ib/<who>/<action>/meta.json so the player falls
+   back to holding the drawing there. Quality bar: no ghosting/double edges; check by eye on a contact sheet.
+   Compress outputs like scripts/compress_frames.py does (256-colour dithered PNG). Run it on the whole library.
+2. Action.tsx: an opt-in `smooth` prop (default true once the in-betweens exist): plays the in-between set on twos
+   (15 drawings a second at 30 fps, same total duration as now). Keep the old path when no in-betweens exist.
+3. Blending between actions: a `Performance` component that takes a list of actions with start times for one character
+   and, at each change, (a) uses a transition action <from>-to-<to> from the library if it exists (JOB 23 is drawing
+   these now), else (b) generates a 3-4 frame optical-flow bridge from the last drawing of A to the first drawing of B,
+   cached in public/motion-ib/_bridges/. Also plays linked hero sequences <moment>-p1, -p2, ... back to back as one
+   action.
+4. Automatic secondary motion layered in code: subtle breathing scale on idle holds, random natural blinks for the crew
+   (reuse the blink cell of the mouth charts where it exists), Mate's leaves/blossoms sway, Des's hat brim and Beryl's
+   crest overlap a few frames late on head moves (small sprite warp, no new art). All subtle and switchable.
+Verify: a composition SmoothCompare showing the same 10 actions old vs new side by side, plus a 0.25-scale render.
+New branch, commit often, draft pull request with stills and the before/after compare.
+```
+
+## 12 · Wobble checker: find drawings that boil and list redraws
+```
+Repo: kyleajames33-beep/storyline.science. Read CLAUDE.md, docs/pipeline.md, scripts/check_sheets.py (existing sheet
+screening), scripts/cut_action.py and src/motion-library.json; frames live in public/motion/<who>/<action>/fNN.png, the
+untouched colour-match originals in public/motion/_orig, source sheets in docs/motion/**.
+
+Goal: catch the ChatGPT sheets whose character changes shape, size, colour or costume from cell to cell ("boiling"),
+which makes animation read as drawings, and produce a redraw list.
+- scripts/wobble_check.py [paths]: per action, measure between neighbouring frames: silhouette area and bounding-box
+  height change, head size/position drift (top 30% of the silhouette), colour histogram distance per costume region,
+  edge-map jitter after aligning on the feet anchor, and "identity" drift (frame N vs frame 1 with a simple perceptual
+  hash/SSIM on the aligned figure). Combine into a 0-100 smoothness score and flag specific bad frames.
+- Output docs/art/wobble-report.md (worst first: action, score, the bad frame numbers and why) and a contact sheet
+  docs/art/wobble-worst.jpg of the 30 worst actions with the bad frames outlined in red.
+- Also output docs/prompts/redo-wobble.txt: a ready-to-paste ChatGPT redo list in the same item format as
+  docs/prompts/job*.txt (file name, reference = the original sheet, desc = what went wrong and must stay consistent).
+- Optional auto-fix for mild cases: per-frame scale/position normalisation of the figure to its median, written to
+  public/motion-fixed/... (never overwrite the originals) with a before/after compare.
+Calibrate thresholds by looking at 10 good and 10 bad examples by eye, and say which in the PR. New branch, commit
+often, draft pull request with the report summary and the contact sheet.
+```
