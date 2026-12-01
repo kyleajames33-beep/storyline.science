@@ -1,9 +1,9 @@
 import {TalkerDemo} from './TalkerDemo';
-import {ShortEp1Hands, SHORT_EP1_FRAMES} from './shorts/ShortEp1Hands';
+import {shorts, ShortsReel, SHORTS_REEL_FRAMES} from './shorts/ShortsReel';
+import {SHORT_FORMAT} from './shorts/kit';
 import {TalkAudioTest, TALK_AUDIO_FRAMES} from './TalkAudioTest';
 import {Ep2Full, EP2_FULL_FRAMES} from './scenes/ep2/Ep2Full';
 import {BEATS_EP3} from './science/BeatsEp3';
-import {ShortEp2Taste, SHORT_EP2_FRAMES} from './shorts/ShortEp2Taste';
 import {Ep3Full, EP3_FULL_FRAMES} from './scenes/ep3/Ep3Full';
 import {THUMBS, ThumbSheet} from './brand/Thumbs';
 import React from 'react';
@@ -62,13 +62,13 @@ export const Root: React.FC = () => (
   <Composition id="ReportEp2" component={ReportEp2} durationInFrames={reportDuration(EP2_REPORT)} fps={30} width={1920} height={1080} />
   {THUMBS.map((t) => <Composition key={t.id} id={t.id} component={t.C} durationInFrames={1} fps={30} width={1920} height={1080} />)}
   <Composition id="ThumbSheet" component={ThumbSheet} durationInFrames={1} fps={30} width={1920} height={760} />
-  <Composition id="ShortEp1Hands" component={ShortEp1Hands} durationInFrames={SHORT_EP1_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TalkAudioTest" component={TalkAudioTest} durationInFrames={TALK_AUDIO_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="TalkerDemo" component={TalkerDemo} durationInFrames={220} fps={30} width={1280} height={720} />
   <Composition id="Ep2Full" component={Ep2Full} durationInFrames={EP2_FULL_FRAMES} fps={30} width={1920} height={1080} />
   {BEATS_EP3.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
-  <Composition id="ShortEp2Taste" component={ShortEp2Taste} durationInFrames={SHORT_EP2_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Ep3Full" component={Ep3Full} durationInFrames={EP3_FULL_FRAMES} fps={30} width={1920} height={1080} />
+  {shorts.map((short) => <Composition key={short.id} {...short} {...SHORT_FORMAT} />)}
+  <Composition id="ShortsReel" component={ShortsReel} durationInFrames={SHORTS_REEL_FRAMES} {...SHORT_FORMAT} />
   <Composition id="Ep1Library" component={Ep1Library} durationInFrames={EP1_LIBRARY_FRAMES} fps={EP1_LIBRARY_FPS} width={1920} height={1080} />
   <Composition id="Ep1Full" component={Ep1Full} durationInFrames={EP1_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
