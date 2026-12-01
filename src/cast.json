@@ -104,6 +104,12 @@
   "des/run-away": 0.78,
   "jayden/run-away": 0.84,
   "jayden/side-run": 0.85,
-  "mate/stand-up": 0.66
+  "mate/stand-up": 0.66,
+  "craig/lie-down": 0.74,
+  "craig/sad": 0.72,
+  "craig/side-walk": 0.84,
+  "mate/run-to-idle-sway": 0.83,
+  "beryl/fly-to-perch-idle": 0.71,
+  "beryl/ground-hop-to-ground-idle": 0.78
  }
 }

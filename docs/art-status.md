@@ -24,9 +24,9 @@ Made means the item has an ingested destination. A legacy name match is an exist
 | [Job 18](#job-18) | 0 | 99 | 99 |
 | [Job 19](#job-19) | 0 | 98 | 98 |
 | [Job 20](#job-20) | 0 | 99 | 99 |
-| [Job 21](#job-21) | 74 | 24 | 98 |
+| [Job 21](#job-21) | 98 | 0 | 98 |
 | [Job 22](#job-22) | 0 | 94 | 94 |
-| **Total** | 408 | 925 | 1333 |
+| **Total** | 432 | 901 | 1333 |
 
 ## Episodes
 
@@ -43,7 +43,7 @@ Made means the item has an ingested destination. A legacy name match is an exist
 | Episode 9 | 2 | 98 | 100 |
 | Episode 10 | 0 | 99 | 99 |
 | Episodes 1–2 shared | 0 | 2 | 2 |
-| Season-wide | 177 | 25 | 202 |
+| Season-wide | 201 | 1 | 202 |
 
 ## Job 05
 
@@ -1334,7 +1334,7 @@ Episode 10 finale (Just a Sore Throat: Gumbowie)
 
 Crew library part 3 (reused every episode)
 
-74 made, 24 missing, 98 total.
+98 made, 0 missing, 98 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -1412,30 +1412,30 @@ Crew library part 3 (reused every episode)
 | `2172_beryl_closeup_smile_12f.png` | Season-wide | Made | public/motion/beryl/smile-cu |
 | `2173_beryl_closeup_worry_12f.png` | Season-wide | Made | public/motion/beryl/worry-cu |
 | `2174_beryl_closeup_look-away_12f.png` | Season-wide | Made | public/motion/beryl/look-away-cu |
-| `2175_beryl_closeup_realise_12f.png` | Season-wide | Missing | — |
-| `2176_craig_front-walk_front-walk_12f.png` | Season-wide | Missing | — |
-| `2177_craig_back-walk_back-walk_12f.png` | Season-wide | Missing | — |
-| `2178_craig_side-walk_side-walk_12f.png` | Season-wide | Missing | — |
-| `2179_craig_turn_turn-to-front_12f.png` | Season-wide | Missing | — |
-| `2180_craig_turn_turn-to-back_12f.png` | Season-wide | Missing | — |
-| `2181_craig_front_front-sit-idle_12f.png` | Season-wide | Missing | — |
-| `2182_craig_34R_lie-down_12f.png` | Season-wide | Missing | — |
-| `2183_craig_34R_listen_12f.png` | Season-wide | Missing | — |
-| `2184_craig_34R_laugh_12f.png` | Season-wide | Missing | — |
-| `2185_craig_34R_nose-point_12f.png` | Season-wide | Missing | — |
-| `2186_craig_34R_flinch_12f.png` | Season-wide | Missing | — |
-| `2187_craig_34R_sad_12f.png` | Season-wide | Missing | — |
-| `2188_craig_34R_celebrate_12f.png` | Season-wide | Missing | — |
-| `2189_craig_34R_wash-paws_12f.png` | Season-wide | Missing | — |
-| `2190_craig_closeup_smile_12f.png` | Season-wide | Missing | — |
-| `2191_craig_closeup_worry_12f.png` | Season-wide | Missing | — |
-| `2192_craig_closeup_eye-roll_12f.png` | Season-wide | Missing | — |
-| `2193_craig_closeup_realise_12f.png` | Season-wide | Missing | — |
-| `2194_group_wide_crew-walk-toward_12f.png` | Season-wide | Missing | — |
-| `2195_group_wide_crew-enter-door_12f.png` | Season-wide | Missing | — |
-| `2196_group_wide_crew-idle_12f.png` | Season-wide | Missing | — |
-| `2197_group_wide_crew-laugh_12f.png` | Season-wide | Missing | — |
-| `2198_group_wide_crew-celebrate_12f.png` | Season-wide | Missing | — |
+| `2175_beryl_closeup_realise_12f.png` | Season-wide | Made | public/motion/beryl/realise-cu |
+| `2176_craig_front-walk_front-walk_12f.png` | Season-wide | Made | public/motion/craig/front-walk |
+| `2177_craig_back-walk_back-walk_12f.png` | Season-wide | Made | public/motion/craig/back-walk |
+| `2178_craig_side-walk_side-walk_12f.png` | Season-wide | Made | public/motion/craig/side-walk |
+| `2179_craig_turn_turn-to-front_12f.png` | Season-wide | Made | public/motion/craig/turn-to-front |
+| `2180_craig_turn_turn-to-back_12f.png` | Season-wide | Made | public/motion/craig/turn-to-back |
+| `2181_craig_front_front-sit-idle_12f.png` | Season-wide | Made | public/motion/craig/front-sit-idle |
+| `2182_craig_34R_lie-down_12f.png` | Season-wide | Made | public/motion/craig/lie-down |
+| `2183_craig_34R_listen_12f.png` | Season-wide | Made | public/motion/craig/listen |
+| `2184_craig_34R_laugh_12f.png` | Season-wide | Made | public/motion/craig/laugh |
+| `2185_craig_34R_nose-point_12f.png` | Season-wide | Made | public/motion/craig/nose-point |
+| `2186_craig_34R_flinch_12f.png` | Season-wide | Made | public/motion/craig/flinch |
+| `2187_craig_34R_sad_12f.png` | Season-wide | Made | public/motion/craig/sad |
+| `2188_craig_34R_celebrate_12f.png` | Season-wide | Made | public/motion/craig/celebrate |
+| `2189_craig_34R_wash-paws_12f.png` | Season-wide | Made | public/motion/craig/wash-paws |
+| `2190_craig_closeup_smile_12f.png` | Season-wide | Made | public/motion/craig/smile-cu |
+| `2191_craig_closeup_worry_12f.png` | Season-wide | Made | public/motion/craig/worry-cu |
+| `2192_craig_closeup_eye-roll_12f.png` | Season-wide | Made | public/motion/craig/eye-roll-cu |
+| `2193_craig_closeup_realise_12f.png` | Season-wide | Made | public/motion/craig/realise-cu |
+| `2194_group_wide_crew-walk-toward_12f.png` | Season-wide | Made | public/motion/group/crew-walk-toward |
+| `2195_group_wide_crew-enter-door_12f.png` | Season-wide | Made | public/motion/group/crew-enter-door |
+| `2196_group_wide_crew-idle_12f.png` | Season-wide | Made | public/motion/group/crew-idle |
+| `2197_group_wide_crew-laugh_12f.png` | Season-wide | Made | public/motion/group/crew-laugh |
+| `2198_group_wide_crew-celebrate_12f.png` | Season-wide | Made | public/motion/group/crew-celebrate |
 
 ## Job 22
 

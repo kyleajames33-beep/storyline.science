@@ -230,6 +230,29 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   `broadstreet-mid` is yellow-green; `bowls-clubhouse-inside-far` shows beer taps on the bar (paint out if it reads);
   the broadstreet fg doors carry painted white X marks (plague marks, period-plausible). No logos, Red Cross, legible
   text, gore or out-of-place gum trees seen. Nothing missing.
+  **Pulled ~21:10:** 98 files (contact sheet `docs/art/contact-batch-2110.jpg`). JOB 21 2175-2198 (24: `beryl/realise-cu`;
+  Craig front/back/side walks, turns, `front-sit-idle`, lie-down, listen, laugh, nose-point, flinch, sad, celebrate,
+  wash-paws, closeup smile/worry/eye-roll/realise; group wide `crew-walk-toward`, `crew-enter-door`, `crew-idle`,
+  `crew-laugh`, `crew-celebrate`) **JOB 21 is now complete**. JOB 23 2337-2363 (27: `jayden/reach-take`,
+  `jayden/hand-over`; 19 Mate transitions `idle-sway-to-*`/`*-to-idle-sway` incl. walk, talk-gesture, listen/writing, run,
+  bloom-hold, droop-hold, surprised-hold, look-left; 6 Beryl perch/fly/ground transitions). JOB 30 3049-3095 (47 fg
+  layers in `public/sets/fg/` `<set>-ground/-mid/-near` for morgue, morgue-reverse, chantry-study-summer, pod-interior,
+  pasteur-lab, lane-gate, gumbowie-fence, ward-reverse-night, ward-bedside-night (ground+mid), grandroom, bowls-kitchen,
+  bowls-clubhouse-inside, corridor, oxford-lab-1941, gumbowie, yard-night-crashed; all came transparent, no keying; no
+  far layers in this batch) **JOB 30 is now complete**. Motion sources in `docs/motion/crew/`; no Des actions, so no
+  shirt colour-match was needed; frames compressed. Pose factors added in `src/cast.json` for `craig/lie-down`,
+  `craig/sad`, `craig/side-walk`, `mate/run-to-idle-sway`, `beryl/fly-to-perch-idle`, `beryl/ground-hop-to-ground-idle`.
+  **Flags:** `pod-interior-mid` (3059) has a **beer bottle in a stubby holder with a kangaroo** on the console (beer +
+  cliché; paint out or redo); `corridor-mid`/`corridor-near` (3085/3086) carry **legible English signs "CLINIC 2" /
+  "CLINIC 1"** (story-useful for Vienna's two clinics, but English text in 1847 Vienna; keep or swap for German
+  "I./II. Gebärklinik"); `bowls-clubhouse-inside-mid` (3082) has a meat-tray raffle (sausages + barrel), borderline
+  Aussie cliché; Jayden in all five JOB 21 group wide shots (2194-2198) again wears the **slate grey-blue jersey with
+  white collar/sleeve stripes**, not sky-blue (2337/2338 are sky-blue, right); `mate/idle-sway-to-run` (2346) has a
+  **pale halo box around every frame** (sheet had no fully transparent pixels) and `mate/idle-sway-to-look-left` (2356)
+  and `mate/run-to-idle-sway` (2347) have a faint grey haze; Mate holds a notebook/tablet in `group/crew-idle`; Beryl
+  2358/2360/2361 have the **red speckle fringe** around the figures (check cut edges); `ward-reverse-night-mid` (3071)
+  has a soft grey fog veil in its alpha. No logos, Red Cross, gore or out-of-place gum trees seen (gums only in Gumbowie
+  sets). Nothing missing.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,
