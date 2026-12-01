@@ -1,9 +1,9 @@
-# Shrink foreground layers, props and mouth-rig parts to dithered 256-colour PNGs (about 6x smaller), like
+# Shrink props and mouth-rig parts to dithered 256-colour PNGs (about 6x smaller), like
 # compress_frames.py does for motion frames. Already-paletted files are skipped, so it is safe to re-run after each ingest.
-# usage: python3 scripts/compress_layers.py [paths...]   (default: public/sets/fg public/props public/rig)
+# usage: python3 scripts/compress_layers.py [paths...]   (default: public/props public/rig)
 import sys, glob, os, io
 from PIL import Image
-roots = sys.argv[1:] or ['public/sets/fg', 'public/props', 'public/rig']
+roots = sys.argv[1:] or ['public/props', 'public/rig']  # NOT public/sets/fg: soft fog/glow layers band at 256 colours
 tot0 = tot1 = n = 0
 for r in roots:
     for f in glob.glob(os.path.join(r, '**', '*.png'), recursive=True):
