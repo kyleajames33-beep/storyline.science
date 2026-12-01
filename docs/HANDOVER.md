@@ -103,7 +103,10 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   kolletschka/nick-cu renamed too; no code used the old names).
   **Merged from Codex:** PR 5 (`scripts/cut_mouths.py`, `src/scene/Talker.tsx`, `scripts/check_sheets.py`) and PR 6
   (`Ep1Library` composition: the whole Ep1 animatic from the motion library and plates).
-  Still to pull: 627-681, JOB 07, 08, 09 as they land.
+  **Pulled ~09:25:** 627-637 (chairman sigh/stare, Board member doubt/raise-hand, group board-stare, official, workman x3,
+  londoner, policeman). Still to pull: 638-681, JOB 07, 08, 09 (none of 07-09 had landed at 09:25).
+  **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
+  talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
   `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
   `*_model_*.png` are cut by hand (`cut_parts.py`). bg → `add_plate.py`; fg/prop → `public/sets/fg/`, `public/props/`;
