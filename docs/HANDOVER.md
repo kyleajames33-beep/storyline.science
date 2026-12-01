@@ -78,7 +78,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   Kyle has a regular laptop), public-domain "receipt" inserts.
 
 ## Open threads in conversation
-- Character depth, crew by crew (in progress). Des's backstory done (widower, Gumbowie handyman, bypass, 1989 clipping; wife's name still open). Jayden's family done
+- Character depth, crew by crew (in progress). Des's backstory done (widower, Gumbowie handyman, bypass, 1989 clipping; wife's name: Lorraine). Jayden's family done
   (mum the town GP, dad a sparky). Next: more depth for Mate, Beryl and Craig.
 - Team roles not yet started: sound/music, packaging (titles + thumbnails), growth (channel setup, Shorts tests),
   and Kyle's science sign-off on the Ep1/Ep2 fact sheets.
