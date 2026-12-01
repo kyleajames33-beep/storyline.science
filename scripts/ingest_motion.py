@@ -9,8 +9,14 @@ for f in sorted(os.listdir(folder)):
     m = re.match(r'(\d{3})_([a-z]+)_([\w-]+?)_([a-z0-9-]+)_12f\.png$', f)
     if not m: continue
     n, who, view, action = m.groups()
+    base = action
+    if view == 'closeup': action += '-cu'  # close-ups live beside the full-body action of the same name
+    lib = json.load(open('src/motion-library.json'))
+    prev = lib.get(f'{who}/{action}', {}).get('sheet')
+    if prev and prev != f and not prev.endswith(f[4:]) and '--force' not in sys.argv:
+        print(n, f'SKIPPED: {who}/{action} already exists from {prev}; rename the action or pass --force'); continue
     args = ['python3', 'scripts/cut_action.py', os.path.join(folder, f), who, action, '4', '3', '--view', view]
-    if loops.get((who, action)): args.append('--loop')
+    if loops.get((who, base)): args.append('--loop')
     if 'closeup' in view: args += ['--anchor', 'none']  # head-and-shoulders sheets have no feet to align on
     r = subprocess.run(args, capture_output=True, text=True)
     print(n, (r.stdout or r.stderr).strip().splitlines()[-1])

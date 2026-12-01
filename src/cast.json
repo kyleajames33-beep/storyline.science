@@ -17,7 +17,9 @@
   "craig": 38,
   "beryl": 28,
   "snow": 100,
-  "whitehead": 97
+  "whitehead": 97,
+  "lizzie": 62,
+  "chairman": 102
  },
  "pose": {
   "des/hinge-inspect": 0.63,
@@ -42,6 +44,7 @@
   "craig/get-up": 0.65,
   "craig/talk": 0.9,
   "craig/tin-brush": 1.0,
-  "beryl/fly": 0.8
+  "beryl/fly": 0.8,
+  "chairman/seated-talk": 0.68
  }
 }
