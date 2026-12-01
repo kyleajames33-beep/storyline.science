@@ -48,13 +48,33 @@ const charts: Record<string, readonly (readonly [number, number, number, number,
   craig: [[167, 109, 35, 16, .66, .68], [297, 107, 20, 16, .72, .70]],
 };
 
-export const isCloseUpBlink = (frame: number, fps: number, seed: string) => {
+const blinkLength = (fps: number) => Math.max(1, Math.round(fps * .10));
+
+const lastBlinkStart = (frame: number, fps: number, seed: string) => {
   let time = 0;
+  let start = -Infinity;
   for (let i = 0; time <= frame; i++) {
     time += Math.round(fps * (3 + 3 * random(`${seed}:${i}`)));
-    if (frame >= time && frame < time + Math.max(1, Math.round(fps * .10))) return true;
+    if (time <= frame) start = time;
   }
-  return false;
+  return start;
+};
+
+export const isCloseUpBlink = (frame: number, fps: number, seed: string) =>
+  frame - lastBlinkStart(frame, fps, seed) < blinkLength(fps);
+
+export const wideBlink = (frame: number, fps: number, seed: string, eyesAt: (f: number) => number[][] | null | undefined) => {
+  const start = lastBlinkStart(frame, fps, seed);
+  const duration = blinkLength(fps);
+  const delay = Math.round(fps * .4);
+  if (frame >= start + delay + duration) return;
+  for (let candidate = start; candidate <= Math.min(frame, start + delay); candidate++) {
+    let offset = 0;
+    while (offset < duration && eyesAt(candidate + offset)) offset++;
+    if (offset === duration) {
+      return frame < candidate + duration ? eyesAt(frame) : undefined;
+    }
+  }
 };
 
 export const BlinkEyes: React.FC<{who: string; eyes: number[][]; scale: number}> = ({who, eyes, scale}) => {

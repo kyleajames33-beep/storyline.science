@@ -123,23 +123,27 @@ def crown_positions(entry, drawings):
     return positions
 
 
-# Eye centres in the first drawing of the view-matched actions, in source pixels.
+# Reference drawing index and eye centres (source pixels) for view-matched actions.
 BLINK_EYES = {
-    'des/idle-breathe': [(96, 74), (110, 70)],
-    'mate/idle-sway': [(139, 96), (170, 98)],
-    'jayden/idle': [(79, 67), (97, 67)],
-    'beryl/perch-idle': [(145, 114), (205, 108)],
-    'craig/sit-up': [(235, 114), (322, 114)],
+    'des/idle-breathe': (0, [(96, 74), (110, 70)]),
+    'mate/idle-sway': (0, [(139, 96), (170, 98)]),
+    'jayden/idle': (0, [(79, 67), (97, 67)]),
+    'beryl/perch-idle': (0, [(145, 114), (205, 108)]),
+    'craig/sit-up': (-1, [(216, 101), (303, 98)]),
 }
 
 
 def blink_positions(key, drawings):
-    eyes = BLINK_EYES.get(key)
-    if eyes is None:
+    setup = BLINK_EYES.get(key)
+    if setup is None:
         return None
-    reference = drawings[0]
-    tracked = [eyes]
-    for drawing in drawings[1:]:
+    index, eyes = setup
+    reference = drawings[index]
+    tracked = []
+    for drawing in drawings:
+        if drawing is reference:
+            tracked.append(eyes)
+            continue
         vectors, _ = estimate(reference, drawing)
         if vectors is None:
             tracked.append(None)

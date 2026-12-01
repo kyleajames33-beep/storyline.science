@@ -1,7 +1,7 @@
 import React from 'react';
 import {Img, staticFile, useVideoConfig} from 'remotion';
 import {frameFile, hasMotionFile, motionLibrary as L, smoothEntry, type MotionGeometry} from './motionAssets';
-import {BlinkEyes, idleBreath, isCloseUpBlink, leafSway, SpriteWarp} from './SecondaryMotion';
+import {BlinkEyes, idleBreath, leafSway, SpriteWarp, wideBlink} from './SecondaryMotion';
 import CAST from '../cast.json';
 
 // Plays a motion-library action (drawn frames, see docs/motion-library.md) the way hand-drawn animation is timed:
@@ -103,13 +103,12 @@ export const Action: React.FC<ActionProps> = ({
   const set = smoothEntry(name);
   const length = actionLength(name, hold, holds);
   const originalFrame = (time: number) => drawingAt(name, loop ? time : Math.min(time, length - 1), hold, holds);
-  const inBetween = base.startsWith('motion-ib/');
-  const shown = Number(base.slice(-6, -4));
-  const shownIndex = inBetween ? Math.ceil(shown / 2) : shown;
-  const eyes = secondary && isCloseUpBlink(f, fps, entry.who) ? set?.eyes?.[shownIndex - 1] : undefined;
+  const eyes = secondary && set?.eyes
+    ? wideBlink(f, fps, entry.who, (frame) => frame >= from ? set.eyes?.[originalFrame(frame - from) - 1] : undefined)
+    : undefined;
   const overlay = eyes ? <BlinkEyes who={entry.who} eyes={eyes} scale={scale} /> : undefined;
-  // Use the tracked key for the three blink exposures so the lids stay on the face.
-  const src = eyes ? frameFile(`motion/${name}`, shownIndex) : base;
+  // Use the tracked key through the blink so the lids stay on the face.
+  const src = eyes ? frameFile(`motion/${name}`, originalFrame(t)) : base;
   const breath = secondary && /(?:^|-)idle(?:-|$)/.test(entry.action) ? idleBreath(f, fps, entry.who) : 0;
   const heightPx = entry.figureH * scale;
   const band = (entry.footY - entry.figureH) * scale;
