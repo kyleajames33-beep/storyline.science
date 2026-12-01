@@ -1,0 +1,778 @@
+[
+ {
+  "n": 2801,
+  "who": "fx",
+  "action": "dust-puff-landing",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A dusty puff where feet land after a jump on dry orange outback dirt. Frame 1: nothing but a few grains at the ground line in the lower middle. Frames 2-4: a low flat burst shoots out sideways both ways, hugging the ground, with a few pebbles kicked up. Frames 5-9: it rolls into soft round billows that rise and curl outward, lit warm on top, shadowed ochre underneath. Frames 10-12: the billows thin, spread and fade to nothing, the last specks settling. Wide and low, about twice as wide as tall."
+ },
+ {
+  "n": 2802,
+  "who": "fx",
+  "action": "dust-trail-running",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The dust trail kicked up behind running feet on a dry dirt road, seen from the side with the runner (not drawn) heading RIGHT: a long low ribbon of ochre dust streaming out to the LEFT, fresh small puffs bursting at the right end on alternate frames (one per footfall), older billows swelling, rising and thinning toward the left edge. Should tile under a run cycle on a treadmill."
+ },
+ {
+  "n": 2803,
+  "who": "fx",
+  "action": "dust-skid-stop",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A comic skid stop on dirt: frames 1-3 a wedge of dust and gravel sprays forward to the RIGHT along the ground as heels dig in, frames 4-7 it piles into a big rolling cloud that overtakes the (undrawn) feet, frames 8-12 the cloud hangs, slowly spreads and fades to a thin haze. Warm outback light."
+ },
+ {
+  "n": 2804,
+  "who": "fx",
+  "action": "dust-devil",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A small outback willy-willy (dust devil): a slim twisting column of orange dust and a couple of dry gum leaves spiralling up, wider at the top, leaning slightly, wandering left and right a touch as it turns. The spiral bands rotate smoothly round the column across the 12 frames. Tall and narrow, about three times as tall as wide."
+ },
+ {
+  "n": 2805,
+  "who": "fx",
+  "action": "puddle-footstep-splash",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A boot stamping into a shallow puddle on wet London cobbles at night (the boot is NOT drawn; only the water). Frame 1: a flat dark puddle with a soft gaslight reflection. Frames 2-4: a crown of water bursts up and outward, droplets flying both ways, catching warm gaslight highlights. Frames 5-8: droplets arc and fall, the crown collapses. Frames 9-12: rings spread across the puddle and settle back to the flat puddle of frame 1."
+ },
+ {
+  "n": 2806,
+  "who": "fx",
+  "action": "puddle-rain-rings",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A puddle on cobbles in the rain, seen at a low angle: small rings appear at different spots, expand and fade, two or three at a time, with tiny bounce-drops where each drop hits. Cool blue-grey water with a warm gaslight glint. Seamless loop."
+ },
+ {
+  "n": 2807,
+  "who": "fx",
+  "action": "rain-splash-cobbles",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Rain hitting a strip of cobblestones (only the splashes are drawn, along a horizontal ground line across the cell): a scatter of tiny crown splashes popping up and vanishing at different places, each lasting 3-4 frames, about six visible at any moment, evenly spread so the strip can be tiled side by side. Cool silvery water, warm highlights. Seamless loop."
+ },
+ {
+  "n": 2808,
+  "who": "fx",
+  "action": "water-drip-ripple",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A single water drip falling into still water in a stone basin or bucket, side view: frames 1-3 a drop swells and stretches at the top of the cell, frame 4 it lets go, frames 5-6 it falls, frame 7 it hits and a small rebound droplet pops up, frames 8-12 rings spread outward on the surface and fade as the next drop starts to swell. Seamless loop."
+ },
+ {
+  "n": 2809,
+  "who": "fx",
+  "action": "pump-water-stream",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Water gushing from the spout of a Victorian cast-iron street pump (the pump is NOT drawn; the stream starts at the upper left of the cell where the spout would be): a thick clear stream arcing down and to the right, wobbling and twisting slightly, a splash and spray where it hits the stone trough at the bottom. Clear water with cool reflections and one warm highlight. Seamless loop."
+ },
+ {
+  "n": 2810,
+  "who": "fx",
+  "action": "basin-hand-splash",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The water in a washbasin while hands scrub in it (hands NOT drawn; only the water): sloshing surface, little splashes and droplets flicking up left and right, soap suds foaming on the surface and a cloudy swirl of milky chlorinated water. Seamless loop. Period enamel/stone basin palette from the hospital ward."
+ },
+ {
+  "n": 2811,
+  "who": "fx",
+  "action": "bucket-splash-big",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A whole bucket of water thrown to the RIGHT: frames 1-3 a solid sheet of water flies out from the left, frames 4-7 it breaks into a big ragged wave with lots of droplets, frames 8-10 it crashes down at the bottom of the cell in a wide splash, frames 11-12 spray settles and runs flat. Comic, satisfying, clean shapes."
+ },
+ {
+  "n": 2812,
+  "who": "fx",
+  "action": "river-water-ripple",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A strip of slow river water (the Thames in 1854 or the Danube canal) seen from the bank: low ripples and glints drifting slowly LEFT across the cell, a couple of brown-green swirls. Murky, muted, evening light. Seamless loop that tiles side by side."
+ },
+ {
+  "n": 2813,
+  "who": "fx",
+  "action": "steam-cup",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Steam rising from a hot cup of tea (cup NOT drawn; the steam starts at the bottom centre of the cell): two or three soft white ribbons curl up, twist around each other, break into wisps and fade near the top. Gentle and slow. Seamless loop."
+ },
+ {
+  "n": 2814,
+  "who": "fx",
+  "action": "steam-pot",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Steam billowing from a big pot or copper boiling on a stove (pot NOT drawn): fat rolling puffs of steam rise from a wide base at the bottom of the cell, swell, drift a little to the right and thin out at the top. Seamless loop."
+ },
+ {
+  "n": 2815,
+  "who": "fx",
+  "action": "breath-cold",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A puff of cold breath on a freezing night (head NOT drawn; the breath starts at the left middle of the cell where the mouth is): frames 1-4 a soft white plume puffs out to the RIGHT, frames 5-9 it spreads and curls, frames 10-12 it fades as the next small puff begins. Seamless loop."
+ },
+ {
+  "n": 2816,
+  "who": "fx",
+  "action": "candle-flame",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A single candle flame (no candle, only the flame and the tip of the wick at the bottom centre): a teardrop of light with a blue base, white-yellow core and warm orange edge, gently swaying, stretching and shrinking, one small flicker. Only a small tight glow around it (the big light pool is added in code). Seamless loop."
+ },
+ {
+  "n": 2817,
+  "who": "fx",
+  "action": "candle-flame-gust",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The same candle flame caught by a draught (a door opening): frames 1-2 calm, frames 3-6 it bends hard to the right, thins and almost goes out, a tiny blue bead left, frames 7-10 it struggles back up, frames 11-12 calm again exactly as frame 1."
+ },
+ {
+  "n": 2818,
+  "who": "fx",
+  "action": "candle-snuff",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The same candle flame going out: frames 1-2 calm flame, frames 3-4 it shrinks and dims, frame 5 a tiny blue bead, frame 6 gone with a red glowing wick tip, frames 7-12 a thin grey ribbon of smoke rises from the wick, curls and fades. Not a loop."
+ },
+ {
+  "n": 2819,
+  "who": "fx",
+  "action": "oil-lamp-flame",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The flat flame of an oil lamp seen through its glass chimney (draw only the flame and a soft hint of the glass chimney's glow, no lamp base): a broad steady fan-shaped flame, warm amber, breathing slowly, a faint shimmer of heat above. Small tight glow only. Seamless loop."
+ },
+ {
+  "n": 2820,
+  "who": "fx",
+  "action": "gas-lamp-flame",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A Victorian street gas-lamp flame (fishtail burner) seen through its glass panes: a pale yellow-white butterfly-shaped flame with a blue root, hissing steadily, a gentle flutter, the glass panes glowing softly around it. Only the flame and the glow inside the lantern box outline; no post. Seamless loop."
+ },
+ {
+  "n": 2821,
+  "who": "fx",
+  "action": "gas-lamp-ignite",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The same gas lamp being lit: frames 1-2 dark glass, frame 3 a small blue pop, frames 4-6 the flame catches and flares too big and bright, frames 7-10 it settles down, frames 11-12 the steady flame of the previous item."
+ },
+ {
+  "n": 2822,
+  "who": "fx",
+  "action": "fireplace-fire",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A coal-and-wood fire in a hearth (no fireplace, only the fire sitting on a low bed of glowing coals at the bottom of the cell): several tongues of orange and yellow flame lick up, split and rejoin, a few sparks rise and wink out, coals pulse red. Painterly, warm, never photographic. Seamless loop."
+ },
+ {
+  "n": 2823,
+  "who": "fx",
+  "action": "fire-embers-low",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The same fire burned down late at night: a bed of glowing coals that slowly pulse from deep red to orange, one or two small blue-yellow flames flicker up and vanish, a single spark drifts up. Seamless loop."
+ },
+ {
+  "n": 2824,
+  "who": "fx",
+  "action": "chimney-smoke",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Thick coal smoke rising from a London chimney pot (pot NOT drawn; smoke starts at the bottom centre): grey-brown puffs swell up and lean to the right with the wind, merging into a long sooty plume that thins toward the upper right. Seamless loop. Muted, smoggy palette."
+ },
+ {
+  "n": 2825,
+  "who": "fx",
+  "action": "chimney-smoke-thin",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A thin wisp of wood smoke from a country chimney or a tin flue on a clear outback morning (flue NOT drawn): a pale blue-grey thread rising, wavering lazily and breaking into curls near the top. Seamless loop."
+ },
+ {
+  "n": 2826,
+  "who": "fx",
+  "action": "fog-wisp-low",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A ground-hugging wisp of fog drifting slowly to the LEFT along the bottom of the cell: a long soft layered ribbon that curls up at its leading edge, thinning and thickening as it goes. Pale, cool, semi-transparent painterly strokes (not an airbrush blur). Seamless loop that tiles side by side."
+ },
+ {
+  "n": 2827,
+  "who": "fx",
+  "action": "fog-wisp-curl",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A taller curl of fog in a night street or alley: a soft column that slowly rolls over on itself like a wave, stretching sideways, then curls again. Semi-transparent, cool, catching a little warm gaslight on one edge. Seamless loop."
+ },
+ {
+  "n": 2828,
+  "who": "fx",
+  "action": "sewer-mist",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Damp mist rising off dark sewer water or out of a drain grate (grate NOT drawn): slow greenish-grey wisps curling upward and fading, slightly sinister. Seamless loop."
+ },
+ {
+  "n": 2829,
+  "who": "fx",
+  "action": "portal-opening",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Opening: frame 1 dark with a thin bright line where the door edge would be, frames 2-4 a sheet of blue light floods out from the gap, frames 5-8 the swirl spins up from the centre, tight and bright, throwing gold sparks outward, frames 9-12 it widens to fill the door rectangle and settles into a steady spin (frame 12 matches frame 1 of the next item)."
+ },
+ {
+  "n": 2830,
+  "who": "fx",
+  "action": "portal-steady",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Steady: the swirl turns smoothly clockwise, bands of light rippling inward toward a soft bright centre, a few gold flecks orbiting, the rim shimmering. Calm and inviting. Seamless loop."
+ },
+ {
+  "n": 2831,
+  "who": "fx",
+  "action": "portal-closing",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Closing: frame 1 the steady swirl, frames 2-5 it spins faster and shrinks toward the centre, frames 6-8 a tight bright knot, frame 9 a small flash, frames 10-12 a few gold sparks drift and fade, nothing left."
+ },
+ {
+  "n": 2832,
+  "who": "fx",
+  "action": "portal-malfunction",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door is Des's old wooden door bolted onto a crashed alien pod; the light that comes through it is a cool cyan-blue with a hint of violet, swirling like water in a drain, with warm gold flecks (match the glow in the references). Draw ONLY the light and the swirl inside a door-shaped rectangle (tall, about 1 wide by 2 high, centred in the cell); the door itself and its frame are NOT drawn. Malfunctioning (Des has fine-tuned the hinge): the swirl stutters, jerks backwards for a frame, splits briefly into two lopsided spirals, the colour flickers between blue and an uneasy orange, a few crackles of light at the rim. Comic, not scary. Seamless loop."
+ },
+ {
+  "n": 2833,
+  "who": "fx",
+  "action": "portal-edge-hum",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The pod door SHUT, humming: draw only thin lines of cool blue light leaking through the gaps around the edges of a closed door-shaped rectangle (tall, centred) and under it, pulsing gently, with a faint haze spilling onto the floor line. The door itself is NOT drawn. Seamless loop."
+ },
+ {
+  "n": 2834,
+  "who": "fx",
+  "action": "portal-arrival-burst",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The burst of light and air when the crew tumble OUT of the pod door into the past (seen from the history side): frame 1 a bright door-shaped rectangle, frames 2-4 a ring of blue-white light and a gust of glittering dust blasts outward toward the viewer, frames 5-8 the ring expands and fades, gold flecks scatter, frames 9-12 a few sparkles drift down. Not a loop."
+ },
+ {
+  "n": 2835,
+  "who": "fx",
+  "action": "console-sparks",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A burst of sparks from a damaged alien pod console when Des pokes it: frame 1 a tiny white flash at the centre, frames 2-5 bright yellow-white sparks spray out in arcs, bouncing down, frames 6-9 they fall and wink out, a small puff of grey smoke rises, frames 10-12 smoke drifts and fades."
+ },
+ {
+  "n": 2836,
+  "who": "fx",
+  "action": "console-fizz",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Small ongoing fizzing from a loose wire on the pod console: a few short sparks spit out at irregular moments, a tiny blue crackle of electricity jumps between two points, a thread of smoke. Seamless loop."
+ },
+ {
+  "n": 2837,
+  "who": "fx",
+  "action": "hinge-zap",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A little electric zap that jumps from the pod door's hinge to a screwdriver (neither drawn): frames 1-2 a crackle, frame 3 a bright jagged blue arc, frames 4-6 the arc forks and fades, frames 7-12 a puff of smoke and a few blue motes drift away. Comic."
+ },
+ {
+  "n": 2838,
+  "who": "fx",
+  "action": "smoke-puff-small",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A comic little puff of grey smoke, as from a machine that has just given up or a scorched hat: frames 1-3 a round puff pops up, frames 4-8 it rises in two or three balls, frames 9-12 they fade. Neat cartoon shapes, painterly."
+ },
+ {
+  "n": 2839,
+  "who": "fx",
+  "action": "mate-blossom-sparkle",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The magic-ish sparkle when Mate's blossoms open (Mate NOT drawn; the effect sits where her canopy would be, a rough dome in the upper half of the cell): frames 1-3 tiny points of light twinkle, frames 4-7 they burst softly outward with a few pale petals and pollen glitter in Mate's blossom colours, frames 8-12 the glitter drifts down and fades. Gentle, warm, a little wonder. Match Mate's colours in her reference."
+ },
+ {
+  "n": 2840,
+  "who": "fx",
+  "action": "mate-petals-drift",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A few of Mate's petals and pollen sparkles floating down and drifting to the right, turning over as they fall, in her blossom colours. Seamless loop: as one leaves the bottom another enters at the top."
+ },
+ {
+  "n": 2841,
+  "who": "fx",
+  "action": "mate-leaves-droop",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Two or three of Mate's leaves dropping off when she droops with confusion or sadness: frames 1-3 they let go from the top of the cell, frames 4-10 they see-saw down slowly, tilting side to side, frames 11-12 they settle at the bottom line and lie still. Match her leaf shape and colour."
+ },
+ {
+  "n": 2842,
+  "who": "fx",
+  "action": "gum-leaves-falling",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Several long, narrow sickle-shaped gum leaves (eucalyptus: grey-green, some yellowed, one red-brown) tumbling down slowly and drifting to the right, spinning on their long axis. Seamless loop: the cell can be tiled across the screen."
+ },
+ {
+  "n": 2843,
+  "who": "fx",
+  "action": "gum-leaf-spiral",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. ONE dry gum leaf spiralling down on its own in a lazy corkscrew, turning edge-on and flat again, catching the sun on each turn. Seamless loop (it exits the bottom as it re-enters the top)."
+ },
+ {
+  "n": 2844,
+  "who": "fx",
+  "action": "germ-glow-pulse",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A pulsing sickly glow around a germ (the germ itself is NOT drawn; leave a clear blob-shaped space in the centre): a soft green-yellow aura that breathes in and out, with a few tiny mean-looking motes orbiting. Used to show what nobody at the time could see. Seamless loop."
+ },
+ {
+  "n": 2845,
+  "who": "fx",
+  "action": "germ-glow-shimmer",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A patch of invisible germs made visible on a surface (hands, a scalpel, a door handle, a cup): a rough flat oval of tiny green-yellow glints and specks crawling, twinkling and swarming across it. Lay it over any object. Seamless loop. Creepy-funny, not gross."
+ },
+ {
+  "n": 2846,
+  "who": "fx",
+  "action": "germ-cloud-spread",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A cloud of glowing germ specks drifting out from a source on the left (a cough, a dirty bucket) and spreading to the right: frames 1-3 a small dense cluster, frames 4-9 it billows out wider and thinner, frames 10-12 it dissipates into scattered glints."
+ },
+ {
+  "n": 2847,
+  "who": "fx",
+  "action": "sneeze-spray",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A big comic sneeze spray (nose NOT drawn; it comes from the left middle of the cell): frame 1 nothing, frame 2 a tiny pop, frames 3-5 a wide fan of fine droplets and a puff of mist shoots out to the RIGHT like a cartoon blast, frames 6-9 the cloud hangs, a few glowing green germ specks twinkle inside it, frames 10-12 it drifts down and fades. Comic, clean, light-coloured mist, never slimy or gross."
+ },
+ {
+  "n": 2848,
+  "who": "fx",
+  "action": "tears-stream",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Comic-sad tears (no face drawn): two small streams of clear tears running down from two points near the top of the cell and dripping off at the bottom, droplets catching the light. Seamless loop. Lay it over a character's cheeks."
+ },
+ {
+  "n": 2849,
+  "who": "fx",
+  "action": "tear-single",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A single tear: frames 1-3 it wells up as a glinting bead at the top, frames 4-9 it rolls slowly down a short path, frames 10-12 it drops off the bottom and is gone. Quiet, touching."
+ },
+ {
+  "n": 2850,
+  "who": "fx",
+  "action": "sweat-drop",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A single big cartoon nervous sweat drop (the comic kind that sits on a forehead, no face drawn): frames 1-3 it pops into place, frames 4-9 it slides slowly down, wobbling, frames 10-12 it drips off."
+ },
+ {
+  "n": 2851,
+  "who": "fx",
+  "action": "sweat-flick",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A burst of three or four little sweat beads flicking outward in a fan when a character panics (no head drawn; beads fly out from a centre point in the middle of the cell): frames 1-2 they appear, frames 3-8 they fly out and arc down, frames 9-12 gone."
+ },
+ {
+  "n": 2852,
+  "who": "fx",
+  "action": "blush-glow",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A soft pink blush glow (no face): two round warm patches that bloom in, hold, and gently fade, as for Beryl embarrassed or Jayden caught out. Frames 1-4 bloom, 5-9 hold with a tiny pulse, 10-12 fade."
+ },
+ {
+  "n": 2853,
+  "who": "fx",
+  "action": "impact-stars",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Dazed stars and little birds circling round after a bonk on the head (no head drawn; the ring circles a clear space in the middle): four small gold stars and two tiny cartoon birds orbit in a tilted ellipse, twinkling. Seamless loop. Painterly, not flat clip art."
+ },
+ {
+  "n": 2854,
+  "who": "fx",
+  "action": "impact-burst",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A quick painterly impact flash for a bonk or bump (a head on a doorframe, a trip): frame 1 a small white spark, frames 2-3 a jagged starburst of warm light with a ring of dust, frames 4-7 it fades and the dust drifts out, frames 8-12 a few specks settle. No lettering."
+ },
+ {
+  "n": 2855,
+  "who": "fx",
+  "action": "whoosh-air",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A whoosh of moving air as someone dashes past or swings round, drawn WITHOUT speed lines: curling translucent swirls of air with a few bits of dust and one leaf caught in them, sweeping from left to right across the cell, then breaking into little eddies and fading (frames 1-4 sweep, 5-9 eddies, 10-12 fade)."
+ },
+ {
+  "n": 2856,
+  "who": "fx",
+  "action": "door-slam-gust",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. The puff of air and dust when a heavy door slams shut (door NOT drawn; the gust comes out from a vertical line at the left of the cell): frames 1-2 a flat burst of dust shoots out sideways at floor level and along the line, frames 3-7 it billows and a couple of loose papers lift, frames 8-12 everything settles."
+ },
+ {
+  "n": 2857,
+  "who": "fx",
+  "action": "chalk-dust-clap",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Chalk dust clapped from a blackboard duster or wiped from hands (no hands drawn): frames 1-2 a sharp white puff from the centre, frames 3-8 it swells into a soft cloud that rises and spreads, frames 9-12 it thins to faint motes."
+ },
+ {
+  "n": 2858,
+  "who": "fx",
+  "action": "ink-splash",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. An ink pot knocked over or a quill flicked: frames 1-3 a dark blue-black splash flies out to the right with flicked droplets, frames 4-7 it lands in a splatter with star-shaped edges, frames 8-12 droplets settle and the splatter glistens. Glossy, painterly."
+ },
+ {
+  "n": 2859,
+  "who": "fx",
+  "action": "paper-flutter",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A single loose sheet of old paper (blank, no writing) fluttering down through the air, rocking side to side like a falling leaf, curling and flattening, drifting left and right. Seamless loop."
+ },
+ {
+  "n": 2860,
+  "who": "fx",
+  "action": "papers-scatter",
+  "view": "fx",
+  "loop": false,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A stack of loose papers (blank, no writing) blown or flung into the air: frames 1-3 they burst up from the bottom centre, frames 4-8 six or seven sheets spin and fan out at different speeds, frames 9-12 they flutter down and settle in a scatter on the floor line."
+ },
+ {
+  "n": 2861,
+  "who": "fx",
+  "action": "heat-shimmer",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Outback heat shimmer above hot ground: a horizontal band of wavy, slightly brighter air with a pale mirage glint along the bottom, the ripples rising and wobbling. Very subtle and painterly, mostly transparent. Seamless loop that tiles side by side."
+ },
+ {
+  "n": 2862,
+  "who": "fx",
+  "action": "flies-buzzing",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. A few bush flies (three or four small black flies with glinting wings) buzzing in looping, erratic figure-eight paths around a central point, darting and hovering, one landing briefly and taking off again. Seamless loop. Tiny in the cell so they can circle a character's hat."
+ },
+ {
+  "n": 2863,
+  "who": "chicken",
+  "action": "hen-peck",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A plump brown backyard hen, three-quarter facing right, pecking the dirt: head bobs down to peck twice, comes up, cocks its head to look with one eye, a tail flick, then pecks again. Seamless loop."
+ },
+ {
+  "n": 2864,
+  "who": "chicken",
+  "action": "hen-walk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. The same hen walking in place (treadmill), facing right: head bobbing forward and back with each step, feet lifting high and curling, a little side-to-side waddle. One full stride cycle. Seamless loop."
+ },
+ {
+  "n": 2865,
+  "who": "chicken",
+  "action": "hen-scratch",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A speckled black-and-white hen (a second chicken, different colour) scratching the ground: two backward scratches with alternate feet, a hop back, a look down, peck. Seamless loop."
+ },
+ {
+  "n": 2866,
+  "who": "galah",
+  "action": "galah-fence",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A galah (pink-chested, grey-backed cockatoo with a short pale pink crest) perched on a weathered timber fence rail (draw the short bit of rail it grips): shifts its weight, raises its crest a little, bobs its head, preens under one wing, settles. Seamless loop. Charming and slightly silly."
+ },
+ {
+  "n": 2867,
+  "who": "cockatoo",
+  "action": "cockatoo-crest",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A sulphur-crested cockatoo (white, yellow crest) on a fence post (draw just the post top): sidesteps, flares its yellow crest up wide, bobs its head twice, lowers the crest, cocks its head at the viewer. Seamless loop. Cheeky."
+ },
+ {
+  "n": 2868,
+  "who": "wagtail",
+  "action": "willy-wagtail",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A willy wagtail (small black-and-white fantail bird with white eyebrow and belly) on the ground: fans and wags its tail side to side, hops round a half turn, wags again, hops back. Quick, fidgety. Seamless loop."
+ },
+ {
+  "n": 2869,
+  "who": "raven",
+  "action": "crow-on-post",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. An Australian raven (glossy black, pale eye) on a fence post (draw the post top): looks around slowly, ruffles its throat feathers as if calling a long drawn-out caw (beak opens wide for frames 5-8), shakes its feathers, settles. Seamless loop. Dry, deadpan character."
+ },
+ {
+  "n": 2870,
+  "who": "lizard",
+  "action": "lizard-on-rock",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A bearded dragon lizard basking on a flat sun-warmed rock (draw the rock): mostly still, does a slow head-bob, lifts one front leg in a slow 'wave', blinks, puffs its beard slightly, settles. Seamless loop. Cool and unbothered."
+ },
+ {
+  "n": 2871,
+  "who": "tree",
+  "action": "gum-branch-sway",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A drooping branch of a big river red gum with long narrow grey-green leaves hanging down from the TOP edge of the cell (for the top corner of a shot): the branch sways gently in a warm breeze, leaf clusters lag and flutter, light flickers through. Seamless loop."
+ },
+ {
+  "n": 2872,
+  "who": "washing",
+  "action": "washing-line",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A rotary-style or simple wire clothes line with washing pegged on it (a faded work shirt, two towels, a pair of shorts, a tea towel; NO brand logos), flapping and billowing in a warm breeze, the line bouncing a little. Seamless loop. Wide."
+ },
+ {
+  "n": 2873,
+  "who": "windmill",
+  "action": "windmill-turn",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop: the animal or object only, transparent background, matching the painterly show style and palette of the place reference; same size and position in every cell. A classic outback windpump: the steel lattice tower top and the multi-bladed wheel with its tail vane, seen three-quarter; the wheel turns steadily clockwise (12 frames = one blade spacing so it loops perfectly), the tail vane wobbles slightly. Sun-faded galvanised metal, a little rust. Seamless loop."
+ },
+ {
+  "n": 2874,
+  "who": "horse",
+  "action": "horse-cart-walk",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A brown draught horse pulling a two-wheeled wooden cart with a carter seated on it (a plain working man in cap and jacket, small, no face detail needed), walking in place to the RIGHT (treadmill), side view: one full four-beat walk cycle, the head nodding with each step, the cart wheels turning, the carter swaying. Seamless loop so code can slide it across the street."
+ },
+ {
+  "n": 2875,
+  "who": "horse",
+  "action": "horse-cart-walk-left",
+  "view": "side-left",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same horse, cart and carter walking in place to the LEFT, side view: one full walk cycle, head nodding, wheels turning. Seamless loop."
+ },
+ {
+  "n": 2876,
+  "who": "horse",
+  "action": "horse-idle-harness",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A tired cab horse standing in harness at the kerb, three-quarter facing right: shifts weight, swishes its tail, tosses its head and snorts (a little puff of breath), ear twitches, lowers its head. Seamless loop."
+ },
+ {
+  "n": 2877,
+  "who": "pigeon",
+  "action": "pigeons-peck",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. Three grey London pigeons on cobbles pecking at crumbs, each moving at a different rhythm: heads bob, one waddles a step, one puffs its chest and turns. Seamless loop."
+ },
+ {
+  "n": 2878,
+  "who": "pigeon",
+  "action": "pigeons-takeoff",
+  "view": "34R",
+  "loop": false,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same three pigeons startled into flight: frames 1-2 they freeze, frames 3-6 they burst up with clapping wings, a loose feather, frames 7-12 they fly up and out of the top right of the cell. Not a loop."
+ },
+ {
+  "n": 2879,
+  "who": "cat",
+  "action": "cat-on-wall",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A scruffy tabby alley cat lying on top of a brick wall (draw the short bit of wall top): tail dangling and flicking slowly, ear twitch, a slow blink, head turns to watch something, back again. Seamless loop. Judgemental."
+ },
+ {
+  "n": 2880,
+  "who": "cat",
+  "action": "cat-walk-wall",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same tabby cat walking along a wall top in place (treadmill) to the RIGHT, side view: one full slinky walk cycle, tail up with a hooked tip, shoulder blades rolling. Seamless loop."
+ },
+ {
+  "n": 2881,
+  "who": "rat",
+  "action": "rat-scurry",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A brown street rat scurrying in place (treadmill) to the RIGHT, side view, low to the ground: one quick bounding run cycle, tail trailing and whipping. Seamless loop. Quick and a little creepy, not gross."
+ },
+ {
+  "n": 2882,
+  "who": "rat",
+  "action": "rat-sniff",
+  "view": "34R",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. The same rat sitting up by a drain, three-quarter right: sniffs the air with twitching whiskers, washes its face with its front paws, drops to all fours, sits up again. Seamless loop."
+ },
+ {
+  "n": 2883,
+  "who": "group",
+  "action": "londoners-walk-right",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A crowd of 1854 London passers-by as soft dark SILHOUETTES with only a faint warm rim light (top hats, bonnets, shawls, a man with a basket, a woman with a child by the hand): five or six figures at slightly different heights and paces walking in place to the RIGHT, side view, overlapping, a full walk cycle each. Seamless loop so code can scroll it as a background crowd."
+ },
+ {
+  "n": 2884,
+  "who": "group",
+  "action": "londoners-walk-left",
+  "view": "side-left",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A different group of 1854 London passers-by as dark silhouettes with a faint rim light (a costermonger with a barrow, a gentleman with a cane, two women in bonnets and shawls, a running boy in a cap) walking in place to the LEFT, side view. Seamless loop."
+ },
+ {
+  "n": 2885,
+  "who": "group",
+  "action": "viennese-walk-right",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A crowd of 1847 Vienna passers-by as soft dark silhouettes with a faint warm rim light (a man in a tailcoat and top hat, a maid with a basket, a soldier in a shako, a woman in a bonnet and full skirt, a priest in a long cassock) walking in place to the RIGHT, side view. Seamless loop."
+ },
+ {
+  "n": 2886,
+  "who": "group",
+  "action": "viennese-walk-left",
+  "view": "side-left",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A different group of 1847 Vienna passers-by as dark silhouettes with a faint rim light (two students in caps, a washerwoman with a bundle, a gentleman with a cane, a boy with a hoop) walking in place to the LEFT, side view. Seamless loop."
+ },
+ {
+  "n": 2887,
+  "who": "laundry",
+  "action": "laundry-flapping",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A line of washing strung across a narrow 1850s alley between two windows (draw the rope only, from the left edge to the right edge of the cell): shirts, a petticoat, sheets and a nightcap, all greyed and patched, billowing and flapping in a damp breeze, the rope sagging and bouncing. Seamless loop."
+ },
+ {
+  "n": 2888,
+  "who": "curtain",
+  "action": "curtain-breeze",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A pair of thin, worn muslin curtains at an open window (draw only the curtains, hanging from the top of the cell): they billow inward, belly out, ripple and fall back as a breeze comes and goes, light glowing through them. Seamless loop. Works for Snow's room or the hospital ward."
+ },
+ {
+  "n": 2889,
+  "who": "barge",
+  "action": "river-barge",
+  "view": "side",
+  "loop": true,
+  "desc": "Ambient life loop for the 1847 Vienna and 1854 London streets: transparent background, painterly show style and muted, period-accurate palette of the place reference; same size and position in every cell. A Thames sailing barge of the 1850s (dark hull, tan-red sails, a small bargee at the tiller, no lettering) drifting slowly to the RIGHT, side view: the hull bobs gently on a strip of murky water, the sails ripple, a small wake at the bow. The barge stays in the centre of the cell (code slides it). Seamless loop."
+ },
+ {
+  "n": 2890,
+  "who": "fx",
+  "action": "smog-drift",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. London smog drifting across a street at dusk: a band of yellow-brown, soot-flecked haze rolling slowly to the LEFT, thicker at the bottom. Seamless loop that tiles side by side. Painterly, not airbrushed."
+ },
+ {
+  "n": 2891,
+  "who": "clock",
+  "action": "clock-pendulum",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. The brass pendulum and weight of an 1840s wall clock (draw the pendulum rod, bob and the lower glass-fronted case it swings in; no dial numbers): the bob swings left to right and back once across the 12 frames, easing at each end, catching a warm highlight at the bottom of its arc. Seamless loop."
+ },
+ {
+  "n": 2892,
+  "who": "clock",
+  "action": "clock-hands-spin",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A plain period clock face with NO numbers (just tick marks) and two ornate hands, for a time-passing montage: the minute hand sweeps a full turn across the 12 frames while the hour hand creeps forward one mark. Seamless loop."
+ },
+ {
+  "n": 2893,
+  "who": "ledger",
+  "action": "page-turn",
+  "view": "fx",
+  "loop": false,
+  "desc": "Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A big open hospital ledger or book seen from slightly above (blank ruled pages, NO writing): frames 1-2 still, frames 3-9 the right-hand page lifts, curls over the spine and falls to the left, frames 10-12 it settles flat. Not a loop."
+ },
+ {
+  "n": 2894,
+  "who": "bell",
+  "action": "bell-swing",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A small brass hand bell, the kind the hospital priest's attendant rings walking through the ward (draw just the bell and its wooden handle, held from above out of frame): it swings out to the right, clangs, swings back, clangs. Seamless loop."
+ },
+ {
+  "n": 2895,
+  "who": "lantern",
+  "action": "lantern-swing",
+  "view": "fx",
+  "loop": true,
+  "desc": "Ambient detail loop: the object only, transparent background, painterly show style and period palette of the place reference; same size and position in every cell. A carried iron hand lantern with a candle inside, swinging gently as someone walks with it (hand NOT drawn; the ring hangs from the top of the cell): the lantern sways forward and back, the flame inside leans and lags behind the swing, light flickering through the glass. Seamless loop."
+ },
+ {
+  "n": 2896,
+  "who": "fx",
+  "action": "moths-lamp",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Three small moths fluttering in erratic circles around a light source in the centre (light NOT drawn), bumping into an invisible glass and spinning off. Seamless loop. For gas lamps at night and the Gumbowie verandah light."
+ },
+ {
+  "n": 2897,
+  "who": "fx",
+  "action": "sun-dapple",
+  "view": "fx",
+  "loop": true,
+  "desc": "FX sheet: the effect only, no characters, no ground, on a transparent background. Dappled sunlight through gum leaves falling on the ground: soft warm patches of light on a transparent field that shift and shimmer as the leaves above move. Seamless loop. Lay it over characters standing under a tree."
+ }
+]
