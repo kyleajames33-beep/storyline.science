@@ -206,8 +206,6 @@ def build_action(item):
 def bridge_pairs(library, selected):
     views = {}
     for key, entry in library.items():
-        if '-to-' in entry['action']:
-            continue
         group = (entry['who'], entry.get('view'), entry['action'].endswith('-cu'))
         views.setdefault(group, []).append(key)
     for keys in views.values():
