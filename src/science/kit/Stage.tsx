@@ -1,11 +1,13 @@
 import React, {useId} from 'react';
 import {AbsoluteFill, Easing, getStaticFiles, random, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Dust, Grain, ramp} from '../../brand/Paint';
-import {F} from '../../brand/fonts';
+import {F, loadFonts} from '../../brand/fonts';
 import {Action, castHeight, drawingAt} from '../../scene/Action';
 import {Plate} from '../../scene/Plate';
 import motion from '../../motion-library.json';
 import plates from '../../plates.json';
+
+loadFonts();
 
 export const W = 1920;
 export const H = 1080;

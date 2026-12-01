@@ -3,7 +3,7 @@ import {Series} from 'remotion';
 import {AntibodySwarm, ContactTrace, FeedBagMap, GermSpread, MicroZoom, RingVaccination, TimelineJump, WallBreaker, WantedPosterWall} from '.';
 
 export const demoBeats = [
-  {name: 'MicroZoom', Beat: MicroZoom, caption: 'On the skin, a world too small to see.'},
+  {name: 'MicroZoom', Beat: MicroZoom, caption: 'A familiar surface hides a microscopic world.'},
   {name: 'GermSpread', Beat: GermSpread, caption: 'Bacteria divide. One becomes two, then four.'},
   {name: 'WantedPosterWall', Beat: WantedPosterWall, caption: 'Immune memory helps the body recognise a familiar shape.'},
   {name: 'AntibodySwarm', Beat: AntibodySwarm, caption: 'Antibodies bind to features they recognise on the virus.'},

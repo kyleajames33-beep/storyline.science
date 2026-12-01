@@ -28,8 +28,8 @@ export type MicroZoomProps = BeatProps & {
   worldPlate?: string; microPlate?: string; focus?: Point; germ?: GermKind; action?: string;
 };
 export const MicroZoom: React.FC<MicroZoomProps> = ({
-  caption, durationInFrames, worldPlate = 'morgue', microPlate = 'micro-fingertip-ridges',
-  focus = [960, 608], germ = 'strep', action,
+  caption, durationInFrames, worldPlate = 'dunny-sink-closeup', microPlate = 'micro-scalpel-cliff',
+  focus = [826, 343], germ = 'strep', action,
 }) => {
   const {f, p} = useBeat(durationInFrames);
   const push = smooth(p, .08, .62);

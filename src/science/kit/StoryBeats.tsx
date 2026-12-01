@@ -121,7 +121,7 @@ export type TimelineJumpProps = BeatProps & {
 };
 export const TimelineJump: React.FC<TimelineJumpProps> = ({
   caption, durationInFrames, fromYear = 1683, toYear = 1865, fromPlace = 'Delft', toPlace = 'Glasgow',
-  fromPlate = 'delft-canal', toPlate = 'glasgow-theatre',
+  fromPlate = 'delft-canal-street', toPlate = 'glasgow-theatre',
 }) => {
   const {f, p} = useBeat(durationInFrames);
   const travel = smooth(p, .18, .77);

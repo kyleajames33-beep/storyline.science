@@ -44,13 +44,14 @@ const House: React.FC<{at: Point; angle?: number; s?: number; active?: boolean}>
   </g>
 );
 
-const village: Point[] = [[350, 230], [570, 347], [390, 720], [700, 708], [960, 477], [1200, 269], [1410, 400], [1440, 677], [1630, 575]];
-const Village: React.FC<{fabric?: boolean}> = ({fabric}) => <PaperMap fabric={fabric}>
+const village: Point[] = [[350, 230], [570, 347], [390, 720], [700, 708], centre, [1200, 269], [1410, 400], [1440, 677], [1630, 575]];
+const Village: React.FC<{fabric?: boolean; houseAt?: Point}> = ({fabric, houseAt}) => <PaperMap fabric={fabric}>
   <path d="M-30 443Q478 388 621 439T914 567Q1152 612 1420 499T1940 502M721-20Q765 123 711 246T775 538Q841 664 759 1100"
     fill="none" stroke="#8f603f" strokeWidth="18" opacity=".62" />
   <path d="M-30 443Q478 388 621 439T914 567Q1152 612 1420 499T1940 502M721-20Q765 123 711 246T775 538Q841 664 759 1100"
     fill="none" stroke="#e7c593" strokeWidth="12" strokeDasharray="8 16" />
   {village.filter((at) => !fabric || at !== centre).map((at, i) => <House key={i} at={at} angle={-6 + (i * 13) % 17} s={i === 4 ? 1.2 : .63} />)}
+  {houseAt && <House at={houseAt} angle={-4} s={1.45} active />}
   {Array.from({length: 27}, (_, i) => {
     const x = 105 + random(`tree-x${i}`) * 1700;
     const y = i % 2 === 0 ? 152 + random(i) * 55 : 777 + random(i) * 78;
@@ -155,7 +156,7 @@ export const ContactTrace: React.FC<ContactTraceProps> = ({
         return <g key={i} opacity={show}>
           <Pin at={at} size={i === 0 ? 30 : 22} color={teal} state="watched" />
           <g opacity={alert}><Pin at={at} size={i === 0 ? 30 : 22} /></g>
-          {symptomatic && <g opacity={isolated}>
+          {(i === 0 || symptomatic) && <g opacity={isolated}>
             <circle cx={at[0]} cy={at[1]} r={i === 0 ? 59 : 47} fill="none" stroke="#863d36" strokeWidth="7" strokeDasharray="9 6" />
             <Pin at={at} size={i === 0 ? 30 : 22} state="isolated" />
           </g>}
@@ -168,20 +169,19 @@ export const ContactTrace: React.FC<ContactTraceProps> = ({
 const marks: Point[] = [[353, 327], [608, 604], [411, 673], [1259, 315], [1438, 547], [1548, 662], [700, 360]];
 export type FeedBagMapProps = BeatProps & {houseAt?: Point; otherMarks?: readonly Point[]; mapPlate?: string};
 export const FeedBagMap: React.FC<FeedBagMapProps> = ({
-  caption, durationInFrames, houseAt = centre, otherMarks = marks, mapPlate,
+  caption, durationInFrames, houseAt = centre, otherMarks = marks, mapPlate = 'verandah-feedbag-topdown',
 }) => {
   const {f, p} = useBeat(durationInFrames);
   const spotlight = smooth(p, .67, .85);
   const pin = smooth(p, .80, .94);
   return <Stage f={f} p={p} caption={caption}>
-    <Backdrop name={mapPlate} f={f}><Village fabric /></Backdrop>
+    <Backdrop name={mapPlate} f={f}><Village fabric houseAt={houseAt} /></Backdrop>
     <Canvas>
       <ellipse cx={houseAt[0]} cy={houseAt[1] + 56} rx="216" ry="193" fill="#ffeeb1" opacity={spotlight * .33}
         style={{filter: 'blur(30px)'}} />
       <path d={`M${houseAt[0] - 172} ${houseAt[1] + 5}c54-129 315-138 361 2s-55 233-239 204-186-106-125-195`}
         fill="none" stroke="#8f3c31" strokeWidth="8" strokeLinecap="round" pathLength="1"
         strokeDasharray={`${spotlight} 1`} opacity={spotlight} />
-      <House at={houseAt} angle={-4} s={1.45} active />
       {otherMarks.map((at, i) => <g key={i} opacity={ramp(p, .08 + i * .23 / otherMarks.length, .12 + i * .23 / otherMarks.length) * (1 - spotlight * .32)}>
         <Pin at={at} size={13} color="#83534a" />
       </g>)}

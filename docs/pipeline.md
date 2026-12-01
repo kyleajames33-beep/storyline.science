@@ -229,8 +229,8 @@ to `caption` to fill the shared lower caption slot.
 
 Coordinates use the 1920 × 1080 stage. Plate and action names refer to the existing
 manifests. The kit uses bundled art when available and supplies drawn stand-ins for
-missing art. For the finale's pod-door version of `FeedBagMap`, position `houseAt`
-on the point the marks should cluster around. The diagrams are story illustrations.
+missing art. For the finale's pod-door version of `FeedBagMap`, use the `verandah-feedbag-topdown`
+plate and set `houseAt` to the painted door's position. The diagrams are story illustrations.
 
 ```bash
 npx remotion still src/index.ts ScienceKitDemo out/wanted-poster.png --frame=589 --scale=0.5
