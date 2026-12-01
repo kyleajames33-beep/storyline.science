@@ -62,7 +62,7 @@ def write_job(num, slug, title, intro, items, show_rules=('motion', 'closeup', '
     L += ["", "THE LIST", ""]
     for it in items:
         tag = ' [LOOP]' if it.get('loop') else ''
-        L += [f"{it['n']} · {fname(it)}  ({it['kind']}){tag}", f"    Reference: " + ", ".join((f"your saved image {r}" if r[0].isdigit() else f"REFERENCE – {r}") for r in it['ref']), f"    {it['desc']}", ""]
+        L += [f"{it['n']} · {fname(it)}  ({it['kind']}){tag}", f"    Reference: " + ", ".join((f"the saved image {r.split('/')[1]} in the {r.split('/')[0].replace('JOB', 'JOB ')} folder (a copy is in this folder as REFERENCE – {r.split('/')[1]})" if '/' in r else f"your saved image {r}" if r[0].isdigit() else f"REFERENCE – {r}") for r in it['ref']), f"    {it['desc']}", ""]
     open(f"docs/prompts/job{num:02d}-{slug}.txt", 'w').write("\n".join(L))
     mot = [dict(n=i['n'], who=i['who'], action=i['action'], view=i.get('view', 'closeup'), loop=i.get('loop', False), desc=i['desc'])
            for i in items if i['kind'] in ('motion', 'closeup')]
@@ -523,7 +523,14 @@ for k,it in enumerate(_h):
     elif it[0]=='motion': JOB12.append(M(n,it[1],it[2],it[3],it[4],view=it[5],loop=it[6]))
     else: JOB12.append(S(it[0],n,it[1],it[2],it[3]))
 
+def load_items(path):
+    # JOB 13+ are kept as data: docs/prompts/items/jobNN.json = {num, slug, title, intro, items:[{kind, n, who/name, action, view, loop, desc, ref}]}
+    j = json.load(open(path))
+    return j['num'], j['slug'], j['title'], j['intro'], j['items']
+
 if __name__ == '__main__':
+    import glob as _g
+    for _p in sorted(_g.glob('docs/prompts/items/job*.json')): write_job(*load_items(_p))
     write_job(5, 'ep1-finishing-kit', 'Episode 1 finishing kit', "Ep1 needs close-up dialogue (mouth charts), close-up acting beats, thumbnail art and channel key art.", JOB05)
     write_job(6, 'ep2-motion', 'Episode 2 motion list (John Snow, London 1854)', "Episode 2: cholera in Soho, 1854. The cast sheet REFERENCE – C7 1854 cast.png shows Reverend Whitehead (curly hair, dog collar), Lizzie (girl in a bonnet), the stout Board chairman (purple coat), a grey Board member/official with a book, and a burly workman with a spanner. Views marked 34R-seated: three-quarter right, sitting in the named chair. Views marked wide: a small group, same rules.", JOB06)
     write_job(8, 'crew-library-2', 'Crew library part 2 (reused every episode)', "More everyday actions for the five crew, reused in every episode. Views: front = facing the viewer; back = facing away; 34R-ground = Beryl standing on the ground; 34R-fly = hovering; 34R-seated = sitting on the named seat; wide = a group.", JOB08)
