@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import PLATES from '../plates.json';
+import LIGHT_OVERRIDES from '../plate-lights-overrides.json';
 import HS from '../hist-sizes.json';
 const KD = (HS as Record<string, number[]>)['koala-drape'];
 const KT = (HS as Record<string, number[]>)['koala-tophat'];
@@ -13,6 +14,8 @@ export type Light = {x: number; y: number; r: number; color: string; flicker?: n
 export type Match = {tint: number[]; rim: number[]; side: number; rimStrength: number};
 export type PlateInfo = {src: string; lights?: Light[]; fx?: string[]; grade?: string; match?: Match};
 const P = PLATES as Record<string, PlateInfo>;
+const overrides: Partial<Record<string, Light[]>> = LIGHT_OVERRIDES;
+export const getPlateLights = (name: string): readonly Light[] => overrides[name] ?? P[name]?.lights ?? [];
 const rnd = (n: number) => { const x = Math.sin(n * 91.345 + 7.13) * 43758.5453; return x - Math.floor(x); };
 const noise = (f: number, s: number) => Math.sin(f / 3.1 + s) * 0.5 + Math.sin(f / 7.7 + s * 2) * 0.3 + Math.sin(f / 1.9 + s * 3) * 0.2;
 
@@ -30,6 +33,7 @@ export const Plate: React.FC<{name: string; f: number; extra?: React.ReactNode; 
   CURRENT = name;
   const p = P[name];
   const fx = new Set(p.fx ?? []);
+  const lights = getPlateLights(name);
   return (
     <AbsoluteFill>
       <Img src={staticFile(p.src)} style={{position: 'absolute', width: 1920, height: 1080}} />
@@ -38,11 +42,11 @@ export const Plate: React.FC<{name: string; f: number; extra?: React.ReactNode; 
       {/* light pools breathe and flicker (candles and gas lamps more, the sun hardly at all) */}
       <svg width={1920} height={1080} style={{position: 'absolute', mixBlendMode: 'screen'}}>
         <defs>
-          {(p.lights ?? []).map((l, i) => (
+          {lights.map((l, i) => (
             <radialGradient key={i} id={`pl${name}${i}`} cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor={l.color} stopOpacity={0.5} /><stop offset="1" stopColor={l.color} stopOpacity={0} /></radialGradient>
           ))}
         </defs>
-        {(p.lights ?? []).map((l, i) => {
+        {lights.map((l, i) => {
           const k = 1 + noise(f, i * 13) * (l.flicker ?? 0.12);
           return <ellipse key={i} cx={l.x} cy={l.y} rx={l.r * k} ry={l.r * k} fill={`url(#pl${name}${i})`} opacity={0.55 + noise(f, i * 5) * (l.flicker ?? 0.12) * 0.8} />;
         })}
