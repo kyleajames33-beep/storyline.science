@@ -174,6 +174,19 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   is drawn on a taller canvas (figure ~25% bigger than his other actions before sizing). `fellow/hand-back` is a
   two-shot (the Fellow and Phipps together). Plate lamp positions are auto-detected again (several sit on windows).
   Still to pull: JOB 08 855-857 (craig/dry-line, group/crew-gasp, group/crew-walk).
+  **Pulled ~12:45:** 16 files, the end of JOB 09 953-968 (Ep4 Jenner; JOB 09 now complete). Plates `dorset-field`
+  and `gumbowie-fence` (sun), `hospital-1980s` (daylight; the old Marshall tease, not needed for Ep4, kept for the
+  Marshall episode: Perth skyline and river through the window, which fits Marshall). Props in `public/props/`
+  (all came transparent; alpha<40 fringe cleared): `lancet`, `snuff-tin`, `cow-hair`, `apple`, `satire-print`,
+  `cowpox-virus`, `smallpox-virus` (red eyes), `white-blood-cell` (sheriff hat and badge), `antibody`,
+  `wanted-poster` (blank, no lettering). Thumbnail art in `docs/art/keyart/`: 966 "HE'S 8" (Jayden with James and
+  the lancet), 967 "THIS COW" (Mate, Des, Jayden, Blossom), 968 arm (Des with a cow horn sprouting from his forearm).
+  **Flags:** `dorset-field` (Dorset 1774) has a smooth, mottled, peeling-bark tree on the left that reads as a gum
+  tree (same problem as `dairy`; crop or redo); `satire-print` has a brass hypodermic syringe on the table, which is
+  half a century early for 1798 (paint out; otherwise period-true, no text); 968 arm is a mild body-horror gag
+  (horn poking out of the skin, a little redness), fine for the audience but check it reads as funny at thumbnail
+  size; Jayden's jersey reads blue-and-white hooped in 966/967, not plain sky-blue. No logos, Red Cross, letters or
+  gore seen.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,

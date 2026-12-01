@@ -2210,5 +2210,28 @@
   "fx": [
    "fog"
   ]
+ },
+ "dorset-field": {
+  "src": "plates/dorset-field.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "hospital-1980s": {
+  "src": "plates/hospital-1980s.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "gumbowie-fence": {
+  "src": "plates/gumbowie-fence.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
  }
 }
