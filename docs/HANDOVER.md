@@ -55,10 +55,13 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   in 081-083.
 - **JOB 03 (sets & props, 201-251) is in progress in ChatGPT.** Drive `5 · Sets & props / JOB 03 – Episode 1 sets &
   props (51)` (folder id 1LsTkAJLtRhBY3PLLjm-W3LmcwG4tEd_Q; list `docs/sets/ep1-chatgpt-instructions.txt`).
-  **Landed and added: 201-212** (12 backgrounds; originals in `docs/sets/ep1/`, plates in `public/plates/` named
-  after the file, e.g. `ward-reverse-night`; contact sheet `docs/art/sets-contact-201-212.jpg`). All 12 match their
-  reference sets; only 204 is soft on the brief (a wide ward view with a desk, not a medium shot by the window).
-  **Still to come: 213-251** (11 more backgrounds, 6 foreground layers, 17 props, 4 micro-worlds, strep chain).
+  **Landed and added: 201-224** (23 backgrounds as plates in `public/plates/`, named after the file, e.g.
+  `ward-reverse-night`; originals in `docs/sets/ep1/`; contact sheets `docs/art/sets-contact-201-212.jpg` and
+  `sets-contact-213-224.jpg`). Foreground layer 224 is in `public/sets/fg/ward-bedend.png` (clean alpha, no halo).
+  Optional redos Kyle may want: 204 (wide view, not the medium shot), 213 (two tables, the reference has one long
+  table), 216 (night and heavy rain, not grey morning drizzle; the carriage has no horse because the shared rules
+  ban animals, so that one is our brief's fault). 219 shows a raised timber floor that the shed reference doesn't
+  have (also our brief's doing). **Still to come: 225-251** (5 fg layers, 17 props, 4 micro-worlds, strep chain).
   When they land: backgrounds via `python3 scripts/add_plate.py docs/sets/ep1/<file> <name> <preset>`, then fix the
   lamp positions by hand in `src/plates.json` (the auto-detect picks up brass, pillows and wall glow); fg layers and
   props are transparent PNGs (nowhere decided for them yet: suggest `public/sets/fg/` and `public/props/`).
@@ -69,7 +72,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 - **Session setup notes:** a fresh cloud container needs `pip install opencv-python-headless scipy` and `npm ci`.
   Drive `download_file_content` saves each file under the session's `tool-results/` folder as an unnamed blob:
   match by byte size and *move* it into the repo (moving it is what clears the temp copy).
-- **Backgrounds:** 30 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
+- **Backgrounds:** 41 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
   Ep2's 1855 official scene still borrows the Vienna Grand Room: needs its own London room.
 - **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
   screen). They get replaced by motion-library actions too.
