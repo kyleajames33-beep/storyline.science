@@ -12,3 +12,4 @@ for f in sorted(os.listdir(folder)):
     if loops.get((who, action)): args.append('--loop')
     r = subprocess.run(args, capture_output=True, text=True)
     print(n, (r.stdout or r.stderr).strip().splitlines()[-1])
+subprocess.run(['python3', 'scripts/measure_rest.py'])

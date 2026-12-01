@@ -1,0 +1,14 @@
+{
+ "_note": "Heights relative to Des = 100 (standing). pose = how tall that action's rest pose is vs the character standing (crouch ~0.65, in bed ~0.7). Action sizes = unit * height/100 * pose.",
+ "heights": {"des": 100, "mate": 125, "jayden": 92, "semmelweis": 100, "kolletschka": 100, "doctor": 100, "student": 97,
+   "senior": 98, "member": 100, "priest": 100, "nurse": 92, "anna": 92, "group": 100, "craig": 38, "beryl": 28},
+ "pose": {
+  "des/hinge-inspect": 0.63, "des/oil-hinge": 0.66, "des/swap-hinge": 0.66, "des/write-note": 0.72, "des/admire-brass": 0.72,
+  "semmelweis/angry-letter": 0.66, "semmelweis/guard": 1.15, "semmelweis/hang-sign": 1.05,
+  "kolletschka/teach": 0.6,
+  "anna/bed-grip": 0.7, "anna/bed-talk": 0.7, "anna/bed-half-smile": 0.7, "anna/bed-fever": 0.7, "anna/baby-rock": 0.7,
+  "anna/grateful": 0.7, "anna/sleep": 0.7, "group/patients-beds": 0.75,
+  "craig/asleep": 0.7, "craig/one-eye": 0.7, "craig/get-up": 0.65, "craig/talk": 0.9, "craig/tin-brush": 1.0,
+  "beryl/fly": 0.8
+ }
+}

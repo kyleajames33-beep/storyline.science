@@ -23,7 +23,7 @@ export const LibraryPreview: React.FC = () => {
       <Camera keys={[{f: 0, x: 1250, y: 610, z: 1.45}]} f={f}>
         <Plate name="gumbowie" f={f} />
         <LightMatch f={f}>
-          <Action name={cur.name} f={f} from={cur.from} x={1340} y={905} height={500} hold={HOLD} />
+          <Action name={cur.name} f={f} from={cur.from} x={1340} y={905} unit={430} hold={HOLD} />
         </LightMatch>
       </Camera>
       <div style={{position: 'absolute', left: 30, bottom: 24, fontFamily: 'Lora, Georgia, serif', fontSize: 28, color: '#FFF4E2', background: 'rgba(0,0,0,0.45)', padding: '6px 14px', borderRadius: 8}}>{cur.name}</div>

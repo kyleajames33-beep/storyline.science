@@ -10,7 +10,8 @@
   "footY": 518.0,
   "figureH": 480.0,
   "loop": false,
-  "sheet": "des_34R_hat-tip_12f.png"
+  "sheet": "des_34R_hat-tip_12f.png",
+  "restH": 480.0
  },
  "des/idle-breathe": {
   "who": "des",
@@ -23,7 +24,8 @@
   "footY": 414.0,
   "figureH": 384.0,
   "loop": true,
-  "sheet": "001_des_34R_idle-breathe_12f.png"
+  "sheet": "001_des_34R_idle-breathe_12f.png",
+  "restH": 383.0
  },
  "des/explain": {
   "who": "des",
@@ -36,7 +38,8 @@
   "footY": 427.0,
   "figureH": 396.0,
   "loop": false,
-  "sheet": "002_des_34R_explain_12f.png"
+  "sheet": "002_des_34R_explain_12f.png",
+  "restH": 396.0
  },
  "des/point": {
   "who": "des",
@@ -49,7 +52,8 @@
   "footY": 356.0,
   "figureH": 330.0,
   "loop": false,
-  "sheet": "003_des_34R_point_12f.png"
+  "sheet": "003_des_34R_point_12f.png",
+  "restH": 330.0
  },
  "des/shrug": {
   "who": "des",
@@ -62,7 +66,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": false,
-  "sheet": "004_des_34R_shrug_12f.png"
+  "sheet": "004_des_34R_shrug_12f.png",
+  "restH": 338.0
  },
  "des/nod-yes": {
   "who": "des",
@@ -75,7 +80,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": false,
-  "sheet": "005_des_34R_nod-yes_12f.png"
+  "sheet": "005_des_34R_nod-yes_12f.png",
+  "restH": 345.0
  },
  "des/shake-no": {
   "who": "des",
@@ -88,7 +94,8 @@
   "footY": 358.0,
   "figureH": 332.0,
   "loop": false,
-  "sheet": "006_des_34R_shake-no_12f.png"
+  "sheet": "006_des_34R_shake-no_12f.png",
+  "restH": 332.0
  },
  "des/double-take": {
   "who": "des",
@@ -101,7 +108,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "007_des_34R_double-take_12f.png"
+  "sheet": "007_des_34R_double-take_12f.png",
+  "restH": 340.0
  },
  "des/laugh": {
   "who": "des",
@@ -114,7 +122,8 @@
   "footY": 378.0,
   "figureH": 350.0,
   "loop": false,
-  "sheet": "008_des_34R_laugh_12f.png"
+  "sheet": "008_des_34R_laugh_12f.png",
+  "restH": 349.0
  },
  "des/neck-scratch": {
   "who": "des",
@@ -127,7 +136,8 @@
   "footY": 361.0,
   "figureH": 335.0,
   "loop": false,
-  "sheet": "009_des_34R_neck-scratch_12f.png"
+  "sheet": "009_des_34R_neck-scratch_12f.png",
+  "restH": 335.0
  },
  "des/think": {
   "who": "des",
@@ -140,7 +150,8 @@
   "footY": 378.0,
   "figureH": 350.0,
   "loop": false,
-  "sheet": "010_des_34R_think_12f.png"
+  "sheet": "010_des_34R_think_12f.png",
+  "restH": 349.0
  },
  "des/wince": {
   "who": "des",
@@ -153,7 +164,8 @@
   "footY": 365.0,
   "figureH": 338.0,
   "loop": false,
-  "sheet": "011_des_34R_wince_12f.png"
+  "sheet": "011_des_34R_wince_12f.png",
+  "restH": 338.0
  },
  "des/turn-to-camera": {
   "who": "des",
@@ -166,7 +178,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": false,
-  "sheet": "012_des_34R_turn-to-camera_12f.png"
+  "sheet": "012_des_34R_turn-to-camera_12f.png",
+  "restH": 342.0
  },
  "des/talk-gesture-a": {
   "who": "des",
@@ -179,7 +192,8 @@
   "footY": 375.0,
   "figureH": 348.0,
   "loop": true,
-  "sheet": "013_des_34R_talk-gesture-a_12f.png"
+  "sheet": "013_des_34R_talk-gesture-a_12f.png",
+  "restH": 347.0
  },
  "des/talk-gesture-b": {
   "who": "des",
@@ -192,7 +206,8 @@
   "footY": 368.0,
   "figureH": 341.0,
   "loop": true,
-  "sheet": "014_des_34R_talk-gesture-b_12f.png"
+  "sheet": "014_des_34R_talk-gesture-b_12f.png",
+  "restH": 340.0
  },
  "des/listen": {
   "who": "des",
@@ -205,7 +220,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "015_des_34R_listen_12f.png"
+  "sheet": "015_des_34R_listen_12f.png",
+  "restH": 343.0
  },
  "des/walk": {
   "who": "des",
@@ -218,7 +234,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "016_des_34R-walk_walk_12f.png"
+  "sheet": "016_des_34R-walk_walk_12f.png",
+  "restH": 343.0
  },
  "des/turn-around": {
   "who": "des",
@@ -231,7 +248,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": false,
-  "sheet": "017_des_turn_turn-around_12f.png"
+  "sheet": "017_des_turn_turn-around_12f.png",
+  "restH": 340.0
  },
  "des/walk-toward": {
   "who": "des",
@@ -244,7 +262,8 @@
   "footY": 374.0,
   "figureH": 347.0,
   "loop": true,
-  "sheet": "018_des_front-walk_walk-toward_12f.png"
+  "sheet": "018_des_front-walk_walk-toward_12f.png",
+  "restH": 345.0
  },
  "mate/idle-sway": {
   "who": "mate",
@@ -257,7 +276,8 @@
   "footY": 361.0,
   "figureH": 335.0,
   "loop": true,
-  "sheet": "019_mate_34R_idle-sway_12f.png"
+  "sheet": "019_mate_34R_idle-sway_12f.png",
+  "restH": 331.0
  },
  "mate/writing": {
   "who": "mate",
@@ -270,7 +290,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": true,
-  "sheet": "020_mate_34R_writing_12f.png"
+  "sheet": "020_mate_34R_writing_12f.png",
+  "restH": 342.0
  },
  "mate/look-up": {
   "who": "mate",
@@ -283,7 +304,8 @@
   "footY": 376.0,
   "figureH": 349.0,
   "loop": false,
-  "sheet": "021_mate_34R_look-up_12f.png"
+  "sheet": "021_mate_34R_look-up_12f.png",
+  "restH": 332.0
  },
  "mate/bloom-happy": {
   "who": "mate",
@@ -296,7 +318,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": false,
-  "sheet": "022_mate_34R_bloom-happy_12f.png"
+  "sheet": "022_mate_34R_bloom-happy_12f.png",
+  "restH": 327.0
  },
  "mate/droop-confused": {
   "who": "mate",
@@ -309,7 +332,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": false,
-  "sheet": "023_mate_34R_droop-confused_12f.png"
+  "sheet": "023_mate_34R_droop-confused_12f.png",
+  "restH": 337.0
  },
  "mate/alarmed": {
   "who": "mate",
@@ -322,7 +346,8 @@
   "footY": 379.0,
   "figureH": 351.0,
   "loop": false,
-  "sheet": "024_mate_34R_alarmed_12f.png"
+  "sheet": "024_mate_34R_alarmed_12f.png",
+  "restH": 337.0
  },
  "mate/lean-close": {
   "who": "mate",
@@ -335,7 +360,8 @@
   "footY": 354.0,
   "figureH": 328.0,
   "loop": false,
-  "sheet": "025_mate_34R_lean-close_12f.png"
+  "sheet": "025_mate_34R_lean-close_12f.png",
+  "restH": 328.0
  },
  "mate/introduce": {
   "who": "mate",
@@ -348,7 +374,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": false,
-  "sheet": "026_mate_34R_introduce_12f.png"
+  "sheet": "026_mate_34R_introduce_12f.png",
+  "restH": 343.0
  },
  "mate/cross-out": {
   "who": "mate",
@@ -361,7 +388,8 @@
   "footY": 351.0,
   "figureH": 325.0,
   "loop": false,
-  "sheet": "027_mate_34R_cross-out_12f.png"
+  "sheet": "027_mate_34R_cross-out_12f.png",
+  "restH": 324.0
  },
  "mate/talk-gesture": {
   "who": "mate",
@@ -374,7 +402,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": true,
-  "sheet": "028_mate_34R_talk-gesture_12f.png"
+  "sheet": "028_mate_34R_talk-gesture_12f.png",
+  "restH": 342.0
  },
  "mate/listen": {
   "who": "mate",
@@ -387,7 +416,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": true,
-  "sheet": "029_mate_34R_listen_12f.png"
+  "sheet": "029_mate_34R_listen_12f.png",
+  "restH": 338.0
  },
  "mate/walk": {
   "who": "mate",
@@ -400,7 +430,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": true,
-  "sheet": "030_mate_34R-walk_walk_12f.png"
+  "sheet": "030_mate_34R-walk_walk_12f.png",
+  "restH": 327.0
  },
  "mate/turn-around": {
   "who": "mate",
@@ -413,7 +444,8 @@
   "footY": 366.0,
   "figureH": 339.0,
   "loop": false,
-  "sheet": "031_mate_turn_turn-around_12f.png"
+  "sheet": "031_mate_turn_turn-around_12f.png",
+  "restH": 335.0
  },
  "mate/turn-page": {
   "who": "mate",
@@ -426,7 +458,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": false,
-  "sheet": "032_mate_34R_turn-page_12f.png"
+  "sheet": "032_mate_34R_turn-page_12f.png",
+  "restH": 334.0
  },
  "jayden/idle": {
   "who": "jayden",
@@ -439,7 +472,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": true,
-  "sheet": "033_jayden_34R_idle_12f.png"
+  "sheet": "033_jayden_34R_idle_12f.png",
+  "restH": 339.0
  },
  "jayden/phone-scroll": {
   "who": "jayden",
@@ -452,7 +486,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": true,
-  "sheet": "034_jayden_34R_phone-scroll_12f.png"
+  "sheet": "034_jayden_34R_phone-scroll_12f.png",
+  "restH": 333.0
  },
  "jayden/look-up-phone": {
   "who": "jayden",
@@ -465,7 +500,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": false,
-  "sheet": "035_jayden_34R_look-up-phone_12f.png"
+  "sheet": "035_jayden_34R_look-up-phone_12f.png",
+  "restH": 340.0
  },
  "jayden/talk-gesture-a": {
   "who": "jayden",
@@ -478,7 +514,8 @@
   "footY": 368.0,
   "figureH": 341.0,
   "loop": true,
-  "sheet": "036_jayden_34R_talk-gesture-a_12f.png"
+  "sheet": "036_jayden_34R_talk-gesture-a_12f.png",
+  "restH": 338.0
  },
  "jayden/talk-gesture-b": {
   "who": "jayden",
@@ -491,7 +528,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": true,
-  "sheet": "037_jayden_34R_talk-gesture-b_12f.png"
+  "sheet": "037_jayden_34R_talk-gesture-b_12f.png",
+  "restH": 339.0
  },
  "jayden/grin-nod": {
   "who": "jayden",
@@ -504,7 +542,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": false,
-  "sheet": "038_jayden_34R_grin-nod_12f.png"
+  "sheet": "038_jayden_34R_grin-nod_12f.png",
+  "restH": 337.0
  },
  "jayden/laugh": {
   "who": "jayden",
@@ -517,7 +556,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "039_jayden_34R_laugh_12f.png"
+  "sheet": "039_jayden_34R_laugh_12f.png",
+  "restH": 346.0
  },
  "jayden/hands-on-head": {
   "who": "jayden",
@@ -530,7 +570,8 @@
   "footY": 440.0,
   "figureH": 408.0,
   "loop": false,
-  "sheet": "040_jayden_34R_hands-on-head_12f.png"
+  "sheet": "040_jayden_34R_hands-on-head_12f.png",
+  "restH": 407.0
  },
  "jayden/point": {
   "who": "jayden",
@@ -543,7 +584,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": false,
-  "sheet": "041_jayden_34R_point_12f.png"
+  "sheet": "041_jayden_34R_point_12f.png",
+  "restH": 336.0
  },
  "jayden/shrug": {
   "who": "jayden",
@@ -556,7 +598,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": false,
-  "sheet": "042_jayden_34R_shrug_12f.png"
+  "sheet": "042_jayden_34R_shrug_12f.png",
+  "restH": 336.0
  },
  "jayden/fist-bump-offer": {
   "who": "jayden",
@@ -569,7 +612,8 @@
   "footY": 362.0,
   "figureH": 336.0,
   "loop": false,
-  "sheet": "043_jayden_34R_fist-bump-offer_12f.png"
+  "sheet": "043_jayden_34R_fist-bump-offer_12f.png",
+  "restH": 336.0
  },
  "jayden/listen": {
   "who": "jayden",
@@ -582,7 +626,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": true,
-  "sheet": "044_jayden_34R_listen_12f.png"
+  "sheet": "044_jayden_34R_listen_12f.png",
+  "restH": 346.0
  },
  "jayden/walk": {
   "who": "jayden",
@@ -595,7 +640,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": true,
-  "sheet": "045_jayden_34R-walk_walk_12f.png"
+  "sheet": "045_jayden_34R-walk_walk_12f.png",
+  "restH": 336.0
  },
  "jayden/turn-around": {
   "who": "jayden",
@@ -608,7 +654,8 @@
   "footY": 374.0,
   "figureH": 347.0,
   "loop": false,
-  "sheet": "046_jayden_turn_turn-around_12f.png"
+  "sheet": "046_jayden_turn_turn-around_12f.png",
+  "restH": 344.0
  },
  "beryl/perch-idle": {
   "who": "beryl",
@@ -621,7 +668,8 @@
   "footY": 347.0,
   "figureH": 322.0,
   "loop": true,
-  "sheet": "047_beryl_34R-perch_perch-idle_12f.png"
+  "sheet": "047_beryl_34R-perch_perch-idle_12f.png",
+  "restH": 322.0
  },
  "beryl/nervous-titter": {
   "who": "beryl",
@@ -634,7 +682,8 @@
   "footY": 365.0,
   "figureH": 338.0,
   "loop": false,
-  "sheet": "048_beryl_34R-perch_nervous-titter_12f.png"
+  "sheet": "048_beryl_34R-perch_nervous-titter_12f.png",
+  "restH": 332.0
  },
  "beryl/mortified": {
   "who": "beryl",
@@ -647,7 +696,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": false,
-  "sheet": "049_beryl_34R-perch_mortified_12f.png"
+  "sheet": "049_beryl_34R-perch_mortified_12f.png",
+  "restH": 333.0
  },
  "beryl/cackle": {
   "who": "beryl",
@@ -660,7 +710,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": false,
-  "sheet": "050_beryl_34R-perch_cackle_12f.png"
+  "sheet": "050_beryl_34R-perch_cackle_12f.png",
+  "restH": 335.0
  },
  "beryl/warm-chuckle": {
   "who": "beryl",
@@ -673,7 +724,8 @@
   "footY": 362.0,
   "figureH": 336.0,
   "loop": false,
-  "sheet": "051_beryl_34R-perch_warm-chuckle_12f.png"
+  "sheet": "051_beryl_34R-perch_warm-chuckle_12f.png",
+  "restH": 336.0
  },
  "beryl/head-tilt": {
   "who": "beryl",
@@ -686,7 +738,8 @@
   "footY": 355.0,
   "figureH": 329.0,
   "loop": false,
-  "sheet": "052_beryl_34R-perch_head-tilt_12f.png"
+  "sheet": "052_beryl_34R-perch_head-tilt_12f.png",
+  "restH": 323.0
  },
  "beryl/talk": {
   "who": "beryl",
@@ -699,7 +752,8 @@
   "footY": 356.0,
   "figureH": 330.0,
   "loop": true,
-  "sheet": "053_beryl_34R-perch_talk_12f.png"
+  "sheet": "053_beryl_34R-perch_talk_12f.png",
+  "restH": 324.0
  },
  "beryl/hop": {
   "who": "beryl",
@@ -712,7 +766,8 @@
   "footY": 344.0,
   "figureH": 319.0,
   "loop": false,
-  "sheet": "054_beryl_34R-perch_hop_12f.png"
+  "sheet": "054_beryl_34R-perch_hop_12f.png",
+  "restH": 319.0
  },
  "beryl/fly": {
   "who": "beryl",
@@ -725,7 +780,8 @@
   "footY": 297.0,
   "figureH": 275.0,
   "loop": true,
-  "sheet": "055_beryl_34R-fly_fly_12f.png"
+  "sheet": "055_beryl_34R-fly_fly_12f.png",
+  "restH": 235.0
  },
  "beryl/whisper": {
   "who": "beryl",
@@ -738,7 +794,8 @@
   "footY": 357.0,
   "figureH": 331.0,
   "loop": false,
-  "sheet": "056_beryl_34R-perch_whisper_12f.png"
+  "sheet": "056_beryl_34R-perch_whisper_12f.png",
+  "restH": 331.0
  },
  "craig/asleep": {
   "who": "craig",
@@ -751,7 +808,8 @@
   "footY": 216.0,
   "figureH": 200.0,
   "loop": true,
-  "sheet": "057_craig_34R_asleep_12f.png"
+  "sheet": "057_craig_34R_asleep_12f.png",
+  "restH": 189.0
  },
  "craig/one-eye": {
   "who": "craig",
@@ -764,7 +822,8 @@
   "footY": 232.0,
   "figureH": 215.0,
   "loop": false,
-  "sheet": "058_craig_34R_one-eye_12f.png"
+  "sheet": "058_craig_34R_one-eye_12f.png",
+  "restH": 215.0
  },
  "craig/slow-blink": {
   "who": "craig",
@@ -777,7 +836,8 @@
   "footY": 292.0,
   "figureH": 271.0,
   "loop": false,
-  "sheet": "059_craig_34R_slow-blink_12f.png"
+  "sheet": "059_craig_34R_slow-blink_12f.png",
+  "restH": 271.0
  },
  "craig/walk": {
   "who": "craig",
@@ -790,7 +850,8 @@
   "footY": 307.0,
   "figureH": 285.0,
   "loop": true,
-  "sheet": "060_craig_34R-walk_walk_12f.png"
+  "sheet": "060_craig_34R-walk_walk_12f.png",
+  "restH": 283.0
  },
  "craig/get-up": {
   "who": "craig",
@@ -803,7 +864,8 @@
   "footY": 266.0,
   "figureH": 247.0,
   "loop": false,
-  "sheet": "061_craig_34R_get-up_12f.png"
+  "sheet": "061_craig_34R_get-up_12f.png",
+  "restH": 168.0
  },
  "craig/sit-up": {
   "who": "craig",
@@ -816,7 +878,8 @@
   "footY": 320.0,
   "figureH": 297.0,
   "loop": false,
-  "sheet": "062_craig_34R_sit-up_12f.png"
+  "sheet": "062_craig_34R_sit-up_12f.png",
+  "restH": 286.0
  },
  "craig/sniff": {
   "who": "craig",
@@ -829,7 +892,8 @@
   "footY": 300.0,
   "figureH": 278.0,
   "loop": false,
-  "sheet": "063_craig_34R_sniff_12f.png"
+  "sheet": "063_craig_34R_sniff_12f.png",
+  "restH": 272.0
  },
  "craig/talk": {
   "who": "craig",
@@ -842,7 +906,8 @@
   "footY": 341.0,
   "figureH": 316.0,
   "loop": true,
-  "sheet": "064_craig_34R_talk_12f.png"
+  "sheet": "064_craig_34R_talk_12f.png",
+  "restH": 307.0
  },
  "semmelweis/idle-tired": {
   "who": "semmelweis",
@@ -855,7 +920,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "065_semmelweis_34R_idle-tired_12f.png"
+  "sheet": "065_semmelweis_34R_idle-tired_12f.png",
+  "restH": 341.0
  },
  "semmelweis/talk-gesture-a": {
   "who": "semmelweis",
@@ -868,7 +934,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": true,
-  "sheet": "066_semmelweis_34R_talk-gesture-a_12f.png"
+  "sheet": "066_semmelweis_34R_talk-gesture-a_12f.png",
+  "restH": 342.0
  },
  "semmelweis/talk-gesture-b": {
   "who": "semmelweis",
@@ -881,7 +948,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": true,
-  "sheet": "067_semmelweis_34R_talk-gesture-b_12f.png"
+  "sheet": "067_semmelweis_34R_talk-gesture-b_12f.png",
+  "restH": 344.0
  },
  "semmelweis/guard": {
   "who": "semmelweis",
@@ -894,7 +962,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": true,
-  "sheet": "075_semmelweis_34R_guard_12f.png"
+  "sheet": "075_semmelweis_34R_guard_12f.png",
+  "restH": 343.0
  },
  "semmelweis/smile": {
   "who": "semmelweis",
@@ -907,7 +976,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": false,
-  "sheet": "076_semmelweis_34R_smile_12f.png"
+  "sheet": "076_semmelweis_34R_smile_12f.png",
+  "restH": 344.0
  },
  "semmelweis/present-numbers": {
   "who": "semmelweis",
@@ -920,7 +990,8 @@
   "footY": 376.0,
   "figureH": 349.0,
   "loop": false,
-  "sheet": "077_semmelweis_34R_present-numbers_12f.png"
+  "sheet": "077_semmelweis_34R_present-numbers_12f.png",
+  "restH": 344.0
  },
  "semmelweis/angry-letter": {
   "who": "semmelweis",
@@ -933,7 +1004,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "078_semmelweis_34R_angry-letter_12f.png"
+  "sheet": "078_semmelweis_34R_angry-letter_12f.png",
+  "restH": 338.0
  },
  "semmelweis/walk": {
   "who": "semmelweis",
@@ -946,7 +1018,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "079_semmelweis_34R-walk_walk_12f.png"
+  "sheet": "079_semmelweis_34R-walk_walk_12f.png",
+  "restH": 345.0
  },
  "anna/plead-arm": {
   "who": "anna",
@@ -959,7 +1032,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "080_anna_34R_plead-arm_12f.png"
+  "sheet": "080_anna_34R_plead-arm_12f.png",
+  "restH": 345.0
  },
  "anna/bed-grip": {
   "who": "anna",
@@ -972,7 +1046,8 @@
   "footY": 346.0,
   "figureH": 321.0,
   "loop": true,
-  "sheet": "081_anna_bed_bed-grip_12f.png"
+  "sheet": "081_anna_bed_bed-grip_12f.png",
+  "restH": 321.0
  },
  "anna/bed-talk": {
   "who": "anna",
@@ -985,7 +1060,8 @@
   "footY": 366.0,
   "figureH": 339.0,
   "loop": true,
-  "sheet": "082_anna_bed_bed-talk_12f.png"
+  "sheet": "082_anna_bed_bed-talk_12f.png",
+  "restH": 337.0
  },
  "anna/bed-half-smile": {
   "who": "anna",
@@ -998,7 +1074,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": false,
-  "sheet": "083_anna_bed_bed-half-smile_12f.png"
+  "sheet": "083_anna_bed_bed-half-smile_12f.png",
+  "restH": 334.0
  },
  "anna/bed-fever": {
   "who": "anna",
@@ -1011,7 +1088,8 @@
   "footY": 365.0,
   "figureH": 338.0,
   "loop": true,
-  "sheet": "084_anna_bed_bed-fever_12f.png"
+  "sheet": "084_anna_bed_bed-fever_12f.png",
+  "restH": 336.0
  },
  "anna/baby-rock": {
   "who": "anna",
@@ -1024,7 +1102,8 @@
   "footY": 361.0,
   "figureH": 335.0,
   "loop": true,
-  "sheet": "085_anna_bed_baby-rock_12f.png"
+  "sheet": "085_anna_bed_baby-rock_12f.png",
+  "restH": 333.0
  },
  "anna/grateful": {
   "who": "anna",
@@ -1037,7 +1116,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": false,
-  "sheet": "086_anna_bed_grateful_12f.png"
+  "sheet": "086_anna_bed_grateful_12f.png",
+  "restH": 337.0
  },
  "anna/sleep": {
   "who": "anna",
@@ -1050,7 +1130,8 @@
   "footY": 359.0,
   "figureH": 333.0,
   "loop": true,
-  "sheet": "087_anna_bed_sleep_12f.png"
+  "sheet": "087_anna_bed_sleep_12f.png",
+  "restH": 332.0
  },
  "kolletschka/teach": {
   "who": "kolletschka",
@@ -1063,7 +1144,8 @@
   "footY": 363.0,
   "figureH": 337.0,
   "loop": true,
-  "sheet": "088_kolletschka_34R_teach_12f.png"
+  "sheet": "088_kolletschka_34R_teach_12f.png",
+  "restH": 337.0
  },
  "kolletschka/laugh": {
   "who": "kolletschka",
@@ -1076,7 +1158,8 @@
   "footY": 381.0,
   "figureH": 353.0,
   "loop": false,
-  "sheet": "089_kolletschka_34R_laugh_12f.png"
+  "sheet": "089_kolletschka_34R_laugh_12f.png",
+  "restH": 352.0
  },
  "kolletschka/wave-over": {
   "who": "kolletschka",
@@ -1089,7 +1172,8 @@
   "footY": 378.0,
   "figureH": 350.0,
   "loop": false,
-  "sheet": "090_kolletschka_34R_wave-over_12f.png"
+  "sheet": "090_kolletschka_34R_wave-over_12f.png",
+  "restH": 350.0
  },
  "kolletschka/finger-nick": {
   "who": "kolletschka",
@@ -1102,7 +1186,8 @@
   "footY": 376.0,
   "figureH": 349.0,
   "loop": false,
-  "sheet": "091_kolletschka_34R_finger-nick_12f.png"
+  "sheet": "091_kolletschka_34R_finger-nick_12f.png",
+  "restH": 347.0
  },
  "kolletschka/carry-on": {
   "who": "kolletschka",
@@ -1115,7 +1200,8 @@
   "footY": 448.0,
   "figureH": 415.0,
   "loop": false,
-  "sheet": "092_kolletschka_34R_carry-on_12f.png"
+  "sheet": "092_kolletschka_34R_carry-on_12f.png",
+  "restH": 415.0
  },
  "kolletschka/talk": {
   "who": "kolletschka",
@@ -1128,7 +1214,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": true,
-  "sheet": "093_kolletschka_34R_talk_12f.png"
+  "sheet": "093_kolletschka_34R_talk_12f.png",
+  "restH": 342.0
  },
  "doctor/hurry-drying": {
   "who": "doctor",
@@ -1141,7 +1228,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": true,
-  "sheet": "094_doctor_34R-walk_hurry-drying_12f.png"
+  "sheet": "094_doctor_34R-walk_hurry-drying_12f.png",
+  "restH": 337.0
  },
  "doctor/stop-surprised": {
   "who": "doctor",
@@ -1154,7 +1242,8 @@
   "footY": 365.0,
   "figureH": 338.0,
   "loop": false,
-  "sheet": "095_doctor_34R_stop-surprised_12f.png"
+  "sheet": "095_doctor_34R_stop-surprised_12f.png",
+  "restH": 335.0
  },
  "doctor/confused-talk": {
   "who": "doctor",
@@ -1167,7 +1256,8 @@
   "footY": 368.0,
   "figureH": 341.0,
   "loop": true,
-  "sheet": "096_doctor_34R_confused-talk_12f.png"
+  "sheet": "096_doctor_34R_confused-talk_12f.png",
+  "restH": 341.0
  },
  "doctor/complain": {
   "who": "doctor",
@@ -1180,7 +1270,8 @@
   "footY": 379.0,
   "figureH": 351.0,
   "loop": false,
-  "sheet": "097_doctor_34R_complain_12f.png"
+  "sheet": "097_doctor_34R_complain_12f.png",
+  "restH": 349.0
  },
  "student/scalpel-slip": {
   "who": "student",
@@ -1193,7 +1284,8 @@
   "footY": 374.0,
   "figureH": 347.0,
   "loop": false,
-  "sheet": "098_student_34R_scalpel-slip_12f.png"
+  "sheet": "098_student_34R_scalpel-slip_12f.png",
+  "restH": 345.0
  },
  "student/wipe-coat": {
   "who": "student",
@@ -1206,7 +1298,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": false,
-  "sheet": "099_student_34R_wipe-coat_12f.png"
+  "sheet": "099_student_34R_wipe-coat_12f.png",
+  "restH": 340.0
  },
  "student/walk-stairs": {
   "who": "student",
@@ -1219,7 +1312,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": true,
-  "sheet": "100_student_34R-walk_walk-stairs_12f.png"
+  "sheet": "100_student_34R-walk_walk-stairs_12f.png",
+  "restH": 341.0
  },
  "student/freeze": {
   "who": "student",
@@ -1232,7 +1326,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "101_student_34R_freeze_12f.png"
+  "sheet": "101_student_34R_freeze_12f.png",
+  "restH": 344.0
  },
  "student/scrub-basin": {
   "who": "student",
@@ -1245,7 +1340,8 @@
   "footY": 375.0,
   "figureH": 348.0,
   "loop": true,
-  "sheet": "102_student_34R_scrub-basin_12f.png"
+  "sheet": "102_student_34R_scrub-basin_12f.png",
+  "restH": 344.0
  },
  "senior/talk-smug": {
   "who": "senior",
@@ -1258,7 +1354,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": true,
-  "sheet": "103_senior_34R_talk-smug_12f.png"
+  "sheet": "103_senior_34R_talk-smug_12f.png",
+  "restH": 345.0
  },
  "senior/polite-laugh": {
   "who": "senior",
@@ -1271,7 +1368,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": false,
-  "sheet": "104_senior_34R_polite-laugh_12f.png"
+  "sheet": "104_senior_34R_polite-laugh_12f.png",
+  "restH": 344.0
  },
  "senior/dismiss": {
   "who": "senior",
@@ -1284,7 +1382,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": false,
-  "sheet": "105_senior_34R_dismiss_12f.png"
+  "sheet": "105_senior_34R_dismiss_12f.png",
+  "restH": 343.0
  },
  "senior/lean-who": {
   "who": "senior",
@@ -1297,7 +1396,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": false,
-  "sheet": "106_senior_34R_lean-who_12f.png"
+  "sheet": "106_senior_34R_lean-who_12f.png",
+  "restH": 344.0
  },
  "member/laugh": {
   "who": "member",
@@ -1310,7 +1410,8 @@
   "footY": 374.0,
   "figureH": 347.0,
   "loop": false,
-  "sheet": "107_member_34R_laugh_12f.png"
+  "sheet": "107_member_34R_laugh_12f.png",
+  "restH": 345.0
  },
  "member/whisper": {
   "who": "member",
@@ -1323,7 +1424,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": false,
-  "sheet": "108_member_34R_whisper_12f.png"
+  "sheet": "108_member_34R_whisper_12f.png",
+  "restH": 344.0
  },
  "nurse/walk": {
   "who": "nurse",
@@ -1336,7 +1438,8 @@
   "footY": 374.0,
   "figureH": 347.0,
   "loop": true,
-  "sheet": "109_nurse_34R-walk_walk_12f.png"
+  "sheet": "109_nurse_34R-walk_walk_12f.png",
+  "restH": 344.0
  },
  "nurse/escort": {
   "who": "nurse",
@@ -1349,7 +1452,8 @@
   "footY": 358.0,
   "figureH": 332.0,
   "loop": false,
-  "sheet": "110_nurse_34R_escort_12f.png"
+  "sheet": "110_nurse_34R_escort_12f.png",
+  "restH": 330.0
  },
  "priest/bell-walk": {
   "who": "priest",
@@ -1362,7 +1466,8 @@
   "footY": 357.0,
   "figureH": 331.0,
   "loop": true,
-  "sheet": "111_priest_34R-walk_bell-walk_12f.png"
+  "sheet": "111_priest_34R-walk_bell-walk_12f.png",
+  "restH": 331.0
  },
  "group/students-watch": {
   "who": "group",
@@ -1375,7 +1480,8 @@
   "footY": 347.0,
   "figureH": 322.0,
   "loop": true,
-  "sheet": "112_group_34R_students-watch_12f.png"
+  "sheet": "112_group_34R_students-watch_12f.png",
+  "restH": 322.0
  },
  "group/physicians-laugh": {
   "who": "group",
@@ -1388,7 +1494,8 @@
   "footY": 348.0,
   "figureH": 323.0,
   "loop": false,
-  "sheet": "113_group_34R_physicians-laugh_12f.png"
+  "sheet": "113_group_34R_physicians-laugh_12f.png",
+  "restH": 323.0
  },
  "group/patients-beds": {
   "who": "group",
@@ -1401,7 +1508,8 @@
   "footY": 234.0,
   "figureH": 217.0,
   "loop": true,
-  "sheet": "114_group_wide_patients-beds_12f.png"
+  "sheet": "114_group_wide_patients-beds_12f.png",
+  "restH": 217.0
  },
  "des/hinge-inspect": {
   "who": "des",
@@ -1414,7 +1522,8 @@
   "footY": 375.0,
   "figureH": 348.0,
   "loop": false,
-  "sheet": "115_des_34R_hinge-inspect_12f.png"
+  "sheet": "115_des_34R_hinge-inspect_12f.png",
+  "restH": 348.0
  },
  "des/jiggle-door": {
   "who": "des",
@@ -1427,7 +1536,8 @@
   "footY": 365.0,
   "figureH": 338.0,
   "loop": false,
-  "sheet": "116_des_34R_jiggle-door_12f.png"
+  "sheet": "116_des_34R_jiggle-door_12f.png",
+  "restH": 337.0
  },
  "des/admire-brass": {
   "who": "des",
@@ -1440,7 +1550,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": true,
-  "sheet": "117_des_34R_admire-brass_12f.png"
+  "sheet": "117_des_34R_admire-brass_12f.png",
+  "restH": 342.0
  },
  "beryl/cackle-exit": {
   "who": "beryl",
@@ -1453,7 +1564,8 @@
   "footY": 341.0,
   "figureH": 316.0,
   "loop": false,
-  "sheet": "118_beryl_34R-perch_cackle-exit_12f.png"
+  "sheet": "118_beryl_34R-perch_cackle-exit_12f.png",
+  "restH": 316.0
  },
  "des/oil-hinge": {
   "who": "des",
@@ -1466,7 +1578,8 @@
   "footY": 376.0,
   "figureH": 349.0,
   "loop": true,
-  "sheet": "119_des_34R_oil-hinge_12f.png"
+  "sheet": "119_des_34R_oil-hinge_12f.png",
+  "restH": 344.0
  },
  "jayden/realisation": {
   "who": "jayden",
@@ -1479,7 +1592,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": false,
-  "sheet": "120_jayden_34R_realisation_12f.png"
+  "sheet": "120_jayden_34R_realisation_12f.png",
+  "restH": 339.0
  },
  "mate/urgent": {
   "who": "mate",
@@ -1492,7 +1606,8 @@
   "footY": 370.0,
   "figureH": 343.0,
   "loop": false,
-  "sheet": "121_mate_34R_urgent_12f.png"
+  "sheet": "121_mate_34R_urgent_12f.png",
+  "restH": 335.0
  },
  "jayden/actually-did-it": {
   "who": "jayden",
@@ -1505,7 +1620,8 @@
   "footY": 359.0,
   "figureH": 333.0,
   "loop": false,
-  "sheet": "122_jayden_34R_actually-did-it_12f.png"
+  "sheet": "122_jayden_34R_actually-did-it_12f.png",
+  "restH": 330.0
  },
  "jayden/air-bump": {
   "who": "jayden",
@@ -1518,7 +1634,8 @@
   "footY": 360.0,
   "figureH": 334.0,
   "loop": false,
-  "sheet": "123_jayden_34R_air-bump_12f.png"
+  "sheet": "123_jayden_34R_air-bump_12f.png",
+  "restH": 333.0
  },
  "des/team-effort": {
   "who": "des",
@@ -1531,7 +1648,8 @@
   "footY": 369.0,
   "figureH": 342.0,
   "loop": false,
-  "sheet": "124_des_34R_team-effort_12f.png"
+  "sheet": "124_des_34R_team-effort_12f.png",
+  "restH": 341.0
  },
  "semmelweis/hang-sign": {
   "who": "semmelweis",
@@ -1544,7 +1662,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "125_semmelweis_34R_hang-sign_12f.png"
+  "sheet": "125_semmelweis_34R_hang-sign_12f.png",
+  "restH": 346.0
  },
  "doctor/grudging-wash": {
   "who": "doctor",
@@ -1557,7 +1676,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "126_doctor_34R_grudging-wash_12f.png"
+  "sheet": "126_doctor_34R_grudging-wash_12f.png",
+  "restH": 346.0
  },
  "jayden/hold-chart": {
   "who": "jayden",
@@ -1570,7 +1690,8 @@
   "footY": 368.0,
   "figureH": 341.0,
   "loop": false,
-  "sheet": "127_jayden_34R_hold-chart_12f.png"
+  "sheet": "127_jayden_34R_hold-chart_12f.png",
+  "restH": 335.0
  },
  "des/hat-in-hands": {
   "who": "des",
@@ -1583,7 +1704,8 @@
   "footY": 375.0,
   "figureH": 348.0,
   "loop": true,
-  "sheet": "128_des_34R_hat-in-hands_12f.png"
+  "sheet": "128_des_34R_hat-in-hands_12f.png",
+  "restH": 344.0
  },
  "semmelweis/leave": {
   "who": "semmelweis",
@@ -1596,7 +1718,8 @@
   "footY": 373.0,
   "figureH": 346.0,
   "loop": false,
-  "sheet": "129_semmelweis_34R_leave_12f.png"
+  "sheet": "129_semmelweis_34R_leave_12f.png",
+  "restH": 346.0
  },
  "craig/tin-brush": {
   "who": "craig",
@@ -1609,7 +1732,8 @@
   "footY": 367.0,
   "figureH": 340.0,
   "loop": false,
-  "sheet": "130_craig_34R_tin-brush_12f.png"
+  "sheet": "130_craig_34R_tin-brush_12f.png",
+  "restH": 340.0
  },
  "des/write-note": {
   "who": "des",
@@ -1622,7 +1746,8 @@
   "footY": 379.0,
   "figureH": 351.0,
   "loop": false,
-  "sheet": "131_des_34R_write-note_12f.png"
+  "sheet": "131_des_34R_write-note_12f.png",
+  "restH": 345.0
  },
  "des/swap-hinge": {
   "who": "des",
@@ -1635,7 +1760,8 @@
   "footY": 372.0,
   "figureH": 345.0,
   "loop": false,
-  "sheet": "132_des_34R_swap-hinge_12f.png"
+  "sheet": "132_des_34R_swap-hinge_12f.png",
+  "restH": 345.0
  },
  "mate/pen-hovers": {
   "who": "mate",
@@ -1648,7 +1774,8 @@
   "footY": 371.0,
   "figureH": 344.0,
   "loop": false,
-  "sheet": "133_mate_34R_pen-hovers_12f.png"
+  "sheet": "133_mate_34R_pen-hovers_12f.png",
+  "restH": 343.0
  },
  "des/fine-tune": {
   "who": "des",
@@ -1661,6 +1788,7 @@
   "footY": 354.0,
   "figureH": 328.0,
   "loop": false,
-  "sheet": "134_des_34R_fine-tune_12f.png"
+  "sheet": "134_des_34R_fine-tune_12f.png",
+  "restH": 328.0
  }
 }
