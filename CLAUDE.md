@@ -53,7 +53,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
   books; never copy). Must be distinctive, not "Claude-default".
 - **Home (Gumbowie)** is sunny, dusty orange. **History** is darker and dramatic with one strong motivated light per scene.
 - **Backgrounds:** painted by ChatGPT as plates; code adds flicker, fog, motes, rain and camera moves
-  (`src/scene/Plate.tsx`, `src/plates.json`, `scripts/add_plate.py`). 30 plates live.
+  (`src/scene/Plate.tsx`, `src/plates.json`, `scripts/add_plate.py`). 45 plates live.
 - **Characters move as drawn frame sequences** (Decided 2026-12-01): ~12 ChatGPT drawings per 1-second action, played
   on twos, built into a reusable **motion library** (`docs/motion-library.md`). Mouths and blinks layered on top for
   talking. Approved character references: `docs/concepts/*-turnaround.png`, `*-2d.png`.

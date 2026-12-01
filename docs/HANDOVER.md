@@ -42,26 +42,26 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 - **JOB 01 done (hat tip came back on-model; clip `docs/art/motion-test-des-hat-tip.mp4`). Kyle approved it ("so much better").** Next: JOB 02 = Des's 12 core actions. Was: JOB 01 (Des hat tip, 12 frames) in `4 · Motion library / JOB 01 – Des hat tip`. When the sheet
   `des_34R_hat-tip_12f.png` lands there: download it, run `python3 scripts/cut_action.py <sheet> des hat-tip 4 3`,
   play it back on the painted yard plate, render a short clip and send it to Kyle.
-- **JOB 02 (motion library): all 137 sheets are ingested** (last ten, 068-074 and 135-137, done 2026-12-01; reel
-  `docs/art/library-reel-068-137.mp4`). **Still waiting on ChatGPT redos:** 067 (wrong content/off-model), 080 (stray
-  arm), 088 (waist-up crop), 118 (no cackle/exit), 040 (drawn larger/different style). As of this session the Drive
-  copies of those five were byte-identical to the repo copies and there were no `_v2` files, so nothing was replaced.
-  When redos land: save into `docs/motion/ep1/` under the exact original file name, symlink only those files into an
-  empty folder, run `python3 scripts/ingest_motion.py <folder>`, then `python3 scripts/match_colour.py des shirt`.
-  Optional redos from the last ten: 137 hello-hinge (came back portrait 1024x1536 on a painted brown background, no
-  "turn"; the cutter keyed it cleanly so it is usable) and 136 almost-washes (a tub and tap are drawn in, instead of
-  the tin sink). 074 point-basin and 136 have their furniture baked into the frames, so don't also place props 231
-  or the 223 sink in the same shot. Older consistency notes stand: doctor shirt varies 094-097, Anna has no shawl
-  in 081-083.
-- **JOB 03 (sets & props, 201-251) is in progress in ChatGPT.** Drive `5 · Sets & props / JOB 03 – Episode 1 sets &
-  props (51)` (folder id 1LsTkAJLtRhBY3PLLjm-W3LmcwG4tEd_Q; list `docs/sets/ep1-chatgpt-instructions.txt`).
-  **Landed and added: 201-212** (12 backgrounds; originals in `docs/sets/ep1/`, plates in `public/plates/` named
-  after the file, e.g. `ward-reverse-night`; contact sheet `docs/art/sets-contact-201-212.jpg`). All 12 match their
-  reference sets; only 204 is soft on the brief (a wide ward view with a desk, not a medium shot by the window).
-  **Still to come: 213-251** (11 more backgrounds, 6 foreground layers, 17 props, 4 micro-worlds, strep chain).
-  When they land: backgrounds via `python3 scripts/add_plate.py docs/sets/ep1/<file> <name> <preset>`, then fix the
-  lamp positions by hand in `src/plates.json` (the auto-detect picks up brass, pillows and wall glow); fg layers and
-  props are transparent PNGs (nowhere decided for them yet: suggest `public/sets/fg/` and `public/props/`).
+- **JOB 02 (motion library): all 137 sheets are ingested** (reel `docs/art/library-reel-068-137.mp4`).
+  **Redos queued for ChatGPT** (Drive doc "REDO LIST – JOB 02 motion sheets (7)" in the JOB 02 folder; copy in
+  `docs/prompts/redo-job02.txt`): 040, 067, 080, 088, 118, 136, 137. 080 and 088 were the *brief's* fault (it asked
+  for a nurse's arm in frame and a waist-up crop); the redo brief fixes both. 136 must not draw a sink (the dunny
+  plate already has one) and 137 must be landscape on transparent. Redos come back as `NNN_..._12f_v2.png`.
+  **To ingest a redo:** save it into `docs/motion/ep1/` under the ORIGINAL name (drop `_v2`, replacing the old
+  sheet; `ingest_motion.py` only matches names ending `_12f.png`), symlink only the redone files into an empty
+  folder, run `python3 scripts/ingest_motion.py <folder>`, then `python3 scripts/match_colour.py des shirt`.
+  Recheck pose factors in `src/cast.json` for 080 and 088 (088 `kolletschka/teach` 0.6 was for the waist-up crop
+  and must be removed once the full-body redo is in) and 137 (`des/hello-hinge` crouches only at the end, so no
+  factor). Consistency notes still open: doctor shirt varies 094-097, Anna has no shawl in 081-083.
+- **JOB 03 (sets & props, 201-251): all 51 in.** 45 plates live (`public/plates/`, named after the file, e.g.
+  `ward-reverse-night`); 6 foreground layers in `public/sets/fg/`; 18 props in `public/props/` (all transparent,
+  clean edges); originals in `docs/sets/ep1/`. Contact sheets: `docs/art/sets-contact-201-212.jpg`,
+  `sets-contact-213-224.jpg`, `sets-contact-redos-fg-micro.jpg`, `props-contact-230-251.jpg`. ChatGPT already
+  redid 213 (now one long table) and 214. **One redo queued:** 247 micro-scalpel-cliff (drew a giant knife in a
+  normal room, not a microscopic world; Drive doc "REDO LIST – JOB 03 sets & props (1)", copy
+  `docs/prompts/redo-job03.txt`). Optional, Kyle's call: 204 (wide not medium), 216 (night downpour, no horse
+  because the shared rules ban animals). New plates: `add_plate.py`, then set lamp positions by hand in
+  `src/plates.json` (auto-detect picks up brass, pillows, wall glow; micro-worlds have no lamps).
 - **Sizing:** place actions with `unit` (standing Des in px for the shot), not `height`; heights and pose factors
   live in `src/cast.json` (add a pose factor for any action whose first frame is not standing upright: crouch, sit,
   lying, and leaning runs: `semmelweis/run` is 0.78).
@@ -69,7 +69,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 - **Session setup notes:** a fresh cloud container needs `pip install opencv-python-headless scipy` and `npm ci`.
   Drive `download_file_content` saves each file under the session's `tool-results/` folder as an unnamed blob:
   match by byte size and *move* it into the repo (moving it is what clears the temp copy).
-- **Backgrounds:** 30 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
+- **Backgrounds:** 45 painted ChatGPT plates are live in the episodes (`public/plates/`, `src/plates.json`).
   Ep2's 1855 official scene still borrows the Vienna Grand Room: needs its own London room.
 - **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
   screen). They get replaced by motion-library actions too.

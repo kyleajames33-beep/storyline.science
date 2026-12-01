@@ -1,0 +1,57 @@
+REDO LIST – JOB 02 motion sheets (7 items)
+Storyline Science · Germ Wars · Episode 1
+
+These replace sheets already in this folder. Work through them in order.
+SAVE EACH ONE WITH "_v2" ON THE END of the file name given (so the old one isn't overwritten), e.g. 040_jayden_34R_hands-on-head_12f_v2.png.
+Use the named REFERENCE image in this folder for the character. Everything in the shared rules below still applies.
+
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+THE REDOS
+
+040 · 040_jayden_34R_hands-on-head_12f_v2.png
+    Reference: REFERENCE – jayden-2d.png
+    Worried: both hands go up onto his curly head, eyes wide; holds; hands come down.
+    WHAT WENT WRONG LAST TIME: he was drawn bigger and in a slightly different style from his other sheets. Draw him at EXACTLY the same size, proportions and line style as the reference, full body head to toe, feet planted.
+
+067 · 067_semmelweis_34R_talk-gesture-b_12f_v2.png
+    Reference: REFERENCE – C1 Semmelweis.png
+    Talking loop (LOOP): he holds an open ledger in his left hand at chest height and taps two fingers of his right hand on the page, insistent. Mouth closed.
+    WHAT WENT WRONG LAST TIME: he came out stockier and off-model. Match the reference exactly: tall, lean, long brown frock coat, waistcoat, dark cravat, swept-back dark hair, sideburns. Full body, feet planted.
+
+080 · 080_anna_34R_plead-arm_12f_v2.png
+    Reference: REFERENCE – C3 Anna.png
+    Heavily pregnant, standing, frightened. She reaches out to her right with BOTH hands, as if grabbing someone's arm, and pleads; holds; her hands sink back.
+    IMPORTANT: draw ONLY Anna. Do NOT draw the nurse or any part of another person (no arm, no hand, no sleeve). Full body, feet planted.
+
+088 · 088_kolletschka_34R_teach_12f_v2.png
+    Reference: REFERENCE – C4 Kolletschka.png
+    Teaching loop (LOOP): sleeves rolled, warm and animated, he gestures and points down to his right at an unseen table at waist height.
+    IMPORTANT: draw him FULL BODY, head to toe, feet planted, at the same size as the reference. Do not crop to waist-up and do not draw the table.
+
+118 · 118_beryl_34R-perch_cackle-exit_12f_v2.png
+    Reference: REFERENCE – beryl-2d.png
+    Frames 1-4: she throws her head back in a big open-beaked cackle (beak OPEN for these frames only). Frames 5-7: she freezes, mortified, crest flattening. Frames 8-12: she hops down to the right and shuffles off with her head lowered, ending partly out of the right side of the cell.
+    WHAT WENT WRONG LAST TIME: there was no cackle and no exit. Both must be clearly visible.
+
+136 · 136_des_34R_almost-washes_12f_v2.png
+    Reference: REFERENCE – des-2d.png
+    Des looks down to his right at a sink (NOT drawn), thinks about it, then slowly reaches his right hand out and down to waist height toward an unseen tap... and stops just short.
+    IMPORTANT: do NOT draw a sink, tub, bucket or tap. Only Des. Full body, feet planted. Shirt muted slate grey-blue.
+
+137 · 137_des_34R_hello-hinge_12f_v2.png
+    Reference: REFERENCE – des-2d.png
+    Frames 1-4: he hears a squeak behind him and turns his head and shoulders to look back over his shoulder. Frames 5-6: a pleased smile ("Hello."). Frames 7-12: he crouches down to look at something low, wiping his hands on his shorts.
+    IMPORTANT: a LANDSCAPE 1536x1024 sheet (4 across, 3 down) on a TRANSPARENT background like every other sheet, not portrait and not on a painted background.

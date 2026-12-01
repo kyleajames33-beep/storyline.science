@@ -884,5 +884,159 @@
   "fx": [
    "motes"
   ]
+ },
+ "grandroom-reverse": {
+  "src": "plates/grandroom-reverse.jpg",
+  "lights": [
+   {
+    "x": 960,
+    "y": 60,
+    "r": 240,
+    "color": "#E8A03E",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "grandroom-table-closeup": {
+  "src": "plates/grandroom-table-closeup.jpg",
+  "lights": [
+   {
+    "x": 1794,
+    "y": 70,
+    "r": 200,
+    "color": "#E8A03E",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "study-letters": {
+  "src": "plates/study-letters.jpg",
+  "lights": [
+   {
+    "x": 1056,
+    "y": 375,
+    "r": 200,
+    "color": "#BE6F24",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "vienna-street-leaving": {
+  "src": "plates/vienna-street-leaving.jpg",
+  "lights": [
+   {
+    "x": 291,
+    "y": 291,
+    "r": 220,
+    "color": "#D18022",
+    "flicker": 0.08
+   },
+   {
+    "x": 1299,
+    "y": 402,
+    "r": 160,
+    "color": "#D18022",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "gates-lock-closeup": {
+  "src": "plates/gates-lock-closeup.jpg",
+  "lights": [
+   {
+    "x": 345,
+    "y": 216,
+    "r": 240,
+    "color": "#EDB54D",
+    "flicker": 0.08
+   }
+  ],
+  "fx": [
+   "rain"
+  ]
+ },
+ "yard-verandah": {
+  "src": "plates/yard-verandah.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "under-shed": {
+  "src": "plates/under-shed.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pod-door-crooked-closeup": {
+  "src": "plates/pod-door-crooked-closeup.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pod-door-fixed-closeup": {
+  "src": "plates/pod-door-fixed-closeup.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pod-door-open-london": {
+  "src": "plates/pod-door-open-london.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "dunny-sink-closeup": {
+  "src": "plates/dunny-sink-closeup.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "micro-scalpel-cliff": {
+  "src": "plates/micro-scalpel-cliff.jpg",
+  "lights": [],
+  "fx": []
+ },
+ "micro-fingertip-ridges": {
+  "src": "plates/micro-fingertip-ridges.jpg",
+  "lights": [],
+  "fx": []
+ },
+ "micro-bloodstream": {
+  "src": "plates/micro-bloodstream.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
+ },
+ "micro-chlorine-flood": {
+  "src": "plates/micro-chlorine-flood.jpg",
+  "lights": [],
+  "fx": [
+   "motes"
+  ]
  }
 }
