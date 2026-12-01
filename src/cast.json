@@ -37,7 +37,14 @@
   "smallpox": 72,
   "penicillium": 70,
   "wbc": 85,
-  "antibody": 55
+  "antibody": 55,
+  "jenner": 100,
+  "james": 62,
+  "sarah": 90,
+  "phipps": 98,
+  "fellow": 100,
+  "blossom": 80,
+  "marshall": 100
  },
  "pose": {
   "des/hinge-inspect": 0.63,
@@ -74,6 +81,21 @@
   "strep/chain-swim": 0.45,
   "strep/split-multiply": 0.35,
   "strep/leader-laugh": 0.8,
-  "anthrax/spore-wake": 0.5
+  "anthrax/spore-wake": 0.5,
+  "chairman/seated-sniff": 0.68,
+  "craig/lie-flat": 0.6,
+  "craig/yawn": 0.75,
+  "craig/roll-over": 0.8,
+  "jayden/sit-talk": 0.72,
+  "beryl/flutter": 0.8,
+  "james/sit-swing": 0.75,
+  "james/brave": 0.75,
+  "james/fist-bump": 0.75,
+  "james/eat-apple": 0.75,
+  "james/chase-chicken": 0.85,
+  "sarah/stool-idle": 0.72,
+  "sarah/stool-talk": 0.72,
+  "jenner/study-curious": 0.9,
+  "craig/run": 0.9
  }
 }

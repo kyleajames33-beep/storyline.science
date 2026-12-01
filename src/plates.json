@@ -1874,5 +1874,341 @@
    }
   ],
   "fx": []
+ },
+ "pouilly-field": {
+  "src": "plates/pouilly-field.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "pasteur-lab": {
+  "src": "plates/pasteur-lab.jpg",
+  "lights": [
+   {
+    "x": 1186,
+    "y": 379,
+    "r": 240,
+    "color": "#D58846",
+    "flicker": 0.12
+   },
+   {
+    "x": 1800,
+    "y": 382,
+    "r": 240,
+    "color": "#E7984D",
+    "flicker": 0.12
+   },
+   {
+    "x": 959,
+    "y": 135,
+    "r": 240,
+    "color": "#C98051",
+    "flicker": 0.12
+   },
+   {
+    "x": 1862,
+    "y": 527,
+    "r": 240,
+    "color": "#D18142",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "koch-lab": {
+  "src": "plates/koch-lab.jpg",
+  "lights": [
+   {
+    "x": 1735,
+    "y": 551,
+    "r": 240,
+    "color": "#B88960",
+    "flicker": 0.12
+   },
+   {
+    "x": 1818,
+    "y": 442,
+    "r": 240,
+    "color": "#A58A67",
+    "flicker": 0.12
+   },
+   {
+    "x": 1300,
+    "y": 499,
+    "r": 240,
+    "color": "#C9935C",
+    "flicker": 0.12
+   },
+   {
+    "x": 1437,
+    "y": 527,
+    "r": 240,
+    "color": "#DCA368",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "oxford-lab-1941": {
+  "src": "plates/oxford-lab-1941.jpg",
+  "lights": [
+   {
+    "x": 685,
+    "y": 516,
+    "r": 240,
+    "color": "#DD9442",
+    "flicker": 0.12
+   },
+   {
+    "x": 96,
+    "y": 67,
+    "r": 240,
+    "color": "#E29E59",
+    "flicker": 0.12
+   },
+   {
+    "x": 357,
+    "y": 479,
+    "r": 240,
+    "color": "#D98231",
+    "flicker": 0.12
+   },
+   {
+    "x": 157,
+    "y": 198,
+    "r": 240,
+    "color": "#EAA544",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "radcliffe-ward": {
+  "src": "plates/radcliffe-ward.jpg",
+  "lights": [
+   {
+    "x": 1615,
+    "y": 648,
+    "r": 240,
+    "color": "#ECB36A",
+    "flicker": 0.12
+   },
+   {
+    "x": 1704,
+    "y": 584,
+    "r": 240,
+    "color": "#F0B56D",
+    "flicker": 0.12
+   },
+   {
+    "x": 1393,
+    "y": 666,
+    "r": 240,
+    "color": "#D89446",
+    "flicker": 0.12
+   },
+   {
+    "x": 1268,
+    "y": 590,
+    "r": 240,
+    "color": "#E6AA66",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "fleming-lab": {
+  "src": "plates/fleming-lab.jpg",
+  "lights": [
+   {
+    "x": 1599,
+    "y": 460,
+    "r": 240,
+    "color": "#D78B48",
+    "flicker": 0.12
+   },
+   {
+    "x": 1134,
+    "y": 440,
+    "r": 240,
+    "color": "#E58D3D",
+    "flicker": 0.12
+   },
+   {
+    "x": 1641,
+    "y": 170,
+    "r": 240,
+    "color": "#EEB041",
+    "flicker": 0.12
+   },
+   {
+    "x": 1200,
+    "y": 338,
+    "r": 240,
+    "color": "#DB863B",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "somali-village": {
+  "src": "plates/somali-village.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "lagos-hospital": {
+  "src": "plates/lagos-hospital.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "lane-gate": {
+  "src": "plates/lane-gate.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "chantry-study": {
+  "src": "plates/chantry-study.jpg",
+  "lights": [
+   {
+    "x": 1784,
+    "y": 115,
+    "r": 240,
+    "color": "#EEC179",
+    "flicker": 0.22
+   },
+   {
+    "x": 1615,
+    "y": 140,
+    "r": 240,
+    "color": "#E5B25D",
+    "flicker": 0.22
+   },
+   {
+    "x": 1703,
+    "y": 137,
+    "r": 240,
+    "color": "#EABB74",
+    "flicker": 0.22
+   },
+   {
+    "x": 1770,
+    "y": 220,
+    "r": 240,
+    "color": "#EABA70",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "chantry-study-summer": {
+  "src": "plates/chantry-study-summer.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "dairy": {
+  "src": "plates/dairy.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
+ },
+ "royal-society": {
+  "src": "plates/royal-society.jpg",
+  "lights": [
+   {
+    "x": 158,
+    "y": 172,
+    "r": 240,
+    "color": "#DB965E",
+    "flicker": 0.22
+   },
+   {
+    "x": 165,
+    "y": 338,
+    "r": 240,
+    "color": "#EAA75A",
+    "flicker": 0.22
+   },
+   {
+    "x": 198,
+    "y": 45,
+    "r": 240,
+    "color": "#C98A61",
+    "flicker": 0.22
+   },
+   {
+    "x": 110,
+    "y": 475,
+    "r": 240,
+    "color": "#E8A947",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "print-shop": {
+  "src": "plates/print-shop.jpg",
+  "lights": [
+   {
+    "x": 1768,
+    "y": 390,
+    "r": 240,
+    "color": "#F0BB50",
+    "flicker": 0.12
+   },
+   {
+    "x": 1634,
+    "y": 391,
+    "r": 240,
+    "color": "#EAB253",
+    "flicker": 0.12
+   },
+   {
+    "x": 1761,
+    "y": 306,
+    "r": 240,
+    "color": "#F7C851",
+    "flicker": 0.12
+   },
+   {
+    "x": 1657,
+    "y": 497,
+    "r": 240,
+    "color": "#D38841",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
  }
 }
