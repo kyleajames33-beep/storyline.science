@@ -57,6 +57,17 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   - Visual: a leaf droops when the rule fails; the notebook page is a shot in itself.
 - Intelligent but gullible; believes everything Des tells her. Secret (Decided earlier): her planet is dying and the
   report is really a scouting mission.
+- **Her planet and what the report is really asking (Decided 2026-12-01, Kyle by voice):**
+  - Home is a **forest world that is drying out**; her people are walking saplings like her. That's why Earth's green
+    places and rain delight her.
+  - They aren't choosing between planets: **Earth is one of their only options**. The report isn't judging whether
+    humans are "worth" living with. It's asking **whether humans would let them live side by side, or whether humans
+    are dangerous** to them.
+  - That's why the RECOMMENDATION box stays blank: every episode shows humans being both kind and frightening. Ep1
+    gives her a hard case: up close a human is kind (Des treated her crash like a neighbour's flat tyre), but humans
+    together locked up the man who brought them something new.
+  - Liked but secondary (Proposed): her people stopped asking questions long ago, so watching how humans work things
+    out is something she quietly wants to take home.
 
 ## Jayden Moala (the glue)
 - **Voice (Decided):** bright and warm, a grin in his voice, quick to laugh. Western Sydney, full Aussie accent, 14-15.
