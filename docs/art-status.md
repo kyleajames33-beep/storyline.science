@@ -10,7 +10,7 @@ Made means the item has an ingested destination. A legacy name match is an exist
 |---|---:|---:|---:|
 | [Job 05](#job-05) | 21 | 0 | 21 |
 | [Job 06](#job-06) | 76 | 5 | 81 |
-| [Job 07](#job-07) | 18 | 25 | 43 |
+| [Job 07](#job-07) | 43 | 0 | 43 |
 | [Job 08](#job-08) | 54 | 8 | 62 |
 | [Job 09](#job-09) | 65 | 3 | 68 |
 | [Job 10](#job-10) | 30 | 0 | 30 |
@@ -26,14 +26,14 @@ Made means the item has an ingested destination. A legacy name match is an exist
 | [Job 20](#job-20) | 0 | 99 | 99 |
 | [Job 21](#job-21) | 0 | 98 | 98 |
 | [Job 22](#job-22) | 0 | 94 | 94 |
-| **Total** | 310 | 1023 | 1333 |
+| **Total** | 335 | 998 | 1333 |
 
 ## Episodes
 
 | Episode | Made | Missing | Total |
 |---|---:|---:|---:|
 | Episode 1 | 20 | 51 | 71 |
-| Episode 2 | 94 | 71 | 165 |
+| Episode 2 | 119 | 46 | 165 |
 | Episode 3 | 15 | 99 | 114 |
 | Episode 4 | 65 | 102 | 167 |
 | Episode 5 | 6 | 99 | 105 |
@@ -169,7 +169,7 @@ Episode 2 motion
 
 Episode 2 sets & props
 
-18 made, 25 missing, 43 total.
+43 made, 0 missing, 43 total.
 
 | Item | Episode | Status | Ingested destination |
 |---|---|---|---|
@@ -191,31 +191,31 @@ Episode 2 sets & props
 | `716_bg_pod-interior-door-london.png` | Episode 2 | Made | public/plates/pod-interior-door-london.jpg (legacy name match) |
 | `717_bg_gumbowie-tap-septic.png` | Episode 2 | Made | public/plates/gumbowie-tap-septic.jpg (legacy name match) |
 | `718_bg_under-house.png` | Episode 2 | Made | public/plates/under-house.jpg (legacy name match) |
-| `719_prop_pump-handle.png` | Episode 2 | Missing | — |
-| `720_prop_pump-pin.png` | Episode 2 | Missing | — |
-| `721_prop_clothes-peg.png` | Episode 2 | Missing | — |
-| `722_prop_snow-map.png` | Episode 2 | Missing | — |
-| `723_prop_water-glass.png` | Episode 2 | Missing | — |
-| `724_prop_name-list.png` | Episode 2 | Missing | — |
-| `725_prop_spanner.png` | Episode 2 | Missing | — |
-| `726_prop_wooden-bucket.png` | Episode 2 | Missing | — |
-| `727_prop_tankard.png` | Episode 2 | Missing | — |
-| `728_prop_microscope.png` | Episode 2 | Missing | — |
-| `729_prop_report-pages.png` | Episode 2 | Missing | — |
-| `730_fg_broadstreet-lamppost.png` | Episode 2 | Missing | — |
-| `731_fg_boardroom-chairback.png` | Episode 2 | Missing | — |
-| `732_fg_brewery-barrels.png` | Episode 2 | Missing | — |
-| `733_bg_micro-water.png` | Episode 2 | Missing | — |
-| `734_bg_micro-gut.png` | Episode 2 | Missing | — |
-| `735_bg_cesspit-cutaway.png` | Episode 2 | Missing | — |
-| `736_prop_vibrio.png` | Episode 2 | Missing | — |
-| `737_art_thumb-ep2-pump.png` | Episode 2 | Missing | — |
-| `738_art_thumb-ep2-map.png` | Episode 2 | Missing | — |
-| `739_art_thumb-ep2-des.png` | Episode 2 | Missing | — |
-| `740_bg_grate-closeup.png` | Episode 2 | Missing | — |
-| `741_prop_whitehead-notebook.png` | Episode 2 | Missing | — |
-| `742_prop_widow-letter.png` | Episode 2 | Missing | — |
-| `743_bg_thames-riverbank.png` | Episode 2 | Missing | — |
+| `719_prop_pump-handle.png` | Episode 2 | Made | public/props/pump-handle.png (legacy name match) |
+| `720_prop_pump-pin.png` | Episode 2 | Made | public/props/pump-pin.png (legacy name match) |
+| `721_prop_clothes-peg.png` | Episode 2 | Made | public/props/clothes-peg.png (legacy name match) |
+| `722_prop_snow-map.png` | Episode 2 | Made | public/props/snow-map.png (legacy name match) |
+| `723_prop_water-glass.png` | Episode 2 | Made | public/props/water-glass.png (legacy name match) |
+| `724_prop_name-list.png` | Episode 2 | Made | public/props/name-list.png (legacy name match) |
+| `725_prop_spanner.png` | Episode 2 | Made | public/props/spanner.png (legacy name match) |
+| `726_prop_wooden-bucket.png` | Episode 2 | Made | public/props/wooden-bucket.png (legacy name match) |
+| `727_prop_tankard.png` | Episode 2 | Made | public/props/tankard.png (legacy name match) |
+| `728_prop_microscope.png` | Episode 2 | Made | public/props/microscope.png (legacy name match) |
+| `729_prop_report-pages.png` | Episode 2 | Made | public/props/report-pages.png (legacy name match) |
+| `730_fg_broadstreet-lamppost.png` | Episode 2 | Made | public/sets/fg/broadstreet-lamppost.png (legacy name match) |
+| `731_fg_boardroom-chairback.png` | Episode 2 | Made | public/sets/fg/boardroom-chairback.png (legacy name match) |
+| `732_fg_brewery-barrels.png` | Episode 2 | Made | public/sets/fg/brewery-barrels.png (legacy name match) |
+| `733_bg_micro-water.png` | Episode 2 | Made | public/plates/micro-water.jpg (legacy name match) |
+| `734_bg_micro-gut.png` | Episode 2 | Made | public/plates/micro-gut.jpg (legacy name match) |
+| `735_bg_cesspit-cutaway.png` | Episode 2 | Made | public/plates/cesspit-cutaway.jpg (legacy name match) |
+| `736_prop_vibrio.png` | Episode 2 | Made | public/props/vibrio.png (legacy name match) |
+| `737_art_thumb-ep2-pump.png` | Episode 2 | Made | docs/art/keyart/737_art_thumb-ep2-pump.png |
+| `738_art_thumb-ep2-map.png` | Episode 2 | Made | docs/art/keyart/738_art_thumb-ep2-map.png |
+| `739_art_thumb-ep2-des.png` | Episode 2 | Made | docs/art/keyart/739_art_thumb-ep2-des.png |
+| `740_bg_grate-closeup.png` | Episode 2 | Made | public/plates/grate-closeup.jpg (legacy name match) |
+| `741_prop_whitehead-notebook.png` | Episode 2 | Made | public/props/whitehead-notebook.png (legacy name match) |
+| `742_prop_widow-letter.png` | Episode 2 | Made | public/props/widow-letter.png (legacy name match) |
+| `743_bg_thames-riverbank.png` | Episode 2 | Made | public/plates/thames-riverbank.jpg (legacy name match) |
 
 ## Job 08
 
