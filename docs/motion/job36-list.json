@@ -1,0 +1,714 @@
+[
+ {
+  "n": 3611,
+  "who": "gen-man",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3612,
+  "who": "gen-man",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3613,
+  "who": "gen-man",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3614,
+  "who": "gen-man",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3615,
+  "who": "gen-man",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3616,
+  "who": "gen-man",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3617,
+  "who": "gen-man",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3618,
+  "who": "gen-man",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3619,
+  "who": "gen-man",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3620,
+  "who": "gen-man",
+  "action": "carry-bucket-walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place, three-quarter facing right, carrying a heavy plain wooden bucket of water (draw it: natural brown wood with dark iron hoops, grey water surface, NOT a key colour) in the right hand: the body leans away from the weight to the left, free arm out for balance, the bucket swinging slightly and lagging, a little water slopping at the rim on the down beats. Frames 1 and 7 the contact poses. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3621,
+  "who": "gen-man",
+  "action": "wave",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, average build from model sheet 3601, exactly as drawn there (same body, skin tone, face and key-colour regions). Friendly wave: frames 1-2 neutral; 3 notices someone off frame right, a small smile; 4 anticipation dip; 5 the right arm rises; 6-10 a big open-palm side-to-side wave (three swings, the hand lagging the forearm a little); 11-12 the arm comes down and settles to neutral, still smiling. Mouth closed. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3622,
+  "who": "gen-man-stout",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3623,
+  "who": "gen-man-stout",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3624,
+  "who": "gen-man-stout",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3625,
+  "who": "gen-man-stout",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3626,
+  "who": "gen-man-stout",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3627,
+  "who": "gen-man-stout",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3628,
+  "who": "gen-man-stout",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3629,
+  "who": "gen-man-stout",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic adult man, stout build from model sheet 3602, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. A heavy, rolling gait with real weight: the belly lags and settles on each step. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3630,
+  "who": "gen-man-tall",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3631,
+  "who": "gen-man-tall",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3632,
+  "who": "gen-man-tall",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3633,
+  "who": "gen-man-tall",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3634,
+  "who": "gen-man-tall",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3635,
+  "who": "gen-man-tall",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3636,
+  "who": "gen-man-tall",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3637,
+  "who": "gen-man-tall",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3638,
+  "who": "gen-man-tall",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic adult man, tall and thin from model sheet 3603, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Long loping limbs, a little bounce at the top of each step, the long coat flapping. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3639,
+  "who": "gen-woman",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3640,
+  "who": "gen-woman",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3641,
+  "who": "gen-woman",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3642,
+  "who": "gen-woman",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3643,
+  "who": "gen-woman",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3644,
+  "who": "gen-woman",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3645,
+  "who": "gen-woman",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3646,
+  "who": "gen-woman",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3647,
+  "who": "gen-woman",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3648,
+  "who": "gen-woman",
+  "action": "carry-bucket-walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place, three-quarter facing right, carrying a heavy plain wooden bucket of water (draw it: natural brown wood with dark iron hoops, grey water surface, NOT a key colour) in the right hand: the body leans away from the weight to the left, free arm out for balance, the bucket swinging slightly and lagging, a little water slopping at the rim on the down beats. Frames 1 and 7 the contact poses. Loop. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3649,
+  "who": "gen-woman",
+  "action": "wave",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult woman, average build from model sheet 3604, exactly as drawn there (same body, skin tone, face and key-colour regions). Friendly wave: frames 1-2 neutral; 3 notices someone off frame right, a small smile; 4 anticipation dip; 5 the right arm rises; 6-10 a big open-palm side-to-side wave (three swings, the hand lagging the forearm a little); 11-12 the arm comes down and settles to neutral, still smiling. Mouth closed. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3650,
+  "who": "gen-woman-stout",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3651,
+  "who": "gen-woman-stout",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3652,
+  "who": "gen-woman-stout",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3653,
+  "who": "gen-woman-stout",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3654,
+  "who": "gen-woman-stout",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3655,
+  "who": "gen-woman-stout",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3656,
+  "who": "gen-woman-stout",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3657,
+  "who": "gen-woman-stout",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic adult woman, stout build from model sheet 3605, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Solid, steady weight; the skirt sways wide. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3658,
+  "who": "gen-oldman",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3659,
+  "who": "gen-oldman",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3660,
+  "who": "gen-oldman",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3661,
+  "who": "gen-oldman",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3662,
+  "who": "gen-oldman",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3663,
+  "who": "gen-oldman",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3664,
+  "who": "gen-oldman",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic elderly man, stooped, with a cane from model sheet 3606, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. He walks slowly with the cane: the cane lands with the opposite foot, short shuffling steps, stooped. When not walking the cane stays in his right hand, planted. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3665,
+  "who": "gen-oldwoman",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3666,
+  "who": "gen-oldwoman",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3667,
+  "who": "gen-oldwoman",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3668,
+  "who": "gen-oldwoman",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3669,
+  "who": "gen-oldwoman",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3670,
+  "who": "gen-oldwoman",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3671,
+  "who": "gen-oldwoman",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic elderly woman from model sheet 3607, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Small careful steps, slight stoop, shawl drawn round her. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3672,
+  "who": "gen-teenboy",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3673,
+  "who": "gen-teenboy",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3674,
+  "who": "gen-teenboy",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3675,
+  "who": "gen-teenboy",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3676,
+  "who": "gen-teenboy",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3677,
+  "who": "gen-teenboy",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3678,
+  "who": "gen-teenboy",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3679,
+  "who": "gen-teenboy",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3680,
+  "who": "gen-teenboy",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic teen boy, about 15 from model sheet 3608, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Gangly and loose, a bit of a slouch. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3681,
+  "who": "gen-teengirl",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3682,
+  "who": "gen-teengirl",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3683,
+  "who": "gen-teengirl",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3684,
+  "who": "gen-teengirl",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3685,
+  "who": "gen-teengirl",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3686,
+  "who": "gen-teengirl",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3687,
+  "who": "gen-teengirl",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3688,
+  "who": "gen-teengirl",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3689,
+  "who": "gen-teengirl",
+  "action": "sit-idle",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "The generic teen girl, about 15 from model sheet 3609, exactly as drawn there (same body, skin tone, face and key-colour regions). Sitting idle loop, three-quarter facing right, seated on an UNSEEN seat at normal chair height (do NOT draw the seat: the figure's hips simply rest at that height, thighs level, feet on the ground or dangling for small figures), hands resting on the knees or lap, a slow breath, one blink, a tiny glance around and back. Loop. Quick, light and confident. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3690,
+  "who": "gen-child",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Standing idle loop: relaxed weight on one leg, a slow breath rising through the chest and shoulders, one natural blink around frame 6, a tiny weight shift and settle; arms hang loosely. Frame 12 flows back into frame 1. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3691,
+  "who": "gen-child",
+  "action": "walk-34",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place (treadmill), three-quarter facing right: one full stride, frames 1 and 7 the contact poses, down/passing/up positions between, arms swinging opposite to the legs, coat or skirt hem swinging and lagging a little, head bobbing slightly. Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3692,
+  "who": "gen-child",
+  "action": "walk-side",
+  "view": "side-walk",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). SIDE VIEW, exact profile facing right: walk cycle in place, one full stride, frames 1 and 7 the contact poses, arms swinging opposite to the legs, hem and scarf ends lagging. Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3693,
+  "who": "gen-child",
+  "action": "walk-front",
+  "view": "front-walk",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). FRONT VIEW, walking straight TOWARD the camera in place (treadmill, the figure does not grow): one full stride, frames 1 and 7 the contact poses, gentle side-to-side body sway, arms swinging, eyes forward. Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3694,
+  "who": "gen-child",
+  "action": "walk-back",
+  "view": "back-walk",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). BACK VIEW, walking straight AWAY from the camera in place (the figure does not shrink): one full stride, frames 1 and 7 the contact poses, shoulders and hips counter-swaying, heels lifting, hem swinging. Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3695,
+  "who": "gen-child",
+  "action": "talk-gesture",
+  "view": "34R",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Talking loop, three-quarter facing right, chatting to someone just off frame right: easy conversational hand gestures (an open palm out, a little emphatic beat, hands drift back), small head nods and tilts, eyebrows lifting on the emphasis. Mouth CLOSED (mouths are added later). Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3696,
+  "who": "gen-child",
+  "action": "react-surprised",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). React surprised: frames 1-2 neutral; 3 a tiny anticipation dip; 4-6 a sharp start, head jerks back, eyebrows shoot up, eyes wide, hands lift to chest height, shoulders up; 7-9 hold and slight overshoot; 10-12 settle into a wide-eyed staring pose, still a little lifted. Mouth small and round in frames 5-9 only, otherwise closed. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3697,
+  "who": "gen-child",
+  "action": "point",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Point: frames 1-2 neutral; 3 notices something, head turns right; 4 small anticipation pull-back of the right arm; 5-7 the arm shoots out and points off frame right at shoulder height, index finger extended, body leaning into it; 8-10 hold with a little emphatic double-jab; 11-12 the arm lowers back toward neutral. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3698,
+  "who": "gen-child",
+  "action": "carry-bucket-walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Walk cycle in place, three-quarter facing right, carrying a heavy plain wooden bucket of water (draw it: natural brown wood with dark iron hoops, grey water surface, NOT a key colour) in the right hand: the body leans away from the weight to the left, free arm out for balance, the bucket swinging slightly and lagging, a little water slopping at the rim on the down beats. Frames 1 and 7 the contact poses. Loop. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ },
+ {
+  "n": 3699,
+  "who": "gen-child",
+  "action": "wave",
+  "view": "34R",
+  "loop": false,
+  "desc": "The generic child, about 8 from model sheet 3610, exactly as drawn there (same body, skin tone, face and key-colour regions). Friendly wave: frames 1-2 neutral; 3 notices someone off frame right, a small smile; 4 anticipation dip; 5 the right arm rises; 6-10 a big open-palm side-to-side wave (three swings, the hand lagging the forearm a little); 11-12 the arm comes down and settles to neutral, still smiling. Mouth closed. Bouncy and quick, short limbs, slightly bigger movements than an adult. Background FULLY TRANSPARENT; if transparency is impossible use flat mid-grey #808080 (NEVER green, it is a key colour). RECOLOUR KEY (strict): every clothing region is ONE FLAT PURE KEY COLOUR with no shading, no highlights, no gradient, no texture and no brush strokes inside it: coat/tunic/top = pure red #FF0000; trousers or long skirt = pure blue #0000FF; hat/cap/headwear = pure green #00FF00; hair (and beard/moustache) = pure magenta #FF00FF; apron/scarf/shawl/secondary garment = pure yellow #FFFF00; shoes/boots = pure cyan #00FFFF. Keep the normal dark ink outlines around and between regions (folds drawn only as ink lines, never as darker fill). Skin, eyes, lips and hands are painted normally in the show style. No other colour may touch a key region, and no key colour may appear anywhere else (code recolours and shades these regions per frame)."
+ }
+]
