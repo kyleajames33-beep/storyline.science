@@ -147,3 +147,41 @@ component into a `Sequence`, or add it to the director as `{insert: Component, d
   The Typhoid Mary title uses the Ep2 tease as its working title. End teases follow the current running order.
   Use `ThreeWeeksLater` and `MonthsLater` as intertitles, or pass another `text` to `ElapsedCard`.
   `DateCaption` accepts an optional `date` and caption `text` and has a transparent background.
+## 9. Talking close-ups from mouth charts
+
+Run `python3 scripts/cut_mouths.py <sheet.png> <name>` with Pillow, NumPy and
+OpenCV (`opencv-python-headless`). Use a transparent or flat-green four-column,
+three-row chart. Read left to right, top to bottom: rest, M/B/P, A, E, I, O,
+U/W, F/V, L, TH, smile, blink. Mate uses the numbered eye and leaf expressions
+from the job brief and the same last-cell blink. Use a name such as `mate` or
+`mate-front` for that chart.
+
+The cutter registers each drawing to cell 1 using the stable face patch (bark for
+Mate) and writes `public/rig/<name>-cu/00.png` through `11.png` and
+`src/rig-<name>-cu.json`. If a match is weak, rerun with
+`--stable X0 Y0 X1 Y1` using first-cell coordinates around the eyes and nose, or
+around stable bark for Mate. Keep the mouth out of that box.
+
+Pass the generated manifest as `rig` to `Talker` from `src/scene/Talker.tsx`
+with the character ID, a frame and optional `timeline(...)` lines from
+`engine.tsx`. It uses text or the existing `{t, v}` cues (seconds and Rhubarb
+A–H/X), plus seeded blinks every 3–6 seconds and a small breathing scale.
+Use `expression` to hold a named drawing. Render `TalkerDemo` using the still
+command above. The demo chart was assembled from the existing Des artwork to
+exercise the cutter before a production mouth chart arrived.
+
+## 10. QA for incoming sheets
+
+Run `python3 scripts/check_sheets.py docs/motion/ep1` with the same Python
+dependencies. The scanner looks at `*_12f.png` and `*_mouths.png` in the
+given folder and writes `report.md` and `contact-sheet.png` to
+`out/sheet-qa/<folder-name>/` by default. Use `--out <directory>` to choose
+another location.
+
+Inspect WARN and FAIL tiles before ingesting. The report shows 4×3 gutters,
+background, foreground-piece counts by cell, size drift, residual anchor jitter
+after alignment, garment/body colour difference in Lab and edge contact.
+Colour uses the approved concept where available and the historical cast cut-out
+when a 2D concept is missing. An empty reference or low-confidence match is
+marked as unscored. Counts estimate separate silhouettes, so attached limbs,
+overlapping characters, props, and poses still need a visual check.
