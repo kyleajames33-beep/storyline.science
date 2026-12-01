@@ -1,7 +1,6 @@
 import React, {useMemo} from 'react';
 import {AbsoluteFill, Freeze, Img, Series, getStaticFiles, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {actionLength} from '../../scene/Action';
-import {Performance} from '../../scene/Performance';
+import {hasPerformanceAction, Performance} from '../../scene/Performance';
 import {LightMatch, Plate, hasPlate} from '../../scene/Plate';
 import {Camera, timeline} from '../../scene/engine';
 import {CesspitToWell, GlassToGut} from '../../science/Inserts';
@@ -31,7 +30,7 @@ export const ep2LibraryTimeline = shots.map((shot) => {
 export const EP2_LIBRARY_FRAMES = ep2LibraryTimeline.reduce((total, shot) => total + shot.duration, 0);
 
 const resolveAction = ({name, fallback}: Actor['steps'][number]) =>
-  actionLength(name) ? name : fallback && actionLength(fallback) ? fallback : undefined;
+  hasPerformanceAction(name) ? name : fallback && hasPerformanceAction(fallback) ? fallback : undefined;
 
 const ActorPerformance: React.FC<{actor: Actor; frame: number; unit: number}> = ({actor, frame, unit}) => {
   const actions = useMemo(() => actor.steps.map((step) => ({

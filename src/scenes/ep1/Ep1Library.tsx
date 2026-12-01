@@ -1,7 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, Series, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {actionLength} from '../../scene/Action';
-import {Performance} from '../../scene/Performance';
+import {hasPerformanceAction, Performance} from '../../scene/Performance';
 import {Camera, timeline} from '../../scene/engine';
 import {LightMatch, Plate, hasPlate} from '../../scene/Plate';
 import {closeUpRigFor} from '../../scene/closeUpRigs';
@@ -106,7 +105,7 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
   const missing = [
     ...(shot.missing ?? []),
     ...(shot.plate && !plate ? [shot.plate] : []),
-    ...(shot.actors ?? []).flatMap(({steps}) => steps.filter(({name}) => !actionLength(name)).map(({name}) => name)),
+    ...(shot.actors ?? []).flatMap(({steps}) => steps.filter(({name}) => !hasPerformanceAction(name)).map(({name}) => name)),
   ];
   const missingArt = [...new Set(missing)].join(' · ');
 

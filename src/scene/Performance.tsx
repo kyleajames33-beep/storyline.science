@@ -20,6 +20,8 @@ const partsFor = (who: string, action: string) => {
   const single = `${character}/${name}`;
   return parts.length ? parts : motionLibrary[single] ? [single] : [];
 };
+export const hasPerformanceAction = (name: string) => partsFor('', name).length > 0;
+
 const authoredTransition = (from: string, to: string) => {
   const [who, source] = from.split('/');
   const target = to.split('/')[1];
