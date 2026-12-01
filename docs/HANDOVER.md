@@ -187,6 +187,24 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   (horn poking out of the skin, a little redness), fine for the audience but check it reads as funny at thumbnail
   size; Jayden's jersey reads blue-and-white hooped in 966/967, not plain sky-blue. No logos, Red Cross, letters or
   gore seen.
+  **Pulled ~19:20:** 25 files, the rest of JOB 07 719-743 (Ep2 John Snow; JOB 07 now complete; its Drive folder is
+  `5 · Sets & props / JOB 07`, not `4 · Motion library`). Plates `micro-water` and `micro-gut` (none),
+  `cesspit-cutaway` (candle: cracked cesspit seeping through the soil into the pump's brick well, street above),
+  `grate-closeup` (gaslamp), `thames-riverbank` (sun). Props in `public/props/` (all came transparent; alpha<40
+  fringe cleared; no name clashes): `pump-handle`, `pump-pin`, `clothes-peg`, `snow-map` (blank street map with the
+  pump, no dots or lettering), `water-glass`, `name-list` (scribble, no legible text), `spanner`, `wooden-bucket`,
+  `tankard` (foaming beer: the brewery workers' beer is a plot point, fine), `microscope`, `report-pages`, `vibrio`
+  (scowling comma with one flagellum), `whitehead-notebook` (scribble), `widow-letter` (blank black-bordered
+  mourning letter). Foreground layers in `public/sets/fg/`: `broadstreet-lamppost`, `boardroom-chairback` (with a
+  brandy decanter), `brewery-barrels`. Thumbnail art in `docs/art/keyart/`: 737 pump (green-glowing drip), 738 map
+  (red death dots clustered on the pump), 739 Des (hat over his nose, teary).
+  **Flags:** `thames-riverbank` shows the finished Elizabeth Tower (Big Ben) and the completed Palace of Westminster,
+  which were not finished until 1859-60 (period error for 1854 and for the 1858 Great Stink; crop the right side or
+  redo with scaffolding); `report-pages` has the UK royal coat of arms on the cover (period-correct Victorian arms
+  with the Irish harp, a government emblem rather than a logo; fine for a Board of Health report, just noting);
+  739 Des has long shaggy grey hair spilling out (off-model: he is normally under the hat, but here the hat is off;
+  check against the turnaround) and no moustache visible behind the hat; plate lamp positions on the micro plates are
+  spurious auto-detections (highlights, not lamps; flicker is subtle). No logos, Red Cross, legible text or gore seen.
   **Codex round 2 prompts:** `docs/prompts/codex-round2.md` (Ep2Library animatic, Ep1+Ep2 Shorts, mouth rigs +
   talking close-ups in the animatics). Open Codex PRs at that time: #8 (reusable inserts) and #10 (Ep1 art integration).
   **Round 3 (queued ~09:55):** JOB 10 Gumbowie world, locals & Typhoid Mary (1001-1030: bowls club, main street,

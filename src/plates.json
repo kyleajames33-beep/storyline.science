@@ -2233,5 +2233,153 @@
    "haze",
    "motes"
   ]
+ },
+ "micro-water": {
+  "src": "plates/micro-water.jpg",
+  "lights": [
+   {
+    "x": 894,
+    "y": 31,
+    "r": 240,
+    "color": "#CBD586",
+    "flicker": 0.08
+   },
+   {
+    "x": 141,
+    "y": 28,
+    "r": 240,
+    "color": "#E1CA7C",
+    "flicker": 0.08
+   },
+   {
+    "x": 954,
+    "y": 97,
+    "r": 223,
+    "color": "#BDD37B",
+    "flicker": 0.08
+   },
+   {
+    "x": 1218,
+    "y": 45,
+    "r": 222,
+    "color": "#C2CF7C",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "micro-gut": {
+  "src": "plates/micro-gut.jpg",
+  "lights": [
+   {
+    "x": 1737,
+    "y": 505,
+    "r": 240,
+    "color": "#F5AC69",
+    "flicker": 0.08
+   },
+   {
+    "x": 1830,
+    "y": 93,
+    "r": 240,
+    "color": "#F5B06D",
+    "flicker": 0.08
+   },
+   {
+    "x": 61,
+    "y": 359,
+    "r": 222,
+    "color": "#F9B375",
+    "flicker": 0.08
+   },
+   {
+    "x": 324,
+    "y": 51,
+    "r": 219,
+    "color": "#EE9E7D",
+    "flicker": 0.08
+   }
+  ],
+  "fx": []
+ },
+ "cesspit-cutaway": {
+  "src": "plates/cesspit-cutaway.jpg",
+  "lights": [
+   {
+    "x": 795,
+    "y": 397,
+    "r": 240,
+    "color": "#B17C1E",
+    "flicker": 0.22
+   },
+   {
+    "x": 1395,
+    "y": 305,
+    "r": 240,
+    "color": "#A97C1F",
+    "flicker": 0.22
+   },
+   {
+    "x": 390,
+    "y": 504,
+    "r": 240,
+    "color": "#B4731E",
+    "flicker": 0.22
+   },
+   {
+    "x": 569,
+    "y": 33,
+    "r": 240,
+    "color": "#F9C221",
+    "flicker": 0.22
+   }
+  ],
+  "fx": [
+   "motes"
+  ]
+ },
+ "grate-closeup": {
+  "src": "plates/grate-closeup.jpg",
+  "lights": [
+   {
+    "x": 1484,
+    "y": 612,
+    "r": 240,
+    "color": "#C57C1C",
+    "flicker": 0.12
+   },
+   {
+    "x": 285,
+    "y": 695,
+    "r": 240,
+    "color": "#D68711",
+    "flicker": 0.12
+   },
+   {
+    "x": 280,
+    "y": 65,
+    "r": 240,
+    "color": "#F5AD18",
+    "flicker": 0.12
+   },
+   {
+    "x": 1050,
+    "y": 222,
+    "r": 240,
+    "color": "#B57419",
+    "flicker": 0.12
+   }
+  ],
+  "fx": [
+   "fog"
+  ]
+ },
+ "thames-riverbank": {
+  "src": "plates/thames-riverbank.jpg",
+  "lights": [],
+  "fx": [
+   "haze",
+   "motes"
+  ]
  }
 }
