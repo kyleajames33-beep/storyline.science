@@ -197,10 +197,10 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
   hunters incl. Ali Maow Maalin, Dr Adadevoh; their labs/wards/places; key props). All in `4 · Motion library`.
   These were chosen because they don't depend on unwritten scripts. Names proposed by Claude (not yet Kyle's):
   Jayden's parents Dr Mele and Sione Moala; bowls regulars Val, Kevin, Sharon.
-  **Ingesting:** `NNN_..._12f.png` sheets go through `ingest_motion.py` as usual (loop flags come from
-  `docs/motion/jobNN-list.json`; `closeup` sheets are cut without the feet anchor). `*_closeup_mouths.png` and
-  `*_model_*.png` are cut by hand (`cut_parts.py`). bg → `add_plate.py`; fg/prop → `public/sets/fg/`, `public/props/`;
-  art → `docs/art/`. Ep3 is a draft script, so its sheets may need redoing after the table read.
+  **Ingesting:** Run `python3 scripts/ingest_job.py <downloads> --job NN --dry-run` to review the routes,
+  then rerun without `--dry-run` to cut and register the assets. The job wrapper checks source ownership
+  before replacing an asset and writes `docs/art/contact-jobNN.jpg` for review. Run
+  `python3 scripts/art_status.py` to refresh the JOB 05–22 checklist in `docs/art-status.md`.
 - **JOB 13-22 queued (2026-12-01 ~10:30), 982 images:** one job per episode from the beat sheets (13 Ep3 Typhoid
   Mary, 14 Ep4 Jenner, 15 Ep5 Pasteur, 16 Ep6 Two Hinges, 17 Ep7 Florey, 18 Ep8 smallpox, 19 Ep9 Ebola, 20 Ep10 finale),
   21 crew library part 3, 22 Ep1/Ep2 extra coverage. Items live as data in `docs/prompts/items/jobNN.json` (rendered by
