@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, Series, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {Action, actionLength} from '../../scene/Action';
+import {actionLength} from '../../scene/Action';
+import {Performance} from '../../scene/Performance';
 import {Camera, timeline} from '../../scene/engine';
 import {LightMatch, Plate, hasPlate} from '../../scene/Plate';
 import {closeUpRigFor} from '../../scene/closeUpRigs';
@@ -46,19 +47,18 @@ export const ep1LibraryTimeline = shots.map((shot) => {
 
 export const EP1_LIBRARY_FRAMES = ep1LibraryTimeline.reduce((sum, shot) => sum + shot.duration, 0);
 
-const Performance: React.FC<{actor: Actor; f: number; unit: number}> = ({actor, f, unit}) => {
-  const step = [...actor.steps].reverse().find(({at}) => f >= seconds(at ?? 0));
-  if (!step || (actor.until !== undefined && f >= seconds(actor.until))) return null;
-  const start = seconds(step.at ?? 0);
-  const max = actionLength(step.name, step.hold, step.holds);
-  if (!max) return null;
+const ActorPerformance: React.FC<{actor: Actor; f: number; unit: number}> = ({actor, f, unit}) => {
+  const actions = React.useMemo(() => actor.steps.map((step) => ({
+    action: step.name, start: seconds(step.at ?? 0), hold: step.hold, holds: step.holds, loop: !step.once,
+  })), [actor]);
+  if (actor.until !== undefined && f >= seconds(actor.until)) return null;
 
   const [x, y, endX, endY, from, to] = actor.travel ?? [actor.x, actor.y, actor.x, actor.y, 0, 1];
   const progress = interpolate(f, [seconds(from), seconds(to)], [0, 1], clamp);
   const startUnit = actor.unit ?? unit;
-  return <Action name={step.name} unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress} x={x + (endX - x) * progress}
-    y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow}
-    f={step.once ? Math.min(f, start + max - 1) : f} from={start} hold={step.hold} holds={step.holds} />;
+  return <Performance who="" actions={actions} f={f}
+    unit={startUnit + ((actor.endUnit ?? startUnit) - startUnit) * progress}
+    x={x + (endX - x) * progress} y={y + (endY - y) * progress} flip={actor.flip} shadow={actor.shadow} />;
 };
 
 const TextCard: React.FC<{heading: string; detail?: string; placeholder?: boolean}> = ({
@@ -131,7 +131,7 @@ const LibraryShot: React.FC<{shot: (typeof ep1LibraryTimeline)[number]}> = ({sho
           {shot.insert && <LibraryInsert kind={shot.insert} f={f} duration={shot.duration} />}
           <LightMatch name={plate} f={f}>
             <AbsoluteFill style={{filter: plate === 'yard-night-crashed' ? 'brightness(0.76) saturate(0.85)' : undefined}}>
-              {(shot.actors ?? []).map((actor, i) => <Performance key={i} actor={actor} f={f} unit={shot.unit ?? 400} />)}
+              {(shot.actors ?? []).map((actor, i) => <ActorPerformance key={i} actor={actor} f={f} unit={shot.unit ?? 400} />)}
             </AbsoluteFill>
             {(shot.layers ?? []).map((layer) => <ArtLayer key={layer[0]} layer={layer} />)}
           </LightMatch>

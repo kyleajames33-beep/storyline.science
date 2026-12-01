@@ -198,3 +198,42 @@ Colour uses the approved concept where available and the historical cast cut-out
 when a 2D concept is missing. An empty reference or low-confidence match is
 marked as unscored. Counts estimate separate silhouettes, so attached limbs,
 overlapping characters, props, and poses still need a visual check.
+
+## 10. Smooth library playback
+
+Run from the repository root with Python, NumPy, Pillow and OpenCV installed:
+
+```bash
+python3 scripts/inbetween_library.py
+python3 scripts/inbetween_library.py des mate/idle-sway
+```
+
+The tool writes the interleaved keys and midpoints to `public/motion-ib/<who>/<action>/`, one additional
+midpoint at the loop seam, and a `meta.json` with the 1-based outgoing key and reason for each rejected pair.
+It uses the registered drawings in `public/motion/`. Rerun after cutting or regrading source drawings. Use
+`--no-bridges` for a frame-only rebuild. The normal full run also builds the compatible same-character
+bridges under `public/motion-ib/_bridges/` and updates `src/motion-inbetweens.json`.
+
+`Action` plays the derived set automatically where its files are present. It samples on twos at the standard
+30 fps timing, so a 12-key action still lasts 36 frames. A 36-frame shot can display 18 of the 23 or 24
+available drawings. Explicit hold overrides keep their authored duration and show their original drawing
+throughout the hold. Set `smooth={false}` for original cadence and `secondary={false}` to turn off idle breathing,
+blink overlays and the small leaf, hat and crest motion. Close-up `Talker` uses the blink chart and has its own
+`secondary` switch.
+
+```tsx
+<Performance who="des" actions={[{action: 'nod-yes', start: 0}, {action: 'listen', start: 42}]}
+  f={frame} x={960} y={920} unit={500} />
+```
+
+Each start frame starts the cue's transition or, when there is no transition, the action itself.
+A drawn `<from>-to-<to>` clip takes precedence. The fallback is a four-frame cached bridge from the outgoing
+last key to the incoming first key. When a bridge fails the silhouette/detail checks or the shot cuts the
+outgoing action early, the incoming action starts at the cut. Consecutive parts named `<moment>-p1`,
+`<moment>-p2` and so on play through without bridges at internal seams. Set `loop: true` on a cue to keep a
+registered loop cycling until the next cue, or `loop: false` to play it once. Set `transitions={false}` to cut
+directly between cues. Ep1Library and Ep2Library use this player for their actor timelines.
+
+```bash
+npx remotion render src/index.ts SmoothCompare out/SmoothCompare.mp4 --scale=0.25 --concurrency=2
+```
