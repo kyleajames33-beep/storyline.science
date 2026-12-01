@@ -89,7 +89,7 @@ Same door, different genre, and a different crew member in the spotlight each ti
 |---|---|---|---|---|
 | 1 Semmelweis | Tragedy: the man nobody believed | | | In script |
 | 2 Snow | **Detective story with a map; Craig the quiet sleuth** | Siege: London under attack, Snow the lone defender | Courtroom: Snow vs the Board, the pump handle as evidence | **Decided: map detective** |
-| 4 Jenner | The dare: Jayden's episode, horrified a doctor is testing on a kid | Gossip: Mate and Beryl overhear milkmaids' chatter that's really science | Outsider's revenge: Benjamin Jesty did it first and got no credit | Open |
+| 4 Jenner | **The dare: Jayden's episode, horrified a doctor is testing on a kid** | Gossip: Mate and Beryl overhear milkmaids' chatter that's really science | Outsider's revenge: Benjamin Jesty did it first and got no credit | **Decided: the dare** |
 | 5 Pasteur | Race against the clock (the rabies boy) | Rivalry: Pasteur vs Koch | **Showdown: the public sheep experiment** | **Decided: C with a thread of B** |
 | 7 Fleming/Florey | Heist comedy: the crew ruin then save the mouldy dish, then rush to make enough | Happy accident: a messy lab saves the world (very Des) | **Wartime race: Florey's Oxford team making penicillin in bedpans and milk churns** | **Decided: wartime race** |
 

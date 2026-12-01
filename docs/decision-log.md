@@ -168,3 +168,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 | 2026-12-01 | **Season 1 = 10 episodes (Kyle: 'Yeah, cool').** Extra slots: Ebola 2014 (Dr Ameyo Adadevoh) and smallpox eradication. Typhoid Mary folded into the Ep3 bowls-club wildcard (Kyle: 'I love it'). Proposed order and further candidates (Legionnaires' 1976 and Melbourne 2000, Sydney plague 1900) in `docs/season-arc.md` and the backlog |
 | 2026-12-01 | **Season 1 line-up locked at 10 (Kyle).** Leftover big diseases (COVID, plague via Sydney 1900, 1918 flu, TB, Legionnaires') go to a possible later germs season |
 | 2026-12-01 | **Ep2 Snow genre (Kyle):** the map detective story (Craig the quiet sleuth) |
+| 2026-12-01 | **Ep4 Jenner genre (Kyle):** the dare, Jayden's episode (a doctor testing on a kid his age: 'that's crazy, and it's real') |
