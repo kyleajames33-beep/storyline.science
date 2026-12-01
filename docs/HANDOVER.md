@@ -4,10 +4,10 @@ Kept up to date during every session. If you're a new Claude chat picking this p
 first, then the files in "Read next". Last updated: 2026-12-01.
 
 ## What this is
-**Germ Wars** (channel working name Storyline Science): story-driven cartoon YouTube videos about the wild true
+**Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
 stories behind science, for curious teens and adults. Made by Kyle (Australian science teacher) with Claude
 (code, Remotion) and ChatGPT (images). An Aussie crew (Des, Mate, Jayden, Beryl, Craig) keeps landing in history
-at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
+at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-arc.md`); Ep2 script v2 is the current Snow script.
 
 ## Read next (in this order)
 1. `CLAUDE.md`: short current-truth brief (goals, crew, look, workflow, limits).
