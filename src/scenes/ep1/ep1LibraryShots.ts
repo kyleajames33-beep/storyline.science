@@ -375,14 +375,14 @@ export const shots: Shot[] = [
   {
     title: 'A sign goes up', seconds: 2.5, plate: 'ward-door-basin-dawn', unit: 405,
     camera: [659, 551, 1.12, 649, 541, 1.2],
-    actors: [left(cast(665, 902, pose('semmelweis/hang-sign', 0, 5)))],
+    actors: [left(cast(465, 929, pose('semmelweis/hang-sign', 0, 5)))],
   },
   {
     title: 'Doctors wash under protest', seconds: 2.5, plate: 'corridor', unit: 382,
     camera: [977, 567, 1.05, 1030, 579, 1.14],
     actors: [cast(755, 918, 'doctor/grudging-wash'),
-      left(cast(1107, 909, pose('doctor/complain', 0, 5))),
-      left(cast(1430, 862, pose('semmelweis/guard', 0, 6)))],
+      left(cast(1212, 904, pose('doctor/complain', 0, 5))),
+      left(cast(1480, 891, 'semmelweis/idle-tired'))],
     layers: [prop('wash-sign', 197, 396, 148)],
   },
   {
