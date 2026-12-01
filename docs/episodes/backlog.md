@@ -178,3 +178,16 @@ grave-robbing era of anatomy. Candidate stories (Proposed, facts to check before
 - "Zombie" Shorts: rabies; the Cordyceps fungus that takes over ants.
 - Ebola 2014 and healthcare workers' courage (recent: handle with care).
 - The Black Death: plague doctors in beaked masks (a visual gift).
+
+## Asked 2026-12-01 (Kyle): Legionnaires' and other wild infectious stories (checked against sources)
+- **Legionnaires' disease, Philadelphia 1976:** a mystery pneumonia after an American Legion convention at the
+  Bellevue-Stratford Hotel; 221 sick, 34 dead (CDC). Months later CDC microbiologist Joseph McDade found a new bacterium,
+  *Legionella pneumophila*, breeding in the hotel's air-conditioning cooling tower. A detective story.
+- **The Aussie version, Melbourne Aquarium 2000:** 125 confirmed cases, 4 deaths, among people who visited or passed
+  within 500 m of the new aquarium; the source was its contaminated cooling towers.
+- **Plague in Sydney, 1900 (Aussie, strong):** bubonic plague arrived at the wharves in January 1900; John Ashburton
+  Thompson's team showed plague spreads to people by fleas from infected rats, and he was ridiculed for the flea idea at
+  first; a rat bounty, over 9,000 rats destroyed in one week, The Rocks quarantined and partly demolished; 303 cases and
+  103 deaths in eight months.
+- Others worth checking (from memory, not yet verified): Walter Reed's yellow fever volunteers letting mosquitoes bite
+  them (Cuba, 1900); Sister Elizabeth Kenny and polio (Aussie); Hendra virus (Queensland, 1994).
