@@ -91,7 +91,7 @@ Same door, different genre, and a different crew member in the spotlight each ti
 | 2 Snow | Detective story with a map; Craig the quiet sleuth | Siege: London under attack, Snow the lone defender | Courtroom: Snow vs the Board, the pump handle as evidence | Open |
 | 4 Jenner | The dare: Jayden's episode, horrified a doctor is testing on a kid | Gossip: Mate and Beryl overhear milkmaids' chatter that's really science | Outsider's revenge: Benjamin Jesty did it first and got no credit | Open |
 | 5 Pasteur | Race against the clock (the rabies boy) | Rivalry: Pasteur vs Koch | **Showdown: the public sheep experiment** | **Decided: C with a thread of B** |
-| 7 Fleming/Florey | Heist comedy: the crew ruin then save the mouldy dish, then rush to make enough | Happy accident: a messy lab saves the world (very Des) | The forgotten team: Florey does the hard part, Fleming gets the fame | Open |
+| 7 Fleming/Florey | Heist comedy: the crew ruin then save the mouldy dish, then rush to make enough | Happy accident: a messy lab saves the world (very Des) | **Wartime race: Florey's Oxford team making penicillin in bedpans and milk churns** | **Decided: wartime race** |
 
 ### Ep5 Pasteur (Decided 2026-12-01, Kyle)
 The **sheep showdown**: Pasteur bets his reputation on a public anthrax vaccine trial in front of a crowd, with a
@@ -102,3 +102,18 @@ Koch had shown in 1876 that a bacterium causes anthrax; the two clashed publicly
 Koch attacked Pasteur's vaccine work. Possible twist: historians later found from Pasteur's private notebooks that he
 quietly used a rival's chemical method to make the vaccine rather than his own. A swan-neck flask beat could open the
 episode (germ theory proof, also in Module 7).
+
+### Ep7 Fleming/Florey (Decided 2026-12-01, Kyle)
+The **wartime race**: Florey (Australian) and Chain's Oxford team trying to make enough penicillin during World War II.
+Centrepiece: **Albert Alexander** (1941), an Oxford policeman with a terrible infection (usually said to have started
+from a rose-thorn scratch; some historians doubt that detail). Penicillin pulls him back within days; they're so short
+they recover it from his urine to reuse; it runs out, and he relapses and dies. Kyle asked if it's too mature; agreed to
+keep it, handled with care: no deathbed, the recovery and the cheers, then the empty bottle, then Mate quietly writing.
+The loss happens off-screen, and it drives the second half (they need to make it by the tonne). Facts to check before
+scripting.
+
+### Typhoid Mary joins Germ Wars (Decided 2026-12-01, Kyle: "Let's do that one for sure")
+Mary Mallon, a healthy cook in early-1900s New York who spread typhoid without ever feeling sick and refused to believe
+it. Teaches carriers (asymptomatic infection). Also an injustice story: an Irish immigrant woman isolated on an island
+for decades, while other carriers went free. Where it goes: still to decide (a 9th episode, or folded into the Ep3
+bowls-club wildcard).

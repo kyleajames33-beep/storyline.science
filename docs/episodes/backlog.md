@@ -171,3 +171,10 @@ grave-robbing era of anatomy. Candidate stories (Proposed, facts to check before
   Antarctica in 1961. Also John Hunter, the 1700s surgeon-anatomist and collector.
 - **Story-finding rule (Proposed):** Bryson's *The Body* is a great map of where the wild stories are. Use it to find
   topics, then research each from primary and other sources and tell it our own way (never his wording or structure).
+
+## More outbreak stories (Proposed 2026-12-01, voice session; facts to check)
+- The 1918 flu: killed more people than World War I; masks and closures were argued about then too.
+- Smallpox eradication: the only human disease ever wiped out; the hunt for the last natural cases in the 1970s.
+- "Zombie" Shorts: rabies; the Cordyceps fungus that takes over ants.
+- Ebola 2014 and healthcare workers' courage (recent: handle with care).
+- The Black Death: plague doctors in beaked masks (a visual gift).
