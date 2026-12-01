@@ -41,7 +41,7 @@ at great medical discoveries. Ep1 Semmelweis, Ep2 John Snow, Ep3 Jenner (draft).
 - **JOB 01 done (hat tip came back on-model; clip `docs/art/motion-test-des-hat-tip.mp4`). Kyle approved it ("so much better").** Next: JOB 02 = Des's 12 core actions. Was: JOB 01 (Des hat tip, 12 frames) in `4 · Motion library / JOB 01 – Des hat tip`. When the sheet
   `des_34R_hat-tip_12f.png` lands there: download it, run `python3 scripts/cut_action.py <sheet> des hat-tip 4 3`,
   play it back on the painted yard plate, render a short clip and send it to Kyle.
-- **Progress: 001-042 ingested (2026-12-01 10:30).** In progress (Kyle running it in ChatGPT): JOB 02 – Episode 1 motion list (137 sheets)** in `4 · Motion library`.
+- **Progress: 001-067 and 075-134 ingested (2026-12-01 13:45); 068-074 (7 Semmelweis sheets) are in Drive but not yet downloaded** (this session hit its download limit; fetch them in a fresh session, then ingest only the new files: symlink them into an empty folder and run ingest on that, so earlier actions aren't re-cut). Redo list for ChatGPT: 067 (wrong content/off-model), 080 (stray arm), 088 (waist-up crop), 118 (no cackle/exit), 040. Consistency: doctor shirt varies 094-097, Anna has no shawl in 081-083. Reel `docs/art/library-reel-043-134.mp4`. In progress (Kyle running it in ChatGPT): JOB 02 – Episode 1 motion list (137 sheets)** in `4 · Motion library`.
   When sheets land there: download them (Drive connector) into a folder, run `python3 scripts/ingest_motion.py <folder>`,
   check each with an onion-skin/contact sheet, flag off-model ones for a redo, then start swapping actions into the
   Ep1 scenes (`src/scene/Action.tsx`).
