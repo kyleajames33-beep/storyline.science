@@ -59,7 +59,7 @@ const PlaceholderArt: React.FC<{kind: NonNullable<Concept['fallback']>}> = ({kin
         <Portrait src="rig/des/arms/p05.svg" x={1510} y={622} width={420} />
       </>}
       {lancet && <>
-        <Portrait src="rig/jayden-34/shout.png" x={85} y={271} width={750} />
+        <Portrait src="rig/jayden-34/o.png" x={85} y={271} width={750} />
         <svg width="1920" height="1080" style={{position: 'absolute'}}>
           <defs><linearGradient id="arm-skin" x2=".4" y2="1"><stop stopColor="#efb178" /><stop offset="1" stopColor="#9f584a" /></linearGradient></defs>
           <path d="M1900 972C1630 872 1370 741 1083 711 956 703 943 592 1061 587 1371 563 1686 632 1950 760Z"
