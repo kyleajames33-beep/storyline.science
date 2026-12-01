@@ -1,0 +1,66 @@
+JOB 04 – Episode 1 crash & clue moments (10 images)
+Des and Mate · Season 1: Germ Wars · Episode 1
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for backgrounds the set, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until all 10 are done.
+
+BACKGROUNDS (items 301-303): 1536x1024 landscape, the painterly 2D storybook style of the references, NO people, NO characters, NO animals, no text. Eye-level camera. Leave clear ground in the lower middle where characters can stand.
+
+CHARACTER ACTION SHEETS (items 304-310):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+THE LIST
+
+301 · 301_bg_yard-night.png
+    Reference: REFERENCE – gumbowie.jpg
+    Des's yard in Gumbowie at NIGHT, exactly the same view, framing and objects as the reference (gum tree, shed, distant hills) but with NO pod and NO crater: just the empty dusty yard. Deep blue night, a big clear outback sky full of stars and a thin moon, a warm yellow light glowing from the shed's lantern. Calm and quiet.
+
+302 · 302_bg_yard-night-crashed.png
+    Reference: REFERENCE – gumbowie.jpg
+    EXACTLY the same framing and night lighting as 301, but the crashed pod (same rusty copper riveted pod, porthole and wooden door as the reference) has just ploughed into the yard in the same spot as in the reference: a long fresh furrow gouged in the red dirt behind it, sprayed clods of dirt, thin wisps of smoke, a faint teal glow leaking from its seams and porthole. No people.
+
+303 · 303_bg_veggie-patch.png
+    Reference: REFERENCE – shed.jpg
+    Des's backyard veggie patch beside the old corrugated-iron shed, late afternoon golden light: two or three timber raised beds with tomatoes on stakes, lettuces and a pumpkin vine, a dented watering can, an old garden tap on a post with a coiled green hose. Same palette, brushwork and corrugated iron as the reference. Leave clear dirt space in the lower middle for two characters to stand. No people.
+
+304 · 304_des_34R-walk_robe-walk_12f.png  [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Walk cycle in place (treadmill), one full stride: frames 1-6 right foot forward, 7-12 left foot forward. A cautious night-time shuffle, torch held out in front at chest height, peering ahead. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference.
+
+305 · 305_des_34R_robe-torch-call_12f.png
+    Reference: REFERENCE – des-2d.png
+    He stops, lifts the torch toward something on the ground to his right, leans forward and tilts his head in a friendly, unworried way, as if calling out "You right there, mate?". Holds the lean; settles. Mouth closed. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference.
+
+306 · 306_des_34R_robe-listen_12f.png  [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Listening loop: standing, torch lowered to his side, small sympathetic nod, weight shifts slightly. Mouth closed. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference.
+
+307 · 307_mate_34R_crash-dazed_12f.png
+    Reference: REFERENCE – mate-2d.png
+    Just crashed: starts low in a crouch, wobbles up to standing, gives her canopy a dazed shake (leaves ruffled, a couple of loose twigs), blinks slowly into a bright light coming from her right, eyes wide and unsure.
+
+308 · 308_des_34R_hose-water_12f.png  [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Watering loop: holds a green garden hose nozzle at waist height pointing down to his right, a short clear arc of water spraying from it, gentle slow side-to-side sweep, relaxed and content. Draw the hose only from his hand to the bottom edge of the cell, and the arc of water. His normal outfit (no dressing gown).
+
+309 · 309_mate_34R_leaf-reach_12f.png
+    Reference: REFERENCE – mate-2d.png
+    Standing calmly; one leaf on her lowest branch slowly stretches out toward water on her right (water not drawn), like a plant leaning to the sun. She notices, quickly tucks it back in with one hand, and glances around innocently. Subtle, not cartoonish.
+
+310 · 310_mate_34R_hand-to-hull_12f.png
+    Reference: REFERENCE – mate-2d.png
+    Reaches out confidently to her right at chest height and presses her flat palm on one exact spot of something (do NOT draw it), freezes, quickly pulls the hand back, clasps both hands together and tilts her canopy, politely baffled, as if saying "Goodness. How does it do that?"

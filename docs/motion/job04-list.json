@@ -1,0 +1,58 @@
+[
+ {
+  "n": 304,
+  "who": "des",
+  "view": "34R-walk",
+  "action": "robe-walk",
+  "loop": true,
+  "desc": "Walk cycle in place (treadmill), one full stride: frames 1-6 right foot forward, 7-12 left foot forward. A cautious night-time shuffle, torch held out in front at chest height, peering ahead. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference."
+ },
+ {
+  "n": 305,
+  "who": "des",
+  "view": "34R",
+  "action": "robe-torch-call",
+  "loop": false,
+  "desc": "He stops, lifts the torch toward something on the ground to his right, leans forward and tilts his head in a friendly, unworried way, as if calling out \"You right there, mate?\". Holds the lean; settles. Mouth closed. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference."
+ },
+ {
+  "n": 306,
+  "who": "des",
+  "view": "34R",
+  "action": "robe-listen",
+  "loop": true,
+  "desc": "Listening loop: standing, torch lowered to his side, small sympathetic nod, weight shifts slightly. Mouth closed. COSTUME FOR THIS ITEM: Des has thrown a faded, threadbare blue-and-green tartan dressing gown on over his usual shirt and shorts, tied loosely at the waist, still wearing his hat, grey socks and elastic-sided boots (he came out in a hurry). He holds a chunky old yellow torch in his right hand. Do NOT draw a torch beam (it is added later). Same face, build and proportions as his reference."
+ },
+ {
+  "n": 307,
+  "who": "mate",
+  "view": "34R",
+  "action": "crash-dazed",
+  "loop": false,
+  "desc": "Just crashed: starts low in a crouch, wobbles up to standing, gives her canopy a dazed shake (leaves ruffled, a couple of loose twigs), blinks slowly into a bright light coming from her right, eyes wide and unsure."
+ },
+ {
+  "n": 308,
+  "who": "des",
+  "view": "34R",
+  "action": "hose-water",
+  "loop": true,
+  "desc": "Watering loop: holds a green garden hose nozzle at waist height pointing down to his right, a short clear arc of water spraying from it, gentle slow side-to-side sweep, relaxed and content. Draw the hose only from his hand to the bottom edge of the cell, and the arc of water. His normal outfit (no dressing gown)."
+ },
+ {
+  "n": 309,
+  "who": "mate",
+  "view": "34R",
+  "action": "leaf-reach",
+  "loop": false,
+  "desc": "Standing calmly; one leaf on her lowest branch slowly stretches out toward water on her right (water not drawn), like a plant leaning to the sun. She notices, quickly tucks it back in with one hand, and glances around innocently. Subtle, not cartoonish."
+ },
+ {
+  "n": 310,
+  "who": "mate",
+  "view": "34R",
+  "action": "hand-to-hull",
+  "loop": false,
+  "desc": "Reaches out confidently to her right at chest height and presses her flat palm on one exact spot of something (do NOT draw it), freezes, quickly pulls the hand back, clasps both hands together and tilts her canopy, politely baffled, as if saying \"Goodness. How does it do that?\""
+ }
+]

@@ -1,0 +1,283 @@
+JOB 08 – Crew library part 2 (reused every episode) (62 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+More everyday actions for the five crew, reused in every episode. Views: front = facing the viewer; back = facing away; 34R-ground = Beryl standing on the ground; 34R-fly = hovering; 34R-seated = sitting on the named seat; wide = a group.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+THE LIST
+
+801 · 801_des_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Front view, facing the viewer: subtle standing idle, one slow blink.
+
+802 · 802_des_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Front view: talking loop, relaxed chatty gestures. Mouth closed.
+
+803 · 803_des_back_walk-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Back view: walk cycle in place walking AWAY from the viewer, one full stride, easy country walk.
+
+804 · 804_des_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Run cycle in place: a gangly, flappy country run, one hand holding his hat on, one full stride.
+
+805 · 805_des_34R-seated_sit-crate_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Sits down onto an upturned wooden crate (draw it) with a small groan, settles, hands on knees.
+
+806 · 806_des_34R-seated_sit-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Sitting on an upturned wooden crate (draw it): talking loop, elbows on knees. Mouth closed.
+
+807 · 807_des_34R_startle_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Jumps with fright: hat leaps off his head and lands back on, arms fly up, then he pretends he wasn't scared.
+
+808 · 808_des_34R_gross-out_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Sees something disgusting: recoils, cheeks bulge, hand over mouth, swallows hard, gives a brave thumbs up.
+
+809 · 809_des_34R_peer-door_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Leans forward to peer through an unseen doorway on his right, shading his eyes with one hand, curious.
+
+810 · 810_des_34R_step-through_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Steps forward and out to the right through an unseen doorway, ducking his head, ending partly out of the right side of the cell.
+
+811 · 811_des_34R_tumble-in_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Tumbles in from the left as if through a door, stumbles, catches his hat, straightens up and acts natural.
+
+812 · 812_des_34R_wave_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Friendly country wave: one big slow wave, a nod, hand drops.
+
+813 · 813_des_34R_proud_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png
+    Puffs his chest, thumbs in his belt, rocks on his heels, deeply pleased with himself ("Should do. Probably.").
+
+814 · 814_des_34R-walk_carry-toolbox_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png
+    Walk cycle in place carrying a dented metal toolbox (draw it) in one hand, one full stride.
+
+815 · 815_mate_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Front view: gentle tree-like sway, one slow blink.
+
+816 · 816_mate_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Front view: talking loop (no mouth: precise little hand gestures, canopy rustles in rhythm).
+
+817 · 817_mate_back_walk-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Back view: walk cycle in place walking AWAY from the viewer, careful root-like steps.
+
+818 · 818_mate_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Run cycle in place: awkward, enthusiastic, roots skittering, leaves streaming back, one full stride.
+
+819 · 819_mate_34R_startle_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Startled: every leaf stands on end, eyes go huge, she freezes like a stick, then slowly relaxes.
+
+820 · 820_mate_34R_aussie-thumbs-up_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Proudly tries an Australian gesture: a very stiff, slightly wrong thumbs up held too long, then checks her notebook to see if she did it right.
+
+821 · 821_mate_34R_rain-delight_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Feels a drop of rain: looks up, arms open, leaves spreading wide to catch it, blossoms open, pure joy.
+
+822 · 822_mate_34R_write-fast_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – mate-2d.png
+    Writing very fast in her small notebook (draw it), pencil flying, flips the page, keeps going.
+
+823 · 823_mate_34R_notebook-check_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Consults her notebook of English rules, finger running down the page, nods, closes it confidently.
+
+824 · 824_mate_34R_step-through_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Steps forward and out to the right through an unseen doorway, ducking her canopy, ending partly out of the right side of the cell.
+
+825 · 825_mate_34R-seated_sit_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Settles down to sit on the ground, roots folding under her like a sitting plant; settles.
+
+826 · 826_mate_34R_wilt-unwell_12f.png  (motion)
+    Reference: REFERENCE – mate-2d.png
+    Feeling unwell (for the finale): leaves pale and droop, she sways, steadies herself with one hand on something unseen, eyes heavy.
+
+827 · 827_jayden_front_front-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png
+    Front view: relaxed idle, weight on one leg, one blink.
+
+828 · 828_jayden_front_front-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png
+    Front view: talking loop, easy confident gestures. Mouth closed.
+
+829 · 829_jayden_back_walk-away_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png
+    Back view: walk cycle in place walking AWAY from the viewer, relaxed swagger.
+
+830 · 830_jayden_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png
+    Run cycle in place: fast, athletic footy run, one full stride.
+
+831 · 831_jayden_34R-seated_sit-step_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Sits down on a step (draw a simple wooden step), elbows on knees, settles.
+
+832 · 832_jayden_34R-seated_sit-talk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png
+    Sitting on a wooden step (draw it): talking loop. Mouth closed.
+
+833 · 833_jayden_34R_startle_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Startled: jumps back a step, hands up, then laughs at himself.
+
+834 · 834_jayden_34R_gross-out_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Grossed out: face scrunches, tongue out, shudders all over ("Nah, that's feral").
+
+835 · 835_jayden_34R_high-five_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Offers a high five to his right, it connects, shakes his stinging hand, grins.
+
+836 · 836_jayden_34R_step-through_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Steps forward and out to the right through an unseen doorway, ending partly out of the right side of the cell.
+
+837 · 837_jayden_34R_kick-footy_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Drops and kicks a footy (draw it) up into the air from his hands, watches it go, pleased.
+
+838 · 838_jayden_34R_phone-photo_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png
+    Holds his phone up sideways to take a photo of something to his right, tilts it, checks the screen, impressed.
+
+839 · 839_beryl_34R-ground_ground-idle_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png
+    Standing on the ground (not perched): idle, shuffling her feet, one blink.
+
+840 · 840_beryl_34R-ground_ground-hop_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png
+    Hop-walk cycle in place on the ground, small bouncy hops.
+
+841 · 841_beryl_34R-perch_take-off_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Crouches and takes off from a perch, wings opening, rising up and out of the top right of the cell.
+
+842 · 842_beryl_34R-perch_land_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Flies in from the upper left and lands on a perch (perch not drawn), wobbles, settles, fluffs her feathers.
+
+843 · 843_beryl_34R-fly_flutter_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – beryl-2d.png
+    Hovering flutter in place, wings beating, anxious face.
+
+844 · 844_beryl_34R-perch_laugh-into-wing_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Perched: tries to muffle a laugh by burying her beak in one wing, shoulders shaking.
+
+845 · 845_beryl_34R-perch_dawn-call_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Perched: throws her head back and sings a proper kookaburra call, joyful, beak wide open.
+
+846 · 846_beryl_34R-perch_startle_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png
+    Perched: startled, every feather puffs out to twice her size, then slowly deflates.
+
+847 · 847_craig_34R_yawn_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Lying down: a huge slow yawn, settles back, eyes shut.
+
+848 · 848_craig_34R_scratch_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Sitting: scratches behind his ear with a back foot, slowly, contentedly.
+
+849 · 849_craig_34R_roll-over_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Lying asleep, rolls slowly onto his back, paws in the air, keeps sleeping.
+
+850 · 850_craig_34R_unimpressed_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png
+    Sitting: looks at someone to his right, completely unimpressed, one slow blink, looks away.
+
+851 · 851_craig_34R_rump-nudge_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Backs up and gives an unseen door on his right a casual shove with his rump, then wanders off as if nothing happened.
+
+852 · 852_craig_34R_sit-on-hinge_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Plonks down to sit on something low (not drawn), shifts his weight deliberately, settles, looks innocent.
+
+853 · 853_craig_34R_tin-look_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Sitting: opens his small mint tin (draw it), looks inside at his treasures for a long fond moment, closes it gently.
+
+854 · 854_craig_34R-run_run_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – craig-2d-clean.png
+    Run cycle in place: a surprisingly fast wombat trot, one full stride.
+
+855 · 855_craig_34R_dry-line_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png
+    Sitting: delivers one dry line: lifts his head slightly, says it, lowers his head again. Mouth closed (mouths are added later).
+
+856 · 856_group_wide_crew-gasp_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Group, all five crew side by side (Des, Mate, Jayden, Craig sitting, Beryl perched on Des's shoulder): all gasp together at something off to the right, then lean in.
+
+857 · 857_group_wide_crew-walk_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Group walk cycle in place, all five crew walking together to the right (Beryl perched on Des's hat), one full stride.
+
+858 · 858_des-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – des-2d.png
+    Des mouth chart, FRONT view (facing the viewer) instead of three-quarter.
+
+859 · 859_jayden-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – jayden-2d.png
+    Jayden mouth chart, FRONT view (facing the viewer) instead of three-quarter.
+
+860 · 860_craig-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – craig-2d-clean.png
+    Craig mouth chart, FRONT view (facing the viewer) instead of three-quarter, sleepy eyelids.
+
+861 · 861_beryl-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – beryl-2d.png
+    Beryl beak chart (same 12 beak shapes as a mouth chart: closed, open wide, half open, etc.), FRONT view.
+
+862 · 862_mate-front_closeup_mouths.png  (mouths)
+    Reference: REFERENCE – mate-2d.png
+    Mate has no mouth: 12 identical FRONT-view heads where only eyes and leaves change: neutral, curious, delighted with blossoms, confused droop, alarmed, squint, sad, formal, suspicious, embarrassed, warm, blink.
