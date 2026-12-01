@@ -162,6 +162,16 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   confidently wrong because he genuinely wants to help. That keeps him lovable, not cringey (more Darryl Kerrigan).
 - **Mate ≈ Drax** (Guardians of the Galaxy): takes everything literally, deadpan. So no other character needs that role.
 - **Jayden and Craig ≈ Jim and Dwight,** as a gentle one-sided prank war (above).
+- **Jayden also gets Nick's silliness (New Girl; Kyle: "his funniness is his silliness").** The cool kid in public;
+  around the crew he's goofy and fully committed to it: silly voices, ridiculous made-up names for things, a terrible
+  excited run, hopeless at some simple thing. Cool kids being daggy with the people they're comfortable around. Our own
+  bits only, never Nick's actual gags.
+- **Winston's flavour for the prank war:** Jayden is committed to his pranks but not very good at them (elaborate,
+  slightly rubbish), which makes Craig's one perfect comeback land even harder.
+- **A Schmidt-style recurring local (Decided, Kyle: "that's awesome"):** a Gumbowie council bloke or the bowls club
+  president, trying far too hard to make the fading town "world-class", with a laminated five-year plan. Vain, fussy,
+  precise, a little pompous, and fiercely loyal underneath: when it counts, he turns up for Des. Needs his own running
+  rule he keeps breaking (our own invention, not Schmidt's jar). Name and gag to decide.
 
 ## The pod door: how the trips work (Decided 2026-12-01, Kyle by voice: "all three are worth putting together")
 - **It's Mate's pod, and it's broken.** Her craft crashed at Des's place. Des patched it with an old wooden door and his
