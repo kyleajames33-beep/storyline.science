@@ -1,0 +1,447 @@
+JOB 13 – Episode 3: The Cook Who Never Got Sick (Typhoid Mary at the bowls club) (99 images)
+Des and Mate · Season 1: Germ Wars
+
+HOW TO WORK THROUGH THIS LIST
+1. Check which numbered images are already saved in this folder. Make the next missing item, lowest number first.
+2. Each item names a REFERENCE image in this folder. Match it exactly (character design, or for sets the place, style and palette).
+3. Save each image into this folder with the exact file name given. Then carry on to the next item until the list is done.
+4. One image per item. Never put two items in one image.
+
+Episode 3: Mary Mallon, 'Typhoid Mary', steps out of Des's pod door into Gumbowie and cooks for the bowls club function; ten days later half the club has typhoid. She is a healthy carrier: she never feels sick, but the germs live in her and reach the food on her unwashed hands. She is NOT a villain: proud, stubborn, frightened, treated unfairly. Mary, Dr Mele Moala, Sione, Val, Kevin, Sharon, the bowls club sets and the typhoid germ were designed in JOB 10 and JOB 11: copies of those saved images are in this folder; match them exactly. Items 1301-1304 are new CHARACTER MODEL SHEETS: make them first and use them as the reference for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk = walk cycle in place; 34R-seated = sitting on the named seat; 34R-perch = Beryl perched; back = facing away from the viewer; wide = a small group; insert = hands only, cropped close. Backgrounds that reference gumbowie.jpg use it for STYLE and palette only, not the place. Micro-world items are the inside of the body, painted, never gross.
+
+ACTION SHEETS (items marked motion):
+SHARED RULES (every item):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first: 12 hand-drawn animation frames, like a page from a classic 2D animator's flipbook.
+- Use the item's REFERENCE image (in this folder) as the exact character design and style: same face, proportions, costume, colours, painterly 2D storybook look and line weight.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no floor, no cast shadows, no text, no props unless the item names them.
+- Exactly the same character, size and proportions in every frame, as if traced on a light table.
+- View: 3/4 facing right unless the item says otherwise. Same camera in every frame, no zoom.
+- The body stays anchored in the same spot in every cell (feet planted; for "bed" items the bed stays still; walk/run cycles are in place, like on a treadmill).
+- Small, even changes between neighbouring frames so the motion is smooth. Natural, slightly loose movement with anticipation, follow-through and overlapping action (hair, coat tails, hat brims and leaves lag a little), like classic Disney-era hand-drawn animation, never stiff puppet poses.
+- Items marked LOOP: frame 12 must flow straight back into frame 1. Other items: frame 1 and frame 12 are the character's relaxed neutral pose.
+- Mouths: keep the mouth CLOSED unless the item says otherwise (talking mouths are added separately).
+- Lighting from the upper left, warm, the same in every frame.
+- Keep it family-friendly: no gore, no bodies shown in the morgue, illness shown only through pale faces and tired eyes.
+- Colours must match each character's REFERENCE image exactly. Des's shirt is a muted SLATE GREY-BLUE, exactly as in his reference (not bright or sky blue).
+
+CLOSE-UP SHEET RULES (items marked closeup or mouths):
+- One image per item: a 4 by 3 grid of 12 equal cells, read left to right, top row first.
+- HEAD AND SHOULDERS close-up, three-quarter view facing right, the head large in each cell (about two thirds of the cell height), same framing in every cell, as if traced on a light table.
+- Transparent background (if impossible: flat pure green #00FF00). No borders, no text, no numbers.
+- Match the item's REFERENCE image exactly: same face, hair, costume, colours, painterly 2D storybook style and line weight. Lighting from the upper left, warm, the same in every cell.
+- MOUTH SHEETS: all 12 heads are EXACT copies; only the mouth and jaw change (eyes open and identical except where a cell says eyes closed). Cells in order: 1 rest (mouth closed, relaxed); 2 M/B/P (lips pressed together); 3 A (wide open "ah"); 4 E (teeth showing, wide "ee"); 5 I (half open); 6 O (round open "oh"); 7 U/W (small pucker "oo"); 8 F/V (top teeth on lower lip); 9 L (open, tongue tip up behind top teeth); 10 TH (tongue tip between teeth); 11 small smile, mouth closed; 12 rest mouth with BOTH EYES CLOSED (a blink).
+- CLOSE-UP ACTING SHEETS: small, even changes between neighbouring frames, natural loose movement with anticipation and follow-through, like classic hand-drawn animation. Mouth closed unless the item says otherwise. Frame 1 and frame 12 are the starting and ending expressions.
+
+CHARACTER MODEL SHEET RULES (items marked model):
+- 1536x1024 landscape on a plain flat cream background. ORIGINAL cartoon characters in EXACTLY the painterly 2D storybook style, line weight, proportions-exaggeration and warm palette of the crew references in this folder (des-2d, jayden-2d), so they look like they belong in the same show.
+- LEFT TWO THIRDS: a full-body turnaround in a row (front, three-quarter facing right, side facing right, back), same height, standing relaxed. RIGHT THIRD: four head close-ups, three-quarter facing right, showing four expressions named in the item.
+- Every figure separate with clear gaps. No text, no labels, no numbers.
+- These sheets become the REFERENCE for the later items in this list: once saved, use your saved model sheet as the exact design for that character every time.
+
+BACKGROUND / ART RULES (items marked bg or art):
+- 1536x1024 landscape. The painterly 2D storybook style of the references: rich, warm, glowing light, visible brush texture, clean ink outlines. Never photographic or 3D-looking.
+- No text, letters or numbers anywhere (titles and thumbnail words are added later in code).
+- bg items: NO people, characters or animals; eye-level camera; clear ground in the lower middle where characters can stand.
+- art items (key art, thumbnails): characters allowed and named in the item; match their REFERENCE images exactly; bold, simple, readable at phone size; one clear focal point; leave the space the item names empty for text.
+
+PROP / FOREGROUND RULES:
+- prop: 1024x1024 square on a FULLY TRANSPARENT background, one object only, centred, clean outline, no shadow on the ground.
+- fg: 1536x1024 on a FULLY TRANSPARENT background, only the named object along the named edge, everything else transparent.
+
+THE LIST
+
+1301 · 1301_model_mary-older.png  (model)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Mary Mallon in the 1930s, aged about 65, on North Brother Island: the SAME woman as the 1015 Typhoid Mary model sheet (same face, strong jaw, same build), now older: grey hair pinned up in a plain bun, a little heavier and slower, a plain dark long-sleeved dress with a knitted grey cardigan over it, no apron, no hat, sensible black shoes. Dignified, lonely, still proud. Expressions: looking out of a window, still; a small private smile at a memory; tired; stubborn chin up.
+
+1302 · 1302_model_soper.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    George Soper, the New York sanitary engineer who tracked Mary down, winter 1907, aged about 37: tall and lean, a black bowler hat, a long dark wool overcoat with the collar turned up, a scarf, gloves, a leather document case. In the show he is seen almost only from BEHIND as a silhouette at a door, so make the back view the clearest and most characterful (hat, shoulders, case). Expressions: determined; startled (the carving fork); stiff and formal; cold.
+
+1303 · 1303_model_oyster-bay-household.png  (model)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    The wealthy household Mary cooked for at Oyster Bay, Long Island, summer 1906, on one sheet, front and three-quarter views only, two expressions each: (1) a well-fed banker of about 50 in a cream linen summer suit, waistcoat and watch chain; (2) his wife in a high-necked white Edwardian summer blouse, long skirt and a big hat; (3) their daughter of about 12 in a white summer dress with a big hair bow; (4) a young housemaid in a black dress and white apron and cap. Expressions: delighted eating dessert; then pale and unwell (gentle, never gross). Original cartoon characters, not real portraits.
+
+1304 · 1304_model_bowls-extras.png  (model)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing), REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Two more Gumbowie Bowls Club members to fill out the function and the clinic, front and three-quarter views, two expressions each: (1) a lanky retired farmer in his 70s, sun-weathered, a cotton bucket hat, short-sleeved checked shirt, long socks and sandshoes; (2) a cheerful round woman in her 60s with a tight grey perm, a floral blouse and bowls whites, a big handbag. Expressions: enjoying the function; then feverish and sorry for themselves in a clinic chair. Same show style as the 1014 bowls regulars sheet, original Aussie country types, never mean caricatures.
+
+1305 · 1305_mary_closeup_mouths.png  (mouths)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Typhoid Mary (1907, as in the 1015 model sheet, apron and small-brimmed hat) mouth chart. Irish, proud, sharp-tongued. Cell 11 is a proud, satisfied little smile (a cook watching people eat her food).
+
+1306 · 1306_mele_closeup_mouths.png  (mouths)
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dr Mele Moala (as in the 1012 model sheet, stethoscope round her neck, reading glasses in her hair) mouth chart. Warm, calm, professional. Cell 11 is a kind, reassuring smile.
+
+1307 · 1307_val_closeup_mouths.png  (mouths)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Val, the bowls club president (from the 1014 bowls regulars sheet, bowls whites and sun visor), mouth chart. Bossy and official. Cell 11 is a tight, committee-approved smile.
+
+1308 · 1308_sharon_closeup_mouths.png  (mouths)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sharon, who runs the club kitchen (from the 1014 bowls regulars sheet, apron), mouth chart. Cell 11 is a big warm grin.
+
+1309 · 1309_kevin_closeup_mouths.png  (mouths)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Kevin, the old bowler (from the 1014 bowls regulars sheet, cardigan, hearing aid), mouth chart. Slow and kind. Cell 11 is a gentle old man's smile.
+
+1310 · 1310_sione_closeup_mouths.png  (mouths)
+    Reference: the saved image 1013_model_jayden-dad.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sione Moala, Jayden's dad (as in the 1013 model sheet, hi-vis shirt, cap), mouth chart. Big and gentle, few words. Cell 11 is a quiet, approving grin.
+
+1311 · 1311_mary_insert_slice-peaches_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    HANDS-ONLY INSERT (crop to Mary's forearms and hands, rolled sleeves, a bit of white apron): on a wooden chopping board she slices a ripe golden peach with a small paring knife and lets the slices fall onto a glass bowl of ice cream (draw the board, peach, knife and bowl). Unhurried, expert, a cook who has done it a thousand times. No washing, no basin.
+
+1312 · 1312_mary_34R-walk_walk_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary walk cycle in place, one full stride: a sturdy, no-nonsense stride, chin up, arms swinging a little, apron swaying. Loop.
+
+1313 · 1313_mary_34R_talk-proud_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary talking loop: proud and sharp, one hand on her hip, the other making short decisive gestures (a cook giving orders). Mouth closed.
+
+1314 · 1314_mary_34R_take-apron_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary lifts a club kitchen apron (a plain blue apron, draw it) off an unseen hook to her right, shakes it out with a snap, ties it on over her own white one with brisk hands, and gives a satisfied nod: this kitchen is hers now.
+
+1315 · 1315_mary_34R_serve-bowls_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary at an unseen counter at waist height: scoops ice cream into a row of small glass bowls (draw a ladle-scoop and two bowls), lays peach slices on top of each with her fingers, then slides one forward to her right with pride.
+
+1316 · 1316_mary_34R-seated_peel-peaches_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary sitting on a plastic club chair (draw it), a bowl on her lap, peeling a peach with a small knife in one long curl of skin, humming to herself, content. Loop.
+
+1317 · 1317_mary_34R-seated_shell-peas_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary sitting on an old cane verandah chair (draw it) at dusk, an enamel bowl in her lap, shelling peas with her thumb, popping the pods, talking quietly to nobody. Loop.
+
+1318 · 1318_mary_34R-seated_talk-seated_12f.png  (motion) [LOOP]
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary sitting on the cane chair (draw it), bowl in her lap, talking loop: quieter now, glancing sideways and down to her right (a small bird perched there), hands resting. Mouth closed.
+
+1319 · 1319_mary_34R-seated_still-turn_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary sitting on the cane chair (draw it) with the bowl of peas: her hands stop. She goes very still. Then slowly turns her head to look down at someone small on her right, face unreadable, and holds.
+
+1320 · 1320_mary_34R_fork-standoff_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary snatches up a big two-pronged carving fork (draw it) from an unseen bench and holds it up in front of her, pointed at someone off to her right: frightened, furious, proud, breathing hard. Ends holding the tense pose. Not a monster: a cornered woman.
+
+1321 · 1321_mary_34R_laugh-surprised_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary holding up the carving fork (draw it), tense; something makes her blink, then a short surprised bark of a laugh escapes her (mouth open frames 5-8), her shoulders drop, and she slowly lowers the fork and lays it down on an unseen bench to her right.
+
+1322 · 1322_mary_34R_pick-up-pot_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Mary bends and picks up her big covered enamel cooking pot (draw it) by both handles, settles it against her hip, straightens her hat with one hand, and looks ahead, ready to go home.
+
+1323 · 1323_mary_back_step-through-back_12f.png  (motion)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    BACK VIEW, Mary walking AWAY from the viewer carrying her covered pot (draw it): two steps forward into a doorway (not drawn), a tiny pause and half turn of the head over her shoulder, then on, getting slightly smaller as she goes. Snow is not drawn.
+
+1324 · 1324_mary-older_34R-seated_window_12f.png  (motion) [LOOP]
+    Reference: your saved image 1301 model sheet (older Mary)
+    Older Mary (1301 model sheet, 1930s, cardigan, grey bun) sitting in a plain wooden chair (draw it) looking out of an unseen window to her right: very still, hands folded in her lap, one slow blink, the faintest breath. Sombre, dignified. Loop.
+
+1325 · 1325_soper_back_knock-silhouette_12f.png  (motion)
+    Reference: your saved image 1302 model sheet (George Soper)
+    BACK VIEW of George Soper (1302 model sheet) standing at an unseen door: bowler hat, long overcoat, document case under one arm; he knocks three times with a gloved knuckle, waits, shifts his weight, knocks again. Keep him dark and simple so he reads as a silhouette.
+
+1326 · 1326_group_wide_diners-spoons_12f.png  (motion) [LOOP]
+    Reference: your saved image 1303 model sheet (Oyster Bay household)
+    Group, summer 1906: the four members of the 1303 Oyster Bay household seated side by side at a long table (draw the table edge and small glass dessert bowls), eating peach ice cream with spoons, laughing and chatting, the girl licking her spoon. Bright and happy. Loop.
+
+1327 · 1327_val_34R_speech_12f.png  (motion) [LOOP]
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Val (1014 sheet) giving a speech loop: standing very straight, holding a folded sheet of notes (draw it) at chest height, gesturing grandly with the other hand toward something up and to her right (the new shade sail), pausing for applause. Mouth closed.
+
+1328 · 1328_val_34R_officious_12f.png  (motion)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Val (1014 sheet) clears her throat, tugs her sun visor straight, clasps a clipboard (draw it, blank) to her chest and steps forward one pace, being Very Official; then freezes, eyes widening, as she sees something alarming on her right.
+
+1329 · 1329_sharon_34R_arms-folded_12f.png  (motion) [LOOP]
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sharon (1014 sheet, apron) standing in her own kitchen, arms folded tight, lips pressed, watching someone take over: one slow, offended blink, a tiny head shake. Loop.
+
+1330 · 1330_sharon_34R_fold-apron_12f.png  (motion)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sharon (1014 sheet) quietly picks up a plain blue apron (draw it) from an unseen bench, folds it neatly in half and in half again, smooths it with her hand, and holds it out to someone on her right, kind.
+
+1331 · 1331_kevin_34R-seated_eat-ice-cream_12f.png  (motion) [LOOP]
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Kevin (1014 sheet) sitting at a laminex table (draw a corner of it) with a small glass bowl of peach ice cream (draw it) and three empty bowls stacked beside it, spooning it up slowly with total contentment, eyes closing in bliss. Loop.
+
+1332 · 1332_kevin_34R-seated_shiver-towel_12f.png  (motion) [LOOP]
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Kevin (1014 sheet) sitting on a plastic waiting-room chair (draw it), wrapped in a green-and-gold club towel (draw it), pale, shivering, sniffing, looking very sorry for himself. Gentle and comic, never gross. Loop.
+
+1333 · 1333_kevin_34R_bowl-badly_12f.png  (motion)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Kevin (1014 sheet), fully recovered and cheerful, bends stiffly and rolls a lawn bowl (draw it) to his right with terrible technique; it wobbles off; he watches, shrugs happily, and waves to someone far off.
+
+1334 · 1334_mele_34R_scone-phone-leave_12f.png  (motion)
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dr Mele (1012 sheet) arrives in a rush, takes a bite of a scone (draw it) standing up, her mobile phone buzzes (draw it), she glances at it, sighs, wraps the scone in a napkin, and turns to hurry off to her right.
+
+1335 · 1335_mele_34R_phone-frown_12f.png  (motion) [LOOP]
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dr Mele (1012 sheet) on her mobile phone (draw it) held to her ear, other hand on her hip, frowning, listening hard, puzzled, a small disbelieving head shake. Loop. Mouth closed.
+
+1336 · 1336_mele_34R_stop-and-look_12f.png  (motion)
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dr Mele (1012 sheet) walking past to the right, glances at something on a wall to her right, stops, turns back to it, pushes her reading glasses down from her hair onto her nose, and stares at it for a long time, very still.
+
+1337 · 1337_mele_34R_kind-explain_12f.png  (motion) [LOOP]
+    Reference: the saved image 1012_model_jayden-mum.png in the folder JOB 10 (make that job's item first if it is missing)
+    Dr Mele (1012 sheet) talking loop: calm, kind and careful, both hands open and low, palms showing (no threat), a small reassuring nod; she keeps a respectful distance. Mouth closed.
+
+1338 · 1338_sione_34R_admire-machine_12f.png  (motion)
+    Reference: the saved image 1013_model_jayden-dad.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sione (1013 sheet) stands beside an unseen machine at chest height to his right, slowly runs his hand along its top, nods with deep, silent respect, and folds his arms, admiring it.
+
+1339 · 1339_sione_34R_hand-tool_12f.png  (motion)
+    Reference: the saved image 1013_model_jayden-dad.png in the folder JOB 10 (make that job's item first if it is missing)
+    Sione (1013 sheet) watches someone working low on his right, without a word picks exactly the right screwdriver (draw it) from his tool belt, holds it out, and when it is taken gives one approving nod.
+
+1340 · 1340_des_34R_inside-machine_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des bent over with his head and shoulders deep inside an unseen machine at waist height to his right (only his back, khaki shorts, skinny legs and boots fully visible, hat brim just poking out), arm working a screwdriver, one boot lifting as he strains; a muffled confident mutter. Loop.
+
+1341 · 1341_des_34R_hold-up-part_12f.png  (motion)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des straightens up holding a small grimy machine part (a plastic tray with a hose stub, draw it), holds it up to the light, squints at it triumphantly as if it explains everything, and nods: definitely the culprit.
+
+1342 · 1342_des_34R_wash-hands-hum_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
+    Des at an unseen little tin sink at waist height: lathers a bar of soap (draw it) slowly and properly, between fingers, backs of hands, thumbs, humming to himself, eyes half closed, swaying slightly in time. Loop.
+
+1343 · 1343_jayden_34R_chalk-board_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden at an unseen chalkboard at head height to his right, chalk in hand (draw it): marks a tick, steps back to look, marks another tick lower down, wipes chalk on his jersey. Focused, a little excited. Loop.
+
+1344 · 1344_jayden_34R_phone-call_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden standing, mobile phone (draw it) held to his ear, his free hand rubbing the back of his neck, listening hard, eyes down, then up, quietly serious. Loop. Mouth closed.
+
+1345 · 1345_jayden_34R-seated_stand-slowly_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden sitting on an upturned crate (draw it), sees something astonishing to his right, and rises very slowly to his feet, eyes widening, mouth falling slightly open, without looking away.
+
+1346 · 1346_jayden_34R_foot-squashed_12f.png  (motion)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden opens his mouth to say something important, lifts a finger; then his eyes bulge as something heavy presses on his foot (not drawn); he closes his mouth, swallows, lowers the finger and says nothing, wincing politely.
+
+1347 · 1347_jayden_34R-seated_eat-mouth-full_12f.png  (motion) [LOOP]
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Jayden sitting at an unseen table, a fork in hand (draw it), cheeks stuffed with dinner, chewing, eyes closed in pure joy, thumping the table softly with his fist ('Bro. This is unreal.'). Loop.
+
+1348 · 1348_craig_34R_lean-on-foot_12f.png  (motion)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    Craig casually shifts his whole cube-shaped weight one step to his right and leans, as if onto someone's foot (not drawn), looking straight ahead with heavy-lidded calm, a slow blink, and stays there.
+
+1349 · 1349_beryl_34R-perch_applaud-last_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched, clapping her wings together politely in applause; she keeps going after everyone else has obviously stopped, realises, claps twice more, very slowly, and stops, embarrassed.
+
+1350 · 1350_beryl_34R-perch_shuffle-closer_12f.png  (motion)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Beryl perched on a rail, shy, looking at someone on her right; she shuffles sideways along the rail toward them, inch by inch, stops close, fluffs her feathers and settles, a little brave.
+
+1351 · 1351_typhoid_34R_sleep_12f.png  (motion) [LOOP]
+    Reference: the saved image 1103_model_typhoid.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: Salmonella Typhi (1103 model sheet) curled up fast asleep on a smooth round gold-green gallstone (draw the stone), like a lodger in a boarding house, snoring gently, its many wavy flagella drifting and twitching. Loop.
+
+1352 · 1352_typhoid_34R_wake-cold_12f.png  (motion)
+    Reference: the saved image 1103_model_typhoid.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: Salmonella Typhi (1103) lying on a pale peach-coloured crystal of ice cream (draw a small chunk), shivering, then it opens one eye, stretches its flagella, grins slyly and gets up, wide awake and ready for trouble. Cold, not cooked: it survives.
+
+1353 · 1353_typhoid_34R_ride-peach_12f.png  (motion) [LOOP]
+    Reference: the saved image 1103_model_typhoid.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: three Salmonella Typhi (1103) clinging to the edge of a falling golden peach slice (draw it), riding it like a toboggan, cheering silently, flagella streaming. Loop.
+
+1354 · 1354_wbc_34R-walk_patrol_12f.png  (motion) [LOOP]
+    Reference: the saved image 1108_model_immune-cast.png in the folder JOB 11 (make that job's item first if it is missing)
+    Science beat: a white blood cell (the lilac neutrophil from the 1108 immune cast) patrolling slowly in place like a night watchman on his rounds, looking left and right, determined but never finding the way in. Loop.
+
+1355 · 1355_mary_closeup_fork-standoff_12f.png  (closeup)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up (the carving fork's two prongs just visible at the bottom edge of every cell): Mary's face, furious and frightened, eyes darting, nostrils flared, jaw clenched; a long tight hold, one hard blink. Mouth closed.
+
+1356 · 1356_mary_closeup_laugh_12f.png  (closeup)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up: Mary, tense, startled by a sound; her eyes widen, then a surprised short laugh breaks out (mouth open frames 5-9), her face softening, and she ends with a wry half smile, shaking her head.
+
+1357 · 1357_mary_closeup_still-hurt_12f.png  (closeup)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up: Mary's face goes very still, the pride draining out; her eyes lower; one slow blink; her lips press together. Quiet hurt, not tears.
+
+1358 · 1358_mary_closeup_nobody-asked_12f.png  (closeup)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up: Mary, guarded and suspicious, slowly lets her guard down as someone speaks kindly to her: her eyebrows lift, her eyes glisten for a moment, she looks away, then back. Mouth closed.
+
+1359 · 1359_mary-older_closeup_window_12f.png  (closeup)
+    Reference: your saved image 1301 model sheet (older Mary)
+    Close-up of older Mary (1301 model sheet) at a window, cool grey light on her face from the right: still; her eyes follow something far away across the water; one slow blink; the faintest private smile, then gone.
+
+1360 · 1360_beryl_closeup_like-my-nan_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: Beryl looking up shyly at someone on her right, tiny and earnest, her crest lifting a little; she says something small (beak barely parting in frames 5-8), then ducks her head, embarrassed but warm.
+
+1361 · 1361_beryl_closeup_cackle-escape_12f.png  (closeup)
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
+    Close-up: Beryl clamping her beak shut in a frozen tense silence, cheeks puffing, eyes watering; it is no use: the full kookaburra cackle bursts out (beak wide open, head back, frames 6-10), then she snaps it shut, horrified.
+
+1362 · 1362_mate_closeup_too-careful_12f.png  (closeup)
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
+    Close-up: Mate at night, asking a question too carefully: her seed-pod eyes look away to the side, then slowly back to someone on her right; her leaves go very still and close in a little, one blossom half closes. Secretive, not sad.
+
+1363 · 1363_jayden_closeup_phone-question_12f.png  (closeup)
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
+    Close-up: Jayden holding his mobile phone to his ear (phone visible), asking something hard; he listens, eyes down, swallows, then nods slowly at the answer, relieved and sad at once. Mouth closed.
+
+1364 · 1364_bg_oyster-bay-kitchen.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A summer kitchen in a wealthy house at Oyster Bay, Long Island, August 1906: whitewashed walls, gleaming copper pots on hooks, a big black cast-iron range (cold, it is summer), a scrubbed wooden worktable with a bowl of ripe peaches, an open sash window with lace-trimmed curtains looking onto the bright blue sea. ONE light: hot morning sun through the window. A wash basin and towel sit unused in the corner. Clear floor in front of the table.
+
+1365 · 1365_bg_oyster-bay-verandah.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The shady verandah of the same Oyster Bay summer house, 1906, afternoon: a long table under a white cloth set for dessert with glass bowls and silver spoons (empty chairs), white painted railings, wicker, a lawn running down to the sparkling sea and a sailing boat. ONE light: bright afternoon sun from the sea side. Cheerful and wealthy.
+
+1366 · 1366_bg_oyster-bay-verandah-night.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    EXACTLY the same verandah and table as oyster-bay-verandah, but at night two weeks later: the cloth gone, chairs pushed back askew, a doctor's black leather bag sitting alone on the table, the house windows dark except one lit upstairs, the sea black. ONE light: a single oil lamp on the table. Silent and ominous.
+
+1367 · 1367_bg_des-kitchen.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references'), REFERENCE – shed.jpg (in the folder '0 · Shared references')
+    Des's own kitchen in his old weatherboard house in Gumbowie: a 1970s laminex table with mismatched chairs, an old enamel stove, a sink under a window full of afternoon light and red dirt beyond, chipped mugs, a radio on the fridge, everything a bit tired and dusty but clean enough. ONE light: warm late sun through the window. Clear floor by the stove for a cook.
+
+1368 · 1368_bg_clubhouse-function.png  (bg)
+    Reference: the saved image 1002_bg_bowls-clubhouse-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    EXACTLY the same clubhouse room as the JOB 10 bowls-clubhouse-inside reference, but dressed for Saturday evening's function: laminex tables pushed into rows with paper tablecloths and plates, a lectern by the bar, a string of fairy lights, and through the big windows the green with a brand-new white triangular shade sail over it, glowing in the sunset. ONE light: golden sunset through the windows. Clear space in front of the lectern.
+
+1369 · 1369_bg_bowls-kitchen-reverse.png  (bg)
+    Reference: the saved image 1003_bg_bowls-kitchen.png in the folder JOB 10 (make that job's item first if it is missing)
+    The SAME bowls club kitchen as the JOB 10 bowls-kitchen reference, camera turned to look the other way: from beside the stove toward the doorway and the serving hatch into the clubhouse, a bench with a roast carving board in the foreground right, a tea towel on the rail, a fly strip. ONE light: hard afternoon sun through the hatch. Clear floor between bench and door for a standoff.
+
+1370 · 1370_bg_bowls-kitchen-bench-closeup.png  (bg)
+    Reference: the saved image 1003_bg_bowls-kitchen.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up insert in the same bowls club kitchen: a stainless steel bench with a half-carved roast on a wooden board, a big two-pronged carving fork lying beside it, a knife, a tea towel. ONE light: afternoon sun from the hatch. Tense and quiet.
+
+1371 · 1371_bg_bowls-verandah.png  (bg)
+    Reference: the saved image 1001_bg_bowls-green.png in the folder JOB 10 (make that job's item first if it is missing)
+    The wide verandah of the Gumbowie Bowls Club (the clubhouse seen in the JOB 10 bowls-green reference): concrete floor, white plastic chairs, a long bench, a tin roof on timber posts, a fly-screen door into the clubhouse, a big old ice machine standing against the wall, and the bowling green bright beyond the rail. ONE light: hot afternoon sun beyond the shade. Clear floor in the middle.
+
+1372 · 1372_bg_scoreboard-closeup.png  (bg)
+    Reference: the saved image 1001_bg_bowls-green.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up of the bowls club's old green-painted chalk scoreboard on the clubhouse wall: a wooden frame, ruled white lines making four empty columns and many rows, chalk dust on the ledge, a stub of chalk and a duster. Completely BLANK: no words, numbers or marks at all (ticks are added later). ONE light: soft afternoon light from the left.
+
+1373 · 1373_bg_clinic-waiting-room.png  (bg)
+    Reference: the saved image 1006_bg_clinic-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    The waiting room of the small Gumbowie clinic (same building as the JOB 10 clinic references): a row of blue plastic chairs along a wall, a reception counter with a glass slider, a box of tissues, a water cooler, a pot plant, a noticeboard with posters (no readable text), venetian blinds. ONE light: white midday light through the blinds. Clear floor in front of the chairs.
+
+1374 · 1374_bg_yard-verandah-dusk.png  (bg)
+    Reference: REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    EXACTLY the same framing as the yard-verandah reference, but at dusk: the sky deep orange fading to violet over the paddocks, long blue shadows, the bare bulb by the flyscreen door just switched on, the cane chair waiting. ONE light: the warm bulb against the cooling sky. Quiet and tender.
+
+1375 · 1375_bg_shed-open-night.png  (bg)
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    EXACTLY the same framing as the shed-open reference, but at night: the shed lit only by the pod's wooden door, which hums with a cool blue glow from its edges, a work lamp hanging dark, stars through the open shed front. ONE light: the blue glow of the pod door. Mysterious and quiet.
+
+1376 · 1376_bg_pod-door-open-newyork.png  (bg)
+    Reference: REFERENCE – pod-door-open-london.jpg (in the folder '0 · Shared references'), REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
+    Same composition as the pod-door-open-london reference: the pod's wooden door in Des's shed swung open, but through it a snowy New York backstairs in winter 1907: a narrow brick yard, iron stairs, a brownstone back door with a lit window, snow falling, cold blue-grey light spilling into the warm shed. ONE light: the cold winter light through the door. No people.
+
+1377 · 1377_bg_newyork-backstairs.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The New York side: a brownstone back door at the top of three stone steps, winter 1907, snow on the steps and railings, a gas lamp glowing in the alley, a coal chute, dark brick walls, footprints in the snow. ONE light: the gas lamp. Camera at the foot of the steps so a figure can stand at the door with their back to us.
+
+1378 · 1378_bg_north-brother-cottage.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    North Brother Island, East River, New York, 1930s: a small plain brick cottage among bare trees beside the old hospital buildings, a seawall, grey water, and the Manhattan skyline of the 1930s far across the river. Late winter afternoon, low sun. ONE light: the low pale sun behind clouds. Sombre and lonely, painterly. No people.
+
+1379 · 1379_bg_north-brother-window.png  (bg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Inside the little North Brother Island cottage, 1930s: a plain room with a wooden chair by a tall window, a single bed with a white cover, a shelf with a few cups and a tin, and through the window the grey river and the distant skyline. ONE light: cool grey daylight through the window. Clear space by the chair.
+
+1380 · 1380_bg_micro-gallbladder.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
+    Microscopic world: inside a human gallbladder, seen as a warm green-gold cave with soft curved walls, a pool of golden-green bile, and smooth rounded gallstones piled like river pebbles, cosy and secret like a boarding house. ONE light: a warm glow from above. No germs. Awe, not disgust.
+
+1381 · 1381_bg_micro-ice-cream.png  (bg)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), REFERENCE – micro-fingertip-ridges.jpg (in the folder '0 · Shared references')
+    Microscopic world: the inside of a scoop of peach ice cream as a frozen landscape: pale cream ice-crystal mountains, peach-orange fruit chunks like boulders, tiny air bubbles like glass balls, frosty blue shadows. ONE light: a cold pale light from above. No germs.
+
+1382 · 1382_bg_trophy-cabinet-closeup.png  (bg)
+    Reference: the saved image 1002_bg_bowls-clubhouse-inside.png in the folder JOB 10 (make that job's item first if it is missing)
+    Close-up of the Gumbowie Bowls Club's glass trophy cabinet: dusty glass doors, small silver cups, plates on stands, and two faded 1970s felt pennants (no readable text), with a clear empty gap on the middle shelf between the two pennants (a sleeping koala is added there later). ONE light: a small cabinet light from above. Fond and faded.
+
+1383 · 1383_fg_function-crowd-backs.png  (fg)
+    Reference: the saved image 1014_model_bowls-regulars.png in the folder JOB 10 (make that job's item first if it is missing)
+    Foreground layer along the BOTTOM edge: the backs of heads and shoulders of a seated function crowd (grey perms, a bucket hat, a cap, bald heads, a sun visor) in soft silhouette, as if the camera is at the back of the clubhouse. Everything else transparent.
+
+1384 · 1384_fg_kitchen-doorframe.png  (fg)
+    Reference: the saved image 1003_bg_bowls-kitchen.png in the folder JOB 10 (make that job's item first if it is missing)
+    Foreground layer along the LEFT and TOP edges: a painted timber doorframe of the bowls club kitchen with a fly-strip curtain hanging in it, seen very close and slightly out of focus. Everything else transparent.
+
+1385 · 1385_fg_verandah-rail.png  (fg)
+    Reference: REFERENCE – yard-verandah.jpg (in the folder '0 · Shared references')
+    Foreground layer along the BOTTOM edge: Des's old timber verandah rail, weathered grey wood with peeling paint, running the whole width, sturdy enough for a kookaburra to perch on. Everything else transparent.
+
+1386 · 1386_fg_island-railing.png  (fg)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    Foreground layer along the BOTTOM and RIGHT edges: a rusty iron railing and a bare winter tree branch, North Brother Island 1930s, dark against the light. Everything else transparent.
+
+1387 · 1387_prop_carving-fork.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A big old two-pronged steel carving fork with a dark wooden handle and brass rivets.
+
+1388 · 1388_prop_peach-halved.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A ripe golden-red peach cut in half, the stone showing in one half, with two juicy slices beside it.
+
+1389 · 1389_prop_peach-stone.png  (prop)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    A single wrinkly brown peach stone, cleaned, small (for Craig's tin).
+
+1390 · 1390_prop_ice-machine.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    An old free-standing commercial ice machine for a country club: a scuffed stainless-steel cabinet with a lift-up bin lid and a dent, NO brand name or logo.
+
+1391 · 1391_prop_ice-machine-parts.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    The same ice machine's insides spread out in a tidy heap as if someone has taken it apart: trays, hoses, a fan, screws, a panel, a coil of tubing.
+
+1392 · 1392_prop_scones-tray.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A baking tray of golden, piping-hot scones, a little steam rising, a tea towel under the tray.
+
+1393 · 1393_prop_shepherds-pie.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A big rectangular dish of shepherd's pie with a golden fork-ridged potato top, a serving spoon in one corner.
+
+1394 · 1394_prop_bowl-of-peas.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A white enamel bowl with a blue rim, half full of shelled green peas, empty pods heaped beside it.
+
+1395 · 1395_prop_folded-apron.png  (prop)
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
+    A plain blue cotton kitchen apron folded neatly into a square, ties tucked in.
+
+1396 · 1396_prop_koala-asleep.png  (prop)
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
+    The show's koala cameo: a small fluffy grey koala curled up FAST ASLEEP, eyes shut, paws tucked, perfectly content, sized to fit on a cabinet shelf. Never awake.
+
+1397 · 1397_art_thumb-ep3-dont-eat.png  (art)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing), the saved image 1029_prop_peach-ice-cream.png in the folder JOB 10 (make that job's item first if it is missing)
+    Thumbnail key art A: Typhoid Mary's proud, unimpressed face large on the right half, chin up, holding out a glass bowl of peach ice cream right at the viewer, sunlight glinting on it; behind her, faint and dark, a hint of a sick-room. Bold, high contrast, readable at phone size. Leave the LEFT THIRD empty for words.
+
+1398 · 1398_art_thumb-ep3-fork.png  (art)
+    Reference: the saved image 1015_model_typhoid-mary.png in the folder JOB 10 (make that job's item first if it is missing), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), the saved image 1003_bg_bowls-kitchen.png in the folder JOB 10 (make that job's item first if it is missing)
+    Thumbnail key art B: in the bowls club kitchen, Mary holding up a carving fork, fierce, on the left; on the right Beryl the kookaburra, beak clamped shut, eyes huge, about to burst out laughing. Leave the TOP THIRD empty for words.
+
+1399 · 1399_art_thumb-ep3-island.png  (art)
+    Reference: your saved image 1301 model sheet (older Mary)
+    Thumbnail key art C: older Mary (1301) small and alone at the window of her island cottage, the 1930s Manhattan skyline across grey water, sombre and beautiful. Leave the TOP THIRD empty for words.

@@ -1,0 +1,434 @@
+[
+ {
+  "n": 1910,
+  "who": "adadevoh",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Standing idle: calm, upright, hands loosely in her coat pockets, one slow blink, a small breath. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1911,
+  "who": "adadevoh",
+  "action": "talk-calm",
+  "view": "34R",
+  "loop": true,
+  "desc": "Talking loop: calm, quick, clear, one hand making small precise gestures at waist height, the other holding a pen. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1912,
+  "who": "adadevoh",
+  "action": "listen",
+  "view": "34R",
+  "loop": true,
+  "desc": "Listening loop: head slightly bowed toward someone on her right, arms folded loosely, a small thoughtful nod. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1913,
+  "who": "adadevoh",
+  "action": "walk",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "Walk cycle in place: one full stride, brisk and purposeful, coat tails swinging. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1914,
+  "who": "adadevoh",
+  "action": "hand-on-door",
+  "view": "back",
+  "loop": true,
+  "desc": "Seen FROM BEHIND: she stands in front of a closed door (do not draw the door) with one hand raised and laid flat on it at shoulder height; she doesn't move, only a slow breath in her shoulders and the coat settling. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1915,
+  "who": "adadevoh",
+  "action": "phone-firm",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Seated at an unseen desk in an office chair (draw the chair), receiver to her ear, courteous and immovable: listens, shakes her head very slightly once, answers. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1916,
+  "who": "adadevoh",
+  "action": "dial-calls",
+  "view": "34R-seated",
+  "loop": true,
+  "desc": "Seated in her office chair (draw it), working fast: lifts a receiver (draw it), dials with one finger on an unseen keypad, speaks briefly, puts it down, lifts it again. Urgent but calm. Loop. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1917,
+  "who": "adadevoh",
+  "action": "read-chart",
+  "view": "34R",
+  "loop": false,
+  "desc": "Holding a patient's clipboard chart (draw it, no readable writing), she reads, flips the top page, reads again, and goes very still; her eyes lift slowly from the page. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1918,
+  "who": "adadevoh",
+  "action": "read-result",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Seated in her office chair (draw it): takes a single printed page (draw it, lines only, no words) from someone to her right, reads it once, very still, then folds it neatly in half and sets it down. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1919,
+  "who": "adadevoh",
+  "action": "stop-palm",
+  "view": "34R",
+  "loop": false,
+  "desc": "Steps forward and raises one open palm, firm but polite, stopping people in front of her; then points down at a line on the floor. Holds. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1920,
+  "who": "adadevoh",
+  "action": "glove-on",
+  "view": "34R",
+  "loop": false,
+  "desc": "Pulls on a pair of blue disposable gloves (draw them), one then the other, snaps the cuff, flexes her fingers, eyes down on her hands. Wearing her plastic apron as in the costume sheet. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1921,
+  "who": "adadevoh",
+  "action": "gloves-off",
+  "view": "34R",
+  "loop": false,
+  "desc": "End of a long day: peels off her blue gloves (draw them) carefully inside out, one into the other, without touching the outside, and drops them into an unseen bin to her right. Tired, careful. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1922,
+  "who": "adadevoh",
+  "action": "check-sign",
+  "view": "34R",
+  "loop": false,
+  "desc": "Reaches up to a paper sign on an unseen door to her right, presses its tape corners flat one by one, and steps back to look at it. Quiet, thorough. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1923,
+  "who": "adadevoh",
+  "action": "kind-nod",
+  "view": "34R",
+  "loop": false,
+  "desc": "Tired at the end of the day, she notices someone small to her right watching her; she gives a tired, kind little nod and the smallest smile. Mouth closed. This is the last time we see her: warm and dignified. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1924,
+  "who": "adadevoh",
+  "action": "turn-back-to-door",
+  "view": "34R",
+  "loop": false,
+  "desc": "After a kind nod to someone on her right, she turns calmly back toward an unseen door on her left, one hand rising to rest on it. Ends facing away three-quarter. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1925,
+  "who": "adadevoh",
+  "action": "no",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, night: she looks steadily at the viewer, calm; in frames 6-7 she says one short word (mouth opens slightly: \"No.\"), then closes her mouth and holds the look, unmoved. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1926,
+  "who": "adadevoh",
+  "action": "goes-still",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: reading a chart (just below the frame), she asks a question, hears the answer, and goes very still; her eyes narrow very slightly as she understands; one slow blink; calm returns. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1927,
+  "who": "adadevoh",
+  "action": "phone-listen",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, a receiver at her ear (draw it): listening to someone important trying to persuade her; polite patience, a tiny breath out through the nose, eyes steady, not moved at all. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1928,
+  "who": "adadevoh",
+  "action": "tired-kind",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up, warm dusk light: tired at the end of the day, she looks down at someone small, her face softens into a tired, kind nod. Mouth closed. A real person who died in 2014: draw her exactly as in her model sheet, warm and dignified, never a caricature, never ill. White coat over professional clothes."
+ },
+ {
+  "n": 1929,
+  "who": "igonoh",
+  "action": "idle",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Ada Igonoh (1901) standing idle holding a clipboard to her chest, one blink. Loop."
+ },
+ {
+  "n": 1930,
+  "who": "igonoh",
+  "action": "report",
+  "view": "34R",
+  "loop": false,
+  "desc": "Dr Igonoh (1901) reports to someone on her right on the morning ward round: reading from her clipboard (draw it), looks up, worried, a small open-handed shrug. Mouth closed."
+ },
+ {
+  "n": 1931,
+  "who": "igonoh",
+  "action": "talk",
+  "view": "34R",
+  "loop": true,
+  "desc": "Dr Igonoh (1901) talking loop, careful and a little worried, one hand moving. Mouth closed."
+ },
+ {
+  "n": 1932,
+  "who": "igonoh",
+  "action": "doubt",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Dr Igonoh (1901) looks at a chart below frame, then up at the viewer with a worried frown: it isn't working. Mouth closed."
+ },
+ {
+  "n": 1933,
+  "who": "worker",
+  "action": "carry-timber",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The maintenance worker (1902) walks in place carrying a long wooden plank (draw it) on his shoulder, steady."
+ },
+ {
+  "n": 1934,
+  "who": "worker",
+  "action": "nail-barricade",
+  "view": "34R",
+  "loop": true,
+  "desc": "The maintenance worker (1902) hammers a nail into an unseen upright timber at chest height: three firm strokes with a claw hammer (draw it), checks it, takes another nail from his lips. Mouth closed. Loop."
+ },
+ {
+  "n": 1935,
+  "who": "des",
+  "action": "hold-timber",
+  "view": "34R",
+  "loop": true,
+  "desc": "Des holds a long timber plank (draw it) steady at chest height with both hands, braced, jaw set, without being asked, while someone hammers on his right; small judders on each hammer stroke. Loop."
+ },
+ {
+  "n": 1936,
+  "who": "des",
+  "action": "hinge-search",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des runs his fingertips down the edge of an unseen glass sliding door to his right looking for hinges, bends to check low, straightens up, deeply troubled: there are none."
+ },
+ {
+  "n": 1937,
+  "who": "des",
+  "action": "hammer-still",
+  "view": "34R",
+  "loop": false,
+  "desc": "Des stands holding a hammer (draw it) lowered at his side, very still, looking at a door on his right; a slow understanding nod (\"That's what a door's for\"). Mouth closed."
+ },
+ {
+  "n": 1938,
+  "who": "jayden",
+  "action": "lower-hat",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden reaches up gently to someone taller on his right and lowers a hat away from that person's face (draw only Jayden and the hat brim in his hand), kind, a small reassuring look."
+ },
+ {
+  "n": 1939,
+  "who": "jayden",
+  "action": "read-newspaper",
+  "view": "34R-seated",
+  "loop": false,
+  "desc": "Jayden sitting on an airport seat (draw the seat) reading a folded newspaper (draw it, columns of grey lines, no words), turns a page, stops, lowers it thoughtfully."
+ },
+ {
+  "n": 1940,
+  "who": "jayden",
+  "action": "kettle",
+  "view": "34R",
+  "loop": false,
+  "desc": "Jayden fills an electric kettle (draw it, no brand) at a tap, sets it down to his right and flicks it on, then, without quite deciding to, takes two mugs (draw them) down from an unseen shelf and sets them side by side."
+ },
+ {
+  "n": 1941,
+  "who": "jayden",
+  "action": "mum-face",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden watching a doctor make a decision off-screen to his right; his eyes widen slightly, then soften with quiet recognition (\"my mum does that face\"). Mouth closed."
+ },
+ {
+  "n": 1942,
+  "who": "jayden",
+  "action": "shes-the-door",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up: Jayden looking out of a window at a huge city, the light on his face; his jaw tightens, he swallows, quiet and moved. Mouth closed."
+ },
+ {
+  "n": 1943,
+  "who": "beryl",
+  "action": "fly-thank-you",
+  "view": "34R-fly",
+  "loop": false,
+  "desc": "Beryl flying through a doorway: mid-flight she bobs her head in a quick polite little bow to the door as she passes (\"thank you\"), then flies on."
+ },
+ {
+  "n": 1944,
+  "who": "beryl",
+  "action": "perch-still",
+  "view": "34R-perch",
+  "loop": true,
+  "desc": "Beryl perched on a doorframe, very still and quiet, feathers smooth and flat, eyes lowered; only a tiny breath. No laugh. Loop."
+ },
+ {
+  "n": 1945,
+  "who": "mate",
+  "action": "ask-carefully",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate holds her notebook to her chest with both hands and leans down a little toward someone to her right, eyes very careful and serious, leaves held still: asking an important question."
+ },
+ {
+  "n": 1946,
+  "who": "mate",
+  "action": "rub-branch",
+  "view": "34R",
+  "loop": false,
+  "desc": "Mate rubs her own arm-branch with her other hand, absent-mindedly, and glances down at one leaf that has a small brown spot; then lifts her eyes, polite, as if nothing is wrong."
+ },
+ {
+  "n": 1947,
+  "who": "mate",
+  "action": "flower-closes",
+  "view": "closeup",
+  "loop": false,
+  "desc": "Close-up of Mate's eyes and canopy: her single open white blossom closes very slowly, petal by petal, while her eyes stay on someone off-screen to her right. Very quiet."
+ },
+ {
+  "n": 1948,
+  "who": "craig",
+  "action": "wedge-in-tin",
+  "view": "34R",
+  "loop": false,
+  "desc": "Craig sitting with his mint tin open (draw it) holds a small wooden wedge (draw it) in his paw, looks at it for a long moment, places it in the tin, closes the lid (click)."
+ },
+ {
+  "n": 1949,
+  "who": "patient",
+  "action": "helped-to-car",
+  "view": "back",
+  "loop": true,
+  "desc": "Seen FROM BEHIND only, at a distance: the patient (1904, back view only, never his face) leans on a protocol officer in a dark suit (1905) and the two walk slowly away to the right, as if toward a car. Walk in place."
+ },
+ {
+  "n": 1950,
+  "who": "patient",
+  "action": "shadow-under-door",
+  "view": "wide",
+  "loop": true,
+  "desc": "ONLY the shadow shapes of the patient (1904) as they fall through the gap under a closed door: a thin flat strip of warm light, and the dark shadows of two feet shifting, pacing a step, stopping. Draw just the light strip and shadows on transparent. Loop."
+ },
+ {
+  "n": 1951,
+  "who": "nurse",
+  "action": "carry-sample",
+  "view": "34R-walk",
+  "loop": true,
+  "desc": "The young male nurse (1905) in blue gloves walks in place carrying a small sealed sample tube in a clear plastic bag (draw it) held carefully away from his body."
+ },
+ {
+  "n": 1952,
+  "who": "colleague",
+  "action": "bring-printout",
+  "view": "34R",
+  "loop": false,
+  "desc": "The doctor colleague (1905) walks in from the left holding a single printed page (draw it, no words), stops, and holds it out to someone seated on his right, grave."
+ },
+ {
+  "n": 1953,
+  "who": "group",
+  "action": "travellers-pass",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group of airport travellers (the extras sheet 1906) walking past in place in a loose line, wheelie bags rolling, one checking a phone. Loop."
+ },
+ {
+  "n": 1954,
+  "who": "group",
+  "action": "tracers-door",
+  "view": "wide",
+  "loop": false,
+  "desc": "Group: two contact tracers (1903) at an unseen front door on their right: one knocks, waits, then raises the infrared thermometer (draw it) toward someone's forehead at the door; the other writes on a clipboard (draw it)."
+ },
+ {
+  "n": 1955,
+  "who": "tracer",
+  "action": "temp-check",
+  "view": "34R",
+  "loop": false,
+  "desc": "The young woman tracer (1903) raises a handheld infrared thermometer (draw it) and points it carefully at the forehead of someone unseen on her right, reads it, smiles kindly, lowers it."
+ },
+ {
+  "n": 1956,
+  "who": "tracer",
+  "action": "okada-ride",
+  "view": "34R-ride",
+  "loop": true,
+  "desc": "The okada rider (1903) riding a small motorbike (draw a plain unbranded motorbike) with a tracer in a vest sitting behind him, in place, wind in their clothes. Loop."
+ },
+ {
+  "n": 1957,
+  "who": "group",
+  "action": "ops-room-phones",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group of three responders at desks in an operations room (draw the desks and phones simply): one on a phone, one typing, one standing to pin a card onto an unseen wall. Busy, focused. Loop."
+ },
+ {
+  "n": 1958,
+  "who": "group",
+  "action": "street-life",
+  "view": "wide",
+  "loop": true,
+  "desc": "Group of ordinary Lagosians (the extras sheet 1906) going about their day, in place: the water seller walks with his tray on his head, the two school children skip past, the market trader waves. Bright and ordinary. Loop."
+ },
+ {
+  "n": 1959,
+  "who": "group",
+  "action": "crew-at-window",
+  "view": "back",
+  "loop": true,
+  "desc": "Group: the whole crew seen FROM BEHIND, standing at an unseen window looking out at a city: Des, Mate, Jayden, Craig sitting, Beryl on Jayden's shoulder; very still, a small breath, Des slowly takes off his hat. Loop."
+ },
+ {
+  "n": 1960,
+  "who": "group",
+  "action": "crew-doorway-still",
+  "view": "back",
+  "loop": true,
+  "desc": "Group: the whole crew from behind, standing in a doorway looking into an empty room (not drawn), nobody stepping in; Des holds his hat in both hands; Mate's leaves hang; Beryl perched on Jayden's shoulder; Craig sitting. Silent, almost still. Loop."
+ },
+ {
+  "n": 1961,
+  "who": "ebola",
+  "action": "thread-drift",
+  "view": "34R",
+  "loop": true,
+  "desc": "The Ebola virus (exactly as its REFERENCE model sheet: a long pale thread curled like a shepherd's crook) drifting slowly through liquid, curling and uncurling, silent and eerie. Loop. Restrained, not silly."
+ },
+ {
+  "n": 1962,
+  "who": "ebola",
+  "action": "slip-inside",
+  "view": "34R",
+  "loop": false,
+  "desc": "The Ebola thread (REFERENCE) glides up to a big round guard cell (a macrophage as in the immune-cast REFERENCE), touches its surface, and slips smoothly inside it until it vanishes. Quiet, unsettling."
+ },
+ {
+  "n": 1963,
+  "who": "macrophage",
+  "action": "go-quiet",
+  "view": "34R",
+  "loop": false,
+  "desc": "A macrophage guard cell (as in the immune-cast REFERENCE) on alert, looking around; something hidden inside it makes it falter: its eyes go glassy and heavy-lidded, its colour dulls, it sags and goes quiet. Not gruesome."
+ }
+]

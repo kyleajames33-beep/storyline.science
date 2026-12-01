@@ -51,31 +51,31 @@ PROP / FOREGROUND RULES:
 THE LIST
 
 1601 · 1601_model_leeuwenhoek.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Antonie van Leeuwenhoek, Delft, 1683, aged 51: a Dutch cloth merchant (draper) and self-taught microscope maker. A long curled brown periwig falling past his shoulders, a broad kind face with a strong nose, small moustache, bright intense curious eyes, a plain dark brown coat with a white linen band collar, dark breeches and stockings, buckled shoes. He holds one of his tiny microscopes: a brass plate the size of a thumb with a bead-sized lens. Patient, delighted by everything. Expressions: delighted wonder; peering one-eyed; warm laugh; polite puzzlement.
 
 1602 · 1602_model_lister.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Joseph Lister, Glasgow, 1865, aged 38: a quiet, serious young surgeon. Dark hair, long side-whiskers (mutton chops) but no beard on his chin, a calm thoughtful face, a dark frock coat that is CLEAN, a white shirt and dark cravat, sleeves later rolled up for work. Gentle, precise, determined. Expressions: quiet focus; gentle reassurance; polite disagreement; small relieved smile.
 
 1603 · 1603_model_james-greenlees.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     James Greenlees, Glasgow, 1865, aged 11 (a real boy): a working-class Scottish boy with freckles, a mop of ginger-brown hair, a too-big grey flannel shirt with the sleeves rolled, braces, patched trousers (the left trouser leg cut away around a clean white bandage and wooden splint on his left lower leg; no wound ever shown). Turnaround standing with a wooden crutch under his right arm; plus he will mostly be drawn in a hospital bed. Expressions: scared; brave; laughing out loud; shy grin.
 
 1604 · 1604_model_boyd.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Mr Boyd (an invented character), a senior Glasgow surgeon, 1865, about 60: big, barrel-chested, red-faced, bushy grey whiskers, very proud of himself. He wears an old black surgical frock coat stiff and darkened with brown stains down the front (old, dried, not red, not gory: a 'badge of honour'), a waistcoat, a watch chain. Pompous but not a monster, just certain. Expressions: proud lecturing; scoffing; sniffing suspiciously; baffled.
 
 1605 · 1605_model_old-delft-man.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     An old man of Delft, 1683 (invented lines): about 80, skinny, bald with wisps of white hair, a big proud gappy grin with a few long yellowed teeth, a patched old-fashioned coat and a wide-brimmed hat, a pewter cup of wine in one hand. Cheerful and very pleased with himself. Expressions: proud grin; mouth wide open for inspection; chuckling; puzzled.
 
 1606 · 1606_model_animalcules.png  (model)
-    Reference: the saved image 1101_model_strep.png in the JOB 11 folder (a copy is in this folder as REFERENCE – 1101_model_strep.png)
+    Reference: the saved image 1101_model_strep.png in the folder JOB 11 (make that job's item first if it is missing)
     Science-beat cast: Leeuwenhoek's 'animalcules', the bacteria in tooth plaque, on one sheet: (1) a short ROD-shaped bacterium; (2) a SPIRAL corkscrew bacterium; (3) a round BEAD bacterium (coccus) and a little chain of three beads. All glossy, translucent, in soft pinks, lilacs and pale greens, with small cheerful faces: merry, bouncy and sweet in Delft. Show each shape from the side and front, plus two expressions each: merry and dancing; then sly and greedy (the same germs in a wound). Scientifically shaped.
 
 1607 · 1607_model_glasgow-extras.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, your saved image 1604 model sheet (Mr Boyd)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), your saved image 1604 model sheet (Mr Boyd)
     Glasgow Royal Infirmary, 1865, extras on one sheet (front and three-quarter right only, one neutral expression each): (1) and (2) two hospital porters in shirtsleeves, waistcoats and flat caps, sturdy; (3) a ward nurse in a long dark dress, white apron and white cap; (4) and (5) two young medical students in frock coats, one tall and gangly, one short and eager, with notebooks. Smoky, working Glasgow, never caricatures.
 
 1608 · 1608_leeuwenhoek_closeup_mouths.png  (mouths)
@@ -239,55 +239,55 @@ THE LIST
     A cluster of sly animalcules (1606) is hit by a wave of clear amber liquid from the left: they wobble, crumple, their outlines going wrinkled and grey, and drift still. Not gory, more like deflating balloons.
 
 1648 · 1648_des_34R_lens-peer_12f.png  (motion)
-    Reference: REFERENCE – des-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
     Des (reference) holds a tiny brass microscope plate right up to one eye, other eye screwed shut, tongue poking out in concentration, then grins hugely ('They're having a lovely time').
 
 1649 · 1649_des_34R_sniff-coat_12f.png  (motion)
-    Reference: REFERENCE – des-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
     Des leans toward a big man's coat on his right (not drawn), takes a long connoisseur's sniff, then takes his hat off and holds it to his chest in reverent respect ('Now that is a smell').
 
 1650 · 1650_mate_34R_sign-paper_12f.png  (motion)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate (reference) bends over a sheet of paper at waist height on her right and signs it carefully with a quill held in her twiggy fingers, then straightens, leaves lifting with pride.
 
 1651 · 1651_mate_34R_reach-stop_12f.png  (motion)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate reaches her twiggy hand toward a control panel on her right (not drawn), stops a finger's width away, freezes, then slowly pulls her hand back and hides it behind her, eyes darting.
 
 1652 · 1652_mate_closeup_brochure-slip_12f.png  (closeup)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate close-up (no mouth: eyes and leaves only): she starts explaining something technical with total confidence, her eyes bright, then freezes mid-thought, her leaves stiffen, her eyes slide sideways, then she blinks innocently.
 
 1653 · 1653_mate_closeup_not-merry_12f.png  (closeup)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate close-up: she watches something terrible through a zoom; her bright happy eyes slowly darken and narrow, her leaves droop one by one, a dawning horrified understanding.
 
 1654 · 1654_craig_closeup_look-away_12f.png  (closeup)
-    Reference: REFERENCE – craig-2d-clean.png
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
     Craig close-up (gold glasses on his head, never on his eyes): he holds someone's gaze steadily on his right for a long beat, then is the first to look away, slowly, chewing on nothing.
 
 1655 · 1655_craig_34R_paw-print_12f.png  (motion)
-    Reference: REFERENCE – craig-2d-clean.png
+    Reference: REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
     Craig (reference) waddles up to a sheet of paper on a low table at his right, presses one muddy front paw firmly onto it beside a signature, lifts it, inspects his print, satisfied.
 
 1656 · 1656_jayden_34R_scrape-tooth-squint_12f.png  (motion)
-    Reference: REFERENCE – jayden-2d.png
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Jayden scrapes a front tooth with his fingernail, holds the fingernail up to the light, squints at it closely, frowns, slowly lowers it, disturbed.
 
 1657 · 1657_jayden_34R_brush-teeth_12f.png  (motion) [LOOP]
-    Reference: REFERENCE – jayden-2d.png
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Jayden brushing his teeth hard and fast with a plain toothbrush (no brand), foam at the corners of his mouth, eyes wide with grim determination. Loop.
 
 1658 · 1658_beryl_34R-perch_breathless-arrive_12f.png  (motion)
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl (reference) lands on a perch out of breath, chest heaving, crest askew, opens her beak to deliver a message, stops, looks blank, and her crest droops ('I've lost it. Sorry').
 
 1659 · 1659_beryl_34R-perch_bedhead-sorry_12f.png  (motion) [LOOP]
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl perched on the iron rail of a bedhead, bobbing anxious little apologetic bows toward someone on her right, wings fidgeting. Loop.
 
 1660 · 1660_bg_delft-shop.png  (bg)
-    Reference: REFERENCE – ward.jpg
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
     Leeuwenhoek's draper's shop, Delft, 1683: a tidy Dutch Golden Age interior with black-and-white tiled floor, shelves of folded cloth bolts in rich colours, a counter, a tall leaded window onto a canal with soft golden afternoon light pouring in from the left, a workbench under the window covered with tiny brass microscopes, glass beads and tools. Quiet, warm, Vermeer-like calm. Clear floor in the lower middle.
 
 1661 · 1661_bg_delft-shop-bench-closeup.png  (bg)
@@ -303,15 +303,15 @@ THE LIST
     A Delft canal street, 1683: tall narrow brick houses with stepped gables, a tree-lined canal with a small arched bridge, cobbles, a church tower in the distance, warm late-afternoon sun from the left. Clean, calm and golden.
 
 1664 · 1664_bg_glasgow-street-rain.png  (bg)
-    Reference: REFERENCE – ward.jpg
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
     A Glasgow street outside the Royal Infirmary, August 1865, at night: wet cobbles, a heavy wooden cart tipped on its side by the kerb, a gas lamp the only light, sooty stone buildings, rain slanting. Dramatic and grim but not violent.
 
 1665 · 1665_bg_glasgow-corridor-night.png  (bg)
-    Reference: REFERENCE – ward.jpg
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
     Glasgow Royal Infirmary, 1865: a long stone corridor at night with gas lamps on the walls, wet footprints, a heavy door at the far end, smoky air. One warm gas lamp is the motivated light. Clear floor in the lower middle.
 
 1666 · 1666_bg_glasgow-ward.png  (bg)
-    Reference: REFERENCE – ward.jpg
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
     Glasgow Royal Infirmary surgical ward, 1865: a long room with rows of narrow iron beds with grey blankets (empty), tall sooty windows, gas lamps, a coal stove, smoky brown haze. Same painterly style as the reference ward but grimier and Scottish industrial. Clear floor in the lower middle.
 
 1667 · 1667_bg_glasgow-ward-bedside.png  (bg)
@@ -323,7 +323,7 @@ THE LIST
     The same bedside angle as 1667 but weeks later on a clear morning: sunlight through the window, the haze gone, the blanket folded back, a wooden crutch leaning against the bed. Hopeful.
 
 1669 · 1669_bg_glasgow-theatre.png  (bg)
-    Reference: REFERENCE – ward.jpg
+    Reference: REFERENCE – ward.jpg (in the folder '0 · Shared references')
     Glasgow operating theatre, 1865: a steep horseshoe of wooden standing tiers with rails rising high on three sides, a plain wooden operating table in the middle on a sawdust floor, a big skylight above as the one light source, gas lamps, smoky air. Empty of people. Dramatic.
 
 1670 · 1670_bg_glasgow-theatre-reverse.png  (bg)
@@ -335,31 +335,31 @@ THE LIST
     A close view of a side table in the 1865 operating theatre: a china dish, folded white lint, a brown glass bottle, rolled bandages, a basin of water, all neat. Skylight from above. No blades, no blood.
 
 1672 · 1672_bg_shed-open-split.png  (bg)
-    Reference: REFERENCE – shed-open.jpg
+    Reference: REFERENCE – shed-open.jpg (in the folder '0 · Shared references')
     Des's shed with the pod door open, exactly the framing of the reference, but the doorway is split straight down the middle by a sharp shimmering line: the LEFT half of the doorway shows warm gold Delft canal light, the RIGHT half shows smoky dark-blue Glasgow gaslight and rain. Two hinges on the door.
 
 1673 · 1673_bg_pod-interior-two-doors.png  (bg)
-    Reference: the saved image 715_bg_pod-interior.png in the JOB 07 folder (a copy is in this folder as REFERENCE – 715_bg_pod-interior.png)
+    Reference: the saved image 715_bg_pod-interior.png in the folder JOB 07 (make that job's item first if it is missing)
     The pod interior from the JOB 07 reference, exactly the same place, but now there are TWO round doors side by side on the far wall: the left glowing gold (Delft), the right glowing smoky blue (Glasgow), with a cranky second hinge on the frame between them. Clear floor in the lower middle.
 
 1674 · 1674_bg_pod-door-hinges-closeup.png  (bg)
-    Reference: REFERENCE – pod-door-fixed-closeup.jpg
+    Reference: REFERENCE – pod-door-fixed-closeup.jpg (in the folder '0 · Shared references')
     A close-up of the pod door's frame with two hinges, one old and one shiny new and badly fitted, a gap of light leaking between them, Des's tool marks. Same door as in the reference.
 
 1675 · 1675_bg_shed-hinge-nail.png  (bg)
-    Reference: REFERENCE – shed.jpg
+    Reference: REFERENCE – shed.jpg (in the folder '0 · Shared references')
     Inside Des's shed: a close view of a corrugated-iron wall with a single nail, empty, beside a pegboard of tools, dusty afternoon light through a gap in the iron. (A hinge will be hung on the nail later.)
 
 1676 · 1676_bg_micro-lens-view.png  (bg)
-    Reference: REFERENCE – micro-bloodstream.jpg
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
     POINT OF VIEW through Leeuwenhoek's tiny bead lens: a round glowing circle of watery light in the middle of a dark brass surround, soft-focus edges, a clear drop of liquid inside (empty, the germs are added later).
 
 1677 · 1677_bg_micro-plaque.png  (bg)
-    Reference: REFERENCE – micro-bloodstream.jpg
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
     Science-beat world: the surface of a human tooth seen tiny: a smooth white enamel cliff on one side, and over the ground a soft white-yellow landscape of plaque like snow drifts and sticky foam, with nooks and tunnels. Warm, bright, more funny than gross. No germs drawn.
 
 1678 · 1678_bg_micro-wound.png  (bg)
-    Reference: REFERENCE – micro-bloodstream.jpg
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references')
     Science-beat world: inside a dressing on a wound, seen tiny and abstract: giant white lint fibres like ropes overhead, a warm pink soft ground below (no blood, no gore), damp and dim. Ominous but gentle. No germs drawn.
 
 1679 · 1679_bg_micro-wound-carbolic.png  (bg)
@@ -395,7 +395,7 @@ THE LIST
     A sheet of 1680s paper with lines of brown ink handwriting shapes (no readable letters), several flourished squiggle signatures at the bottom, a small twiggy scrawl, and a muddy wombat paw print beside it.
 
 1687 · 1687_prop_glass-bead.png  (prop)
-    Reference: REFERENCE – mint-tin-open.png
+    Reference: REFERENCE – mint-tin-open.png (in the folder '0 · Shared references')
     Craig's treasure: a tiny clear glass bead, a failed lens from Leeuwenhoek's reject dish, catching the light like a drop of water.
 
 1688 · 1688_prop_pewter-cup.png  (prop)
@@ -419,15 +419,15 @@ THE LIST
     A plain wooden 1860s crutch with a padded leather top.
 
 1693 · 1693_prop_second-hinge.png  (prop)
-    Reference: REFERENCE – old-hinge.png
+    Reference: REFERENCE – old-hinge.png (in the folder '0 · Shared references')
     Des's second hinge: a shiny new steel door hinge, a bit too big, with two bent screws still in it. Same drawing style as the reference hinge.
 
 1694 · 1694_prop_toothbrush.png  (prop)
-    Reference: REFERENCE – jayden-2d.png
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Jayden's ordinary plastic toothbrush, blue, a blob of white toothpaste, no brand or text.
 
 1695 · 1695_prop_koala-split.png  (prop)
-    Reference: REFERENCE – gumbowie.jpg
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
     Season cameo: a koala fast asleep lying across a shimmering vertical split line, its top half lit warm gold (Delft) and its bottom half lit cool smoky blue (Glasgow), eyes shut, peaceful. Never awake.
 
 1696 · 1696_art_thumb-ep6-in-his-teeth.png  (art)
@@ -435,9 +435,9 @@ THE LIST
     Thumbnail A: Leeuwenhoek's eye huge behind his tiny brass microscope filling the right half, a swarm of merry animalcules (1606) reflected glowing in his eye. Leave the LEFT THIRD empty for words.
 
 1697 · 1697_art_thumb-ep6-two-halves.png  (art)
-    Reference: your saved image 1601 model sheet (Leeuwenhoek), your saved image 1604 model sheet (Mr Boyd), your saved image 1603 model sheet (James Greenlees), REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, REFERENCE – mate-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
+    Reference: your saved image 1601 model sheet (Leeuwenhoek), your saved image 1604 model sheet (Mr Boyd), your saved image 1603 model sheet (James Greenlees), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), REFERENCE – mate-2d.png (in the folder '0 · Shared references'), REFERENCE – beryl-2d.png (in the folder '0 · Shared references'), REFERENCE – craig-2d-clean.png (in the folder '0 · Shared references')
     Thumbnail B: the screen split down the middle: left, golden calm Delft with Mate and Craig beside Leeuwenhoek at his lens; right, smoky Glasgow with Des, Jayden and Beryl beside a scared boy in an iron bed and the proud stained-coat surgeon. Beryl mid-flight across the split line. Leave the TOP THIRD empty for words.
 
 1698 · 1698_art_thumb-ep6-proud-coat.png  (art)
-    Reference: your saved image 1604 model sheet (Mr Boyd), REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: your saved image 1604 model sheet (Mr Boyd), REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Thumbnail C (Shorts): Mr Boyd beaming with pride, puffing out his stained surgical coat, Des beside him sniffing it with his hat to his chest in reverence, Jayden behind them looking at the camera in disbelief. Leave the TOP THIRD empty for words.

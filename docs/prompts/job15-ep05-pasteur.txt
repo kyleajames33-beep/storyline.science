@@ -51,35 +51,35 @@ PROP / FOREGROUND RULES:
 THE LIST
 
 1501 · 1501_model_roux.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Dr Émile Roux, 1881, aged 27: Pasteur's young assistant, a doctor. Thin and wiry, pale, a dark pointed beard and dark hair combed back, serious dark eyes, a plain dark suit with black sleeve protectors over the cuffs and a long grey linen lab apron. Loyal, clever, quietly carries the blame. Expressions: focused; worried; taking a telling-off in silence; a rare tired laugh.
 
 1502 · 1502_model_chamberland.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Charles Chamberland, 1881, aged 29: Pasteur's other assistant, a physicist-chemist. Rounder and softer than Roux, round wire spectacles, a neat short brown beard and moustache, dark waistcoat with sleeves rolled, a grey lab apron, careful and calm. Expressions: careful concentration; a meaningful sideways look; mild alarm; polite smile.
 
 1503 · 1503_model_rossignol.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Hippolyte Rossignol, 1881, about 50: the jolly, sceptical country vet from Melun who set up the public challenge. Stout and pink-cheeked, bushy grey mutton-chop whiskers, a big tall black top hat (it matters: he takes it off at the end), a country frock coat a size too tight, a watch chain, muddy boots, a leather vet's bag. Cheerful, loud, likes a bet, honest when he loses. Expressions: booming laugh; smug 'we'll see'; stunned; sincere and humbled, hat to his chest.
 
 1504 · 1504_model_agathe.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Agathe (invented), a small scruffy French ewe, 1881, the only sheep in the story who acts. Cream-white wool that sticks out in tufts, a slightly lopsided fringe of wool over her eyes, a pale grey face, big dark expressive eyes with a long unblinking stare, small ears that stick out sideways. A realistic sheep body (four legs, hooves) drawn in our cartoon style, about knee-high to Des. Turnaround: front, three-quarter right, side right, back. Head close-ups: blank stare; curious head tilt; chewing contentedly; and her head turned to show a NEAT ROUND HOLE punched in her right ear (no blood, just a clean small hole like an earring hole).
 
 1505 · 1505_model_pouilly-animals.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, your saved image 1504 model sheet (Agathe the sheep)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), your saved image 1504 model sheet (Agathe the sheep)
     The other animals of the 1881 trial, on one sheet (front and three-quarter right only, one neutral expression each): (1) an ordinary flock ewe, same breed and style as Agathe but plainer, less scruffy, no personality (she will be drawn many times in the flock); (2) a brown-and-white French farm cow; (3) a small brown nanny goat with short horns. Calm, healthy, realistic animal proportions in our cartoon style.
 
 1506 · 1506_model_small-parts-1881.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Three small parts on one sheet (front and three-quarter right, two expressions each): (1) THE JOURNALIST, 1881, a thin eager English newspaper reporter in a checked suit, a slightly battered top hat, a pencil behind his ear and a small notebook, expressions: gossipy whisper; scribbling fast. (2) THE TRANSLATOR, Geneva 1882, a nervous young man with spectacles and a neat moustache in a black tailcoat and white tie, a sheaf of papers, expressions: whispering; horrified 'did I say that?'. (3) THE HISTORIAN, 1970s, a scholar in a brown corduroy jacket and knitted vest, white cotton archive gloves; draw him ONLY from behind and from three-quarter behind (back of head, no face, no likeness of any real person), expressions replaced by two hand poses: gloved hands opening a book; gloved finger on a line.
 
 1507 · 1507_model_crowd-1881.png  (model)
-    Reference: REFERENCE – des-2d.png, REFERENCE – jayden-2d.png, the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references'), REFERENCE – jayden-2d.png (in the folder '0 · Shared references'), the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     The crowd at Pouilly-le-Fort, 2 June 1881, as a design sheet of six people standing in a row (front and three-quarter right only, one neutral expression each): a French farmer in a blue smock and flat cap; a country vet in a brown coat; a politician in a black frock coat and a tall top hat; a doctor with a grey beard and a top hat; a well-dressed lady in an 1880s bustle dress and small hat; a farm boy in a smock. Mostly men in dark coats and top hats, a forest of hats. Varied, characterful, never mean caricatures.
 
 1508 · 1508_pasteur_closeup_mouths.png  (mouths)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Mouth chart for Louis Pasteur (the JOB 12 model sheet REFERENCE): square greying beard, so the mouth shapes show clearly through the moustache and beard. Calm, proud face.
 
 1509 · 1509_roux_closeup_mouths.png  (mouths)
@@ -95,63 +95,63 @@ THE LIST
     Mouth chart for the journalist (your saved 1506 model sheet, character 1): eager, gossipy face, battered top hat on.
 
 1512 · 1512_pasteur_34R_idle_12f.png  (motion) [LOOP]
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Louis Pasteur (JOB 12 model sheet REFERENCE) standing idle with his walking cane in his right hand, a slight lean to his weaker left side, breathing, a small blink, eyes alert. Loop.
 
 1513 · 1513_pasteur_34R-walk_limp-walk_12f.png  (motion) [LOOP]
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur walking in place with a limp: his left leg a little stiff and dragging slightly, his weight leaning on the cane in his right hand, chin up, determined. A full walk cycle on a treadmill. Loop.
 
 1514 · 1514_pasteur_back_limp-walk-away_12f.png  (motion) [LOOP]
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur seen from BEHIND, walking away from the camera in place with his limp (left leg stiff, cane in his right hand), frock coat tails swinging, shoulders set. The cold-open shot: a lone man walking toward a crowd. Loop.
 
 1515 · 1515_pasteur_34R_talk-gesture_12f.png  (motion) [LOOP]
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur talking loop: precise, lecturing, his right hand making small sharp gestures with one finger raised, the cane hooked over his left forearm. Mouth closed. Loop.
 
 1516 · 1516_pasteur_34R_refuse-handshake_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Someone offers a hand from the right (do not draw it). Pasteur looks down at it as if it were a dead rat, leans back a little in distaste, then after a beat stiffly offers his ELBOW instead, holding it out sideways, eyebrows raised.
 
 1517 · 1517_pasteur_34R_tilt-flask_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png), the saved image 1217_prop_swan-neck-flask.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1217_prop_swan-neck-flask.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1217_prop_swan-neck-flask.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur holds a glass swan-neck flask (the JOB 12 flask prop, clear broth inside) up at chest height in both hands, then slowly tilts it so the broth runs up into the bend of the S-shaped neck, then rights it and watches it closely.
 
 1518 · 1518_pasteur_34R_fume_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur reading an insult: his face darkens, his beard bristles, he grips his cane hard, puffs up and turns pink, then snorts and turns his head away in a huff.
 
 1519 · 1519_pasteur_34R_announce_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur raises his right index finger high like a showman making a grand announcement, chest out, chin up ('What worked in the laboratory will work on fifty sheep'), then lowers it with a satisfied nod.
 
 1520 · 1520_pasteur_34R_write-lock-drawer_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur at an unseen desk at waist height to his right: he snaps a small leather notebook shut, slides it into a drawer, pushes the drawer closed, turns a small key, and slips the key into his waistcoat pocket, glancing over his shoulder.
 
 1521 · 1521_pasteur_34R_telegram-read_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur at night unfolds a small paper telegram in both hands, reads it, and goes pale and still; his hands begin to tremble slightly; his eyes widen with dread.
 
 1522 · 1522_pasteur_34R_blame-roux_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur rounds on someone to his right: he jabs the folded telegram toward them, face furious and frightened ('If one of those sheep dies, it is your vaccine, not mine'), then turns away stiffly.
 
 1523 · 1523_pasteur_34R_laugh-into-sleeve_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur, tense and grim, tries hard not to laugh: his shoulders twitch, then he laughs once into his raised sleeve, hiding his mouth behind his forearm, eyes crinkling, then lowers it and composes himself, a little warmer.
 
 1524 · 1524_pasteur_34R_microscope_12f.png  (motion) [LOOP]
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur seated on an unseen stool, bent over a brass microscope on an unseen bench in front of him to the right, one eye at the eyepiece, his right hand slowly turning the focus knob. Absorbed. Loop.
 
 1525 · 1525_pasteur_34R_acknowledge-crowd_12f.png  (motion)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur in triumph but restrained: he stops, lifts his cane a little in acknowledgement to an applauding crowd on his right, gives one small proud bow of the head, eyes shining.
 
 1526 · 1526_pasteur_closeup_right-too-early_12f.png  (closeup)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur close-up, Scene 3: he hears about Semmelweis. Starts brisk and dismissive, then stops; his eyes go distant and soft; a long pause; he looks down, quieter, sad ('Then he was right too early. It is the worst thing to be'). Mouth closed.
 
 1527 · 1527_roux_34R_idle_12f.png  (motion) [LOOP]
@@ -231,15 +231,15 @@ THE LIST
     A wide row of five ordinary flock ewes (your saved 1505 sheet, the plain ewe) standing in a loose line, all chewing at slightly different rhythms, one ear flick here, one head lift there. No Agathe. Loop.
 
 1546 · 1546_koch_34R_microscope_12f.png  (motion) [LOOP]
-    Reference: the saved image 1202_model_koch.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1202_model_koch.png)
+    Reference: the saved image 1202_model_koch.png in the folder JOB 12 (make that job's item first if it is missing)
     Robert Koch (JOB 12 model sheet REFERENCE) seated at an unseen bench, bent to a brass microscope in front of him to the right, adjusting the focus with precise fingers, a tiny satisfied twitch of his beard. Loop.
 
 1547 · 1547_koch_34R_write-angry_12f.png  (motion)
-    Reference: the saved image 1202_model_koch.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1202_model_koch.png)
+    Reference: the saved image 1202_model_koch.png in the folder JOB 12 (make that job's item first if it is missing)
     Koch seated at an unseen desk writing a reply at speed with a dip pen, scratching hard, dipping the pen, writing again, then stabbing a full stop. Cold fury.
 
 1548 · 1548_koch_closeup_outrage_12f.png  (closeup)
-    Reference: the saved image 1202_model_koch.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1202_model_koch.png)
+    Reference: the saved image 1202_model_koch.png in the folder JOB 12 (make that job's item first if it is missing)
     Koch close-up, Geneva 1882: he hears a translated word; his eyes narrow behind his spectacles, his face slowly goes from pale to red to deep purple, his beard bristles, his nostrils flare. Mouth closed.
 
 1549 · 1549_journalist_34R_scribble_12f.png  (motion) [LOOP]
@@ -271,107 +271,107 @@ THE LIST
     Wide shot of the crowd along a fence, waist up, looking solemnly toward the right: hats come off one by one from left to right, a slow wave of bared heads, faces grave and amazed.
 
 1556 · 1556_des_34R_offer-hand-wipe_12f.png  (motion)
-    Reference: REFERENCE – des-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
     Des holds out his right hand for a hearty handshake to someone on his right, grinning; it is not taken; he slowly looks down at his own hand, considers it ('…fair question'), and wipes it on the side of his khaki shorts.
 
 1557 · 1557_des_34R_elbow-offer_12f.png  (motion)
-    Reference: REFERENCE – des-2d.png
+    Reference: REFERENCE – des-2d.png (in the folder '0 · Shared references')
     Des, very pleased with his new manners, sticks his elbow out sideways toward someone on his right instead of a hand, holds it there with a hopeful nod, waits, then slowly lowers it.
 
 1558 · 1558_jayden_34R_look-to-camera_12f.png  (motion)
-    Reference: REFERENCE – jayden-2d.png
+    Reference: REFERENCE – jayden-2d.png (in the folder '0 · Shared references')
     Jayden (reference) hears something absurd: he stops, slowly turns his head to look straight into the camera, deadpan, eyebrows slightly raised, holds the look, then turns back. The sitcom glance. Mouth closed.
 
 1559 · 1559_beryl_34R-perch_calm-breathing_12f.png  (motion)
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl (reference) perched on a beam practising calm breathing: she puffs her chest in slowly, eyes closed, holds it… and a tiny titter escapes, then another, her feathers shaking, and she tries again.
 
 1560 · 1560_beryl_34R-ground_eyes-shut-turn_12f.png  (motion)
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl standing on the ground squeezes her eyes shut and turns her big fluffy head right away to the left, wings pressed to her sides, as something unpleasant happens on her right, then peeks back with one eye.
 
 1561 · 1561_beryl_34R-ground_lean-against_12f.png  (motion)
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl on the ground leans her whole small body sideways against something soft and woolly on her right (not drawn), eyes closing, her crest settling down, very quiet and content.
 
 1562 · 1562_mate_34R_hand-close_12f.png  (motion)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate (reference) standing; her eyes follow something being locked away; slowly her twiggy right hand closes over her left hand and holds it, her leaves drawing in a little. Secretive, thoughtful.
 
 1563 · 1563_mate_closeup_careful-question_12f.png  (closeup)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate close-up (no mouth: she acts with her gumnut eyes and leaves): she asks a question too carefully; her eyes go still and wide, glance to the side, then back; her leaves hold perfectly still; one small leaf trembles. Hiding something.
 
 1564 · 1564_mate_closeup_bloom-and-droop_12f.png  (closeup)
-    Reference: REFERENCE – mate-2d.png
+    Reference: REFERENCE – mate-2d.png (in the folder '0 · Shared references')
     Mate close-up: at the same moment a small blossom opens on her head and a leaf beside it droops; her eyes look down, torn between happy and sad.
 
 1565 · 1565_beryl_closeup_it-suits-you_12f.png  (closeup)
-    Reference: REFERENCE – beryl-2d.png
+    Reference: REFERENCE – beryl-2d.png (in the folder '0 · Shared references')
     Beryl close-up: very quiet and tender, she looks at a friend to her right, her crest softening, eyes shining; a tiny shy smile in her eyes ('It suits you'). Beak closed.
 
 1566 · 1566_bg_pouilly-pen-closeup.png  (bg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Pouilly-le-Fort, 5 May 1881, morning: a close view of the wooden sheep pen from the JOB 12 field reference (same fence, farm and countryside): a rough wooden hurdle pen with straw underfoot, a trestle table beside it with a cloth, a wooden box of instruments, a bucket, the farm buildings and poplars behind. Bright spring morning sun from the left. Clear trodden ground in the lower middle.
 
 1567 · 1567_bg_pouilly-gate-approach.png  (bg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Pouilly-le-Fort, 2 June 1881, afternoon: looking down a muddy rutted track toward the farm gate and the pen, a long wooden fence on both sides where a crowd will stand (draw the fence empty), carriages parked in the distance. Warm, tense afternoon light from the right. The cold-open shot: the track runs from the lower middle to the gate.
 
 1568 · 1568_bg_pouilly-field-reverse.png  (bg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Pouilly-le-Fort, 2 June 1881: the reverse angle, from INSIDE the pen looking back toward the crowd's fence and the muddy carriage park beyond, poplars, the road to Melun. Same place as the reference. Afternoon sun. Clear grass in the lower middle.
 
 1569 · 1569_bg_pouilly-carriages.png  (bg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Pouilly-le-Fort, 2 June 1881: a muddy farmyard crowded with parked 1880s carriages, a closed black coach with a flat roof in the foreground middle (its roof will later hold a pile of top hats), horses unhitched in the distance. Afternoon light.
 
 1570 · 1570_bg_pouilly-fence-closeup.png  (bg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Pouilly-le-Fort: a close eye-level view along the long wooden fence where the crowd watches, the fence rail running from the left edge into the distance, trampled grass, the far pen out of sight to the right (we never see it). Afternoon light, a little grave.
 
 1571 · 1571_bg_ecole-normale-exterior.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Establishing shot: the courtyard of the École Normale Supérieure, rue d'Ulm, Paris, 1880s, where Pasteur's laboratory was: pale stone buildings with tall windows, a gravel courtyard, gas lamps, a glimpse of Paris rooftops. Morning light.
 
 1572 · 1572_bg_pasteur-lab-blackboard.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's laboratory (same room as the JOB 12 reference): the angle with a large blackboard on the wall, a chalk doodle on it of little round beads joined in chains (no words, no letters), a lectern, benches of glassware. Daylight from high windows on the left.
 
 1573 · 1573_bg_pasteur-lab-flask-shelves.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png), the saved image 1217_prop_swan-neck-flask.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1217_prop_swan-neck-flask.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1217_prop_swan-neck-flask.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's laboratory: a close view of tall wooden shelves of glass swan-neck flasks, dozens of them, broth inside still crystal clear after twenty years, dust on the shelves, a sunbeam from the left making the glass glow.
 
 1574 · 1574_bg_pasteur-lab-reverse.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's laboratory, reverse angle: the panelled door side of the room (a plain wooden door the crew can step out of), a coat stand, a wash basin, the end of a long bench. Same room and light as the reference.
 
 1575 · 1575_bg_pasteur-lab-desk.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's desk in the corner of his laboratory: a heavy wooden desk with a drawer that has a small brass keyhole, a pile of notebooks, an inkwell, an oil lamp (unlit), a window. Daylight from the left.
 
 1576 · 1576_bg_pasteur-lab-night.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's laboratory at night, 1 June 1881: exactly the room of the reference but dark, the only light a single green-shaded oil lamp on the bench making a warm pool, the glassware glinting, deep blue shadows, moonlight at the high windows. Anxious and quiet.
 
 1577 · 1577_bg_pasteur-lab-night-desk.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's desk at night: the same desk as before, lit only by an oil lamp, a folded telegram lying under the lamp, a chair pushed back, deep shadows. Close angle.
 
 1578 · 1578_bg_geneva-congress-hall.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     The International Medical Congress, Geneva, September 1882: a grand lecture hall with tiers of wooden benches, a lectern on a stage, tall windows, a few flags with no emblems or words. Late summer light from the left. Clear stage floor in the lower middle.
 
 1579 · 1579_bg_library-reading-room.png  (bg)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     A grand Paris national library reading room in the 1970s (invented look): long wooden reading tables with green-shaded lamps, high arched windows and iron columns, tall bookcases, quiet golden afternoon light. Calm and studious.
 
 1580 · 1580_bg_micro-swan-neck.png  (bg)
-    Reference: REFERENCE – micro-bloodstream.jpg, the saved image 1217_prop_swan-neck-flask.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1217_prop_swan-neck-flask.png)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), the saved image 1217_prop_swan-neck-flask.png in the folder JOB 12 (make that job's item first if it is missing)
     Science-beat world: INSIDE the neck of a swan-neck flask, seen as an enormous curved glass canyon of transparent glowing walls. In the U-bend at the bottom, drifting dust specks are stuck in a shallow puddle; beyond the bend, the glass opens out onto a still, crystal-clear golden lake of broth with nothing in it. Light glowing through the glass. Awe, not a lab diagram.
 
 1581 · 1581_bg_micro-swan-neck-clouded.png  (bg)
-    Reference: REFERENCE – micro-bloodstream.jpg, the saved image 1217_prop_swan-neck-flask.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1217_prop_swan-neck-flask.png)
+    Reference: REFERENCE – micro-bloodstream.jpg (in the folder '0 · Shared references'), the saved image 1217_prop_swan-neck-flask.png in the folder JOB 12 (make that job's item first if it is missing)
     The same glass-canyon world as the previous swan-neck plate (same framing), but now the golden lake beyond the bend has turned cloudy, murky and milky, swirling, clearly full of something. Darker light.
 
 1582 · 1582_fg_top-hat-crowd.png  (fg)
@@ -379,7 +379,7 @@ THE LIST
     Foreground layer along the BOTTOM edge: the backs of a packed 1881 crowd's heads and shoulders, dark coats and a forest of tall black top hats, a few caps and one lady's hat, filling the bottom third, slightly out of focus. Everything above transparent.
 
 1583 · 1583_fg_pen-fence.png  (fg)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     Foreground layer along the BOTTOM edge: a rough wooden hurdle fence of a sheep pen running across the whole width, tufts of grass and straw at its foot. Everything above transparent.
 
 1584 · 1584_fg_flock-vaccinated.png  (fg)
@@ -391,57 +391,57 @@ THE LIST
     Foreground layer along the BOTTOM third: a flock of ordinary ewes (the 1505 design) milling about in a pen, jostling, heads in different directions, a cow's back and a goat among them. Everything above transparent.
 
 1586 · 1586_prop_swan-neck-flask-cloudy.png  (prop)
-    Reference: the saved image 1217_prop_swan-neck-flask.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1217_prop_swan-neck-flask.png)
+    Reference: the saved image 1217_prop_swan-neck-flask.png in the folder JOB 12 (make that job's item first if it is missing)
     The same glass swan-neck flask as the reference, but its broth is now cloudy and murky (after it touched the bend).
 
 1587 · 1587_prop_telegram-1881.png  (prop)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     A folded French telegram of 1881, pale blue-grey paper, a few lines of pencil-scribble shapes (no readable letters), creased.
 
 1588 · 1588_prop_locked-notebook.png  (prop)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's small private laboratory notebook: worn black leather, a brass clasp with a tiny keyhole, closed.
 
 1589 · 1589_prop_notebook-page-open.png  (prop)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     Pasteur's laboratory notebook lying open: two yellowed pages of tiny dense handwriting shapes (no readable letters), a few small sketches of flasks and a hand-drawn table, one line underlined.
 
 1590 · 1590_prop_dichromate-bottle.png  (prop)
-    Reference: the saved image 1210_bg_pasteur-lab.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1210_bg_pasteur-lab.png)
+    Reference: the saved image 1210_bg_pasteur-lab.png in the folder JOB 12 (make that job's item first if it is missing)
     A small glass-stoppered chemical bottle of bright orange crystals (potassium dichromate), 1880s, a blank paper label.
 
 1591 · 1591_prop_ear-punch.png  (prop)
-    Reference: the saved image 1209_bg_pouilly-field.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1209_bg_pouilly-field.png)
+    Reference: the saved image 1209_bg_pouilly-field.png in the folder JOB 12 (make that job's item first if it is missing)
     An 1880s livestock ear punch: a steel plier-like tool with a small round cutting die, worn wooden handle grips.
 
 1592 · 1592_prop_brass-ear-tag.png  (prop)
-    Reference: REFERENCE – mint-tin-open.png
+    Reference: REFERENCE – mint-tin-open.png (in the folder '0 · Shared references')
     Craig's treasure: a small brass sheep ear tag, worn and shiny, with a simple stamped chevron notch mark on it (no letters).
 
 1593 · 1593_prop_postulate-1.png  (prop)
-    Reference: the saved image 1104_model_anthrax.png in the JOB 11 folder (a copy is in this folder as REFERENCE – 1104_model_anthrax.png)
+    Reference: the saved image 1104_model_anthrax.png in the folder JOB 11 (make that job's item first if it is missing)
     A small sketch in the style of a hand-drawn notebook doodle (ink and watercolour on cream paper): panel 1 of Koch's rules: a sick cartoon mouse with a magnifying circle showing little rod-shaped germs inside it. No words.
 
 1594 · 1594_prop_postulate-2.png  (prop)
-    Reference: the saved image 1104_model_anthrax.png in the JOB 11 folder (a copy is in this folder as REFERENCE – 1104_model_anthrax.png)
+    Reference: the saved image 1104_model_anthrax.png in the folder JOB 11 (make that job's item first if it is missing)
     Same notebook-doodle style, panel 2: those rod-shaped germs growing on their own in a small glass dish, all the same kind, a pure culture. No words.
 
 1595 · 1595_prop_postulate-3.png  (prop)
-    Reference: the saved image 1104_model_anthrax.png in the JOB 11 folder (a copy is in this folder as REFERENCE – 1104_model_anthrax.png)
+    Reference: the saved image 1104_model_anthrax.png in the folder JOB 11 (make that job's item first if it is missing)
     Same notebook-doodle style, panel 3: a tiny drop from the dish given to a healthy cartoon mouse, which then looks sick. No words.
 
 1596 · 1596_prop_postulate-4.png  (prop)
-    Reference: the saved image 1104_model_anthrax.png in the JOB 11 folder (a copy is in this folder as REFERENCE – 1104_model_anthrax.png)
+    Reference: the saved image 1104_model_anthrax.png in the folder JOB 11 (make that job's item first if it is missing)
     Same notebook-doodle style, panel 4: a magnifying circle on the second sick mouse showing the SAME rod-shaped germs found again, with a small tick shape. No words.
 
 1597 · 1597_prop_koala-top-hats.png  (prop)
-    Reference: REFERENCE – gumbowie.jpg
+    Reference: REFERENCE – gumbowie.jpg (in the folder '0 · Shared references')
     Season cameo: a koala fast asleep, curled up in a pile of tall black top hats on top of a carriage roof (just the hats and the koala), eyes shut, peaceful. Never awake.
 
 1598 · 1598_art_thumb-ep5-bet-on-sheep.png  (art)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png), your saved image 1504 model sheet (Agathe the sheep)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing), your saved image 1504 model sheet (Agathe the sheep)
     Thumbnail A: Pasteur's tense bearded face filling the left half, nose to nose with Agathe the sheep on the right, who stares back, a neat hole in her ear; sweat on his brow; spring field softly behind. Leave the TOP THIRD empty for words.
 
 1599 · 1599_art_thumb-ep5-feud.png  (art)
-    Reference: the saved image 1201_model_pasteur.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1201_model_pasteur.png), the saved image 1202_model_koch.png in the JOB 12 folder (a copy is in this folder as REFERENCE – 1202_model_koch.png)
+    Reference: the saved image 1201_model_pasteur.png in the folder JOB 12 (make that job's item first if it is missing), the saved image 1202_model_koch.png in the folder JOB 12 (make that job's item first if it is missing)
     Thumbnail C: split down the middle: Pasteur on the left glaring right, Koch on the right glaring left, each holding a glass flask or dish like a weapon, warm gold light on Pasteur's side and cool grey on Koch's. Leave the TOP THIRD empty for words.

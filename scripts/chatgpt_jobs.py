@@ -45,6 +45,13 @@ def fname(it):
     if k == 'model': return f"{n:03d}_model_{it['name']}.png"
     return f"{n:03d}_{k}_{it['name']}.png"
 
+SHARED = "0 · Shared references"
+def ref_text(r, num):
+    if '/' in r:  # made in another job: ChatGPT opens that job's folder (that job must be done first)
+        job, f = r.split('/'); return f"the saved image {f} in the folder {job.replace('JOB', 'JOB ')} (make that job's item first if it is missing)"
+    if r[0].isdigit(): return f"your saved image {r}"
+    return f"REFERENCE – {r} (in the folder '{SHARED}')" if num >= 13 else f"REFERENCE – {r}"
+
 def write_job(num, slug, title, intro, items, show_rules=('motion', 'closeup', 'set', 'prop')):
     kinds = {i['kind'] for i in items}
     L = [f"JOB {num:02d} – {title} ({len(items)} images)", "Des and Mate · Season 1: Germ Wars", "",
@@ -62,7 +69,7 @@ def write_job(num, slug, title, intro, items, show_rules=('motion', 'closeup', '
     L += ["", "THE LIST", ""]
     for it in items:
         tag = ' [LOOP]' if it.get('loop') else ''
-        L += [f"{it['n']} · {fname(it)}  ({it['kind']}){tag}", f"    Reference: " + ", ".join((f"the saved image {r.split('/')[1]} in the {r.split('/')[0].replace('JOB', 'JOB ')} folder (a copy is in this folder as REFERENCE – {r.split('/')[1]})" if '/' in r else f"your saved image {r}" if r[0].isdigit() else f"REFERENCE – {r}") for r in it['ref']), f"    {it['desc']}", ""]
+        L += [f"{it['n']} · {fname(it)}  ({it['kind']}){tag}", f"    Reference: " + ", ".join(ref_text(r, num) for r in it['ref']), f"    {it['desc']}", ""]
     open(f"docs/prompts/job{num:02d}-{slug}.txt", 'w').write("\n".join(L))
     mot = [dict(n=i['n'], who=i['who'], action=i['action'], view=i.get('view', 'closeup'), loop=i.get('loop', False), desc=i['desc'])
            for i in items if i['kind'] in ('motion', 'closeup')]
