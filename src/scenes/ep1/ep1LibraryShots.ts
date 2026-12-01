@@ -14,6 +14,14 @@ export type Actor = {
 };
 
 type Layer = [path: string, x: number, y: number, width: number];
+type TalkCut = {
+  flip?: boolean;
+  // Seconds relative to the start of the line.
+  blink?: number;
+  // Hold the named drawing just before the line.
+  reaction?: {seconds: number; expression: string};
+};
+
 export type Shot = {
   title: string;
   seconds: number;
@@ -25,6 +33,7 @@ export type Shot = {
   missing?: string[];
   card?: [heading: string, detail?: string];
   lines?: [speaker: string, text: string, pause?: number][];
+  talk?: Partial<Record<number, true | TalkCut>>; // zero-based line index
   lead?: number;
   caption?: string;
   crossOut?: string;
@@ -52,6 +61,7 @@ export const shots: Shot[] = [
   // Anna hook, title, crash, then the three-week jump.
   {
     title: 'Anna begs at Clinic 1', seconds: 5, plate: 'corridor-open', unit: 545, lead: 0.12,
+    talk: {0: {blink: 1.0}},
     camera: [782, 536, 1.08, 765, 547, 1.15],
     actors: [{...cast(730, 927, pose('anna/plead-arm', 0, 8, {3: 150})),
       mask: 'inset(0 57.1% 0 0)'},
@@ -235,13 +245,14 @@ export const shots: Shot[] = [
   },
   {
     title: 'Meet Jakob Kolletschka', seconds: 12, plate: 'morgue', unit: 427,
+    talk: {2: {reaction: {seconds: .62, expression: 'smile'}}},
     camera: [1010, 567, 1.04, 1064, 583, 1.16],
     actors: [cast(960, 942, pose('kolletschka/talk', 0, 6),
       pose('kolletschka/laugh', 3.3, 5), pose('kolletschka/wave-over', 7.4, 5)),
       cast(1470, 935, pose('des/admire-brass', 0, 5)),
       cast(520, 939, 'semmelweis/idle-tired', pose('semmelweis/smile', 10.2, 5))],
     lines: [
-      ['kolletschka', 'You like the door?'], ['des', 'Best hinge in the building.'],
+      ['kolletschka', 'You like the door?'], ['des', 'Best hinge in the building.', 0.65],
       ['kolletschka', 'Then it’s the only thing down here worth admiring.', 0.45],
       ['kolletschka', 'Ignaz! Come and stop me boring them.'],
       ['semmelweis', 'Nobody can stop you, Jakob.'],
@@ -303,6 +314,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Straight up to the mums', seconds: 9, plate: 'morgue', unit: 416,
+    talk: {1: true},
     camera: [1090, 580, 1.06, 1160, 593, 1.16], lead: 1.3,
     actors: [cast(1355, 932, pose('des/oil-hinge', 0, 5, {6: 22})),
       left(cast(1150, 888, pose('semmelweis/letter-still', 0, 5))),
@@ -313,6 +325,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Something from the bodies', seconds: 15, plate: 'morgue-reverse', unit: 510,
+    talk: {0: {blink: 1.4}, 1: true, 4: true},
     camera: [944, 570, 1.09, 990, 570, 1.22], lead: 1.5,
     actors: [cast(776, 945, pose('semmelweis/letter-still', 0, 6),
       pose('semmelweis/realisation', 0.9, 6, {6: 24}), pose('semmelweis/talk-gesture-b', 11, 5)),
@@ -351,6 +364,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Stop. Wash.', seconds: 7, plate: 'ward-bedside-night', unit: 465,
+    talk: {0: {flip: true}, 1: {flip: true}},
     camera: [940, 562, 1.04, 881, 561, 1.16],
     actors: [desk(cast(621, 886, pose('anna/bed-grip', 0, 6))),
       left(cast(1090, 919, pose('student/freeze', 1.35, 6, {6: 25}))),
@@ -362,6 +376,7 @@ export const shots: Shot[] = [
   // Act 5. The basins.
   {
     title: 'Chlorinated lime', seconds: 8, plate: 'ward-reverse-night', unit: 445,
+    talk: {0: {flip: true, blink: 2.4}},
     camera: [997, 562, 1.05, 1001, 583, 1.18],
     actors: [cast(885, 940, 'student/scrub-basin'),
       left(cast(1170, 919, pose('semmelweis/point-basin', 0.35, 5), {name: 'semmelweis/idle-tired', at: 3.7}))],
@@ -400,6 +415,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'You stayed', seconds: 6, plate: 'ward-bedside-morning', unit: 495,
+    talk: {0: true},
     camera: [909, 575, 1.04, 850, 572, 1.17],
     actors: [desk(cast(621, 886, 'anna/baby-rock', pose('anna/grateful', 2, 5, {6: 16}))),
       left(cast(1046, 924, 'mate/listen', pose('mate/bloom-happy', 4, 6, {8: 16})))],
@@ -416,6 +432,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Discovered by Desmond', seconds: 6, plate: 'ward-morning', unit: 418,
+    talk: {0: {blink: 2.5}, 1: {flip: true}},
     camera: [970, 587, 1.08, 1010, 587, 1.17],
     actors: [cast(787, 932, 'mate/writing'), left(cast(1161, 929, 'des/listen', pose('des/team-effort', 4.9, 5)))],
     lines: [['mate', '“Earth discovery: wash hands. Discovered by: Desmond.”'], ['des', 'Team effort.']],
@@ -480,6 +497,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Why don’t they believe him?', seconds: 12, plate: 'corridor-reverse', unit: 460,
+    talk: {1: {flip: true, blink: 1.45}, 2: {flip: true}},
     camera: [955, 553, 1.05, 995, 571, 1.17],
     actors: [cast(783, 932, pose('mate/talk-gesture', 0.2, 5), {name: 'mate/listen', at: 5.3}),
       left(cast(1162, 934, pose('des/think', 4.4, 5, {5: 18}), pose('des/talk-gesture-b', 7.2, 5)))],
@@ -531,6 +549,7 @@ export const shots: Shot[] = [
   },
   {
     title: 'Report, entry one', seconds: 10, plate: 'pod-door-fixed-closeup', unit: 460,
+    talk: {0: {blink: 2.2}, 1: true},
     camera: [1020, 566, 1.02, 1009, 574, 1.13],
     actors: [cast(831, 938, 'mate/writing', pose('mate/pen-hovers', 7.3, 6)),
       left(cast(1180, 944, 'des/listen'))],

@@ -138,6 +138,19 @@ Use `expression` to hold a named drawing. Render `TalkerDemo` using the still
 command above. The demo chart was assembled from the existing Des artwork to
 exercise the cutter before a production mouth chart arrived.
 
+For production cuts, install `imagequant` alongside Pillow. After reviewing the
+registered drawings, run `python3 scripts/compress_closeups.py <name> [<name> ...]`.
+It uses one dithered RGBA palette of up to 256 colours for all 12 frames of a
+rig. Keep the original chart for recuts. The Episode 1 presets in the cutter
+hold the hair and costume steady and blend only the changing mouth or eyes.
+Mate registers on the trunk and retains the drawn leaf and eye acting.
+
+In `ep1LibraryShots.ts`, `talk: {0: true}` cuts to the first line's speaker
+using the same timeline as the subtitles. Use `{flip: true}` to reverse the
+eyeline, `{blink: 1.2}` to blink 1.2 seconds into a line or `reaction` for a
+pre-line expression. Register new chart manifests in
+`src/scene/closeUpRigs.ts` before opting in their lines.
+
 ## 10. QA for incoming sheets
 
 Run `python3 scripts/check_sheets.py docs/motion/ep1` with the same Python

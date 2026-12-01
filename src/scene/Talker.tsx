@@ -47,10 +47,14 @@ export const Talker: React.FC<{
   rig: CloseUpRig; who: string; lines?: Line[]; f: number;
   x: number; y: number; height: number; flip?: boolean;
   seed?: string; expression?: string; breathe?: number;
-}> = ({rig, who, lines = [], f, x, y, height, flip, seed = who, expression, breathe = .007}) => {
+  blinkAt?: number;
+}> = ({rig, who, lines = [], f, x, y, height, flip, seed = who, expression, breathe = .007, blinkAt}) => {
   const {fps} = useVideoConfig();
   const line = lineAt(lines, who, f);
-  const shape = isCloseUpBlink(f, fps, seed) ? 'blink' : expression ?? closeUpShape(line, f, fps, rig.kind);
+  const blinking = blinkAt === undefined
+    ? isCloseUpBlink(f, fps, seed)
+    : f >= blinkAt && f < blinkAt + Math.max(1, Math.round(fps * .10));
+  const shape = blinking ? 'blink' : expression ?? closeUpShape(line, f, fps, rig.kind);
   const frame = Math.max(0, rig.names.indexOf(shape));
   const width = height * rig.w / rig.h;
   const scale = 1 + breathe * Math.sin(f / fps * 2 * Math.PI / 3.5);
