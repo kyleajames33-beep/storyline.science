@@ -1,0 +1,461 @@
+[
+ {
+  "n": 201,
+  "kind": "bg",
+  "name": "ward-reverse-night",
+  "ref": "ward",
+  "desc": "The same Clinic 1 ward at night, camera turned around: from the window end looking back down the rows of iron beds toward the ward door (marked CLINIC 1 on the outside, so here just the plain inside of the door). Lamplight near the door, moonlight behind camera.",
+  "file": "201_bg_ward-reverse-night.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 202,
+  "kind": "bg",
+  "name": "ward-bedside-night",
+  "ref": "ward",
+  "desc": "Medium shot of one stretch of ward wall at night: peeling plaster, a small bedside table with an oil lamp and a jug, the next bed visible far left. Leave the centre and lower half EMPTY floor/wall (a bed will be placed there separately).",
+  "file": "202_bg_ward-bedside-night.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 203,
+  "kind": "bg",
+  "name": "ward-bedside-morning",
+  "ref": "ward-morning",
+  "desc": "Exactly the same framing as 202 (ward bedside) but at sunrise: warm morning light through the window, lamp out.",
+  "file": "203_bg_ward-bedside-morning.png",
+  "refFile": "REFERENCE \u2013 ward-morning.jpg"
+ },
+ {
+  "n": 204,
+  "kind": "bg",
+  "name": "ward-window-desk-night",
+  "ref": "ward",
+  "desc": "Medium shot by the tall arched ward window at night: a plain wooden desk with a stack of ledgers and an ink pot, moonlight falling across it. Clear floor space in front of the desk for a standing man.",
+  "file": "204_bg_ward-window-desk-night.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 205,
+  "kind": "bg",
+  "name": "ward-board-closeup",
+  "ref": "ward",
+  "desc": "Close-up of the ward chalkboard on its peeling wall, framed by its wooden frame, completely BLANK slate (numbers are added later). A little chalk dust on the ledge, a stub of chalk.",
+  "file": "205_bg_ward-board-closeup.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 206,
+  "kind": "bg",
+  "name": "ward-door-basin-dawn",
+  "ref": "ward-morning",
+  "desc": "Medium shot of the inside of the ward by the door at dawn: a white enamel basin of cloudy water on a wooden stand beside the door, a hand towel on a hook, a small hand-painted sign space above it (blank board). Calm, empty.",
+  "file": "206_bg_ward-door-basin-dawn.png",
+  "refFile": "REFERENCE \u2013 ward-morning.jpg"
+ },
+ {
+  "n": 207,
+  "kind": "bg",
+  "name": "corridor-reverse",
+  "ref": "corridor",
+  "desc": "The same gaslit hospital corridor, camera turned to look the other way: the far end where a long stone staircase goes DOWN to the morgue, wall lamps, flagstone floor, cold blue window light. Same peeling green walls and wood panelling.",
+  "file": "207_bg_corridor-reverse.png",
+  "refFile": "REFERENCE \u2013 corridor.jpg"
+ },
+ {
+  "n": 208,
+  "kind": "bg",
+  "name": "corridor-brass-closeup",
+  "ref": "corridor",
+  "desc": "Close-up of the CLINIC 2 door: its handsome solid brass door handle, keyhole plate and big brass hinges glowing in the lamplight against dark old wood. Hero detail, beautiful.",
+  "file": "208_bg_corridor-brass-closeup.png",
+  "refFile": "REFERENCE \u2013 corridor.jpg"
+ },
+ {
+  "n": 209,
+  "kind": "bg",
+  "name": "hospital-exterior-night",
+  "ref": "corridor",
+  "desc": "Establishing shot: the outside of the Vienna General Hospital, 1847, at night. A long, plain, multi-storey neoclassical building around a courtyard, rows of windows (a few lit warm), gas lamps, wet cobbles, bare trees. Historically plausible, not a castle. Same painterly style.",
+  "file": "209_bg_hospital-exterior-night.png",
+  "refFile": "REFERENCE \u2013 corridor.jpg"
+ },
+ {
+  "n": 210,
+  "kind": "bg",
+  "name": "stairwell-up",
+  "ref": "morgue",
+  "desc": "A narrow stone stairwell seen from the bottom, stairs climbing up toward a warm lit doorway at the top (the wards), cold stone and a single wall lamp at the bottom (the morgue level). Empty, room for a figure on the stairs.",
+  "file": "210_bg_stairwell-up.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 211,
+  "kind": "bg",
+  "name": "morgue-reverse",
+  "ref": "morgue",
+  "desc": "The same stone morgue, camera turned around: from behind the dissecting slab looking toward a row of wooden benches where medical students stand to watch, a shelf of jars, a wall lamp. Cold, quiet, no bodies visible.",
+  "file": "211_bg_morgue-reverse.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 212,
+  "kind": "bg",
+  "name": "morgue-door-hinge-closeup",
+  "ref": "morgue",
+  "desc": "Close-up of the heavy arched morgue door's big ornate brass strap hinge, catching the lantern light. A little old oil stain beneath it. Hero detail.",
+  "file": "212_bg_morgue-door-hinge-closeup.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 213,
+  "kind": "bg",
+  "name": "grandroom-reverse",
+  "ref": "grandroom",
+  "desc": "The same grand meeting room, camera turned around: looking from the head of the long table toward the tall double doors, red velvet chairs down both sides, chandelier, rich wood panelling. Empty chairs.",
+  "file": "213_bg_grandroom-reverse.png",
+  "refFile": "REFERENCE \u2013 grandroom.jpg"
+ },
+ {
+  "n": 214,
+  "kind": "bg",
+  "name": "grandroom-table-closeup",
+  "ref": "grandroom",
+  "desc": "Close-up across the polished table top: inkwell, quill, scattered papers and leather folders, candle light. Leave the centre of the table clear (a sheet of numbers will be placed there).",
+  "file": "214_bg_grandroom-table-closeup.png",
+  "refFile": "REFERENCE \u2013 grandroom.jpg"
+ },
+ {
+  "n": 215,
+  "kind": "bg",
+  "name": "study-letters",
+  "ref": "grandroom",
+  "desc": "Semmelweis's small study in Budapest, 1860s, at night: a cluttered writing desk under a window, a single candle, piles of written letters and envelopes, books stacked on the floor, a sense of obsession. Empty chair. Darker and lonelier than the grand room.",
+  "file": "215_bg_study-letters.png",
+  "refFile": "REFERENCE \u2013 grandroom.jpg"
+ },
+ {
+  "n": 216,
+  "kind": "bg",
+  "name": "vienna-street-leaving",
+  "ref": "gates",
+  "desc": "A grey early-morning Vienna street, 1849: wet cobbles, tall plain buildings, a waiting horse-drawn carriage with its door open at the kerb, drizzle. No people. Melancholy.",
+  "file": "216_bg_vienna-street-leaving.png",
+  "refFile": "REFERENCE \u2013 gates.jpg"
+ },
+ {
+  "n": 217,
+  "kind": "bg",
+  "name": "gates-lock-closeup",
+  "ref": "gates",
+  "desc": "Close-up of the asylum's iron gates: a heavy chain and old padlock across the bars, rain running off the iron, lamplight. Bleak.",
+  "file": "217_bg_gates-lock-closeup.png",
+  "refFile": "REFERENCE \u2013 gates.jpg"
+ },
+ {
+  "n": 218,
+  "kind": "bg",
+  "name": "yard-verandah",
+  "ref": "gumbowie",
+  "desc": "Des's place in Gumbowie, the opposite angle from the yard: a modest old weatherboard house with a deep verandah, an old cane chair and a little side table, a fly screen door, the dusty yard in front. Late afternoon golden light, same palette.",
+  "file": "218_bg_yard-verandah.png",
+  "refFile": "REFERENCE \u2013 gumbowie.jpg"
+ },
+ {
+  "n": 219,
+  "kind": "bg",
+  "name": "under-shed",
+  "ref": "shed",
+  "desc": "Low ground-level shot of the gap under the raised floor of the old corrugated-iron shed: dry dirt, a cool dark hollow where a wombat lives, a few treasures half-buried, sunlight beyond. Room for a sleeping wombat in the hollow.",
+  "file": "219_bg_under-shed.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 220,
+  "kind": "bg",
+  "name": "pod-door-crooked-closeup",
+  "ref": "shed",
+  "desc": "Close-up of the crashed pod's old wooden door hanging crooked off ONE rusty broken hinge, riveted copper hull around it. Afternoon light.",
+  "file": "220_bg_pod-door-crooked-closeup.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 221,
+  "kind": "bg",
+  "name": "pod-door-fixed-closeup",
+  "ref": "shed",
+  "desc": "Exactly the same framing as 220 but the door now hangs perfectly straight on a handsome old brass strap hinge (like the morgue door hinge). Quietly satisfying.",
+  "file": "221_bg_pod-door-fixed-closeup.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 222,
+  "kind": "bg",
+  "name": "pod-door-open-london",
+  "ref": "shed-open",
+  "desc": "Same shed and pod as the reference, door swung open, but through the doorway: London 1854 fog, wet cobblestones and a crowd silhouetted round an iron water pump in gaslight. Cool fog light spilling into the warm shed.",
+  "file": "222_bg_pod-door-open-london.png",
+  "refFile": "REFERENCE \u2013 shed-open.jpg"
+ },
+ {
+  "n": 223,
+  "kind": "bg",
+  "name": "dunny-sink-closeup",
+  "ref": "dunny",
+  "desc": "Close-up of the little tin sink and old brass tap beside the outdoor dunny, a crusty cake of soap, a faded towel on a nail. Late afternoon light.",
+  "file": "223_bg_dunny-sink-closeup.png",
+  "refFile": "REFERENCE \u2013 dunny.jpg"
+ },
+ {
+  "n": 224,
+  "kind": "fg",
+  "name": "ward-bedend",
+  "ref": "ward",
+  "desc": "Foreground layer: the iron foot-rail of a hospital bed with a draped sheet, entering from the bottom-left corner, filling about a third of the frame width. Everything else fully transparent. Slightly darker than the background (it is nearest the camera).",
+  "file": "224_fg_ward-bedend.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 225,
+  "kind": "fg",
+  "name": "ward-curtain",
+  "ref": "ward",
+  "desc": "Foreground layer: the edge of a heavy, faded cloth bed curtain hanging down the right edge of the frame, top to bottom, about a fifth of the frame wide. Everything else transparent.",
+  "file": "225_fg_ward-curtain.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 226,
+  "kind": "fg",
+  "name": "corridor-doorframe",
+  "ref": "corridor",
+  "desc": "Foreground layer: a thick dark wooden door frame/edge running down the left edge of the frame, top to bottom. Everything else transparent.",
+  "file": "226_fg_corridor-doorframe.png",
+  "refFile": "REFERENCE \u2013 corridor.jpg"
+ },
+ {
+  "n": 227,
+  "kind": "fg",
+  "name": "morgue-slab-edge",
+  "ref": "morgue",
+  "desc": "Foreground layer: the corner of the stone dissecting slab with a draped white sheet, entering from the bottom-right corner. Everything else transparent.",
+  "file": "227_fg_morgue-slab-edge.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 228,
+  "kind": "fg",
+  "name": "grandroom-chairback",
+  "ref": "grandroom",
+  "desc": "Foreground layer: the carved top of a red velvet high-backed chair and a brass candlestick, entering from the bottom-left. Everything else transparent.",
+  "file": "228_fg_grandroom-chairback.png",
+  "refFile": "REFERENCE \u2013 grandroom.jpg"
+ },
+ {
+  "n": 229,
+  "kind": "fg",
+  "name": "yard-gum-branch",
+  "ref": "gumbowie",
+  "desc": "Foreground layer: a hanging gum-tree branch with long leaves across the top-left corner, plus a tuft of dry grass in the bottom-right corner. Everything else transparent.",
+  "file": "229_fg_yard-gum-branch.png",
+  "refFile": "REFERENCE \u2013 gumbowie.jpg"
+ },
+ {
+  "n": 230,
+  "kind": "prop",
+  "name": "wash-sign",
+  "ref": "ward",
+  "desc": "A hand-painted wooden sign reading WASH in bold old-fashioned letters, with a nail at the top. Side-on 3/4 view.",
+  "file": "230_prop_wash-sign.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 231,
+  "kind": "prop",
+  "name": "lime-basin",
+  "ref": "ward",
+  "desc": "A white enamel washing basin of cloudy chlorinated-lime water on a simple wooden stand, a scrubbing brush resting on the rim.",
+  "file": "231_prop_lime-basin.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 232,
+  "kind": "prop",
+  "name": "ledger-open",
+  "ref": "ward",
+  "desc": "A big leather-bound hospital ledger lying open, pages of tiny handwritten columns and numbers (unreadable scribble).",
+  "file": "232_prop_ledger-open.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 233,
+  "kind": "prop",
+  "name": "ledger-closed",
+  "ref": "ward",
+  "desc": "The same ledger as 232, closed, worn leather corners.",
+  "file": "233_prop_ledger-closed.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 234,
+  "kind": "prop",
+  "name": "letter",
+  "ref": "ward",
+  "desc": "A folded handwritten letter on cream paper, slightly crumpled, with a broken red wax seal.",
+  "file": "234_prop_letter.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 235,
+  "kind": "prop",
+  "name": "death-chart",
+  "ref": "ward",
+  "desc": "A large hand-drawn chart on paper: a line graph that is high on the left and drops steeply then stays low on the right, ink line, simple axes, NO words or numbers. Held as a single sheet.",
+  "file": "235_prop_death-chart.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 236,
+  "kind": "prop",
+  "name": "scalpel",
+  "ref": "morgue",
+  "desc": "An 1840s surgical scalpel with a dark wooden handle and a steel blade, side view.",
+  "file": "236_prop_scalpel.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 237,
+  "kind": "prop",
+  "name": "nail-brush",
+  "ref": "ward",
+  "desc": "A small, very worn wooden nail brush with splayed bristles.",
+  "file": "237_prop_nail-brush.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 238,
+  "kind": "prop",
+  "name": "mint-tin-closed",
+  "ref": "craig",
+  "desc": "Craig's small old mint tin, closed: EXACTLY the tin in the REFERENCE (green lid with the leaf emblem, gold edges), a little dented.",
+  "file": "238_prop_mint-tin-closed.png",
+  "refFile": "REFERENCE \u2013 craig-2d-clean.png"
+ },
+ {
+  "n": 239,
+  "kind": "prop",
+  "name": "mint-tin-open",
+  "ref": "craig",
+  "desc": "The same mint tin, open, seen from above at an angle: inside, a few small old treasures (a smooth pebble, an old button, a tiny key, a bird feather) and space for one more. Lid open.",
+  "file": "239_prop_mint-tin-open.png",
+  "refFile": "REFERENCE \u2013 craig-2d-clean.png"
+ },
+ {
+  "n": 240,
+  "kind": "prop",
+  "name": "brass-hinge",
+  "ref": "morgue",
+  "desc": "The handsome old brass strap hinge from the morgue door, on its own, unscrewed, catching the light.",
+  "file": "240_prop_brass-hinge.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 241,
+  "kind": "prop",
+  "name": "old-hinge",
+  "ref": "shed",
+  "desc": "A plain, battered, slightly rusty steel door hinge (Des's old one), on its own.",
+  "file": "241_prop_old-hinge.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 242,
+  "kind": "prop",
+  "name": "oil-can",
+  "ref": "shed",
+  "desc": "A small old pump oil can with a long thin spout, dented, red paint mostly worn off.",
+  "file": "242_prop_oil-can.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 243,
+  "kind": "prop",
+  "name": "des-note",
+  "ref": "shed",
+  "desc": "A small square of paper with neat handwritten capitals reading exactly: SORRY. NEEDED THIS. LEFT YOU A GOOD ONE. \u2014 D.",
+  "file": "243_prop_des-note.png",
+  "refFile": "REFERENCE \u2013 shed.jpg"
+ },
+ {
+  "n": 244,
+  "kind": "prop",
+  "name": "mate-notebook-open",
+  "ref": "mate",
+  "desc": "Mate's notebook lying open: lined pages of neat handwriting (unreadable scribble), and at the bottom of the right-hand page a ruled box labelled RECOMMENDATION that is completely empty.",
+  "file": "244_prop_mate-notebook-open.png",
+  "refFile": "REFERENCE \u2013 mate-2d.png"
+ },
+ {
+  "n": 245,
+  "kind": "prop",
+  "name": "jayden-phone",
+  "ref": "jayden",
+  "desc": "A modern smartphone in a cheap, scuffed sky-blue case, screen dark, side 3/4 view.",
+  "file": "245_prop_jayden-phone.png",
+  "refFile": "REFERENCE \u2013 jayden-2d.png"
+ },
+ {
+  "n": 246,
+  "kind": "prop",
+  "name": "hospital-trolley",
+  "ref": "ward",
+  "desc": "An empty 1840s hospital stretcher trolley: a wooden frame with a thin mattress and a folded blanket, on four iron wheels, side 3/4 view.",
+  "file": "246_prop_hospital-trolley.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 247,
+  "kind": "bg",
+  "name": "micro-scalpel-cliff",
+  "ref": "morgue",
+  "desc": "Microscopic world: the edge of a steel scalpel blade seen as a huge shining metal cliff with scratches and grooves, a faint red smear, soft dramatic light. Painterly, same style, no germs.",
+  "file": "247_bg_micro-scalpel-cliff.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 248,
+  "kind": "bg",
+  "name": "micro-fingertip-ridges",
+  "ref": "morgue",
+  "desc": "Microscopic world: a human fingertip seen as a rolling landscape of skin ridges and creases (like dunes or ploughed fields), warm skin tones, soft light. No germs.",
+  "file": "248_bg_micro-fingertip-ridges.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 249,
+  "kind": "bg",
+  "name": "micro-bloodstream",
+  "ref": "morgue",
+  "desc": "Microscopic world: inside a blood vessel, a red tunnel with drifting red blood cells (smooth discs), glowing, deep. No germs.",
+  "file": "249_bg_micro-bloodstream.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ },
+ {
+  "n": 250,
+  "kind": "bg",
+  "name": "micro-chlorine-flood",
+  "ref": "ward",
+  "desc": "Microscopic world: the same fingertip-ridge landscape as 248 being swept by a clear, bright, bubbling wave of chlorine water. No germs.",
+  "file": "250_bg_micro-chlorine-flood.png",
+  "refFile": "REFERENCE \u2013 ward.jpg"
+ },
+ {
+  "n": 251,
+  "kind": "prop",
+  "name": "strep-chain",
+  "ref": "morgue",
+  "desc": "A chain of 6 small round bacteria (Streptococcus) linked like beads, cartoon villain style but still scientifically shaped: purple-violet, slightly glossy, subtle mean little eyes on the front one. Side view, horizontal chain.",
+  "file": "251_prop_strep-chain.png",
+  "refFile": "REFERENCE \u2013 morgue.jpg"
+ }
+]
