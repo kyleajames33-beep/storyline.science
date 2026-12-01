@@ -218,6 +218,7 @@ def contact_sheet(tasks, stage, path):
 def stage_job(tasks, stage, job, contact):
     from PIL import Image
 
+    (stage / 'src').mkdir()
     outputs = set()
     motion = {}
     closeups = {}
