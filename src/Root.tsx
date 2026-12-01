@@ -19,6 +19,7 @@ import {DesTalk} from './DesTalk';
 import {TalkTest} from './TalkTest';
 import {Ep1Shed, EP1_SHED_FRAMES} from './scenes/Ep1Shed';
 import {BEATS, ScienceReel} from './science/Beats';
+import {Ep1Library, EP1_LIBRARY_FPS, EP1_LIBRARY_FRAMES} from './scenes/ep1/Ep1Library';
 import {Ep1Full, EP1_FULL_FRAMES} from './scenes/ep1/Ep1Full';
 import {GermWarsTitle, BerylSting} from './brand/TitleCard';
 import {ReportEp1, ReportEp2, reportDuration, EP1_REPORT, EP2_REPORT} from './brand/Report';
@@ -68,6 +69,7 @@ export const Root: React.FC = () => (
   {BEATS_EP3.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
   <Composition id="ShortEp2Taste" component={ShortEp2Taste} durationInFrames={SHORT_EP2_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Ep3Full" component={Ep3Full} durationInFrames={EP3_FULL_FRAMES} fps={30} width={1920} height={1080} />
+  <Composition id="Ep1Library" component={Ep1Library} durationInFrames={EP1_LIBRARY_FRAMES} fps={EP1_LIBRARY_FPS} width={1920} height={1080} />
   <Composition id="Ep1Full" component={Ep1Full} durationInFrames={EP1_FULL_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="ScienceReel" component={ScienceReel} durationInFrames={BEATS.reduce((a, b) => a + b.dur + 15, 0)} fps={30} width={1920} height={1080} />
   {BEATS.map((b) => <Composition key={b.id} id={b.id} component={b.C} durationInFrames={b.dur} fps={30} width={1920} height={1080} />)}
