@@ -1,0 +1,26 @@
+[
+ {
+  "n": 2901,
+  "who": "group",
+  "action": "sewer-dig",
+  "view": "wide",
+  "loop": true,
+  "desc": "REDO of 640. Group, 1858: three navvies in shirtsleeves and caps digging with picks and shovels in a rhythm (draw the tools, not the ground), in place. FIX: The left worker\u2019s head and shirt and the middle worker\u2019s cap change as the group snaps between the raised-pick and bent poses. Keep the same three faces, garments, builds and individual tools in the same order. Add in-betweens through f02\u2013f03 and f05\u2013f07 and carry the loop smoothly from f12 to f01."
+ },
+ {
+  "n": 2902,
+  "who": "beryl",
+  "action": "cackle",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "REDO of 050. Full uncontrollable kookaburra cackle: head thrown back, beak wide, wings out, body shaking (peak frames 5-8), then freezes, horrified. FIX: Between f08 and f09 both spread wings snap flat against the body. Draw an intermediate wing fold, preserving the wing length, blue feather patches and cream chest throughout the laugh."
+ },
+ {
+  "n": 2903,
+  "who": "beryl",
+  "action": "thank-you",
+  "view": "34R-perch",
+  "loop": false,
+  "desc": "REDO of 658. Beryl perched gives a polite automatic little bow (\"Thank you.\"), then freezes as she realises it was the wrong moment. FIX: From f04 the beak shrinks into the expanding breast feathers and the standing bird turns into a ball. Keep the beak, legs, body proportions and blue wing patch visible through a small bow and embarrassed freeze."
+ }
+]
