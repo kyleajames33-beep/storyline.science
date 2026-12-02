@@ -27,3 +27,14 @@ Australian accent, so the next step is real voices from the ElevenLabs library (
 
 Mate's brief, revised from Kyle's reaction: proper, polished English (learnt at university), but **modern and natural,
 not a 1950s announcer**.
+
+**Round 2 (Kyle: all of round 1 "pretty bad", Tanksinker "okay"):** broader Aussie character voices from the library.
+| For | Library voice | voice_id |
+|---|---|---|
+| Des | Aussie Bruce ("genuinely ocker, middle-aged bloke… up for a yarn", studio quality) | hk6wpUusj7FFV03U5LvR |
+| Des | Brucey, Classic Aussie Bloke (mid-50s, warm, dry humour; made for comedy and animation) | XhFOpLwnwwb2q0fyeuXf |
+| Des | Jimbo, thick Australian accent | YLbQE9U7P1K6rBNJWNSv |
+
+**Fallback (Decided 2026-12-02, Kyle):** if no library voice is right, Kyle records the lines himself (he has a strong
+Aussie accent) and the ElevenLabs voice changer turns his performance into each character's voice, keeping his accent,
+timing and delivery. If a friend's voice is cloned, only with their permission.
