@@ -170,7 +170,8 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   slightly rubbish), which makes Craig's one perfect comeback land even harder.
 - **A Schmidt-style recurring local (Decided, Kyle: "that's awesome"):** the Gumbowie council bloke (Val already runs
   the bowls club), trying far too hard to make the fading town "world-class", with a laminated five-year plan. Vain,
-  fussy, precise, a little pompous, and fiercely loyal underneath: when it counts, he turns up for Des. Name to decide.
+  fussy, precise, a little pompous, and fiercely loyal underneath: when it counts, he turns up for Des.
+  **Name: Councillor Trevor Hammond** (Kyle, 2026-12-02).
   - **His running gag (Decided 2026-12-02, Kyle: "Yeah, I do"): he is convinced Des is a genius, purely off flukes.**
     Every episode some accident goes Des's way in front of him, and his admiration grows (he cites Des in council
     meetings, asks his advice on the five-year plan, may have started a file). Des just accepts it, totally unfazed,
