@@ -73,3 +73,8 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
 - Candidates (2 takes each, 245 credits a take): **Melissa** (`56AXTUrP5111zTiNzpK0`, clear, articulate, measured), **Georgia K** (`h5EerLZbdVHFXe9rEGjM`, sweet, joyful animation character), **Elowen** (`3bMMFnv44fDwVPsFtKwZ`, light, bright, crisp diction, made for animation). ElevenLabs flow "Mate voice test 01" (`I5IPzrHGOguFhhc4DyR7`).
 - Backups: Alexandra (`SjZGz6bYYlXxjpoTl3ns`, polished, articulate), Freya (`oCVEcg1JIxxSs7Udi5Gi`, lively, humorous), Clara V (`0ggs85h7hrWz8ExXnsBc`, intelligent, knowing).
 - **LOCKED (Kyle): Mate = Georgia K** text-to-speech with the Oxford-English tag (exact tag in the character bible).
+
+## Jayden voice test 01 (2026-12-02)
+- Ep2 lines, eleven_v4: "[a 14-year-old boy from Western Sydney, broad everyday Aussie accent, warm, relaxed, a grin in his voice] Oi, Mate. You seen Des? [pause] [confused] ...What? [long pause] [slowly, working it out] They're all around the pump. [pause] [breathing out, quietly amazed] Bro."
+- Candidates (2 takes each, 269 credits a take): **Sam J Pro** (`bJ16cQjCYy5FnkzW6Dof`, 19, Sydney, punchy), **Charlie** (`IKne3meq5aSn9XLyUdCD`, premade, young, energetic), **Ziggy** (`fjgAVa6FpNYGo4UpjqML`, cute, quirky animation character). Flow "Jayden voice test 01" (`sxqjDO4zYB61pbe5g8Dt`).
+- Library has no true 14-15 voices; adult voices may read too old. Fallback: design a voice on Kyle's account. Still get a Tongan-Australian community check on the final voice.
