@@ -28,6 +28,13 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - **The kookaburra (Beryl):** desperate to be polite and liked; her nerves leak out as tiny, specific awkward moments (see below). The big laugh is rare.
 - **Shared history:** they've all known each other for ages and barely acknowledged it. A nod across the yard counts as friendship.
 
+## Land it and stop (Kyle, 2026-12-02)
+The joke is the short sincere line ("Easy. Both." / "I have."). Never add the explaining sentence after it.
+
+## Kind, but subtly (Kyle, 2026-12-02)
+Kindness shows in small actions and is never announced; nobody is over-the-top nice. Now and then a quiet, indirect
+life lesson can sit under a scene, but no character ever says it out loud.
+
 ## Misunderstandings, not puns (Kyle, 2026-12-02)
 Mate's literal mind is funny when she sincerely answers what the words actually say ("You seen Des?" / "Yes." /
 "…What?" / "I have."). It isn't funny when it's a set-up pun with a punchline ("it's your shout" / "AAAH!"). Keep it

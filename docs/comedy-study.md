@@ -93,7 +93,9 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
   mid-sentence and admits it.
 - Michael Scott given the gold medal at the office games: confidently, happily wrong, close to tears at the anthem,
   while everyone knows and kindly lets him have it. "Confident innocence that's completely wrong, and it's so nice."
-- Michael Scott, "feared or loved? Both": sincere, absurd logic.
+- Michael Scott, "feared or loved? Easy. Both." Kyle: the joke is that he **sets up the rule and then breaks his own
+  rule**, which defeats the whole point. The extra explanation that follows only weakens it: land it and stop.
+- Bandit in Bluey, playing a silly kids' game as if it's life or death, because it matters to them.
 - Darryl Kerrigan, "How's the serenity?" under the power lines: sincere contentment with something objectively bad.
 - Darryl Kerrigan, "straight to the pool room": not even sure it's funny, but loves the **kindness**, a man who makes
   everyone feel valued and gives them what they want.
@@ -113,6 +115,13 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
 - Copying a joke's situation, even reworded (the Dennis Denuto "vibe" version was "too copied").
 - Claude's cold joke lists ("trying too hard"): Mate's incident report, postcards home, the Wi-Fi, the $2 coin,
   fixing Snow's squeaky door, "have you tried the bowls club", "mostly doors".
+
+**Kindness and lessons (Kyle, 2026-12-02):**
+- Nice, but **subtly** nice. Ted Lasso's biscuits are "a bit too far"; we're not "hectically over the top". You get
+  reminded every now and then how kind they are, without them having to *be* nice on screen. Everything still has to
+  be funny first.
+- Every now and then, a **life lesson**, Ted Lasso-style but much quieter: indirect, not obvious, unforced, never a
+  speech. If a character states the lesson, cut it.
 
 **What the hits share:** a character being completely, sincerely themselves; confidence that's wrong but warm; others
 who are unfazed or kindly let it go; real kindness underneath; the joke falls out of a scene, never a set-up line.
