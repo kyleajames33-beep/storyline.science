@@ -314,7 +314,8 @@ most, into the well. The commas swim with it.*
 *Des slowly takes the peg off his nose.*
 **DES:** (thinks about it properly) …It wasn't the smell, was it.
 **MATE:** No, Desmond.
-**DES:** (accepting it completely) Righto. (a long pause) Strong smell, but.
+**DES:** (genuinely on board) Righto. So it was the water. (a pause) Smelly water.
+*Nobody corrects him. The scene moves on.*
 
 ### ACT 7 · THE STINK (7:10–7:40)
 *Montage. London, 1858, a blazing summer. The Thames so foul that Parliament hangs lime-soaked curtains over its
