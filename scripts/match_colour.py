@@ -6,7 +6,11 @@ import sys, glob, os, shutil, json
 import numpy as np, cv2
 from PIL import Image
 who, garment = sys.argv[1], sys.argv[2]
-CFG = {('des', 'shirt'): {'ref': 'docs/concepts/des-2d.png', 'ref_box': (680, 260, 900, 470), 'hue': (180, 235), 'sat': 0.09}}
+CFG = {('des', 'shirt'): {'ref': 'docs/concepts/des-2d.png', 'ref_box': (680, 260, 900, 470), 'hue': (180, 235), 'sat': 0.09},
+       # Jayden's jersey: a faded slate grey-blue in the approved reference (very low saturation), white/navy shoulder
+       # stripes left alone (they fall outside the mask: whites are unsaturated and bright, navy is dark).
+       ('jayden', 'jersey'): {'ref': 'docs/concepts/jayden-2d.png', 'ref_box': (200, 340, 420, 520), 'hue': (190, 245),
+                              'sat': 0.035, 'val': (0.28, 0.85), 'ref_hue_filter': True}}
 c = CFG[(who, garment)]
 def lab(rgb): return cv2.cvtColor((rgb / 255).astype(np.float32)[None], cv2.COLOR_RGB2LAB)[0]
 def hsv(rgb): return cv2.cvtColor((rgb / 255).astype(np.float32)[None], cv2.COLOR_RGB2HSV)[0]
@@ -14,10 +18,12 @@ def hsv(rgb): return cv2.cvtColor((rgb / 255).astype(np.float32)[None], cv2.COLO
 r = np.array(Image.open(c['ref']).convert('RGB')).astype(np.float32)
 x0, y0, x1, y1 = c['ref_box']; px = r[y0:y1, x0:x1].reshape(-1, 3)
 hs = hsv(px); keep = (hs[:, 1] < 0.2) & (hs[:, 2] > 0.25) & (hs[:, 2] < 0.7)
+if c.get('ref_hue_filter'): keep &= (hs[:, 0] >= c['hue'][0]) & (hs[:, 0] <= c['hue'][1])
 T = lab(px[keep]); tm = T.mean(0)
 def mask(a):
     h = hsv(a[..., :3].reshape(-1, 3)).reshape(a.shape[0], a.shape[1], 3)
     m = (h[..., 0] >= c['hue'][0]) & (h[..., 0] <= c['hue'][1]) & (h[..., 1] > c['sat']) & (a[..., 3] > 0)
+    if 'val' in c: m &= (h[..., 2] >= c['val'][0]) & (h[..., 2] <= c['val'][1])
     m = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
     return cv2.GaussianBlur(m.astype(np.float32), (0, 0), 0.7)
 lib = json.load(open('src/motion-library.json'))

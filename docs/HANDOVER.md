@@ -290,7 +290,7 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   merged: `scripts/ingest_job.py` (one-command ingest) + `art_status.py` (#20), plate regrades + `LightsCheck` (#22),
   smooth in-betweens + `Performance` blending + `SmoothCompare` (#23), science kit (#24), Ep3-Ep10 animatics that fill in
   as art lands (#25, `npx tsx scripts/animatic_coverage.ts`), wobble checker (#26, `docs/art/wobble-report.md`, 3 redraws
-  in `docs/prompts/redo-wobble.txt`). Open flags for Kyle: Jayden's jersey drawn slate/hooped not sky-blue; gum trees
+  in `docs/prompts/redo-wobble.txt`). Jayden's jersey: checked 2026-12-02, the approved reference itself is a faded slate grey-blue with white/navy shoulder stripes, so the slate sheets were right; all Jayden frames are now colour-matched to it (`match_colour.py jayden jersey`, re-run after each Jayden ingest; hooped-pattern sheets are a drawing issue, not colour). Other open flags: gum trees
   in `dairy`, `pouilly-field`, `dorset-field`; WHO emblem on `1207_model_smallpox-hunters`; beer stubby in `pod-interior*`;
   Red Cross sign on `clinic-outside`.
 - **Original sheets are NOT committed (from 2026-12-01 23:45, Kyle):** every source sheet (`NNNN_who_view_action_12f.png`,

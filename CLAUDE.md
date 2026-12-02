@@ -37,7 +37,8 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
   (bloom = happy, droop = confused). Overkeen Australia-obsessed tourist, intelligent but gullible; thinks "Mate" is her
   Earth name; calls Des "Desmond".
 - **Jayden Moala:** 14–15, Tongan-Australian, Western Sydney, footy-mad (one trait, not his identity); old hand-me-down
-  2003-style sky-blue jersey (no real logos). The crew's warm, cool, quietly smart glue. Get a Tongan community member
+  2003-style sky-blue jersey, so faded it reads slate grey-blue, with white-and-navy shoulder stripes (no real logos;
+  all his frames are colour-matched to the reference: `python3 scripts/match_colour.py jayden jersey`). The crew's warm, cool, quietly smart glue. Get a Tongan community member
   to sanity-check his design and voice.
 - **Beryl:** young female kookaburra (named after her nan), big fluffy head, eye-stripe, scruffy crest, no accessory.
   Anxious to be liked; the laugh is her whole emotional range; the crew is her found family.
