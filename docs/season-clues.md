@@ -27,4 +27,4 @@ Reveal: late in Season 1 (episode to decide), a quick montage of these moments f
 |---|---|---|---|
 | 2 | Clips a clothes peg to sleeping Craig's ear. ("…Nothing?") Craig wears it through the door; Des later finds it and puts it on his nose | None | In script v2.3 |
 | 3+ | (to plan, escalating, e.g. a bowls-club "Volunteer of the Month" sash while he sleeps) | None | Proposed |
-| ? | **Payoff:** Craig gets him back, and they get their moment | The first engagement | Episode to decide (Ep6 suggested) |
+| 6 | **Payoff:** Jayden's biscuit-under-the-cup trick; Craig steals the biscuit unseen, then slides him a second one. Jayden realises Craig was in on it all along | The first engagement, and a grin | Decided (Codex beat + Claude's realisation, 2026-12-02) |
