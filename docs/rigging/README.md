@@ -4,6 +4,19 @@ Build the five recurring crew rigs once. Prove them against the Episode 1 v6 scr
 
 **Working branch** `ep1-rig-contact-study`. Start here and in [the beat-by-beat movement plan](../episode-1-movement.md). Check [the script](../scripts/ep1-semmelweis-v6.md) for the dramatic intention of each action. The separate [JOB 38 motion tests](../motion-tests.md) retain their own file names and approval process.
 
+## Current painted shot review
+
+[Play the four-shot review reel](previews/episode-1-painted-scenes.mp4). These silent shots were rendered separately. The running order is for review. The sleeve-grab drawing, Beryl's door exit, the ledger turn toward Jayden and integration into the episode edit remain open.
+
+| Reel time | Source in scripts/rigging | Beat |
+|---|---|---|
+| 0:00 | clinic_continuity.py | One uninterrupted tracking shot. Anna holds the bedding as the nurse gestures. The foreground jamb passes first. Intermediate paintings, premultiplied resizing and local edge-colour cleanup reduce stepping and pale fringes. |
+| 0:08 | mate_notebook.py | In the pod, Mate lifts her pencil over the notebook and leaves the box blank. |
+| 0:12.17 | ward_ledger.py | Semmelweis follows the figures down the ledger before showing it to Jayden. |
+| 0:17.17 | beryl_morgue.py | Beryl grips the timber perch, recoils and settles after her involuntary cackle. |
+
+From the repository root run `python scripts/rigging/clinic_continuity.py`. The other three scripts accept the repository root and an output MP4 path, e.g. `python scripts/rigging/mate_notebook.py . mate-notebook.mp4`. These use Pillow, NumPy, SciPy and FFmpeg. Include public/motion-ib, public/motion, public/plates and the referenced trolley prop in sparse checkouts.
+
 ## What runs today
 
 | Deliverable | Where to find it | Level reached |
