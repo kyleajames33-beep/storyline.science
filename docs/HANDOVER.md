@@ -37,6 +37,7 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
 ## Latest (2026-12-02 evening) — read this first
+- Kyle rejected the earlier arm-swap rig and asked for more joints. A four-second walking prototype uses the approved Des style drawing, two-bone legs, planted feet and articulated arms. Run `python3 scripts/des_joint_walk.py` (Pillow, NumPy, FFmpeg). Output: `out/motion-tests/des-jointed-walk.mp4`. Review the crossover and cut edges with Kyle. JOB 38 C1/C2 and the facial rig are still outstanding.
 - **Motion test takeover:** JOB 38 still contains only references and instructions. Image generation hit its quota
   on A-02. The existing staging control has a repeatable full-resolution clip, and the Test A render command is ready
   for the six walk frames. See `docs/motion-tests.md` for render commands, review criteria and the Test C handoff.
