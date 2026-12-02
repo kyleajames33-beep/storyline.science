@@ -312,6 +312,21 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - **Parked:** puppet-parts test (`docs/prompts/puppet-test-semmelweis.md`), AI video tests (Wan 2.2 needs a GPU;
   Kyle has a regular laptop), public-domain "receipt" inserts.
 
+## Latest scripts live in Drive, not the repo (found 2026-12-02 19:45)
+Another session (Codex/other chat, 2 Dec ~13:10-15:30) took the scripts further in Drive (Storyline Science folder
+`1TpwgFkpivX8HCbVdLulKlwVFC4hiMtpR`). **The repo files `docs/episodes/ep1-semmelweis.md` (v3) and `ep2-snow.md` (v2.3+) are behind.**
+- Ep1: script v4 (`1subZ3209WvqiANii9lIMuOttRef0sijDweXrilauqDY`, applies Kyle's 2 Dec decisions: new title "They Locked Up
+  the Doctor Who Told Them to Wash Their Hands"; Mate V.O. promise line; crash cold open ~13 s, Gumbowie ~35 s total; the full
+  crash origin moves to the channel trailer / a Short) -> v5 -> **v6** (`1w-au4xqAjTsV63Be5QuV8Xpm6rYPLFJ3PMH07aXb_R4`, ~6:50).
+- Ep2: v2.4 (`1uKxJ4cgZVoFPQwJVYiPVB8yUIRLwARyXjL2ttRmBYWU`) -> v2.5 -> **v2.6** (`1k5-eRI5GBtKNXJKqAUOFxc3aL9tZ6BLBaNE2kZC3PtI`, ~7:30).
+- Reviews (simulated viewer panels): Humour review (`13QznZEvfRaytrRcEP_lB46hdOkTUVQSlOmbAn38ia6Y`), Round 2
+  (`1LbfGJoBWwzHN1kqQ5FJ7i25uETAAlubBU2zlZUHb7DE`), re-reviews (`13mijZ2u8xP9SQDZo0osD8hzqJre7nfI71-guOtYEqMU`,
+  `1yeD9n1oVj5KL2UJ1yYRzVU5O1IIKkP9Z7Lu3Rs-tg9U`). All six panel perspectives would take Ep1 v6 / Ep2 v2.6 to the table read.
+- **Divergence to merge before voicing:** Ep2 v2.6 predates Kyle's evening table-read calls in the repo (Des's acceptance is
+  "Righto. So it was the water. ... Smelly water." -- v2.6 still has "Felt like it was the smell", which Kyle rejected as arrogant;
+  "Yes. Once. Bowls club. 2004."; prank-war beats; Mate's "Evening, Snowy" / C-H rule). Merge v2.6 + repo calls into one script.
+  v4 refers to `docs/research/ep1-semmelweis-facts.md`, `ep2-snow-facts.md` and `docs/scripts/table-read-ep1-ep2.md`, which are not in the repo.
+
 ## Open threads in conversation
 - Character depth, crew by crew (in progress). Des's backstory done (widower, Gumbowie handyman, bypass, 1989 clipping; wife's name: Lorraine). Jayden's family done
   (mum the town GP, dad a sparky). Next: more depth for Mate, Beryl and Craig.
