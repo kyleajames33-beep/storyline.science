@@ -17,6 +17,12 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Voice (Decided):** warm, a bit nasal, earnest; a country bowls-club bloke. Friendly, chatty, tells you about his
   new hose fitting like it's breaking news. ElevenLabs voice design brief: "warm, slightly nasal, earnest country
   Australian man in his fifties, friendly and chatty, unhurried, sincere".
+- **ElevenLabs voice (Decided 2026-12-02):** text-to-speech (not Kyle performing) with library voice **Tanksinker**
+  (`YrAYvOVjAFiqVwBgB4qI`), model eleven_v4. Start every Des line with the character tag
+  `[an older country Australian man, about 65, broad outback drawl, weathered and a bit gravelly, unhurried]`, then
+  per-line delivery tags such as `[slowly, thinking it over]`, `[pause]`, `[quietly satisfied, completely sincere]`.
+  Test: ElevenLabs flow "Des voice test 01". Note: Tanksinker is a shared library voice; a voice designed on Kyle's
+  own account to match it is the option if Des must sound unique.
 - Well-meaning but dumb, occasionally and accidentally right. Fixes things; "fine-tunes" the pod door. Admires doors.
 - Never knows he's funny. His lines must be things a real sincere bloke would say, not writer jokes.
 - **Backstory (Decided 2026-12-01, Kyle):** married and widowed. He and his wife couldn't have kids. She passed away,
