@@ -90,3 +90,8 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
 - **LOCKED (Kyle, "I like it"): Jayden = Rachel** with the scruffy-boy tag (exact tag in the character bible). Range test (rising panic "Oh no, no, no!" + whisper "Not that one", 282 credits a take) to check the voice holds when loud or quiet.
 - Lesson for the cast: library voice + a character tag at the start of every line works; voice design can't do Australian accents.
 - Range test result: "a bit girly and uncool" when panicking. Jayden is the cool one. Revised tag: "...the cool kid, laid-back, effortlessly confident, never shrill, keeps his voice low even when worried..." with low, flat worry for panic lines (320 credits a take). Character bible updated with the revised tag.
+- Kyle OK'd the cool-Jayden tag ("yeh ok cool").
+
+## Beryl voice test 01 (2026-12-02)
+- Short Ep2 line, eleven_v4: "[a young Australian woman, soft and quick, slightly breathy, anxious to be liked, trails off at the ends of sentences] [tiny] Oh. Sorry. I thought it was... [nervous titter] sorry."
+- Candidates (2 takes each, 180 credits a take): **Gabby** (`7AT99iuMA9sXzwoSxG9H`, soft young Australian), **Ruby Roo** (`b8gbDO0ybjX1VA89pBdX`, sweet, sunny, made for animation), **Milly - Character** (`BB9S0ZoOunfdUYSciL2X`, playful cartoon voice). Flow "Beryl voice test 01" (`DYo4Edjkn4NFypQfwW09`).
