@@ -28,6 +28,11 @@ Touchstones for tone: *The Castle*, Carl Barron, *Kath & Kim*, *Summer Heights H
 - **The kookaburra (Beryl):** desperate to be polite and liked; her nerves leak out as tiny, specific awkward moments (see below). The big laugh is rare.
 - **Shared history:** they've all known each other for ages and barely acknowledged it. A nod across the yard counts as friendship.
 
+## The show's comedy in one line (Kyle, 2026-12-02)
+**"Everyone in the show thinks it's normal except the viewer."** Characters are sincerely, happily at ease with things
+that are absurd, tiny or wrong, and nobody inside the scene flags it. (From "Dale dug a hole": the dad is kind, the son
+is proud, both are happy, and only we can see how small it is.)
+
 ## Land it and stop (Kyle, 2026-12-02)
 The joke is the short sincere line ("Easy. Both." / "I have."). Never add the explaining sentence after it.
 

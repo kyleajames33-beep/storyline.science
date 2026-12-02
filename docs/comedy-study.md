@@ -96,6 +96,13 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
 - Michael Scott, "feared or loved? Easy. Both." Kyle: the joke is that he **sets up the rule and then breaks his own
   rule**, which defeats the whole point. The extra explanation that follows only weakens it: land it and stop.
 - Bandit in Bluey, playing a silly kids' game as if it's life or death, because it matters to them.
+- **"Dale dug a hole. Tell 'em about the hole, Dale."** (The Castle): **Kyle's favourite, "by far".** His read: it's
+  the delivery; Darryl is being genuinely kind, building his son up in front of others over something absurdly
+  insignificant; and crucially **Dale isn't mortified, he's proud too. They're both happy with it.**
+  **The core engine, in Kyle's words: "everyone in the show thinks it's normal except the viewer."** This is the
+  show's comedy in one line (it's also why talking animals and an alien are "a bit odd, not that odd"). Note: Claude's
+  first try had the praised character mortified (Beryl and a worm); that breaks it. Both people must sincerely think
+  it's a fine and normal thing to be proud of. Use the engine, never the line's shape.
 - **Homer, warm setup turned ruthless** (Kyle: "absolutely hilarious"): "You tried your best and you failed miserably.
   The lesson is, never try." What Kyle loves is the hidden ruthlessness: it sounds like it's going to be kind, and it
   isn't. Same engine as Homer picking the team: "the rest of you made the team, except you, you and you", and
@@ -121,6 +128,9 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
   Captain Holt's deadpan, Michael's "I declare bankruptcy", Kel's "purveyor of fine meats".
 - Malapropism gags (Kim's "effluent"); Russell Coight's disaster-behind-him gag.
 - Copying a joke's situation, even reworded (the Dennis Denuto "vibe" version was "too copied").
+- Homer's "work for it… they're about to announce the lottery numbers" and Michael's Wikipedia speech ("kind of
+  funny"; Michael's the better of the two); Homer's "weaseling out of things", Michael's "running away from my
+  responsibilities", Kath & Kim's "noice, different, unusual" (none landed).
 - Michael's "a little stitious" ("a bit lazy"); Homer's "just because I don't care doesn't mean I don't understand"
   ("okay, not exceptional").
 - Claude's cold joke lists ("trying too hard"): Mate's incident report, postcards home, the Wi-Fi, the $2 coin,
