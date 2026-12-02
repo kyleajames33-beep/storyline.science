@@ -80,3 +80,40 @@ lovable (more Darryl Kerrigan than Michael).
 ---
 **Next entries to do with Kyle:** keep adding his favourite moments (The Castle, Kath & Kim, Russell Coight, Summer
 Heights High, Bluey, South Park, Seinfeld…), one at a time, same format.
+
+---
+
+## Kyle's taste map (voice session, 2026-12-02): what lands and what doesn't
+Running list. Kyle: "it's just as important to know what's wrong as it is to know what's right." Present comparisons
+**three at a time** (more is too many to hold by voice).
+
+**Hits (Kyle laughed or loved it):**
+- Hank Scorpio and Homer: Homer dead serious and dumb, unfazed by absurd generosity.
+- Michael Scott, "sometimes I just start talking" (the David Wallace scene): confident innocence that loses the thread
+  mid-sentence and admits it.
+- Michael Scott given the gold medal at the office games: confidently, happily wrong, close to tears at the anthem,
+  while everyone knows and kindly lets him have it. "Confident innocence that's completely wrong, and it's so nice."
+- Michael Scott, "feared or loved? Both": sincere, absurd logic.
+- Darryl Kerrigan, "How's the serenity?" under the power lines: sincere contentment with something objectively bad.
+- Darryl Kerrigan, "straight to the pool room": not even sure it's funny, but loves the **kindness**, a man who makes
+  everyone feel valued and gives them what they want.
+- Schmidt, Winston's committed-but-rubbish pranks, Nick's silliness, Drax's literal deadpan.
+- Ours so far: "You seen Des?" / "Yes." / "…What?" / "I have."; Des giving 1854 directions with total confidence
+  ("left at the servo, past the IGA": "kind of funny"); **Des's visitors' book** that he gets every historical figure
+  to sign (Kyle: "a cute thing about him").
+- Borderline: Ron Swanson ordering all the bacon and eggs ("pushing the boundaries of silliness"); Homer's "takes two
+  to lie" ("a bit closer").
+
+**Misses (Kyle: cheap, forced, or just not funny to him):**
+- Puns and set-up/punchline gags; anything that would get a rimshot.
+- Slapstick escalation (Sideshow Bob's rakes); elaborate set-piece pranks (the stapler in jelly).
+- Catchphrase-style quotes: Ralph Wiggum ("forced"), Homer's "S-M-R-T" ("forced"), Ron Swanson's sayings, Dwight,
+  Captain Holt's deadpan, Michael's "I declare bankruptcy", Kel's "purveyor of fine meats".
+- Malapropism gags (Kim's "effluent"); Russell Coight's disaster-behind-him gag.
+- Copying a joke's situation, even reworded (the Dennis Denuto "vibe" version was "too copied").
+- Claude's cold joke lists ("trying too hard"): Mate's incident report, postcards home, the Wi-Fi, the $2 coin,
+  fixing Snow's squeaky door, "have you tried the bowls club", "mostly doors".
+
+**What the hits share:** a character being completely, sincerely themselves; confidence that's wrong but warm; others
+who are unfazed or kindly let it go; real kindness underneath; the joke falls out of a scene, never a set-up line.
+**Working method:** find jokes inside scenes during table reads, not in cold lists; keep adding Kyle's own moments here.
