@@ -27,9 +27,10 @@ has no idea. And the wider Scorpio–Homer dynamic: a wildly eccentric genius de
 him with absurd things out of nowhere, and Homer is utterly **unfazed** by all of it. The unbothered acceptance of the
 ridiculous is the funniest part.
 **How we use it (Proposed):**
-- **Pasteur and Des, Ep5 (Claude's idea, not yet agreed):** Pasteur, a famous showman, decides Des is a fellow genius
-  (the '89 pipes clipping), and keeps handing him lab coats, sheep, honours, out of nowhere. Des nods along like it's a
-  Tuesday at the bowls club.
+- **The Gumbowie council bloke and Des (Decided, Kyle):** an ongoing version, not a one-off. The Schmidt-style council
+  bloke is convinced Des is a genius off pure flukes, and his admiration grows every episode; Des stays unfazed.
+  (Claude's earlier one-episode idea, Pasteur treating Des as a fellow genius in Ep5, is dropped in favour of this;
+  a light echo is still possible.)
 - **Ep2, added to Act 5 (Kyle: "that's funny"):** the chairman's big rhetorical question; Des, dead serious, raises
   his hand: "Yes. Once. Bowls club, 2004."
 - **Des, the natural owner of this.** Someone asks a big rhetorical question and Des, chuckling, answers it:

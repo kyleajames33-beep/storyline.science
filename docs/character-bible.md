@@ -168,10 +168,14 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   bits only, never Nick's actual gags.
 - **Winston's flavour for the prank war:** Jayden is committed to his pranks but not very good at them (elaborate,
   slightly rubbish), which makes Craig's one perfect comeback land even harder.
-- **A Schmidt-style recurring local (Decided, Kyle: "that's awesome"):** a Gumbowie council bloke or the bowls club
-  president, trying far too hard to make the fading town "world-class", with a laminated five-year plan. Vain, fussy,
-  precise, a little pompous, and fiercely loyal underneath: when it counts, he turns up for Des. Needs his own running
-  rule he keeps breaking (our own invention, not Schmidt's jar). Name and gag to decide.
+- **A Schmidt-style recurring local (Decided, Kyle: "that's awesome"):** the Gumbowie council bloke (Val already runs
+  the bowls club), trying far too hard to make the fading town "world-class", with a laminated five-year plan. Vain,
+  fussy, precise, a little pompous, and fiercely loyal underneath: when it counts, he turns up for Des. Name to decide.
+  - **His running gag (Decided 2026-12-02, Kyle: "Yeah, I do"): he is convinced Des is a genius, purely off flukes.**
+    Every episode some accident goes Des's way in front of him, and his admiration grows (he cites Des in council
+    meetings, asks his advice on the five-year plan, may have started a file). Des just accepts it, totally unfazed,
+    the way Homer accepts Hank Scorpio. It's an ongoing joke across the season, not a one-off (Kyle's point), which is
+    why it lives with a Gumbowie local rather than a one-episode history guest.
 
 ## The pod door: how the trips work (Decided 2026-12-01, Kyle by voice: "all three are worth putting together")
 - **It's Mate's pod, and it's broken.** Her craft crashed at Des's place. Des patched it with an old wooden door and his
