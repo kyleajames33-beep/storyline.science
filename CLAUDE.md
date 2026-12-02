@@ -13,8 +13,8 @@ ChatGPT (images). Main episodes 6–10 min plus 45–60 s Shorts cut from each.
   HSC Science cross-promotion. Separate general-audience channel; never set as "made for kids".
 - **Audience:** curious 14–24 (core: drama, injustice, dark humour, gross facts with a wink); curious adults 25–45
   (Bryson readers); teachers and parents as a bonus.
-- **Series 1 "Germ Wars" (disease & medicine):** Ep1 Semmelweis (Vienna 1847), Ep2 John Snow (London 1854),
-  Ep3 Jenner (draft). Topics come from the junior-science core shared by NSW/US/UK; each episode is quietly mapped
+- **Series 1 "Germ Wars" (disease & medicine):** 10 episodes, locked 2026-12-01 (`docs/season-arc.md`):
+  Semmelweis, Snow, Typhoid Mary at the bowls club, Jenner, Pasteur, door malfunction, Florey, smallpox, Ebola, finale. Topics come from the junior-science core shared by NSW/US/UK; each episode is quietly mapped
   to a NSW outcome. Backlog: `docs/episodes/backlog.md`.
 - **Content rules:** packaging first (title + thumbnail before making it); first seconds deliver the title's promise;
   hero, villain (the germ), rising stakes, twist, payoff; every episode has short **science beats** showing what nobody
@@ -46,7 +46,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 - **Cameo:** a sleepy koala hidden somewhere absurd in every era (Easter egg; never wakes). Pip the mouse is retired.
 - **Comedy:** The Castle / Carl Barron / Kath & Kim / Russell Coight: sincere characters who don't know they're funny,
   misunderstandings and awkwardness, never forced gags, never mean, no tired Aussie clichés (beer, barbie, crikey).
-  Rules: `docs/humour-guide.md`. Talking animals and an alien are "a bit odd, not that odd".
+  Rules: `docs/humour-guide.md`; worked examples from other shows: `docs/comedy-study.md`. Talking animals and an alien are "a bit odd, not that odd".
 
 ## Look
 - Funky, attitude-filled characters in rich, glowing, immersive worlds (feel refs: Hilda, Coco, Raya, The Bad Guys
@@ -78,4 +78,4 @@ and warm. Beryl: soft, quick, trailing off. Craig: deep, slow, gravelly.
 ## Open questions
 Channel name **Des & Mate** (written with the ampersand, singular "Mate") chosen 2026-12-01; not locked until Kyle
 checks YouTube, the @DesAndMate handle,
-Instagram and TikTok are free; posting cadence; season length (8 proposed).
+Instagram and TikTok are free; posting cadence.
