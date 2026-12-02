@@ -49,6 +49,10 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Voice (Decided):** bright and over-enunciated, like a newsreader who's never been outside. Precise, formal,
   slightly too careful. Mispronunciations are written phonetically in the script ("pen-a-silly-um"); words she
   always gets wrong go in an ElevenLabs pronunciation dictionary.
+- **ElevenLabs voice (Decided 2026-12-02):** text-to-speech with library voice **Georgia K** (`h5EerLZbdVHFXe9rEGjM`),
+  model eleven_v4. Start every Mate line with `[a bright, earnest young woman, crisp Oxford English, over-enunciated,
+  completely sincere]`; for her Aussie attempts add `[trying very hard to sound casually Australian]`. Test: ElevenLabs
+  flow "Mate voice test 01".
 - **Accent: Oxford English, trying very hard to go Aussie (Decided 2026-12-02, Kyle).** She learnt English at university
   on her home world, entirely from very proper, old-fashioned "Oxford" English, so she speaks it perfectly. Then she
   crash-landed in Gumbowie, and she is sincerely, diligently adjusting herself to sound Australian: she starts a line
