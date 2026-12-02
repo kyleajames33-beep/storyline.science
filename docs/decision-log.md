@@ -228,3 +228,5 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 | 2026-12-02 | **Codex gets full access to the work (Kyle; he may give Codex more responsibility, incl. images).** Added `AGENTS.md` (Codex's guide), copied the Drive-only Ep2 v2.6 script + latest review summary into `docs/scripts/`, JOB 38 into `docs/prompts/`, wrote `docs/motion-tests.md`, and put a "Latest" section at the top of `docs/HANDOVER.md` |
 | 2026-12-02 | Kyle rejected the earlier Des arm-swap rig and asked to try again with more joints. The new articulated walk is awaiting review. |
 | 2026-12-02 | Kyle liked the articulated walk and asked to refine the high knees, left arm and black eyes. |
+
+2026-12-02 — Kyle approved starting the Episode 1 movement plan and Anna interaction study, with reusable character rigs and clean silhouettes. Production artwork and episode integration await review of the study.
