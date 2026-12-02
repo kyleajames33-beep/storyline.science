@@ -38,3 +38,21 @@ not a 1950s announcer**.
 **Fallback (Decided 2026-12-02, Kyle):** if no library voice is right, Kyle records the lines himself (he has a strong
 Aussie accent) and the ElevenLabs voice changer turns his performance into each character's voice, keeping his accent,
 timing and delivery. If a friend's voice is cloned, only with their permission.
+
+**Kyle (2026-12-02):** best library option is Aussie Bruce (hk6wpUusj7FFV03U5LvR); the other two "pretty silly". Kyle is
+leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice and he owns the sound.
+
+### Using Kyle's own voice: how it works and what it costs (checked 2026-12-02)
+- **Voice Changer** (Kyle performs, the voice changes, his accent, timing and acting stay): 1,000 credits per minute of
+  audio, max 5 minutes per clip. An episode has roughly 3-5 minutes of dialogue, so ~3,000-5,000 credits (~10,000 with
+  retakes). His Creator plan gives 121,000 credits a month: plenty, no extra cost.
+- **Professional Voice Clone of Kyle** (only needed if he wants to *type* lines in his own voice): included in Creator
+  (1 slot, unused). Needs at least 30 minutes of clean recording (about 3 hours is ideal). Instant clone also included
+  (1-5 minutes of audio), lower quality.
+- **Recommended setup (Proposed):** Kyle performs Des, Jayden, Craig and the Aussie locals himself. Des can simply be
+  Kyle's own voice, and the others go through the voice changer into custom voices designed only for this account
+  (so they're not recognisable stock voices). The accent comes from Kyle's performance, which fixes voice design's
+  English-accent problem. Mate isn't Aussie, so her polished English is best from a performer with that accent, or
+  from text-to-speech with a British voice. Beryl may suit a female performer (a friend or family member) through
+  the voice changer.
+- Commercial use of generated audio is allowed on paid plans; check the ElevenLabs terms before release.
