@@ -67,10 +67,13 @@ def render(source_path, output):
     rgb = np.array(src)
     # The approved style sheet has a pale cream background.
     bg = (rgb[:,:,0] > 218) & (rgb[:,:,1] > 176) & (rgb[:,:,2] > 125)
-    rgb[bg,3] = 0
+    # Both eye whites in the centre drawing use the same cream as the paper.
+    bg[108:137, 816:845] = False
+    bg[104:123, 850:865] = False
+    rgb[bg, 3] = 0
     src = Image.fromarray(rgb)
     parts = {name: cut(src, outline) for name, outline in OUTLINES.items()}
-    period, stride, ground = 32, 185, 595
+    period, stride, ground = 32, 165, 595
     scale = .55
     width, height = 1280, 720
     plate = Image.open(ROOT/"public/plates/yard-night-crashed.jpg").convert("RGB")
@@ -102,7 +105,7 @@ def render(source_path, output):
                 img = part.transform(tuple(hi-lo),Image.Transform.AFFINE,affine,Image.Resampling.BICUBIC)
                 stage.alpha_composite(img,tuple(lo))
 
-            pelvis = np.array([632.,ground-(982-587)*scale + 3.5*math.sin(2*wave)])
+            pelvis = np.array([632.,ground-(982-587)*scale + 1.8*math.sin(2*wave)])
             center = np.array([800,587])
             lean = -.025 + .018*math.cos(wave)
             def body(pt):
@@ -116,22 +119,22 @@ def render(source_path, output):
                 else:
                     u = 2*t-1
                     foot_x = stride*(-.25 + .5*(u-math.sin(math.tau*u)/math.tau))
-                    lift = 77*math.sin(math.pi*u)**1.4
+                    lift = 30*math.sin(math.pi*u)**1.35
                 ankle = np.array([632+side_x+scale*foot_x,ground-scale*((993 if side=="near" else 983)-ankle0[1]+lift)])
                 knee = knee_position(hip,ankle,scale*np.linalg.norm(knee0-hip0),scale*np.linalg.norm(ankle0-knee0))
                 kx, ky = knee
                 ImageDraw.Draw(stage).ellipse((kx-7,ky-8,kx+7,ky+8), fill=(218,143,74,255))
                 place(side+"Thigh",hip0,hip,angle(knee-hip)-angle(knee0-hip0))
                 place(side+"Shin",knee0,knee,angle(ankle-knee)-angle(ankle0-knee0))
-                place(side+"Boot",ankle0,ankle,.20*math.sin(math.tau*(t-.5)*2) if t>=.5 else 0)
+                place(side+"Boot",ankle0,ankle,.105*math.sin(math.tau*(t-.5)*2) if t>=.5 else 0)
             def arm(side, phase):
                 shoulder,elbow,wrist = map(np.array, JOINTS[side][3:])
-                a = .28*math.cos(phase)
-                b = a-.14-.19*(1-math.cos(phase))
+                a = .15*math.cos(phase)
+                b = .14*math.cos(phase-.20) - .075
                 sh = body(shoulder)
                 el = sh + scale*(rot(a) @ (elbow-shoulder))
                 wr = el + scale*(rot(b) @ (wrist-elbow))
-                place(side+"Hand",wrist,wr,b+.055*math.sin(phase))
+                place(side+"Hand",wrist,wr,b+.025*math.sin(phase-.30))
                 place(side+"Fore",elbow,el,b)
                 place(side+"Upper",shoulder,sh,a)
                 place(side+"Sleeve",shoulder,sh,a)
