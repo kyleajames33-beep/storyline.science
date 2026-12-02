@@ -37,6 +37,7 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
 ## Latest (2026-12-02 evening) — read this first
+- Episode 1 interaction study and review commands: `docs/episode-1-movement.md`. A five-second Anna/nurse blocking test and revised Des matte await visual review.
 - Des walk revision: Kyle liked the jointed prototype and asked for a lower gait, a more natural left arm and a fix for the black eyes. The updated renderer lowers swing-foot clearance, shortens the stride, relaxes both elbow/wrist arcs and preserves the original eye whites during paper removal. The revised clip awaits review.
 - Kyle rejected the earlier arm-swap rig and asked for more joints. A four-second walking prototype uses the approved Des style drawing, two-bone legs, planted feet and articulated arms. Run `python3 scripts/des_joint_walk.py` (Pillow, NumPy, FFmpeg). Output: `out/motion-tests/des-jointed-walk.mp4`. Review the crossover and cut edges with Kyle. JOB 38 C1/C2 and the facial rig are still outstanding.
 - **Motion test takeover:** JOB 38 still contains only references and instructions. Image generation hit its quota
