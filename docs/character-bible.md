@@ -130,6 +130,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **Voice (Decided):** soft and quick, slightly breathy, speeds up when nervous and trails off at the ends of
   sentences. A tiny bird-like chirp sneaks in only at big panic moments (not every line, or it goes cartoony). Her
   voice can grow braver over a season.
+- **ElevenLabs voice (Decided 2026-12-02):** text-to-speech with library voice **Milly - Cheerful Aussie Character
+  Voice** (`BB9S0ZoOunfdUYSciL2X`), eleven_v4. Start every Beryl line with `[a young Australian woman, soft and quick,
+  slightly breathy, anxious to be liked, trails off at the ends of sentences]`. Test: ElevenLabs flow "Beryl voice test 01".
 - **The laugh is her whole emotional range (Decided):** a tiny nervous titter when anxious (most of the time); a warm
   little chuckle when genuinely happy (e.g. when Jayden backs her up); the full, uncontrollable cackle only now and
   then, at big moments. Still rare as a wrong-moment gag (see humour guide); never at the dead.
