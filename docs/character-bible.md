@@ -105,8 +105,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 - **ElevenLabs voice (Decided 2026-12-02):** a woman voicing a boy (the cartoon convention; ElevenLabs won't design
   child voices and its adult male voices sounded like "a man talking like a kid"). Text-to-speech with library voice
   **Rachel - Warm & Authentic Australian** (`U9VgC8Xinl7nnNsyDd3J`), eleven_v4. Start every Jayden line with
-  `[a voice actress playing a 13-year-old boy, deeper and rougher than her normal voice, scruffy and a bit mumbly, lazy
-  casual teenage-boy delivery, not polished, broad Western Sydney Aussie accent]` (13 is only a voice cue; he is still
+  `[a voice actress playing a 13-year-old boy, deeper and rougher than her normal voice, the cool kid, laid-back,
+  effortlessly confident, never shrill, keeps his voice low even when worried, broad Western Sydney Aussie accent]`
+  (revised after the range test: the first tag went "girly and uncool" when he panicked; he's the cool one) (13 is only a voice cue; he is still
   14-15). Test: ElevenLabs flow "Jayden voice test 01". Still include the voice in the Tongan community check.
 - **Personality (Decided, revised 2026-12-01):** the cool one, and *unintentionally* smart: he just knows things from
   having heard them somewhere, and says them without trying to sound clever. Confident enough that he never needs to
