@@ -13,7 +13,7 @@ The door closes behind her.
 
 **MATE (V.O.):** Report, entry one. Vienna. In this hospital, women would rather give birth in the street than in this ward. Eighteen years later, the doctor who worked out why would be locked away.
 
-Title over the closed door: GERM WARS: WASH YOUR HANDS.
+Title over the closed door: WASH YOUR HANDS. (v6.1, Kyle: no "Germ Wars" on screen)
 
 ## Crash (0:20–0:31)
 Night. Des's yard, Gumbowie. A streak across the stars. A thump in the veggie patch. DES steps out in his faded tartan dressing gown and hat. His torch finds a dazed sapling with gumnut eyes.
