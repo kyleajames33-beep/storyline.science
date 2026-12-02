@@ -84,9 +84,14 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
 - **Who:** crew, Mary, Val (president), Sharon (club kitchen), Kevin, Dr Mele Moala, Sione Moala
 - **What happens:** Des brings Mary to Saturday's function. Sharon, who has run this kitchen for 22 years, is not thrilled.
   Mary takes it over anyway: roast, shepherd's pie, and for dessert her peaches and ice cream. Sharon's own scones still
-  go out (baked, piping hot). Val makes a speech about the new shade sail. Kevin has four bowls of ice cream. Jayden's
-  mum Mele arrives late from the clinic, eats a scone standing up, and is called away again. Sione and Des admire the
-  club's new ice machine together with deep mutual respect.
+  go out (baked, piping hot).
+- **Beryl at the coat rack:** Beryl takes Sharon's invitation to heart and settles on top of the coat rack. A bloke
+  comes in with his jacket. BERYL: "I can take that." By the time the speeches start, she's taking coats from a little queue.
+- **Jayden introduces Val:** On his way to the microphone, Jayden passes Beryl. She asks if he's ready. JAYDEN: "Yeah,
+  I'll just wing it." At the microphone he unfolds a page, then unfolds it again. At the top, underlined twice:
+  **SOUND CASUAL.** He introduces Val, who makes her speech about the new shade sail.
+- Kevin has four bowls of ice cream. Jayden's mum Mele arrives late from the clinic, eats a scone standing up, and is
+  called away again. Sione and Des admire the club's new ice machine together with deep mutual respect.
 - **Key lines:** SHARON: (watching Mary take her apron) "…Make yourself at home, then." · VAL: "…and on behalf of the
   committee, the shade sail." (polite applause; Beryl applauds last and longest) · MATE: (writing) "Shef-erd's pie."
   JAYDEN: "Shep-erd." (notebook page)
