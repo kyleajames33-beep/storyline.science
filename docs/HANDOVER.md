@@ -125,7 +125,7 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   front-talk/walk-away/run/startle/aussie-thumbs-up/rain-delight/write-fast/notebook-check/step-through/sit/wilt-unwell,
   Jayden front-idle/front-talk/walk-away/run (Des shirt colour-matched). Rest of JOB 10 1006-1030 (`docs/motion/gumbowie/`):
   plates `clinic-inside`, `jayden-house`, `shed-inside`, `yard-dawn` (sun), `yard-rain` (rain), `verandah-night` (candle);
-  actions mary/cook-stir/indignant/serve-plate, val/bowl, kevin/idle, sharon/laugh, mele/check-patient/talk,
+  actions mary/cook-stir/indignant/serve-plate, val/bowl, kevin/idle, bev/laugh, mele/check-patient/talk,
   group/bowls-sick; props `meat-tray`, `bowls-ball`, `potato-salad`, `cooking-pot`, `peach-ice-cream` (faint fringe
   pixels cleared); Ep3 thumbnail `docs/art/keyart/1030_art_thumb-ep3.png`; model sheets for Jayden's mum and dad, the
   bowls regulars and Typhoid Mary in `docs/art/models/`. All of JOB 11 1101-1126 (`docs/motion/germs/`): model sheets
@@ -272,8 +272,9 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   Vibrio, Typhi, anthrax, smallpox/cowpox, Ebola, Penicillium (hero), immune cells; actions; micro-world plates),
   JOB 12 Season 1 heroes & places (1201-1220: Pasteur, Koch, Florey, the Oxford team, Albert Alexander, Fleming, smallpox
   hunters incl. Ali Maow Maalin, Dr Adadevoh; their labs/wards/places; key props). All in `4 · Motion library`.
-  These were chosen because they don't depend on unwritten scripts. Names proposed by Claude (not yet Kyle's):
-  Jayden's parents Dr Mele and Sione Moala; bowls regulars Val, Kevin, Sharon.
+  These were chosen because they don't depend on unwritten scripts. Names approved by Kyle 2026-12-02: Jayden's parents Dr Mele and Sione Moala; bowls regulars Val, Kevin and **Bev** (was
+  Sharon; renamed everywhere in the repo, `public/motion/bev`). **The JOB 13 instructions already in Drive still say
+  Sharon:** sheets may come back named `*_sharon_*`; rename them to `bev` before ingesting.
   **Ingesting:** Run `python3 scripts/ingest_job.py <downloads> --job NN --dry-run` to review the routes,
   then rerun without `--dry-run` to cut and register the assets. The job wrapper checks source ownership
   before replacing an asset and writes `docs/art/contact-jobNN.jpg` for review. Run

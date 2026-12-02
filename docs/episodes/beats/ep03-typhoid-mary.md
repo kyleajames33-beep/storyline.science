@@ -81,21 +81,21 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
 
 ### Scene 4 · ACT 1b · THE FUNCTION (1:30–2:30)
 - **Where:** NEW or queued JOB 10: Gumbowie Bowls Club, clubhouse kitchen + green (✓ confirm JOB 10 item names)
-- **Who:** crew, Mary, Val (president), Sharon (club kitchen), Kevin, Dr Mele Moala, Sione Moala
-- **What happens:** Des brings Mary to Saturday's function. Sharon, who has run this kitchen for 22 years, is not thrilled.
-  Mary takes it over anyway: roast, shepherd's pie, and for dessert her peaches and ice cream. Sharon's own scones still
+- **Who:** crew, Mary, Val (president), Bev (club kitchen), Kevin, Dr Mele Moala, Sione Moala
+- **What happens:** Des brings Mary to Saturday's function. Bev, who has run this kitchen for 22 years, is not thrilled.
+  Mary takes it over anyway: roast, shepherd's pie, and for dessert her peaches and ice cream. Bev's own scones still
   go out (baked, piping hot).
-- **Beryl at the coat rack:** Beryl takes Sharon's invitation to heart and settles on top of the coat rack. A bloke
+- **Beryl at the coat rack:** Beryl takes Bev's invitation to heart and settles on top of the coat rack. A bloke
   comes in with his jacket. BERYL: "I can take that." By the time the speeches start, she's taking coats from a little queue.
 - **Jayden introduces Val:** On his way to the microphone, Jayden passes Beryl. She asks if he's ready. JAYDEN: "Yeah,
   I'll just wing it." At the microphone he unfolds a page, then unfolds it again. At the top, underlined twice:
   **SOUND CASUAL.** He introduces Val, who makes her speech about the new shade sail.
 - Kevin has four bowls of ice cream. Jayden's mum Mele arrives late from the clinic, eats a scone standing up, and is
   called away again. Sione and Des admire the club's new ice machine together with deep mutual respect.
-- **Key lines:** SHARON: (watching Mary take her apron) "…Make yourself at home, then." · VAL: "…and on behalf of the
+- **Key lines:** BEV: (watching Mary take her apron) "…Make yourself at home, then." · VAL: "…and on behalf of the
   committee, the shade sail." (polite applause; Beryl applauds last and longest) · MATE: (writing) "Shef-erd's pie."
   JAYDEN: "Shep-erd." (notebook page)
-- **Actions:** mary/serve-bowls NEW; sharon/arms-folded NEW; val/speech NEW; kevin/eat-ice-cream NEW;
+- **Actions:** mary/serve-bowls NEW; bev/arms-folded NEW; val/speech NEW; kevin/eat-ice-cream NEW;
   mele/scone-phone-leave NEW; sione/admire-machine NEW; des/admire-brass (reuse for the ice machine); mate/cross-out
 
 ### Scene 5 · ACT 2 · TEN DAYS LATER (2:30–3:30)
@@ -150,7 +150,7 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
 
 ### Scene 9 · ACT 5 · THE CARVING FORK (6:00–6:55)
 - **Where:** NEW (queued JOB 10?): bowls club kitchen
-- **Who:** Mary, Mele, Val, Sharon, crew
+- **Who:** Mary, Mele, Val, Bev, crew
 - **What happens:** Mele comes to the club kitchen, kindly, to ask Mary for a test. Val comes too, being official. It goes
   exactly as it went in 1907: Mary picks up a carving fork. She is not a monster; she is frightened and furious and
   proud. A long, tight standoff. Then Beryl's laugh escapes, the full cackle, at the worst possible moment. Everyone
@@ -159,9 +159,9 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
   one thing: that she stops cooking here, and washes her hands, properly, with soap, every time.
 - **Key lines:** VAL: "As president of the club, I'm afraid I'll have to ask you to—" MARY: (fork up) "Ask me what?" ·
   MELE: "You're not in trouble. I just want to check something. You can say no." MARY: "Nobody's ever said that to me."
-  · SHARON: (quietly, folding Mary's apron for her) "Best ice cream I ever had, for what it's worth."
+  · BEV: (quietly, folding Mary's apron for her) "Best ice cream I ever had, for what it's worth."
 - **Actions:** mary/fork-standoff NEW; mary/laugh-surprised NEW; mele/kind-explain NEW; val/officious NEW;
-  sharon/fold-apron NEW; beryl/cackle; beryl/mortified-cu; jayden/hands-on-head
+  bev/fold-apron NEW; beryl/cackle; beryl/mortified-cu; jayden/hands-on-head
 
 ### Scene 10 · ACT 6 · THE DOOR HOME (6:55–7:40)
 - **Where:** `shed-open` → `pod-door-open-*` NEW variant: a New York brownstone back door, winter 1907
@@ -210,11 +210,11 @@ Status: **Proposed beat sheet v1** (Claude, 2026-12-01), for Kyle to react to be
 | Kind | Name | Description | Exists already? |
 |---|---|---|---|
 | model sheet | Mary Mallon | sturdy Irish cook, late 30s, apron, small-brimmed hat; plus "older" variant (1930s) | Partly: JOB 06 #680 describes her; older variant NEW |
-| model sheet | Val, Kevin, Sharon, Dr Mele Moala, Sione Moala | bowls club cast | Queued JOB 10 ✓ |
+| model sheet | Val, Kevin, Bev, Dr Mele Moala, Sione Moala | bowls club cast | Queued JOB 10 ✓ |
 | model sheet | George Soper (silhouette only) | bowler hat, overcoat, back view | NEW (silhouette, cheap) |
 | action | mary/step-out, mary/idle-pot | | Queued JOB 06 #680–681 |
 | action | mary/slice-peaches, cook-stir, serve-bowls, shell-peas, still-turn, fork-standoff, laugh-surprised, pick-up-pot, step-through-back, older-window | | NEW (10) |
-| action | val/speech, val/officious; sharon/arms-folded, sharon/fold-apron; kevin/eat-ice-cream, kevin/shiver-towel, kevin/bowl | | NEW (7) |
+| action | val/speech, val/officious; bev/arms-folded, bev/fold-apron; kevin/eat-ice-cream, kevin/shiver-towel, kevin/bowl | | NEW (7) |
 | action | mele/scone-phone-leave, phone-frown, stop-and-look, kind-explain; sione/admire-machine, hand-tool | | NEW (6) |
 | action | des/inside-machine, des/wash-hands-hum; jayden/chalk-board, look-to-camera, stand-slowly, phone-call; craig/lean-on-foot | | NEW (7) ✓ look-to-camera may be queued |
 | action | soper/knock-silhouette; group/diners-spoons | | NEW (2) |

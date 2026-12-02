@@ -96,7 +96,7 @@ THE LIST
 
 1014 · 1014_model_bowls-regulars.png  (model)
     Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
-    Three Gumbowie Bowls Club regulars on one sheet (front and three-quarter only, two expressions each): (1) Val, 70s, bowls whites and a sun visor, sharp and bossy, the club president; (2) Kevin, 80s, slow and kind, hearing aid, cardigan; (3) Sharon, 50s, runs the club kitchen, apron, big laugh. Original cartoon characters, Aussie country types, never mean caricatures.
+    Three Gumbowie Bowls Club regulars on one sheet (front and three-quarter only, two expressions each): (1) Val, 70s, bowls whites and a sun visor, sharp and bossy, the club president; (2) Kevin, 80s, slow and kind, hearing aid, cardigan; (3) Bev, 50s, runs the club kitchen, apron, big laugh. Original cartoon characters, Aussie country types, never mean caricatures.
 
 1015 · 1015_model_typhoid-mary.png  (model)
     Reference: REFERENCE – des-2d.png, REFERENCE – mate-2d.png, REFERENCE – jayden-2d.png, REFERENCE – beryl-2d.png, REFERENCE – craig-2d-clean.png
@@ -122,9 +122,9 @@ THE LIST
     Reference: your saved image 1014 model sheet (bowls regulars)
     Kevin (1014) standing idle, leaning on a walking stick, kindly, one slow blink. Loop.
 
-1021 · 1021_sharon_34R_laugh_12f.png  (motion)
+1021 · 1021_bev_34R_laugh_12f.png  (motion)
     Reference: your saved image 1014 model sheet (bowls regulars)
-    Sharon (1014) in her apron throws her head back in a big warm laugh, hand on her chest.
+    Bev (1014) in her apron throws her head back in a big warm laugh, hand on her chest.
 
 1022 · 1022_mele_34R_check-patient_12f.png  (motion)
     Reference: your saved image 1012 model sheet (Jayden mum)

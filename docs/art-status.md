@@ -393,7 +393,7 @@ Gumbowie world, locals & Typhoid Mary
 | `1018_mary_34R_serve-plate_12f.png` | Episode 3 | Made | public/motion/mary/serve-plate |
 | `1019_val_34R_bowl_12f.png` | Season-wide | Made | public/motion/val/bowl |
 | `1020_kevin_34R_idle_12f.png` | Season-wide | Made | public/motion/kevin/idle |
-| `1021_sharon_34R_laugh_12f.png` | Season-wide | Made | public/motion/sharon/laugh |
+| `1021_bev_34R_laugh_12f.png` | Season-wide | Made | public/motion/bev/laugh |
 | `1022_mele_34R_check-patient_12f.png` | Season-wide | Made | public/motion/mele/check-patient |
 | `1023_mele_34R_talk_12f.png` | Season-wide | Made | public/motion/mele/talk |
 | `1024_group_wide_bowls-sick_12f.png` | Episode 3 | Made | public/motion/group/bowls-sick |
@@ -483,7 +483,7 @@ Episode 3: The Cook Who Never Got Sick (Typhoid Mary at the bowls club)
 | `1305_mary_closeup_mouths.png` | Episode 3 | Missing | — |
 | `1306_mele_closeup_mouths.png` | Episode 3 | Missing | — |
 | `1307_val_closeup_mouths.png` | Episode 3 | Missing | — |
-| `1308_sharon_closeup_mouths.png` | Episode 3 | Missing | — |
+| `1308_bev_closeup_mouths.png` | Episode 3 | Missing | — |
 | `1309_kevin_closeup_mouths.png` | Episode 3 | Missing | — |
 | `1310_sione_closeup_mouths.png` | Episode 3 | Missing | — |
 | `1311_mary_insert_slice-peaches_12f.png` | Episode 3 | Missing | — |
@@ -504,8 +504,8 @@ Episode 3: The Cook Who Never Got Sick (Typhoid Mary at the bowls club)
 | `1326_group_wide_diners-spoons_12f.png` | Episode 3 | Missing | — |
 | `1327_val_34R_speech_12f.png` | Episode 3 | Missing | — |
 | `1328_val_34R_officious_12f.png` | Episode 3 | Missing | — |
-| `1329_sharon_34R_arms-folded_12f.png` | Episode 3 | Missing | — |
-| `1330_sharon_34R_fold-apron_12f.png` | Episode 3 | Missing | — |
+| `1329_bev_34R_arms-folded_12f.png` | Episode 3 | Missing | — |
+| `1330_bev_34R_fold-apron_12f.png` | Episode 3 | Missing | — |
 | `1331_kevin_34R-seated_eat-ice-cream_12f.png` | Episode 3 | Missing | — |
 | `1332_kevin_34R-seated_shiver-towel_12f.png` | Episode 3 | Missing | — |
 | `1333_kevin_34R_bowl-badly_12f.png` | Episode 3 | Missing | — |

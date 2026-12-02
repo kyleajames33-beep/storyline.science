@@ -3121,8 +3121,8 @@
   "sheet": "1020_kevin_34R_idle_12f.png",
   "restH": 323.0
  },
- "sharon/laugh": {
-  "who": "sharon",
+ "bev/laugh": {
+  "who": "bev",
   "action": "laugh",
   "view": "34R",
   "frames": 12,
@@ -3132,7 +3132,7 @@
   "footY": 359.0,
   "figureH": 333.0,
   "loop": false,
-  "sheet": "1021_sharon_34R_laugh_12f.png",
+  "sheet": "1021_bev_34R_laugh_12f.png",
   "restH": 333.0
  },
  "mele/check-patient": {

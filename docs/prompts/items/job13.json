@@ -2,7 +2,7 @@
  "num": 13,
  "slug": "ep03-typhoid-mary",
  "title": "Episode 3: The Cook Who Never Got Sick (Typhoid Mary at the bowls club)",
- "intro": "Episode 3: Mary Mallon, 'Typhoid Mary', steps out of Des's pod door into Gumbowie and cooks for the bowls club function; ten days later half the club has typhoid. She is a healthy carrier: she never feels sick, but the germs live in her and reach the food on her unwashed hands. She is NOT a villain: proud, stubborn, frightened, treated unfairly. Mary, Dr Mele Moala, Sione, Val, Kevin, Sharon, the bowls club sets and the typhoid germ were designed in JOB 10 and JOB 11: copies of those saved images are in this folder; match them exactly. Items 1301-1304 are new CHARACTER MODEL SHEETS: make them first and use them as the reference for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk = walk cycle in place; 34R-seated = sitting on the named seat; 34R-perch = Beryl perched; back = facing away from the viewer; wide = a small group; insert = hands only, cropped close. Backgrounds that reference gumbowie.jpg use it for STYLE and palette only, not the place. Micro-world items are the inside of the body, painted, never gross.",
+ "intro": "Episode 3: Mary Mallon, 'Typhoid Mary', steps out of Des's pod door into Gumbowie and cooks for the bowls club function; ten days later half the club has typhoid. She is a healthy carrier: she never feels sick, but the germs live in her and reach the food on her unwashed hands. She is NOT a villain: proud, stubborn, frightened, treated unfairly. Mary, Dr Mele Moala, Sione, Val, Kevin, Bev, the bowls club sets and the typhoid germ were designed in JOB 10 and JOB 11: copies of those saved images are in this folder; match them exactly. Items 1301-1304 are new CHARACTER MODEL SHEETS: make them first and use them as the reference for every later item that names them. Views: 34R = three-quarter facing right; 34R-walk = walk cycle in place; 34R-seated = sitting on the named seat; 34R-perch = Beryl perched; back = facing away from the viewer; wide = a small group; insert = hands only, cropped close. Backgrounds that reference gumbowie.jpg use it for STYLE and palette only, not the place. Micro-world items are the inside of the body, painted, never gross.",
  "ref_sources": {
   "des-2d.png": "docs/concepts/des-2d.png",
   "jayden-2d.png": "docs/concepts/jayden-2d.png",
@@ -100,8 +100,8 @@
   {
    "kind": "mouths",
    "n": 1308,
-   "who": "sharon",
-   "desc": "Sharon, who runs the club kitchen (from the 1014 bowls regulars sheet, apron), mouth chart. Cell 11 is a big warm grin.",
+   "who": "bev",
+   "desc": "Bev, who runs the club kitchen (from the 1014 bowls regulars sheet, apron), mouth chart. Cell 11 is a big warm grin.",
    "ref": [
     "JOB10/1014_model_bowls-regulars.png"
    ]
@@ -343,11 +343,11 @@
   {
    "kind": "motion",
    "n": 1329,
-   "who": "sharon",
+   "who": "bev",
    "action": "arms-folded",
    "view": "34R",
    "loop": true,
-   "desc": "Sharon (1014 sheet, apron) standing in her own kitchen, arms folded tight, lips pressed, watching someone take over: one slow, offended blink, a tiny head shake. Loop.",
+   "desc": "Bev (1014 sheet, apron) standing in her own kitchen, arms folded tight, lips pressed, watching someone take over: one slow, offended blink, a tiny head shake. Loop.",
    "ref": [
     "JOB10/1014_model_bowls-regulars.png"
    ]
@@ -355,11 +355,11 @@
   {
    "kind": "motion",
    "n": 1330,
-   "who": "sharon",
+   "who": "bev",
    "action": "fold-apron",
    "view": "34R",
    "loop": false,
-   "desc": "Sharon (1014 sheet) quietly picks up a plain blue apron (draw it) from an unseen bench, folds it neatly in half and in half again, smooths it with her hand, and holds it out to someone on her right, kind.",
+   "desc": "Bev (1014 sheet) quietly picks up a plain blue apron (draw it) from an unseen bench, folds it neatly in half and in half again, smooths it with her hand, and holds it out to someone on her right, kind.",
    "ref": [
     "JOB10/1014_model_bowls-regulars.png"
    ]

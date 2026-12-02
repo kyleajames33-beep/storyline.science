@@ -62,10 +62,10 @@ export const ep03Shots: Shot[] = [
   ...scene("ACT 1b · THE FUNCTION", 90, 150, [
     {at: 0,
       stage: {
-        plate: "bowls-kitchen", description: "Sharon watches Mary take over the kitchen.",
-        actions: [actor("sharon/arms-folded", 1260, 934, 380, true), actor("mary/take-apron", 620)],
+        plate: "bowls-kitchen", description: "Bev watches Mary take over the kitchen.",
+        actions: [actor("bev/arms-folded", 1260, 934, 380, true), actor("mary/take-apron", 620)],
       },
-      lines: [["SHARON", "…Make yourself at home, then."]],
+      lines: [["BEV", "…Make yourself at home, then."]],
     },
     {at: 13,
       stage: {
@@ -225,11 +225,11 @@ export const ep03Shots: Shot[] = [
     },
     {at: 42,
       stage: {
-        plate: "bowls-kitchen-bench-closeup", description: "Sharon folds the apron as Beryl's laugh escapes.",
-        actions: [actor("sharon/fold-apron", 630), actor("beryl/cackle", 1260, 790, 390, true)],
+        plate: "bowls-kitchen-bench-closeup", description: "Bev folds the apron as Beryl's laugh escapes.",
+        actions: [actor("bev/fold-apron", 630), actor("beryl/cackle", 1260, 790, 390, true)],
         props: [prop("folded-apron", 800, 670, 290, 235)],
       },
-      lines: [["SHARON", "Best ice cream I ever had, for what it's worth."]],
+      lines: [["BEV", "Best ice cream I ever had, for what it's worth."]],
     },
   ]),
   ...scene("ACT 6 · THE DOOR HOME", 415, 460, [
