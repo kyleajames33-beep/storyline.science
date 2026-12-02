@@ -158,6 +158,9 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
   works, uses it for the prank, which doubles as a clue to his past).
 
 ## How the crew map onto comedy favourites (Kyle and Claude, 2026-12-02)
+- **Des is never arrogant or stubborn (Kyle, 2026-12-02).** When he's shown he's wrong, he accepts it straight away
+  and graciously; the joke is in how he lets go, never in him refusing to believe it (Ep2: "Fair enough. Gave it a
+  good run, though, the smell.").
 - **Des ≈ Michael Scott, with one key difference:** Michael is confidently wrong because he needs to be liked; Des is
   confidently wrong because he genuinely wants to help. That keeps him lovable, not cringey (more Darryl Kerrigan).
 - **Mate ≈ Drax** (Guardians of the Galaxy): takes everything literally, deadpan. So no other character needs that role.
