@@ -56,3 +56,9 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
   from text-to-speech with a British voice. Beryl may suit a female performer (a friend or family member) through
   the voice changer.
 - Commercial use of generated audio is allowed on paid plans; check the ElevenLabs terms before release.
+
+## Own-voice test 01 (2026-12-02)
+- Kyle recorded Des's Ep2 line "Righto. So it was the water. Smelly water." (`audio/voice-tests/des-test-01.m4a`, 5.1 s).
+- Technical check: peak -2.2 dB (no clipping), speech about -18 dB, gaps about -80 dB (very clean, likely app noise suppression), slight room noise in the first second (trim). Pauses about 0.8 s between phrases, which suits Des.
+- File came through a Meta app; for real takes use the phone's own recorder app (less compression).
+- Voice changer test: Kyle's take → Aussie Bruce (`hk6wpUusj7FFV03U5LvR`), eleven_multilingual_sts_v2, 85 credits. ElevenLabs flow "Des voice test 01" (`N18HlwMdo4sqH67xWRGz`). Kyle to compare by ear.
