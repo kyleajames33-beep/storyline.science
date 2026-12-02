@@ -96,6 +96,14 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
 - Michael Scott, "feared or loved? Easy. Both." Kyle: the joke is that he **sets up the rule and then breaks his own
   rule**, which defeats the whole point. The extra explanation that follows only weakens it: land it and stop.
 - Bandit in Bluey, playing a silly kids' game as if it's life or death, because it matters to them.
+- **Homer, warm setup turned ruthless** (Kyle: "absolutely hilarious"): "You tried your best and you failed miserably.
+  The lesson is, never try." What Kyle loves is the hidden ruthlessness: it sounds like it's going to be kind, and it
+  isn't. Same engine as Homer picking the team: "the rest of you made the team, except you, you and you", and
+  "Johnny, you had good hustle… that's why it was so hard to cut you." The speaker genuinely thinks he's being nice.
+  Why Homer's version beats our first try (Mate's written report: "Desmond is very brave. This is why it was difficult
+  to list him under hazards", Kyle: "on the way, but not as funny"): Homer says it **to the hopeful faces of the
+  people it hurts**, fast, with false gentleness, sometimes as a list. Our version should be face to face too, from
+  someone with a little authority who believes they're being kind (Councillor Trevor Hammond is the natural owner).
 - Darryl Kerrigan, "How's the serenity?" under the power lines: sincere contentment with something objectively bad.
 - Darryl Kerrigan, "straight to the pool room": not even sure it's funny, but loves the **kindness**, a man who makes
   everyone feel valued and gives them what they want.
@@ -113,8 +121,14 @@ Running list. Kyle: "it's just as important to know what's wrong as it is to kno
   Captain Holt's deadpan, Michael's "I declare bankruptcy", Kel's "purveyor of fine meats".
 - Malapropism gags (Kim's "effluent"); Russell Coight's disaster-behind-him gag.
 - Copying a joke's situation, even reworded (the Dennis Denuto "vibe" version was "too copied").
+- Michael's "a little stitious" ("a bit lazy"); Homer's "just because I don't care doesn't mean I don't understand"
+  ("okay, not exceptional").
 - Claude's cold joke lists ("trying too hard"): Mate's incident report, postcards home, the Wi-Fi, the $2 coin,
   fixing Snow's squeaky door, "have you tried the bowls club", "mostly doors".
+
+**Funny vs nice (Kyle, 2026-12-02):** we want both, but **funny comes first**. Nice moments are seasoning, about one
+quiet one an episode. (Kyle loved these as nice, not funny: Darryl praising Sal's ordinary dinners, Bandit doing the
+Grannies when exhausted, Homer's "Do it for her" wall.)
 
 **Kindness and lessons (Kyle, 2026-12-02):**
 - Nice, but **subtly** nice. Ted Lasso's biscuits are "a bit too far"; we're not "hectically over the top". You get
