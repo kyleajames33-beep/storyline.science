@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-01.
+first, then the files in "Read next". Last updated: 2026-12-02 (evening).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -35,6 +35,18 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - ChatGPT makes images; Claude writes the prompts as Drive job folders so Kyle only pastes a one-line message.
 - Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
   no paid video services; never copy copyrighted characters; stay historically accurate.
+
+## Latest (2026-12-02 evening) — read this first
+- **Voices: all five locked** (ElevenLabs TTS, library voice + a character tag per line; see the character bible and `docs/voices.md`).
+  Credits ~28.6k left until the 5 Dec reset; voicing waits for the merged scripts.
+- **Scripts:** the newest scripts were in Drive only; now copied in: `docs/scripts/ep1-semmelweis-v6.md` (table read in
+  progress: cold open approved; "Germ Wars" stays on the title card; crash 0:20–0:31 kept, to be judged in animation)
+  and `docs/scripts/ep2-snow-v2.6.md` (must be merged with Kyle's evening calls in `docs/episodes/ep2-snow.md`; the
+  file lists them). Older `docs/episodes/*.md` §5 scripts are history.
+- **Animation is the big open problem.** Kyle saw the Ep1 animatic and called it "so far from ok". Diagnosis, tests and
+  the decision rule: `docs/motion-tests.md`. JOB 38 (`docs/prompts/job38-motion-tests.md`) is out to ChatGPT. Don't
+  assemble more episode animatics until the motion method is settled.
+- **Codex** has its own guide: `AGENTS.md` at the repo root.
 
 ## Right now (status)
 - **Animation method (Decided):** hand-drawn style. Every movement = a sequence of ~12 drawings by ChatGPT, played on
