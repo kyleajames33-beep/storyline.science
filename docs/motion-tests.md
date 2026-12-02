@@ -28,6 +28,34 @@ unknown, so test it before spending more time.
 - **Test C (queued, JOB 38):** a careful cut-out rig of Des from parts sheets. An earlier quick rig attempt was rejected
   (whole drawings swapped, white edges); Kyle: "if we do it properly, if it's good, then it's worth it".
 
+## Current handover
+
+The JOB 38 folder contained the instructions and four references only when checked. ChatGPT Image Generation returned
+an account quota error on A-02, with the reset reported as 3 December 2026 at 10:59 am Sydney time. Tests A and C still
+need their source art.
+
+A repeatable 1920 × 1080 review render is ready. It uses the same yard plate, 820 px reference figure height, horizontal
+hat registration, common boot baseline, scrolling plate and contact shadow for both tests. It plays the drawings at
+12 exposures per second, held for two frames in the 24 fps video. Each clip uses one scale to preserve the drawn bob.
+
+```bash
+# Requires Pillow and FFmpeg. Run from the repo root.
+python3 scripts/render_motion_tests.py 0
+python3 scripts/render_motion_tests.py A --frames /path/to/downloaded/job38
+```
+
+The clips and full-resolution stills go to `out/motion-tests/0` and `out/motion-tests/A`. Test A starts from the original
+A1 reference and plays through A-07 once. The bookend holds make the end poses easy to inspect without pretending
+A-07 loops back to A1. Check the source drawings in order and the staged clip. Track which leg supports the weight
+through contact, down, passing and up, and make sure the swinging leg overtakes it before the opposite-foot contact.
+Check for foot slide, hat jitter, apparent costume or torch changes, and whether the new art holds up at shot size.
+
+For Test C, wait for the actual C1 and C2 sheets before measuring attachment points. Cut lossless parts, register the
+near and far limbs separately, and build the Remotion hierarchy from pelvis to torso/head, shoulders to wrists,
+and hips to boots. Check a planted-foot pass and overlap at the most flexed poses. Use the same framing, cadence
+and plate as the drawn tests. Exercise eye, brow and mouth swaps in a brief subtitle-timed pass without audio.
+Bring the full-size clips to Kyle before choosing a method.
+
 ## Decision rule
 If A or C (or both) look good to Kyle, rebuild the motion approach around the winner (and re-stage every shot with
 closer cameras, consistent scale from `src/cast.json`, contact shadows and lossless frames). If neither works, fall back

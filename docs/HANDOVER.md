@@ -37,6 +37,9 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
 ## Latest (2026-12-02 evening) — read this first
+- **Motion test takeover:** JOB 38 still contains only references and instructions. Image generation hit its quota
+  on A-02. The existing staging control has a repeatable full-resolution clip, and the Test A render command is ready
+  for the six walk frames. See `docs/motion-tests.md` for render commands, review criteria and the Test C handoff.
 - **Voices: all five locked** (ElevenLabs TTS, library voice + a character tag per line; see the character bible and `docs/voices.md`).
   Credits ~28.6k left until the 5 Dec reset; voicing waits for the merged scripts.
 - **Scripts:** the newest scripts were in Drive only; now copied in: `docs/scripts/ep1-semmelweis-v6.md` (table read in
