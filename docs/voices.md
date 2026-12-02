@@ -67,3 +67,8 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
 - Kyle: **text-to-speech beats the voice changer**; keep Tanksinker if he can sound older and more country. Test 3: eleven_v4 with a character tag ("older country Australian man, about 65, broad outback drawl, weathered, gravelly, unhurried"), 2 takes, 476 credits.
 - Fallback if tags aren't enough: design an own-account voice from a written description (uniquely ours), using Tanksinker as the target sound.
 - **LOCKED (Kyle, "way better"): Des = Tanksinker text-to-speech, eleven_v4, with the older-country character tag** (exact tag in the character bible). Kyle's own voice and the voice changer route are dropped for Des.
+
+## Mate voice test 01 (2026-12-02)
+- Same Ep2 line for each, eleven_v4: "[a bright, earnest young woman, crisp Oxford English, over-enunciated, completely sincere] Report, entry two. London. Eighteen fifty-four. [pause] Good evening, Doctor Snow. [pause] [trying very hard to sound casually Australian] Evening, Snowy."
+- Candidates (2 takes each, 245 credits a take): **Melissa** (`56AXTUrP5111zTiNzpK0`, clear, articulate, measured), **Georgia K** (`h5EerLZbdVHFXe9rEGjM`, sweet, joyful animation character), **Elowen** (`3bMMFnv44fDwVPsFtKwZ`, light, bright, crisp diction, made for animation). ElevenLabs flow "Mate voice test 01" (`I5IPzrHGOguFhhc4DyR7`).
+- Backups: Alexandra (`SjZGz6bYYlXxjpoTl3ns`, polished, articulate), Freya (`oCVEcg1JIxxSs7Udi5Gi`, lively, humorous), Clara V (`0ggs85h7hrWz8ExXnsBc`, intelligent, knowing).
