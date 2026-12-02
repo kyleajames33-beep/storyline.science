@@ -100,3 +100,4 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
 ## Craig voice test 01 (2026-12-02)
 - Ep2 line, eleven_v4: "[an old Australian bloke who's seen it all, very deep, slow and gravelly, dry, deadpan, barely bothers to speak] Should've kept the handle."
 - Candidates (2 takes each, 139 credits a take): **Mike** (`SmImNUWZKFguazCM8lqE`, slow, deep), **Stevo** (`AARiXzu8Ro3EGpsbEJ6d`, mature Australian), **Ben Callisto** (`nQrhhugoT2bDFBfb4NDd`, mature, husky, measured pauses). Flow "Craig voice test 01" (`8ALjaSA4BDogik4WdSS9`). Must sound clearly different from Des (Tanksinker).
+- Kyle likes **Mike** but the audio quality sounds bad (the voice's own training recordings). Test: Mike on eleven_multilingual_v2, plain line with no tags (26 credits a take vs 139 on v4). If still rough: run it through the ElevenLabs voice isolator, or pick a cleaner deep voice.
