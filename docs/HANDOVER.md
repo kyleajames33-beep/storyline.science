@@ -308,7 +308,7 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   Ep2's 1855 official scene can now use `committee-room` (was borrowing the Vienna Grand Room).
 - **Historical cast:** cut-out stills + auto-built talking heads exist, but Kyle rejected the look (pictures on a
   screen). They get replaced by motion-library actions too.
-- **Voices:** briefs for all five crew are in the character bible. Nothing generated yet.
+- **Voices: all five LOCKED 2026-12-02** (ElevenLabs text-to-speech, eleven_v4, library voice + a character tag at the start of every line): Des = Tanksinker, Mate = Georgia K, Jayden = Rachel (a woman voicing a boy), Beryl = Milly (character voice), Craig = The Bushfire Baritone. Exact tags and voice ids in the character bible; test history in `docs/voices.md`. Next: voice the full Ep1/Ep2 scripts. Lessons: Kyle performing and the voice changer were rejected (keeps his timing, swaps his voice); ElevenLabs voice design comes out English and refuses child voices; the older model (multilingual_v2) is ~5x cheaper but ignores tags. Library voices are shared, not unique to the channel.
 - **Parked:** puppet-parts test (`docs/prompts/puppet-test-semmelweis.md`), AI video tests (Wan 2.2 needs a GPU;
   Kyle has a regular laptop), public-domain "receipt" inserts.
 

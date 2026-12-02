@@ -63,7 +63,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 
 ## Voices (briefs in the character bible)
 Aussie voices via ElevenLabs voice design, **but no audio until a script is properly ready**. Table reads happen on
-free voice calls. Des (locked 2026-12-02): Tanksinker text-to-speech with an older-country character tag (see the character bible). Mate (locked 2026-12-02): Georgia K text-to-speech, bright over-enunciated Oxford English, earnestly trying to sound Aussie. Jayden (locked 2026-12-02): Rachel text-to-speech, a woman voicing a boy, scruffy Western Sydney. Beryl (locked 2026-12-02): Milly text-to-speech, soft, quick, trailing off. Craig: deep, slow, gravelly.
+free voice calls. Des (locked 2026-12-02): Tanksinker text-to-speech with an older-country character tag (see the character bible). Mate (locked 2026-12-02): Georgia K text-to-speech, bright over-enunciated Oxford English, earnestly trying to sound Aussie. Jayden (locked 2026-12-02): Rachel text-to-speech, a woman voicing a boy, scruffy Western Sydney. Beryl (locked 2026-12-02): Milly text-to-speech, soft, quick, trailing off. Craig (locked 2026-12-02): The Bushfire Baritone text-to-speech, deep, slow, gravelly. All voices are ElevenLabs text-to-speech: library voice + a character tag at the start of every line (exact tags and voice ids in the character bible; history in `docs/voices.md`).
 
 ## Workflow and tools
 - Build in Claude Code; Kyle does final full-quality renders on his home PC (only 2 CPU cores in the cloud).

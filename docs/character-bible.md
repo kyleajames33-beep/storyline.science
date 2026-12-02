@@ -148,6 +148,10 @@ Mate is earnestly learning, Beryl is anxiously trying. Nobody is mean; the comed
 
 ## Craig (the wombat)
 - **Voice (Decided):** deep, slow, gravelly; an old bloke who's seen it all.
+- **ElevenLabs voice (Decided 2026-12-02):** text-to-speech with library voice **The Bushfire Baritone**
+  (`N7NFVAFf0wbs2119L2Ai`, deep, warm, gravelly), eleven_v4. Start every Craig line with `[an old Australian bloke
+  who's seen it all, very deep, slow and gravelly, dry, deadpan, barely bothers to speak]` and use `[pause]` for his
+  timing. Test: ElevenLabs flow "Craig voice test 01".
 - **The juxtaposition (Kyle, Decided):** he looks and sounds like a big old bogan you'd write off as knowing nothing,
   and he's actually a big softy and the smartest one there. One dry line per episode, delivered in that rumble
   ("He was right, you know.").
