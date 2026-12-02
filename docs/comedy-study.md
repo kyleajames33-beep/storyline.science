@@ -22,7 +22,16 @@ throws them out the door, and asks Homer if he's ever seen a guy say goodbye to 
 - (Albert Brooks improvised a lot of Scorpio, which is why he feels unstoppable.)
 **The mechanism:** *a sincere, literal answer to a rhetorical question, which implies an unexplained backstory, then
 nobody stops.* It's the same engine as our Ep2 "You seen Des?" / "Yes." / "…What?" / "I have."
+**Kyle's correction (2026-12-02): the real engine is Homer.** He's completely stupid *and* completely serious, and he
+has no idea. And the wider Scorpio–Homer dynamic: a wildly eccentric genius decides the dumb guy is brilliant, showers
+him with absurd things out of nowhere, and Homer is utterly **unfazed** by all of it. The unbothered acceptance of the
+ridiculous is the funniest part.
 **How we use it (Proposed):**
+- **Pasteur and Des, Ep5 (Claude's idea, not yet agreed):** Pasteur, a famous showman, decides Des is a fellow genius
+  (the '89 pipes clipping), and keeps handing him lab coats, sheep, honours, out of nowhere. Des nods along like it's a
+  Tuesday at the bowls club.
+- **Ep2, added to Act 5 (Kyle: "that's funny"):** the chairman's big rhetorical question; Des, dead serious, raises
+  his hand: "Yes. Once. Bowls club, 2004."
 - **Des, the natural owner of this.** Someone asks a big rhetorical question and Des, chuckling, answers it:
   e.g. Ep3, Val surveying the wrecked bowls club function: "Have you ever seen a function go this badly?" Des: "Yes.
   Twice." He doesn't elaborate; the scene moves on. Implied: Gumbowie has history.

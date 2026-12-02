@@ -256,7 +256,11 @@ who enjoys being the chairman. Snow lays out his map.*
 phrase) On the basis of… a list.
 **SNOW:** On the basis of where people are dying.
 **CHAIRMAN:** Every man of science in London knows cholera is carried on the air. (he sniffs, meaningfully) One can
-practically taste it.
+practically taste it. (to the room, rhetorical, booming) Has any man here ever seen the air carry a disease?
+*Silence. Then, at the back, Des slowly raises his hand, completely solemn.*
+**DES:** Yes. Once. (beat) Bowls club. Two thousand and four.
+*Nobody knows what to do with that. Snow just stares at him. The chairman, after a moment, carries on as if it
+didn't happen.*
 *Des, at the back, nods solemnly. Jayden doesn't look at the camera this time. He looks at Des. Des keeps nodding.*
 **MATE:** (writing, whispering) "Kief Guardian. C-H says K."
 **JAYDEN:** (whispering) Not that one.
