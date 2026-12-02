@@ -93,6 +93,10 @@ did.
 ### Scene 2 · TWICE THE DOOR (0:25–1:20)
 - **Where:** `shed` → `shed-open` (split version: NEW composite, Delft gold left / Glasgow smoke right)
 - **Who:** all five
+- **Jayden and Craig, before the door test:** At the shed table, Jayden puts a biscuit under an upturned cup.
+  JAYDEN: "Watch my hand." While everyone's looking at Jayden's hand, Craig lifts the cup, takes the biscuit and
+  puts the cup back. Jayden lifts the cup for his big reveal and looks genuinely impressed that it's empty.
+  Craig quietly slides a second biscuit towards him.
 - **What happens:** Des has fitted a second hinge, very proud. Craig gets up *before* anyone touches the door and walks
   to the far side of the yard. Des opens it: the doorway is split down the middle. Mate's slip. A hinge squeal, a gust,
   and the crew tumble through: Mate and Craig left, Des, Jayden and Beryl right. The door slams. The screen splits.
