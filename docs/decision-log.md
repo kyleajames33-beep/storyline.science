@@ -230,3 +230,5 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 | 2026-12-02 | Kyle liked the articulated walk and asked to refine the high knees, left arm and black eyes. |
 
 2026-12-02 — Kyle approved starting the Episode 1 movement plan and Anna interaction study, with reusable character rigs and clean silhouettes. Production artwork and episode integration await review of the study.
+
+2026-12-02 — Kyle asked for a shared, executable rigging plan, placeholder bodies that accept later art, and scene interaction with the painted backgrounds and props. Episode 1 is the first implementation scope; recurring rigs carry forward.

@@ -1,0 +1,506 @@
+{
+  "units": "local design pixels; provisional proportions",
+  "skeletons": {
+    "human": {
+      "pelvis": [
+        "root",
+        0,
+        -7
+      ],
+      "chest": [
+        "pelvis",
+        2,
+        -31
+      ],
+      "neck": [
+        "chest",
+        0,
+        -12
+      ],
+      "head": [
+        "neck",
+        0,
+        -17
+      ],
+      "eye": [
+        "head",
+        6,
+        -3
+      ],
+      "farShoulder": [
+        "chest",
+        -13,
+        1
+      ],
+      "farElbow": [
+        "farShoulder",
+        -13,
+        20
+      ],
+      "farWrist": [
+        "farElbow",
+        -10,
+        21
+      ],
+      "farGrip": [
+        "farWrist",
+        -4,
+        6
+      ],
+      "farHip": [
+        "pelvis",
+        -7,
+        1
+      ],
+      "farKnee": [
+        "farHip",
+        -4,
+        27
+      ],
+      "farAnkle": [
+        "farKnee",
+        -4,
+        25
+      ],
+      "farToe": [
+        "farAnkle",
+        11,
+        2
+      ],
+      "nearShoulder": [
+        "chest",
+        13,
+        1
+      ],
+      "nearElbow": [
+        "nearShoulder",
+        13,
+        20
+      ],
+      "nearWrist": [
+        "nearElbow",
+        10,
+        21
+      ],
+      "nearGrip": [
+        "nearWrist",
+        4,
+        6
+      ],
+      "nearHip": [
+        "pelvis",
+        7,
+        1
+      ],
+      "nearKnee": [
+        "nearHip",
+        4,
+        27
+      ],
+      "nearAnkle": [
+        "nearKnee",
+        4,
+        25
+      ],
+      "nearToe": [
+        "nearAnkle",
+        11,
+        2
+      ]
+    },
+    "sapling": {
+      "pelvis": [
+        "root",
+        0,
+        -7
+      ],
+      "chest": [
+        "pelvis",
+        2,
+        -31
+      ],
+      "neck": [
+        "chest",
+        0,
+        -12
+      ],
+      "head": [
+        "neck",
+        0,
+        -17
+      ],
+      "eye": [
+        "head",
+        6,
+        -3
+      ],
+      "farShoulder": [
+        "chest",
+        -13,
+        1
+      ],
+      "farElbow": [
+        "farShoulder",
+        -13,
+        20
+      ],
+      "farWrist": [
+        "farElbow",
+        -10,
+        21
+      ],
+      "farGrip": [
+        "farWrist",
+        -4,
+        6
+      ],
+      "farHip": [
+        "pelvis",
+        -7,
+        1
+      ],
+      "farKnee": [
+        "farHip",
+        -4,
+        27
+      ],
+      "farAnkle": [
+        "farKnee",
+        -4,
+        25
+      ],
+      "farToe": [
+        "farAnkle",
+        11,
+        2
+      ],
+      "nearShoulder": [
+        "chest",
+        13,
+        1
+      ],
+      "nearElbow": [
+        "nearShoulder",
+        13,
+        20
+      ],
+      "nearWrist": [
+        "nearElbow",
+        10,
+        21
+      ],
+      "nearGrip": [
+        "nearWrist",
+        4,
+        6
+      ],
+      "nearHip": [
+        "pelvis",
+        7,
+        1
+      ],
+      "nearKnee": [
+        "nearHip",
+        4,
+        27
+      ],
+      "nearAnkle": [
+        "nearKnee",
+        4,
+        25
+      ],
+      "nearToe": [
+        "nearAnkle",
+        11,
+        2
+      ],
+      "crown": [
+        "head",
+        0,
+        -13
+      ],
+      "stem": [
+        "crown",
+        -4,
+        -10
+      ],
+      "flower": [
+        "stem",
+        5,
+        -5
+      ],
+      "LeftLeaf": [
+        "crown",
+        -12,
+        -5
+      ],
+      "LeftTip": [
+        "LeftLeaf",
+        -7,
+        -4
+      ],
+      "RightLeaf": [
+        "crown",
+        12,
+        -5
+      ],
+      "RightTip": [
+        "RightLeaf",
+        7,
+        -4
+      ]
+    },
+    "bird": {
+      "breast": [
+        "root",
+        1,
+        -20
+      ],
+      "neck": [
+        "breast",
+        8,
+        -16
+      ],
+      "head": [
+        "neck",
+        8,
+        -12
+      ],
+      "beak": [
+        "head",
+        23,
+        2
+      ],
+      "tail": [
+        "root",
+        -34,
+        12
+      ],
+      "farWing": [
+        "breast",
+        -10,
+        3
+      ],
+      "farWingtip": [
+        "farWing",
+        -24,
+        13
+      ],
+      "farLeg": [
+        "root",
+        -7,
+        11
+      ],
+      "farClaw": [
+        "farLeg",
+        -5,
+        8
+      ],
+      "farToe": [
+        "farClaw",
+        9,
+        1
+      ],
+      "nearWing": [
+        "breast",
+        10,
+        3
+      ],
+      "nearWingtip": [
+        "nearWing",
+        24,
+        13
+      ],
+      "nearLeg": [
+        "root",
+        7,
+        11
+      ],
+      "nearClaw": [
+        "nearLeg",
+        5,
+        8
+      ],
+      "nearToe": [
+        "nearClaw",
+        9,
+        1
+      ]
+    },
+    "wombat": {
+      "back": [
+        "root",
+        -19,
+        -18
+      ],
+      "chest": [
+        "back",
+        35,
+        1
+      ],
+      "neck": [
+        "chest",
+        7,
+        -4
+      ],
+      "muzzle": [
+        "neck",
+        19,
+        4
+      ],
+      "FarFrontHip": [
+        "chest",
+        -4,
+        6
+      ],
+      "FarFrontKnee": [
+        "FarFrontHip",
+        -5,
+        14
+      ],
+      "FarFrontPaw": [
+        "FarFrontKnee",
+        3,
+        10
+      ],
+      "FarFrontToe": [
+        "FarFrontPaw",
+        7,
+        1
+      ],
+      "FarRearHip": [
+        "back",
+        -4,
+        6
+      ],
+      "FarRearKnee": [
+        "FarRearHip",
+        -5,
+        14
+      ],
+      "FarRearPaw": [
+        "FarRearKnee",
+        3,
+        10
+      ],
+      "FarRearToe": [
+        "FarRearPaw",
+        7,
+        1
+      ],
+      "NearFrontHip": [
+        "chest",
+        4,
+        6
+      ],
+      "NearFrontKnee": [
+        "NearFrontHip",
+        5,
+        14
+      ],
+      "NearFrontPaw": [
+        "NearFrontKnee",
+        -3,
+        10
+      ],
+      "NearFrontToe": [
+        "NearFrontPaw",
+        7,
+        1
+      ],
+      "NearRearHip": [
+        "back",
+        4,
+        6
+      ],
+      "NearRearKnee": [
+        "NearRearHip",
+        5,
+        14
+      ],
+      "NearRearPaw": [
+        "NearRearKnee",
+        -3,
+        10
+      ],
+      "NearRearToe": [
+        "NearRearPaw",
+        7,
+        1
+      ]
+    }
+  },
+  "actors": {
+    "Des": {
+      "skeleton": "human",
+      "scale": 1,
+      "reviewPose": {
+        "nearElbow": -42
+      }
+    },
+    "Mate": {
+      "skeleton": "sapling",
+      "scale": 0.85,
+      "reviewPose": {
+        "RightLeaf": -28
+      }
+    },
+    "Jayden": {
+      "skeleton": "human",
+      "scale": 0.94,
+      "reviewPose": {
+        "nearElbow": -50
+      }
+    },
+    "Beryl": {
+      "skeleton": "bird",
+      "scale": 1,
+      "reviewPose": {
+        "nearWing": -45
+      }
+    },
+    "Craig": {
+      "skeleton": "wombat",
+      "scale": 1,
+      "reviewPose": {
+        "NearFrontKnee": -16
+      }
+    },
+    "Anna": {
+      "skeleton": "human",
+      "scale": 0.94,
+      "reviewPose": {
+        "chest": -19,
+        "farElbow": 61
+      }
+    },
+    "Nurse": {
+      "skeleton": "human",
+      "scale": 1,
+      "reviewPose": {
+        "nearShoulder": -22
+      }
+    },
+    "Semmelweis": {
+      "skeleton": "human",
+      "scale": 1.04,
+      "reviewPose": {
+        "nearWrist": -27
+      }
+    },
+    "Kolletschka": {
+      "skeleton": "human",
+      "scale": 1,
+      "reviewPose": {
+        "nearElbow": -35
+      }
+    },
+    "Senior physician": {
+      "skeleton": "human",
+      "scale": 1,
+      "reviewPose": {
+        "head": 12
+      }
+    }
+  }
+}
