@@ -62,16 +62,26 @@ def knee_position(hip, ankle, thigh, shin):
     return hip + (along * delta + height * np.array([delta[1],-delta[0]])) / d
 
 
+def clean_paper_edge(source):
+    """Remove the cream matte from the middle Des drawing before cutting its joints."""
+    pixels = np.asarray(source)
+    red, green, blue, original_alpha = pixels.transpose(2, 0, 1)
+    paper = (red > 218) & (green > 176) & (blue > 125)
+    # The eye whites share the paper colour on this specific style sheet.
+    paper[108:137, 816:845] = False
+    paper[104:123, 850:865] = False
+    alpha = Image.fromarray(np.where(paper, 0, original_alpha).astype(np.uint8))
+    # Pull the exterior boundary one source pixel inside the cream-contaminated rim.
+    # Do this before splitting the limbs so internal joint edges remain continuous.
+    inset = alpha.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.45))
+    result = source.copy()
+    result.putalpha(Image.fromarray(np.minimum(np.asarray(inset), np.asarray(alpha))))
+    return result
+
+
 def render(source_path, output):
     src = Image.open(source_path).convert("RGBA")
-    rgb = np.array(src)
-    # The approved style sheet has a pale cream background.
-    bg = (rgb[:,:,0] > 218) & (rgb[:,:,1] > 176) & (rgb[:,:,2] > 125)
-    # Both eye whites in the centre drawing use the same cream as the paper.
-    bg[108:137, 816:845] = False
-    bg[104:123, 850:865] = False
-    rgb[bg, 3] = 0
-    src = Image.fromarray(rgb)
+    src = clean_paper_edge(src)
     parts = {name: cut(src, outline) for name, outline in OUTLINES.items()}
     period, stride, ground = 32, 165, 595
     scale = .55
