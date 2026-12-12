@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-02 (evening).
+first, then the files in "Read next". Last updated: 2026-12-09 (decisions copied in from Drive on 2026-12-12).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -13,7 +13,8 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 1. `CLAUDE.md`: short current-truth brief (goals, crew, look, workflow, limits).
    Full history of decisions: `docs/decision-log.md` (read the last ~15 rows for recent context).
 2. `docs/character-bible.md`: personalities, voices, running gags, season beats. Read before writing any script.
-3. `docs/motion-library.md`: how characters are animated now (drawn frame sequences), job-folder workflow.
+3. `docs/motion-library.md`: the drawn-frame-sequence method and job-folder workflow. Since 5 Dec rigging is the
+   main method and drawn sequences are for hero moments only (see "Latest (2026-12-09)" below).
 4. `docs/humour-guide.md`: comedy rules.
 5. Episode files: `docs/episodes/ep1-semmelweis.md`, `ep2-snow.md`, `ep3-jenner.md`, `backlog.md`.
 6. `docs/pipeline.md`: how the code fits together (scene engine, plates, rigs, renders).
@@ -36,7 +37,51 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
-## Latest (2026-12-02 evening) — read this first
+## Latest (2026-12-09) — read this first
+
+**Gap in the repo:** 3–8 Dec work happened in chats that could not attach this repo, so it lives in Drive (ChatGPT
+inbox): "PLAN – Des rig pipeline and road to TV quality (5 Dec 2026)" (id `1mLmNFLRbQ54ZUiGM-3oeHmGVamtzt__CRnZ3545uW0U`),
+"Storyline Science Rigging Queue: Episode 1 and Reusable Cast" (id `1Y6YaoTdx666yOiXSbyguNSkHGRKoiBUiCj9NriywDuw`) and
+`Des-rig-tests-source.zip` (rig scripts + parts). The plan asks for that zip to go into `scripts/rigging/`; not done yet.
+The 2 Dec sections below are history where they disagree with this one.
+
+### Direction
+- Rigging stays the production spine (same method as Bluey, Rick and Morty, Archer). **Rick and Morty is the quality
+  reference going forward.**
+- Fully drawn frame sequences only for short hero moments. Side test pending: Kyle running a 12-frame Des arm-raise in
+  Gemini Nano Banana 3 (each frame an edit of the master); Claude to line the frames up and check for shimmer.
+- Pose method (7 Dec, unchanged): every pose is one approved master drawing; ChatGPT does "exact redraws" of it that
+  change only what's listed. Never ask for separate body-parts sheets or for a drawing split into layers.
+
+### Priorities (Drive PLAN doc, section "UPDATE 9 DEC 2026")
+1. **Des face set:** JOB 42 done (blink, half, surprised, happy, mouths A/E/O/M). JOB 50 created in `4 · Motion library`
+   ("JOB 50 – Des face set part 2 (more mouths, expressions, head turns)", folder id `1Tl3UK9Ak6mbrDMGRH8byBmk7mBL2lA3W`):
+   5 more mouths (B, F, G, H, rest-smile), 4 expressions (thinking, worried, amused, deadpan), 2 head positions (down,
+   front). Same exact-redraw method from the torch MASTER. Des must always read as warm and kind.
+   Note: a second, older folder also uses the number, "JOB 50 – Episode 1 historical cast (simplified style masters)"
+   (7 Dec, id `1GxOcZ9Q7w5uGZzZF18olSFUb8ihqI8Q6`). Check which is which before ingesting; number the next job 51+.
+2. **Timing/acting in code:** holds, anticipation, overshoot and settle.
+3. **Hand swaps** (open, point, fist, relaxed).
+4. **Integration in code** (fix "pictures in front of a picture"): contact shadows, light matched to scene, foreground
+   overlap pieces, parallax. Future background jobs should be delivered in near/mid/far layers.
+
+### Script
+- Pilot Short dialogue rewritten: "PILOT SHORT – dialogue v4 (Des and Mate meet)" in Drive
+  (id `1pYHod1xYZ4rhN8JOdIhiDHxXdE-a9ACj5nwpb14-cVI`) replaces v3. Engine: Mate's rehearsed formal first contact vs Des
+  treating it like a breakdown; Des names the "magnetoplasmadynamic thruster" deadpan; "G'day, mate" gives her the
+  name; ends on Mate's first report entry. ~40 s.
+- Writing rules: every line answers the one before; each scene has a point (something changes or we learn about a
+  character); one clear comic engine per scene, not many small gags; no written-in "um/uh"; "Righto" only when Des
+  decides to get on with something.
+- Voicing: record the whole scene as ONE ElevenLabs Text to Dialogue take (Des = Tanksinker, Mate = Georgia K), short
+  tags only. If "magnetoplasmadynamic" trips the voice, hyphenate it.
+
+### Next steps
+1. Kyle records v4 in Text to Dialogue.
+2. Kyle runs JOB 50 (Des face set part 2) in ChatGPT.
+3. Re-rig the Pilot Short to the new audio with the face set, timing pass and contact shadows from the start.
+
+## Earlier (2026-12-02 evening)
 - Des walk revision: Kyle liked the jointed prototype and asked for a lower gait, a more natural left arm and a fix for the black eyes. The updated renderer lowers swing-foot clearance, shortens the stride, relaxes both elbow/wrist arcs and preserves the original eye whites during paper removal. The revised clip awaits review.
 - Kyle rejected the earlier arm-swap rig and asked for more joints. A four-second walking prototype uses the approved Des style drawing, two-bone legs, planted feet and articulated arms. Run `python3 scripts/des_joint_walk.py` (Pillow, NumPy, FFmpeg). Output: `out/motion-tests/des-jointed-walk.mp4`. Review the crossover and cut edges with Kyle. JOB 38 C1/C2 and the facial rig are still outstanding.
 - **Motion test takeover:** JOB 38 still contains only references and instructions. Image generation hit its quota
@@ -54,7 +99,8 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - **Codex** has its own guide: `AGENTS.md` at the repo root.
 
 ## Right now (status)
-- **Animation method (Decided):** hand-drawn style. Every movement = a sequence of ~12 drawings by ChatGPT, played on
+- **Animation method (Decided 2026-12-01, superseded 2026-12-05: rigging is now the spine, drawn sequences for hero
+  moments only):** hand-drawn style. Every movement = a sequence of ~12 drawings by ChatGPT, played on
   twos, built into a reusable **motion library**. Tools ready: `scripts/cut_action.py`, `src/scene/Action.tsx`.
 - **JOB 01 done (hat tip came back on-model; clip `docs/art/motion-test-des-hat-tip.mp4`). Kyle approved it ("so much better").** Next: JOB 02 = Des's 12 core actions. Was: JOB 01 (Des hat tip, 12 frames) in `4 · Motion library / JOB 01 – Des hat tip`. When the sheet
   `des_34R_hat-tip_12f.png` lands there: download it, run `python3 scripts/cut_action.py <sheet> des hat-tip 4 3`,

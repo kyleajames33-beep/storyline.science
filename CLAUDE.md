@@ -55,7 +55,11 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 - **Home (Gumbowie)** is sunny, dusty orange. **History** is darker and dramatic with one strong motivated light per scene.
 - **Backgrounds:** painted by ChatGPT as plates; code adds flicker, fog, motes, rain and camera moves
   (`src/scene/Plate.tsx`, `src/plates.json`, `scripts/add_plate.py`). 45 plates live.
-- **Characters move as drawn frame sequences** (Decided 2026-12-01): ~12 ChatGPT drawings per 1-second action, played
+- **Characters are rigged cut-outs** (Decided 2026-12-05, confirmed 2026-12-09): every pose is one approved master
+  drawing, with ChatGPT "exact redraws" for face, mouth, hand and head swaps; acting, timing, lighting, contact shadows,
+  overlap and parallax are done in code. Quality reference: Rick and Morty. Plan: Drive "PLAN – Des rig pipeline and
+  road to TV quality".
+- Drawn frame sequences are now for short hero moments only. The earlier method (Decided 2026-12-01): ~12 ChatGPT drawings per 1-second action, played
   on twos, built into a reusable **motion library** (`docs/motion-library.md`). Mouths and blinks layered on top for
   talking. Approved character references: `docs/concepts/*-turnaround.png`, `*-2d.png`.
 - Still-image cut-outs with bobbing were rejected ("pictures on a screen"). Edges must be clean: new sheets on
@@ -63,7 +67,7 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
 
 ## Voices (briefs in the character bible)
 Aussie voices via ElevenLabs voice design, **but no audio until a script is properly ready**. Table reads happen on
-free voice calls. Des (locked 2026-12-02): Tanksinker text-to-speech with an older-country character tag (see the character bible). Mate (locked 2026-12-02): Georgia K text-to-speech, bright over-enunciated Oxford English, earnestly trying to sound Aussie. Jayden (locked 2026-12-02): Rachel text-to-speech, a woman voicing a boy, scruffy Western Sydney. Beryl (locked 2026-12-02): Milly text-to-speech, soft, quick, trailing off. Craig (locked 2026-12-02): The Bushfire Baritone text-to-speech, deep, slow, gravelly. All voices are ElevenLabs text-to-speech: library voice + a character tag at the start of every line (exact tags and voice ids in the character bible; history in `docs/voices.md`).
+free voice calls. Des (locked 2026-12-02): Tanksinker text-to-speech with an older-country character tag (see the character bible). Mate (locked 2026-12-02): Georgia K text-to-speech, bright over-enunciated Oxford English, earnestly trying to sound Aussie. Jayden (locked 2026-12-02): Rachel text-to-speech, a woman voicing a boy, scruffy Western Sydney. Beryl (locked 2026-12-02): Milly text-to-speech, soft, quick, trailing off. Craig (locked 2026-12-02): The Bushfire Baritone text-to-speech, deep, slow, gravelly. All voices are ElevenLabs text-to-speech: library voice + a character tag at the start of every line (exact tags and voice ids in the character bible; history in `docs/voices.md`). Record a whole scene as ONE Text to Dialogue take with short tags (2026-12-09), not line by line.
 
 ## Workflow and tools
 - Build in Claude Code; Kyle does final full-quality renders on his home PC (only 2 CPU cores in the cloud).
