@@ -18,7 +18,7 @@ import numpy as np
 
 from .audio import duration, mix, trim_silence, visemes
 from .kit import Kit
-from .stage import Actor, Smoke, Stage, contact_shadow, ellipse_rim_occluder, light_cone
+from .stage import Actor, Burst, Smoke, shake, Stage, contact_shadow, ellipse_rim_occluder, light_cone
 
 SLOTS = ('whole', 'arm', 'eyes', 'mouth')   # layering order: later slots draw over earlier ones
 
@@ -158,6 +158,9 @@ class Scene:
             occ = ellipse_rim_occluder(st, o['cx'], o['cy'], o['rx'], o['ry'])[..., None]
         smokes = [(Smoke(st.pt(*s['at']), n=s.get('n', 12), scale=st.k * s.get('scale', 1.0), rate=s.get('rate', 1.0),
                          seed=i + 1), s) for i, s in enumerate(d.get('smoke', []))]
+        bursts = [(Burst(st.pt(*b['at']), self._sec(b.get('at_time', 0), shot), st.k * b.get('scale', 1.0),
+                         n=b.get('n', 40)), b) for b in d.get('bursts', [])]
+        shakes = [(self._sec(s_['at'], shot), s_.get('dur', 0.45), s_.get('amp', 14) * st.k) for s_ in d.get('shakes', [])]
         push = d.get('push', [1.0, 1.04])
         centre = st.pt(*d['push_centre']) if 'push_centre' in d else None
         for f in range(n):
@@ -176,6 +179,8 @@ class Scene:
             for sm, s in smokes:
                 if s.get('layer', 'back') == 'back':
                     sm.apply(img, t + s.get('phase', 0), s.get('alpha', 0.25), s.get('colour', 160))
+            for b, cfg in bursts:
+                b.apply(img, t, 'back')
             for A, act, frames in actors:
                 mv = {k: 0.0 for k in ('dx', 'dy', 'rot', 'head')}
                 for m in A.get('moves', []):
@@ -204,11 +209,18 @@ class Scene:
                                       T.get('spread', 10), T.get('power', 0.5), pool)
             if occ is not None:
                 img = img * (1 - occ) + st.bg * occ
+            for b, cfg in bursts:
+                b.apply(img, t, 'front')
             for sm, s in smokes:
                 if s.get('layer') == 'front':
                     sm.apply(img, t + s.get('phase', 0), s.get('alpha', 0.25), s.get('colour', 160))
             zoom = push[0] + (push[1] - push[0]) * ease(u)
-            yield st.camera(img, zoom, centre)
+            off = [0.0, 0.0]
+            for t0, du, am in shakes:
+                sx, sy = shake(t, t0, du, am)
+                off[0] += sx
+                off[1] += sy
+            yield st.camera(img, zoom, centre, off)
 
     def _sec(self, expr, shot):
         return self.tf(expr, shot) / self.fps

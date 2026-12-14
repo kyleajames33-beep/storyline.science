@@ -38,14 +38,14 @@ class Stage:
         """Background pixel -> stage pixel."""
         return ((x - self.region[0]) * self.k, (y - self.region[1]) * self.k)
 
-    def camera(self, img, zoom=1.0, centre=None):
+    def camera(self, img, zoom=1.0, centre=None, offset=(0.0, 0.0)):
         z = max(1.0, zoom)
         vw = self.SW / z
         vh = vw * self.out_h / self.out_w
         cx, cy = centre or (self.SW / 2, self.SH / 2)
         cx = min(max(cx, vw / 2), self.SW - vw / 2)
         cy = min(max(cy, vh / 2), self.SH - vh / 2)
-        x0, y0 = cx - vw / 2, cy - vh / 2
+        x0, y0 = cx - vw / 2 + offset[0], cy - vh / 2 + offset[1]
         s = self.out_w / vw
         M = np.array([[s, 0, -x0 * s], [0, s, -y0 * s]], np.float32)
         return cv2.warpAffine(np.clip(img, 0, 255).astype(np.uint8), M, (self.out_w, self.out_h), flags=cv2.INTER_LINEAR)
@@ -202,3 +202,68 @@ def ellipse_rim_occluder(stage, cx, cy, rx, ry, soft=3.0):
     inside = np.abs(wx - cx) < rx
     rim = np.where(inside, cy + ry * np.sqrt(np.clip(1 - ((wx - cx) / rx) ** 2, 0, 1)), cy)
     return cv2.GaussianBlur((wy > rim).astype(np.float32), (0, 0), soft * stage.k)
+
+
+class Burst:
+    """Dirt eruption at a point (stage px): clods thrown up on arcs, a dust cloud that hangs, and debris that lands
+    and stays. t0 = start time (s). The ground keeps the debris afterwards, so the world shows the event happened."""
+
+    def __init__(self, at, t0, scale=1.0, n=40, seed=3, colour=(38, 62, 96), dust=(95, 120, 150)):
+        rng = np.random.default_rng(seed)
+        self.at, self.t0, self.s = at, t0, scale
+        self.vx = rng.normal(0, 260, n) * scale
+        self.vy = -rng.uniform(380, 900, n) * scale
+        self.r = rng.uniform(3, 11, n) * scale
+        self.g = 1500 * scale
+        self.ground = at[1] + rng.uniform(-10, 40, n) * scale
+        self.col = np.array(colour, np.float32)
+        self.dust = np.array(dust, np.float32)
+        self.shade = rng.uniform(0.7, 1.25, n)
+
+    def apply(self, img, t, layer='back'):
+        """layer 'back': dust + landed debris (behind actors); 'front': clods still in the air."""
+        dt = t - self.t0
+        if dt < 0:
+            return
+        x0, y0 = self.at
+        if layer == 'front':
+            return self._clods(img, dt, front=True)
+        # dust cloud (quarter res): grows, rises a little, fades to a light haze
+        H, W = img.shape[:2]
+        q = 4
+        lay = np.zeros((H // q, W // q), np.float32)
+        for i, (ox, k) in enumerate([(-1, 1.0), (0, 1.3), (1, 1.0), (-0.5, 0.8), (0.6, 0.9)]):
+            rr = (40 + 260 * (1 - math.exp(-dt * 2.5))) * k * self.s
+            cy = y0 - (30 + 90 * (1 - math.exp(-dt * 1.5))) * self.s * k
+            cv2.circle(lay, (int((x0 + ox * rr * 0.8) / q), int(cy / q)), max(1, int(rr / q)), 1.0, -1)
+        a = min(1.0, dt * 8) * 0.5 * math.exp(-dt * 1.6)
+        lay = cv2.resize(cv2.GaussianBlur(lay, (0, 0), 8), (W, H))[..., None] * a
+        img[:] = img * (1 - lay) + self.dust * lay
+        self._clods(img, dt, front=False)
+
+    def _clods(self, img, dt, front):
+        x0, y0 = self.at
+        for i in range(len(self.vx)):
+            x = x0 + self.vx[i] * dt
+            y = y0 + self.vy[i] * dt + 0.5 * self.g * dt * dt
+            landed = y >= self.ground[i] and dt > 0.1
+            if landed == front:
+                continue
+            if landed:
+                # time it landed -> x at landing
+                a2, b2, c2 = 0.5 * self.g, self.vy[i], y0 - self.ground[i]
+                tl = (-b2 + math.sqrt(max(0, b2 * b2 - 4 * a2 * c2))) / (2 * a2)
+                x, y = x0 + self.vx[i] * tl, self.ground[i]
+            c = tuple(float(v) for v in np.clip(self.col * self.shade[i], 0, 255))
+            r = self.r[i] * (0.6 if landed else 1.0)
+            cv2.ellipse(img, (int(x), int(y)), (max(1, int(r)), max(1, int(r * (0.55 if landed else 0.85)))),
+                        0, 0, 360, c, -1, lineType=cv2.LINE_AA)
+
+
+def shake(t, t0, dur=0.45, amp=14.0, freq=23.0):
+    """Camera shake offset (stage px) after an impact at t0."""
+    dt = t - t0
+    if dt < 0 or dt > dur:
+        return 0.0, 0.0
+    e = amp * (1 - dt / dur) ** 2
+    return e * math.sin(dt * freq * 6.28), e * 0.6 * math.cos(dt * freq * 4.1)
