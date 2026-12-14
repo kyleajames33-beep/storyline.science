@@ -144,7 +144,7 @@ class Scene:
 
     def render_shot(self, shot):
         d = shot['d']
-        st = Stage(self.p(d['bg']), d['region'], self.size, soften=d.get('soften', 0.0))
+        st = Stage(self.p(d['bg']), d['region'], self.size, soften=d.get('soften', 0.0), tint=d.get('tint'))
         n = shot['n']
         actors = []
         for A in d.get('actors', []):

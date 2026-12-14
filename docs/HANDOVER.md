@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-14 (decisions copied in from Drive on 2026-12-12).
+first, then the files in "Read next". Last updated: 2026-12-15 (decisions copied in from Drive on 2026-12-12).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -45,7 +45,10 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   `scripts/rigging/` TODO below.
 - Gemini exact edits are proven (method in `docs/pipeline-v2.md`); Drive test folder `4 · Motion library / TEST – Gemini edit frames (Des) 14 Dec`.
 - Waiting on Kyle: Mate mouth vs canon (decision log, 14 Dec); his sign-in to elevenlabs.io in Chrome for the one-take dialogue.
-- Kyle's bar is now Rick and Morty: Mate rising and static backgrounds flagged. Review + fixes in progress.
+- Kyle's bar is now Rick and Morty. **`docs/animation-guide.md`** = the ten checks every shot must pass + the review loop.
+- Pilot shots 1-8 **v5** (15 Dec): dirt burst + shake on Mate's rise, matched close-ups, rim light, outline match, moths/stars,
+  speech-driven acting for Mate (no mouth). Render: Drive test folder `Des_Mate_pilot_shots1-8_v5.mp4`. Self-scored ~6/10.
+- **Next: `docs/gemini-jobs.md`** (crashed-yard plate first). Needs Chrome on Kyle's PC awake with the Claude extension.
 
 ## Earlier (2026-12-09)
 

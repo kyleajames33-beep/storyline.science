@@ -122,6 +122,17 @@
      "n": 5,
      "radius": 45
     }
+   ],
+   "bursts": [
+    {
+     "at": [
+      740,
+      775
+     ],
+     "at_time": -20,
+     "scale": 0.5,
+     "n": 40
+    }
    ]
   },
   {
@@ -287,7 +298,7 @@
       860
      ],
      "height": 560,
-     "grade": "cool-left",
+     "grade": "none",
      "shadow": false,
      "moves": [
       {
@@ -373,7 +384,7 @@
        170,
        255
       ],
-      "strength": 0.45,
+      "strength": 0.7,
       "width": 5
      }
     }
@@ -395,6 +406,11 @@
      "dur": 0.5,
      "amp": 10
     }
+   ],
+   "tint": [
+    0.86,
+    0.8,
+    0.78
    ]
   },
   {
@@ -441,7 +457,7 @@
       860
      ],
      "height": 560,
-     "grade": "cool-left",
+     "grade": "none",
      "shadow": false,
      "speaks": 2,
      "mouths": {},
@@ -478,7 +494,7 @@
        170,
        255
       ],
-      "strength": 0.45,
+      "strength": 0.7,
       "width": 5
      }
     }
@@ -581,6 +597,13 @@
      ],
      "n": 5,
      "radius": 45
+    }
+   ],
+   "sfx": [
+    {
+     "file": "assets/audio/sfx/soil-and-leaves.mp3",
+     "at": "end-0.9",
+     "vol": 0.35
     }
    ]
   },
@@ -685,18 +708,29 @@
      "n": 5,
      "radius": 45
     }
+   ],
+   "bursts": [
+    {
+     "at": [
+      860,
+      790
+     ],
+     "at_time": -20,
+     "scale": 0.6,
+     "n": 45
+    }
    ]
   },
   {
    "id": "S7 Des names it",
    "bg": "assets/backgrounds/pilot-yard/B1-yard-wide.png",
    "region": [
-    300,
-    330,
-    640,
-    360
+    380,
+    335,
+    420,
+    236
    ],
-   "soften": 2.5,
+   "soften": 3.0,
    "push": [
     1.0,
     1.05
@@ -704,18 +738,6 @@
    "line": 5,
    "pre": 0.1,
    "post": 0.4,
-   "smoke": [
-    {
-     "at": [
-      1000,
-      760
-     ],
-     "n": 12,
-     "scale": 0.9,
-     "alpha": 0.25,
-     "phase": 5
-    }
-   ],
    "actors": [
     {
      "id": "des",
@@ -793,12 +815,12 @@
   },
   {
    "id": "S8 Mate stunned",
-   "bg": "assets/backgrounds/pilot-yard/B3-veggie-patch.png",
+   "bg": "assets/backgrounds/pilot-yard/B1-yard-wide.png",
    "region": [
-    520,
-    215,
-    560,
-    315
+    790,
+    362,
+    440,
+    248
    ],
    "soften": 3.0,
    "push": [
@@ -808,33 +830,15 @@
    "line": 6,
    "pre": 0.45,
    "post": 0.8,
-   "occluder": {
-    "cx": 768,
-    "cy": 705,
-    "rx": 340,
-    "ry": 100
-   },
-   "lights": [
-    {
-     "lens": [
-      520,
-      420
-     ],
-     "angle": 10,
-     "length": 600,
-     "spread": 14,
-     "power": 0.25
-    }
-   ],
    "actors": [
     {
      "id": "mate",
      "kit": "mate_stand",
      "feet": [
-      800,
-      845
+      1010,
+      935
      ],
-     "height": 600,
+     "height": 560,
      "grade": "cool-left",
      "shadow": false,
      "speaks": 6,
@@ -898,7 +902,11 @@
       "width": 5
      }
     }
-   ]
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 30
+   }
   }
  ]
 }

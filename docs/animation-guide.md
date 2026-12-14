@@ -1,4 +1,4 @@
-# Des & Mate animation guide (v1, 14 Dec 2026)
+# Des & Mate animation guide (v1.1, 15 Dec 2026)
 
 How a shot gets to the bar before Kyle sees it. The bar is **Rick and Morty**: not the drawing style, the craft —
 every frame is staged on purpose, characters sit in their world, something is always alive, and the world remembers
@@ -36,6 +36,11 @@ Status: *Proposed by Claude from the 14 Dec pilot review; Kyle to confirm or cha
 - **Camera:** a slow push of 3-6% on every shot (never perfectly still). Shake only on impacts. No pans across a
   flat plate unless it has layers.
 - **Two-shots:** the near character is bigger, a little darker and softer; the far one carries the light.
+- **Matched close-ups.** When two characters talk, their close-ups mirror each other: same size, opposite sides,
+  looking into the space between them, each over the plate that is really behind them where they stand.
+- **A close-up is the same placement as the wider shot.** Keep the actor's `feet` and `height` from the wider shot
+  and change only `region`; never move them to a different plate for a close-up.
+- **If a move can't be drawn yet, cover it**: cut away to the other character and let sound carry it.
 - **Keep a map.** Each set has one plan of where things are (for the pilot yard: house and door left, veggie bed
   centre-left by the fence, hoist centre, shed right; the crater is in the veggie bed).
 
