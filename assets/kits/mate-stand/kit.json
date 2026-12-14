@@ -1,0 +1,55 @@
+{
+ "name": "mate-stand",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "P3c-blink.png",
+  "wide": "P3d-wide.png",
+  "smile": "P3e-smile.png",
+  "writing": "P3j-writing.png",
+  "look": "x-look-down-gemini.png",
+  "stunned": "x-stunned-gemini.png",
+  "perk": "x-leaves-perk-gemini.png",
+  "A": "P3f-mouth-A.png",
+  "E": "P3g-mouth-E.png",
+  "O": "P3h-mouth-O.png",
+  "M": "P3i-mouth-M.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "wide": "eyes",
+  "look": "eyes",
+  "stunned": "eyes",
+  "perk": "arm",
+  "writing": "whole",
+  "smile": "mouth",
+  "A": "mouth",
+  "E": "mouth",
+  "O": "mouth",
+  "M": "mouth"
+ },
+ "regions": {
+  "look": [
+   330,
+   230,
+   600,
+   450
+  ],
+  "stunned": [
+   330,
+   230,
+   600,
+   450
+  ],
+  "perk": [
+   0,
+   0,
+   1024,
+   700
+  ]
+ },
+ "whole": [
+  "writing"
+ ],
+ "source": "Drive JOB 46 (P3 set) + Gemini edits 14 Dec (x-*)"
+}

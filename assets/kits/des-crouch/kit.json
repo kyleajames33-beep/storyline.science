@@ -1,0 +1,34 @@
+{
+ "name": "des-crouch",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "D3-blink.png",
+  "happy": "D4-happy.png",
+  "stunned": "D11-stunned.png",
+  "puzzled": "D12-puzzled.png",
+  "level": "D13-look-level.png",
+  "wry": "D14-wry.png",
+  "A": "D5-mouth-A.png",
+  "E": "D6-mouth-E.png",
+  "O": "D7-mouth-O.png",
+  "M": "D8-mouth-M.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "stunned": "eyes",
+  "puzzled": "eyes",
+  "level": "eyes",
+  "happy": "mouth",
+  "wry": "mouth",
+  "A": "mouth",
+  "E": "mouth",
+  "O": "mouth",
+  "M": "mouth"
+ },
+ "lens": [
+  500,
+  1395
+ ],
+ "source": "Drive JOB 44"
+}

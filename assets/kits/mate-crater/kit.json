@@ -1,0 +1,31 @@
+{
+ "name": "mate-crater",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "M3-blink.png",
+  "wide": "M4-wide.png",
+  "smile": "M9-smile.png",
+  "down": "M10-eyes-down.png",
+  "A": "M5-mouth-A.png",
+  "E": "M6-mouth-E.png",
+  "O": "M7-mouth-O.png",
+  "M": "M8-mouth-M.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "wide": "eyes",
+  "down": "eyes",
+  "smile": "mouth",
+  "A": "mouth",
+  "E": "mouth",
+  "O": "mouth",
+  "M": "mouth"
+ },
+ "feet": [
+  512,
+  1230
+ ],
+ "source": "Drive JOB 43",
+ "notes": "Softer line than the other kits (no thick outline). Mouths are ~25 px wide: invisible below a close-up."
+}

@@ -1,0 +1,136 @@
+{
+ "name": "des-rest-gemini",
+ "master": "master.png",
+ "parts": {
+  "arm022": "arm_022.png",
+  "arm057": "arm_057.png",
+  "arm078": "arm_078.png",
+  "arm098": "arm_098.png",
+  "arm130": "arm_130.png",
+  "arm145": "arm_145.png",
+  "arm180": "arm_180.png",
+  "blink": "face_blink.png",
+  "think": "face_think.png",
+  "smile": "mouth_smile.png",
+  "A": "mouth_ah.png",
+  "O": "mouth_oo.png",
+  "E": "mouth_ee.png",
+  "crouch": "startle_A.png",
+  "land": "startle_C.png",
+  "liftoff": "jump_liftoff.png",
+  "jump": "jumpB_v1.png",
+  "fall": "jump_fall.png"
+ },
+ "slots": {
+  "arm022": "arm",
+  "arm057": "arm",
+  "arm078": "arm",
+  "arm098": "arm",
+  "arm130": "arm",
+  "arm145": "arm",
+  "arm180": "arm",
+  "blink": "eyes",
+  "think": "eyes",
+  "smile": "mouth",
+  "A": "mouth",
+  "O": "mouth",
+  "E": "mouth",
+  "crouch": "whole",
+  "land": "whole",
+  "liftoff": "whole",
+  "jump": "whole",
+  "fall": "whole"
+ },
+ "regions": {
+  "arm022": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm057": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm078": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm098": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm130": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm145": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "arm180": [
+   0,
+   0,
+   400,
+   800
+  ],
+  "blink": [
+   500,
+   170,
+   630,
+   235
+  ],
+  "think": [
+   470,
+   140,
+   650,
+   250
+  ],
+  "A": [
+   455,
+   240,
+   660,
+   410
+  ],
+  "O": [
+   455,
+   240,
+   660,
+   410
+  ],
+  "E": [
+   455,
+   240,
+   660,
+   410
+  ],
+  "smile": [
+   440,
+   140,
+   680,
+   410
+  ]
+ },
+ "whole": [
+  "crouch",
+  "land",
+  "liftoff",
+  "jump",
+  "fall"
+ ],
+ "lens": [
+  716,
+  640
+ ],
+ "source": "Gemini (Nano Banana) edits of the rest pose, 14 Dec 2026. Test kit: the method trial."
+}

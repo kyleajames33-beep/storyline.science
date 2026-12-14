@@ -1,0 +1,16 @@
+{
+ "name": "des-door",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "P2c-blink.png",
+  "O": "P2d-mouth-O.png",
+  "happy": "P2e-happy.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "O": "mouth",
+  "happy": "mouth"
+ },
+ "source": "Drive JOB 46 (P2 set, spare)"
+}

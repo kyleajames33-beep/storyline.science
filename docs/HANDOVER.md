@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-09 (decisions copied in from Drive on 2026-12-12).
+first, then the files in "Read next". Last updated: 2026-12-14 (decisions copied in from Drive on 2026-12-12).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -37,7 +37,17 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
-## Latest (2026-12-09) — read this first
+## Latest (2026-12-14) — read this first
+- **New production path: `docs/pipeline-v2.md`.** Kits (`assets/kits/<pose>/` master + exact redraws + `kit.json`),
+  plates (`assets/backgrounds/`), scene files (`scenes/*.json`), renderer `python3 pipeline/render_scene.py`.
+  `scenes/pilot-shots-1-8.json` renders pilot shots 1-8 (30.4 s, -16 LUFS) and matches the hand-built v3.
+- QA: `python3 pipeline/check_kits.py`. The 7 Dec rig code is in `pipeline/desmate/` (+ `legacy-7dec/`); closes the
+  `scripts/rigging/` TODO below.
+- Gemini exact edits are proven (method in `docs/pipeline-v2.md`); Drive test folder `4 · Motion library / TEST – Gemini edit frames (Des) 14 Dec`.
+- Waiting on Kyle: Mate mouth vs canon (decision log, 14 Dec); his sign-in to elevenlabs.io in Chrome for the one-take dialogue.
+- Kyle's bar is now Rick and Morty: Mate rising and static backgrounds flagged. Review + fixes in progress.
+
+## Earlier (2026-12-09)
 
 **Gap in the repo:** 3–8 Dec work happened in chats that could not attach this repo, so it lives in Drive (ChatGPT
 inbox): "PLAN – Des rig pipeline and road to TV quality (5 Dec 2026)" (id `1mLmNFLRbQ54ZUiGM-3oeHmGVamtzt__CRnZ3545uW0U`),

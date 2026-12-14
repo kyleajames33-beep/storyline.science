@@ -1,0 +1,36 @@
+{
+ "name": "des-stand",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "P1c-blink.png",
+  "think": "P1d-think.png",
+  "happy": "P1e-happy.png",
+  "A": "P1f-mouth-A.png",
+  "E": "P1g-mouth-E.png",
+  "O": "P1h-mouth-O.png",
+  "M": "P1i-mouth-M.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "think": "eyes",
+  "happy": "mouth",
+  "A": "mouth",
+  "E": "mouth",
+  "O": "mouth",
+  "M": "mouth"
+ },
+ "head": {
+  "pivot": [
+   590,
+   440
+  ],
+  "box": [
+   470,
+   120,
+   720,
+   450
+  ]
+ },
+ "source": "Drive JOB 46 (P1 set)"
+}

@@ -1,0 +1,30 @@
+{
+ "name": "des-torch",
+ "master": "master.png",
+ "plate": "plate.png",
+ "parts": {
+  "blink": "F1-blink.png",
+  "half": "F2-half.png",
+  "surprised": "F3-surprised.png",
+  "happy": "F4-happy.png",
+  "A": "F5-mouth-A.png",
+  "E": "F6-mouth-E.png",
+  "O": "F7-mouth-O.png",
+  "M": "F8-mouth-M.png"
+ },
+ "slots": {
+  "blink": "eyes",
+  "half": "eyes",
+  "surprised": "eyes",
+  "happy": "mouth",
+  "A": "mouth",
+  "E": "mouth",
+  "O": "mouth",
+  "M": "mouth"
+ },
+ "lens": [
+  895,
+  776
+ ],
+ "source": "Drive 4 \u00b7 Motion library / JOB 41 (master, H1 plate) + JOB 42 (faces)"
+}
