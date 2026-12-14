@@ -1,0 +1,10 @@
+{"fps": 24, "bg": "K1.jpg", "anchor": [985, 620], "centre": [985, 470], "length": 5.6, "push": [1.0, 1.10],
+ "twitches": [0.45, 0.85, 1.1],
+ "keys": [
+  {"file": "K1.jpg", "at": 0.0},
+  {"file": "K2.jpg", "at": 1.35, "amp": 0.22, "burst": 0.9, "shake": 12, "jitter": 2.5},
+  {"file": "K3.jpg", "at": 2.0, "amp": 0.16, "breathe": 0.004},
+  {"file": "K4.jpg", "at": 3.1, "amp": 0.10, "breathe": 0.004},
+  {"file": "K5.jpg", "at": 3.9, "amp": 0.12, "breathe": 0.005}],
+ "sfx": [["assets/audio/sfx/soil-and-leaves.mp3", 1.25, 0.8]],
+ "ambience": "assets/audio/sfx/night-yard-ambience.mp3"}
