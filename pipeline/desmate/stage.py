@@ -54,13 +54,14 @@ class Stage:
 class Actor:
     """A kit placed on a stage by its feet point and on-screen height (stage px)."""
 
-    def __init__(self, kit, feet, height, grade='none', rim=None):
+    def __init__(self, kit, feet, height, grade='none', rim=None, dim=1.0, blur=0.0):
         self.kit = kit
         x0, y0, x1, y1 = kit.bbox
         self.s = height / float(y1 - y0)
         self.feet = feet
         g0, g1 = GRADES[grade] if isinstance(grade, str) else grade
         self.g0, self.g1 = np.array(g0, np.float32), np.array(g1, np.float32)
+        self.dim, self.blur = dim, blur     # foreground figures: a little darker and softer
         self.rim = rim      # {"from": "left"|"right"|"top", "colour": [b,g,r], "strength": 0.6, "width": 5}
         self._cache = {}
 
@@ -88,6 +89,12 @@ class Actor:
                 edge = cv2.GaussianBlur(np.clip(al - sh, 0, 1), (0, 0), max(0.8, wd * 0.35)) * al
                 rgb = np.clip(rgb + edge[..., None] * np.array(self.rim.get('colour', [120, 190, 255]), np.float32)
                               * self.rim.get('strength', 0.6), 0, 255)
+            if self.dim != 1.0:
+                rgb = rgb * self.dim
+            if self.blur > 0:
+                pm = cv2.GaussianBlur(rgb * al[..., None], (0, 0), self.blur)
+                al = cv2.GaussianBlur(al, (0, 0), self.blur)
+                rgb = pm / np.maximum(al[..., None], 1e-3)
             self._cache[key] = (rgb, al[..., None])
             if len(self._cache) > 64:
                 self._cache.pop(next(iter(self._cache)))

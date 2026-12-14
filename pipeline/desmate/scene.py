@@ -150,7 +150,8 @@ class Scene:
         for A in d.get('actors', []):
             kit = self.kits[A['kit']]
             feet = st.pt(*A['feet'])
-            act = Actor(kit, feet, A['height'] * st.k, A.get('grade', 'none'), A.get('rim'))
+            act = Actor(kit, feet, A['height'] * st.k, A.get('grade', 'none'), A.get('rim'),
+                        A.get('dim', 1.0), A.get('blur', 0.0))
             actors.append((A, act, self._actor_frames(shot, A, st)))
         occ = None
         if d.get('occluder'):

@@ -4,3 +4,4 @@ out/
 
 # Original ChatGPT sheets live in the Drive job folders (file name = sheet name); only cut frames are committed.
 docs/motion/**/*.png
+__pycache__/
