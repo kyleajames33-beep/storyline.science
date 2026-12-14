@@ -16,9 +16,9 @@ import zlib
 import cv2
 import numpy as np
 
-from .audio import duration, mix, trim_silence, visemes
+from .audio import duration, envelope, mix, trim_silence, visemes
 from .kit import Kit
-from .stage import Actor, Burst, Smoke, shake, Stage, contact_shadow, ellipse_rim_occluder, light_cone
+from .stage import Actor, Burst, Moths, Smoke, Twinkle, shake, Stage, contact_shadow, ellipse_rim_occluder, light_cone
 
 SLOTS = ('whole', 'arm', 'eyes', 'mouth')   # layering order: later slots draw over earlier ones
 
@@ -71,7 +71,7 @@ class Scene:
             else:
                 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-ar', '44100', '-ac', '1', wav], check=True)
             vis = visemes(wav, self.fps)
-            self.lines[lid] = {'wav': wav, 'vis': vis, 'n': len(vis), 'who': L.get('who')}
+            self.lines[lid] = {'wav': wav, 'vis': vis, 'n': len(vis), 'who': L.get('who'), 'env': envelope(wav, self.fps)}
 
     def _timeline(self):
         self.shots, t = [], 0
@@ -118,7 +118,7 @@ class Scene:
         # mouths from the line
         if A.get('speaks'):
             L = self.lines[str(A['speaks'])]
-            mp = A.get('mouths', {'A': 'A', 'E': 'E', 'O': 'O', 'M': 'M'})
+            mp = A.get('mouths', {'A': 'A', 'E': 'E', 'O': 'O', 'M': 'M'}) or {}
             off = shot['line_at'] or 0
             for i, v in enumerate(L['vis']):
                 f = off + i
@@ -150,7 +150,7 @@ class Scene:
         for A in d.get('actors', []):
             kit = self.kits[A['kit']]
             feet = st.pt(*A['feet'])
-            act = Actor(kit, feet, A['height'] * st.k, A.get('grade', 'none'))
+            act = Actor(kit, feet, A['height'] * st.k, A.get('grade', 'none'), A.get('rim'))
             actors.append((A, act, self._actor_frames(shot, A, st)))
         occ = None
         if d.get('occluder'):
@@ -158,6 +158,9 @@ class Scene:
             occ = ellipse_rim_occluder(st, o['cx'], o['cy'], o['rx'], o['ry'])[..., None]
         smokes = [(Smoke(st.pt(*s['at']), n=s.get('n', 12), scale=st.k * s.get('scale', 1.0), rate=s.get('rate', 1.0),
                          seed=i + 1), s) for i, s in enumerate(d.get('smoke', []))]
+        moths = [Moths(st.pt(*m['at']), m.get('n', 5), m.get('radius', 45) * st.k, seed=i + 7)
+                 for i, m in enumerate(d.get('moths', []))]
+        twinkle = Twinkle(st, d['twinkle'].get('sky', 0.45), d['twinkle'].get('n', 40)) if d.get('twinkle') else None
         bursts = [(Burst(st.pt(*b['at']), self._sec(b.get('at_time', 0), shot), st.k * b.get('scale', 1.0),
                          n=b.get('n', 40)), b) for b in d.get('bursts', [])]
         shakes = [(self._sec(s_['at'], shot), s_.get('dur', 0.45), s_.get('amp', 14) * st.k) for s_ in d.get('shakes', [])]
@@ -167,6 +170,10 @@ class Scene:
             u = f / max(1, n - 1)
             t = f / self.fps
             img = st.bg.copy()
+            if twinkle:
+                twinkle.apply(img, t)
+            for m in moths:
+                m.apply(img, t)
             for L in d.get('lights', []):
                 keys = L.get('angle_keys')
                 ang = keyed([(self._sec(k[0], shot), k[1]) for k in keys], t) if keys else L['angle']
@@ -194,6 +201,14 @@ class Scene:
                 idle = A.get('idle', {})
                 breath = idle.get('breath', 0.0) * math.sin(t * 2.1 + idle.get('phase', 0))
                 rot = mv['rot'] + idle.get('sway', 0.0) * math.sin(t * 1.8 + idle.get('phase', 0))
+                if A.get('speaks') and A.get('talk'):    # speech-driven acting (for characters with no mouth, or on top of one)
+                    env = self.lines[str(A['speaks'])]['env']
+                    i = f - (shot['line_at'] or 0)
+                    e = float(env[i]) if 0 <= i < len(env) else 0.0
+                    tk = A['talk']
+                    breath += tk.get('stretch', 0.012) * e
+                    rot += tk.get('rock', 0.8) * e * math.sin(t * 9.0)
+                    mv['head'] += tk.get('nod', 1.5) * e * math.sin(t * 7.0 + 1.0)
                 if A.get('shadow', True):
                     contact_shadow(img, act.feet[0] + mv['dx'] * st.k, act.feet[1], act.foot_w(), lift=-mv['dy'] * st.k)
                 act.draw(img, frames[f], dx=mv['dx'] * st.k, dy=mv['dy'] * st.k, rot=rot, breath=breath,

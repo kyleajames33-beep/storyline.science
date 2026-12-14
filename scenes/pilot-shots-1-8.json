@@ -108,6 +108,20 @@
      "at": 0.15,
      "vol": 0.5
     }
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 50
+   },
+   "moths": [
+    {
+     "at": [
+      395,
+      440
+     ],
+     "n": 5,
+     "radius": 45
+    }
    ]
   },
   {
@@ -180,7 +194,26 @@
        120,
        30
       ]
+     },
+     "talk": {
+      "stretch": 0.004,
+      "rock": 0.25,
+      "nod": 0.8
      }
+    }
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 50
+   },
+   "moths": [
+    {
+     "at": [
+      395,
+      440
+     ],
+     "n": 5,
+     "radius": 45
     }
    ]
   },
@@ -326,6 +359,22 @@
      "blinks": [],
      "idle": {
       "sway": 0.5
+     },
+     "mouths": {},
+     "talk": {
+      "stretch": 0.016,
+      "rock": 0.9,
+      "nod": 0
+     },
+     "rim": {
+      "from": "left",
+      "colour": [
+       90,
+       170,
+       255
+      ],
+      "strength": 0.45,
+      "width": 5
      }
     }
    ],
@@ -352,10 +401,10 @@
    "id": "S4 Mate greets",
    "bg": "assets/backgrounds/pilot-yard/B3-veggie-patch.png",
    "region": [
-    448,
-    250,
-    640,
-    360
+    440,
+    373,
+    620,
+    349
    ],
    "soften": 2.0,
    "push": [
@@ -395,12 +444,7 @@
      "grade": "cool-left",
      "shadow": false,
      "speaks": 2,
-     "mouths": {
-      "A": "A",
-      "E": "E",
-      "O": "O",
-      "M": "M"
-     },
+     "mouths": {},
      "track": [
       {
        "part": "down",
@@ -421,6 +465,21 @@
      "blinks": [],
      "idle": {
       "sway": 0.5
+     },
+     "talk": {
+      "stretch": 0.016,
+      "rock": 0.9,
+      "nod": 0
+     },
+     "rim": {
+      "from": "left",
+      "colour": [
+       90,
+       170,
+       255
+      ],
+      "strength": 0.45,
+      "width": 5
      }
     }
    ]
@@ -479,7 +538,26 @@
      ],
      "idle": {
       "breath": 0.004
+     },
+     "talk": {
+      "stretch": 0.004,
+      "rock": 0.25,
+      "nod": 0.8
      }
+    }
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 50
+   },
+   "moths": [
+    {
+     "at": [
+      395,
+      440
+     ],
+     "n": 5,
+     "radius": 45
     }
    ]
   },
@@ -518,12 +596,7 @@
      "height": 560,
      "grade": "cool-left",
      "speaks": 4,
-     "mouths": {
-      "A": "A",
-      "E": "E",
-      "O": "O",
-      "M": "M"
-     },
+     "mouths": {},
      "track": [
       {
        "part": "writing",
@@ -539,6 +612,21 @@
      "blinks": [],
      "idle": {
       "sway": 0.5
+     },
+     "talk": {
+      "stretch": 0.016,
+      "rock": 0.9,
+      "nod": 0
+     },
+     "rim": {
+      "from": "left",
+      "colour": [
+       90,
+       170,
+       255
+      ],
+      "strength": 0.45,
+      "width": 5
      }
     },
     {
@@ -556,7 +644,26 @@
      ],
      "idle": {
       "breath": 0.003
+     },
+     "talk": {
+      "stretch": 0.004,
+      "rock": 0.25,
+      "nod": 0.8
      }
+    }
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 50
+   },
+   "moths": [
+    {
+     "at": [
+      395,
+      440
+     ],
+     "n": 5,
+     "radius": 45
     }
    ]
   },
@@ -618,7 +725,26 @@
      ],
      "idle": {
       "breath": 0.004
+     },
+     "talk": {
+      "stretch": 0.004,
+      "rock": 0.25,
+      "nod": 0.8
      }
+    }
+   ],
+   "twinkle": {
+    "sky": 0.5,
+    "n": 50
+   },
+   "moths": [
+    {
+     "at": [
+      395,
+      440
+     ],
+     "n": 5,
+     "radius": 45
     }
    ]
   },
@@ -669,12 +795,7 @@
      "grade": "cool-left",
      "shadow": false,
      "speaks": 6,
-     "mouths": {
-      "A": "A",
-      "E": "E",
-      "O": "O",
-      "M": "M"
-     },
+     "mouths": {},
      "track": [
       {
        "part": "look",
@@ -717,6 +838,21 @@
      "blinks": [],
      "idle": {
       "sway": 0.5
+     },
+     "talk": {
+      "stretch": 0.016,
+      "rock": 0.9,
+      "nod": 0
+     },
+     "rim": {
+      "from": "left",
+      "colour": [
+       90,
+       170,
+       255
+      ],
+      "strength": 0.45,
+      "width": 5
      }
     }
    ]

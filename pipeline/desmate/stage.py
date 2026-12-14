@@ -54,13 +54,14 @@ class Stage:
 class Actor:
     """A kit placed on a stage by its feet point and on-screen height (stage px)."""
 
-    def __init__(self, kit, feet, height, grade='none', ref='bbox'):
+    def __init__(self, kit, feet, height, grade='none', rim=None):
         self.kit = kit
         x0, y0, x1, y1 = kit.bbox
         self.s = height / float(y1 - y0)
         self.feet = feet
         g0, g1 = GRADES[grade] if isinstance(grade, str) else grade
         self.g0, self.g1 = np.array(g0, np.float32), np.array(g1, np.float32)
+        self.rim = rim      # {"from": "left"|"right"|"top", "colour": [b,g,r], "strength": 0.6, "width": 5}
         self._cache = {}
 
     def to_stage(self, x, y, dx=0, dy=0):
@@ -79,7 +80,15 @@ class Actor:
             rgb = img[..., :3].astype(np.float32)
             g = np.linspace(0, 1, rgb.shape[1], dtype=np.float32)[None, :, None]
             rgb = np.clip(rgb * (self.g0 * (1 - g) + self.g1 * g), 0, 255)
-            self._cache[key] = (rgb, img[..., 3:].astype(np.float32) / 255.0)
+            al = img[..., 3].astype(np.float32) / 255.0
+            if self.rim:   # edge light on the side facing the light source: sits the cut-out in the scene's light
+                wd = max(2.0, self.rim.get('width', 5) * self.s * 2)
+                sx, sy = {'left': (wd, 0), 'right': (-wd, 0), 'top': (0, wd)}[self.rim.get('from', 'left')]
+                sh = cv2.warpAffine(al, np.float32([[1, 0, sx], [0, 1, sy * 1.0]]), (al.shape[1], al.shape[0]))
+                edge = cv2.GaussianBlur(np.clip(al - sh, 0, 1), (0, 0), max(0.8, wd * 0.35)) * al
+                rgb = np.clip(rgb + edge[..., None] * np.array(self.rim.get('colour', [120, 190, 255]), np.float32)
+                              * self.rim.get('strength', 0.6), 0, 255)
+            self._cache[key] = (rgb, al[..., None])
             if len(self._cache) > 64:
                 self._cache.pop(next(iter(self._cache)))
         return self._cache[key]
@@ -267,3 +276,48 @@ def shake(t, t0, dur=0.45, amp=14.0, freq=23.0):
         return 0.0, 0.0
     e = amp * (1 - dt / dur) ** 2
     return e * math.sin(dt * freq * 6.28), e * 0.6 * math.cos(dt * freq * 4.1)
+
+
+class Moths:
+    """A few moths circling a lamp (stage px). Tiny, but it stops a painted plate reading as a frozen photo."""
+
+    def __init__(self, at, n=5, radius=60.0, seed=7):
+        rng = np.random.default_rng(seed)
+        self.at, self.n = at, n
+        self.r = rng.uniform(0.35, 1.0, n) * radius
+        self.w = rng.uniform(2.5, 5.5, n) * rng.choice([-1, 1], n)
+        self.ph = rng.uniform(0, 6.28, n)
+        self.sq = rng.uniform(0.4, 0.8, n)
+
+    def apply(self, img, t):
+        for i in range(self.n):
+            a = self.ph[i] + self.w[i] * t
+            x = self.at[0] + math.cos(a) * self.r[i] + math.sin(t * 7 + i) * 4
+            y = self.at[1] + math.sin(a * 1.3) * self.r[i] * self.sq[i] + 10
+            f = 0.6 + 0.4 * math.sin(t * 40 + i * 2)          # wing flicker
+            c = (150 * f + 60, 215 * f + 30, 245 * f + 10)
+            cv2.ellipse(img, (int(x), int(y)), (3, 2), a * 57, 0, 360, c, -1, lineType=cv2.LINE_AA)
+
+
+class Twinkle:
+    """Stars that gently pulse: finds bright specks in the sky part of the plate once, then modulates a few."""
+
+    def __init__(self, stage, sky_bottom_frac=0.45, n=40, seed=5):
+        g = cv2.cvtColor(np.clip(stage.plain, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY)
+        g[int(stage.SH * sky_bottom_frac):] = 0
+        ys, xs = np.where(g > 150)
+        rng = np.random.default_rng(seed)
+        if len(xs) > n:
+            idx = rng.choice(len(xs), n, replace=False)
+            ys, xs = ys[idx], xs[idx]
+        self.pts = list(zip(xs.tolist(), ys.tolist()))
+        self.ph = rng.uniform(0, 6.28, len(self.pts))
+        self.sp = rng.uniform(1.5, 4.0, len(self.pts))
+
+    def apply(self, img, t):
+        for (x, y), ph, sp in zip(self.pts, self.ph, self.sp):
+            k = 0.5 + 0.5 * math.sin(t * sp + ph)
+            if k > 0.6:
+                v = (k - 0.6) * 2.5 * 90
+                cv2.circle(img, (x, y), 2, (float(img[y, x, 0]) + v, float(img[y, x, 1]) + v, float(img[y, x, 2]) + v),
+                           -1, lineType=cv2.LINE_AA)

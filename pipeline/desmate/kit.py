@@ -104,7 +104,17 @@ class Kit:
             for l in key:
                 im, m = self.part(l)
                 img = im.copy() if m is None else img * (1 - m) + im * m
-            self._cache[key] = np.clip(img + 0.5, 0, 255).astype(np.uint8)
+            out = np.clip(img + 0.5, 0, 255).astype(np.uint8)
+            r = self.cfg.get('outline', 0)
+            if r:   # thicken the outer contour so thin-line drawings match the heavy-ink house style
+                a = out[..., 3]
+                dil = cv2.dilate(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+                dil = cv2.GaussianBlur(dil, (0, 0), 0.7)
+                af = (a.astype(np.float32) / 255.0)[..., None]
+                line = np.array(self.cfg.get('outline_colour', [28, 30, 44]), np.float32)
+                rgb = out[..., :3].astype(np.float32) * af + line * (1 - af)
+                out = np.dstack([np.clip(rgb, 0, 255).astype(np.uint8), np.maximum(a, dil)])
+            self._cache[key] = out
         return self._cache[key]
 
     def check(self):

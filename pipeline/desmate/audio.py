@@ -85,3 +85,16 @@ def mix(out_path, total_s, dialogue, sfx=(), ambience=None, amb_vol=0.32, room=T
     subprocess.run(['ffmpeg', '-y', '-v', 'error'] + inputs + ['-filter_complex', graph, '-map', '[out]',
                     '-ac', '2', '-ar', '44100', out_path], check=True)
     return out_path
+
+
+def envelope(wav, fps=24, smooth=1.2):
+    """Speech loudness per frame, 0..1 (for speech-driven body acting: bobs, leaf flutter)."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    hop = 16000 // fps
+    n = int(np.ceil(len(x) / hop))
+    e = np.array([np.sqrt((x[i * hop:(i + 1) * hop] ** 2).mean() + 1e-12) for i in range(n)], np.float32)
+    e = np.clip(e / (np.percentile(e, 95) + 1e-6), 0, 1)
+    k = np.exp(-0.5 * (np.arange(-3, 4) / smooth) ** 2)
+    return np.convolve(e, k / k.sum(), mode='same')

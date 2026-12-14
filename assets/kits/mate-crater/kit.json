@@ -27,5 +27,6 @@
   1230
  ],
  "source": "Drive JOB 43",
- "notes": "Softer line than the other kits (no thick outline). Mouths are ~25 px wide: invisible below a close-up."
+ "notes": "Softer line than the other kits (no thick outline). Mouths are ~25 px wide: invisible below a close-up.",
+ "outline": 3
 }
