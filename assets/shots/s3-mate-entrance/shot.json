@@ -1,24 +1,174 @@
-{"fps": 24, "bg": "K1.jpg", "anchor": [985, 620], "centre": [985, 470], "length": 7.0, "push": [1.0, 1.10],
- "notes": "I4c (legs flop out) drawn but unused: legs then reappear buried in I5a/K5 (continuity).",
+{
+ "fps": 24,
+ "bg": "K1.jpg",
+ "anchor": [
+  985,
+  620
+ ],
+ "centre": [
+  985,
+  470
+ ],
+ "length": 6.458,
+ "push": [
+  1.0,
+  1.1
+ ],
+ "notes": "v3: 29 drawings (12 Gemini halfway in-betweens). Timed on twos/threes through the action.",
  "keys": [
-  {"file": "K1.jpg",  "at": 0.0},
-  {"file": "I1b.jpg", "at": 0.55, "amp": 0.04},
-  {"file": "K1.jpg",  "at": 0.75},
-  {"file": "I1b.jpg", "at": 0.95, "amp": 0.05},
-  {"file": "I1c.jpg", "at": 1.15, "amp": 0.08, "jitter": 2.0},
-  {"file": "I2a.jpg", "at": 1.40, "amp": 0.20, "burst": 0.9, "shake": 12},
-  {"file": "K2.jpg",  "at": 1.58, "amp": 0.10, "jitter": 2.0},
-  {"file": "I2b.jpg", "at": 1.95, "amp": 0.08},
-  {"file": "K3.jpg",  "at": 2.35, "amp": 0.10, "breathe": 0.004},
-  {"file": "I3b.jpg", "at": 2.75},
-  {"file": "I3c.jpg", "at": 3.00, "amp": 0.05, "jitter": 4.0},
-  {"file": "K3.jpg",  "at": 3.30},
-  {"file": "I3d.jpg", "at": 3.55, "jitter": 1.5},
-  {"file": "K4.jpg",  "at": 3.90, "amp": 0.08},
-  {"file": "I5a.jpg", "at": 4.40, "amp": 0.06, "breathe": 0.004},
-  {"file": "I5b.jpg", "at": 5.05, "amp": 0.06},
-  {"file": "K5.jpg",  "at": 5.60, "amp": 0.05, "breathe": 0.004},
-  {"file": "I5c.jpg", "at": 6.10, "breathe": 0.004}],
- "sfx": [["assets/audio/sfx/soil-and-leaves.mp3", 0.5, 0.35], ["assets/audio/sfx/soil-and-leaves.mp3", 1.3, 0.9],
-         ["assets/audio/sfx/soil-and-leaves.mp3", 2.95, 0.4], ["assets/audio/sfx/pencil-scratch.mp3", 6.1, 0.5]],
- "ambience": "assets/audio/sfx/night-yard-ambience.mp3"}
+  {
+   "file": "K1.jpg",
+   "at": 0.0
+  },
+  {
+   "file": "I1b.jpg",
+   "at": 0.5
+  },
+  {
+   "file": "K1.jpg",
+   "at": 0.75
+  },
+  {
+   "file": "I1b.jpg",
+   "at": 0.9167
+  },
+  {
+   "file": "H_I1b_I1c.jpg",
+   "at": 1.0833
+  },
+  {
+   "file": "I1c.jpg",
+   "at": 1.2083
+  },
+  {
+   "file": "H_I1c_I2a.jpg",
+   "at": 1.3333,
+   "burst": 0.9,
+   "shake": 12
+  },
+  {
+   "file": "I2a.jpg",
+   "at": 1.4167
+  },
+  {
+   "file": "H_I2a_K2.jpg",
+   "at": 1.5
+  },
+  {
+   "file": "K2.jpg",
+   "at": 1.5833,
+   "amp": 0.08
+  },
+  {
+   "file": "H_K2_I2b.jpg",
+   "at": 1.75
+  },
+  {
+   "file": "I2b.jpg",
+   "at": 1.875
+  },
+  {
+   "file": "H_I2b_K3.jpg",
+   "at": 2.125
+  },
+  {
+   "file": "K3.jpg",
+   "at": 2.25,
+   "amp": 0.06
+  },
+  {
+   "file": "H_K3_I3c.jpg",
+   "at": 2.5833
+  },
+  {
+   "file": "I3c.jpg",
+   "at": 2.6667,
+   "jitter": 3
+  },
+  {
+   "file": "H_I3c_K3.jpg",
+   "at": 2.7917
+  },
+  {
+   "file": "I3b.jpg",
+   "at": 2.875
+  },
+  {
+   "file": "K3.jpg",
+   "at": 3.125
+  },
+  {
+   "file": "H_K3_I3d.jpg",
+   "at": 3.2917
+  },
+  {
+   "file": "I3d.jpg",
+   "at": 3.4167,
+   "jitter": 1.5
+  },
+  {
+   "file": "H_I3d_K4.jpg",
+   "at": 3.5833
+  },
+  {
+   "file": "K4.jpg",
+   "at": 3.7083,
+   "amp": 0.05
+  },
+  {
+   "file": "H_K4_I5a.jpg",
+   "at": 3.9583
+  },
+  {
+   "file": "I5a.jpg",
+   "at": 4.0833
+  },
+  {
+   "file": "H_I5a_I5b.jpg",
+   "at": 4.5
+  },
+  {
+   "file": "I5b.jpg",
+   "at": 4.625
+  },
+  {
+   "file": "H_I5b_K5.jpg",
+   "at": 4.9583
+  },
+  {
+   "file": "K5.jpg",
+   "at": 5.0833
+  },
+  {
+   "file": "H_K5_I5c.jpg",
+   "at": 5.4167
+  },
+  {
+   "file": "I5c.jpg",
+   "at": 5.5417
+  }
+ ],
+ "sfx": [
+  [
+   "assets/audio/sfx/soil-and-leaves.mp3",
+   0.45,
+   0.35
+  ],
+  [
+   "assets/audio/sfx/soil-and-leaves.mp3",
+   1.2832999999999999,
+   0.9
+  ],
+  [
+   "assets/audio/sfx/soil-and-leaves.mp3",
+   2.6667,
+   0.4
+  ],
+  [
+   "assets/audio/sfx/pencil-scratch.mp3",
+   5.5417,
+   0.5
+  ]
+ ],
+ "ambience": "assets/audio/sfx/night-yard-ambience.mp3"
+}
