@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-15 (decisions copied in from Drive on 2026-12-12).
+first, then the files in "Read next". Last updated: 2026-12-19 (decisions copied in from Drive on 2026-12-12).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -37,7 +37,28 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
-## Latest (2026-12-14) — read this first
+## Latest (2026-12-19) — read this first
+- **Kyle restarted the animation work (paused 15 Dec). Direction: rig everything, South Park is the minimum bar**
+  (simple drawings are fine, but movement must be continuous; no swapped whole drawings, no "jumpy frames").
+- **Rig test v1** (`pipeline/shot_mate_rig_climb.py`): Mate climbs out of the crater on the 7 Dec bone rig.
+  Kyle: "definitely a step in the right direction".
+- **Rig test v2** (`pipeline/shot_mate_rig_climb2.py`, render `Mate_rig_climb_test_v2.mp4` in the Drive test folder,
+  id `1Iyg32wWUf--xsOOp_vjTql-a_eY30hiq`): the same climb with **separately drawn parts**. Waiting on Kyle's verdict.
+  - Parts are Gemini (Nano Banana 3) exact edits of the mate-crater master on flat pink: bare head, each leaf alone,
+    flowers alone, each arm alone, no arms (`assets/kits/mate-crater/parts-src/`). `python3 pipeline/build_mate_parts.py`
+    lines them up (they land within 1 px), cuts each part out as "only this part" minus "no parts", and writes
+    `assets/kits/mate-crater/parts/` (+ bald master/plate/face variants, check sheet `out/mate_parts_check.jpg`).
+  - `pipeline/desmate/partsrig.py`: `Strip` (bendy part on a 2-3 bone chain, drawn as a smooth mesh), `add_limb`
+    (arm split at the elbow), `swing` (pendulum physics driven by how the head and shoulders move). Leaves, flowers
+    and arms are not keyed by hand; they lag, flop and settle on their own.
+  - A part that tucks behind something (leaf B behind the head) needs one more edit with the character removed
+    (`head-leafB-whole.jpg`), or it has a bite out of it.
+- **Gemini web UI changed (19 Dec):** download is now the image's "..." (More options) menu, then Download. Output for a
+  4:3 upload is 1152x864. Ten or eleven images in one session was fine on the free tier.
+- Not done yet: Blender (cloud Blender is too slow; the rig runs in the Python renderer), legs/feet parts, a second
+  pose, Des. Still open with Kyle: Mate mouth vs canon (renders use no mouth), ElevenLabs sign-in for one-take dialogue.
+
+## Earlier (2026-12-14)
 - **New production path: `docs/pipeline-v2.md`.** Kits (`assets/kits/<pose>/` master + exact redraws + `kit.json`),
   plates (`assets/backgrounds/`), scene files (`scenes/*.json`), renderer `python3 pipeline/render_scene.py`.
   `scenes/pilot-shots-1-8.json` renders pilot shots 1-8 (30.4 s, -16 LUFS) and matches the hand-built v3.

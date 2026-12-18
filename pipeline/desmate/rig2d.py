@@ -96,6 +96,9 @@ def render(parts, skel, view, size, bg=None):
     for p in sorted(parts, key=lambda q: q.z):
         if not p.visible:
             continue
+        if getattr(p, 'smooth', False):
+            _render_smooth(p, skel, view, out, W, H)
+            continue
         if p.weights is None:
             strips = [(0, p.h, skel.bones[p.bone].M)]
         else:
@@ -125,6 +128,38 @@ def render(parts, skel, view, size, bg=None):
             a = warped[..., 3:4]
             dst[:] = warped + dst * (1 - a)
     return out
+
+
+def _render_smooth(p, skel, view, out, W, H):
+    """bendy part: each row band is two triangles whose corners follow the blended bones exactly, so
+    neighbouring bands share their edge (no steps or seams, however hard it bends)."""
+    def mat(y):
+        return view @ sum(w * skel.bones[b].M for b, w in p.weights(y / p.h).items()) @ p.rest
+    edges = [int(round(r * p.h / p.rows)) for r in range(p.rows + 1)]
+    mats = [mat(y) for y in edges]
+    for r in range(p.rows):
+        ya, yb = edges[r], edges[r + 1]
+        At, Ab = mats[r], mats[r + 1]
+        sq = np.float32([(0, ya), (p.w, ya), (0, yb), (p.w, yb)])
+        dq = np.float32([(At @ (0, ya, 1))[:2], (At @ (p.w, ya, 1))[:2], (Ab @ (0, yb, 1))[:2], (Ab @ (p.w, yb, 1))[:2]])
+        x0, x1 = int(max(0, math.floor(dq[:, 0].min()) - 2)), int(min(W, math.ceil(dq[:, 0].max()) + 2))
+        y0, y1 = int(max(0, math.floor(dq[:, 1].min()) - 2)), int(min(H, math.ceil(dq[:, 1].max()) + 2))
+        if x1 <= x0 or y1 <= y0:
+            continue
+        c0, c1 = max(0, ya - 2), min(p.h, yb + 2)
+        src = p.img[c0:c1]
+        off = np.float32([x0, y0])
+        reg = out[y0:y1, x0:x1]
+        for tri in ((0, 1, 2), (1, 3, 2)):
+            A = cv2.getAffineTransform(sq[list(tri)] - np.float32([0, c0]), dq[list(tri)] - off)
+            warped = cv2.warpAffine(src, A, (x1 - x0, y1 - y0), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+            mask = np.zeros((y1 - y0, x1 - x0), np.uint8)
+            pts = np.int32(np.round((dq[list(tri)] - off) * 16))
+            cv2.fillConvexPoly(mask, pts, 1, cv2.LINE_8, 4)
+            cv2.polylines(mask, [pts], True, 1, 2, cv2.LINE_8, 4)       # 1 px overlap so no hairline gaps
+            m = mask.astype(np.float32)[..., None]
+            wm = warped * m
+            reg[:] = wm + reg * (1 - wm[..., 3:4])
 
 
 def to_rgb8(img):

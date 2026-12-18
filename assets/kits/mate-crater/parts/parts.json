@@ -1,0 +1,112 @@
+{
+ "grids": {
+  "head": {
+   "scale": 1.125,
+   "off": [
+    0,
+    0
+   ]
+  },
+  "arms": {
+   "scale": 1.5,
+   "off": [
+    128,
+    500
+   ]
+  }
+ },
+ "parts": {
+  "leafA": {
+   "file": "leafA.png",
+   "grid": "head",
+   "bbox": [
+    17,
+    61,
+    659,
+    400
+   ]
+  },
+  "leafB": {
+   "file": "leafB.png",
+   "grid": "head",
+   "bbox": [
+    259,
+    306,
+    692,
+    571
+   ]
+  },
+  "leafC": {
+   "file": "leafC.png",
+   "grid": "head",
+   "bbox": [
+    480,
+    195,
+    643,
+    396
+   ]
+  },
+  "leafD": {
+   "file": "leafD.png",
+   "grid": "head",
+   "bbox": [
+    597,
+    294,
+    1022,
+    521
+   ]
+  },
+  "leafE": {
+   "file": "leafE.png",
+   "grid": "head",
+   "bbox": [
+    626,
+    364,
+    959,
+    839
+   ]
+  },
+  "flowers": {
+   "file": "flowers.png",
+   "grid": "head",
+   "bbox": [
+    589,
+    214,
+    779,
+    415
+   ]
+  },
+  "armP": {
+   "file": "armP.png",
+   "grid": "arms",
+   "bbox": [
+    236,
+    156,
+    646,
+    675
+   ]
+  },
+  "armN": {
+   "file": "armN.png",
+   "grid": "arms",
+   "bbox": [
+    305,
+    373,
+    857,
+    723
+   ]
+  }
+ },
+ "shift_px": {
+  "head-bald": 0.64,
+  "head-leafA": 0.66,
+  "head-leafB": 0.18,
+  "head-leafC": 0.62,
+  "head-leafD": 0.6,
+  "head-leafE": 0.95,
+  "head-flowers": 1.03,
+  "arms-none": 0.14,
+  "arms-pencil": 0.15,
+  "arms-notebook": 0.05
+ }
+}
