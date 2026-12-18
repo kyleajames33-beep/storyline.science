@@ -33,7 +33,8 @@ greatest moments; her **secret** (revealed later) is that her planet is dying an
   accidentally right. Lean-to-average build with exaggerated features, long kind weathered face, big nose, bushy
   moustache, sun-faded Akubra-style hat, faded short-sleeved slate grey-blue work shirt, belted khaki shorts, skinny legs, grey
   socks, elastic-sided boots. Flavour refs (essence only, never copied): Darryl Kerrigan, Kel, Carl Barron, Russell Coight.
-- **Mate:** female alien, a walking sapling with gumnut seed-pod eyes and no mouth; acts with eyes, leaves and blossoms
+- **Mate:** female alien, a walking sapling with gumnut seed-pod eyes and a small mouth when she talks (Decided 2026-12-19; before that she had
+  no mouth); still acts mostly with eyes, leaves and blossoms
   (bloom = happy, droop = confused). Overkeen Australia-obsessed tourist, intelligent but gullible; thinks "Mate" is her
   Earth name; calls Des "Desmond".
 - **Jayden Moala:** 14–15, Tongan-Australian, Western Sydney, footy-mad (one trait, not his identity); old hand-me-down
