@@ -1,6 +1,8 @@
 # PILOT SHORT: Des and Mate meet, first 20 seconds, v5 DRAFT (19 Dec 2026)
 
-Status: **draft, waiting on Kyle.** Reworks lines 1-4 of dialogue v4 (Drive doc "PILOT SHORT – dialogue v4").
+Status: **REJECTED by Kyle, 20 Dec 2026** (not funny, lines sound written, still not a conversation, no point to the
+scene). Kept only as the worked example in `docs/script-bible.md` section 7. Do not build on it.
+Original status line: draft, waiting on Kyle. Reworks lines 1-4 of dialogue v4 (Drive doc "PILOT SHORT – dialogue v4").
 Lines 5-16 of v4 are unchanged for now. Ends on "Then I will wait." (about 20-22 s).
 
 ## Why it changed

@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
-first, then the files in "Read next". Last updated: 2026-12-19 (decisions copied in from Drive on 2026-12-12).
+first, then the files in "Read next". Last updated: 2026-12-20 (decisions copied in from Drive on 2026-12-12).
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
@@ -37,7 +37,17 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - Hard limits: no ElevenLabs audio until a script is properly ready; no OpenArt generation (125 credits left);
   no paid video services; never copy copyrighted characters; stay historically accurate.
 
-## Latest (2026-12-19) — read this first
+## Latest (2026-12-20) — read this first
+- **Scripts are the blocker now.** Kyle rejected the v5 draft of the first 20 seconds of the meeting scene: not funny,
+  lines sound written, still not a conversation, no point to the scene. "You need to spend way more time on script writing."
+- **`docs/script-bible.md` (v1, Proposed):** expert research turned into eight laws, how real talk works, a staged
+  writing process with gates, a nine-question scene card and a per-line check. Waiting on Kyle's read.
+- **No dialogue gets written until Kyle agrees the bible and the scene card for the meeting is done with him**
+  (bible section 8). No cold lists of gags; find lines by talking the scene through on a voice call.
+- Decided 19 Dec: scene one = Des finds Mate; tighten v4's idea, not a fresh premise; Mate has a mouth when she talks;
+  Kyle will sign in to elevenlabs.io in Chrome for the one-take recording once a script is locked.
+
+## Earlier (2026-12-19)
 - **Kyle restarted the animation work (paused 15 Dec). Direction: rig everything, South Park is the minimum bar**
   (simple drawings are fine, but movement must be continuous; no swapped whole drawings, no "jumpy frames").
 - **Rig test v1** (`pipeline/shot_mate_rig_climb.py`): Mate climbs out of the crater on the 7 Dec bone rig.
