@@ -49,6 +49,8 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   read (bible stage 6): about 60 s, 29 short turns, each with its job and what the listener is doing. It is not the
   script until he has read it and it is locked. Stage 3 used the fallback (no voice call; Kyle is not a confident
   voice actor), and the cold read was Claude's own. Nothing recorded.
+- Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
+  elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
 - Decided 19 Dec: scene one = Des finds Mate; tighten v4's idea, not a fresh premise; Mate has a mouth when she talks;
   Kyle will sign in to elevenlabs.io in Chrome for the one-take recording once a script is locked.
 
