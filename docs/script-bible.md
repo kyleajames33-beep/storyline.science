@@ -1,6 +1,6 @@
 # Script bible: how a Des & Mate scene and its dialogue get written
 
-Version 1, 20 Dec 2026. **Proposed (Claude) until Kyle agrees.** Scope: one scene and the talk inside it.
+Version 1, 20 Dec 2026. **Kyle read it and said to go ahead (20 Dec); still open to his changes.** Scope: one scene and the talk inside it.
 Episode structure is a later chapter. Tone and jokes stay in `docs/humour-guide.md` and `docs/comedy-study.md`;
 this file is about construction and process, and it wins over older dialogue rules where they clash.
 

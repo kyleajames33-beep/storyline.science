@@ -42,8 +42,11 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   lines sound written, still not a conversation, no point to the scene. "You need to spend way more time on script writing."
 - **`docs/script-bible.md` (v1, Proposed):** expert research turned into eight laws, how real talk works, a staged
   writing process with gates, a nine-question scene card and a per-line check. Waiting on Kyle's read.
-- **No dialogue gets written until Kyle agrees the bible and the scene card for the meeting is done with him**
-  (bible section 8). No cold lists of gags; find lines by talking the scene through on a voice call.
+- Kyle said go ahead on the bible (20 Dec). **Stages 0 to 2 for the meeting are in
+  `docs/scripts/pilot-meeting-scene-card.md`:** the scene card (stand-alone Short; Mate drives, both Kyle's calls) and
+  three beat outlines (A ceremony cracks, B we start with Mate, C ceremony never cracks). **Waiting on Kyle's pick.**
+- **Still no dialogue.** Stage 3 is talking the chosen outline through on a voice call, one character each; no cold
+  lists of gags.
 - Decided 19 Dec: scene one = Des finds Mate; tighten v4's idea, not a fresh premise; Mate has a mouth when she talks;
   Kyle will sign in to elevenlabs.io in Chrome for the one-take recording once a script is locked.
 
