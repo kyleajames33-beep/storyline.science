@@ -51,6 +51,17 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   voice actor), and the cold read was Claude's own. Nothing recorded.
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
+- **20 Dec, afternoon. Kyle said "Continue".** Script locked for recording: `docs/scripts/pilot-meeting-B-script-v1.md`
+  (script table + a paste-ready Text to Dialogue recording sheet with tags and a per-take checklist).
+- **Shot A v1 is built** (`pipeline/shot_meeting_B_a.py`; `out/Meeting_B_shotA_v1.mp4` and `..._tall.mp4`; 11.2 s): Mate
+  alone, from the mound to the freeze when the torch lands. Her whispered rehearsal is real audio (Georgia K, connector,
+  take 3 of 3 in `assets/audio/pilot-meeting-B/`). `FMT=tall` renders 9:16 from the same scene.
+- **Still waiting on Kyle:** (1) sign-in to elevenlabs.io in Chrome on the laptop for the one-take conversation (the
+  connector and vidIQ cannot do it with his two voices; see decision log); (2) wide or tall as the Short's master shape;
+  (3) his view of shot A.
+- **Next shots of the first 20 s (need the conversation audio first):** B = her too-loud "Greetings, human!" into the
+  light; C = first sight of Des (des-torch kit, already rigged: arms from master minus plate, head, 8 face variants);
+  D = two-shot for "I come in peace" to "...Yes", with the page check readable (probably an insert of the notebook page).
 - Decided 19 Dec: scene one = Des finds Mate; tighten v4's idea, not a fresh premise; Mate has a mouth when she talks;
   Kyle will sign in to elevenlabs.io in Chrome for the one-take recording once a script is locked.
 
