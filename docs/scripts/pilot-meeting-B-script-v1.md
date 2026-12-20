@@ -89,6 +89,11 @@ Check on each take before keeping it: "magnetoplasmadynamic" said cleanly in one
 would say it twice; the overlap at "Take-" / "You right?" actually overlaps or butts up (no polite gap); gaps mostly
 0.1 to 0.4 s; the three written pauses are there (before "...Yes.", before "Then I will wait.", before "G'day, mate").
 
+**Recorded 21 Dec** (Kyle signed in): four versions, `assets/audio/pilot-meeting-B/dialogue-take1..4.mp3`. In the
+ElevenLabs web app this is now Text to Speech with "Add speaker" blocks (one block per turn, the tags typed inline),
+not a separate Text to Dialogue page. Lines 7 and 8 of the table (both Mate) share one block with a `[long pause]`
+between them.
+
 Why the conversation is not recorded through the connector: it only does one voice per request, and the project rule
 (9 Dec) is one take for a whole conversation, never line by line. vidIQ's dialogue tool was checked too: it does one-take
 dialogue but only offers the stock ElevenLabs voices, not Tanksinker or Georgia K. So this needs Kyle signed in to

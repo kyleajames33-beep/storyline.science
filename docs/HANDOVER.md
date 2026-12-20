@@ -51,6 +51,11 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   voice actor), and the cold read was Claude's own. Nothing recorded.
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
+- **21 Dec, morning. Kyle signed in to ElevenLabs and left the shape to Claude: the Short is 9:16 (`FMT=tall`).**
+  The conversation is recorded: four one-take versions in `assets/audio/pilot-meeting-B/dialogue-take1..4.mp3`
+  (how: decision log, 21 Dec). Sound check of the first 20 s: `python3 pipeline/cut_meeting_B_first20.py <take>`.
+  **Waiting on Kyle:** which take (by ear), and any line that sounds wrong (listen to Des's "Oh, good."). Then: rewrite
+  and re-record if needed (the script is still in the ElevenLabs editor in Chrome), then shots B to D on the rig.
 - **20 Dec, afternoon. Kyle said "Continue".** Script locked for recording: `docs/scripts/pilot-meeting-B-script-v1.md`
   (script table + a paste-ready Text to Dialogue recording sheet with tags and a per-take checklist).
 - **Shot A v1 is built** (`pipeline/shot_meeting_B_a.py`; `out/Meeting_B_shotA_v1.mp4` and `..._tall.mp4`; 11.2 s): Mate
