@@ -630,6 +630,24 @@ def frame(f):
                           flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
+def soundtrack(name='mix.wav', extra=()):
+    """the whole sound mix; extra = more [(file, start_s, volume)]"""
+    sfx = os.path.join(ROOT, 'assets', 'audio', 'sfx')
+    soil, pen = os.path.join(sfx, 'soil-and-leaves.mp3'), os.path.join(WORK, 'pencil-tick.wav')
+    rattle = os.path.join(WORK, 'rattle.wav')        # a tinny rattle from the wreck (made here: filtered noise, shaken)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anoisesrc=d=0.95:c=white:a=0.7', '-f', 'lavfi', '-i', 'sine=f=2650:d=0.95',
+                    '-filter_complex', '[0:a]bandpass=f=4300:w=2600[n];[1:a]volume=0.25[s];[n][s]amix=inputs=2:normalize=0,tremolo=f=21:d=1,'
+                    'afade=t=in:d=0.04,afade=t=out:st=0.65:d=0.3', '-ar', '44100', '-ac', '1', rattle], check=True)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '0.1', '-t', '0.42', '-i', os.path.join(sfx, 'pencil-scratch.mp3'),
+                    '-af', 'afade=t=in:d=0.02,afade=t=out:st=0.3:d=0.12', pen], check=True)
+    return mix(os.path.join(WORK, name), DUR, [(VOICE, T_VOICE), (des.CONVO, des.T_CONVO), (des.CONVO2, des.T_CONVO2)],
+              [(soil, T_TW[0], 0.25), (soil, T_TW[1], 0.3), (soil, T_BURST - 0.05, 0.95), (soil, T_SHAKE[0], 0.35),
+               (soil, T_H1, 0.5), (soil, T_H2, 0.5), (pen, T_WRITE + 0.1, 0.4), (pen, NODS[0], 0.3), (pen, NODS[1], 0.3),
+               (pen, 27.0, 0.35), (pen, 27.45, 0.35), (pen, 56.6, 0.35), (pen, 57.05, 0.35), (soil, 33.5, 0.3), (soil, 41.8, 0.28),
+               (rattle, des.T_RATTLE, 0.9)] + list(extra),
+              os.path.join(sfx, 'night-yard-ambience.mp3'))
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'still':
         for ts in sys.argv[2:]:
@@ -648,20 +666,7 @@ if __name__ == '__main__':
                     [cv2.IMWRITE_JPEG_QUALITY, 82])
     else:
         out = os.path.join(ROOT, 'out', 'Meeting_B_full_v4.mp4')
-        sfx = os.path.join(ROOT, 'assets', 'audio', 'sfx')
-        soil, pen = os.path.join(sfx, 'soil-and-leaves.mp3'), os.path.join(WORK, 'pencil-tick.wav')
-        rattle = os.path.join(WORK, 'rattle.wav')        # a tinny rattle from the wreck (made here: filtered noise, shaken)
-        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anoisesrc=d=0.95:c=white:a=0.7', '-f', 'lavfi', '-i', 'sine=f=2650:d=0.95',
-                        '-filter_complex', '[0:a]bandpass=f=4300:w=2600[n];[1:a]volume=0.25[s];[n][s]amix=inputs=2:normalize=0,tremolo=f=21:d=1,'
-                        'afade=t=in:d=0.04,afade=t=out:st=0.65:d=0.3', '-ar', '44100', '-ac', '1', rattle], check=True)
-        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '0.1', '-t', '0.42', '-i', os.path.join(sfx, 'pencil-scratch.mp3'),
-                        '-af', 'afade=t=in:d=0.02,afade=t=out:st=0.3:d=0.12', pen], check=True)
-        wav = mix(os.path.join(WORK, 'mix.wav'), DUR, [(VOICE, T_VOICE), (des.CONVO, des.T_CONVO), (des.CONVO2, des.T_CONVO2)],
-                  [(soil, T_TW[0], 0.25), (soil, T_TW[1], 0.3), (soil, T_BURST - 0.05, 0.95), (soil, T_SHAKE[0], 0.35),
-                   (soil, T_H1, 0.5), (soil, T_H2, 0.5), (pen, T_WRITE + 0.1, 0.4), (pen, NODS[0], 0.3), (pen, NODS[1], 0.3),
-                   (pen, 27.0, 0.35), (pen, 27.45, 0.35), (pen, 56.6, 0.35), (pen, 57.05, 0.35), (soil, 33.5, 0.3), (soil, 41.8, 0.28),
-                   (rattle, des.T_RATTLE, 0.9)],
-                  os.path.join(sfx, 'night-yard-ambience.mp3'))
+        wav = soundtrack()
         p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{OW}x{OH}', '-r', str(FPS),
                               '-i', '-', '-i', wav, '-c:a', 'aac', '-b:a', '192k', '-shortest', '-c:v', 'libx264', '-preset', 'veryfast',
                               '-crf', '19', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], stdin=subprocess.PIPE)

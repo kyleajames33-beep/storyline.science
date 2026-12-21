@@ -51,9 +51,9 @@ DES_SHOTS = [(12.75, 14.55, 'torch', _W), (16.25, 17.60, 'torch', _C), (19.30, 2
              (34.00, 35.10, 'crouch', _CW),                                                                # ...What, there?
              (38.00, 41.75, 'crouch', (1.3, 1.66, 620, 900)), (43.30, 45.30, 'crouch', _CC),               # rattle, thruster / Hendersons' ute
              (47.92, 50.62, 'stand', _SM), (52.50, 53.95, 'stand', _SC), (55.78, 56.55, 'stand', _SC)]     # shifter, I'm Des / G'day, mate / Heaps
-TWO_SHOTS = [(31.00, 34.00, 'stand'), (35.90, 37.05, 'crouch'), (57.50, 61.25, 'stand')]     # in bed, she sits / no worries / the ending
+DUR = float(os.environ.get('MEETING_DUR', 61.25))   # the end cards ask for a longer last shot (endcard_meeting_B.py)
+TWO_SHOTS = [(31.00, 34.00, 'stand'), (35.90, 37.05, 'crouch'), (57.50, DUR, 'stand')]     # in bed, she sits / no worries / the ending
 CUTAWAY = (37.05, 38.00)                         # the smoking dirt where her ship went in, rattling
-DUR = 61.25
 NF = int(round(DUR * FPS))
 
 KITS = {
