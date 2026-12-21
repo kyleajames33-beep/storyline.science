@@ -52,6 +52,8 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
 ## 22 Dec, morning: Kyle's notes on v3 and the v4 fix
+**Kyle on v4: "Ok that's awesome."** Next step is his call: finish and post the Short, then Episode 1 (see decision log, 22 Dec).
+
 Kyle: Des never changes position, his eyes never move, every word has the same mouth. v4 (`out/Meeting_B_full_v4.mp4`):
 three Des poses (torch / stand / crouch, swapped only on cuts; `KITS`, `DES_SHOTS`, `TWO_SHOTS` in `meetingB_des.py`),
 eye looks between lines (`LOOKS`), and word-based lip-sync for both characters (`desmate/lipsync.py`,
