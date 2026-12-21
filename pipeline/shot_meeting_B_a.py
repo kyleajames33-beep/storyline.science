@@ -322,7 +322,11 @@ def draw_mound(img, top):
     reg = img[y0:y1, x0:x1]
     reg[:] = reg * (1 - a) + np.clip(tex, 0, 255) * a
     pts = np.stack([np.arange(x0 + 6, x1 - 6), top[x0 + 6:x1 - 6]], 1).astype(np.int32)
-    cv2.polylines(img, [pts], False, (22, 24, 40), max(2, int(1.5 * K)), cv2.LINE_AA)
+    ya, yb = max(0, int(pts[:, 1].min()) - 6), min(SH, int(pts[:, 1].max()) + 7)       # a soft brown edge to the heap, not a black line
+    m = np.zeros((yb - ya, SW), np.float32)
+    cv2.polylines(m, [pts - np.int32([0, ya])], False, 1.0, max(1, int(0.8 * K)), cv2.LINE_AA)
+    m = (cv2.GaussianBlur(m, (0, 0), 0.9) * 0.55)[..., None]
+    img[ya:yb] = img[ya:yb] * (1 - m) + np.array([26, 40, 70], np.float32) * LCOL * m
     for u, v_, r, shd, ci in CLODS:                                     # loose clods sitting on the heap
         x = int(MCX + u * MHW)
         if not 0 <= x < SW:
@@ -330,7 +334,7 @@ def draw_mound(img, top):
         y = int(BASE[x] - v_ * (BASE[x] - top[x]) + r * 0.3)
         col = tuple(float(c_) for c_ in PAL[ci] * shd * (1.05 - 0.2 * u) * LCOL)
         cv2.ellipse(img, (x, y), (int(r), int(r * 0.7)), 0, 0, 360, col, -1, cv2.LINE_AA)
-        cv2.ellipse(img, (x, y), (int(r), int(r * 0.7)), 0, 0, 360, (22, 24, 40), 2, cv2.LINE_AA)
+        cv2.ellipse(img, (x, y), (int(r), int(r * 0.7)), 0, 0, 360, tuple(c_ * 0.42 for c_ in col), 1, cv2.LINE_AA)   # edge in its own darker colour
         cv2.ellipse(img, (x - int(r * 0.25), y - int(r * 0.2)), (max(1, int(r * 0.4)), max(1, int(r * 0.22))), 0, 0, 360,
                     tuple(min(255.0, c_ * 1.35) for c_ in col), -1, cv2.LINE_AA)
 
@@ -382,7 +386,7 @@ def draw_particles(img, t, front):
         ang = 0 if landed else (s * 400 + x) % 180
         cv2.ellipse(img, (int(px), int(py)), (int(rx), max(1, int(ry))), ang, 0, 360, tuple(float(v) for v in col * LCOL), -1, cv2.LINE_AA)
         if r > 6:
-            cv2.ellipse(img, (int(px), int(py)), (int(rx), max(1, int(ry))), ang, 0, 360, (22, 24, 40), 2, cv2.LINE_AA)
+            cv2.ellipse(img, (int(px), int(py)), (int(rx), max(1, int(ry))), ang, 0, 360, tuple(float(v) * 0.42 for v in col * LCOL), 1, cv2.LINE_AA)
 
 
 def dust(img, t):
@@ -442,10 +446,11 @@ def frame(f):
     ch = rig.draw(V, (x1 - x0, y1 - y0), np.zeros((y1 - y0, x1 - x0, 4), np.float32))
     a = ch[..., 3]
     rgb = ch[..., 2::-1] * 255.0                                                  # premultiplied BGR
-    dil = cv2.GaussianBlur(cv2.dilate(a, KER), (0, 0), 0.8)                       # heavier ink outline
-    line = np.array([40, 26, 24], np.float32)
-    rgb = rgb + line * (np.maximum(dil, a) - a)[..., None]
-    a2 = np.maximum(dil, a)
+    # No added outline (Kyle, 21 Dec: it read as a second line floating outside her own ink). Instead the soft, pale
+    # fringe left by the cut-out is trimmed, so the drawing's own ink line is the edge.
+    a2 = np.clip((a - 0.45) / 0.4, 0, 1)
+    rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
+    a = a2
     rgb *= GRADE * (1.10 * L) + MOON_CH * (1 - L)
     wd = 9
     ain = cv2.erode(a, KER)                                                       # keep the light inside the ink line

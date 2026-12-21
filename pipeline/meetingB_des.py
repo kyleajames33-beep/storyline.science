@@ -117,9 +117,11 @@ def frame(f):
     ch = rig.draw(V, (OW, OH), np.zeros((OH, OW, 4), np.float32))
     a = ch[..., 3]
     rgb = ch[..., 2::-1] * 255.0
-    dil = cv2.GaussianBlur(cv2.dilate(a, KER), (0, 0), 0.8)
-    rgb = rgb + np.array([40, 26, 24], np.float32) * (np.maximum(dil, a) - a)[..., None]
-    a2 = np.maximum(dil, a)
+    # No added outline (Kyle, 21 Dec: it read as a second line floating outside her own ink). Instead the soft, pale
+    # fringe left by the cut-out is trimmed, so the drawing's own ink line is the edge.
+    a2 = np.clip((a - 0.45) / 0.4, 0, 1)
+    rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
+    a = a2
     rgb *= np.array([0.95, 0.80, 0.70], np.float32)                               # moonlight on his front
     ain = cv2.erode(a, KER)
     sh = cv2.warpAffine(ain, np.float32([[1, 0, 10], [0, 1, 3]]), (OW, OH))
