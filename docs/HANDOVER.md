@@ -51,6 +51,12 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   voice actor), and the cold read was Claude's own. Nothing recorded.
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
+## 22 Dec, morning: Kyle's notes on v3 and the v4 fix
+Kyle: Des never changes position, his eyes never move, every word has the same mouth. v4 (`out/Meeting_B_full_v4.mp4`):
+three Des poses (torch / stand / crouch, swapped only on cuts; `KITS`, `DES_SHOTS`, `TWO_SHOTS` in `meetingB_des.py`),
+eye looks between lines (`LOOKS`), and word-based lip-sync for both characters (`desmate/lipsync.py`,
+`word-times.json`). Not done yet: more mouth drawings (only A, E, O, M exist), eye-direction redraws, music, title.
+
 ## Overnight 21-22 Dec: ALL DONE AND DELIVERED (01:30, 22 Dec)
 Sent to Kyle in chat: `out/Meeting_B_full_v3.mp4` (whole Short, 61 s) and `out/Meeting_B_full_v3_captions.mp4` (same
 with burned-in captions, an option). v3 = v1 plus two-shots, the rattle cutaway, and the fixes from two reviewer passes

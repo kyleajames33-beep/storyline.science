@@ -40,20 +40,44 @@ D_LINES = [(13.83, 14.30), (16.53, 17.37), (18.45, 18.88), (19.50, 20.67),      
            (38.04, 38.70), (39.18, 41.58), (43.40, 45.11), (48.02, 49.14), (49.83, 50.42),   # rattle? / thruster / Hendersons' ute / shifter / I'm Des.
            (53.29, 53.79), (55.95, 56.43), (57.60, 58.12), (58.48, 59.21), (59.46, 60.23)]   # G'day, mate. / Heaps. / Righto. / Kettle first. / Then your thruster.
 T_RATTLE = 37.05
-DES_SHOTS = [(12.75, 14.55), (16.25, 17.60), (19.30, 20.85), (24.40, 26.90), (27.95, 29.30), (38.00, 41.75),
-             (43.30, 45.30), (47.92, 50.62), (52.50, 53.95), (55.78, 56.55)]                              # when the picture is on Des alone
-TWO_SHOTS = [(31.00, 37.05), (57.50, 61.25)]     # both of them in the veggie patch: bed / she sits to wait / no worries; and the ending
+# Des has three drawings of himself here, and changes between them only across a cut (Kyle, 22 Dec: "Des never changes
+# positions"): TORCH = leaning in with the torch up (first sight of her); STAND = upright, hand on hip, torch lowered;
+# CROUCH = down on his haunches at her level.
+_W, _C, _M = (1.0, 1.07, 520, 760), (1.42, 1.48, 640, 470), (1.16, 1.2, 540, 640)      # torch pose: whole figure / face / waist up
+_SM, _SC = (1.3, 1.36, 500, 600), (1.7, 1.78, 520, 330)                                  # stand: waist up / face
+_CW, _CC = (1.3, 1.36, 600, 1020), (1.62, 1.72, 640, 800)                                # crouch: all of him / face
+DES_SHOTS = [(12.75, 14.55, 'torch', _W), (16.25, 17.60, 'torch', _C), (19.30, 20.85, 'torch', _M),      # ...Hello. / Oh, good. / Came down pretty hard.
+             (24.40, 26.90, 'stand', _SM), (27.95, 29.30, 'stand', _SC),                                   # Leader. That'd be Margaret. / bowls club
+             (34.00, 35.10, 'crouch', _CW),                                                                # ...What, there?
+             (38.00, 41.75, 'crouch', (1.3, 1.66, 620, 900)), (43.30, 45.30, 'crouch', _CC),               # rattle, thruster / Hendersons' ute
+             (47.92, 50.62, 'stand', _SM), (52.50, 53.95, 'stand', _SC), (55.78, 56.55, 'stand', _SC)]     # shifter, I'm Des / G'day, mate / Heaps
+TWO_SHOTS = [(31.00, 34.00, 'stand'), (35.90, 37.05, 'crouch'), (57.50, 61.25, 'stand')]     # in bed, she sits / no worries / the ending
 CUTAWAY = (37.05, 38.00)                         # the smoking dirt where her ship went in, rattling
 DUR = 61.25
+NF = int(round(DUR * FPS))
 
-KIT = os.path.join(ROOT, 'assets', 'kits', 'des-torch')
-cfg = json.load(open(os.path.join(HERE, 'rig-configs', 'des-torch.json')))
-cfg['master'], cfg['plate'] = os.path.join(KIT, 'master.png'), os.path.join(KIT, 'plate.png')
-cfg['variants'] = {k: os.path.join(KIT, f) for k, f in (('blink', 'F1-blink.png'), ('half', 'F2-half.png'), ('surprised', 'F3-surprised.png'),
-                                                        ('happy', 'F4-happy.png'), ('A', 'F5-mouth-A.png'), ('E', 'F6-mouth-E.png'),
-                                                        ('O', 'F7-mouth-O.png'), ('M', 'F8-mouth-M.png'))}
-json.dump(cfg, open(os.path.join(WORK, 'des-rig.json'), 'w'))
-rig = MasterRig(os.path.join(WORK, 'des-rig.json'))
+KITS = {
+    'torch': ('des-torch', 'des-torch.json', {'blink': 'F1-blink.png', 'half': 'F2-half.png', 'surprised': 'F3-surprised.png', 'happy': 'F4-happy.png',
+                                              'A': 'F5-mouth-A.png', 'E': 'F6-mouth-E.png', 'O': 'F7-mouth-O.png', 'M': 'F8-mouth-M.png'}),
+    'stand': ('des-stand', 'des-stand.json', {'blink': 'P1c-blink.png', 'think': 'P1d-think.png', 'happy': 'P1e-happy.png', 'A': 'P1f-mouth-A.png',
+                                              'E': 'P1g-mouth-E.png', 'O': 'P1h-mouth-O.png', 'M': 'P1i-mouth-M.png'}),
+    'crouch': ('des-crouch', 'des-crouch.json', {'blink': 'D3-blink.png', 'happy': 'D4-happy.png', 'A': 'D5-mouth-A.png', 'E': 'D6-mouth-E.png',
+                                                 'O': 'D7-mouth-O.png', 'M': 'D8-mouth-M.png', 'stunned': 'D11-stunned.png', 'puzzled': 'D12-puzzled.png',
+                                                 'level': 'D13-look-level.png', 'wry': 'D14-wry.png'}),
+}
+RIGS = {}
+for _n, (_kit, _cfg, _var) in KITS.items():
+    _c = json.load(open(os.path.join(HERE, 'rig-configs', _cfg)))
+    _kd = os.path.join(ROOT, 'assets', 'kits', _kit)
+    _c['master'], _c['plate'] = os.path.join(_kd, 'master.png'), os.path.join(_kd, 'plate.png')
+    _c['variants'] = {k: os.path.join(_kd, v) for k, v in _var.items()}
+    json.dump(_c, open(os.path.join(WORK, f'des-rig-{_n}.json'), 'w'))
+    RIGS[_n] = MasterRig(os.path.join(WORK, f'des-rig-{_n}.json'))
+rig = RIGS['torch']
+LENS = {'torch': (890.0, 756.0), 'stand': (292.0, 1092.0), 'crouch': (505.0, 1388.0)}        # the torch lens on each drawing
+LENS_BONE = {'torch': 'torch_lo', 'stand': 'torch_lo', 'crouch': 'torch_lo'}
+BEAM = {'torch': 16.0, 'stand': 78.0, 'crouch': 52.0}                                       # which way the torch points, degrees below level
+FEET = {'torch': (470, 1490), 'stand': (470, 1492), 'crouch': (560, 1492)}
 
 # ------------------------------------------------------------------ stage: a 9:16 slice of the yard plate
 REG = (30.0, 120.0, 506.25, 900.0)                       # x, y, w, h on B1-yard-wide (1536x1024)
@@ -62,30 +86,42 @@ _bg = cv2.imread(os.path.join(ROOT, 'assets', 'backgrounds', 'pilot-yard', 'B1-y
 BG = cv2.warpAffine(_bg, np.float32([[K, 0, -REG[0] * K], [0, K, -REG[1] * K]]), (OW, OH), flags=cv2.INTER_CUBIC).astype(np.float32)
 BG = cv2.GaussianBlur(BG, (0, 0), 2.2) * np.array([0.86, 0.80, 0.78], np.float32)       # a touch soft and dim: he is the subject
 SD = 0.5                                                  # Des's size on the plate
-DX, DY = 14.0, 1012.0 - 1501 * SD                         # where his master's corner sits on the plate
+PLACE = {'torch': (14.0, 1012.0 - 1501 * SD), 'stand': (33.0, 1012.0 - 1500 * SD), 'crouch': (-27.0, 1012.0 - 1500 * SD)}   # his master's corner on the plate
+DX, DY = PLACE['torch']
 KER = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))
-LENS = (890.0, 756.0)                                     # the torch lens on the master
 _yy, _xx = np.mgrid[0:OH, 0:OW].astype(np.float32)
-# contact shadow under his boots
-_fx, _fy = (DX + 470 * SD - REG[0]) * K, (DY + 1490 * SD - REG[1]) * K
-SHADOW = np.exp(-(((_xx - _fx) / (190 * K * SD)) ** 2 + ((_yy - _fy) / (34 * K * SD)) ** 2))[..., None]
+SHADOW = {}
+for _n in KITS:                                           # contact shadow under his boots
+    _fx, _fy = (PLACE[_n][0] + FEET[_n][0] * SD - REG[0]) * K, (PLACE[_n][1] + FEET[_n][1] * SD - REG[1]) * K
+    SHADOW[_n] = np.exp(-(((_xx - _fx) / ((230 if _n == 'crouch' else 190) * K * SD)) ** 2 + ((_yy - _fy) / (34 * K * SD)) ** 2))[..., None]
 
-NF = int(round(DUR * FPS))
+# ------------------------------------------------------------------ mouths: from the words (desmate/lipsync.py)
+from desmate.lipsync import mouth_track                  # noqa: E402
+_WT = json.load(open(os.path.join(A_DIR, 'word-times.json')))       # word times from a transcript of each recording
+WORDS = []                                               # (text, start, end) in the Short's own time
+for _t, _a, _b in _WT['take1']:                          # part 1: take 1, 0.37 s trimmed off the front, 0.25 s cut out at 7.62
+    if _a < 11.45:
+        _sh = 0.37 + (0.25 if _a >= 7.80 else 0.0)
+        WORDS.append((_t, _a - _sh + T_CONVO, _b - _sh + T_CONVO))
+for _t, _a, _b in _WT['v11take2']:                       # part 2: v1.1 take 2 from 10.80 s
+    if _a >= 10.80:
+        WORDS.append((_t, _a - 10.80 + T_CONVO2, _b - 10.80 + T_CONVO2))
 
 
 def track(lines):
-    """mouth shape per frame and loudness per frame for one speaker, from both recordings, only inside that speaker's lines"""
+    """mouth shape per frame (from the words) and loudness per frame (from the sound) for one speaker, inside that speaker's lines"""
     on = np.zeros(NF + 2, bool)
     for a, b in lines:
-        on[int((a - 0.04) * FPS):int((b + 0.06) * FPS) + 1] = True
-    mouth, loud = {}, np.zeros(NF + 2, np.float32)
+        on[int((a - 0.06) * FPS):int((b + 0.08) * FPS) + 1] = True
+    mine = [w for w in WORDS if any(a - 0.12 <= (w[1] + w[2]) / 2 <= b + 0.12 for a, b in lines)]
+    mt = mouth_track(mine, FPS, NF + 2)
+    mouth = {f: m for f, m in enumerate(mt) if m and on[f]}
+    loud = np.zeros(NF + 2, np.float32)
     for wav, t0 in AUDIO:
-        v, e, f0 = visemes(wav, FPS), envelope(wav, FPS), int(round(t0 * FPS))
-        for i in range(len(v)):
+        e, f0 = envelope(wav, FPS), int(round(t0 * FPS))
+        for i in range(len(e)):
             if f0 + i < NF + 2 and on[f0 + i]:
                 loud[f0 + i] = e[i]
-                if v[i]:
-                    mouth[f0 + i] = v[i]
     return mouth, loud, on
 
 
@@ -96,20 +132,25 @@ def env(f):
     return float(ENV[f])
 
 
-def face(t, f):
+BLINKS = (13.38, 14.42, 16.34, 17.50, 19.38, 20.74, 24.46, 25.90, 26.75, 28.00, 31.04, 32.6, 33.9, 34.05, 36.2, 38.86, 41.64, 43.34, 45.20, 47.97,
+          49.50, 52.72, 53.02, 55.82, 57.54, 59.30, 60.7)
+# what his face does when he is not talking: (from, to, drawing), per pose. The eyes move, so he is not staring one way all night.
+LOOKS = {'torch': [(12.75, 13.30, 'surprised'), (17.37, 17.60, 'happy')],
+         'stand': [(25.10, 25.88, 'think'), (31.95, 32.30, 'think'), (33.6, 34.0, 'think'), (50.42, 50.62, 'happy'), (53.79, 53.95, 'happy'),
+                   (56.43, 56.55, 'happy'), (52.50, 52.70, 'think'), (60.3, 61.25, 'happy')],
+         'crouch': [(34.00, 34.12, 'puzzled'), (34.94, 35.10, 'puzzled'), (35.90, 35.99, 'level'), (36.98, 37.05, 'happy'), (38.00, 38.04, 'level'),
+                    (38.70, 39.18, 'level'), (41.58, 41.75, 'wry'), (43.30, 43.40, 'wry'), (45.11, 45.30, 'wry')]}
+
+
+def face(name, t, f):
     if f in MOUTH:
         return MOUTH[f]
-    for b in (13.38, 14.42, 16.34, 17.50, 19.38, 20.74, 24.46, 25.50, 26.75, 28.00, 31.04, 34.05, 37.62, 38.86, 41.64, 43.34, 45.20, 47.97,
-              49.50, 52.72, 53.02, 55.82, 57.54, 59.30):
+    for b in BLINKS:
         if b <= t < b + 0.11:
             return 'blink'
-    if 12.75 <= t < 13.30:
-        return 'surprised'                                # first sight of her
-    for a, b in ((17.37, 17.60), (36.98, 37.10), (50.42, 50.62), (53.79, 53.95), (56.43, 56.55)):
+    for a, b, look in LOOKS[name]:
         if a <= t < b:
-            return 'happy'                                # after Oh good / no worries / I'm Des / G'day mate / Heaps
-    if T_RATTLE + 0.1 <= t < 38.0 or 25.15 <= t < 25.85:
-        return 'half'                                     # listening to the rattle; thinking who the leader would be
+            return look
     return None
 
 
@@ -154,22 +195,23 @@ TORCH_UP = spring_track([(0, 0), (12.75, -3), (13.2, 2), (14.55, 3), (16.25, 2),
 TORCH_LO = spring_track([(0, 0), (19.3, 0), (19.55, 16), (19.95, 20), (20.3, -5), (20.7, 0), (37.0, 0), (37.25, 6), (38.9, 5), (39.2, 0),
                          (47.92, 0), (48.25, 12), (48.8, 14), (49.3, 0), (58.5, 0), (58.6, 8), (59.2, 8), (59.5, -3), (60.2, 0), (DUR, 0)], w=14, z=0.45)
 # camera per shot: (zoom from, zoom to, centre x, centre y) in master px
-_W, _C, _M = (1.0, 1.07, 520, 760), (1.42, 1.48, 640, 470), (1.16, 1.2, 540, 640)      # whole figure / close on his face / waist up
-CAM = [_W, _C, _M, _C, _M, (1.16, 1.42, 600, 560), _M, (1.05, 1.16, 540, 700), _C, _C]
 
-
-def pose(f):
+def pose(f, name='torch'):
     t = f / FPS
     br = math.sin(t * 2 * math.pi / 3.4)
-    rig.pose(face=face(t, f), breath=br, chest=CHEST[f] + 0.4 * br, head=HEAD[f] - 1.5 * env(f), hang_up=HANG_UP[f], hang_lo=HANG_LO[f],
-             torch_up=TORCH_UP[f] + 0.5 * br, torch_lo=TORCH_LO[f] + 0.6 * math.sin(t * 1.9))
+    kw = dict(face=face(name, t, f), breath=br, chest=CHEST[f] + 0.4 * br, head=HEAD[f] - 1.5 * env(f))
+    if name == 'torch':
+        kw.update(hang_up=HANG_UP[f], hang_lo=HANG_LO[f], torch_up=TORCH_UP[f] + 0.5 * br, torch_lo=TORCH_LO[f] + 0.6 * math.sin(t * 1.9))
+    else:                                                 # the lowered torch just rides his breathing and his words
+        kw.update(torch_up=1.5 * math.sin(t * 1.3) + 2.5 * env(f), torch_lo=1.2 * math.sin(t * 1.9 + 1))
+    RIGS[name].pose(**kw)
 
 
-def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10, ink=13):
+def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10, ink=13, name='torch'):
     """Des as posed, drawn through V into a frame of `size`: returns (colour already multiplied by alpha, alpha).
     No outline is added; the pale cut-out fringe is trimmed so his own ink line is the edge."""
     w, h = size
-    ch = rig.draw(V, (w, h), np.zeros((h, w, 4), np.float32))
+    ch = RIGS[name].draw(V, (w, h), np.zeros((h, w, 4), np.float32))
     a = ch[..., 3]
     rgb = ch[..., 2::-1] * 255.0
     a2 = np.clip((a - 0.45) / 0.4, 0, 1)
@@ -183,34 +225,31 @@ def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10, ink=13):
     return rgb, a
 
 
-def lens(V):
-    return (V @ rig.sk.bones['torch_lo'].M @ np.array([LENS[0], LENS[1], 1.0]))[:2]
+def lens(V, name='torch'):
+    return (V @ RIGS[name].sk.bones[LENS_BONE[name]].M @ np.array([LENS[name][0], LENS[name][1], 1.0]))[:2]
 
 
 def frame(f):
     t = f / FPS
-    pose(f)
+    a0, b0, name, (z0, z1, mx, my) = next((s for s in DES_SHOTS if s[0] <= t < s[1]), DES_SHOTS[0])
+    pose(f, name)
     flick = 1 + 0.03 * math.sin(t * 29) + 0.02 * math.sin(t * 17.3)
-    img = BG * (1 - 0.45 * SHADOW)
-    V = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD, (DX, DY))
-    rgb, a2 = layer(V, (OW, OH))
-    lx, ly = lens(V)
+    img = BG * (1 - 0.45 * SHADOW[name])
+    V = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD, PLACE[name])
+    rgb, a2 = layer(V, (OW, OH), name=name)
+    lx, ly = lens(V, name)
     d2 = (_xx - lx) ** 2 + (_yy - ly) ** 2
     spill = np.exp(-d2 / (2 * (150.0) ** 2))[..., None]                           # torch spill back onto his hand and robe
     rgb += rgb * spill * 0.55 * flick
     img = img * (1 - a2[..., None]) + rgb
-    # the beam leaving the lens, down and to the right towards her
-    ang = math.radians(16 - TORCH_UP[f] - TORCH_LO[f])
+    # the beam leaving the lens
+    ang = math.radians(BEAM[name] - (TORCH_UP[f] + TORCH_LO[f] if name == 'torch' else 0))
     ux, uy = math.cos(ang), math.sin(ang)
     al = (_xx - lx) * ux + (_yy - ly) * uy
     ac = -(_xx - lx) * uy + (_yy - ly) * ux
     cone = np.clip(1 - np.abs(ac) / (26 + 0.34 * np.maximum(al, 0)), 0, 1) * (al > 0) * np.exp(-np.maximum(al, 0) / 900.0)
     img += (cv2.GaussianBlur(cone.astype(np.float32), (0, 0), 9) * 0.5 * flick)[..., None] * np.array([90, 150, 205], np.float32)
     img += (np.exp(-d2 / (2 * 34.0 ** 2)) * flick)[..., None] * np.array([150, 215, 255], np.float32)      # the lens itself
-    # camera
-    k = max(i for i, (a0, _b) in enumerate(DES_SHOTS) if t >= a0 - 1e-6) if t >= DES_SHOTS[0][0] else 0
-    a0, b0 = DES_SHOTS[k]
-    z0, z1, mx, my = CAM[k]
     z = z0 + (z1 - z0) * min(1.0, max(0.0, (t - a0) / (b0 - a0)))
     cx, cy = (V @ np.array([mx, my, 1.0]))[:2]
     vw, vh = OW / z, OH / z

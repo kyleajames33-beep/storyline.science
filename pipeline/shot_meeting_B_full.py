@@ -202,9 +202,19 @@ def eyes(t):
 
 MOUTH = [None] * (NF + 2)
 _v = visemes(VOICE, FPS, quiet=0.008, closed=0.022)      # a whisper: lower thresholds than normal speech
-for _i, _m in enumerate(_v):
-    if _f0 + _i < NF:
-        MOUTH[_f0 + _i] = _m
+from desmate.lipsync import mouth_track           # noqa: E402
+_rw = []                                          # the rehearsal: its words spread evenly through each phrase
+for (_pa, _pb), _txt in zip(PH, ('Greetings, human.', 'I come in peace.', 'Take me to')):
+    _ws = _txt.split()
+    _n = [max(1, len(w) // 3) for w in _ws]
+    _t = _pa
+    for _w, _k in zip(_ws, _n):
+        _d = (_pb - _pa) * _k / sum(_n)
+        _rw.append((_w, _t, _t + _d * 0.92))
+        _t += _d
+for _i, _m in enumerate(mouth_track(_rw, FPS, NF)):
+    if _m:
+        MOUTH[_i] = _m
 for _k, _m in _mm.items():
     if _k < NF + 2:
         MOUTH[_k] = _m
@@ -272,7 +282,7 @@ _perk = np.array([keyed([(0, 0), (T_PREEN, 0), (T_PREEN + 0.22, 0.30), (TT, 0.24
                          (14.55, 0.42), (17.6, 0.42), (17.95, 0.5), (18.45, 0.12), (19.3, 0.04), (20.85, 0.06), (21.28, 0.2), (21.4, 0.58),
                          (22.9, 0.5), (26.9, 0.35), (29.3, 0.5), (31.0, 0.6), (33.4, 0.62), (33.7, 0.72), (34.2, 0.62), (37.05, 0.6), (41.7, 0.3), (41.85, 0.85),
                          (43.3, 0.7), (45.3, 0.55), (47.92, 0.6), (50.62, 0.6), (50.85, 0.85), (52.5, 0.8), (53.95, 0.5), (54.3, 0.2), (55.2, 0.35),
-                         (55.78, 0.35), (56.55, 0.5), (57.4, 0.75), (60.4, 0.8), (60.6, 0.95), (DUR, 0.9)], _f / FPS)
+                         (55.78, 0.35), (56.55, 0.5), (57.4, 0.9), (60.4, 0.9), (60.6, 1.0), (DUR, 0.95)], _f / FPS)
                   for _f in range(NF)])              # 0 = as drawn, 1 = standing straight up
 for (nm, _zz, _w, _z, _g), st in zip(LEAFSPEC, LEAVES):
     n = len(st.bones)
@@ -453,29 +463,33 @@ MOON_CH = np.array([0.96, 0.80, 0.68], np.float32)
 
 # ------------------------------------------------------------------ the two-shot: Des standing in the patch beside her
 SD2 = 0.30                                        # his size on this plate: a man beside a sapling
-DX2, DY2 = 702 - 941 * SD2, 744 - 1501 * SD2      # torch hand ends short of her face; his back runs off the left of frame
-VD2 = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD2, (DX2, DY2))
+TWO_PLACE = {'torch': (702 - 941 * SD2, 744 - 1501 * SD2),        # his master's corner on the plate, per pose: always left of her,
+             'stand': (668 - 700 * SD2, 744 - 1492 * SD2),        # boots on the crater floor
+             'crouch': (706 - 940 * SD2, 744 - 1492 * SD2)}
+VD2 = {n: affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD2, xy) for n, xy in TWO_PLACE.items()}
 _SY, _SX = np.mgrid[0:SH, 0:SW].astype(np.float32)
-_bx, _by = S(DX2 + 470 * SD2, DY2 + 1492 * SD2)
-SHADOW2 = np.exp(-(((_SX - _bx) / (260 * SD2 * K)) ** 2 + ((_SY - _by) / (52 * SD2 * K)) ** 2))[..., None]
-HER = list(S(BX + 8, 505))                        # where his torch points: her face (updated every frame)
-
-
+SHADOW2 = {}
+for _n, (_dx, _dy) in TWO_PLACE.items():
+    _bx, _by = S(_dx + des.FEET[_n][0] * SD2, _dy + des.FEET[_n][1] * SD2)
+    SHADOW2[_n] = np.exp(-(((_SX - _bx) / ((330 if _n == 'crouch' else 260) * SD2 * K)) ** 2 + ((_SY - _by) / (52 * SD2 * K)) ** 2))[..., None]
+HER = list(S(BX + 8, 505))                        # where her face is (updated every frame)
 DEBRIS = [True]
 
 
-def draw_des(img, f, flick):
-    """Des into the veggie-patch stage, lit by his own torch spill; then the beam from his torch across to her"""
-    des.pose(f)
-    rgb, a = des.layer(VD2, (SW, SH), moon=(0.86, 0.72, 0.62), rim=0.5, rim_dx=-9, ink=9)
-    lx, ly = des.lens(VD2)
+def draw_des(img, f, flick, name):
+    """Des into the veggie-patch stage, lit like the scene; then the beam from his torch"""
+    V = VD2[name]
+    des.pose(f, name)
+    rgb, a = des.layer(V, (SW, SH), moon=(0.86, 0.72, 0.62), rim=0.5, rim_dx=-9, ink=9, name=name)
+    lx, ly = des.lens(V, name)
     d2 = (_SX - lx) ** 2 + (_SY - ly) ** 2
     g = np.clip((_SY - S(0, 430)[1]) / (S(0, 744)[1] - S(0, 430)[1]), 0, 1)[..., None] ** 1.4      # warm bounce off the lit soil, up his legs and robe
     rgb *= 1 + g * np.array([-0.05, 0.16, 0.42], np.float32)
     rgb += rgb * np.exp(-d2 / (2 * 110.0 ** 2))[..., None] * 0.6 * flick                           # torch spill on his hand and sleeve
-    img *= 1 - 0.7 * SHADOW2
+    img *= 1 - 0.7 * SHADOW2[name]
     img[:] = img * (1 - a[..., None]) + rgb
-    ang = math.atan2(HER[1] - ly, HER[0] - lx)
+    tx, ty = HER if name == 'torch' else (HER[0] - 60 * K, S(0, 742)[1])                            # a lowered torch lights the ground at her feet
+    ang = math.atan2(ty - ly, tx - lx)
     ux, uy = math.cos(ang), math.sin(ang)
     al = (_SX - lx) * ux + (_SY - ly) * uy
     ac = -(_SX - lx) * uy + (_SY - ly) * ux
@@ -526,11 +540,11 @@ def wreck(f):
 
 def frame(f):
     t = f / FPS
-    if any(a <= t < b for a, b in des.DES_SHOTS):
+    if any(sh[0] <= t < sh[1] for sh in des.DES_SHOTS):
         return des.frame(f)
     if des.CUTAWAY[0] <= t < des.CUTAWAY[1]:
         return wreck(f)
-    two = any(a <= t < b for a, b in des.TWO_SHOTS)
+    two = next((sh for sh in des.TWO_SHOTS if sh[0] <= t < sh[1]), None)
     pose(f)
     flick = 1 + 0.03 * math.sin(t * 29) + 0.02 * math.sin(t * 17.3)
     L = keyed([(0, 0), (T_TORCH - 0.26, 0), (T_TORCH, 1), (DUR, 1)], t)       # 0 = moonlight only, 1 = the torch is on her
@@ -581,7 +595,7 @@ def frame(f):
     reg = img[y0:y1, x0:x1]
     reg[:] = reg * (1 - a2) + rgb
     if two:
-        draw_des(img, f, flick)
+        draw_des(img, f, flick, two[2])
     if L > 0 and not two:                                                         # a little of the beam's haze in front of her
         img += BEAM * (0.16 * L * flick)
     # --- soil in front
@@ -598,7 +612,7 @@ def frame(f):
     if FMT == 'tall':                                 # closer on her for a phone screen
         z, cy = z * 1.22, cy - 30 * K
     if two:                                           # wide enough for both, easing in
-        a0, b0 = next((a, b) for a, b in des.TWO_SHOTS if a <= t < b)
+        a0, b0 = two[0], two[1]
         z = (0.875 + 0.05 * (t - a0) / (b0 - a0)) * 1.22
         cx, cy = S(752, 512)
     vw, vh = SW / (1.1 * z), SH / (1.1 * z)
@@ -633,7 +647,7 @@ if __name__ == '__main__':
         cv2.imwrite(os.path.join(WORK, f'sheet_{t0:.2f}.jpg'), np.vstack([np.hstack(tiles[i:i + 4]) for i in range(0, len(tiles), 4)]),
                     [cv2.IMWRITE_JPEG_QUALITY, 82])
     else:
-        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v3.mp4')
+        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v4.mp4')
         sfx = os.path.join(ROOT, 'assets', 'audio', 'sfx')
         soil, pen = os.path.join(sfx, 'soil-and-leaves.mp3'), os.path.join(WORK, 'pencil-tick.wav')
         rattle = os.path.join(WORK, 'rattle.wav')        # a tinny rattle from the wreck (made here: filtered noise, shaken)
