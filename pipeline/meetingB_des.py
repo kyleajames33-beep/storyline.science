@@ -40,8 +40,10 @@ D_LINES = [(13.83, 14.30), (16.53, 17.37), (18.45, 18.88), (19.50, 20.67),      
            (38.04, 38.70), (39.18, 41.58), (43.40, 45.11), (48.02, 49.14), (49.83, 50.42),   # rattle? / thruster / Hendersons' ute / shifter / I'm Des.
            (53.29, 53.79), (55.95, 56.43), (57.60, 58.12), (58.48, 59.21), (59.46, 60.23)]   # G'day, mate. / Heaps. / Righto. / Kettle first. / Then your thruster.
 T_RATTLE = 37.05
-DES_SHOTS = [(12.75, 14.55), (16.25, 17.60), (19.30, 20.85), (24.40, 26.90), (27.95, 29.30), (31.00, 32.10), (34.00, 35.10), (35.90, 41.75),
-             (43.30, 45.30), (47.92, 50.62), (52.50, 53.95), (55.78, 56.55), (57.50, 60.40)]            # when the picture is on Des
+DES_SHOTS = [(12.75, 14.55), (16.25, 17.60), (19.30, 20.85), (24.40, 26.90), (27.95, 29.30), (38.00, 41.75),
+             (43.30, 45.30), (47.92, 50.62), (52.50, 53.95), (55.78, 56.55)]                              # when the picture is on Des alone
+TWO_SHOTS = [(31.00, 37.05), (57.50, 61.25)]     # both of them in the veggie patch: bed / she sits to wait / no worries; and the ending
+CUTAWAY = (37.05, 38.00)                         # the smoking dirt where her ship went in, rattling
 DUR = 61.25
 
 KIT = os.path.join(ROOT, 'assets', 'kits', 'des-torch')
@@ -153,32 +155,46 @@ TORCH_LO = spring_track([(0, 0), (19.3, 0), (19.55, 16), (19.95, 20), (20.3, -5)
                          (47.92, 0), (48.25, 12), (48.8, 14), (49.3, 0), (58.5, 0), (58.6, 8), (59.2, 8), (59.5, -3), (60.2, 0), (DUR, 0)], w=14, z=0.45)
 # camera per shot: (zoom from, zoom to, centre x, centre y) in master px
 _W, _C, _M = (1.0, 1.07, 520, 760), (1.42, 1.48, 640, 470), (1.16, 1.2, 540, 640)      # whole figure / close on his face / waist up
-CAM = [_W, _C, _M, _C, _M, _C, _M, (1.16, 1.42, 600, 560), _M, (1.05, 1.16, 540, 700), _C, _C, (1.08, 1.0, 520, 760)]
+CAM = [_W, _C, _M, _C, _M, (1.16, 1.42, 600, 560), _M, (1.05, 1.16, 540, 700), _C, _C]
+
+
+def pose(f):
+    t = f / FPS
+    br = math.sin(t * 2 * math.pi / 3.4)
+    rig.pose(face=face(t, f), breath=br, chest=CHEST[f] + 0.4 * br, head=HEAD[f] - 1.5 * env(f), hang_up=HANG_UP[f], hang_lo=HANG_LO[f],
+             torch_up=TORCH_UP[f] + 0.5 * br, torch_lo=TORCH_LO[f] + 0.6 * math.sin(t * 1.9))
+
+
+def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10):
+    """Des as posed, drawn through V into a frame of `size`: returns (colour already multiplied by alpha, alpha).
+    No outline is added; the pale cut-out fringe is trimmed so his own ink line is the edge."""
+    w, h = size
+    ch = rig.draw(V, (w, h), np.zeros((h, w, 4), np.float32))
+    a = ch[..., 3]
+    rgb = ch[..., 2::-1] * 255.0
+    a2 = np.clip((a - 0.45) / 0.4, 0, 1)
+    rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
+    a = a2
+    rgb *= np.array(moon, np.float32)                                             # moonlight on his front
+    ain = cv2.erode(a, KER)
+    sh = cv2.warpAffine(ain, np.float32([[1, 0, rim_dx], [0, 1, 3]]), (w, h))
+    edge = cv2.GaussianBlur(np.clip(ain - sh, 0, 1), (0, 0), 3.0) * ain           # warm rim from the light behind him
+    rgb += edge[..., None] * np.array([60, 140, 230], np.float32) * rim
+    return rgb, a
+
+
+def lens(V):
+    return (V @ rig.sk.bones['torch_lo'].M @ np.array([LENS[0], LENS[1], 1.0]))[:2]
 
 
 def frame(f):
     t = f / FPS
-    br = math.sin(t * 2 * math.pi / 3.4)
-    e = env(f)
-    rig.pose(face=face(t, f), breath=br, chest=CHEST[f] + 0.4 * br, head=HEAD[f] - 1.5 * e, hang_up=HANG_UP[f], hang_lo=HANG_LO[f],
-             torch_up=TORCH_UP[f] + 0.5 * br, torch_lo=TORCH_LO[f] + 0.6 * math.sin(t * 1.9))
+    pose(f)
     flick = 1 + 0.03 * math.sin(t * 29) + 0.02 * math.sin(t * 17.3)
     img = BG * (1 - 0.45 * SHADOW)
     V = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD, (DX, DY))
-    ch = rig.draw(V, (OW, OH), np.zeros((OH, OW, 4), np.float32))
-    a = ch[..., 3]
-    rgb = ch[..., 2::-1] * 255.0
-    # No added outline (Kyle, 21 Dec: it read as a second line floating outside her own ink). Instead the soft, pale
-    # fringe left by the cut-out is trimmed, so the drawing's own ink line is the edge.
-    a2 = np.clip((a - 0.45) / 0.4, 0, 1)
-    rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
-    a = a2
-    rgb *= np.array([0.95, 0.80, 0.70], np.float32)                               # moonlight on his front
-    ain = cv2.erode(a, KER)
-    sh = cv2.warpAffine(ain, np.float32([[1, 0, 10], [0, 1, 3]]), (OW, OH))
-    edge = cv2.GaussianBlur(np.clip(ain - sh, 0, 1), (0, 0), 3.0) * ain           # warm rim from the back door light behind him
-    rgb += edge[..., None] * np.array([60, 140, 230], np.float32) * 0.6
-    lx, ly = (V @ rig.sk.bones['torch_lo'].M @ np.array([LENS[0], LENS[1], 1.0]))[:2]
+    rgb, a2 = layer(V, (OW, OH))
+    lx, ly = lens(V)
     d2 = (_xx - lx) ** 2 + (_yy - ly) ** 2
     spill = np.exp(-d2 / (2 * (150.0) ** 2))[..., None]                           # torch spill back onto his hand and robe
     rgb += rgb * spill * 0.55 * flick

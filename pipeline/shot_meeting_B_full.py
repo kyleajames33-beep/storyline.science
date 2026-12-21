@@ -121,7 +121,7 @@ CHEST = [(0, 4), (1.0, 5), (1.3, -3), (1.7, 2), (2.5, 0), (2.75, -3), (3.05, 3),
          (32.1, -2), (32.4, -3.5), (33.3, -2), (33.6, 3), (34.0, 1.5), (35.9, 1), (41.7, 1), (41.85, -5), (43.3, -4), (45.3, 3), (45.6, 4),
          (47.92, 3), (50.62, -2), (50.85, -5.5), (52.5, -5), (53.95, -1), (54.2, 2), (55.78, 1.5), (56.55, 2.5), (57.5, 2.5), (60.4, -2),
          (60.6, -4), (DUR, -3.5)]
-SIT = [(0, 0), (33.3, 0), (33.62, 62), (41.68, 62), (41.84, 0), (DUR, 0)]        # "Then I will wait": down she goes; up again at the thruster
+SIT = [(0, 0), (33.3, 0), (33.62, 50), (41.68, 50), (41.84, 0), (DUR, 0)]        # "Then I will wait": down she goes; up again at the thruster
 HIPS = [(0, 3), (1.05, 4), (1.35, -2), (1.8, 1), (2.8, 0), (2.92, 3.5), (3.05, -3), (3.18, 2.5), (3.3, 0), (T_H1 + 0.1, 5),
         (3.72, 1), (T_H2 + 0.1, 4), (4.3, 0), (DUR, 0.5)]
 HEAD = [(0, 10), (1.0, 12), (1.3, -6), (1.7, 0), (2.5, -2), (2.68, -8), (2.92, -7), (3.08, 7), (3.3, 6), (T_H1 + 0.1, -4),
@@ -245,7 +245,7 @@ def arm_targets(f):
                         (27.3, -0.3), (27.5, 0.5), (27.7, -0.2), (27.9, 0.45), (56.55, -0.4), (56.75, 0.5), (56.95, -0.2), (57.2, 0.5), (57.4, 0.1),
                         (DUR, 0.3)], t)
     wr = keyed([(0, 0), (T_WRITE - 0.3, 0), (T_WRITE, 1), (DUR, 1)], t)
-    look = keyed([(0, 0), (T_BOOK - 0.1, 0), (T_BOOK + 0.2, 1), (11.1, 1), (11.24, 1.7), (12.6, 1.6), (12.75, 1.2), (14.55, 1), (DUR, 1)], t)   # she looks down at the page: notebook comes up to meet it
+    look = keyed([(0, 0), (T_BOOK - 0.1, 0), (T_BOOK + 0.2, 1), (11.1, 1), (11.24, 1.7), (12.6, 1.6), (12.75, 1.2), (14.55, 1), (DUR, 1)], t) + 1.2 * keyed(SIT, t) / 50.0   # sitting: the notebook stays up out of the dirt   # she looks down at the page: notebook comes up to meet it
     jolt = keyed([(0, 0), (TT, 0), (TT + 0.06, 1), (11.1, 0.8), (11.3, 0), (DUR, 0)], t)   # both hands clamp in when the light hits
     p_up = keyed([(0, 7), (T_BURST + 0.3, 7), (2.6, -4), (3.1, 3), (T_H2, 6), (T_H2 + 0.4, -3), (4.4, 0), (DUR, 0)], t) - 2.0 * jolt
     p_lo = keyed([(0, -8), (T_BURST + 0.2, -8), (2.5, 5), (3.2, -2), (4.3, 0), (DUR, 0)], t) - 5.0 * wr + 3.4 * scrib * wr - 3.0 * jolt
@@ -270,7 +270,7 @@ _tg = np.array([arm_targets(_f) for _f in range(NF)])              # (NF, 2 arms
 SWING = {}
 _perk = np.array([keyed([(0, 0), (T_PREEN, 0), (T_PREEN + 0.22, 0.30), (TT, 0.24), (TT + 0.05, 0.66), (11.0, 0.6), (11.2, 0.78), (12.6, 0.6), (12.75, 0.5),
                          (14.55, 0.42), (17.6, 0.42), (17.95, 0.5), (18.45, 0.12), (19.3, 0.04), (20.85, 0.06), (21.28, 0.2), (21.4, 0.58),
-                         (22.9, 0.5), (26.9, 0.35), (29.3, 0.5), (32.1, 0.45), (33.4, 0.4), (33.7, 0.2), (35.9, 0.25), (41.7, 0.25), (41.85, 0.85),
+                         (22.9, 0.5), (26.9, 0.35), (29.3, 0.5), (31.0, 0.6), (33.4, 0.62), (33.7, 0.72), (34.2, 0.62), (37.05, 0.6), (41.7, 0.3), (41.85, 0.85),
                          (43.3, 0.7), (45.3, 0.55), (47.92, 0.6), (50.62, 0.6), (50.85, 0.85), (52.5, 0.8), (53.95, 0.5), (54.3, 0.2), (55.2, 0.35),
                          (55.78, 0.35), (56.55, 0.5), (57.4, 0.75), (60.4, 0.8), (60.6, 0.95), (DUR, 0.9)], _f / FPS)
                   for _f in range(NF)])              # 0 = as drawn, 1 = standing straight up
@@ -451,10 +451,78 @@ MOON = np.array([0.80, 0.69, 0.60], np.float32)       # BGR: dim and cool before
 MOON_CH = np.array([0.96, 0.80, 0.68], np.float32)
 
 
+# ------------------------------------------------------------------ the two-shot: Des standing in the patch beside her
+SD2 = 0.27                                        # his size on this plate: he stands a good head taller than her leaves
+DX2, DY2 = 690 - 941 * SD2, 742 - 1501 * SD2      # torch hand ends short of her face; his back runs off the left of frame
+VD2 = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD2, (DX2, DY2))
+_SY, _SX = np.mgrid[0:SH, 0:SW].astype(np.float32)
+_bx, _by = S(DX2 + 470 * SD2, DY2 + 1492 * SD2)
+SHADOW2 = np.exp(-(((_SX - _bx) / (190 * SD2 * K)) ** 2 + ((_SY - _by) / (30 * SD2 * K)) ** 2))[..., None]
+HER = S(BX + 8, 505)                              # where his torch points: her face
+
+
+def draw_des(img, f, flick):
+    """Des into the veggie-patch stage, lit by his own torch spill; then the beam from his torch across to her"""
+    des.pose(f)
+    rgb, a = des.layer(VD2, (SW, SH), moon=(0.98, 0.86, 0.80), rim=0.25, rim_dx=-8)
+    lx, ly = des.lens(VD2)
+    d2 = (_SX - lx) ** 2 + (_SY - ly) ** 2
+    rgb += rgb * np.exp(-d2 / (2 * 90.0 ** 2))[..., None] * 0.5 * flick
+    img *= 1 - 0.4 * SHADOW2
+    img[:] = img * (1 - a[..., None]) + rgb
+    ang = math.atan2(HER[1] - ly, HER[0] - lx)
+    ux, uy = math.cos(ang), math.sin(ang)
+    al = (_SX - lx) * ux + (_SY - ly) * uy
+    ac = -(_SX - lx) * uy + (_SY - ly) * ux
+    cone = np.clip(1 - np.abs(ac) / (14 + 0.42 * np.maximum(al, 0)), 0, 1) * (al > 0) * np.exp(-np.maximum(al, 0) / 700.0)
+    cone = cv2.resize(cv2.GaussianBlur(cv2.resize(cone.astype(np.float32), (SW // 4, SH // 4)), (0, 0), 3), (SW, SH))
+    img += (cone * 0.55 * flick)[..., None] * np.array([90, 150, 205], np.float32)
+    img += (np.exp(-d2 / (2 * 15.0 ** 2)) * flick)[..., None] * np.array([150, 215, 255], np.float32)
+
+
+# ------------------------------------------------------------------ the cutaway: the smoking dirt where her ship went in
+_plate = cv2.imread(os.path.join(ROOT, 'assets', 'backgrounds', 'pilot-yard', 'B3-veggie-patch.png'))
+WREG = (150.0, 60.0, 430.0, 430.0 * 16 / 9)       # the smoke wisp is at about (370, 400-600) on the plate
+WK = OW * 1.06 / WREG[2]
+WBG = cv2.warpAffine(_plate, np.float32([[WK, 0, -WREG[0] * WK], [0, WK, -WREG[1] * WK]]), (int(OW * 1.06), int(OH * 1.06)), flags=cv2.INTER_CUBIC).astype(np.float32)
+_wy, _wx = np.mgrid[0:WBG.shape[0], 0:WBG.shape[1]].astype(np.float32)
+_wc = ((372 - WREG[0]) * WK, (610 - WREG[1]) * WK)
+WPOOL = np.exp(-(((_wx - _wc[0]) / (150 * WK)) ** 2 + ((_wy - _wc[1]) / (70 * WK)) ** 2))[..., None]
+_wr = np.random.default_rng(5)
+WCLODS = [(_wr.uniform(-70, 70), _wr.uniform(-12, 30), _wr.uniform(3, 7), _wr.uniform(0, 6.28), _wr.uniform(0.7, 1.1)) for _ in range(26)]
+
+
+def wreck(f):
+    t = f / FPS - des.CUTAWAY[0]
+    shake = math.exp(-((t - 0.45) / 0.38) ** 2)                                   # the rattle swells and dies
+    Lw = keyed([(0, 0), (0.22, 0), (0.5, 1), (2, 1)], t)                           # his torch swings over onto it
+    img = WBG * (MOON * (1 - Lw) + 0.82 * Lw + 0.5 * WPOOL * Lw)
+    for i in range(7):                                                            # smoke puffing harder with the rattle
+        ph = (t * (0.7 + 0.1 * i) + i * 0.37) % 1.0
+        px = _wc[0] + (math.sin(i * 2.1 + t * 3) * 14 + (i - 3) * 6) * WK / 2.5
+        py = _wc[1] - 40 * WK / 2.5 - ph * 210 * WK / 2.5
+        r = (10 + 26 * ph) * WK / 2.5
+        puff = np.exp(-(((_wx - px) / r) ** 2 + ((_wy - py) / (r * 1.3)) ** 2))[..., None]
+        img += puff * (1 - ph) * (0.35 + 0.5 * shake) * np.array([150, 150, 160], np.float32) * (0.5 + 0.5 * Lw)
+    for dx, dy, r, ph, sc in WCLODS:                                              # loose clods jumping on the spot
+        hop = abs(math.sin(t * 21 + ph)) * shake * 16 * sc
+        x, y = _wc[0] + dx * WK / 2.5 * 2.2, _wc[1] + dy * WK / 2.5 * 2.2 - hop * WK / 2.5
+        col = np.array([38, 70, 120], np.float32) * (0.75 + 0.3 * sc) * (MOON * (1 - Lw) + Lw)
+        cv2.ellipse(img, (int(x), int(y)), (int(r * WK / 2.5), int(r * 0.7 * WK / 2.5)), 0, 0, 360, tuple(float(c) for c in col), -1, cv2.LINE_AA)
+        cv2.ellipse(img, (int(x), int(y)), (int(r * WK / 2.5), int(r * 0.7 * WK / 2.5)), 0, 0, 360, tuple(float(c) * 0.45 for c in col), 1, cv2.LINE_AA)
+    jx, jy = shake * 9 * math.sin(t * 21 * 6.28 / 3.1), shake * 6 * math.cos(t * 17 * 6.28 / 3.1)
+    z = 1.0 + 0.05 * t
+    m = np.float32([[z, 0, -(WBG.shape[1] * z - OW) / 2 + jx], [0, z, -(WBG.shape[0] * z - OH) / 2 + jy]])
+    return cv2.warpAffine(np.clip(img, 0, 255).astype(np.uint8), m, (OW, OH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+
+
 def frame(f):
     t = f / FPS
     if any(a <= t < b for a, b in des.DES_SHOTS):
         return des.frame(f)
+    if des.CUTAWAY[0] <= t < des.CUTAWAY[1]:
+        return wreck(f)
+    two = any(a <= t < b for a, b in des.TWO_SHOTS)
     pose(f)
     flick = 1 + 0.03 * math.sin(t * 29) + 0.02 * math.sin(t * 17.3)
     L = keyed([(0, 0), (T_TORCH - 0.26, 0), (T_TORCH, 1), (DUR, 1)], t)       # 0 = moonlight only, 1 = the torch is on her
@@ -464,9 +532,11 @@ def frame(f):
     else:
         pool = POOL if L >= 1 else cv2.warpAffine(POOL[..., 0], np.float32([[1, 0, -(1 - L) * 0.75 * SW], [0, 1, 0]]), (SW, SH))[..., None]
         img = BG.astype(np.float32) * (MOON * (1 - L) + 0.80 * L + 0.46 * pool * flick * min(1.0, L * 3))
-    if L > 0:
+    if L > 0 and not two:
         img += BEAM * (0.8 * L * flick)
     top = top_curve(t)
+    if two:
+        draw_des(img, f, flick)
     draw_particles(img, t, front=False)
     dust(img, t)
     # --- Mate
@@ -495,7 +565,7 @@ def frame(f):
     a2 = (a2 * vis)[..., None]
     reg = img[y0:y1, x0:x1]
     reg[:] = reg * (1 - a2) + rgb
-    if L > 0:                                                                     # a little of the beam's haze in front of her
+    if L > 0 and not two:                                                         # a little of the beam's haze in front of her
         img += BEAM * (0.16 * L * flick)
     # --- soil in front
     draw_mound(img, top)
@@ -509,6 +579,10 @@ def frame(f):
     cx, cy = S(keyed([(0, 765), (DUR, 772)], t), keyed([(0, 590), (T_BURST, 585), (T_BURST + 0.6, 560), (T_H2, 555), (T_VOICE, 540), (TT, 536), (TT + 0.12, 478), (11.1, 476), (11.32, 490), (12.75, 488), (14.55, 500), (16.25, 498), (17.6, 505), (19.3, 500), (20.85, 545), (22.3, 548), (24.4, 536), (26.9, 548), (27.95, 550), (29.3, 500), (31.0, 498), (32.1, 510), (33.3, 512), (33.7, 532), (35.9, 534), (41.7, 520), (41.9, 492), (43.3, 490), (45.3, 502), (47.92, 498), (50.62, 495), (52.5, 492), (53.95, 500), (55.78, 500), (56.55, 548), (57.5, 550), (60.4, 505), (DUR, 500)], t))
     if FMT == 'tall':                                 # closer on her for a phone screen
         z, cy = z * 1.22, cy - 30 * K
+    if two:                                           # wide enough for both, easing in
+        a0, b0 = next((a, b) for a, b in des.TWO_SHOTS if a <= t < b)
+        z = (0.875 + 0.05 * (t - a0) / (b0 - a0)) * 1.22
+        cx, cy = S(752, 512)
     vw, vh = SW / (1.1 * z), SH / (1.1 * z)
     ox = oy = 0.0
     for t0, am in ((T_BURST, 15.0), (T_H1, 5.0), (T_H2, 5.0), (T_TORCH, 3.0)):
@@ -541,7 +615,7 @@ if __name__ == '__main__':
         cv2.imwrite(os.path.join(WORK, f'sheet_{t0:.2f}.jpg'), np.vstack([np.hstack(tiles[i:i + 4]) for i in range(0, len(tiles), 4)]),
                     [cv2.IMWRITE_JPEG_QUALITY, 82])
     else:
-        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v1.mp4')
+        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v2.mp4')
         sfx = os.path.join(ROOT, 'assets', 'audio', 'sfx')
         soil, pen = os.path.join(sfx, 'soil-and-leaves.mp3'), os.path.join(WORK, 'pencil-tick.wav')
         rattle = os.path.join(WORK, 'rattle.wav')        # a tinny rattle from the wreck (made here: filtered noise, shaken)
@@ -554,7 +628,7 @@ if __name__ == '__main__':
                   [(soil, T_TW[0], 0.25), (soil, T_TW[1], 0.3), (soil, T_BURST - 0.05, 0.95), (soil, T_SHAKE[0], 0.35),
                    (soil, T_H1, 0.5), (soil, T_H2, 0.5), (pen, T_WRITE + 0.1, 0.4), (pen, NODS[0], 0.3), (pen, NODS[1], 0.3),
                    (pen, 27.0, 0.35), (pen, 27.45, 0.35), (pen, 56.6, 0.35), (pen, 57.05, 0.35), (soil, 33.5, 0.3), (soil, 41.8, 0.28),
-                   (rattle, des.T_RATTLE, 0.55)],
+                   (rattle, des.T_RATTLE, 0.9)],
                   os.path.join(sfx, 'night-yard-ambience.mp3'))
         p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{OW}x{OH}', '-r', str(FPS),
                               '-i', '-', '-i', wav, '-c:a', 'aac', '-b:a', '192k', '-shortest', '-c:v', 'libx264', '-preset', 'veryfast',
