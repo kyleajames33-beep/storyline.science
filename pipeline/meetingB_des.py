@@ -165,7 +165,7 @@ def pose(f):
              torch_up=TORCH_UP[f] + 0.5 * br, torch_lo=TORCH_LO[f] + 0.6 * math.sin(t * 1.9))
 
 
-def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10):
+def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10, ink=13):
     """Des as posed, drawn through V into a frame of `size`: returns (colour already multiplied by alpha, alpha).
     No outline is added; the pale cut-out fringe is trimmed so his own ink line is the edge."""
     w, h = size
@@ -174,9 +174,9 @@ def layer(V, size, moon=(0.95, 0.80, 0.70), rim=0.6, rim_dx=10):
     rgb = ch[..., 2::-1] * 255.0
     a2 = np.clip((a - 0.45) / 0.4, 0, 1)
     rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
-    a = a2
+    rgb, a = cv2.GaussianBlur(rgb, (0, 0), 0.7), cv2.GaussianBlur(a2, (0, 0), 0.7)     # a hair of feather so edges are not stair-stepped
     rgb *= np.array(moon, np.float32)                                             # moonlight on his front
-    ain = cv2.erode(a, KER)
+    ain = cv2.erode(a, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (ink, ink)))   # start the rim inside his thick ink line, never on it
     sh = cv2.warpAffine(ain, np.float32([[1, 0, rim_dx], [0, 1, 3]]), (w, h))
     edge = cv2.GaussianBlur(np.clip(ain - sh, 0, 1), (0, 0), 3.0) * ain           # warm rim from the light behind him
     rgb += edge[..., None] * np.array([60, 140, 230], np.float32) * rim

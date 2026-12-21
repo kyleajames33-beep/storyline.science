@@ -121,7 +121,7 @@ CHEST = [(0, 4), (1.0, 5), (1.3, -3), (1.7, 2), (2.5, 0), (2.75, -3), (3.05, 3),
          (32.1, -2), (32.4, -3.5), (33.3, -2), (33.6, 3), (34.0, 1.5), (35.9, 1), (41.7, 1), (41.85, -5), (43.3, -4), (45.3, 3), (45.6, 4),
          (47.92, 3), (50.62, -2), (50.85, -5.5), (52.5, -5), (53.95, -1), (54.2, 2), (55.78, 1.5), (56.55, 2.5), (57.5, 2.5), (60.4, -2),
          (60.6, -4), (DUR, -3.5)]
-SIT = [(0, 0), (33.3, 0), (33.62, 50), (41.68, 50), (41.84, 0), (DUR, 0)]        # "Then I will wait": down she goes; up again at the thruster
+SIT = [(0, 0), (33.3, 0), (33.62, 22), (41.68, 22), (41.84, 0), (DUR, 0)]        # "Then I will wait": down she goes; up again at the thruster
 HIPS = [(0, 3), (1.05, 4), (1.35, -2), (1.8, 1), (2.8, 0), (2.92, 3.5), (3.05, -3), (3.18, 2.5), (3.3, 0), (T_H1 + 0.1, 5),
         (3.72, 1), (T_H2 + 0.1, 4), (4.3, 0), (DUR, 0.5)]
 HEAD = [(0, 10), (1.0, 12), (1.3, -6), (1.7, 0), (2.5, -2), (2.68, -8), (2.92, -7), (3.08, 7), (3.3, 6), (T_H1 + 0.1, -4),
@@ -245,7 +245,7 @@ def arm_targets(f):
                         (27.3, -0.3), (27.5, 0.5), (27.7, -0.2), (27.9, 0.45), (56.55, -0.4), (56.75, 0.5), (56.95, -0.2), (57.2, 0.5), (57.4, 0.1),
                         (DUR, 0.3)], t)
     wr = keyed([(0, 0), (T_WRITE - 0.3, 0), (T_WRITE, 1), (DUR, 1)], t)
-    look = keyed([(0, 0), (T_BOOK - 0.1, 0), (T_BOOK + 0.2, 1), (11.1, 1), (11.24, 1.7), (12.6, 1.6), (12.75, 1.2), (14.55, 1), (DUR, 1)], t) + 1.2 * keyed(SIT, t) / 50.0   # sitting: the notebook stays up out of the dirt   # she looks down at the page: notebook comes up to meet it
+    look = keyed([(0, 0), (T_BOOK - 0.1, 0), (T_BOOK + 0.2, 1), (11.1, 1), (11.24, 1.7), (12.6, 1.6), (12.75, 1.2), (14.55, 1), (DUR, 1)], t) + 1.6 * keyed(SIT, t) / 22.0   # sitting: the notebook stays up out of the dirt   # she looks down at the page: notebook comes up to meet it
     jolt = keyed([(0, 0), (TT, 0), (TT + 0.06, 1), (11.1, 0.8), (11.3, 0), (DUR, 0)], t)   # both hands clamp in when the light hits
     p_up = keyed([(0, 7), (T_BURST + 0.3, 7), (2.6, -4), (3.1, 3), (T_H2, 6), (T_H2 + 0.4, -3), (4.4, 0), (DUR, 0)], t) - 2.0 * jolt
     p_lo = keyed([(0, -8), (T_BURST + 0.2, -8), (2.5, 5), (3.2, -2), (4.3, 0), (DUR, 0)], t) - 5.0 * wr + 3.4 * scrib * wr - 3.0 * jolt
@@ -355,7 +355,7 @@ def draw_mound(img, top):
     cv2.polylines(m, [pts - np.int32([0, ya])], False, 1.0, max(1, int(0.8 * K)), cv2.LINE_AA)
     m = (cv2.GaussianBlur(m, (0, 0), 0.9) * 0.55)[..., None]
     img[ya:yb] = img[ya:yb] * (1 - m) + np.array([26, 40, 70], np.float32) * LCOL * m
-    for u, v_, r, shd, ci in CLODS:                                     # loose clods sitting on the heap
+    for u, v_, r, shd, ci in (CLODS if DEBRIS[0] else []):              # loose clods sitting on the heap
         x = int(MCX + u * MHW)
         if not 0 <= x < SW:
             continue
@@ -452,31 +452,36 @@ MOON_CH = np.array([0.96, 0.80, 0.68], np.float32)
 
 
 # ------------------------------------------------------------------ the two-shot: Des standing in the patch beside her
-SD2 = 0.27                                        # his size on this plate: he stands a good head taller than her leaves
-DX2, DY2 = 690 - 941 * SD2, 742 - 1501 * SD2      # torch hand ends short of her face; his back runs off the left of frame
+SD2 = 0.30                                        # his size on this plate: a man beside a sapling
+DX2, DY2 = 702 - 941 * SD2, 744 - 1501 * SD2      # torch hand ends short of her face; his back runs off the left of frame
 VD2 = affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ affine(np.eye(2) * SD2, (DX2, DY2))
 _SY, _SX = np.mgrid[0:SH, 0:SW].astype(np.float32)
 _bx, _by = S(DX2 + 470 * SD2, DY2 + 1492 * SD2)
-SHADOW2 = np.exp(-(((_SX - _bx) / (190 * SD2 * K)) ** 2 + ((_SY - _by) / (30 * SD2 * K)) ** 2))[..., None]
-HER = S(BX + 8, 505)                              # where his torch points: her face
+SHADOW2 = np.exp(-(((_SX - _bx) / (260 * SD2 * K)) ** 2 + ((_SY - _by) / (52 * SD2 * K)) ** 2))[..., None]
+HER = list(S(BX + 8, 505))                        # where his torch points: her face (updated every frame)
+
+
+DEBRIS = [True]
 
 
 def draw_des(img, f, flick):
     """Des into the veggie-patch stage, lit by his own torch spill; then the beam from his torch across to her"""
     des.pose(f)
-    rgb, a = des.layer(VD2, (SW, SH), moon=(0.98, 0.86, 0.80), rim=0.25, rim_dx=-8)
+    rgb, a = des.layer(VD2, (SW, SH), moon=(0.86, 0.72, 0.62), rim=0.5, rim_dx=-9, ink=9)
     lx, ly = des.lens(VD2)
     d2 = (_SX - lx) ** 2 + (_SY - ly) ** 2
-    rgb += rgb * np.exp(-d2 / (2 * 90.0 ** 2))[..., None] * 0.5 * flick
-    img *= 1 - 0.4 * SHADOW2
+    g = np.clip((_SY - S(0, 430)[1]) / (S(0, 744)[1] - S(0, 430)[1]), 0, 1)[..., None] ** 1.4      # warm bounce off the lit soil, up his legs and robe
+    rgb *= 1 + g * np.array([-0.05, 0.16, 0.42], np.float32)
+    rgb += rgb * np.exp(-d2 / (2 * 110.0 ** 2))[..., None] * 0.6 * flick                           # torch spill on his hand and sleeve
+    img *= 1 - 0.7 * SHADOW2
     img[:] = img * (1 - a[..., None]) + rgb
     ang = math.atan2(HER[1] - ly, HER[0] - lx)
     ux, uy = math.cos(ang), math.sin(ang)
     al = (_SX - lx) * ux + (_SY - ly) * uy
     ac = -(_SX - lx) * uy + (_SY - ly) * ux
-    cone = np.clip(1 - np.abs(ac) / (14 + 0.42 * np.maximum(al, 0)), 0, 1) * (al > 0) * np.exp(-np.maximum(al, 0) / 700.0)
+    cone = np.clip(1 - np.abs(ac) / (16 + 0.5 * np.maximum(al, 0)), 0, 1) * (al > 0) * np.exp(-np.maximum(al, 0) / 900.0)
     cone = cv2.resize(cv2.GaussianBlur(cv2.resize(cone.astype(np.float32), (SW // 4, SH // 4)), (0, 0), 3), (SW, SH))
-    img += (cone * 0.55 * flick)[..., None] * np.array([90, 150, 205], np.float32)
+    img += (cone * 0.6 * flick)[..., None] * np.array([90, 150, 205], np.float32) * (1 - img / 255.0)     # screened on, so nothing bleaches
     img += (np.exp(-d2 / (2 * 15.0 ** 2)) * flick)[..., None] * np.array([150, 215, 255], np.float32)
 
 
@@ -487,16 +492,19 @@ WK = OW * 1.06 / WREG[2]
 WBG = cv2.warpAffine(_plate, np.float32([[WK, 0, -WREG[0] * WK], [0, WK, -WREG[1] * WK]]), (int(OW * 1.06), int(OH * 1.06)), flags=cv2.INTER_CUBIC).astype(np.float32)
 _wy, _wx = np.mgrid[0:WBG.shape[0], 0:WBG.shape[1]].astype(np.float32)
 _wc = ((372 - WREG[0]) * WK, (610 - WREG[1]) * WK)
+_usm = cv2.GaussianBlur(WBG, (0, 0), 3)
+WBG = np.clip(WBG + 0.6 * (WBG - _usm), 0, 255)
+WBG *= (1 - 0.45 * np.exp(-(((_wx - 0) / (300.0)) ** 2 + ((_wy - WBG.shape[0]) / (420.0)) ** 2)))[..., None]      # keep the eye off the tomato
 WPOOL = np.exp(-(((_wx - _wc[0]) / (150 * WK)) ** 2 + ((_wy - _wc[1]) / (70 * WK)) ** 2))[..., None]
 _wr = np.random.default_rng(5)
-WCLODS = [(_wr.uniform(-70, 70), _wr.uniform(-12, 30), _wr.uniform(3, 7), _wr.uniform(0, 6.28), _wr.uniform(0.7, 1.1)) for _ in range(26)]
+WCLODS = [(_wr.uniform(-70, 70), _wr.uniform(-12, 30), _wr.uniform(6, 13), _wr.uniform(0, 6.28), _wr.uniform(0.7, 1.1)) for _ in range(26)]
 
 
 def wreck(f):
     t = f / FPS - des.CUTAWAY[0]
     shake = math.exp(-((t - 0.45) / 0.38) ** 2)                                   # the rattle swells and dies
     Lw = keyed([(0, 0), (0.22, 0), (0.5, 1), (2, 1)], t)                           # his torch swings over onto it
-    img = WBG * (MOON * (1 - Lw) + 0.82 * Lw + 0.5 * WPOOL * Lw)
+    img = WBG * (MOON * (1 - Lw) + 0.82 * Lw + 0.85 * WPOOL * Lw)
     for i in range(7):                                                            # smoke puffing harder with the rattle
         ph = (t * (0.7 + 0.1 * i) + i * 0.37) % 1.0
         px = _wc[0] + (math.sin(i * 2.1 + t * 3) * 14 + (i - 3) * 6) * WK / 2.5
@@ -535,13 +543,19 @@ def frame(f):
     if L > 0 and not two:
         img += BEAM * (0.8 * L * flick)
     top = top_curve(t)
-    if two:
-        draw_des(img, f, flick)
-    draw_particles(img, t, front=False)
+    DEBRIS[0] = debris = t < 24.4                                 # the thrown soil is gone from the ground after the first cut away
+    if two:                                           # his torch on her: a warm patch on the bed wall behind her
+        img += (np.exp(-(((_SX - HER[0]) / (95 * K)) ** 2 + ((_SY - HER[1] - 20 * K) / (120 * K)) ** 2)) * 0.30 * flick)[..., None] * img
+    if debris:
+        draw_particles(img, t, front=False)
     dust(img, t)
     # --- Mate
     x0, y0, x1, y1 = ROI
-    XF = affine(np.eye(2) * SM, (BX - 560 * SM, FLOOR + D[f] - CUT * SM))
+    sm = SM * (0.82 if two else 1.0)                  # beside Des she is drawn smaller, about her soil line: a sapling next to a man
+    bx = BX + (34 if two else 0)                      # and a step further from him, so her leaves clear his hat
+    XF = affine(np.eye(2) * sm, (bx - 560 * sm, FLOOR + D[f] * sm / SM - CUT * sm))
+    hx, hy = (XF @ rig.sk.bones['head'].M @ np.array([565.0, 405.0, 1.0]))[:2]
+    HER[:] = S(hx, hy)                                # where her face is this frame: his torch follows it
     V = affine(np.eye(2), (-x0, 0)) @ affine(np.eye(2) * K, (-REG[0] * K, -REG[1] * K)) @ XF
     ch = rig.draw(V, (x1 - x0, y1 - y0), np.zeros((y1 - y0, x1 - x0, 4), np.float32))
     a = ch[..., 3]
@@ -550,6 +564,7 @@ def frame(f):
     # fringe left by the cut-out is trimmed, so the drawing's own ink line is the edge.
     a2 = np.clip((a - 0.45) / 0.4, 0, 1)
     rgb = rgb * (a2 / np.maximum(a, 1e-3))[..., None]
+    rgb, a2 = cv2.GaussianBlur(rgb, (0, 0), 0.7), cv2.GaussianBlur(a2, (0, 0), 0.7)    # a hair of feather so leaf edges are not stair-stepped
     a = a2
     rgb *= GRADE * (1.10 * L) + MOON_CH * (1 - L)
     wd = 9
@@ -559,17 +574,20 @@ def frame(f):
     rgb += edge[..., None] * np.array([70, 150, 235], np.float32) * 0.55 * flick * L
     tp = top[None, x0:x1]
     depth = np.clip(1 - (tp - _ry[y0:y1]) / (55 * K / 2.5), 0, 1)                 # darker where she meets the soil
-    rgb *= (1 - 0.5 * depth * depth)[..., None]
-    vis = np.clip((tp + 4 - _ry[y0:y1]), 0, 1)                                    # under the soil = hidden
+    rgb *= (1 - 0.62 * depth * depth)[..., None]
+    vis = np.clip((tp + 6 - _ry[y0:y1]) / 6.0, 0, 1)                                    # under the soil = hidden
     rgb *= vis[..., None]
     a2 = (a2 * vis)[..., None]
     reg = img[y0:y1, x0:x1]
     reg[:] = reg * (1 - a2) + rgb
+    if two:
+        draw_des(img, f, flick)
     if L > 0 and not two:                                                         # a little of the beam's haze in front of her
         img += BEAM * (0.16 * L * flick)
     # --- soil in front
     draw_mound(img, top)
-    draw_particles(img, t, front=True)
+    if debris:
+        draw_particles(img, t, front=True)
     # --- camera
     z = keyed([(0, 1.03), (T_BURST, 1.05), (T_BURST + 0.5, 1.0), (3.2, 1.02), (T_VOICE, 1.10), (TT, 1.13), (TT + 0.1, 1.19), (11.1, 1.2), (11.32, 1.13),
                (12.75, 1.15), (14.55, 1.12), (16.25, 1.15), (17.6, 1.10), (19.3, 1.16), (20.85, 1.22), (22.3, 1.26),
@@ -615,7 +633,7 @@ if __name__ == '__main__':
         cv2.imwrite(os.path.join(WORK, f'sheet_{t0:.2f}.jpg'), np.vstack([np.hstack(tiles[i:i + 4]) for i in range(0, len(tiles), 4)]),
                     [cv2.IMWRITE_JPEG_QUALITY, 82])
     else:
-        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v2.mp4')
+        out = os.path.join(ROOT, 'out', 'Meeting_B_full_v3.mp4')
         sfx = os.path.join(ROOT, 'assets', 'audio', 'sfx')
         soil, pen = os.path.join(sfx, 'soil-and-leaves.mp3'), os.path.join(WORK, 'pencil-tick.wav')
         rattle = os.path.join(WORK, 'rattle.wav')        # a tinny rattle from the wreck (made here: filtered noise, shaken)

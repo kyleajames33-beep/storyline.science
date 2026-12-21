@@ -51,17 +51,12 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   voice actor), and the cold read was Claude's own. Nothing recorded.
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
-## Overnight 21-22 Dec (Kyle asleep; he said to keep going and to pick up again after any usage-limit cut-off)
-Kyle has NOT yet commented on the whole Short v1. Nothing in the first 22.6 s (approved) may change. Overnight list:
-1. DONE: two-shots (Des drawn into the veggie-patch stage beside her) for 31.0-37.05 (bed / she sits / no worries) and
-   57.5-end; cutaway to the smoking dirt for the rattle (37.05-38.0); she sits primly (leaves up, notebook kept out of
-   the dirt); rattle louder. All in `pipeline/shot_meeting_B_full.py` (`draw_des`, `wreck`) and `meetingB_des.py`
-   (`TWO_SHOTS`, `CUTAWAY`, `pose`, `layer`).
-2. RUNNING at 22:50: render of `out/Meeting_B_full_v2.mp4` (log `/home/claude/work/full_render.log`, about 15 min).
-3. NEXT: check v2 (frame diffs, stills of every shot); one fresh-reviewer pass on stills against the Rick and Morty bar
-   (Kyle asked for that on 14 Dec); fix what it finds without touching 0-22.6 s; re-render; send Kyle the Short with a
-   short morning note; update decision log; commit and push.
-4. If time remains: captioned variant as an option (do not replace the clean one); nothing that spends credits.
+## Overnight 21-22 Dec: ALL DONE AND DELIVERED (01:30, 22 Dec)
+Sent to Kyle in chat: `out/Meeting_B_full_v3.mp4` (whole Short, 61 s) and `out/Meeting_B_full_v3_captions.mp4` (same
+with burned-in captions, an option). v3 = v1 plus two-shots, the rattle cutaway, and the fixes from two reviewer passes
+(decision log, 22 Dec). **Waiting on Kyle's reaction to v3; he has not commented on any whole-Short version yet.**
+Still not in it: music, title/end card, a drawn wreck. Nothing else is queued; a scheduled check-in that finds this
+note has nothing to do.
 
 - **21 Dec, evening. Kyle approved the first 20 seconds (v2) and picked v1.1 take 2 for the rest. The whole Short is
   animated: `out/Meeting_B_full_v1.mp4` (61 s). Render: `python3 pipeline/shot_meeting_B_full.py render` (about 14 min
