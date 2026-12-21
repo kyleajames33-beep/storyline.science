@@ -51,6 +51,11 @@ at great medical discoveries. Season 1 is locked at 10 episodes (`docs/season-ar
   voice actor), and the cold read was Claude's own. Nothing recorded.
 - Kyle on that draft: "Great that's way better" (20 Dec). **Waiting on:** his OK to lock it, and his sign-in to
   elevenlabs.io in Chrome on the laptop (signed out when checked). Then record one Text to Dialogue take, three versions.
+- **21 Dec, afternoon. First 20 seconds animated: `out/Meeting_B_first20_v1.mp4`** (render: `python3
+  pipeline/shot_meeting_B_first20.py render`, about 5 min). Kyle liked the takes and asked for one script change (Des
+  acknowledges her "Yes."): script v1.1, re-recorded (`dialogue-v1.1-take1/2.mp3`). **Waiting on Kyle:** his view of the
+  first 20 s, and which v1.1 take for the rest. **Next:** the remaining 40 s (Margaret, she sits down to wait, the rattle
+  and the thruster, the name) on the same two set-ups; the timeline lives in `meetingB_des.py` (who speaks when, cuts).
 - **21 Dec, morning. Kyle signed in to ElevenLabs and left the shape to Claude: the Short is 9:16 (`FMT=tall`).**
   The conversation is recorded: four one-take versions in `assets/audio/pilot-meeting-B/dialogue-take1..4.mp3`
   (how: decision log, 21 Dec). Sound check of the first 20 s: `python3 pipeline/cut_meeting_B_first20.py <take>`.

@@ -7,6 +7,15 @@ after hearing it (stage 7).
 
 Scene card and outlines: `pilot-meeting-scene-card.md`. How it was written: `pilot-meeting-B-readthrough-draft1.md`.
 
+## v1.1 change (Kyle, 21 Dec, after hearing the takes)
+"I like it all except he never acknowledges Mate saying yes to waiting there, he should say like yeh no worries or yeh
+righto or yeh ok." So after Mate's "Yes." (she will wait there, in the dirt), **Des: "Yeah, no worries."**, then the
+rattle, then "Hear that rattle?". "No worries" rather than "righto" because "Righto" is already his last line and is kept
+for getting on with something. Re-recorded the same day: `assets/audio/pilot-meeting-B/dialogue-v1.1-take1.mp3` (55 s) and
+`-take2.mp3` (49 s). In the recording sheet the Des block is now
+`[easygoing] Yeah, no worries. [pause] [deadpan] Hear that rattle? That's your magnetoplasmadynamic thruster.`
+The table below is v1 as first recorded; everything else in it stands.
+
 ## The script
 | # | About | Who | Tag | Line | Does | Meanwhile / what we see |
 | - | ----- | --- | --- | ---- | ---- | ----------------------- |
