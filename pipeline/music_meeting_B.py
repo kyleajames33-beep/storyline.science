@@ -42,7 +42,7 @@ rms = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
 loud = np.sort([rms(mus[i:i + SR // 2]) for i in range(0, n - SR // 2, SR // 2)])[-40:].mean()
 t = np.arange(n) / SR
 KEYS = [(0, -60), (0.6, -29), (6.0, -29), (6.2, -34), (10.11, -34), (10.16, -90), (22.85, -90), (24.2, -33), (30.9, -31), (36.95, -31), (37.1, -45),
-        (38.0, -45), (39.0, -32), (52.24, -31), (52.32, -90), (53.95, -90), (54.6, -31), (59.9, -30), (60.5, -19), (61.4, -17), (62.6, -10), (63.3, -8), (DUR, -40)]     # rises as the last chord dies away
+        (38.0, -45), (39.0, -32), (52.24, -31), (52.32, -90), (53.95, -90), (54.6, -31), (59.9, -30), (60.5, -19), (61.4, -17), (62.6, -17 if N == '3' else -10), (63.3, -17 if N == '3' else -8), (DUR, -40)]     # rises as the last chord dies away
 db = np.interp(t, *zip(*KEYS)) - loud
 talk = np.zeros(n)                                        # duck a further 4 dB while anyone is speaking after the whisper
 for a, b in des.M_LINES + des.D_LINES:
