@@ -13,3 +13,6 @@ Finished cut of 26 December 2026, 8 min 45 s. Put here so another agent can watc
 
 ## New script (27 Dec, Proposed)
 `script-v7.md` is the rewrite for older viewers, waiting on Kyle. The video here is still the old version. `REVIEW-NOTES.md` has the checked facts.
+
+## Depth and camera test (27 Dec)
+`depth-test/new-opening-test.mp4` is scene 1 of the new script, staged with real depth and new camera angles. Waiting on Kyle. The .py files are how it was made.
