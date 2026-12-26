@@ -234,3 +234,6 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Asked for (Kyle):** real layering and new camera angles; the scenes looked like they were on a flat surface.
 - **Proposed (Claude):** stage every scene in depth like `docs/episodes/ep2-review/depth-test/`, with a perspective painting, people drawn for the angle, and a travelling camera.
 - **Done (Claude), after the outside review Kyle passed on:** opening rebuilt as `new-opening-v2.mp4`: jointed bodies for the walk and door, death line at 0:17, Des fills the kettle. Waiting on Kyle.
+- **Passed on (Kyle):** outside review of Episode 1 and the season. Its verdict: rewrite Episode 1 for older viewers, starting at the two doors.
+- **Proposed (Claude):** Episode 1 version 18, "The Best Doctor in Vienna" (`docs/episodes/ep1-review/script-v18.md`), and `docs/episodes/season-fixes-proposed.md`. Not recorded. Waiting on Kyle.
+- **Fixed (Claude):** Episode 2 v7, scene 9: the notebook mixed up who drank the water with who died. Columns are now drank it / didn't, with a cross for dead and a tick for living. No spoken lines changed.

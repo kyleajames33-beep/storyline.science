@@ -195,12 +195,12 @@ WHITEHEAD: I'd be doing it to prove you wrong.
 SNOW: Good.
 
 ## 9. Every door
-*Whitehead's notebook, two columns: DRANK IT, DIDN'T. He knocks. A widow.*
+*Whitehead's notebook, two columns: DRANK IT, DIDN'T. A cross for the dead, a tick for the living. He knocks. A widow.*
 WHITEHEAD: Did he drink from the pump?
 WIDOW: Every day.
-*A mark under DRANK IT. Leaves blow past. Another door. An old man in perfect health.*
+*A cross under DRANK IT. Leaves blow past. Another door. An old man in perfect health.*
 OLD MAN: That stuff? Can't stand it. It's got bubbles.
-*A mark under DIDN'T. Doors, faces, marks. The living go in one column and the dead go in the other. He isn't enjoying this. It's snowing. Another door opens before he can knock.*
+*A tick under DIDN'T. Doors, faces, marks. Nearly every cross lands in the same column. A few ticks land there too, and one of those is his own. He isn't enjoying this. It's snowing. Another door opens before he can knock.*
 WOMAN: She drank it, Reverend. Same as last time you asked.
 *The factory. The bottle is on a shelf by Mr Eley's desk.*
 WHITEHEAD: They say the lad who carried it was lazy. That he filled it at some other pump.
