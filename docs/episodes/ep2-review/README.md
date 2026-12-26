@@ -1,3 +1,5 @@
+> **Reviewing the new version? Start with `depth-test/REVIEW-THIS.md`.** `des-and-mate-ep2.mp4` in this folder is the old episode.
+
 # Episode 2 for review: The best water in London (John Snow, 1854)
 
 Finished cut of 26 December 2026, 8 min 45 s. Put here so another agent can watch and critique it.
