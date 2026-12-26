@@ -1,0 +1,385 @@
+I've watched Episode 2 — The Best Water in London, listened to the full 8 minutes and 45 seconds, and gone back through individual sequences to examine the animation and audio more closely.
+My honest assessment is that it currently feels aimed at 7–11-year-olds. There are stretches where it genuinely feels like something an adult could enjoy, but the episode repeatedly drops back into primary-school educational television.
+The frustrating thing is that you've actually got a good story underneath it.
+Overall scores
+Category
+Score
+Assessment
+Background artwork
+8.5/10
+Particularly impressive London environments
+Character design
+7/10
+Distinctive, although Mate skews young
+Character animation
+3.5/10
+Stiff, repetitive and frequently physically unconvincing
+Voice acting
+6/10
+Des is strong. Jayden and Mate sound overly instructional
+Dialogue
+5/10
+Too much explaining and repeating
+Humour
+5.5/10
+Some genuinely funny dry moments
+Story premise
+8.5/10
+An excellent historical mystery
+Story execution
+5.5/10
+Gives away answers and rushes discoveries
+Sound design
+5/10
+Good individual effects, several obvious editing faults
+Music
+4.5/10
+Frequently reinforces the children's-TV feeling
+Scientific and historical accuracy
+7/10
+Good foundation, several important overstatements
+Appeal to 14–24-year-olds
+4/10
+Needs substantial changes in presentation
+These are editorial judgements. I don't have actual viewer-retention data. I examined sampled frames throughout and more closely spaced frames around suspicious movements. I can't certify every individual frame, finger position or mouth movement.
+I've also made a separate Des-and-Mate-Ep2-edit-checklist.md containing 35 timestamped production checks.
+Scene-by-scene review
+1. The yard — 0:00–0:41
+Click-away risk — Very high
+Probably your biggest problem in the entire episode.
+Dialogue and pacing
+0:01–0:10 — “That's Des. That's Jayden, from next door. And I'm Mate.” This immediately establishes a children's programme. The delivery sounds like a presenter introducing characters to six-year-olds.
+0:06–0:10 — You're explaining the spaceship and time travel before giving the audience a reason to care.
+0:22–0:34 — The sequence of questions and answers feels like a classroom exercise. Everyone patiently waits for their turn to speak.
+0:34 — “Let's go and find out!” is probably the most stereotypical children's educational-show line in the episode.
+Humour
+0:20 — “He looks happy.” Actually funny. This is the humour you should build the series around.
+0:36–0:39 — The two separate responses to the kettle question take too long. The joke is better when we subsequently discover he's brought it anyway.
+Animation
+0:02–0:06 — Mate becomes unnaturally thin when turning. The glass changes sides with the character.
+0:14–0:17 — Des appears to sniff towards the tank while Mate holds the glass away from him.
+0:18–0:21 — Des says the frog looks happy while facing away from it. His eyes don't sell the joke at all.
+Jayden spends much of the opening standing in a default smiling pose.
+Sound
+The insects and outdoor ambience are good.
+The cheerful opening plucks, introductory delivery and exaggerated frog pop collectively feel very young.
+0:31–0:33 — There is an audible extra S sound after “Des”, followed by what sounds like a prematurely cut-off “Then how?”
+Verdict: A teenager could leave before discovering what the episode is actually about.
+2. The shed and title — 0:41–0:51
+Click-away risk — High
+Dialogue and humour
+0:42 — “Take us to the person who worked it out.” Very mechanical exposition.
+Des having the kettle despite being told twice that he couldn't bring it is a good visual joke. Give the audience enough time to notice Jayden's reaction.
+Animation
+0:41 — Des leaves the yard empty-handed and immediately appears holding the kettle in the shed. This works as a comedy cut.
+0:44–0:47 — The approach to the spaceship is stiff. The characters move with similar walking rhythms and limited weight transfer.
+0:47–0:51 — The title card is a major aesthetic problem. You've gone from a beautifully illustrated copper spaceship to a blue, bubbly background with rounded outlined lettering.
+It looks like a completely different, considerably younger programme.
+Sound
+The spaceship effects are decent. The playful musical phrase over the title reinforces the younger tone.
+Verdict: You're 51 seconds into a cholera mystery before anyone encounters cholera.
+3. The street — 0:51–2:07
+Click-away risk — Medium initially, high around 1:18
+Dialogue and pacing
+0:54–1:01 — The urgency works. Whitehead immediately gives the episode some energy.
+1:05–1:17 — The breakfast-to-bedtime explanation of cholera is excellent. Genuinely disturbing without being graphic.
+1:18–1:27 — You immediately undermine that atmosphere by explaining what a germ is. Virtually everyone in your intended audience knows this.
+1:27 — “Well, I can smell the smell.” Sounds deliberately simplified.
+1:40 — “What does that thing do?” Mate asks while the pump is visibly dispensing water.
+2:05 — “I like him.” Feels like a cue telling the audience how to feel about Snow.
+Humour
+The nose exchange at 0:59–1:01 works. Whitehead's exhausted response makes it funny.
+The repeated use of “smell” is already becoming annoying here.
+Animation
+1:03–1:18 — The characters look far too relaxed for a street where 127 people have supposedly just died.
+1:18–1:20 — Jayden smiles and raises his arm across Mate's body immediately after hearing about somebody dying within hours.
+1:38–1:40 — Mate's movement behind Jayden and Des's turn towards the pump look compressed and mechanical.
+1:40–1:48 — The pumping is reasonably convincing once it starts. I could clearly see the water entering the kettle at approximately 1:48. That's important for the later payoff.
+Sound
+The church bell, street atmosphere and more serious music are effective.
+1:17–1:18 — There's a strange retching sound without an obvious matching physical reaction.
+1:21–1:22 — Whitehead says something resembling “germ-m”. There is an additional detached sound.
+2:00–2:01 — “Water” audibly splits into two parts. I replayed this and it's definitely noticeable.
+Accuracy
+The 127 deaths were real. However, “Nobody's got a tap at home” and the claim that the whole street drank from the pump oversimplify the historical situation. Other water supplies existed. �
+ph.ucla.edu +1
+Verdict: This is where I first became genuinely interested, then the germ explanation pulled me straight back into primary school.
+4. The map — 2:07–3:02
+Click-away risk — Medium to high
+Dialogue and pacing
+2:09–2:16 — Three people talk the audience through something they can already see on the map.
+2:27–2:35 — Whitehead questioning whether Snow would take water from a dying woman is excellent. There's a genuine ethical conflict.
+2:41–2:59 — The repeated smell explanations become painful.
+I counted 28 occurrences of variants of “smell” across the script. It becomes particularly conspicuous here.
+Snow acknowledging that Whitehead might be right is one of the most intelligent moments in the episode. Keep that intellectual uncertainty.
+Humour
+2:21 — “Two cups.” Good. Des's understated delivery and the implications of what he's done make this work.
+Animation
+The map is clear, although the death markings look more like small blocks than the lines described.
+2:27–2:58 — Whitehead's handkerchief becomes partially obscured by Snow, while Des's cup crowds Whitehead's arm.
+Too much time is spent watching characters standing in a row.
+Snow delivers much of his reasoning using the same open-palm gesture.
+Sound
+The fireplace gives the room atmosphere. Some of the crackling is conspicuous during dialogue gaps.
+The lighter musical cue and Jayden's enthusiastic “Quick!” at the end feel unnecessarily playful.
+Accuracy
+The famous cholera map was first exhibited in December 1854, nearly three months after the pump handle was removed. Snow's initial case relied heavily on death records and interviews. Using the map as a visual explanation is reasonable, but the chronology is misleading. �
+epi-snow.ph.ucla.edu
+Verdict: Strong material being presented in an overly instructional way.
+5. The brewery — 3:02–3:33
+Click-away risk — Medium
+Dialogue and humour
+3:14–3:19 — Free beer followed by “Are you hiring?” is probably the best straightforward joke in the episode. Excellent Des moment.
+3:20 — Jayden immediately announces the scientific conclusion at considerable volume. It kills the space for the laugh.
+3:28–3:30 — “He always looks like this” and “I can't explain him” don't really land. Des looks perfectly normal.
+Those last two lines feel like the script trying to manufacture another joke.
+Animation
+The brewery itself looks good.
+The brewer's tankard is useful visual business, although everyone else remains largely stationary.
+3:19 — Des needs a stronger physical reaction to discovering the free beer.
+3:22 — Jayden's familiar explanatory hand gesture crowds Snow's notebook.
+Sound
+The brewer sounds reasonably natural, particularly when explaining the beer. His amusement when responding to the question about deaths is slightly odd.
+Jayden sounds like he's announcing the correct answer on a game show.
+Accuracy
+The brewery, its private well and the beer allowance are historically documented. Snow recorded over 70 workers, with none seriously affected and two slightly unwell. �
+Group 9
+Verdict: A potentially excellent 30 seconds. Trust the evidence and let Des's joke breathe.
+6. The bottle — 3:33–4:19
+Click-away risk — Low
+This is probably your strongest scene.
+Dialogue and storytelling
+3:34–3:46 — Finally, something genuinely mysterious happens. A woman miles away has died despite being surrounded by fresh air.
+3:50 — “That's her son there.” Extremely convenient.
+3:53 — Having the son already standing there with a bottle gives away the explanation slightly early.
+4:03–4:11 — The emotional consequence of sending his mother contaminated water is excellent.
+4:07 — “You were being kind to your mum.” Possibly the best line in the whole episode.
+4:12–4:16 — The characters start explaining the conclusion again when it's already obvious.
+Humour
+No additional joke is needed here. The restraint works.
+Animation
+3:37–3:41 — Whitehead's paper changes sides as his body flips. It overlaps Jayden and Snow's notebook.
+3:54–4:06 — Des's kettle spout comes very close to Mr Eley's bottle.
+4:06 — Mr Eley abruptly flips direction, taking the bottle to the opposite side. He then faces away during Des's comforting line.
+That last issue damages your best emotional moment.
+Sound
+Mr Eley's tired delivery, breathing and pause before revealing the bottle are good.
+The melancholy musical note at approximately 4:06 is a little too deliberate. I'd test this sequence without it. Des's voice already carries the emotion.
+Verdict: This is what the rest of the episode should aspire to. A mystery, a revelation and an unexpectedly human consequence.
+7. Lizzie — 4:19–5:12
+Click-away risk — Medium, with serious animation problems
+Dialogue and humour
+4:18–4:23 — Snow says “Run.” This should be the most urgent moment so far.
+4:29–4:34 — Lizzie's guilt and Des taking responsibility are genuinely effective.
+4:43 — “You have to. It's tea.” Very good. Completely consistent with Des.
+4:54–5:03 — Mate and Jayden immediately turn the resolution into another science lesson.
+5:03–5:09 — The second shouted warning feels repetitive.
+Animation
+This sequence needs substantial attention.
+4:18–4:21 — Snow says “Run” and everyone casually walks. Snow even maintains his notebook pose.
+4:20–4:25 — Lizzie is standing by the pump. There's little visible evidence that her mother is seconds away from drinking contaminated water.
+4:50–4:51 — The kettle changes orientation abruptly, with the spout reversing direction.
+4:51–4:52 — The shared grip during the handover is reasonably convincing.
+4:52–4:53 — The jug appears across Lizzie's skirt as she moves backwards towards the house. Her body glides up the steps while still facing Des.
+Sound
+The jaunty musical transition after “Run” completely undermines the emergency.
+Lizzie's breathing and distressed delivery at 4:29 are very good.
+The kettle handover and her movement inside need more convincing contact sounds and footsteps.
+5:08–5:09 — The woman's pronunciation of “London” sounds cut off before Mate starts speaking.
+Accuracy
+4:45 — “That's why you're not sick!” is a significant scientific problem.
+Cholera symptoms generally appear between 12 hours and five days after infection. Most infected people develop no symptoms. Des appearing healthy shortly after drinking the water establishes very little, even though boiling would kill the bacteria. �
+who.int
+Verdict: Emotionally strong, physically unconvincing. The animation makes the emergency look considerably less serious than the dialogue suggests.
+8. The handle — 5:12–5:59
+Click-away risk — Medium
+Dialogue and humour
+5:21–5:31 — Snow summarises the evidence effectively, although the audience has heard the reasoning several times.
+5:34 — Jayden's “Oh, come on!” sounds whiny and unnecessary.
+5:35–5:41 — “You don't have to believe me. Just take the handle off. If I'm wrong, you can put it back.” Excellent reasoning. This feels appropriate for your intended audience.
+5:45 — “I've never broken one on purpose before.” Weak. We haven't established Des repeatedly breaking things, and he's visibly using a spanner to remove the handle.
+5:53–5:55 — The reversal involving the smelly pump is better.
+Animation
+5:20–5:21 — Snow's notebook disappears when he gestures.
+5:32–5:36 — It returns, then disappears again during another gesture.
+5:41 — The notebook returns.
+5:48–5:49 — The spanner disappears across the cut, and the handle subsequently separates from the pump with little visible mechanical resistance.
+This is a crucial historical moment and deserves more convincing physical animation.
+Sound
+The chairman's measured, gravelly delivery works well.
+The comedic musical punctuation around the meeting reduces its seriousness. The metallic clank when the handle comes off is satisfying.
+Verdict: Snow's argument is strong enough to carry this scene without Jayden interrupting or additional comedy.
+9. Number forty — 5:59–6:57
+Click-away risk — High initially, then low
+This contains your biggest missed storytelling opportunity.
+Dialogue and pacing
+6:01–6:05 — “Nineteen cups” and Des's “That's a good effort” sound genuinely Australian and natural.
+6:07–6:14 — Jayden starts giving a modern medical lecture again.
+6:14 — “And look!” There's very little on screen demonstrating the decline in illness.
+6:18–6:31 — Whitehead challenging whether Snow actually achieved anything is fantastic.
+6:31 — “Good. Please try.” Excellent.
+6:33–6:37 — You then compress months of detective work into roughly three seconds.
+6:41–6:53 — The baby's death is handled with appropriate restraint, although “toilet hole” sounds like terminology chosen for very small children.
+You spend ten seconds introducing characters at the beginning and three seconds showing the investigation that uncovers the source of the epidemic.
+That's backwards.
+Animation
+6:07–6:17 — Jayden is smiling and gesturing across the other characters again.
+6:34–6:36 — Whitehead repeatedly knocks from the pavement. His fist doesn't convincingly reach the door.
+6:40–6:42 — Whitehead slides sideways while already in a seated position.
+Snow and Whitehead look like they're sitting in mid-air above the kerb.
+Des maintains an open-handed gesture throughout much of the explanation of the baby's death.
+Sound
+The musical change when Whitehead questions the outcome works.
+The three sets of knocks punctuated by playful musical notes make the investigation feel like a children's montage. The quieter delivery of “She didn't live” is much better.
+Accuracy
+The outbreak was already declining before the pump handle came off. Whitehead's objection is historically well founded.
+The baby at number forty was a probable source, although her doctor disputed whether she had cholera. The contaminated washing water entered a cesspool near the well. �
+epi-snow.ph.ucla.edu
+The treatment explanation at 6:07 also needs greater precision. Oral rehydration solution uses measured quantities of salts and other ingredients. “A bit of sugar and salt” is too casual for medical advice. �
+CDC
+Verdict: Whitehead could be the most interesting character in the entire episode. You've largely skipped the work that makes him interesting.
+10. Under the street — 6:57–7:28
+Click-away risk — High around 7:09
+Dialogue and humour
+7:07 — “Had poo in it.” This actually works as a blunt Des observation.
+7:09 — “Only a tiny bit. But look what was in it.” Back into children's television.
+7:13 — Jayden dramatically announcing “Germs” is particularly bad for the intended age group. We've known about germs since 0:29.
+7:20 — “And his poo went down the same hole.” The cumulative wording and delivery are becoming infantile.
+7:26 — “So it did work.” Too convenient and too certain.
+Animation
+The underground cross-section is one of your best visual explanations.
+However, the initial sewage path reaches what appears to be an intact brick wall. The later green particles make the transmission clearer, but the important part passes quickly.
+At 7:12–7:14, the bright green wriggling bacteria against the blue striped background look like an educational animation made for young children.
+Sound
+The exaggerated crackling and squishing effect during the bacteria reveal is excessive.
+The dramatic emphasis on “Germs” makes the entire revelation feel silly.
+Accuracy
+The father's illness on the day of the handle removal is historically supported. Whitehead believed removing the handle probably prevented another outbreak. That outcome cannot be established with certainty. �
+epi-snow.ph.ucla.edu
+Verdict: You've got a genuinely interesting scientific conclusion involving uncertainty and prevention. The presentation turns it into a big reveal that germs exist.
+11. The river — 7:28–7:57
+Click-away risk — Medium
+Dialogue and humour
+7:29–7:35 — Snow's flat “No” is good. The fact that convincing evidence failed to persuade people is interesting.
+7:36–7:47 — Mate's narration becomes exaggerated, particularly the emphasis on “all”, “drank”, “stank” and “giant”.
+7:41 — “I'm told.” Nice callback to Mate having no nose. Subtle enough to reward paying attention.
+7:47–7:49 — The germs-versus-smell question feels like a quiz.
+7:55 — “Still fixed.” Decent understated closer.
+Animation
+The Thames background is excellent. One of the best environments in the video.
+7:48 — Jayden's raised hand crowds Mate's hand and device.
+7:44–7:55 — The same empty sewer environment appears twice without much additional visual information.
+Sound
+The river ambience is convincing. The sewer could benefit from a distinctly different acoustic environment.
+7:54 — Major audio fault. Mate's final word is cut off halfway through “again”. I replayed it independently and heard the same thing.
+Accuracy
+The Great Stink of 1858 accelerated sewer construction. London experienced its final major cholera outbreak in 1866, particularly in areas with inadequate water infrastructure. Improvements to drinking-water supply also contributed to ending the epidemics. �
+London Museum +1
+Verdict: The irony of people fixing the problem for the wrong reason is genuinely interesting. Give that more weight.
+12. Home and credits — 7:57–8:45
+Click-away risk — Very high during the recap
+Dialogue and humour
+7:59–8:06 — Returning to the original water question gives the episode a satisfying structure.
+8:08–8:21 — The conversation becomes a recap of the learning objectives.
+8:11 — “Because somebody knocked on a lot of doors.” Sounds written to deliver a moral.
+8:20 — “Does everybody's?” An obvious setup for the statistic.
+8:21–8:27 — The statistic matters, but the way it's inserted feels like a school assembly.
+8:29–8:36 — The frog ending works. Des's sigh and casual acceptance are funny.
+Then we get to the credits.
+8:40 — “Sick from bad water? Tell a grown-up, and see a doctor.”
+You're explicitly telling a potential 24-year-old viewer to find a grown-up.
+That perfectly illustrates the audience problem.
+Animation
+The frog is visibly sitting on the tank when the characters return home. I liked that detail.
+8:09 — Jayden's hand overlaps Mate's leaf.
+8:11–8:12 — Mate flips orientation and the glass changes sides.
+The final reveal of the frog on Des's hat is effective.
+The smallest credit text is difficult to read at phone size, particularly given how little time it remains on screen.
+Sound
+The outdoor ambience, pause, frog croak and Des's sigh work well together. One of the few comedy sequences where the sound and timing are doing exactly what they should.
+The closing music is pleasant, although still very children's-programme sounding.
+Accuracy
+The one-in-four statistic is broadly accurate. In 2024, approximately 2.1 billion people lacked safely managed drinking water. �
+who.int
+Des's suggestion at 8:14 that you can simply boil water needs qualification. Boiling kills harmful microorganisms but cannot remove dangerous chemical contamination. �
+CDC
+What's actually making it feel childish?
+The characters
+Character
+Assessment
+Des
+Easily the strongest. Dry, understated, likeable and occasionally genuinely funny.
+Mate
+Interesting design, but the bright narration, simplistic questions and constant curiosity make Mate feel like a preschool presenter.
+Jayden
+The biggest problem. He functions as a walking answer sheet. Constantly announcing conclusions, explaining lessons and gesturing.
+Snow
+Strongest when calm and uncertain. He sounds intelligent without requiring complicated language.
+Whitehead
+Potentially the most compelling character. His scepticism and willingness to investigate give the story substance.
+Lizzie
+Her distressed performance is believable. She gives the investigation real consequences.
+The animation
+The biggest visual problem is that the backgrounds are considerably more sophisticated than the character animation.
+The environments look like professionally illustrated storybook scenes. The characters frequently look like separate illustrated cut-outs moving across them.
+The recurring issues are:
+Bodies flipping horizontally instead of turning.
+Objects changing hands when characters turn.
+Characters sliding without convincing foot placement.
+Hands disappearing or intersecting objects.
+People standing in evenly spaced rows.
+Repeated open-palm explanatory gestures.
+Eyes looking past whoever is speaking.
+Smiling expressions during serious conversations.
+Camera movement substituting for character movement.
+Very little physical interaction with the world.
+Even without sound, you can often tell the characters are waiting to deliver their next line.
+The five changes that would make the biggest difference
+1. Stop explaining every single thing
+Highest priority.
+I'd remove approximately 25–30% of the spoken dialogue, predominantly from Jayden and Mate.
+Particularly:
+The introductory character explanations.
+The definition of germs.
+Repeated explanations of the smell theory.
+Characters announcing conclusions immediately after discovering evidence.
+The educational recap at the end.
+A 16-year-old should occasionally work something out before the characters do.
+2. Make the investigation the main attraction
+You've got an actual historical detective story involving mass death, competing explanations, misleading evidence, a grieving son, a contaminated well and a sceptic who ultimately discovers crucial evidence.
+Spend more time showing that.
+Whitehead even investigated a rumour that Mrs Eley's water had been collected locally by someone trying to save themselves the journey. He went back to her son to check. That's a real historical investigative detail you could use. �
+upload.wikimedia.org
+I'd reclaim time from the repeated explanations and give Whitehead another 20–30 seconds of actual investigation.
+3. Rebuild how the characters physically act
+Before adding more characters, environments or episodes, address the underlying animation system.
+Prioritise:
+Independent eye direction.
+Genuine turning animations.
+Persistent held objects.
+Convincing hand contact.
+Foot planting and running.
+Facial expressions while listening.
+Sitting and standing transitions.
+Appropriate reactions to other characters.
+The kettle handover, removal of the pump handle and Whitehead investigation should be your test sequences.
+4. Change the voice direction, music and sound editing
+Keep Des's general delivery.
+Dial back Mate's enthusiastic presenter voice. Give Jayden a more conversational, less emphatic performance.
+Use less playful musical punctuation. Allow awkward silence, tension and environmental sounds to carry more scenes.
+Repair the obvious dialogue faults at 0:32, 1:21, 2:00, 5:08 and 7:54 before publishing.
+5. Trust the audience with serious ideas
+Your strongest material involves:
+Someone accidentally contributing to their mother's death while trying to help.
+A doctor admitting he might be wrong.
+A sceptic actively trying to disprove a theory.
+The possibility that an intervention worked even though nobody can prove it.
+A city solving a problem for the wrong scientific reason.
+These are fascinating ideas for teenagers and adults. They also give you an opportunity to correct the episode's scientific overconfidence.
+Let the uncertainty survive the ending.
+Would I publish this version?
+No, assuming your serious target is 14–24-year-olds.
+I'd keep the underlying story, most of the artwork, Des's personality, the kettle storyline, the bottle sequence, Whitehead's scepticism and the frog ending.
+I'd target a revised runtime of approximately 7:15–7:45, including additional investigation footage funded by cutting redundant explanations.
+The encouraging part is that you don't need to make it edgier, introduce swearing or fill it with internet memes.
+You've got the foundations of a genuinely enjoyable animated science-history series. At the moment, you're spending too much of its runtime making absolutely certain that a seven-year-old understands every sentence.

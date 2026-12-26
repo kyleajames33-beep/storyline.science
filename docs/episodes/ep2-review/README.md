@@ -10,3 +10,6 @@ Finished cut of 26 December 2026, 8 min 45 s. Put here so another agent can watc
 - Jayden's front hand hangs the wrong way round.
 - Held things (kettle, glass, mug) don't sit properly in the hand.
 - It feels like a cartoon for small children, not teenagers.
+
+## New script (27 Dec, Proposed)
+`script-v7.md` is the rewrite for older viewers, waiting on Kyle. The video here is still the old version. `REVIEW-NOTES.md` has the checked facts.
