@@ -31,13 +31,13 @@ def over(d,q,o=1.):
 def put(d,sp,ax,ay,x,y,sc,rot=0,fl=0,b=0,o=1.,sy=1.):
     """anchor (ax,ay) in the drawing lands on (x,y) in the picture"""
     c,s=math.cos(rot),math.sin(rot);kx=-sc if fl else sc;A=np.array([[c*kx,-s*sc*sy],[s*kx,c*sc*sy]]);t=np.array([x,y])-A@np.array([ax,ay]);return over(d,blur4(sp.warp(np.c_[A,t],sc),b),o)
-def grade(im,amb=(.72,.52,.42),keyc=(.45,.78,1.12),side=1,k=.75,rim=1.,spread=.8,y0=None):
+def grade(im,amb=(.72,.52,.42),keyc=(.45,.78,1.12),side=1,k=.75,rim=1.,spread=.8,y0=None,rimc=(70,150,235)):
     """night on a cut-out: blue shadow, warm lamp from one side (side 1 = right), bright warm edge. colours are b,g,r"""
     h,w=im.shape[:2];al=im[...,3];xs=np.where(al.max(0)>0)[0];x0,x1=xs.min(),xs.max();u=(np.arange(w)-x0)/(x1-x0);u=u if side>0 else 1-u;K=np.clip((u-(1-spread))/spread,0,1)**1.25*k
     er=cv2.erode(al,np.ones((3,3),np.uint8),iterations=4);sh=np.roll(er,-int(9*side),1);R=np.clip(er.astype(int)-sh,0,255).astype(np.uint8);R=cv2.GaussianBlur(R,(0,0),2.2).astype(np.float32)/255*rim
     L=np.empty((h,w,3),np.float32)
     for i in range(3):L[...,i]=amb[i]+K[None,:]*keyc[i]
-    o=im[...,:3].astype(np.float32)*L+R[...,None]*np.array([70,150,235],np.float32);return np.dstack([np.clip(o,0,255).astype(np.uint8),al])
+    o=im[...,:3].astype(np.float32)*L+R[...,None]*np.array(rimc,np.float32);return np.dstack([np.clip(o,0,255).astype(np.uint8),al])
 class Street:
     """street3d.png as a box: road and pavement flat, two walls, sky far away. The lamp is lifted out so it can stand in space."""
     f=1300.;VP=(1002.,642.);h=1.0
@@ -92,6 +92,16 @@ def glow(d,x,y,r,a,col=(90,170,255)):
     x0,y0=int(x-r),int(y-r);a0,b0,a1,b1=max(0,x0),max(0,y0),min(W,x0+n),min(H,y0+n)
     if a1<=a0 or b1<=b0:return d
     g=cv2.resize(_g,(n,n))[b0-y0:b1-y0,a0-x0:a1-x0];c=cv2.merge([cv2.convertScaleAbs(g,alpha=a*v/255) for v in col]);R=d[b0:b1,a0:a1];d[b0:b1,a0:a1]=cv2.add(R,cv2.multiply(255-R,c,scale=1/255.));return d
+def stream(d,x,y0,y1,w,t,k=1.):
+    """a pump's stream: solid, wobbling, breaking up at the bottom, lit from the right"""
+    if k<=.02 or y1<=y0:return np.zeros((H,W,4),np.uint8)
+    n=26;Y=np.linspace(y0,y1,n);u=(Y-y0)/(y1-y0);wd=w*k*(1.05-.28*u)*(1+.10*np.sin(u*9-t*34)+.06*np.sin(u*23-t*51));cx=x+3*np.sin(u*5-t*17)*u;L=np.c_[cx-wd/2,Y];R=np.c_[cx+wd/2,Y][::-1];q=np.zeros((H,W,4),np.uint8);P=np.r_[L,R].astype(np.int32);cv2.fillPoly(q,[P],(150,112,84,232),cv2.LINE_AA)
+    cv2.polylines(q,[np.c_[cx+wd*.22,Y].astype(np.int32)],False,(250,236,205,255),max(1,int(w*k*.22)),cv2.LINE_AA);cv2.polylines(q,[np.c_[cx-wd*.25,Y].astype(np.int32)],False,(205,170,135,245),max(1,int(w*k*.14)),cv2.LINE_AA);cv2.polylines(q,[P],True,(46,34,30,255),2,cv2.LINE_AA)
+    a=q[...,3:].astype(np.uint16);q[...,:3]=(q[...,:3]*a//255).astype(np.uint8);return q
+def splash(d,x,y,w,t,k=1.):
+    for i in range(9):
+        u=(t*2.6+i*.37)%1;a=-math.pi*(.12+.76*((i*.618)%1));v=w*(1.5+1.4*((i*.37)%1));px=x+math.cos(a)*v*u;py=y+math.sin(a)*v*u*1.1+w*2.6*u*u;r=max(1,int(w*.13*(1-u*.6)*k));cv2.circle(d,(int(px),int(py)),r,(245,222,190),-1,cv2.LINE_AA)
+    cv2.ellipse(d,(int(x),int(y)),(int(w*(1.1+.15*math.sin(t*30))),int(w*.26)),0,0,360,(225,196,160),2,cv2.LINE_AA);return d
 rng=np.random.default_rng(4);_f=cv2.GaussianBlur(cv2.resize(rng.random((9,32)).astype(np.float32),(1920*2,540),interpolation=cv2.INTER_CUBIC),(0,0),30);_f=np.clip((_f-.42)*2.4,0,1)
 def fog(d,t,a,y=560,hh=460,sp=26,col=(150,120,96)):
     x=int(t*sp)%1900;q=cv2.resize(_f[:,x:x+1920],(W,hh));v=np.sin(np.linspace(0,np.pi,hh))[:,None];m=(q*v*a*255).astype(np.uint8);y0=int(y-hh/2);a0,a1=max(0,y0),min(H,y0+hh)

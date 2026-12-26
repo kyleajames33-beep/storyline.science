@@ -1,7 +1,8 @@
 # white paper -> see-through. Keeps white inside the drawing (eyes), except at the listed holes.
 import cv2,numpy as np
 S='/home/claude/w/masters/ep2/depth/'
-HO=dict(deslow=[(1080,433),(1209,452),(929,1027)],above=[(1440,751),(1509,830),(1438,843)],mandoor=[(368,955),(374,1098)],man=[(368,955)],offer=[(1272,895)],wipe=[(733,892)])
+HO=dict(deslow=[(1080,433),(1209,452),(929,1027)],above=[(1440,751),(1509,830),(1438,843)],mandoor=[(368,955),(374,1098)],man=[(368,955)],offer=[(1272,895)],wipe=[(733,892)],desfill=[(1184,634),(1009,721)])
+HO['wipe-noarm']=[(745,898)]
 HO['deslow-shut']=HO['deslow'];HO['offer-ah']=HO['offer']
 def cut(n,out=None,poly=None,keep=None):
     a=cv2.imread(S+n+'.png');h,w=a.shape[:2];wh=(a.min(2)>236).astype(np.uint8)
@@ -24,7 +25,7 @@ def cut(n,out=None,poly=None,keep=None):
 if __name__=='__main__':
     cut('drink','d-pump',[(0,0),(930,0),(930,1080),(0,1080)]);cut('drink','d-man',[(960,0),(1920,0),(1920,1080),(960,1080)])
     cut('wipe','w-all')
-    for n in('offer','offer-ah','desback','deslow','deslow-shut','whistle','man','mandoor','door','pod'):cut(n)
+    for n in('offer','offer-ah','desback','deslow','deslow-shut','whistle','man','mandoor','door','pod','front','front-noarm','desfill','wipe-noarm','catch'):cut(n)
     cut('above','a-man',[(0,0),(1000,0),(1000,1080),(0,1080)]);cut('above','a-des',[(1040,0),(1920,0),(1920,1080),(1040,1080)])
     F=['d-pump','d-man','w-all','offer','desback','deslow','whistle','mandoor','pod','door','a-man','a-des'];s=np.zeros((900,1600,3),np.uint8);s[:]=(150,60,120)
     for i,n in enumerate(F):

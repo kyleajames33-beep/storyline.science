@@ -233,3 +233,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Decided (Kyle):** Episode 2 uses the rewritten script for older viewers (`docs/episodes/ep2-review/script-v7.md`).
 - **Asked for (Kyle):** real layering and new camera angles; the scenes looked like they were on a flat surface.
 - **Proposed (Claude):** stage every scene in depth like `docs/episodes/ep2-review/depth-test/`, with a perspective painting, people drawn for the angle, and a travelling camera.
+- **Done (Claude), after the outside review Kyle passed on:** opening rebuilt as `new-opening-v2.mp4`: jointed bodies for the walk and door, death line at 0:17, Des fills the kettle. Waiting on Kyle.
