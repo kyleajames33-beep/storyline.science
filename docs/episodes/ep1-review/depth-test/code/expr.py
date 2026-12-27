@@ -10,3 +10,13 @@ def bend(im,F):
         elif k=='tilt':dy+=a*u*1.8*f
         elif k=='open':dy-=(yy-cy)*(1-1/(1+a))*f
     return cv2.remap(im,xx+dx,yy+dy,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+def slide(im,P,dx,dy):
+    """move the drawn pupils inside the drawn eyes. P: (cx,cy,rx,ry) of each pupil; dx,dy one number or one per eye"""
+    o=im.copy()
+    for i,(x,y,rx,ry) in enumerate(P):
+        a=dx[i] if isinstance(dx,(tuple,list)) else dx;b=dy[i] if isinstance(dy,(tuple,list)) else dy
+        x0,y0,n=int(x-46),int(y-46),92;c=im[y0:y0+n,x0:x0+n,:3];k=6;C=cv2.resize(c,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);m=np.zeros(C.shape[:2],np.uint8);ct=(int((x-x0)*k),int((y-y0)*k));cv2.ellipse(m,ct,(int((rx+.9)*k),int((ry+.9)*k)),0,0,360,255,-1)
+        w=(C.min(2)>170).astype(np.uint8)*255;w=cv2.bitwise_or(w,m);_,l=cv2.connectedComponents(w);w=(l==l[ct[1],ct[0]]).astype(np.uint8)*255;w=cv2.morphologyEx(w,cv2.MORPH_CLOSE,np.ones((9,9),np.uint8))
+        e=C.copy();e[m>0]=(250,251,252);p=np.zeros_like(m);cv2.ellipse(p,ct,(int(rx*k),int(ry*k)),0,0,360,255,-1);A=np.float32([[1,0,a*k],[0,1,b*k]]);q=cv2.warpAffine(C,A,(n*k,n*k));pm=cv2.bitwise_and(cv2.warpAffine(p,A,(n*k,n*k)),w);f=cv2.GaussianBlur(pm,(0,0),2)[...,None]/255.;f=f*(w[...,None]>0);e=(e*(1-f)+q*f).astype(np.uint8)
+        o[y0:y0+n,x0:x0+n,:3]=cv2.resize(e,(n,n),interpolation=cv2.INTER_AREA)
+    return o

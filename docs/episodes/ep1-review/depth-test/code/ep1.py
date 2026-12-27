@@ -21,11 +21,12 @@ class Cast:
         for w,E in eyes_.items():s.p[w+'blink']=s.crop(pmul(grade(shut(b,E,lw=lw),**g)))
         s.c={}
     def look(s,name,E,gx,gy,g,lid=.16,skin=(170,200,245)):s.p[name]=s.crop(pmul(grade(eyes(s.raw,E,gx,gy,lid,skin),**g)))
+    def drawn(s,name,im,g):s.p[name]=s.crop(pmul(grade(im,**g)))
     def face(s,name,F,g,see=None):s.p[name]=s.crop(pmul(grade(bend(eyes(s.raw,*see) if see else s.raw,F),**g)))
     def crop(s,im):
         d=np.abs(im.astype(int)-s.base).max(2)>2;ys,xs=np.where(d);x0,x1,y0,y1=xs.min(),xs.max()+1,ys.min(),ys.max()+1;return x0,y0,im[y0:y1,x0:x1].copy(),d[y0:y1,x0:x1]
     def im(s,keys):
-        k=tuple(sorted(q for q in keys if q))
+        k=tuple(sorted((q for q in keys if q),key=lambda q:(q.endswith('blink'),q)))
         if not k:return s.base
         if k not in s.c:
             o=s.base.copy()

@@ -24,7 +24,7 @@ H_=H_[:N]*10**(-45/20)/np.sqrt(np.mean(h**2));T=np.arange(N)/SR;X+=H_*np.interp(
 add(X,D+'sfx/open.mp3',.0,2.6,14.60,-29,.005,.6)
 add(X,D+'sfx/close.mp3',.62,2.6,film(40.93),-26,.005,.6)
 P='/home/claude/w/ep1-audio/newfx/'
-add(X,P+'pencil.mp3',.2,2.2,film(30.6),-42,.05,.3);add(X,P+'wipe.mp3',.1,1.3,film(62.3),-42,.1,.4)
+add(X,P+'pencil.mp3',.2,2.2,film(30.6),-42,.05,.3);add(X,P+'wipe.mp3',.1,1.3,film(62.3),-49,.1,.4)
 def cue(c):
     global X
     o,y=render(c);t0=c.ev[0]['t'];o+=int((film(t0)-t0)*SR);e=min(N,o+len(y));X[o:e]+=y[:e-o]
