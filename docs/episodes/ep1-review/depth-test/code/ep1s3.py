@@ -180,9 +180,13 @@ def des_late(d,T,M):
 G_=[lambda d,T,M:hands3(d,T,M,BLH,'s',srise=.32*(1-ez(T,39.2,.4)),sm=.8*ez(T,39.45,.45),keys=['semmdown']),des_late]
 H_3=[lambda d,T,M:hands3(d,T,M@np.array([[1,0,-34],[0,1,0],[0,0,1.]]),BLH,'j',jy=1-ez(T,41.3,.5)),lambda d,T,M:hands3(d,T,M,BLH,'s',sm=.3,give=ez(T,40.62,.3)-.35*ez(T,42.0,.5),keys=['semmjay'],srise=0),lambda d,T,M:hands3(d,T,M,BLH,'d',ds=1-.6*ez(T,41.6,.6),bitey=-6)]
 aw=lambda T:['jayaway','semmaway','desaway'] if T>31.35 else []
+_oc3,_oc4,_oc6=c3,c4,c6
+exec(open('/home/claude/w/ep1d/newbits.py').read())
+H_3=[lambda d,T,M:trio(d,T,M@np.array([[1,0,-46],[0,1,0],[0,0,1.]]),((41.95,),(),()),'j',jay=2*bit(T,41.9,.2,1.2)),lambda d,T,M:showme(d,T,M,(42.6,)),lambda d,T,M:hands3(d,T,M@np.array([[1,0,60],[0,1,0],[0,0,1.]]),BLH,'d',ds=1-.6*ez(T,41.6,.6),bitey=-6)]
+def c6(t):return phone(t-2.4) if 2.4<=t<3.9 else _oc6(t)
 S3=[(0,3.6,c1),(3.6,1.9,office(3.6,1.22,960,455,4,A0)),(5.5,5.9,office(5.5,1.,960,540,7.,A_)),(11.4,4.6,office(11.4,1.55,1225,400,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
     (36.65,2.55,c2h(36.65,1.92,470,470,'j',3,X=930,jy=lambda T:ez(T,36.72,.5),rise=lambda T:.34*(1-ez(T,36.62,.34)))),
-    (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,1.3,c5),(45.,1.8,lambda t:c5(t+1.3,1.72,1245,455)),(46.8,2.,lambda t:c5(t+3.1,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
+    (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,1.3,slide),(45.,1.8,lambda t:c5(t+1.3,1.72,1245,455)),(46.8,2.,lambda t:c5(t+3.1,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
 def frame(T):
     for a,n,f in S3:
         if T<a+n-1e-6:return f(T-a)

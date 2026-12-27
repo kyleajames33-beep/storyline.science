@@ -77,7 +77,7 @@ side_=lambda a,b:lay(CR.g,a,b)
 def lay(im,a,b):o=im.copy();o[:,:a]=0;o[:,b:]=0;return o
 CD=Skin(lay(CR.g,0,640),[((330,1060),(330,760)),((330,720),(330,420)),((320,370),(330,90)),((480,620),(530,480)),((230,780),(330,900)),((210,150),(480,190))],sig=46,step=22)
 CJ=Skin(lay(CR.g,640,1250),[((980,1060),(980,780)),((970,740),(980,430)),((990,370),(980,90)),((1140,520),(1070,300)),((860,560),(850,860))],sig=46,step=22)
-CM=Skin(lay(CR.g,1250,1920),[((1540,1060),(1570,760)),((1570,740),(1560,440)),((1590,330),(1490,160)),((1580,520),(1690,520)),((1700,520),(1840,460)),((1420,600),(1520,700)),((1400,300),(1360,480)),((1650,150),(1840,90)),((1665,185),(1731,328)),((1832,452),(1826,345))],sig=40,step=20)
+CM=Skin(lay(CR.g,1250,1920),[((1540,1060),(1570,760)),((1570,740),(1560,440)),((1590,330),(1490,160)),((1580,520),(1690,520)),((1700,520),(1840,460)),((1420,600),(1520,700)),((1400,300),(1360,480)),((1650,150),(1840,90)),((1665,185),(1731,328)),((1832,452),(1826,335)),((1812,425),(1808,345)),((1860,430),(1872,350))],sig=27,step=14)
 PG=dict(side=1,k=.25,spread=1.,amb=(.88,.88,.88),keyc=(.10,.22,.30),rim=.0)
 PD=Cast('podes',PG,dict(des=((985,408,112,102),(1040,452),14)),dict(des=[(1050,380,21,17,1072,372),(1094,384,14,16,1072,372)]));PE=pmul(grade(rd('pod-empty'),**PG))
 # ------------------------------------------------ shared
@@ -105,7 +105,7 @@ def pair1(d,T,cam,look=0,b=0,anna_up=0,dread=0,nl=0,bl=((),()),away=()):
     im=AN.im([an,nu,blink('nurse',T,bl[0]),blink('anna',T,bl[1])]+list(away));q=ANs.draw([TN,hn,I,TA,ha,I,hn],M,im);cu=s>.75;return settle(d,q,yf=(M@np.array([980,1046,1]))[1],wall=(120*s,26*s,1.02,.34,4*s+1),floor=None,wallx=(M@np.array([1240,500,1]))[0])
 # ------------------------------------------------ 1  a corridor, two doors, twenty to four
 def s1(t):
-    k=ez(t,-.5,5);cam=(.05+.30*k,-.02,.0+1.15*k,1.02,1190-60*k,640);d=HALL.draw(cam,dark=.94);d=pair1(d,t,cam,bl=((2.1,),(1.2,)));d=motes(d,t);return finish(d,t,1-ez(t,.05,.8))
+    k=ez(t,-.5,5);cam=(.05+.30*k,-.02,.0+1.15*k,1.02+.03*(1-k),1236-106*k,640);d=HALL.draw(cam,dark=.94);d=pair1(d,t,cam,bl=((2.1,),(1.2,)));d=motes(d,t);return finish(d,t,1-ez(t,.05,.8))
 # ------------------------------------------------ 2  close on the two of them
 def s2(t0,k0=0.):
     def f(t):
@@ -118,6 +118,7 @@ def s3(t):
 WALL=cv2.imread(CUT+'bg-ward-bedside.png')
 _a,_b_,_c_,_d_=1400,1800,2290,2710;_p2=WALL[_a:_b_,_c_-560:_d_-560].copy();_w=np.zeros((_b_-_a,_d_-_c_),np.float32);_w[24:-8,24:-24]=1;_w=cv2.GaussianBlur(_w,(0,0),8)[...,None];WALL[_a:_b_,_c_:_d_]=(WALL[_a:_b_,_c_:_d_]*(1-_w)+_p2*_w).astype(np.uint8)
 def wall(z,cx,cy,b=1.2,dark=.92):
+    b=0;dark=min(1.,dark+.08)   # flat drawn wall: never blurred
     M=np.array([[z/2,0,960-cx*z],[0,z/2,540-cy*z]],float);return blur3(cv2.convertScaleAbs(cv2.warpAffine(WALL,M,(W,H),flags=cv2.INTER_AREA if z<1.6 else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE),alpha=dark),b)
 _leaf=np.s_[100:1020,455:812];_q=rd('pod-empty');LEAF=_q[_leaf].copy();_z=np.zeros(LEAF.shape[:2],np.uint8);cv2.rectangle(_z,(0,0),(LEAF.shape[1],LEAF.shape[0]),255,-1)
 _lm=np.zeros(_q.shape[:2],np.uint8);cv2.fillPoly(_lm,[np.array([(455,400),(470,250),(520,150),(610,95),(690,100),(760,150),(800,230),(812,330),(812,900),(790,960),(740,1010),(680,1035),(600,1035),(530,990),(480,900),(455,800)],np.int32)],255,cv2.LINE_AA)
@@ -163,7 +164,7 @@ def crew(d,T,s,x,y,arm=0,des=0,jay=0,mat=0,bl=((),(),())):
     def big(S,b,extra):return over(d,S.draw(b,M,im))
     td=rot((330,730),.6*n(1.7));hd=rot((325,380),1.5*n(1.1)+des,td[0]@np.array([325,380])+td[1]);d=st(d,CD.draw([ID_,td,hd,rot((420,640),1.2*n(1.7,.6)-6*arm*0,td[0]@np.array([420,640])+td[1]),ID_,hd],M,im))
     tj=rot((975,770),.6*n(1.5,1));hj=rot((990,380),1.4*n(1.2,2)+jay,tj[0]@np.array([990,380])+tj[1]);d=st(d,CJ.draw([ID_,tj,hj,hj,tj],M,im))
-    tm=rot((1570,760),1.2*n(1.4,2));hm=rot((1580,430),2.2*n(1.6,1)+mat,tm[0]@np.array([1580,430])+tm[1]);sh=tm[0]@np.array([1580,520])+tm[1];a=62*arm;up=rot((1580,520),a,sh);E1=up[0]@np.array([1695,520])+up[1];fo=rot((1695,520),a+34*arm,E1);W1=fo[0]@np.array([1830,470])+fo[1];ha=rot((1830,470),(a+34*arm)+58*arm,W1);lf=rot((1520,190),5*n(1.9),hm[0]@np.array([1520,190])+hm[1]);rf=rot((1640,180),-5*n(1.9,.8)+9*arm,hm[0]@np.array([1640,180])+hm[1]);d=st(d,CM.draw([ID_,tm,hm,up,fo,tm,lf,rf,hm,ha],M,im));return d
+    tm=rot((1570,760),1.2*n(1.4,2));hm=rot((1580,430),2.2*n(1.6,1)+mat,tm[0]@np.array([1580,430])+tm[1]);sh=tm[0]@np.array([1580,520])+tm[1];a=62*arm;up=rot((1580,520),a,sh);E1=up[0]@np.array([1695,520])+up[1];fo=rot((1695,520),a+34*arm,E1);W1=fo[0]@np.array([1830,470])+fo[1];ha=rot((1830,470),(a+34*arm)+58*arm,W1);lf=rot((1520,190),5*n(1.9),hm[0]@np.array([1520,190])+hm[1]);rf=rot((1640,180),-5*n(1.9,.8)+9*arm,hm[0]@np.array([1640,180])+hm[1]);d=st(d,CM.draw([ID_,tm,hm,up,fo,tm,lf,rf,hm,ha,ha,ha],M,im));return d
 def s9(t):
     T=t+40.5;cl2=T>=44.95;k=ez(t,-.5,5) if not cl2 else ez(T,44.6,10);z=1.10+.04*k if not cl2 else 1.62+.12*k;d=wall(z,960+10*k if not cl2 else 1020+20*k,560 if not cl2 else 470,1.6 if not cl2 else 2.6,.90 if not cl2 else .84);s=.80*z/1.10 if not cl2 else 1.26+.07*k;x,y=(960-985*s-14*k,1022-1050*s+8*k) if not cl2 else (895-1290*s,96-60*s-8*k);px,py=x+1800*s,y+1062*s;ps=.86*s/.8
     cl_=ez(t,.15,.45);go=ez(t,1.0,.32)

@@ -25,7 +25,7 @@ P='/home/claude/w/ep1-audio/newfx/'
 def bell(t,d,pan=0,seed=0):
     """small hand bell: struck partials that die at their own speeds"""
     n=int(1.5*SR);x=np.arange(n)/SR;r=np.random.default_rng(seed);y=sum(a*np.sin(2*np.pi*f*(1+r.normal(0,.0004))*x+r.random())*np.exp(-x*k) for f,a,k in((1180,.8,3.2),(2390,.55,4.5),(2412,.4,4.8),(3560,.28,7),(5080,.16,11),(6900,.08,18)));y*=1-np.exp(-x*900);y*=10**(d/20)/np.abs(y).max();s=int(t*SR);e=min(N,s+n);X[s:e]+=(y[:e-s,None]*np.array([1-max(0,pan),1+min(0,pan)]))
-for j in range(6):bell(16.15+.62*j*.92,-27-1.5*(j%2),-.2+.06*j,j)
+for j in range(5):bell(16.15+.74*j,-27-1.5*(j%2),-.2+.06*j,j)
 add(X,P+'pencil.mp3',.2,1.4,50.78,-37,.05,.3)
 def click(t,d):
     r=np.random.default_rng(3);
