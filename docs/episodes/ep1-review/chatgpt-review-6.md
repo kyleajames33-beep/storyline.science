@@ -18,4 +18,4 @@ they hear before they speak. Best bits: Des and the sandwich, "Not on purpose", 
 
 ## Still to do
 - "Show me one" gesture, the priest (walk, arm, bell, mouth), microscope slide, phone: new drawings.
-- Open palms held a bit long at 0:03-0:05; palms to clasped hands across the cut at 0:11; soft boot sounds.
+- Soft boot sounds on the stairs (Kyle disliked footsteps before, so ask him first). Hand changes at 0:03 and 0:11 are fixed in code, in the next render.

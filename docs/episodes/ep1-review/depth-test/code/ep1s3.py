@@ -166,8 +166,9 @@ def pick(T,L):
         if T>=a:q=k
     return q
 # he stands with his palms out for the first talk: them, us, then the shrug that gives up
-_talk=lambda T:dict(sm=ez(T,5.6,.35)*(1-ez(T,10.5,.6)),them=bit(T,5.9,.22,.75,.35),us=bit(T,7.25,.22,.9,.35),srise=.3*(1-ez(T,5.45,.4))+.3*ez(T,10.5,.7))
-A_=[lambda d,T,M:trio(d,T,M,BL,'j',jay=1.5*bit(T,3.05,.2,1.6)),lambda d,T,M:hands3(d,T,M,((),(5.4,8.7,10.5),()),'s',keys=[pick(T,[(3.6,'semmjay'),(5.8,None),(7.2,None),(8.75,'semmside'),(10.55,'semmdown')])],**_talk(T)),lambda d,T,M:trio(d,T,M,BL,'d',chew=T<11.2,des=-2*bit(T,9.,.3,1.2))]
+_talk=lambda T:dict(sm=ez(T,5.52,.3)*(1-ez(T,10.5,.6)),them=bit(T,5.9,.22,.75,.35),us=bit(T,7.25,.22,.9,.35),srise=.3*(1-ez(T,5.45,.4))+.3*ez(T,10.5,.7))
+A_=[lambda d,T,M:trio(d,T,M,BL,'j',jay=1.5*bit(T,3.05,.2,1.6)),lambda d,T,M:hands3(d,T,M,((),(8.7,10.5),()),'s',keys=[pick(T,[(3.6,'semmjay'),(6.5,None),(7.2,None),(8.75,'semmside'),(10.55,'semmdown')])],**_talk(T)),lambda d,T,M:trio(d,T,M,BL,'d',chew=T<11.2,des=-2*bit(T,9.,.3,1.2))]
+A0=[lambda d,T,M:trio(d,T,M,((),(),()),'j',jay=1.5*bit(T,3.6,.2,1.1)),lambda d,T,M:clasp(d,T,M,(4.55,),key=pick(T,[(3.5,'semmkid'),(5.05,'semmfloor')]),semm=-1.6*ez(T,3.7,.3)+2.8*ez(T,5.0,.3),lean=.6*ez(T,5.0,.35)),lambda d,T,M:trio(d,T,M,((),(),(5.0,)),'d',chew=True,des=1.6*bit(T,4.3,.3,.5))]
 B_=[lambda d,T,M:clasp(d,T,M,(12.55,14.15),key=pick(T,[(11.4,'semmfloor'),(12.0,'semmdes'),(14.2,'semmfloor'),(14.9,'semmdes')]),semm=3.2*ez(T,11.9,.3)-2.6*ez(T,14.1,.3)+1.8*ez(T,14.85,.25),lean=.8*ez(T,11.9,.4)),lambda d,T,M:trio(d,T,M,BL,'d',des=-2*ez(T,11.5,.4))]
 D_=[lambda d,T,M:trio(d,T,M,((23.05,),(),()),'j',jay=-2.2*ez(T,23.1,.2)+2.6*ez(T,24.0,.25)+1.1*math.sin(T*22)*bit(T,23.2,.08,.45,.2),keys=['jaysmile'] if not mo('jay',T) else [])]
 D2=[lambda d,T,M:trio(d,T,M,((26.75,),(),()),'j',keys=['jaysmile'] if T<25.9 else []),lambda d,T,M:clasp(d,T,M,(25.2,26.45),key=pick(T,[(24.9,'semmkid'),(25.25,'semmfloor'),(26.5,'semmkid')]),semm=2.6*ez(T,25.2,.25)-3.2*ez(T,26.45,.3),lean=.9*ez(T,25.2,.3)),lambda d,T,M:trio(d,T,M,((),(),(26.2,)),'d',chew=T<25.95,des=2.4*ez(T,26.1,.25))]
@@ -179,7 +180,7 @@ def des_late(d,T,M):
 G_=[lambda d,T,M:hands3(d,T,M,BLH,'s',srise=.32*(1-ez(T,39.2,.4)),sm=.8*ez(T,39.45,.45),keys=['semmdown']),des_late]
 H_3=[lambda d,T,M:hands3(d,T,M@np.array([[1,0,-34],[0,1,0],[0,0,1.]]),BLH,'j',jy=1-ez(T,41.3,.5)),lambda d,T,M:hands3(d,T,M,BLH,'s',sm=.3,give=ez(T,40.62,.3)-.35*ez(T,42.0,.5),keys=['semmjay'],srise=0),lambda d,T,M:hands3(d,T,M,BLH,'d',ds=1-.6*ez(T,41.6,.6),bitey=-6)]
 aw=lambda T:['jayaway','semmaway','desaway'] if T>31.35 else []
-S3=[(0,3.6,c1),(3.6,7.8,office(3.6,1.,960,540,8.,A_)),(11.4,4.6,office(11.4,1.34,1240,450,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
+S3=[(0,3.6,c1),(3.6,1.9,office(3.6,1.22,960,455,4,A0)),(5.5,5.9,office(5.5,1.,960,540,7.,A_)),(11.4,4.6,office(11.4,1.55,1225,400,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
     (36.65,2.55,c2h(36.65,1.92,470,470,'j',3,X=930,jy=lambda T:ez(T,36.72,.5),rise=lambda T:.34*(1-ez(T,36.62,.34)))),
     (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,1.3,c5),(45.,1.8,lambda t:c5(t+1.3,1.72,1245,455)),(46.8,2.,lambda t:c5(t+3.1,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
 def frame(T):
