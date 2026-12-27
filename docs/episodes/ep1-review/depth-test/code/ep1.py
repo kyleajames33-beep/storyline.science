@@ -260,7 +260,7 @@ def climb(t,cam):
     for J,V,(X,Y,z),lift,sd in((sj,_v,(sx,sy,sz),float(_LIFT(f))*(.42 if last else 1),-1),(cj,_CA(f),(cx,cy,cz),0.,1)):
         zf=z/S;h=np.array([300+sd*ms*54,617.]);to=bod(X,Y)-np.array([0,14*zf+lift*zf]);a=to+np.array([ms*V[2],V[3]])*zf;d=a-h;l=np.hypot(*d);nn=np.array([-d[1],d[0]])/l;kn=h+d*V[0]+nn*V[1]*ms*min(1.2,430/l if l>300 else 1.2)
         T+=[_seg(J[0],J[1],h,kn),_seg(J[1],J[2],kn,a,.5+.5*zf),_seg(J[2],J[3],a,to,zf)]
-    lg=SK.draw(T,P);tp=top_(P,0,t,-sn,1.5*math.sin(t*7.6),hd=.6*math.sin(t*4.1+.8)+1.6*dip,sh=1.,im=UPb if any(b<t<b+.13 for b in(2.35,5.35,6.6)) else None);return _stack(P,0,t,-sn,lg,tp),gy+20*S,S,np.c_[P[:,:2],P[:,2]-np.array([0,23*S])]
+    lg=SK.draw(T,P);tp=top_(P,0,t,-sn,(1.5+1.7*ez(t,2.6,.8))*math.sin(t*7.6),hd=.6*math.sin(t*4.1+.8)+1.6*dip,sh=1.,im=UPb if any(b<t<b+.13 for b in(2.35,5.35,6.6)) else None);return _stack(P,0,t,-sn,lg,tp),gy+20*S,S,np.c_[P[:,:2],P[:,2]-np.array([0,23*S])]
 def s10(t):
     T=t+59.0;k=ez(t,-.4,7);cam=(0,0,.02+.16*k,1.03+.05*k,1205-20*k,650);d=STAIR.draw(cam,b=0,dark=.84)
     te=T0+SD*(NF+1)+.02;a_=0
