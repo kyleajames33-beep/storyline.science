@@ -23,7 +23,7 @@ while len(H_)<N:H_=np.concatenate([H_[:-xf],H_[-xf:]*(1-w)+h[:xf]*w,h[xf:]])
 H_=H_[:N]*10**(-47/20)/np.sqrt(np.mean(h**2));T=np.arange(N)/SR;X+=H_*np.interp(T,[0,.6,61.5,62.3],[0,1,1,0])[:,None]
 P='/home/claude/w/ep1-audio/newfx/'
 add(X,P+'bite.mp3',0,.6,6.05,-33,.01,.1,pan=.14)
-add(X,P+'wash.mp3',.2,3.9,21.5,-33,.25,.4);add(X,P+'wash.mp3',.2,2.7,25.4,-29,.15,.35);add(X,P+'wash.mp3',.2,2.1,28.05,-37,.2,.5)
+add(X,P+'wash.mp3',.2,3.9,21.5,-38,.4,.6);add(X,P+'wash.mp3',1.1,3.6,25.4,-34,.3,.5);add(X,P+'wash.mp3',.2,2.1,28.05,-41,.3,.6)
 def cue(c):
     global X
     o,y=render(c);y=y[max(0,-o):];o=max(0,o);e=min(N,o+len(y));X[o:e]+=y[:e-o]

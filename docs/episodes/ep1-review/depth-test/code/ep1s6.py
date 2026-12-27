@@ -48,7 +48,7 @@ def board57(t,d0):
     k=ez(t,-.1,1.5);return finish(wall.view((3420-60*k,1150-90*k,1500-420*k,0,540),3420,0,1.,.92),t)
 def up_stairs(t):
     k=t/.8;return finish(STAIR.draw((0,0,.1+.9*k,1.05,1205,650),b=.8,dark=.80),t)
-FL=[(0,.95,lambda t:cshot(37.,2.9,1075,455,4,'k',b=8,grow=.12)(1.2+t)),(.95,.95,lambda t:wash(25.5,lambda t:.72+.28*ez(t,-.2,2.6))(1.35+t)),(1.9,.7,up_stairs),(2.6,.7,lambda t:e3(1.5+t*1.6)),(3.3,.6,lambda t:up_stairs(t+.15)),(3.9,.5,lambda t:wash(25.5,lambda t:1.)(2.2+t)),(4.4,.45,lambda t:up_stairs(t+.3)),(4.85,1.65,lambda t:board57(t,0))]
+FL=[(0,.95,lambda t:cshot(37.,2.9,1075,455,4,'k',b=8,grow=.12)(1.2+t)),(.95,.95,lambda t:wash(25.5,lambda t:.72+.28*ez(t,-.2,2.6))(1.35+t)),(1.9,.7,up_stairs),(2.6,.7,lambda t:e3(1.5+t*1.6)),(3.3,.6,lambda t:up_stairs(t+.15)),(3.9,.5,lambda t:ep1.s10(1.9+t)),(4.4,.45,lambda t:up_stairs(t+.3)),(4.85,1.65,lambda t:board57(t,0))]
 def f6(t):
     for a,n,f in FL:
         if t<a+n-1e-6:

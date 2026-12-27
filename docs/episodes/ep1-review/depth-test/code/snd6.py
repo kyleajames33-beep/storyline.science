@@ -22,7 +22,7 @@ h=ld(D+'sfx/hall.mp3');h=h[int(1.5*SR):int(19*SR)];xf=int(1.5*SR);w=np.linspace(
 while len(H_)<N:H_=np.concatenate([H_[:-xf],H_[-xf:]*(1-w)+h[:xf]*w,h[xf:]])
 H_=H_[:N]*10**(-47/20)/np.sqrt(np.mean(h**2));T=np.arange(N)/SR;X+=H_*np.interp(T,[0,.6,33.7,34.35],[0,1,1,0])[:,None]
 P='/home/claude/w/ep1-audio/newfx/'
-add(X,P+'wash.mp3',.6,1.7,22.5,-31,.05,.25);add(X,P+'wash.mp3',2.0,2.75,25.45,-29,.05,.2)
+add(X,P+'wash.mp3',.6,1.7,22.5,-35,.05,.25)
 add(X,P+'chalk.mp3',.1,.9,26.5,-33,.02,.2)
 def cue(c):
     global X

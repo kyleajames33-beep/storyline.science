@@ -23,7 +23,7 @@ while len(H_)<N:H_=np.concatenate([H_[:-xf],H_[-xf:]*(1-w)+h[:xf]*w,h[xf:]])
 H_=H_[:N]*10**(-47/20)/np.sqrt(np.mean(h**2));T=np.arange(N)/SR;X+=H_*np.interp(T,[0,.05,45.,45.55],[0,1,1,0])[:,None]
 P='/home/claude/w/ep1-audio/newfx/'
 PA=0.
-add(X,P+'paper.mp3',PA,PA+.95,25.72,-27,.03,.3,pan=.05)
+add(X,P+'paper.mp3',PA,PA+.95,25.72,-35,.06,.4,pan=.05)
 add(X,P+'tap.mp3',0,.12,14.0,-40,.004,.06) if 0 else None
 def cue(c):
     global X

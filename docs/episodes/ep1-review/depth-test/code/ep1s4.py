@@ -1,6 +1,8 @@
 """Episode 1, scene 4: the board. Des reads it like a mower with a fault"""
 from ep1s3 import *
 import wall as WL
+import ep1s3 as _e3
+_e3.OFA=_e3.OFC   # the list still has the line Jayden photographed
 LN4=[('des',*ln('des1a',1,1.35)),('semm',*ln('semm1b',7,3.75)),('des',*ln('des1a',2,4.75)),('semm',*ln('semm1b',8,10.0)),('des',*ln('des1a',3,12.7)),('semm',*ln('semm1b',9,20.75)),('jay',*ln('jay1a',6,24.7)),('semm',*ln('semm1a',10,27.55)),
      ('des',*ln('des1a',4,31.3)),('semm',*ln('semm1a',11,33.0)),('des',*ln('des1a',5,37.1)),('semm',*ln('semm1a',12,39.75)),('jay',*ln('jay1a',7,43.1))]
 END=45.6
@@ -24,6 +26,7 @@ DBs=Skin(_lay(_db),[((400,1075),(400,760)),((390,740),(390,480)),((400,430),(370
 JBs=Skin(_lay(_jb),[((980,1075),(980,880)),((980,850),(980,540)),((985,480),(960,280)),((835,640),(820,930))],sig=54,step=22);JAs=Skin(_lay(_ja),[((1122,545),(1150,545)),((1164,540),(1225,410)),((1236,385),(1280,285))],sig=30,step=16)
 SBs=Skin(_lay(_sb),[((1545,1075),(1545,920)),((1545,880),(1545,470)),((1560,395),(1580,170))],sig=54,step=22)
 _nn=lambda T,f,p=0:math.sin(T*f+p)
+CRo=Cast('crew3b',IN,dict(jay=((955,232,92,78),(1010,257),13)),dict(jay=[(982,197,20,18,1010,200),(1036,196,14,17,1010,200)]));CJo=Skin(lay(CRo.g,640,1250),[((980,1060),(980,780)),((970,740),(980,430)),((990,370),(980,90)),((1092,400),(1112,690)),((860,560),(850,860))],sig=46,step=22)
 def _part(im,m):o=im.copy();o[~m]=0;return o
 def des4(T,M,sh=0,el=0,wr=0,lean=0,head=0,bl=()):
     """layer with Des. sh, el, wr: how far shoulder, elbow and wrist turn (degrees, + is down)"""
@@ -85,7 +88,7 @@ def aim(s,local,scr):return np.array([[s,0,scr[0]-s*local[0]],[0,s,scr[1]-s*loca
 BRE=lambda T:9*math.sin(T*1.25)
 def s_wide(t):
     """the board, and him in front of it the way he stands in front of a mower that won't start"""
-    T=t;k=ez(t,-.3,4.4);cam=(2330,1290-40*k,3050-330*k,0,545);d=WL.view(cam,2239,0,0,.92);f=atwall(cam,(COLX(1)+60*bit(T,2.2,.4,.5,.4),1130+20*bit(T,1.9,.3,.6,.4)));s=.84*(1+.10*k)
+    T=t;k=ez(t,-.3,4.4);cam=(2330,1195-30*k,3280-330*k,0,545);d=WL.view(cam,2239,0,0,.92);f=atwall(cam,(COLX(1)+60*bit(T,2.2,.4,.5,.4),1130+20*bit(T,1.9,.3,.6,.4)));s=.84*(1+.10*k)
     q=des4(T,aim(s,(738,226),f),sh=-3*bit(T,1.5,.25,1.2,.4),head=-2+3.5*ez(T,.5,.5)-2*ez(T,2.9,.4),lean=1.2*ez(T,.3,.6),bl=(.9,3.1));return finish(motes(put(d,q),T,.35,16,21),t,max(0,1-ez(t,0,.4))*0)
 S2a=[lambda d,T,M:clasp(d,T,M,(3.68,),key=pick(T,[(3.5,'semmfloor'),(3.78,'semmdes')]),semm=-1.5+4.6*ez(T,3.66,.25),lean=1.*ez(T,3.66,.35))]
 S2b=[lambda d,T,M:clasp(d,T,M,(6.0,8.95),key=pick(T,[(4.5,'semmdes'),(7.6,'semmtop'),(8.9,'semmfloor')]),semm=2.4+1.6*ez(T,7.55,.3)-3.4*ez(T,8.85,.35),lean=.6),lambda d,T,M:trio(d,T,M,((),(),(5.5,7.35)),'d',des=-2.5*ez(T,4.8,.3)+2.2*bit(T,6.3,.25,.35,.3)-1.8*bit(T,7.3,.25,.5,.3))]
@@ -127,7 +130,8 @@ S8=[lambda d,T,M:clasp(d,T,M,(32.55,34.65),key=pick(T,[(31.0,'semmfloor'),(32.0,
 S9=[lambda d,T,M:trio(d,T,M,((),(),(35.55,37.0,38.9)),'d',des=3.*ez(T,34.9,.35)-5.2*ez(T,35.95,.45)+2.4*bit(T,38.6,.25,.4,.3),keys=['desaway'] if 35.6<T<36.0 or T<34.0 else [])]
 def s_three(t):
     T=t+39.4;k=ez(t,-.4,6.5);cam=(2760+80*k,1200,2350-170*k,0,500);d=WL.view(cam,2700,0,2.,.92);s=1.13*(1+.04*k);M=sc_(s,960,560,930,730)
-    qd=desd(T,M@np.array([[1,0,40],[0,1,0],[0,0,1.]]),sh=66,el=60,wr=14,head=4+1.5*bit(T,42.6,.3,.5),lean=1.,bl=(40.4,42.55));qj=jayd(T,M,sh=66,el=60,wr=12,head=-1.5+3.*ez(T,42.95,.25)-1.*ez(T,44.4,.4),lean=1.2*bit(T,43.0,.2,.8,.4),bl=(41.3,44.6))
+    qd=desd(T,M@np.array([[1,0,214],[0,1,0],[0,0,1.]]),sh=52,el=40,wr=4,head=4+1.5*bit(T,42.6,.3,.5),lean=1.,bl=(40.4,42.55))
+    im=CRo.im([mo('jay',T),blink('jay',T,(41.3,44.6))]);tj=rot((975,770),.6*_nn(T,1.5,1)+1.*bit(T,43.0,.2,.8,.4),(975,770-2*_nn(T,1.7)));hj=rot((990,380),1.2*_nn(T,1.2,2)-1.5+3.*ez(T,42.95,.25)-1.*ez(T,44.4,.4)+1.2*_nn(T,2.7)*said('jay',T),tj[0]@np.array([990,380.])+tj[1]);q_=.96;qj=CJo.draw([ID_,tj,hj,hj,tj],M@np.array([[q_,0,1010-q_*990],[0,q_,505-q_*385],[0,0,1.]]),im)
     qs=semm4(T,M,head=1.4*bit(T,39.8,.2,.5)-2.8*ez(T,41.0,.35)+2.6*ez(T,44.5,.4),lean=.7*bit(T,39.75,.2,.6,.4),key=pick(T,[(39.3,None),(40.95,'semmdown'),(42.95,None),(44.62,'semmout')]),bl=(40.9,44.55))
     for q in(qd,qj,qs):d=put(d,q,22,11)
     return finish(motes(d,T,.35,16,28),t,ez(t,5.75,.42))

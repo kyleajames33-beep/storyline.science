@@ -57,10 +57,16 @@ def paper():
     for x in(46,w-50):cv2.circle(c,(x,50),17,(20,26,34),-1,cv2.LINE_AA);cv2.circle(c,(x,50),12,(70,120,170),-1,cv2.LINE_AA);cv2.circle(c,(x-4,46),4,(170,210,240),-1,cv2.LINE_AA)
     return np.dstack([np.clip(c,0,255).astype(np.uint8),np.maximum(m,ink)])
 PX,PY=int(FR+30+CW*7+2),FR+30    # where the sheet sits on the board
+def title(W,cx,y):
+    """a strip of paper over the board in his own writing"""
+    f=ImageFont.truetype(FT,104);t='Door One: mothers who died';im=Image.new('L',(2200,300),0);d=ImageDraw.Draw(im);w=int(d.textlength(t,font=f));d.text((40,60),t,font=f,fill=255);a=np.array(im);ys,xs=np.where(a>40);a=cv2.dilate(a[ys.min():ys.max()+1,xs.min():xs.max()+1],np.ones((3,3),np.uint8));h,w=a.shape;pw,ph=w+170,h+58;x0=cx-pw//2
+    P=np.array([(x0+6,y+5),(x0+pw*.4,y-3),(x0+pw-8,y+4),(x0+pw,y+ph-10),(x0+pw*.55,y+ph+2),(x0,y+ph-3)]);sh=np.zeros(W.shape[:2],np.uint8);cv2.fillPoly(sh,[np.int32(P+[14,16])],255,cv2.LINE_AA);W[:]=(W*(1-.32*(sh[...,None]/255.))).astype(np.uint8);cv2.fillPoly(W,[np.int32(P)],(172,206,226),cv2.LINE_AA);poly(W,P,8,(24,30,42),True)
+    R=W[y+29:y+29+h,x0+85:x0+85+w];R[:]=(R*(1-a[...,None]/255.)+np.float32([34,34,46])*(a[...,None]/255.)).astype(np.uint8)
+    for x in(x0+34,x0+pw-34):cv2.circle(W,(x,y+30),17,(20,26,34),-1,cv2.LINE_AA);cv2.circle(W,(x,y+30),12,(70,120,170),-1,cv2.LINE_AA);cv2.circle(W,(x-4,y+26),4,(170,210,240),-1,cv2.LINE_AA)
 def _moon(q):
     """the lamp's painted circle is on this bit of wall: paint it out"""
     b=q.astype(int);m=((b[...,2]-b[...,0]>58)&(b[...,2]>212)).astype(np.uint8);m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((25,25),np.uint8));n,l,st,_=cv2.connectedComponentsWithStats(m);k=np.isin(l,[i for i in range(1,n) if st[i,4]>5000]);k=cv2.dilate(k.astype(np.uint8),np.ones((15,15),np.uint8));k=cv2.GaussianBlur(k*255,(0,0),6)[...,None]/255.;t=np.median(q[600:900,200:320].reshape(-1,3),0);return (q*(1-k)+t*k).astype(np.uint8)
 if __name__=='__main__':
     b=make();p=paper();W=cv2.imread(CUT+'bg-office-noclock.png')[360:1650,1020:3010];W=cv2.resize(W,None,fx=2.25,fy=2.25,interpolation=cv2.INTER_CUBIC);x,y=(W.shape[1]-BW)//2,335;W[1840:,2478:]=W[1840:,:2000][:,::-1]
-    sh=np.zeros(W.shape[:2],np.uint8);cv2.rectangle(sh,(x+20,y+30),(x+BW+40,y+BH+52),255,-1);W=(W*(1-.34*cv2.GaussianBlur(sh,(0,0),1.5)[...,None]/255.)).astype(np.uint8);W[y:y+BH,x:x+BW]=b;W[300:1846,3740:]=_moon(W[300:1846,3740:]);cv2.imwrite(CUT+'wallboard.png',W);cv2.imwrite(CUT+'sheet.png',p);print(W.shape,x,y,PX,PY)
+    sh=np.zeros(W.shape[:2],np.uint8);cv2.rectangle(sh,(x+20,y+30),(x+BW+40,y+BH+52),255,-1);W=(W*(1-.34*cv2.GaussianBlur(sh,(0,0),1.5)[...,None]/255.)).astype(np.uint8);W[y:y+BH,x:x+BW]=b;W[300:1846,3740:]=_moon(W[300:1846,3740:]);title(W,x+BW//2,96);cv2.imwrite(CUT+'wallboard.png',W);cv2.imwrite(CUT+'sheet.png',p);print(W.shape,x,y,PX,PY)
     o=W.copy();q=o[y+PY:y+PY+p.shape[0],x+PX:x+PX+p.shape[1]];a=p[...,3:]/255.;q[:]=q*(1-a)+p[...,:3]*a;cv2.imwrite('/tmp/b.jpg',np.hstack([cv2.resize(W,(1100,int(1100*W.shape[0]/W.shape[1]))),cv2.resize(o,(1100,int(1100*W.shape[0]/W.shape[1])))]))

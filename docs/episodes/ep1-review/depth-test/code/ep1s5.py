@@ -65,13 +65,22 @@ def dirty(im,k):
     o=im.copy();q=o[_wy:_wy+_wh,_wx:_wx+_ww];a=q[...,:3].astype(np.float32);g=a.mean(2,keepdims=True);clean=np.clip(a*1.12+np.float32([26,20,8]),0,255);foul=g*np.float32([.56,.62,.66])+np.float32([4,6,7]);w=np.clip((k*1.6-WD)/.30+.5,0,1)*min(1,k*6);t=clean*(1-w)+foul*w;q[...,:3]=np.clip(a*(1-WM)+t*WM,0,255).astype(np.uint8);return o
 def wash(t0,zoom):
     def f(t):
-        T=t+t0;k=zoom(t);s=mx(1.04,2.15,k);cx,cy=mx(960,1085,k),mx(540,735,k);cam=(-.35,-.02,1.0+.5*k,1.05,960,560);d=mroom(T,cam,5.5+2*k,.80);M=sc_(s,cx,cy);im=WA.im([mo('semm',T),blink('semm',T,(23.4,25.2))]);im=dirty(im,ez(T,25.7,2.1));rb=math.sin(t*8.2);rc=math.cos(t*8.2);tb=rot((720,900),.5*n_(T,1.5));h=rot((820,410),1.*n_(T,1.1)+tk('semm',T),tb[0]@np.array([820,410.])+tb[1]);hd=(np.eye(2),np.array([5*rb,3.5*rc]));fa=(np.eye(2),np.array([3*rb,1.5*rc]));d=over(d,WAs.draw([ID_,tb,h,fa,hd,ID_,ID_,fa],M,im));return finish(motes(d,T,.35,14,5),t)
+        T=t+t0;k=zoom(t);s=mx(1.04,2.15,k);cx,cy=mx(960,1085,k),mx(540,735,k);cam=(-.35,-.02,1.0+.5*k,1.05,960,560);d=mroom(T,cam,5.5+2*k,.80);M=sc_(s,cx,cy);im=WA.im([mo('semm',T),blink('semm',T,(23.4,25.2))]);im=dirty(im,ez(T,25.7,2.1));rb=math.sin(t*6.6)*(1+.25*math.sin(t*1.7));rc=math.cos(t*6.6);tb=rot((720,900),.5*n_(T,1.5));h=rot((820,410),1.*n_(T,1.1)+tk('semm',T),tb[0]@np.array([820,410.])+tb[1]);hd=rot((1080,740),3.2*rb,(1080+13*rb,740+8*rc));fa=(np.eye(2),np.array([9*rb,5*rc]));d=over(d,WAs.draw([ID_,tb,h,fa,hd,ID_,ID_,fa],M,im));return finish(motes(d,T,.35,14,5),t)
     return f
 def jaylook(t):
     T=t+28.;k=ez(t,-.4,3);s=1.62+.05*k;d=mroom(T,(.2,0,1.2+.1*k,1.05,960,560),6.5,.76);d=sand(d,T,sc_(s,1440,430,960,500),'j',((),(28.5,)),turn=0,head=-1.5+3*ez(T,29.0,.5));return finish(motes(d,T,.35,14,15),t)
 # 3 Jakob's coat
+def stand(d,M):
+    """what it hangs on: a plain wooden coat stand"""
+    s=float(np.hypot(M[0,0],M[1,0]));f=lambda P:np.round((np.array(P,float)@np.array(M)[:,:2].T+np.array(M)[:,2])*16).astype(np.int32);wd,dk,ink=(48,72,104),(36,54,80),(20,20,26);w=lambda v:max(1,round(v*s))
+    bar=lambda P,t:(cv2.polylines(d,[f(P)],False,ink,w(t+11),cv2.LINE_AA,4),cv2.polylines(d,[f(P)],False,wd,w(t),cv2.LINE_AA,4))
+    for P in([(980,980),(910,1052)],[(980,980),(1050,1052)],[(980,985),(984,1066)]):bar(P,17)
+    bar([(980,112),(980,1000)],22);cv2.polylines(d,[f([(987,120),(987,990)])],False,dk,w(7),cv2.LINE_AA,4)
+    for x in(-1,1):bar([(980,196),(980+x*52,170),(980+x*66,132)],13)
+    bar([(980,176),(980,168)],15);c=f([(980,104)])[0];cv2.circle(d,tuple(int(v) for v in c),int(26*s*16),ink,-1,cv2.LINE_AA,4);cv2.circle(d,tuple(int(v) for v in c),int(20*s*16),wd,-1,cv2.LINE_AA,4);return d
 def coat(d,T,M,who='dks',bl=((),()),semm=0,des=0):
     im=CT.im([mo('des',T),mo('semm',T),blink('des',T,bl[0]),blink('semm',T,bl[1])]);sw=1.0*n_(T,.9)
+    if 'k' in who:d=stand(d,M)
     if 'k' in who:kk=rot((980,185),sw);d=over(d,CK.draw([ID_,kk],M,im))
     if 'd' in who:d,_,_=std(d,T,CDe,im,M,(530,1000),(525,440),tk('des',T)+des,arms=('h','t',lambda t:rot((690,640),.7*sw,t[0]@np.array([690,640.])+t[1])))
     if 's' in who:d,_,_=std(d,T,CSe,im,M,(1480,980),(1450,400),tk('semm',T)+semm,arms=('t','t'))

@@ -2,8 +2,9 @@
 from ep1s6 import *
 import ep1s6
 from wallclock import clock
-L6B=[('anna',*ln('anna1b',4,.2)),('semm',*ln('semm3b',3,2.0)),('nurse',*ln('nurse1b',2,5.85)),('semm',*ln('semm3b',4,13.05)),('semm',*ln('semm3b',5,25.6))]
-END=29.6
+L6B=[('anna',*ln('anna1b',4,.2)),('semm',*ln('semm3b',3,2.0)),('nurse',*ln('nurse1b',2,5.85)),('semm',*ln('semm3b',4,14.5)),('semm',*ln('semm3b',5,25.6))]
+END=32.9
+L6S=[('anna',*ln('anna1b',4,.2)),('semm',*ln('semm3b',3,2.0)),('nurse',*ln('nurse1b',2,5.85)),('semm',*ln('semm3b',4,15.35)),('semm',*ln('semm3b',5,28.9))]
 LN[:]=L6B
 def comp(im,i):
     """one of the people in a drawing: i counts from the left"""
@@ -80,8 +81,8 @@ def recoil(d,T,M,land,wallk=True):
     return RCS.draw([t,h,ul,ul,fl,ur,fr,fr,ID_,ID_,rot((250,540),2.5*sq+1.2*n_(T,1.4)),rot((480,560),-2.5*sq+1.2*n_(T,1.6,1))],M,im)
 def g2(t):
     """she reaches. he's across the corridor before he knows it"""
-    T=t+1.75;p=ez(t,-.06,.42);u=cl((t+.06)/.42);k=ez(t,.1,2.4);cam=(.30-.05*k,.16,1.75+.15*k,1.02,960,440);d=hall(cam,.86);d=pair1(d,T,cam,look=-2.,bl=((2.6,),(3.1,)),away=['nursestare','annastare']);X=mx(.25,-.62,p);M,s,x,y=at(HALL,cam,X,4.7,.90,960,330,1030);M=M.copy();M[1,2]-=95*4*u*(1-u)*s*1.6
-    q=recoil(d,T,M,2.11);d=q_over(d,q,HALL.P(X,1.,4.7,cam),s,1-.6*4*u*(1-u));return finish(motes(d,T,.4,18,3),t)
+    T=t+1.75;p=ez(t,-.05,.30)*.55+ez(t,.24,.34)*.35+ez(t,.62,.40)*.10;k=ez(t,.1,2.4);cam=(.40-.05*k,.05,3.05+.05*k,1.02,960,430);d=hall(cam,.86);d=pair1(d,T,cam,look=-2.,dread=-1.6*ez(t,0,.25),bl=((2.6,),(3.1,)),away=['nursestare','annastare']);X=mx(.50,-.20,p);M,s,x,y=at(HALL,cam,X,4.55,1.32,960,330,1030);M=M.copy();b=bit(t,-.04,.13,.0,.15)+.55*bit(t,.28,.12,.0,.16);M[1,2]-=30*b;M[1,2]+=16*math.exp(-max(0,t-.58)*6)*math.sin(max(0,t-.58)*18)*(t>.58)
+    q=recoil(d,T,M,2.33);return finish(motes(wsh(d,q,46,16,.18),T,.4,18,3),t)
 def q_over(d,q,f,s,k=1.):
     m=np.zeros((H,W),np.uint8);cv2.ellipse(m,(int(f[0]+20*s),int(f[1]-4*s)),(int(300*s*k),int(34*s*k)),0,0,360,int(110*k),-1,cv2.LINE_AA);m=cv2.GaussianBlur(m,(0,0),2.2);d=cv2.multiply(d,cv2.merge([255-m]*3),scale=1/255.);return over(d,q)
 def g3(t):
@@ -96,6 +97,16 @@ def g5(t):
     k=ez(t,-.1,1.3);d,M=eview((CKX,CKY+20,1.10+.32*k),(3,55));return finish(d,t)
 _tip=lambda m:(CKX+math.sin(m*math.pi/30)*CR_*.60,CKY-math.cos(m*math.pi/30)*CR_*.60)
 def mins(T):return 55+.5*ez(T,10.55,.3)+1.1*ez(T,10.95,.5)+3.4*ez(T,11.55,.30)
+_bn=rd('bench').copy();_bn[:, :1100]=0;_bn[914:959,1238:1514]=_bn[914:959,1236:1237];_bn[:914]=0;_bn[917:920,1214:1536]=(28,40,56,255);BNp=pmul(grade(_bn,**CGx))   # the bench with nobody on it
+_mn=BF.copy();_mn[956:]=0;_w=_mn[914:956];_x=np.arange(1920);_w[:, (_x<1240)|(_x>1512)]=0;_w[(_w[...,2].astype(int)-_w[...,0]>26)&(_w[...,2]>84)]=0;MNp=pmul(_mn)   # and him with no bench
+def g5b(t):
+    """the bench skids in under the clock, and he's up on it"""
+    x=mx(-1250,0,min(1,1-(1-cl((t+.04)/.42))**2.4));hit=t>.70;j=math.exp(-max(0,t-.70)*11)*math.sin(max(0,t-.70)*46)*hit;d,M=eview((CKX+10*t,DY1-60,1.02),(3,56),dark=.90);d=d if abs(j)<.01 else cv2.warpAffine(d,np.float32([[1,0,0],[0,1,5*j]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
+    s=1.30;f=M@np.array([CKX+x,DY1+225,1.]);S_=s*M[0,0];rk=(2.2*math.sin(t*38)*(1-cl(t/.5))+1.2*j);m=np.zeros((H,W),np.uint8);cv2.ellipse(m,(int(f[0]+10),int(f[1]-4)),(int(290*S_),int(26*S_)),0,0,360,110,-1,cv2.LINE_AA);d=cv2.multiply(d,cv2.merge([255-cv2.GaussianBlur(m,(0,0),2)]*3),scale=1/255.)
+    b=person(BNp,1375,1050,f[0],f[1]+4*j,S_,rk);d=over(d,b)
+    if t>.36:
+        u=cl((t-.36)/.34);X=mx(-1000,0,u**.85);Y=mx(130,0,u)-250*4*u*(1-u)*.9;q=.05*j;l=person(MNp,1375,956,f[0]+X*M[0,0],f[1]+(956-1050)*S_+(Y+4*j)*M[0,0],S_,-9*(1-u)+(-1.2*j),1-abs(q) if hit else 1.03);d=wsh(d,l,30,10,.18)
+    return finish(motes(d,t+9.4,.3,12,31),t)
 def g6(t):
     """up on the bench. he pushes it to twelve himself"""
     T=t+9.7;k=ez(t,-.3,4.4);r=ez(T,9.95,.5);m=mins(T);dn=ez(T,12.35,.55);jolt=math.exp(-max(0,T-11.85)*6)*math.sin(max(0,T-11.85)*40)*(T>11.85)
@@ -112,9 +123,15 @@ def g6(t):
 MLp,MLq=pmul(MLa),pmul(MLb);NAp=pmul(NA)
 def person(p,ax,ay,x,y,s,r=0,sy=1.):
     c,z=math.cos(math.radians(r)),math.sin(math.radians(r));A=np.array([[c*s,-z*s*sy],[z*s,c*s*sy]]);return cv2.warpAffine(p,np.c_[A,np.array([x,y])-A@np.array([ax,ay],float)],(W,H),flags=cv2.INTER_AREA if s<.7 else cv2.INTER_LINEAR)
+def onbench(d,T,M,look=0.,sh=.20):
+    """him on the bench between the doors, hands held out"""
+    S_=1.02;A=np.array([[S_,0,CKX-S_*1375],[0,S_,DY1+185-S_*1050]]);tt=rot((1375,900),.45*n_(T,1.1));P=lambda c,b:b[0]@np.array(c,float)+b[1];br=rot((1375,560),.2*n_(T,1.4),P((1375,560-2.5*n_(T,1.6)),tt));h=rot((1375,300),1.*n_(T,.9)+1.5*ez(T,20.8,.8)-3.6*ez(T,24.15,.45)+look,P((1375,300),br));j=.7*math.sin(T*27)*(.5+.5*math.sin(T*1.3))
+    al=rot((1290,340),1.2*n_(T,1.2)+.4*j,P((1290,340),br));fl=rot((1235,455),2.*n_(T,1.2)+j,P((1235,455),al));ar=rot((1465,340),-1.2*n_(T,1.2)-.4*j,P((1465,340),br));fr=rot((1518,455),-2.*n_(T,1.2)-j,P((1518,455),ar))
+    q=BFS.draw([ID_,tt,br,h,al,fl,ar,fr],np.c_[M[:,:2]@A[:,:2],M[:,:2]@A[:,2]+M[:,2]]);f=M@np.array([CKX,DY1+185,1.]);m=np.zeros((H,W),np.uint8);cv2.ellipse(m,(int(f[0]+14),int(f[1]-6)),(int(270*M[0,0]),int(24*M[0,0])),0,0,360,105,-1,cv2.LINE_AA);d=cv2.multiply(d,cv2.merge([255-cv2.GaussianBlur(m,(0,0),2)]*3),scale=1/255.)
+    return wsh(d,q,34,12,sh)
 def g7(t):
     """the door flies open. they don't ask"""
-    T=t+14.2;o=ez(t,.18,.20)+.05*bit(t,.36,.06,.02,.12);k=ez(t,-.3,3);cam=(DXM-190+20*k,DY0+330,.98+.05*k);d,M=eview(cam,(4,0),min(1.04,o),dark=.92);S=lambda x,y:M@np.array([x,y,1.])
+    T=t+14.2;o=ez(t,.18,.20)+.05*bit(t,.36,.06,.02,.12);k=ez(t,-.3,3);cam=(DXM-190+20*k,DY0+330,.98+.05*k);d,M=eview(cam,(4,0),min(1.04,o),dark=.92);d=onbench(d,T,M,3.*ez(t,.35,.3));S=lambda x,y:M@np.array([x,y,1.])
     L_=[]
     for p,ax,t0,x1,sg,ph in((MLq,1540,.42,DXM-760,1.10,0),(MLp,950,.72,DXM-150,1.02,1.3)):
         u=ez(t,t0,1.15)
@@ -135,7 +152,7 @@ def g9(t):
     def folk(a):
         # already inside the doorway: smaller and in the shade, seen between the leaves
         u=cl((t-.95)/.85);W2=person_big(a,u) 
-    d,M=eview(cam,(4,0),max(op,0),folk if .95<=t<1.9 and op>0 else None,dark=.92) if op>0 else eview(cam,(4,0),0,None,dark=.92);S=lambda x,y:M@np.array([x,y,1.]);u=t/.95
+    d,M=eview(cam,(4,0),max(op,0),folk if .95<=t<1.9 and op>0 else None,dark=.92) if op>0 else eview(cam,(4,0),0,None,dark=.92);d=onbench(d,T,M,3.-1.5*ez(t,1.8,.3));S=lambda x,y:M@np.array([x,y,1.]);u=t/.95
     if t<.95:
         x=mx(DXM-760,DXM-10,ez(u,-.35,1.35));s=mx(1.06,.70,ez(u,-.1,1.05));y=mx(DY1+420,DY1+20,ez(u,-.1,1.05));st=math.sin(T*6.6);sx,sy=S(x,y);q=person(NAp,1390,1010,sx,sy-11*abs(st)*s,s,1.*math.sin(T*3.3));a=ez(u,.62,.35)
         if a>0:c=q.copy();x0,x1=S(DX0+4,0)[0],S(DX1-4,0)[0];c[:,int(mx(W,x1,min(1,a*1.6))):]=0;c[:,:max(0,int(mx(0,x0,ez(u,.80,.2))))]=0;q=c;q=cv2.convertScaleAbs(q,alpha=1);q[...,:3]=cv2.convertScaleAbs(q[...,:3],alpha=1-.20*a)
@@ -146,13 +163,15 @@ def person_big(a,u):
     s=mx(.70,.52,u);x=mx(DXM-10,DXM+50,u);y=mx(DY1+20,DY1-70,u);M=np.float64([[s,0,x-1390*s],[0,s,y-1010*s]]);x0,y0,x1,y1=int(DX0),int(DY0),int(DX1),int(DY1);M[:,2]-=[x0,y0];q=cv2.warpAffine(NAp,M,(x1-x0,y1-y0),flags=cv2.INTER_AREA);q[...,:3]=cv2.convertScaleAbs(q[...,:3],alpha=.80-.22*u);R=a[y0:y1,x0:x1];R[:]=over(R,q)
 # ---------------------------------------------------------------- 6  left standing on the bench
 def g10(t):
-    T=t+20.2;k=ez(t,.2,6.);d,M=eview((CKX+20,CKY+700-10*k,.62+.10*k),(4,0),dark=mx(.90,.74,k));S_=1.02;A=np.array([[S_,0,CKX-S_*1375],[0,S_,DY1+185-S_*1050]]);tt=rot((1375,900),.45*n_(T,1.1));P=lambda c,b:b[0]@np.array(c,float)+b[1];br=rot((1375,560),.2*n_(T,1.4),P((1375,560-2.5*n_(T,1.6)),tt));h=rot((1375,300),1.*n_(T,.9)+1.5*ez(T,20.8,.8)-2.8*ez(T,23.3,.5),P((1375,300),br));j=.7*math.sin(T*27)*(.5+.5*math.sin(T*1.3))
-    al=rot((1290,340),1.2*n_(T,1.2)+.4*j,P((1290,340),br));fl=rot((1235,455),2.*n_(T,1.2)+j,P((1235,455),al));ar=rot((1465,340),-1.2*n_(T,1.2)-.4*j,P((1465,340),br));fr=rot((1518,455),-2.*n_(T,1.2)-j,P((1518,455),ar))
-    q=BFS.draw([ID_,tt,br,h,al,fl,ar,fr],np.c_[M[:,:2]@A[:,:2],M[:,:2]@A[:,2]+M[:,2]]);f=M@np.array([CKX,DY1+185,1.]);m=np.zeros((H,W),np.uint8);cv2.ellipse(m,(int(f[0]+14),int(f[1]-6)),(int(270*M[0,0]),int(24*M[0,0])),0,0,360,105,-1,cv2.LINE_AA);d=cv2.multiply(d,cv2.merge([255-cv2.GaussianBlur(m,(0,0),2)]*3),scale=1/255.)
-    return finish(motes(wsh(d,q,34,12,.20),T,.3,14,35),t)
+    """left standing. the clock says how long"""
+    T=t+20.2;k=ez(t,.2,7.);w=ez(t,2.15,1.0);cam=(CKX+20,CKY+690-10*k,.62+.09*k)
+    if w<1:d,M=eview(cam,(4,0),dark=.90)
+    if w>0:
+        e,M=eview(cam,(4,50),dark=.70);d=e if w>=1 else cv2.addWeighted(e,w,d,1-w,0)
+    d=onbench(d,T,M);return finish(motes(d,T,.3,14,35),t)
 def g11(t):
     T=t+24.9;k=ez(t,.0,5.5);d,M=eview((CKX+10,CKY+640,1.10+.10*k),(4,0),dark=mx(.78,.60,k));s=1.50+.12*k;q=hands_(np.zeros((H,W,3),np.uint8),T,sc_(s,975,400,960,520),1.,bl=(25.35,28.35),sh=.5);d=hands_(d,T,sc_(s,975,400,960,520),1.,bl=(25.35,28.35),sh=.5);return finish(motes(d,T,.25,12,35),t,ez(t,4.15,.5))
-S6B=[(0,1.75,g1),(1.75,1.8,g2),(3.55,2.1,g3),(5.65,3.0,g4),(8.65,1.05,g5),(9.7,4.5,g6),(14.2,2.2,g7),(16.4,1.6,g8),(18.,2.2,g9),(20.2,4.7,g10),(24.9,4.7,g11)]
+S6B=[(0,1.75,g1),(1.75,1.8,g2),(3.55,2.1,g3),(5.65,3.0,g4),(8.65,.75,g5),(9.4,1.15,g5b),(10.55,5.95,g6),(16.5,2.2,g7),(18.7,1.6,g8),(20.3,2.2,g9),(22.5,5.7,g10),(28.2,4.7,g11)]
 def frame(T):
     for a,n,f in S6B:
         if T<a+n-1e-6:return f(T-a)
