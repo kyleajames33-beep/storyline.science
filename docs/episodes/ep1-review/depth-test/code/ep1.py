@@ -45,6 +45,9 @@ L=[('nurse','a',0.05,2.29,1.14),('nurse','a',2.43,3.54,3.61),('anna','a',3.26,4.
    ('semm','a',0.12,2.26,66.80),('anna','a',12.02,13.46,69.31),('semm','a',3.17,5.07,71.11),('anna','a',14.55,15.98,73.53),('semm','a',6.10,8.24,75.54),('semm','a',8.23,10.46,77.89)]
 SW=dict(nurse=.05,anna=.05)
 _E={}
+def bit(T,a,up,hold,dn=.3):
+    """a small move and back: starts at a, up over up, holds, down over dn"""
+    return ez(T,a,up)*(1-ez(T,a+up+hold,dn))
 def said1(w,T):
     q=lambda x:min(1,max(0,x));e=lambda x:x*x*(3-2*x)
     return max([e(q((T-t+.05)/.3))*(1-e(q((T-t-b+a+.1)/.35))) for v,k,a,b,t in L if v==w and t-.1<T<t+b-a+.4] or [0])
@@ -113,7 +116,7 @@ def s2(t0,k0=0.):
     return f
 # ------------------------------------------------ 3  Door One
 def s3(t):
-    k=ez(t,-.2,2.9);cam=(mx(.3,-1.45,k),mx(-.05,-.35,k),mx(5.2,11.0,k),1.,960,mx(610,560,k));d=HALL.draw(cam,b=.7,dark=.90-.16*k);d=motes(d,t+11,.4,18,5);return finish(d,t)
+    k=ez(t,-.2,2.9);cam=(mx(.3,-1.45,k),mx(-.05,-.35,k),mx(5.2,11.0,k),1.,960,mx(610,560,k));d=HALL.draw(cam,b=0,dark=.90-.16*k);d=motes(d,t+11,.4,18,5);return finish(d,t)
 # ------------------------------------------------ 4  a door opens where there is no door
 WALL=cv2.imread(CUT+'bg-ward-bedside.png')
 _a,_b_,_c_,_d_=1400,1800,2290,2710;_p2=WALL[_a:_b_,_c_-560:_d_-560].copy();_w=np.zeros((_b_-_a,_d_-_c_),np.float32);_w[24:-8,24:-24]=1;_w=cv2.GaussianBlur(_w,(0,0),8)[...,None];WALL[_a:_b_,_c_:_d_]=(WALL[_a:_b_,_c_:_d_]*(1-_w)+_p2*_w).astype(np.uint8)
@@ -148,19 +151,19 @@ def s4(t):
     d=motes(d,T,.5,26,7);return finish(d,t)
 # ------------------------------------------------ 5  Mate explains the doors
 def s6(t):
-    T=t+19.4;k=ez(T,25.05,1.6);p=ez(t,0,6)*(1-k)+ez(T,26.2,4)*k*.8;cam=(mx(-1.52,.02,k),-.32,11.05+.45*p-.35*math.sin(k*math.pi),1.,960,548);d=HALL.draw(cam,b=.7,dark=mx(.70,.98,k));d=motes(d,T,.4,18,5)
+    T=t+19.4;k=ez(T,25.05,1.6);p=ez(t,0,6)*(1-k)+ez(T,26.2,4)*k*.8;cam=(mx(-1.52,.02,k),-.32,11.05+.45*p-.35*math.sin(k*math.pi),1.,960,548);d=HALL.draw(cam,b=0,dark=mx(.70,.98,k));d=motes(d,T,.4,18,5)
     if k<1:d=cv2.convertScaleAbs(d,alpha=1-.0*k)
     return finish(d,t)
 def s7(t):
     T=t+29.7;k=ez(t,-.3,6.2);z=1.34+.16*k;d=wall(z,900,520,2.6,.80);s=1.42+.10*k;fx,fy=1040,1420+60*k;m=[None,'deschew'][int(T*3.3)%2] if T<36.0 else None;d=pod(d,fx,fy,s,1,True,T,[m,blink('des',T,(31.3,33.6,35.4))],Tw=podT(T,chew=1));d=glow(d,fx+20,fy-560*s,900,.20,(120,205,255));d=motes(d,T,.5,26,7);return finish(d,t)
 # ------------------------------------------------ 6  title
 def s8(t):
-    k=ez(t,-.3,5);cam=(-.55,-.30,9.3+.8*k,1.,960,590);d=HALL.draw(cam,b=1.6*ez(t,.1,.6),dark=.90-.38*ez(t,.05,.7));a=ez(t,.35,.6);d=label(d,TX['t0'],960,470,a);d=label(d,TX['t1'],960,604,a);d=label(d,TX['t2'],960,746,ez(t,.75,.6));return finish(d,t)
+    k=ez(t,-.3,5);cam=(-.55,-.30,9.3+.8*k,1.,960,590);d=HALL.draw(cam,b=0,dark=.90-.38*ez(t,.05,.7));a=ez(t,.35,.6);d=label(d,TX['t0'],960,470,a);d=label(d,TX['t1'],960,604,a);d=label(d,TX['t2'],960,746,ez(t,.75,.6));return finish(d,t)
 # ------------------------------------------------ 7  the crew. the door goes
 def crew(d,T,s,x,y,arm=0,des=0,jay=0,mat=0,bl=((),(),())):
     M=np.array([[s,0,x],[0,s,y]],float)
-    st=lambda d,q:settle(d,q,yf=y+1064*s,wall=(95*s,-150*s,.93,.24,5*s+1),floor=(.55,.10,.32,4*s+1))
-    im=CR.im([mouth('des',T),'desright' if 41.75<T<44.95 else None,mouth('jay',T),mouth('mate',T),blink('des',T,bl[0]),blink('jay',T,bl[1]),blink('mate',T,bl[2])]);n=lambda f,p=0:math.sin(T*f+p)
+    st=lambda d,q:settle(d,q,yf=y+1064*s,wall=None,floor=(.55,.10,.36,3*s+1))
+    im=CR.im([mouth('des',T),'desright' if 40.4<T<44.95 else None,mouth('jay',T),mouth('mate',T),blink('des',T,bl[0]),blink('jay',T,bl[1]),blink('mate',T,bl[2])]);n=lambda f,p=0:math.sin(T*f+p)
     def big(S,b,extra):return over(d,S.draw(b,M,im))
     td=rot((330,730),.6*n(1.7));hd=rot((325,380),1.5*n(1.1)+des,td[0]@np.array([325,380])+td[1]);d=st(d,CD.draw([ID_,td,hd,rot((420,640),1.2*n(1.7,.6)-6*arm*0,td[0]@np.array([420,640])+td[1]),ID_,hd],M,im))
     tj=rot((975,770),.6*n(1.5,1));hj=rot((990,380),1.4*n(1.2,2)+jay,tj[0]@np.array([990,380])+tj[1]);d=st(d,CJ.draw([ID_,tj,hj,hj,tj],M,im))
@@ -279,7 +282,7 @@ def s10(t):
 # ------------------------------------------------ 9  down on the floor with her
 def s11(t):
     T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=0,dark=.88);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
-    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn*said1('semm',T))-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));TA=rot((1560,1010),.5*n(2.1,1));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn*said1('anna',T))-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
+    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn*said1('semm',T))-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));ct=bit(T,71.6,.5,.9,.8);TA=rot((1560,1010),1.1*n(2.1,1)+2.6*ct+.5*ct*math.sin(T*13),(1560,1010-4*n(2.1,.3)-7*ct));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn*said1('anna',T))-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
     im=SA.im([an,se,'annasoft' if T>73.43 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=settle(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im),yf=1130,wall=(130,26,1.02,.34,5),wallx=(M@np.array([1240,500,1]))[0]);d=motes(d,T,.45,22,3);return finish(d,t)
 SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(11.5,2.4,s3),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,15.6,s11)];END=81.6
 _b2=s2(17.8,.2)

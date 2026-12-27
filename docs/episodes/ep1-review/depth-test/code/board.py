@@ -58,6 +58,6 @@ def paper():
     return np.dstack([np.clip(c,0,255).astype(np.uint8),np.maximum(m,ink)])
 PX,PY=int(FR+30+CW*7+2),FR+30    # where the sheet sits on the board
 if __name__=='__main__':
-    b=make();p=paper();W=cv2.imread(CUT+'bg-office.png')[360:1650,1020:3010];W=cv2.resize(W,None,fx=2.25,fy=2.25,interpolation=cv2.INTER_CUBIC);x,y=(W.shape[1]-BW)//2,335;W[1840:,2478:]=W[1840:,:2000][:,::-1]
+    b=make();p=paper();W=cv2.imread(CUT+'bg-office-noclock.png')[360:1650,1020:3010];W=cv2.resize(W,None,fx=2.25,fy=2.25,interpolation=cv2.INTER_CUBIC);x,y=(W.shape[1]-BW)//2,335;W[1840:,2478:]=W[1840:,:2000][:,::-1]
     sh=np.zeros(W.shape[:2],np.uint8);cv2.rectangle(sh,(x-10,y+20),(x+BW+34,y+BH+60),255,-1);W=(W*(1-.55*cv2.GaussianBlur(sh,(0,0),22)[...,None]/255.)).astype(np.uint8);W[y:y+BH,x:x+BW]=b;cv2.imwrite(CUT+'wallboard.png',W);cv2.imwrite(CUT+'sheet.png',p);print(W.shape,x,y,PX,PY)
     o=W.copy();q=o[y+PY:y+PY+p.shape[0],x+PX:x+PX+p.shape[1]];a=p[...,3:]/255.;q[:]=q*(1-a)+p[...,:3]*a;cv2.imwrite('/tmp/b.jpg',np.hstack([cv2.resize(W,(1100,int(1100*W.shape[0]/W.shape[1]))),cv2.resize(o,(1100,int(1100*W.shape[0]/W.shape[1])))]))

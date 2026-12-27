@@ -131,7 +131,7 @@ def c5(t,z=1.,zx=960,zy=540):
     if T<_DIP and z==1:   # standing, sizing it up
         q=.42*max(0.,(T-_DIP+.34)/.34)**2;up=1.*n(1.6)-2.5*bit(T,44.0,.25,.35,.2);MJs=M@np.array([[1,0,95],[0,1,70],[0,0,1.]]);im2=OG.im([pick(T,[(43.6,None),(44.45,'jaylow')]),blink('jay',T,(44.38,))]);tj=rot((430,900),13*q,(430+26*q,900+215*q));hj=rot((455,455),up+3*ez(T,44.42,.25)+7*q,tj[0]@np.array([455,455.])+tj[1]);J=OJ.draw([tj,tj,hj,tj,tj],MJs,im2);yb=int(round(M[1,0]*0+M[1,1]*948+M[1,2]));J[max(0,yb):]=0;d=over(d,J)
     else:
-        u=T-_DIP;ov=math.exp(-u*7)*math.cos(u*15);cl_=1 if z>1 and zx<1000 else 0;t2=rot((480,948),.35*n(1.7)-2.2*ov*(1-cl_),(480+6*cl_,948+23*cl_));sq=bit(T,45.45,.35,.3,.35)-.8*bit(T,46.2,.3,.2,.3);h2=rot((640,820),.7*n(1.5)+1.8*sq-3*ov+1.1*math.sin(T*2.7)*said('jay',T),t2[0]@np.array([640,820.])+t2[1]);d=over(d,MJ.draw([t2,h2,t2],M,im))
+        u=T-_DIP;ov=math.exp(-u*7)*math.cos(u*15);cl_=1 if z>1 and zx<1000 else 0;t2=rot((480,948),.35*n(1.7)-2.2*ov*(1-cl_),(480+6*cl_,948+23*cl_));sq=bit(T,45.45,.35,.3,.35)-.8*bit(T,46.2,.3,.2,.3);h2=rot((640,820),.7*n(1.5)+1.8*sq-3*ov+1.1*math.sin(T*2.7)*said('jay',T),t2[0]@np.array([640,820.])+t2[1]);dk=(1-ez(t,1.32,.30)) if z>1 and zx>1000 else 0;MD=M@np.array([[1,0,-60*dk],[0,1,-330*dk],[0,0,1.]]);d=over(d,MJ.draw([t2,h2,t2],MD,im))
     d=over(d,cv2.warpAffine(MTp,M,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_LINEAR));d=motes(d,T,.4,18,9);return finish(d,t)
 _MP=[(1395.5,280,6.6,6.8),(1458.5,278,6.9,7.8)];_LID=[((1382.5,273),(1415,266.5)),((1446,266),(1491.5,274.5))];_WIDE=lambda q:[('up',1396,233,44,17,7*q),('up',1472,228,56,24,7*q)]
 for _n,_a,_b,_q in(('semmdes',(7,18),0,0),('semmkid',(-2,-2),(3.5,4),0),('semmtop',(0,1),(-3,-3),1.),('semmfloor',(2,6),(4,5),0),('semmsee',(-2,-2),(1,1),1.),('semmus',(5,12),(0,0),.6),('semmah',(-2,-1),(1,1),.7)):
@@ -183,7 +183,14 @@ aw=lambda T:['jayaway','semmaway','desaway'] if T>31.35 else []
 _oc3,_oc4,_oc6=c3,c4,c6
 exec(open('/home/claude/w/ep1d/newbits.py').read())
 H_3=[lambda d,T,M:trio(d,T,M@np.array([[1,0,-46],[0,1,0],[0,0,1.]]),((41.95,),(),()),'j',jay=2*bit(T,41.9,.2,1.2)),lambda d,T,M:showme(d,T,M,(42.6,)),lambda d,T,M:hands3(d,T,M@np.array([[1,0,60],[0,1,0],[0,0,1.]]),BLH,'d',ds=1-.6*ez(T,41.6,.6),bitey=-6)]
-def c6(t):return phone(t-2.4) if 2.4<=t<3.9 else _oc6(t)
+_bgc=write(cv2.imread(CUT+'bg-office.png'),ITEMS,1475,518,107,86);cv2.imwrite(CUT+'bg-officeC.png',_bgc);OFC=Room('officeC',(1018,553),-1.61,1.546,1.365,4.06)
+def c6(t):
+    global OFB
+    if 2.4<=t<3.9:return phone(t-2.4)
+    f=_oc6(t)
+    if t<1.75:
+        k_=OFB;OFB=OFC;g=_oc6(t);OFB=k_;u=min(1,max(0,(t-.42)/1.2));x=int(430+1050*u);f=np.hstack([f[:,:x],g[:,x:]])
+    return f
 S3=[(0,3.6,c1),(3.6,1.9,office(3.6,1.22,960,455,4,A0)),(5.5,5.9,office(5.5,1.,960,540,7.,A_)),(11.4,4.6,office(11.4,1.55,1225,400,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
     (36.65,2.55,c2h(36.65,1.92,470,470,'j',3,X=930,jy=lambda T:ez(T,36.72,.5),rise=lambda T:.34*(1-ez(T,36.62,.34)))),
     (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,1.3,slide),(45.,1.8,lambda t:c5(t+1.3,1.72,1245,455)),(46.8,2.,lambda t:c5(t+3.1,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]

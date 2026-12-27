@@ -24,7 +24,9 @@ OGc=Cast('office3',CO,dict(jay=((410,415,118,98),(488,447),14)),dict(jay=[(451,3
 CRc=Cast('crew3',CO,dict(mate=((1540,290,110,80),(1605,330),13)),dict(mate=[(1563,282,38,40,1500,300),(1629,258,35,39,1500,300)]))
 n_=lambda T,f,p=0:math.sin(T*f+p);tk=lambda w,T:1.3*math.sin(T*2.7)*said(w,T)
 def mroom(T,cam,b,dark=.86):
-    d=MORG.draw(cam,b=b,dark=dark);x,y=MORG.P((1118-1215)/1300*5.2,(272-597)/1300*5.2,5.2,cam);s=MORG.k(5.2,cam)/250;d=glow(d,x,y,300*s,.20*flick(T),(100,180,255));x,y=MORG.P(-.24,-1.05,11.4,cam);return glow(d,x,y,150*MORG.k(11.4,cam)/112,.12,(235,215,170))
+    # clean ink shows every bend in the vault: most of a sideways move is a slide of the picture, not a step through the room
+    x_,y_,z_,q_,px_,py_=cam;f_=.38;px_=px_-(1-f_)*x_*MORG.k(6.5,cam);cam=(f_*x_,.5*y_,.5*z_,q_*(1.035+.075*z_),px_,py_)
+    d=MORG.draw(cam,b=0,dark=min(1.,dark+.06));x,y=MORG.P((1118-1215)/1300*5.2,(272-597)/1300*5.2,5.2,cam);s=MORG.k(5.2,cam)/250;d=glow(d,x,y,300*s,.20*flick(T),(100,180,255));x,y=MORG.P(-.24,-1.05,11.4,cam);return glow(d,x,y,150*MORG.k(11.4,cam)/112,.12,(235,215,170))
 def std(d,T,S,im,M,torso,neck,head=0,t0=.5,arms=()):
     t=rot(torso,t0*n_(T,1.5));h=rot(neck,1.0*n_(T,1.1)+head,t[0]@np.array(neck,float)+t[1]);return over(d,S.draw([ID_,t,h]+[({'h':h,'t':t}[a] if isinstance(a,str) else a(t)) for a in arms],M,im)),t,h
 def sand(d,T,M,who='dj',bl=((),()),turn=0,head=0):
