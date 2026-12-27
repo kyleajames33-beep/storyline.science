@@ -238,3 +238,5 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Proposed (Claude):** Episode 1 version 18, "The Best Doctor in Vienna" (`docs/episodes/ep1-review/script-v18.md`), and `docs/episodes/season-fixes-proposed.md`. Not recorded. Waiting on Kyle.
 - **Fixed (Claude):** Episode 2 v7, scene 9: the notebook mixed up who drank the water with who died. Columns are now drank it / didn't, with a cross for dead and a tick for living. No spoken lines changed.
 - **Asked for (Kyle):** ChatGPT to check the new Episode 1 script. Its review and what we changed: `docs/episodes/ep1-review/chatgpt-review-2.md`. Script updated; still waiting on Kyle's yes to record.
+- **Approved (Kyle, 12:01 pm):** fix the three faults in the Episode 2 opening, then record and animate about the first minute of Episode 1 as a test.
+- **Done (Claude):** `docs/episodes/ep2-review/depth-test/new-opening-v3.mp4` and `docs/episodes/ep1-review/depth-test/ep1-first-minute.mp4` (script v18, scene 1 and part of scene 2). Waiting on Kyle.

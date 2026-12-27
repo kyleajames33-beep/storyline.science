@@ -79,7 +79,7 @@ EY_O=[(981,253,15,17),(1054,253,16,17)];OB={n:_ob(n,.16) for n in('offer','offer
 def a4(t):
     k=ez(t,0,3.);cam=(.35-.25*k,0,2.2+.5*k,1.12,1010,560);d=ST.draw(cam,b=3.5,dark=.80);d=ST.drawLamp(d,cam,t,b=3);d=fog(d,t,.35,640);op=MO(t+.15);q='offer' if op<.25 else('offer-half' if op<.6 else 'offer-ah')
     if 1.95<t<2.07:q='shut'
-    d=put(d,PUMPN,130,510,880-10*k,1190,1.62,b=1.5);r=ez(t,.05,.34);o=ez(t,.36,.22);b=ez(t,1.28,.5);th=-30+36*r-12*o-20*b;ph=-34+44*r-10*o-26*b;lean=2.2*r-2.2*b;B=pl(1150,1080,1330-20*k,1130,1.10+.02*k);T0=[rot((1050,1080),-lean),rot((1060,480),-lean-3*r+2.5*ez(t,1.35,.3)*(1-ez(t,1.75,.3)),None)]
+    d=put(d,PUMPN,130,510,880-10*k,1190,1.62,b=1.5);r=.58+.42*ez(t,.0,.40);o=ez(t,.36,.22);b=ez(t,1.28,.5);th=-30+36*r-12*o-11*b;ph=-34+44*r-10*o-12*b;lean=2.2*r-2.2*b;B=pl(1150,1080,1330-20*k,1130,1.10+.02*k);T0=[rot((1050,1080),-lean),rot((1060,480),-lean-3*r+2.5*ez(t,1.35,.3)*(1-ez(t,1.75,.3)),None)]
     d=over(d,OBS.draw(T0,B,OB[q]));S2=T0[0][0]@OS+T0[0][1];R=lambda v,a:np.array([math.cos(math.radians(a))*v[0]-math.sin(math.radians(a))*v[1],math.sin(math.radians(a))*v[0]+math.cos(math.radians(a))*v[1]]);E=S2+R(OE-OS,th);Wp=E+R(OW-OE,th+ph);Tp_=Wp+R(OT-OW,th+ph*1.15);d=over(d,OA.draw([aff(OS,OE,S2,E),aff(OE,OW,E,Wp),aff(OW,OT,Wp,Tp_),T0[0]],B))
     nod=ez(t,1.42,.16)*(1-ez(t,1.64,.3));d=put(d,sp('desback',side=1,k=.75,amb=(.50,.38,.33),rim=1.3),540,1080,300-40*k,1250+20*nod,1.42+.04*k,rot=.014*math.sin(t*1.2)+.04*nod,b=3.2);return finish(d,t)
 # ------------------------------------------------------------------ E  strolling home
