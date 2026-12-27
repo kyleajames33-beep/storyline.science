@@ -100,8 +100,8 @@ class Spring:
 _W=dict(hip=(5.5,.8),sx=(5.5,.8),lean=(6.5,.7),drop=(8.,.6),shr=(10.,.6),tilt=(8.5,.62),yaw=(10.,.72),pitch=(9.,.62),brow=(15.,.7),hx=(8.,.7),hy=(8.,.6))
 class Act:
     """keys: [(time, {what: value})]. arms are far0..far3 (upper, fore, hand, foreshortening) and near0.. ; the fore arm trails the upper arm and the hand trails both"""
-    def __init__(s,keys,T0,T1):
-        cur={**{k:v for k,v in REST.items() if not isinstance(v,(tuple,str))},**{f'{a}{i}':REST[a][i] for a in('far','near') for i in range(4)}};tr={k:[(T0-1,v)] for k,v in cur.items()};s.h=dict(fh=[(T0-1,'rest')],nh=[(T0-1,'rest')])
+    def __init__(s,keys,T0,T1,rest=None):
+        REST=rest or globals()['REST'];cur={**{k:v for k,v in REST.items() if not isinstance(v,(tuple,str))},**{f'{a}{i}':REST[a][i] for a in('far','near') for i in range(4)}};tr={k:[(T0-1,v)] for k,v in cur.items()};s.h=dict(fh=[(T0-1,'rest')],nh=[(T0-1,'rest')])
         for t,d in keys:
             for k,v in d.items():
                 if k in s.h:s.h[k].append((t,v))
