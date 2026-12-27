@@ -178,49 +178,98 @@ def towel(im):
 _st=towel(_sm);SMg=grade(_st,**SG);SMb=pmul(grade(shut(_st,[(597,338,36,26,560,330),(686,340,24,26,640,330)],lw=6),**SG));SMs=Skin(SMg,[((520,1500),(520,680)),((540,540),(620,180)),((420,900),(740,960)),((760,960),(890,1000)),((800,1080),(840,1180))],sig=70,step=30)
 _ed=np.zeros((H,W),np.uint8);cv2.fillPoly(_ed,[np.array([(-400,1000),(330,905),(420,900),(620,905),(1270,928),(1690,940),(1760,930),(2320,1010),(2320,1400),(-400,1400)],np.int32)],255,cv2.LINE_AA)
 _sf=rd('semm-front');SFg=grade(_sf,**SG);SFb=pmul(grade(shut(_sf,[(961,242,24,17,1000,235),(1040,241,21,16,1000,235)]),**SG));SFs=Skin(SFg,[((985,1075),(985,860)),((985,800),(985,440)),((985,370),(975,120)),((860,640),(1030,620)),((1200,640),(1110,560)),((780,560),(1200,560))],sig=60,step=24)
-# the climb: four drawn poses. A = one knee up, B = that foot planted in front. feet stay where they land
-_cs=rd('semm-climb')
-def _fig(a,b):o=np.zeros_like(_cs);o[:,a:b]=_cs[:,a:b];return o
-def _swaplegs(im,cx,y=640,f=7):
-    """the other foot in front: same body, legs mirrored below the waistcoat"""
-    h,w=im.shape[:2];m=cv2.warpAffine(im,np.float32([[-1,0,2*cx],[0,1,0]]),(w,h));k=np.clip((np.arange(h)-y)/f+.5,0,1)[:,None,None];return(im*(1-k)+m*k).astype(np.uint8)
-_A0,_B0,_A1=_fig(60,520),_fig(530,960),_fig(970,1400)
-# (drawing, middle of the body, planted foot x, lifted leg bone, lifted side)
-CSG=dict(fit=dict(SG['fit'],width=28,solid=141));CLg={k:pmul(grade(v,**CSG)) for k,v in dict(A0=_A0,B0=_B0,A1=_A1,B1=_swaplegs(_B0,748)).items()}
-CLc=dict(A0=(296,342),B0=(748,668),A1=(1186,1138),B1=(748,828))   # 0: the leg on the left of the picture is the one stepping
-CLs={'A0':Skin(CLg['A0'],[((300,560),(300,150)),((345,640),(340,1000)),((205,640),(205,840)),((440,520),(430,740)),((130,560),(130,720))],sig=38,step=18),'A1':Skin(CLg['A1'],[((1190,560),(1190,150)),((1140,640),(1135,1000)),((1268,640),(1268,840)),((1040,520),(1050,740)),((1350,560),(1350,720))],sig=38,step=18)}
-# where each foot lands: y on the painting, size. first the landing, then the treads two at a time, then the floor at the top
-FEET=[(806,.186),(832,.215),(866,.255),(891,.318),(928,.415),(966,.560),(1016,.660),(1087,.785),(1165,.930),(1262,1.105),(1370,1.300)]
-SD=.285;T0=.10
-def _spot(n,cam):
-    """planted foot n on screen, the size there, and the middle of the body"""
-    y,z=FEET[n];x=1190-110*((z-.186)/1.114)**.8;Z=1300./(y-650);px,py=STAIR.P((x-1205)/1300*Z,1.,Z,cam);sz=z*STAIR.k(Z,cam)/(1300/Z);return px+(-46 if n%2 else 46)*sz,py,sz,px
+# the climb. six drawn leg positions to a step, held on twos: plant, peel, pass, high, toe up, reach. the top half is one drawing with its own life
+_c1,_c2=rd('semm-climb'),rd('semm-climb2');LW=600
+def _leg(src,cx,off,mir):
+    """from the waist down, body centred on 300. off: how much lower the hips are in that drawing"""
+    o=np.zeros((1080,LW,4),np.uint8);a=cx-300;x0=max(0,a);x1=min(1920,a+LW);o[:,x0-a:x1-a]=src[:,x0:x1];n,lab,st,ce=cv2.connectedComponentsWithStats((o[...,3]>20).astype(np.uint8));k=lab[600,300] if lab[600,300] else 1+np.argmax(st[1:,4]);o[lab!=k]=0
+    if mir:o=cv2.warpAffine(o,np.float32([[-1,0,600],[0,1,0]]),(LW,1080))
+    r=np.clip((np.arange(1080)-(588+off))/6+.5,0,1)[:,None];o[...,3]=(o[...,3]*r).astype(np.uint8);return o
+_PO={'plant':(_c1,748,23,0),'peel':(_c2,296,0,0),'pass':(_c2,748,23,0),'high':(_c2,1186,0,1),'toe':(_c1,296,0,0),'reach':(_c2,1630,23,1)}   # all with the leg on the left of the picture as the moving one
+_FX=dict(plant=220,peel=346,**{'pass':352},high=352,toe=346,reach=360)   # the foot that carries him
+CSG=dict(fit=dict(SG['fit'],width=26,solid=141))
+def _cen(src,cx,mir):return _leg(src,cx,-560,mir)
+def _trous(o,off):
+    """only trousers and shoes, with their ink"""
+    b=o[...,:3].astype(int);B,G,R_=b[...,0],b[...,1],b[...,2];lum=(B+4*G+2*R_)//7;y=np.arange(1080)[:,None];on=(o[...,3]>120)&(y>566+off)
+    g=on&(lum>31)&~((R_-G>16)&(B-G>4))&~(R_-B>46);g=cv2.morphologyEx(g.astype(np.uint8),cv2.MORPH_OPEN,np.ones((3,3),np.uint8));n,lab,st,_=cv2.connectedComponentsWithStats(cv2.morphologyEx(g,cv2.MORPH_CLOSE,np.ones((9,9),np.uint8)));big=np.isin(lab,[q for q in range(1,n) if st[q,4]>1500]);k=cv2.dilate((big&(g>0)|big&on&(lum<=31)).astype(np.uint8),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11)));k=((k>0)&(o[...,3]>0)&(big|(lum<62))).astype(np.uint8)*255
+    k[802+off//2:]=255;k=cv2.GaussianBlur(k,(0,0),.7);r=o.copy();r[...,3]=cv2.min(o[...,3],k);return r
+_whole=_cen(_c2,296,0)
+_hole=_trous(_whole,0)[...,3]
+_coat=_whole.copy();_y=np.arange(1080)[:,None]
+_cut=cv2.dilate(_hole,np.ones((3,3),np.uint8));_cut[:578]=0;_lin=(_cut>60)&(_y<716);_coat[_cut>60]=0;_coat[_lin]=(62,30,60,255);_coat[780:]=0
+_top=_whole.copy();_top[...,3]=np.where((_cut>60)|(_y>566),0,_top[...,3]).astype(np.uint8)
+# the waistcoat's points and the hands stay in front of the trousers
+_ye=_whole[...,:3].astype(int);_v=((_ye[...,2]-_ye[...,0]>46)&(_y>540)&(_y<625)&(np.abs(np.arange(LW)-300)<115)).astype(np.uint8);_v=cv2.dilate(cv2.morphologyEx(_v,cv2.MORPH_CLOSE,np.ones((9,9),np.uint8)),np.ones((9,9),np.uint8));_top[...,3]=np.where((_v>0)&(_whole[...,3]>0),_whole[...,3],_top[...,3]);_cl=(_whole[...,:3].min(2)>150)&(_y>520)&(_y<580);_top[...,3]=np.where(cv2.dilate(_cl.astype(np.uint8),np.ones((9,9),np.uint8))>0,_whole[...,3],_top[...,3])
+_gw=grade(_whole,**CSG);_sh=_gw[...,:3].astype(np.float32)/np.maximum(1,_whole[...,:3])
+def _gr(im,ref):
+    g=grade(ref,**CSG);o=im.copy();k=np.minimum(1.2,g[...,:3].astype(np.float32)/np.maximum(1,ref[...,:3]));k[ref[...,3]==0]=(.84,.90,.93);o[...,:3]=np.clip(im[...,:3]*k,0,255).astype(np.uint8);return pmul(o)
+_crisp=lambda q:np.dstack([cv2.addWeighted(q[...,:3],1.45,cv2.GaussianBlur(q[...,:3],(0,0),1.3),-.45,0),q[...,3]])
+UPg,COg=_gr(_crisp(_top),_whole),_gr(_coat,_whole);UPb=_gr(_crisp(shut(_top,[(275,197,17,13,301,200),(331,198,17,13,301,200)])),_whole)
+from scipy.interpolate import PchipInterpolator as _Pc
+_flat=np.float32([.84,.90,.93]);_FL=np.float32([[-1,0,600],[0,1,0]])
+def _gl(p,mir):
+    s_,cx,o_,m=_PO[p];q=_trous(_cen(s_,cx,m),o_);q=q.copy();q[...,:3]=np.clip(q[...,:3]*_flat,0,255).astype(np.uint8);return cv2.warpAffine(q,_FL,(LW,1080)) if mir else q
+# joints measured on each drawing (hip, knee, ankle, sole). S: the leg that swings, C: the leg that carries. swinging leg on the left of the picture
+_m=lambda P:[(600-x,y) for x,y in P]
+_pl,_pr=[(240,640),(215,785),(238,945),(215,1015)],[(350,640),(358,790),(332,910),(360,975)]
+KEY=[(0.,'plant',1,_m(_pr),_m(_pl)),(.17,'peel',0,[(240,620),(220,765),(240,905),(225,990)],[(350,620),(340,780),(327,955),(358,1015)]),(.33,'pass',0,[(240,640),(212,765),(235,885),(215,965)],[(350,640),(348,790),(330,955),(358,1015)]),
+     (.50,'high',0,[(245,620),(205,660),(236,800),(212,885)],[(352,620),(345,790),(330,955),(362,1018)]),(.67,'toe',0,[(245,620),(205,650),(232,815),(210,870)],[(350,620),(340,780),(327,955),(358,1015)]),(.85,'reach',0,[(243,640),(228,785),(235,940),(215,985)],[(358,640),(352,790),(342,955),(368,1015)]),(1.,'plant',0,_pl,_pr)]
+def _kn(J):
+    """knee as (how far down, how far out) from the line hip to ankle; and the shoe's direction"""
+    h,k,a,t=[np.array(q,float) for q in J];d=a-h;l=np.hypot(*d);n=np.array([-d[1],d[0]])/l;return[(k-h)@d/l/l,(k-h)@n,*(a-t)]
+_F=[q[0] for q in KEY];_SW=_Pc(_F,np.array([_kn(q[3]) for q in KEY]));_CA=_Pc(_F,np.array([_kn(q[4]) for q in KEY]));_LIFT=_Pc(_F,[0,6,48,128,132,40,0])
+def _legskin(p,mir,S_,C_2):
+    o=_PO[p][2];g=[(a,b) for J in(S_,C_2) for a,b in((J[0],J[1]),(J[1],J[2]),(J[2],J[3]))];return Skin(_gl(p,mir),[((250,592+o),(350,592+o))]+g,sig=24,step=14)
+LEGS={}
+for _i,(_f0,_p,_mr,_sj,_cj) in enumerate(KEY):
+    LEGS[_i,0]=(_legskin(_p,_mr,_sj,_cj),_sj,_cj,_PO[_p][2]);LEGS[_i,1]=(_legskin(_p,1-_mr,_m(_sj),_m(_cj)),_m(_sj),_m(_cj),_PO[_p][2])
+def _seg(a,b,a2,b2,w=1.):
+    """carry the segment a-b onto a2-b2. it may get longer or shorter, its thickness is w"""
+    a,b,a2,b2=[np.array(q,float) for q in(a,b,a2,b2)];d,e=b-a,b2-a2;l,m=np.hypot(*d),np.hypot(*e);u,v=d/l,e/m;U=np.c_[u,[-u[1],u[0]]];V=np.c_[v,[-v[1],v[0]]];A=V@np.diag([m/l,w])@U.T;return A,a2-A@a
+UPs=Skin(UPg,[((300,640),(300,560)),((300,520),(300,330)),((300,250),(300,110)),((170,330),(150,470)),((175,505),(290,470)),((335,440),(345,520)),((455,480),(385,410)),((410,320),(450,440))],sig=42,step=18)
+COs=Skin(COg,[((300,560),(300,420)),((165,640),(120,770)),((440,640),(480,770)),((300,640),(300,720))],sig=46,step=20)
+FEET=[(832,.215),(866,.255),(891,.318),(928,.415),(966,.560),(1016,.660),(1087,.785),(1165,.930),(1262,1.105),(1370,1.300)]
+SD=.5;T0=-.06;NF=len(FEET)-1
+_FY,_FZ=_Pc(range(NF+1),[a for a,b in FEET]),_Pc(range(NF+1),np.log([b for a,b in FEET]))
+def ground(i,cam,side=0):
+    """the stairs at step number i, whole or in between: screen x, y and size there"""
+    i=min(max(i,0),NF);y,z=float(_FY(i)),float(np.exp(_FZ(i)));x=1190-110*(max(0,z-.186)/1.114)**.8;Z=1300./(y-650);px,py=STAIR.P((x-1205)/1300*Z,1.,Z,cam);sz=z*STAIR.k(Z,cam)/(1300/Z);return px+side*56*sz,py,sz
+def top_(M,off,T,w,rub,hd=0,still=1.,im=None):
+    """his top half on the matrix M. w: -1..1, which foot carries him. rub: the cloth"""
+    D=np.array([[1,0,0],[0,1,off]],float);A,b=M[:,:2],M[:,2];P=np.c_[A,A@D[:,2]+b];tw=1.9*w*still;br=1.5*math.sin(T*2.1);t=rot((300,600),tw,(300+3.5*w*still,600-.5*br));at_=lambda p:t[0]@np.array(p,float)+t[1];h=rot((300,265),-1.5*w*still+hd,at_((300,265)));sL=rot((175,320),tw+1.3*w*still,at_((175,320)));sR=rot((415,315),tw+1.3*w*still,at_((415,315)));r=rub
+    fl=rot((175,505),tw+2.4*r,at_((175+3*r,505)));cl=rot((335,440),tw+3.5*r,at_((335+6*r,440+4*r)));fr=rot((455,480),tw-2.6*r,at_((455-2*r,480)));return UPs.draw([ID_,t,h,sL,fl,cl,fr,sR],P,im)
+def _stack(M,off,T,w,legs,tp):
+    """coat behind, legs, then his top half. the tails follow a little late"""
+    P=np.c_[M[:,:2],M[:,:2]@np.array([0,off],float)+M[:,2]];l=math.sin(T*2*math.pi+.9);t=rot((300,600),1.9*w,(300+3.5*w,600));c=COs.draw([t,rot((175,600),4.*l+2*abs(w)),rot((430,600),4.*l-2*abs(w)),t],P)
+    for q in(legs,tp):c=cv2.add(cv2.multiply(c,cv2.merge([255-q[...,3]]*4),scale=1/255.),q)
+    return c
 def climb(t,cam):
-    """-> layer, foot line, size, and where it was put. the planted foot is pinned; the head travels on its own smooth path"""
-    N=len(FEET)-1;u=max(0,(t-T0)/SD);n=min(N,int(u)+1);f=u-int(u) if int(u)+1<=N else 1.
-    px,py,z,mid=_spot(n,cam);qx,qy,qz,qm=_spot(n-1,cam);end=n==N;nx,ny,nz,nm=_spot(min(n+1,N),cam);hd=lambda y,z:y-935*z;g_=f if not end else 0
-    hy=mx(hd(py,z),hd(ny,nz),g_)-(26*z*math.sin(g_*math.pi)**1.5 if not end else 0);hx=mx(mid,nm,g_)+(10 if n%2==0 else -10)*z*math.sin(g_*math.pi)
-    sz=mx(qz**.45*z**.55,z,min(1,f/.42)) if f<.42 or end else z*(nz/z)**(.40*(f-.42)/.58);
-    if end:sz=mx(qz**.45*z**.55,z,min(1,(u-N+1)/.42))
-    if f<.42 or end:
-        k='B0' if n%2 else 'B1';top=94;cx,fx=CLc[k];sy=(py-hy)/(1029-top);sh=(hx-px-(cx-fx)*sz)/879;M=np.array([[sz,-sh,px-fx*sz+sh*1029],[0,sy,py-1029*sy]],float);q=cv2.warpAffine(CLg[k],M,(W,H),flags=cv2.INTER_AREA)
-    else:
-        k='A1' if n%2 else 'A0';top=71;g=(f-.42)/.58;cx,fx=CLc[k];sy=(py-hy)/(1029-top);sh=(hx-px-(cx-fx)*sz)/879;M=np.array([[sz,-sh,px-fx*sz+sh*1029],[0,sy,py-1029*sy]],float);l=math.sin(min(1,.18+g*.86)*math.pi)**.7;leg=(np.eye(2),np.array([0.,62*(1-l)]));q=CLs[k].draw([ID_,ID_,leg,ID_,ID_],M)
-    return q,py,sz,M
+    """-> layer, foot line, size, matrix. feet pinned to the steps, everything between them moves on smooth curves, every frame"""
+    u=max(0.,(t-T0)/SD)
+    if u>NF-1:q=min(1,(u-NF+1)/2);u=NF-1+1-(1-q)**2
+    n=min(NF,int(u)+1);f=u-(n-1);e=max(0,u-(NF-1));b=u+.5 if e==0 else NF-.5+e-.5*e*e;gx,gy,S=ground(b,cam);sn=math.sin(math.pi*u)
+    HX=gx-13*S*sn;HY=gy-(1029-617+6)*S-15*S*(.5-.5*math.cos(2*math.pi*u));P=np.array([[S,0,HX-300*S],[0,S,HY-617*S]],float);bod=lambda x,y:np.array([(x-HX)/S+300,(y-HY)/S+617])
+    cs=-1 if n%2 else 1;g=.5-.5*math.cos(math.pi*cl((f-.06)/.90));cx,cy,cz=ground(n,cam,cs);sx,sy,sz=ground((n-1)+(min(n+1,NF)-(n-1))*g,cam,-cs)
+    k=int(np.argmin([abs(f-q) for q in _F]));mir=1 if cs<0 else 0;SK,sj,cj,off=LEGS[k,mir];ms=-1 if mir else 1;T=[(np.eye(2),np.array([0.,-off]))]
+    for J,V,(X,Y,z),lift,sd in((sj,_SW(f),(sx,sy,sz),float(_LIFT(f)),-1),(cj,_CA(f),(cx,cy,cz),0.,1)):
+        zf=z/S;h=np.array([300+sd*ms*54,617.]);to=bod(X,Y)-np.array([0,14*zf+lift*zf]);a=to+np.array([ms*V[2],V[3]])*zf;d=a-h;l=np.hypot(*d);nn=np.array([-d[1],d[0]])/l;kn=h+d*V[0]+nn*V[1]*ms*min(1.2,430/l if l>300 else 1.2)
+        T+=[_seg(J[0],J[1],h,kn),_seg(J[1],J[2],kn,a,.5+.5*zf),_seg(J[2],J[3],a,to,zf)]
+    lg=SK.draw(T,P);tp=top_(P,0,t,-sn,.6*math.sin(t*7.2),hd=.6*math.sin(t*4.1+.8),im=UPb if any(b<t<b+.13 for b in(2.35,5.35,6.6)) else None);return _stack(P,0,t,-sn,lg,tp),gy+20*S,S,np.c_[P[:,:2],P[:,2]-np.array([0,23*S])]
 def s10(t):
     T=t+59.0;k=ez(t,-.4,7);cam=(0,0,.02+.16*k,1.03+.05*k,1205-20*k,650);d=STAIR.draw(cam,b=0,dark=.84)
-    te=T0+SD*(len(FEET)-1)+.12;a_=ez(t,te,.08)
+    te=T0+SD*(NF+1)+.02;a_=0
     def put_(d,q,py,z,wall):
         g=min(1,(z-.18)/.5);dm=mx(.60,1.,g);q=cv2.multiply(q,(dm,dm,dm,1.)) if dm<1 else q
-        return settle(d,q,yf=py if py<1120 else None,wall=None,floor=(.60,.10,.34,2+3*z),touch=.9)
+        fd=cl((1150-py)/170);return settle(d,q,yf=py if fd>0 else None,wall=None,floor=(.60,.10,.34*fd,2+3*z),touch=.9*fd)
     if a_<1:q,py,z,_=climb(t,cam);e=put_(d.copy() if a_>0 else d,q,py,z,True)
     if a_>0:
         z,MF=climb(te+.2,cam)[2:];v=ez(t,te,.9);rb=math.sin((t-te)*9)*v*(1-.55*ez(t,te+1.2,.5));br=math.sin((t-te)*1.8)
         # the big drawing goes exactly where the small one stands
-        S=1/1.4314;R=np.array([[S,0,530-677.96*S],[0,S,72.92*S],[0,0,1]]);PN=(np.vstack([MF,[0,0,1]])@R)[:2];tb=rot((980,1000),.3*rb+.4*br);hb=rot((985,400),1.1*math.sin((t-te)*1.5)-.5*rb,tb[0]@np.array([985,400])+tb[1]);r1=rot((800,640),2.4*rb,tb[0]@np.array([800+3*rb,640])+tb[1]);r2=rot((1180,640),-2.6*rb,tb[0]@np.array([1180-3*rb,640])+tb[1])
-        w=put_(d.copy(),SFs.draw([ID_,tb,hb,r1,r2,tb],PN,SFb if any(b<t<b+.13 for b in(3.75,5.3)) else None),1400,z,True);d=w if a_>=1 else cv2.addWeighted(w,a_,e,1-a_,0)
+        S=1/1.4314;R=np.array([[S,0,82-677.96*S],[0,S,72.92*S],[0,0,1]]);PN=(np.vstack([MF,[0,0,1]])@R)[:2];tb=rot((980,1000),.3*rb+.4*br);hb=rot((985,400),1.1*math.sin((t-te)*1.5)-.5*rb,tb[0]@np.array([985,400])+tb[1]);r1=rot((800,640),2.4*rb,tb[0]@np.array([800+3*rb,640])+tb[1]);r2=rot((1180,640),-2.6*rb,tb[0]@np.array([1180-3*rb,640])+tb[1])
+        w=put_(d.copy(),SFs.draw([ID_,tb,hb,r1,r2,tb],PN,SFb if any(b<t<b+.13 for b in(5.55,6.6)) else None),1400,z,True);d=w if a_>=1 else cv2.addWeighted(w,a_,e,1-a_,0)
     else:d=e
-    d=motes(d,T,.35,16,11);a=ez(t,3.0,.5);d=label(d,TX['n1'],1550,150,a);return finish(d,t)
+    d=motes(d,T,.35,16,11);a=ez(t,4.35,.5);d=label(d,TX['n1'],1550,150,a);return finish(d,t)
 # ------------------------------------------------ 9  down on the floor with her
 def s11(t):
     T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=0,dark=.88);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
