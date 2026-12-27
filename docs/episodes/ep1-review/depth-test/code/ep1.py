@@ -1,4 +1,10 @@
 from hall import *
+import os as _os
+if not getattr(cv2,'_safe',0):   # several helpers load these files at once: a picture is written whole or not at all
+    _iw=cv2.imwrite
+    def _safe(p,i,*a):
+        q=_os.path.splitext(p)[0]+f'.{_os.getpid()}'+_os.path.splitext(p)[1];r=_iw(q,i,*a);_os.replace(q,p);return r
+    cv2.imwrite=_safe;cv2._safe=1
 from shots import txt,label
 from expr import bend
 import lit;from lit import settle,window

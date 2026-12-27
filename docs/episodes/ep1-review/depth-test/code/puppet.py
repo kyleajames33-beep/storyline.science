@@ -30,8 +30,11 @@ def limb(q,P,w0,w1,c,cd,sh=1,inkw=5.4,cap=False,s=1.,grow=0.):
     k=.36;g=np.clip((np.linspace(0,1,len(P))-.06)/max(grow,1e-6),0,1)[:,None] if grow else 1.;g=1-(1-k)*g if grow else k;S1,S2=(A,P+n*w*g) if sh>0 else(B,P-n*w*g);cv2.fillPoly(lay,f(np.vstack([S1,S2[::-1]])),cd,cv2.LINE_AA,4);o=np.zeros((H,W),np.uint8);t=max(2,int(round(inkw*s)))
     cv2.polylines(o,f(A),False,255,t,cv2.LINE_AA,4);cv2.polylines(o,f(B),False,255,t,cv2.LINE_AA,4)
     if cap:cv2.polylines(o,f(np.vstack([B[-1:],A[-1:]])),False,255,t,cv2.LINE_AA,4)
+    if not m[R].size:return q
     a=o[R][...,None]/255.;l=(lay[R]*(1-a)+np.array(INK)*a);m=np.maximum(m[R],o[R]);l=(l*(m[...,None]/255.)).astype(np.uint8);v=q[R];v[:]=over4(v,np.dstack([l,m]))
-def over4(a,b):k=cv2.merge([255-b[...,3]]*4);return cv2.add(cv2.multiply(a,k,scale=1/255.),b)
+def over4(a,b):
+    if not b.size or not a.size:return a
+    k=cv2.merge([255-b[...,3]]*4);return cv2.add(cv2.multiply(a,k,scale=1/255.),b)
 def stamp(q,h,p,ang,s,flip=False,k=1.):
     im=h['im'];px,py=h['piv'];a0=h['ang']
     if flip:im=im[:, ::-1];px=im.shape[1]-px;a0=180-a0

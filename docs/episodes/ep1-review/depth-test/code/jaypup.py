@@ -14,15 +14,17 @@ _ks=_md(OG.g,[(410,600),(450,600),(450,640),(410,640)])/_md(_J1,jp([(665,420),(7
 for _g in(_J1,_J2):_g[...,:3]=np.clip(_g[...,:3]*(1+(_ks-1)*1.),0,255).astype(np.uint8)
 _sj=_md(OG.g,[(410,420),(440,420),(440,440),(410,440)])/_md(_J1,jp([(660,275),(690,275),(690,283),(660,283)]))
 SKJ=tuple(float(v) for v in _md(_J1,jp([(558,520),(590,520),(590,590),(558,590)])));SKJD=tuple(v*.80 for v in SKJ)
-def skinlift(g,P,grow=5):
+def skinlift(g,P,grow=5,free=None):
     m=pmask(P)>127;b,gr,r=[g[...,i].astype(int) for i in range(3)];c=((r-b>45)&(r>105)&(gr>60)&(g[...,3]>120)&m).astype(np.uint8)*255;c=cv2.morphologyEx(c,cv2.MORPH_OPEN,np.ones((3,3),np.uint8));n,l,st,_=cv2.connectedComponentsWithStats(cv2.dilate(c,np.ones((11,11),np.uint8)));k=1+int(np.argmax(st[1:,4]));c[l!=k]=0
-    c=cv2.morphologyEx(c,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11)));cn,_=cv2.findContours(c,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);f=np.zeros_like(c);cv2.drawContours(f,cn,-1,255,-1);core=f.copy();f=cv2.GaussianBlur(cv2.dilate(f,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*grow+1,2*grow+1))),(0,0),1.1);o=g.copy();a=o[...,:3].astype(float);t=np.clip((a.mean(2)-46)/30.,0,1)*(core==0);o[...,:3]=(a*(1-t[...,None])+np.array(INK)*t[...,None]).astype(np.uint8);o[...,3]=f;return o
+    c=cv2.morphologyEx(c,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11)));cn,_=cv2.findContours(c,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);f=np.zeros_like(c);cv2.drawContours(f,cn,-1,255,-1)
+    if free is not None:f=cv2.max(f,((pmask(free)>127)&(g[...,3]>200)).astype(np.uint8)*255)
+    core=f.copy();f=cv2.GaussianBlur(cv2.dilate(f,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*grow+1,2*grow+1))),(0,0),1.1);o=g.copy();a=o[...,:3].astype(float);t=np.clip((a.mean(2)-46)/30.,0,1)*(core==0);o[...,:3]=(a*(1-t[...,None])+np.array(INK)*t[...,None]).astype(np.uint8);wh=cv2.dilate(((a.min(2)>118)&(a.max(2)-a.min(2)<48)&(cv2.erode(g[...,3],np.ones((5,5),np.uint8))>235)).astype(np.uint8),np.ones((3,3),np.uint8))>0;o[...,3]=np.where(wh,0,cv2.min(f,g[...,3]));n,l,st,_=cv2.connectedComponentsWithStats((o[...,3]>90).astype(np.uint8));k=1+int(np.argmax(st[1:,4]));o[(cv2.dilate((l==k).astype(np.uint8),np.ones((5,5),np.uint8))==0)]=0;return o
 _q=lambda P,dx=0:jp(P,dx)
 LJ=dict()   # each lower arm: elbow, wrist, middle of the hand, in the first figure's place
-def _low(g,P,E,Wr,tip,dx=0,up=6):
-    e,w,t=[np.array(v) for v in _q([E,Wr,tip],dx)];o=skinlift(g,_q(P,dx));f=(w-e)/np.linalg.norm(w-e);z=e-f*up*KJ;n=np.array([-f[1],f[0]]);return Low(cutp(o,[z+n*200,z-n*200,z-n*200-f*300,z+n*200-f*300],True),e,w,t,sig=24)
-LJ['near','rest']=_low(_J1,[(540,488),(600,500),(607,560),(600,620),(628,672),(618,680),(606,668),(606,712),(540,700)],(577,515),(585,628),(588,685),up=30)
-LJ['far','rest']=_low(_J1,[(783,492),(805,488),(825,520),(838,650),(820,700),(790,700),(796,655),(792,610)],(795,512),(808,625),(806,680),up=22)
+def _low(g,P,E,Wr,tip,dx=0,up=6,free=None):
+    e,w,t=[np.array(v) for v in _q([E,Wr,tip],dx)];o=skinlift(g,_q(P,dx),free=_q(free,dx) if free else None);f=(w-e)/np.linalg.norm(w-e);z=e-f*up*KJ;n=np.array([-f[1],f[0]]);return Low(cutp(o,[z+n*200,z-n*200,z-n*200-f*300,z+n*200-f*300],True),e,w,t,sig=24)
+LJ['near','rest']=_low(_J1,[(540,488),(600,500),(607,560),(600,620),(628,672),(618,680),(606,668),(606,712),(540,700)],(577,515),(585,628),(588,685),up=40,free=[(535,482),(597,500),(597,612),(585,640),(585,700),(575,714),(535,714)])
+LJ['far','rest']=_low(_J1,[(783,492),(805,488),(825,520),(838,650),(820,700),(790,700),(796,655),(792,610)],(795,512),(808,625),(806,680),up=17)
 LJ['near','open']=_low(_J2,[(1098,448),(1152,470),(1150,500),(1102,575),(1080,650),(995,655),(995,540),(1055,535),(1080,500)],(1120,462),(1079,555),(1045,620),DX)
 LJ['near','open1']=_low(_J2,[(1098,430),(1165,460),(1150,500),(1102,575),(1080,650),(995,655),(995,540),(1055,535),(1080,500)],(1120,462),(1079,555),(1045,620),DX,up=32)
 LJ['far','open1']=_low(_J2,[(1333,440),(1370,430),(1400,480),(1445,515),(1515,520),(1515,630),(1450,620),(1400,560),(1335,500)],(1360,478),(1428,545),(1485,590),DX,up=30)
@@ -36,11 +38,11 @@ _b=_J1.copy()
 for _P in([(500,500),(613,500),(613,604),(640,606),(640,1000),(500,1000)],[(774,486),(900,486),(900,1000),(774,1000)]):_k=pmask(_c(_P))>127;_b[_k]=_J2[_k]
 _b=cutp(_b,_c([(545,372),(584,352),(640,400),(640,440),(632,452),(626,500),(606,500),(604,512),(500,512)]),True)
 _b=cutp(_b,_c([(766,318),(776,340),(779,400),(782,486),(785,510),(796,552),(796,570),(800,602),(812,745),(900,745),(900,318)]),True)
-_ink(_b,_c([(777,420),(779,460),(782,500),(785,522)]),3)
+_ink(_b,_c([(777,430),(779,460),(781,484),(783,500)]),2)
 _shc=_md(_J1,_c([(625,530),(632,530),(632,560),(625,560)]))
 def _under(o):   # the side of the shirt that the sleeve was hiding
     P=_c([(646,360),(652,420),(652,510),(607,510),(609,470),(607,430),(606,390),(612,350)]);m=pmask(P);u=np.zeros_like(o);u[...,:3]=_shc;u[...,3]=m;a=o[...,3:]/255.;r=o.copy();r[...,:3]=(o[...,:3]*a+u[...,:3]*(1-a)).astype(np.uint8);r[...,3]=np.maximum(o[...,3],m);z=(pmask(_c([(611,486),(638,470),(638,516),(611,516)]))>127);r[z&(r[...,:3].mean(2)<62),:3]=_shc;_ink(r,_c([(607,392),(607,430),(609,470),(607,512),(608,522)]),4);return r
-_b=_under(_b);_b=cutp(_b,_c([(540,488),(607,488),(607,522),(540,522)]),True);n_,l_,st_,_=cv2.connectedComponentsWithStats((_b[...,3]>40).astype(np.uint8));_b[l_!=1+int(np.argmax(st_[1:,4]))]=0
+_wz=(pmask(_c([(585,470),(613,470),(613,620),(585,620)]))>127)&(_b[...,:3].min(2)>118)&(_b[...,:3].max(2).astype(int)-_b[...,:3].min(2)<48);_b[cv2.dilate(_wz.astype(np.uint8),np.ones((3,3),np.uint8))>0]=0;_b=_under(_b);_b=cutp(_b,_c([(540,488),(607,488),(607,522),(540,522)]),True);n_,l_,st_,_=cv2.connectedComponentsWithStats((_b[...,3]>40).astype(np.uint8));_b[l_!=1+int(np.argmax(st_[1:,4]))]=0
 # his head, neck and nothing else, from the office drawing
 _R=[(200,100),(700,100),(700,470),(545,486),(486,494),(470,508),(463,536),(456,540),(425,518),(398,494),(388,472),(345,480),(200,480)]
 HMSK=pmask(_R,1.2);_b[...,3]=np.where(pmask([(200,100),(700,100),(700,470),(560,488),(490,496),(474,500),(440,486),(396,482),(386,470),(345,480),(200,480)])>127,0,_b[...,3]);BODYJ=_b
@@ -50,13 +52,14 @@ _mm=lambda P:_c([P])[0]
 SJN=_mm((598,392));SJF=_mm((784,385));KU=122*KJ
 SKN=Skin(SLN,[(_mm((640,350)),_mm((640,400))),(_mm((590,390)),_mm((570,480)))],sig=60,step=14);SKF=Skin(SLF,[(_mm((770,340)),_mm((770,390))),(_mm((788,390)),_mm((800,470)))],sig=50,step=14)
 RESTJ=dict(REST);RESTJ.update(near=(97.,86.,87.,1.),far=(85.,83.,92.,1.),fh='rest',nh='rest')
-WJ={('near','rest'):60,('near','open'):57,('far','rest'):47,('far','open'):55}
+WJ={('near','rest'):60,('near','open'):62,('far','rest'):52,('far','open'):64}
 def jarm(q,S,au,af,ah,hd,s,who,fs):
     S=np.array(S,float);a=_dir(au);E=S+a*KU*s;w=WJ[who,hd]*s;fd=_dir(af);lim=np.zeros((H,W,4),np.uint8);e_=tuple(np.round(E*16).astype(int));sd=1 if who=='near' else -1
-    k0=.62 if who=='near' else .80;str_=hd=='rest' or abs(((af-au+180)%360)-180)<34;l,_=LJ[who,hd+('1' if str_ and hd=='open' else '')].draw(E,af,ah,s,False,fs)
-    if str_:limb(lim,np.linspace(S+a*KU*s*(.6 if who=='near' else .86),E-fd*14*s,7),w*.80,w*.80,SKJ,SKJD,sd,5.,s=s);return over4(q,over4(lim,l))
-    cv2.circle(lim,e_,int((w/2+2.4*s)*16),(*INK,255),-1,cv2.LINE_AA,4);limb(lim,np.linspace(S+a*KU*s*k0,E,7),w*.96,w,SKJ,SKJD,sd,5.,s=s);lim=over4(lim,l);cv2.circle(lim,e_,int((w/2-2.6*s)*16),(*SKJ,255),-1,cv2.LINE_AA,4)
-    z=E+fd*16*s;fn=np.array([-fd[1],fd[0]]);lim=arc(lim,E,-a,fd,w/2,5*s);return over4(q,lim)
+    k0=.62 if who=='near' else .80;str_=hd=='rest' or abs(((af-au+180)%360)-180)<34;l,_=LJ['near','rest'].draw(E,af,ah,s*.88,True,fs) if (who,hd)==('far','rest') else LJ[who,hd+('1' if str_ and hd=='open' else '')].draw(E,af,ah,s,False,fs)
+    if str_:limb(lim,np.linspace(S+a*KU*s*(.6 if who=='near' else .86),E-fd*14*s,7),w*(.97 if hd=='rest' else(.80 if who=='near' else .60)),w*(.97 if hd=='rest' else(.80 if who=='near' else .60)),SKJ,SKJD,sd,5.,s=s);return over4(q,over4(lim,l))
+    f2=lambda P:[np.round(np.array(P)*16).astype(np.int32)];fn=np.array([-fd[1],fd[0]]);iw=2.0*s;st=30*s
+    cv2.circle(lim,e_,int((w/2+iw)*16),(*INK,255),-1,cv2.LINE_AA,4);limb(lim,np.linspace(S+a*KU*s*k0,E,7),w,w,SKJ,SKJD,sd,4.4,s=s);qd=lambda hw,L:[E+fn*hw,E+fd*L+fn*hw,E+fd*L-fn*hw,E-fn*hw]
+    cv2.fillPoly(lim,f2(qd(w/2+iw,st)),(*INK,255),cv2.LINE_AA,4);cv2.fillPoly(lim,f2(qd(w/2-2.4*s,st)),(*SKJ,255),cv2.LINE_AA,4);lim=over4(lim,l);cv2.circle(lim,e_,int((w/2-2.4*s)*16),(*SKJ,255),-1,cv2.LINE_AA,4);cv2.fillPoly(lim,f2(qd(w/2-3.2*s,st*.55)),(*SKJ,255),cv2.LINE_AA,4);return over4(q,lim)
 # ---- Des: the whole drawn arm, sleeve and sandwich and all, bends as one piece
 _dg=OG.g.copy();_dg=cutp(_dg,[(1230,396),(1418,396),(1440,478),(1440,655),(1427,662),(1408,690),(1392,714),(1230,714)]);_BP=[(1230,396),(1420,396),(1420,500),(1376,584),(1363,604),(1377,626),(1387,611),(1431,650),(1400,714),(1230,714)]
 DAB=pm(cutp(_dg,_BP));DAA=pm(cutp(_dg,_BP,True));DSH,DEL,DWR=np.array([1444.,512.]),np.array([1388.,664.]),np.array([1312.,588.])

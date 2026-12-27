@@ -9,11 +9,11 @@ A=Act([(2.6,dict(yaw=-.1,pitch=.35)),(3.12,dict(yaw=-.75,tilt=-2.5,pitch=-.1,sx=
  (5.64,dict(shr=3,drop=0,far=P(113,192,158),yaw=-1.,tilt=-5.,sx=-13,lean=-1.4,hip=-.6,brow=.7)),(5.73,dict(fh='palm')),
  (6.24,dict(far=P(116,205,186),tilt=-3.,drop=5)),(6.46,dict(far=P(112,193,164),drop=0)),
  (7.22,dict(near=P(93,108,118),shr=9,far=P(108,186,168),tilt=-1.)),
- (7.42,dict(near=P(74,-6,20,.76),yaw=1.05,tilt=4.5,sx=13,lean=1.6,hip=.7,shr=3,far=P(104,172,168))),(7.52,dict(nh='palm')),
- (7.93,dict(near=P(71,-20,-8,.76),tilt=2.5,drop=5)),(8.15,dict(near=P(71,-11,14,.8),drop=0)),
- (8.98,dict(shr=15,yaw=.1,tilt=0,sx=0,lean=0,hip=0,far=P(106,180,176),near=P(76,0,6,.8),brow=1.)),
- (9.42,dict(far=P(113,203,190),near=P(70,-21,-10,.8),drop=-6,pitch=-.5)),(9.66,dict(far=P(108,190,170),near=P(75,-9,8,.8),drop=2)),
- (10.16,dict(far=P(112,197,178),near=P(71,-16,0,.8),drop=-5,shr=17)),
+ (7.42,dict(near=P(74,-6,20,.66),yaw=1.05,tilt=4.5,sx=13,lean=1.6,hip=.7,shr=3,far=P(104,172,168))),(7.52,dict(nh='palm')),
+ (7.93,dict(near=P(71,-20,-8,.66),tilt=2.5,drop=5)),(8.15,dict(near=P(71,-11,14,.69),drop=0)),
+ (8.98,dict(shr=15,yaw=.1,tilt=0,sx=0,lean=0,hip=0,far=P(106,180,176),near=P(76,0,6,.69),brow=1.)),
+ (9.42,dict(far=P(113,203,190),near=P(70,-21,-10,.69),drop=-6,pitch=-.5)),(9.66,dict(far=P(108,190,170),near=P(75,-9,8,.69),drop=2)),
+ (10.16,dict(far=P(112,197,178),near=P(71,-16,0,.69),drop=-5,shr=17)),
  (10.42,dict(far=P(95,92,86),near=P(84,98,102),shr=-7,drop=17,lean=1.2,pitch=1.05,tilt=-4.,hy=9,yaw=-.25,brow=.45)),(10.52,dict(fh='rest',nh='rest')),
  (11.35,dict(drop=11,shr=-3,pitch=.55,tilt=-2.,yaw=-.65))],T0-.6,T1,rest=RS)
 EY=[(2.,'semmdown'),(3.16,'semmjay'),(6.9,'semmdown'),(7.36,'semmside'),(8.9,'semmjay'),(10.36,'semmdown'),(11.5,'semmjay')];BLs=(3.14,4.9,7.36,8.94,10.40,11.48)

@@ -29,7 +29,9 @@ def write(im,items,x,y,dy,size):
     a=np.array(L)[...,None]/255.;s=S[...,None]/255.;o=im*(1-a*.88)+np.array([38,34,44])*a*.88;return(o*(1-s*.85)+np.array([40,38,120])*s*.85).astype(np.uint8)
 ITEMS=[('Food',1),('Crowding',1),('Bad air',1),('Lying on their backs',1),('The bell',1)]
 _w1=write(_bg,ITEMS,1475,545,136,100);_w2=write(_bg,ITEMS+[('Tiny living things',0)],1475,518,107,86)
-cv2.imwrite(CUT+'bg-officeA.png',_w1);cv2.imwrite(CUT+'bg-officeB.png',_w2)
+import os as _os
+def _wr(p,i):q=p[:-4]+f'.{_os.getpid()}.png';cv2.imwrite(q,i);_os.replace(q,p)
+_wr(CUT+'bg-officeA.png',_w1);_wr(CUT+'bg-officeB.png',_w2)
 OFA=Room('officeA',(1018,553),-1.61,1.546,1.365,4.06);OFB=Room('officeB',(1018,553),-1.61,1.546,1.365,4.06)
 def lampglow(d,cam,t,R=OFA,a=.22):
     return d   # the pool of light is drawn on the wall now
