@@ -44,6 +44,9 @@ L=[('nurse','a',0.05,2.29,1.14),('nurse','a',2.43,3.54,3.61),('anna','a',3.26,4.
    ('semm','a',0.12,2.26,66.80),('anna','a',12.02,13.46,69.31),('semm','a',3.17,5.07,71.11),('anna','a',14.55,15.98,73.53),('semm','a',6.10,8.24,75.54),('semm','a',8.23,10.46,77.89)]
 SW=dict(nurse=.05,anna=.05)
 _E={}
+def said1(w,T):
+    q=lambda x:min(1,max(0,x));e=lambda x:x*x*(3-2*x)
+    return max([e(q((T-t+.05)/.3))*(1-e(q((T-t-b+a+.1)/.35))) for v,k,a,b,t in L if v==w and t-.1<T<t+b-a+.4] or [0])
 def mouth(who,T):
     """shut / half / open from the loudness of that very recording, held on twos so it does not chatter"""
     T=math.floor(T*12)/12+1/48
@@ -97,7 +100,7 @@ def at(room,cam,X,Z,hu,hpx,ax,ay,Y=1.):
 WIN2=window([(560,330),(1010,250),(1330,1010),(760,1080)],3,4,7);WIN11=window([(330,250),(800,200),(1190,1010),(560,1080)],3,4,7)
 def pair1(d,T,cam,look=0,b=0,anna_up=0,dread=0,nl=0,bl=((),()),away=()):
     M,s,x,y=at(HALL,cam,1.12,4.6,.88,1000,980,1050);u=T;br=math.sin(u*2.1);bN=math.sin(u*1.6+1)
-    tn=math.sin(u*2.6)*.5;an=mouth('anna',T);nu=mouth('nurse',T);TN=rot((600,1000),.35*bN+.8*nl);TA=rot((1450,960),.5*br-1.2*dread,(1450,960-3*br));hn=rot((705,370),1.6*math.sin(u*1.3)+(1.6*tn if nu else 0)-7*nl,TN[0]@np.array([705,370])+TN[1]);ha=rot((1440,400),1.2*math.sin(u*1.1+2)+(1.4*tn if an else 0)+look,TA[0]@np.array([1440,400])+TA[1]+np.array([0,-anna_up]));I=(np.eye(2),np.zeros(2))
+    tn=math.sin(u*2.6)*.5;an=mouth('anna',T);nu=mouth('nurse',T);TN=rot((600,1000),.35*bN+.8*nl);TA=rot((1450,960),.5*br-1.2*dread,(1450,960-3*br));hn=rot((705,370),1.6*math.sin(u*1.3)+(1.6*tn*said1('nurse',T))-7*nl,TN[0]@np.array([705,370])+TN[1]);ha=rot((1440,400),1.2*math.sin(u*1.1+2)+(1.4*tn*said1('anna',T))+look,TA[0]@np.array([1440,400])+TA[1]+np.array([0,-anna_up]));I=(np.eye(2),np.zeros(2))
     im=AN.im([an,nu,blink('nurse',T,bl[0]),blink('anna',T,bl[1])]+list(away));q=ANs.draw([TN,hn,I,TA,ha,I,hn],M,im);cu=s>.75;return settle(d,q,yf=(M@np.array([980,1046,1]))[1],wall=(120*s,26*s,1.02,.34,4*s+1),floor=None,wallx=(M@np.array([1240,500,1]))[0])
 # ------------------------------------------------ 1  a corridor, two doors, twenty to four
 def s1(t):
@@ -235,9 +238,9 @@ _FY,_FZ=_Pc(range(NF+1),[a for a,b in FEET]),_Pc(range(NF+1),np.log([b for a,b i
 def ground(i,cam,side=0):
     """the stairs at step number i, whole or in between: screen x, y and size there"""
     i=min(max(i,0),NF);y,z=float(_FY(i)),float(np.exp(_FZ(i)));x=1190-110*(max(0,z-.186)/1.114)**.8;Z=1300./(y-650);px,py=STAIR.P((x-1205)/1300*Z,1.,Z,cam);sz=z*STAIR.k(Z,cam)/(1300/Z);return px+side*56*sz,py,sz
-def top_(M,off,T,w,rub,hd=0,still=1.,im=None):
+def top_(M,off,T,w,rub,hd=0,still=1.,im=None,sh=0):
     """his top half on the matrix M. w: -1..1, which foot carries him. rub: the cloth"""
-    D=np.array([[1,0,0],[0,1,off]],float);A,b=M[:,:2],M[:,2];P=np.c_[A,A@D[:,2]+b];tw=1.9*w*still;br=1.5*math.sin(T*2.1);t=rot((300,600),tw,(300+3.5*w*still,600-.5*br));at_=lambda p:t[0]@np.array(p,float)+t[1];h=rot((300,265),-1.5*w*still+hd,at_((300,265)));sL=rot((175,320),tw+1.3*w*still,at_((175,320)));sR=rot((415,315),tw+1.3*w*still,at_((415,315)));r=rub
+    D=np.array([[1,0,0],[0,1,off]],float);A,b=M[:,:2],M[:,2];P=np.c_[A,A@D[:,2]+b];tw=(1.9+.9*sh)*w*still;br=1.5*math.sin(T*2.1);t=rot((300,600),tw,(300+3.5*w*still,600-.5*br));at_=lambda p:t[0]@np.array(p,float)+t[1];h=rot((300,265),-1.5*w*still+hd,at_((300,265)));sL=rot((175,320),tw+(1.3+1.2*sh)*w*still,at_((175,320))+np.array([0,-5.*w*sh]));sR=rot((415,315),tw+(1.3+1.2*sh)*w*still,at_((415,315))+np.array([0,5.*w*sh]));r=rub
     fl=rot((175,505),tw+2.4*r,at_((175+3*r,505)));cl=rot((335,440),tw+3.5*r,at_((335+6*r,440+4*r)));fr=rot((455,480),tw-2.6*r,at_((455-2*r,480)));return UPs.draw([ID_,t,h,sL,fl,cl,fr,sR],P,im)
 def _stack(M,off,T,w,legs,tp):
     """coat behind, legs, then his top half. the tails follow a little late"""
@@ -249,13 +252,14 @@ def climb(t,cam):
     u=max(0.,(t-T0)/SD)
     if u>NF-1:q=min(1,(u-NF+1)/2);u=NF-1+1-(1-q)**2
     n=min(NF,int(u)+1);f=u-(n-1);e=max(0,u-(NF-1));b=u+.5 if e==0 else NF-.5+e-.5*e*e;gx,gy,S=ground(b,cam);sn=math.sin(math.pi*u)
-    HX=gx-13*S*sn;HY=gy-(1029-617+6)*S-15*S*(.5-.5*math.cos(2*math.pi*u));P=np.array([[S,0,HX-300*S],[0,S,HY-617*S]],float);bod=lambda x,y:np.array([(x-HX)/S+300,(y-HY)/S+617])
+    dip=math.sin(math.pi*min(1,f/.46))**2*(1 if e==0 or f<.46 else 0);HX=gx-18*S*sn;HY=gy-(1029-617+6)*S-15*S*(.5-.5*math.cos(2*math.pi*u))+13*S*dip;P=np.array([[S,0,HX-300*S],[0,S,HY-617*S]],float);bod=lambda x,y:np.array([(x-HX)/S+300,(y-HY)/S+617])
     cs=-1 if n%2 else 1;g=.5-.5*math.cos(math.pi*cl((f-.06)/.90));cx,cy,cz=ground(n,cam,cs);sx,sy,sz=ground((n-1)+(min(n+1,NF)-(n-1))*g,cam,-cs)
-    k=int(np.argmin([abs(f-q) for q in _F]));mir=1 if cs<0 else 0;SK,sj,cj,off=LEGS[k,mir];ms=-1 if mir else 1;T=[(np.eye(2),np.array([0.,-off]))]
-    for J,V,(X,Y,z),lift,sd in((sj,_SW(f),(sx,sy,sz),float(_LIFT(f)),-1),(cj,_CA(f),(cx,cy,cz),0.,1)):
+    k=int(np.argmin([abs(f-q) for q in _F]));last=n==NF and e>0 or n>=NF;k=2 if last and k in(3,4) else k;mir=1 if cs<0 else 0;SK,sj,cj,off=LEGS[k,mir];ms=-1 if mir else 1;T=[(np.eye(2),np.array([0.,-off]))]
+    _v=_SW(f)*np.array([1,.45 if last else 1,1,1]);_v[0]=mx(_v[0],.5,.5) if last else _v[0]
+    for J,V,(X,Y,z),lift,sd in((sj,_v,(sx,sy,sz),float(_LIFT(f))*(.42 if last else 1),-1),(cj,_CA(f),(cx,cy,cz),0.,1)):
         zf=z/S;h=np.array([300+sd*ms*54,617.]);to=bod(X,Y)-np.array([0,14*zf+lift*zf]);a=to+np.array([ms*V[2],V[3]])*zf;d=a-h;l=np.hypot(*d);nn=np.array([-d[1],d[0]])/l;kn=h+d*V[0]+nn*V[1]*ms*min(1.2,430/l if l>300 else 1.2)
         T+=[_seg(J[0],J[1],h,kn),_seg(J[1],J[2],kn,a,.5+.5*zf),_seg(J[2],J[3],a,to,zf)]
-    lg=SK.draw(T,P);tp=top_(P,0,t,-sn,.6*math.sin(t*7.2),hd=.6*math.sin(t*4.1+.8),im=UPb if any(b<t<b+.13 for b in(2.35,5.35,6.6)) else None);return _stack(P,0,t,-sn,lg,tp),gy+20*S,S,np.c_[P[:,:2],P[:,2]-np.array([0,23*S])]
+    lg=SK.draw(T,P);tp=top_(P,0,t,-sn,1.5*math.sin(t*7.6),hd=.6*math.sin(t*4.1+.8)+1.6*dip,sh=1.,im=UPb if any(b<t<b+.13 for b in(2.35,5.35,6.6)) else None);return _stack(P,0,t,-sn,lg,tp),gy+20*S,S,np.c_[P[:,:2],P[:,2]-np.array([0,23*S])]
 def s10(t):
     T=t+59.0;k=ez(t,-.4,7);cam=(0,0,.02+.16*k,1.03+.05*k,1205-20*k,650);d=STAIR.draw(cam,b=0,dark=.84)
     te=T0+SD*(NF+1)+.02;a_=0
@@ -273,7 +277,7 @@ def s10(t):
 # ------------------------------------------------ 9  down on the floor with her
 def s11(t):
     T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=0,dark=.88);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
-    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn if se else 0)-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));TA=rot((1560,1010),.5*n(2.1,1));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn if an else 0)-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
+    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn*said1('semm',T))-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));TA=rot((1560,1010),.5*n(2.1,1));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn*said1('anna',T))-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
     im=SA.im([an,se,'annasoft' if T>73.43 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=settle(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im),yf=1130,wall=(130,26,1.02,.34,5),wallx=(M@np.array([1240,500,1]))[0]);d=motes(d,T,.45,22,3);return finish(d,t)
 SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(11.5,2.4,s3),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,15.6,s11)];END=81.6
 _b2=s2(17.8,.2)

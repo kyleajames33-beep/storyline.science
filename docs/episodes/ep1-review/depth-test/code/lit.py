@@ -12,10 +12,14 @@ def _map(a,L,soft,figs):
     for x0,x1 in(figs or ((np.where(m.max(0))[0].min(),np.where(m.max(0))[0].max()),)):
         c0,c1=max(0,int(x0)),min(a.shape[1],int(x1));u=np.linspace(0,1,c1-c0);sd[:,c0:c1]=(u if L[0]<0 else 1-u)[None]
     sd=cv2.GaussianBlur(sd,(0,0),40);t=np.clip((-d*-1+.30-.55*(sd-.30))/soft*.5+.5,0,1);t=t*t*(3-2*t);_K[k]=t;return t
-def relit(im,L=(-1,-.35),lit=(.82,.87,.89),shade=(.61,.60,.60),width=30,sat=.94,figs=None,down=1.,solid=0,**_):
+def relit(im,L=(-1,-.35),lit=(.82,.87,.89),shade=(.61,.60,.60),width=30,sat=.94,figs=None,down=1.,solid=0,thick=104,**_):
     """flat colour, like a hand-drawn cartoon: one tone for the room, one flat shadow down the side away from the light. nothing else"""
     a=im[...,3];h,w=a.shape;m=np.pad((a>127).astype(np.uint8)*255,60);m0=m;m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((5,solid),np.uint8)) if solid else m;l=math.hypot(*L);sx,sy=L[0]/l*width,L[1]/l*width
-    mv=cv2.warpAffine(m,np.float32([[1,0,sx],[0,1,sy]]),(m.shape[1],m.shape[0]));k=cv2.min(cv2.subtract(m,mv),m0);k=cv2.morphologyEx(k,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9)));k=cv2.GaussianBlur(k,(0,0),5);k=np.clip((k.astype(np.float32)-110)/36,0,1)[60:60+h,60:60+w]
+    mv=cv2.warpAffine(m,np.float32([[1,0,sx],[0,1,sy]]),(m.shape[1],m.shape[0]));k=cv2.min(cv2.subtract(m,mv),m0);k=cv2.morphologyEx(k,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9)));
+    if thick:   # no shadow strip on fingers, wrists and other thin shapes: it reads as dirt
+        q=cv2.resize(m0,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);e=cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(thick//4|1,thick//4|1));q=cv2.morphologyEx((q>127).astype(np.uint8)*255,cv2.MORPH_OPEN,e);k=cv2.min(k,cv2.resize(q,(m0.shape[1],m0.shape[0]),interpolation=cv2.INTER_LINEAR));n_,l_,st_,_c=cv2.connectedComponentsWithStats((k>90).astype(np.uint8))
+        sm_=np.isin(l_,[i for i in range(1,n_) if st_[i,4]<5200 or min(st_[i,2],st_[i,3])<34]);k[cv2.dilate(sm_.astype(np.uint8),np.ones((13,13),np.uint8))>0]=0
+    k=cv2.GaussianBlur(k,(0,0),5);k=np.clip((k.astype(np.float32)-110)/36,0,1)[60:60+h,60:60+w]
     o=im[...,:3].astype(np.float32);g=(o@np.float32([.11,.59,.30]))[...,None];o=g+(o-g)*sat;K=np.stack([lit[i]+(shade[i]-lit[i])*k for i in range(3)],-1);return np.dstack([np.clip(o*K,0,255).astype(np.uint8),a])
 def _q(a):return cv2.resize(a,(W//4,H//4),interpolation=cv2.INTER_AREA)
 def _mul(d,m,a,tint=(1.,.98,.95)):

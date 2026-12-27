@@ -26,7 +26,7 @@ def bell(t,d,pan=0,seed=0):
     """small hand bell: struck partials that die at their own speeds"""
     n=int(1.5*SR);x=np.arange(n)/SR;r=np.random.default_rng(seed);y=sum(a*np.sin(2*np.pi*f*(1+r.normal(0,.0004))*x+r.random())*np.exp(-x*k) for f,a,k in((1180,.8,3.2),(2390,.55,4.5),(2412,.4,4.8),(3560,.28,7),(5080,.16,11),(6900,.08,18)));y*=1-np.exp(-x*900);y*=10**(d/20)/np.abs(y).max();s=int(t*SR);e=min(N,s+n);X[s:e]+=(y[:e-s,None]*np.array([1-max(0,pan),1+min(0,pan)]))
 for j in range(6):bell(16.15+.62*j*.92,-27-1.5*(j%2),-.2+.06*j,j)
-add(X,P+'pencil.mp3',.2,1.5,49.95,-37,.05,.3)
+add(X,P+'pencil.mp3',.2,1.4,50.78,-37,.05,.3)
 def click(t,d):
     r=np.random.default_rng(3);
     for o,g in((0,1),(.055,.7)):
@@ -35,8 +35,9 @@ click(55.62,-17)
 def cue(c):
     global X
     o,y=render(c);e=min(N,o+len(y));X[o:e]+=y[:e-o]
-c=Cue('list','x','',open=-40,seed=21,wet=.3,fade=(10.6,11.6))
-for t,k,d in((.2,43,2.6),(3.0,40,2.6)):c.n('cb',k-12,t,d,.36,0,swell=(.8,.4),rel=.6);c.n('vc',k+7,t+.2,d-.2,.26,.15,swell=(.7,.4),rel=.6)
+c=Cue('list','x','',open=-35,seed=21,wet=.25,fade=(10.6,11.6))   # light and curious, no low swell
+for t,k in((.35,55),(1.15,58),(1.95,62),(2.75,60)):c.n('vlapz',k+12,t,None,.40,.15)
+c.n('vc',55,3.0,2.4,.22,.15,swell=(.7,.4),rel=.6)
 cue(c)
 c=Cue('priest','x','',open=-31,seed=22,wet=.35,fade=(19.3,20.2))
 for t,k in((16.1,38),(17.8,37)):c.n('cb',k,t,1.7,.4,0,swell=(.8,.6),rel=.5);c.n('vc',k+12,t+.1,1.6,.28,.15,swell=(.7,.6),rel=.5)
@@ -48,4 +49,4 @@ c=Cue('last','x','',open=-29,seed=24,wet=.3,fade=(56.5,57.2))
 for t,k in((51.9,55),(52.5,59),(53.1,62),(53.9,64)):c.n('guitar',k,t,None,.46,-.05)
 c.n('vc',43,53.1,3.2,.3,.15,swell=(.5,.9),rel=.6);cue(c)
 os.chdir(cwd);sf.write(D+'pre3.wav',X+V,SR)
-subprocess.run(['ffmpeg','-y','-v','error','-i',D+'pre3.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=14:linear=true','-ar','48000',D+'mix3.wav'],check=True);print('sound ok')
+subprocess.run(['ffmpeg','-y','-v','error','-i',D+'pre3.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=14:linear=true,aresample=192000,alimiter=limit=0.80:attack=2:release=60:level=false,aresample=48000','-ar','48000',D+'mix3.wav'],check=True);print('sound ok')

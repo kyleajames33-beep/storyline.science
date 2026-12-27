@@ -13,6 +13,9 @@ def mo(who,T):
             if f not in _E2:_E2[f]=env(A2+f+'.mp3')
             e=_E2[f];i=int((T-t+a)*24);v=max(e[min(i,len(e)-1)],e[min(i+1,len(e)-1)]);return who+'open' if v>.62 else(who+'half' if v>.16 else None)
     return None
+def said(w,T):
+    """0..1 while somebody has the floor. the head follows the sentence, never the gaps between words"""
+    return max([ez(T,t-.05,.3)*(1-ez(T,t+b-a-.1,.35)) for q,f,a,b,t in LN if q==w and t-.1<T<t+b-a+.4] or [0])
 IN=dict(fit=dict(L=(1,-.35),lit=(.83,.90,.94),shade=(.62,.62,.64),width=26))
 # ------------------------------------------------ the wall: every idea he has already crossed out
 _bg=cv2.imread(CUT+'bg-office.png')
@@ -40,7 +43,7 @@ OJ=Skin(_l(0,640),[((420,1075),(420,900)),((435,850),(440,520)),((455,440),(440,
 OS_=Skin(_l(640,1235),[((960,1075),(960,840)),((955,790),(955,470)),((945,370),(970,130)),((700,520),(850,430)),((870,360),(850,420)),((1170,690),(1130,930))],sig=54,step=22)
 OD_=Skin(_l(1235,1920),[((1530,1075),(1530,920)),((1525,870),(1530,500)),((1500,420),(1540,130)),((1350,190),(1730,300)),((1395,670),(1350,600)),((1290,500),(1390,480)),((1740,640),(1620,760))],sig=54,step=22)
 def trio(d,T,M,bl=((),(),()),who='jsd',turn=0,keys=(),des=0,semm=0,jay=0,chew=False):
-    n=lambda f,p=0:math.sin(T*f+p);ks=[mo('jay',T),mo('semm',T),mo('des',T) or('deschew' if chew and int(T*3.2)%2 else None),blink('jay',T,bl[0]),blink('semm',T,bl[1]),blink('des',T,bl[2]),*keys];im=OG.im(ks);tk=lambda w:1.3*math.sin(T*2.7) if mo(w,T) else 0
+    n=lambda f,p=0:math.sin(T*f+p);ks=[mo('jay',T),mo('semm',T),mo('des',T) or('deschew' if chew and int(T*3.2)%2 else None),blink('jay',T,bl[0]),blink('semm',T,bl[1]),blink('des',T,bl[2]),*keys];im=OG.im(ks);tk=lambda w:1.3*math.sin(T*2.7)*said(w,T)
     if 'j' in who:
         t=rot((430,900),.6*n(1.6));h=rot((455,455),1.2*n(1.15)+tk('jay')+jay-3*turn,t[0]@np.array([455,455])+t[1]);d=over(d,OJ.draw([ID_,t,h,t,t],M,im))
     if 's' in who:
@@ -52,23 +55,27 @@ def trio(d,T,M,bl=((),(),()),who='jsd',turn=0,keys=(),des=0,semm=0,jay=0,chew=Fa
 OH=Cast('officeh',IN,dict(jay=((410,416,118,98),(488,448,),14),semm=((894,352,116,94),(930,380),17),des=((1431,374,134,102),(1489,402),17)),
   dict(jay=[(451,375,23,19,480,390),(514,375,16,20,480,390)],semm=[(885,289,19,14,908,306),(950,287,24,15,908,306)],des=[(1460,306,17,13,1496,296),(1528,309,20,14,1496,296)]))
 OH.look('semmup',[(885,290,15,11),(950,288,20,12)],-.85,-.1,IN,lid=.30,skin=(150,190,245));OH.look('semmjay',[(885,290,15,11),(950,288,20,12)],-.95,.55,IN,lid=.34,skin=(150,190,245))
-_h=lambda a,b:lay(OH.g,a,b)
+OG.face('jaysmile',[('ends',488,447,40,24,-13),('up',451,350,34,20,4),('up',514,350,30,20,4)],IN)
+OH.look('semmdown',[(885,290,15,11),(950,288,20,12)],-.35,.75,IN,lid=.36,skin=(150,190,245));OH.look('semmside',[(885,290,15,11),(950,288,20,12)],.9,.35,IN,lid=.34,skin=(150,190,245))
+def _who(x,y):
+    """one whole person out of the drawing, by what is joined to them"""
+    n,l=cv2.connectedComponents((OH.g[...,3]>8).astype(np.uint8));o=OH.g.copy();o[l!=l[y,x]]=0;return o
 def _only(o,x0,x1,y0,y1):o=o.copy();o[y0:y1,x0:x1]=0;return o
-HJ=Skin(_only(_h(0,692),655,692,628,800),[((420,1075),(420,900)),((440,860),(445,520)),((455,440),(440,230)),((300,640),(290,725)),((300,735),(420,690)),((430,680),(400,560)),((560,640),(570,720)),((585,715),(625,660)),((640,650),(655,560))],sig=30,step=16)
-HS=Skin(_only(_only(_h(660,1235),660,700,0,628),660,675,0,1080),[((960,1075),(960,840)),((965,790),(965,470)),((945,380),(970,130)),((860,520),(830,680)),((790,690),(690,740)),((1150,520),(1170,690)),((1090,700),(960,780))],sig=36,step=18)
-HD=Skin(_h(1235,1920),[((1530,1075),(1530,920)),((1525,870),(1530,500)),((1500,420),(1540,130)),((1350,190),(1730,300)),((1420,600),(1355,670)),((1340,650),(1310,520)),((1300,470),(1400,430)),((1740,640),(1620,760))],sig=44,step=20)
+HJ=Skin(_who(440,700),[((420,1075),(420,900)),((440,860),(445,520)),((455,440),(440,230)),((300,640),(290,725)),((300,735),(420,690)),((430,680),(400,560)),((560,640),(570,720)),((585,715),(625,660)),((640,650),(655,560))],sig=30,step=16)
+HS=Skin(_who(960,600),[((960,1075),(960,840)),((965,790),(965,470)),((945,380),(970,130)),((860,520),(830,680)),((790,690),(690,740)),((1150,520),(1170,690)),((1090,700),(960,780))],sig=36,step=18)
+HD=Skin(_who(1530,700),[((1530,1075),(1530,920)),((1525,870),(1530,500)),((1500,420),(1540,130)),((1350,190),(1730,300)),((1420,600),(1355,670)),((1340,650),(1310,520)),((1300,470),(1400,430)),((1740,640),(1620,760))],sig=44,step=20)
 def bit(T,t0,a=.25,h=1.,c=.35):return ez(T,t0,a)*(1-ez(T,t0+a+h,c))
-def hands3(d,T,M,bl=((),(),()),who='jsd',jy=0,sm=0,ds=0,keys=()):
+def hands3(d,T,M,bl=((),(),()),who='jsd',jy=0,sm=0,ds=0,keys=(),rise=0,srise=0,give=0,them=0,us=0,bitey=0):
     """jay shows his hands: a small push, then turns them. semm brings his own up to look. des eyes the sandwich"""
-    n=lambda f,p=0:math.sin(T*f+p);im=OH.im([mo('jay',T),mo('semm',T),mo('des',T),blink('jay',T,bl[0]),blink('semm',T,bl[1]),blink('des',T,bl[2]),*keys]);tk=lambda w:1.2*math.sin(T*2.7) if mo(w,T) else 0
+    n=lambda f,p=0:math.sin(T*f+p);im=OH.im([mo('jay',T),mo('semm',T),mo('des',T),blink('jay',T,bl[0]),blink('semm',T,bl[1]),blink('des',T,bl[2]),*keys]);tk=lambda w:1.2*math.sin(T*2.7)*said(w,T)
     if 'j' in who:
-        t=rot((430,900),.6*n(1.6));h=rot((455,455),1.1*n(1.15)+tk('jay')+1.5*jy,t[0]@np.array([455,455.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];w=5*math.sin(T*8.5)*jy;up=-16*jy
-        ul=rot((300,600),-3*jy,p((300,600)));eL=ul[0]@np.array([292,730.])+ul[1];fl=rot((292,730),-5*jy+.4*w,eL);wl=fl[0]@np.array([430,690.])+fl[1];hl=rot((430,690),-5*jy+1.3*w,wl)
-        ur=rot((560,600),3*jy,p((560,600)));eR=ur[0]@np.array([575,722.])+ur[1];fr=rot((575,722),5*jy-.4*w,eR);wr=fr[0]@np.array([628,660.])+fr[1];hr=rot((628,660),5*jy-1.3*w,wr);d=over(d,HJ.draw([ID_,t,h,ul,fl,hl,ur,fr,hr],M,im))
+        t=rot((430,900),.6*n(1.6));h=rot((455,455),1.1*n(1.15)+tk('jay')+1.5*jy,t[0]@np.array([455,455.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];w=5*math.sin(T*8.5)*jy;dn=np.array([0,250*rise])
+        ul=rot((300,600),-3*jy,p((300,600)));eL=ul[0]@np.array([292,730.])+ul[1]+dn*.35;fl=rot((292,730),-5*jy+.4*w-38*rise,eL);wl=fl[0]@np.array([430,690.])+fl[1];hl=rot((430,690),-5*jy+1.3*w,wl)
+        ur=rot((560,600),3*jy,p((560,600)));eR=ur[0]@np.array([575,722.])+ur[1]+dn*.35;fr=rot((575,722),5*jy-.4*w+38*rise,eR);wr=fr[0]@np.array([628,660.])+fr[1];hr=rot((628,660),5*jy-1.3*w,wr);d=over(d,HJ.draw([ID_,t,h,ul,fl,hl,ur,fr,hr],M,im))
     if 's' in who:
-        t=rot((960,860),.5*n(1.4,1));h=rot((950,390),.9*n(1.05,2)+tk('semm')-3.*sm,t[0]@np.array([950,390.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];dn=1-sm;ua=rot((860,540),-2*dn,p((860,540)));wa=ua[0]@np.array([800,694.])+ua[1];ha=rot((800,694),(-7+1.2*n(2.3))*dn+4*sm*n(1.9),wa);ub=rot((1150,540),2*dn,p((1150,540)));wb=ub[0]@np.array([1090,705.])+ub[1];hb=rot((1090,705),(6-1.2*n(2.1,.7))*dn-4*sm*n(1.7,1),wb);d=over(d,HS.draw([ID_,t,h,ua,ha,ub,hb],M,im))
+        t=rot((960,860),.5*n(1.4,1));h=rot((950,390),.9*n(1.05,2)+tk('semm')-3.*sm,t[0]@np.array([950,390.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];dn=1-sm;lo=np.array([0,210.*srise]);ua=rot((860,540),-2*dn+7*give+5*them,p((860,540)));wa=ua[0]@np.array([800,694.])+ua[1]+lo;ha=rot((800,694),(-7+1.2*n(2.3))*dn+4*sm*n(1.9)+15*give+13*them-20*srise,wa);ub=rot((1150,540),2*dn-4*us,p((1150,540)));wb=ub[0]@np.array([1090,705.])+ub[1]+lo;hb=rot((1090,705),(6-1.2*n(2.1,.7))*dn-4*sm*n(1.7,1)-14*us+16*srise,wb);d=over(d,HS.draw([ID_,t,h,ua,ha,ub,hb],M,im))
     if 'd' in who:
-        t=rot((1525,920),.5*n(1.5,.5));h=rot((1520,440),1.*n(1.1,.7)+tk('des')-3.5*ds,t[0]@np.array([1520,440.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];u=rot((1420,600),-1.5*ds,p((1420,600)));e=u[0]@np.array([1352,668.])+u[1];f=rot((1352,668),2.5*ds+.8*n(1.6),e);w=f[0]@np.array([1312,535.])+f[1];sd=rot((1312,535),6*math.sin(T*2.4)*ds,w);d=over(d,HD.draw([ID_,t,h,h,u,f,sd,t],M,im))
+        t=rot((1525,920),.5*n(1.5,.5));h=rot((1520,440),1.*n(1.1,.7)+tk('des')-3.5*ds,t[0]@np.array([1520,440.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];u=rot((1420,600),-1.5*ds,p((1420,600)));e=u[0]@np.array([1352,668.])+u[1];f=rot((1352,668),2.5*ds+.8*n(1.6)+bitey,e);w=f[0]@np.array([1312,535.])+f[1];sd=rot((1312,535),6*math.sin(T*2.4)*ds,w);d=over(d,HD.draw([ID_,t,h,h,u,f,sd,t],M,im))
     return d
 def c2h(t0,s0,cx,cy,who='jsd',dur=5.,X=960,Y=540,**k_):
     def f(t):
@@ -114,9 +121,21 @@ _mk=np.zeros(MG.g.shape[:2],np.uint8);cv2.fillPoly(_mk,[np.array([(0,948),(1920,
 def ml(inv,a=0,b=1920):o=lay(MG.g,a,b);o[...,3]=cv2.min(o[...,3],255-_mk if inv else _mk);return o
 MJ=Skin(ml(True,0,900),[((480,940),(520,760)),((690,700),(700,520)),((340,900),(420,760))],sig=60,step=22);MS_=Skin(ml(True,1100,1920),[((1480,1080),(1480,900)),((1480,860),(1480,460)),((1450,370),(1490,130)),((1440,830),(1420,880))],sig=54,step=22);MT=ml(False);MTp=pmul(MT)
 def cutm(im):o=im.copy();q=(_mk>127);o[q]=0;return o
+OG.look('jaytop',[(451,375,19,15),(514,375,12,16)],.95,-.05,IN,lid=.10,skin=(82,132,212));OG.look('jaylow',[(451,375,19,15),(514,375,12,16)],.85,.75,IN,lid=.16,skin=(82,132,212))
+_DIP=45.0
 def c5(t,z=1.,zx=960,zy=540):
-    T=t+43.7;k=ez(t,-.4,7);s=(1.02+.05*k)*z;M=sc_(s,960-20*k if z==1 else zx,540-10*k if z==1 else zy);d=roomB(T,k,cam=(.12-(.18 if z>1 else 0),.02,.75+.08*k+(z-1)*.7,1.06,960,540),b=6);n=lambda f,p=0:math.sin(T*f+p);im=cutm(MG.im([mo('jay',T),mo('semm',T),blink('semm',T,(45.0,46.2,48.55)),blink('jay',T,(46.0,46.35))]))
-    q=ez(t,4.45,.5);t1=rot((1480,940),.4*n(1.4));h1=rot((1450,390),.8*n(1.1)+3.2*ez(t,1.2,.6)-2*q,t1[0]@np.array([1450,390])+t1[1]);d=over(d,MS_.draw([ID_,t1,h1,t1],M,im));t2=rot((480,948),.35*n(1.7));sq=bit(T,44.6,.5,.5,.5)-.8*bit(T,45.9,.4,.3,.4);h2=rot((640,820),.7*n(1.5)+1.6*sq+1.1*math.sin(T*2.7)*(mo('jay',T) is not None),t2[0]@np.array([640,820])+t2[1]);d=over(d,MJ.draw([t2,h2,t2],M,im));d=over(d,cv2.warpAffine(MTp,M,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_LINEAR));d=motes(d,T,.4,18,9);return finish(d,t)
+    T=t+43.7;k=ez(t,-.4,7);s=(1.02+.05*k)*z;M=sc_(s,960-20*k if z==1 else zx,540-10*k if z==1 else zy);d=roomB(T,k,cam=(.12-(.18 if z>1 else 0),.02,.75+.08*k+(z-1)*.7,1.06,960,540),b=6);n=lambda f,p=0:math.sin(T*f+p)
+    ky=pick(T,[(43.7,'semmkid'),(45.75,'semmtop'),(46.3,'semmkid'),(48.75,None),(48.95,'semmtop'),(49.22,'semmah')]);im=cutm(MG.im([mo('jay',T),mo('semm',T),blink('semm',T,(44.6,48.86,50.2)),blink('jay',T,(46.5,)),ky]))
+    t1=rot((1480,940),.4*n(1.4));h1=rot((1450,390),.8*n(1.1)-2.2*bit(T,45.7,.25,.35,.3)-1.5*bit(T,48.9,.18,.12,.2)+2.6*ez(T,49.2,.25)-1.4*ez(T,49.75,.4),t1[0]@np.array([1450,390.])+t1[1]);d=over(d,MS_.draw([ID_,t1,h1,t1],M,im))
+    if T<_DIP:   # standing, sizing it up
+        q=max(0.,(T-_DIP+.21)/.21);q=q*q;up=1.*n(1.6)-2.5*bit(T,44.0,.25,.35,.2);MJs=M@np.array([[1,0,95],[0,1,70],[0,0,1.]]);im2=OG.im([pick(T,[(43.6,'jaytop'),(44.45,'jaylow')]),blink('jay',T,(44.38,))]);tj=rot((430,900),13*q,(430+26*q,900+215*q));hj=rot((455,455),up+3*ez(T,44.42,.25)+7*q,tj[0]@np.array([455,455.])+tj[1]);J=OJ.draw([tj,tj,hj,tj,tj],MJs,im2);yb=int(round(M[1,0]*0+M[1,1]*948+M[1,2]));J[max(0,yb):]=0;d=over(d,J)
+    else:
+        u=T-_DIP;ov=math.exp(-u*7)*math.cos(u*15);t2=rot((480,948),.35*n(1.7)-2.2*ov);sq=bit(T,45.45,.35,.3,.35)-.8*bit(T,46.2,.3,.2,.3);h2=rot((640,820),.7*n(1.5)+1.8*sq-3*ov+1.1*math.sin(T*2.7)*said('jay',T),t2[0]@np.array([640,820.])+t2[1]);d=over(d,MJ.draw([t2,h2,t2],M,im))
+    d=over(d,cv2.warpAffine(MTp,M,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_LINEAR));d=motes(d,T,.4,18,9);return finish(d,t)
+for _n,_x,_y,_l in(('semmdes',.95,.15,.22),('semmtop',-.85,.30,.26),('semmkid',-.95,.75,.30),('semmfloor',-.2,.85,.40),('semmaway',-.95,.1,.16)):MG.look(_n,[(1401,280,14,11),(1472,279,20,13)],_x,_y,IN,lid=_l,skin=(150,190,245))
+MG.face('semmah',[('up',1401,240,40,28,9),('up',1472,238,46,28,9)],IN,([(1401,280,14,11),(1472,279,20,13)],-.95,.6,.12,(150,190,245)))
+def clasp(d,T,M,bl=(),semm=0,key=None,lean=0):
+    n=lambda f,p=0:math.sin(T*f+p);t1=rot((1480,940),.5*n(1.4)+lean,(1480,940-2*n(1.7)));h1=rot((1450,390),1.*n(1.05,2)+1.3*math.sin(T*2.7)*said('semm',T)+semm,t1[0]@np.array([1450,390.])+t1[1]);im=cutm(MG.im([mo('semm',T),blink('semm',T,bl),key]));return over(d,MS_.draw([ID_,t1,h1,t1],M@np.array([[1,0,-508],[0,1,0],[0,0,1.]]),im))
 # the bottom line, and the photo
 _vf=np.zeros((H,W,4),np.uint8)
 for (x,y,a,b) in((170,120,1,1),(1750,120,-1,1),(170,960,1,-1),(1750,960,-1,-1)):cv2.polylines(_vf,[np.array([(x+90*a,y),(x,y),(x,y+90*b)],np.int32)],False,(245,245,245,235),7,cv2.LINE_AA)
@@ -132,11 +151,31 @@ def c6(t):
         f=max(0,1-abs(t-sh)/.09) if t<sh else max(0,1-(t-sh)/.28);d=cv2.addWeighted(d,1-f,np.full_like(d,250),f,0)
     else:d=motes(d,T,.4,16,2)
     return finish(d,t) if not ph else d
+def office(t0,s0,cx,cy,dur,who,X=960,Y=540,push=.04):
+    """one shot of the office. who: list of (d,T,M)->d, back to front"""
+    def f(t):
+        T=t+t0;k=ez(t,-.5,dur);s=s0*(1+push*k);d=roomB(T,k,cam=(-.10+.05*k+(cx-960)/2600,0,.55+.10*k+(s0-1)*.9,1.06,960,560));M=sc_(s,cx,cy,X,Y)
+        for w in who:d=w(d,T,M)
+        return finish(motes(d,T,.4,18,8),t)
+    return f
+def pick(T,L):
+    q=None
+    for a,k in L:
+        if T>=a:q=k
+    return q
+# he stands with his palms out for the first talk: them, us, then the shrug that gives up
+_talk=lambda T:dict(sm=ez(T,5.6,.35)*(1-ez(T,10.5,.6)),them=bit(T,5.9,.22,.75,.35),us=bit(T,7.25,.22,.9,.35),srise=.3*(1-ez(T,5.45,.4))+.3*ez(T,10.5,.7))
+A_=[lambda d,T,M:trio(d,T,M,BL,'j',jay=1.5*bit(T,3.05,.2,1.6)),lambda d,T,M:hands3(d,T,M,((),(5.4,8.7,10.5),()),'s',keys=[pick(T,[(3.6,'semmjay'),(5.8,None),(7.2,None),(8.75,'semmside'),(10.55,'semmdown')])],**_talk(T)),lambda d,T,M:trio(d,T,M,BL,'d',chew=T<11.2,des=-2*bit(T,9.,.3,1.2))]
+B_=[lambda d,T,M:clasp(d,T,M,(12.55,14.15),key=pick(T,[(11.4,'semmfloor'),(12.0,'semmdes'),(14.2,'semmfloor'),(14.9,'semmdes')]),semm=3.2*ez(T,11.9,.3)-2.6*ez(T,14.1,.3)+1.8*ez(T,14.85,.25),lean=.8*ez(T,11.9,.4)),lambda d,T,M:trio(d,T,M,BL,'d',des=-2*ez(T,11.5,.4))]
+D_=[lambda d,T,M:trio(d,T,M,BL,'j',jay=2.2*bit(T,23.15,.2,1.2),keys=['jaysmile'] if 22.95<=T<24.75 and not mo('jay',T) or 24.61<T<25.4 else []),lambda d,T,M:hands3(d,T,M,((),(24.9,26.75),()),'s',srise=.3*(1-ez(T,25.3,.3))+.3*ez(T,26.5,.4),sm=ez(T,25.3,.3),keys=[pick(T,[(22.9,'semmside'),(25.05,'semmdown'),(26.0,'semmjay')])]),lambda d,T,M:trio(d,T,M,BL,'d',chew=T<25.9,des=2.*bit(T,26.05,.2,1.))]
+E_=[lambda d,T,M:trio(d,T,M,BL,'j',keys=['jayaway'],turn=ez(T,31.3,.3)),lambda d,T,M:clasp(d,T,M,(32.6,),key='semmaway',semm=-4*ez(T,31.35,.25)),lambda d,T,M:trio(d,T,M,BL,'d',keys=['desaway'],turn=ez(T,31.4,.3))]
+F_=[lambda d,T,M:trio(d,T,M,BL,'j',jay=2*bit(T,33.85,.2,.7)),lambda d,T,M:clasp(d,T,M,(34.95,),key=pick(T,[(33.5,'semmaway'),(33.95,'semmkid')]),semm=-3*ez(T,33.95,.25)+3.5*ez(T,35.2,.2),lean=-1.2*ez(T,35.2,.3))]
+G_=[lambda d,T,M:hands3(d,T,M,BLH,'s',srise=.32*(1-ez(T,39.2,.4)),sm=.6*ez(T,39.45,.45),keys=['semmdown']),lambda d,T,M:hands3(d,T,M,BLH,'d',ds=ez(T,39.75,.35),bitey=7*bit(T,39.12,.28,.2,.45)-6*ez(T,40.1,.45))]
+H_3=[lambda d,T,M:hands3(d,T,M,BLH,'j',jy=1-ez(T,41.3,.5)),lambda d,T,M:hands3(d,T,M,BLH,'s',sm=.3,give=ez(T,40.62,.3)-.35*ez(T,42.0,.5),keys=['semmjay'],srise=0),lambda d,T,M:hands3(d,T,M,BLH,'d',ds=1-.6*ez(T,41.6,.6),bitey=-6)]
 aw=lambda T:['jayaway','semmaway','desaway'] if T>31.35 else []
-S3=[(0,3.6,c1),(3.6,7.8,c2(3.6,1.,960,540)),(11.4,4.6,c2(11.4,1.34,1240,450,'sd',7,des=lambda T:-2*ez(T,11.5,.4),semm=lambda T:3*ez(T,14.2,.4))),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,4.05,c2(22.95,1.08,900,520,'jsd',6)),(27.,4.4,c4),(31.4,2.1,c2(31.4,1.,960,540,'jsd',4,keys=aw,turn=lambda T:ez(T,31.3,.3))),(33.5,3.15,c2(33.5,1.42,700,440,'js',4,semm=lambda T:-3*ez(T,35.2,.3))),
-    (36.65,2.55,c2h(36.65,1.40,575,470,'js',3,jy=lambda T:ez(T,36.7,.35))),
-    (39.2,1.4,c2h(39.2,1.38,1170,470,'sd',3,ds=lambda T:ez(T,39.5,.5),sm=0)),
-    (40.6,3.1,c2h(40.6,1.06,960,520,'jsd',4,jy=lambda T:1-ez(T,41.3,.5),sm=lambda T:ez(T,40.55,.3),ds=lambda T:1-ez(T,41.6,.6),keys=['semmup'])),(43.7,3.15,c5),(46.85,1.95,lambda t:c5(t+3.15,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
+S3=[(0,3.6,c1),(3.6,7.8,office(3.6,1.,960,540,8.,A_)),(11.4,4.6,office(11.4,1.34,1240,450,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,4.05,office(22.95,1.08,900,520,6,D_)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
+    (36.65,2.55,c2h(36.65,1.92,470,470,'j',3,X=930,jy=lambda T:ez(T,36.72,.5),rise=lambda T:1-ez(T,36.66,.42))),
+    (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,3.15,c5),(46.85,1.95,lambda t:c5(t+3.15,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
 def frame(T):
     for a,n,f in S3:
         if T<a+n-1e-6:return f(T-a)

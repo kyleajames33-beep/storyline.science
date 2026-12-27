@@ -22,7 +22,7 @@ _hm=np.zeros(_ck.shape[:2],np.uint8);cv2.fillPoly(_hm,[np.array([(740,540),(772,
 MGc=Cast('scope',CO,dict(semm=((1380,342,138,98),(1434,375),17)),dict(semm=[(1401,279,18,15,1425,300),(1472,279,25,18,1425,300)]));MSc=Skin(lay(MGc.g,1100,1920),[((1480,1080),(1480,900)),((1480,860),(1480,460)),((1450,370),(1490,130)),((1440,830),(1420,880))],sig=54,step=22)
 OGc=Cast('office3',CO,dict(jay=((410,415,118,98),(488,447),14)),dict(jay=[(451,375,23,19,480,390),(514,375,16,20,480,390)]));OJc=Skin(lay(OGc.g,0,640),[((420,1075),(420,900)),((435,850),(440,520)),((455,440),(440,230)),((330,720),(590,690)),((350,560),(330,690))],sig=52,step=22)
 CRc=Cast('crew3',CO,dict(mate=((1540,290,110,80),(1605,330),13)),dict(mate=[(1563,282,38,40,1500,300),(1629,258,35,39,1500,300)]))
-n_=lambda T,f,p=0:math.sin(T*f+p);tk=lambda w,T:1.3*math.sin(T*2.7) if mo(w,T) else 0
+n_=lambda T,f,p=0:math.sin(T*f+p);tk=lambda w,T:1.3*math.sin(T*2.7)*said(w,T)
 def mroom(T,cam,b,dark=.86):
     d=MORG.draw(cam,b=b,dark=dark);x,y=MORG.P((1118-1215)/1300*5.2,(272-597)/1300*5.2,5.2,cam);s=MORG.k(5.2,cam)/250;d=glow(d,x,y,300*s,.20*flick(T),(100,180,255));x,y=MORG.P(-.24,-1.05,11.4,cam);return glow(d,x,y,150*MORG.k(11.4,cam)/112,.12,(235,215,170))
 def std(d,T,S,im,M,torso,neck,head=0,t0=.5,arms=()):
