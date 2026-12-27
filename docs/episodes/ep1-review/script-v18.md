@@ -6,11 +6,13 @@ NURSE: It's Door One till four, love. Then it's Door Two.
 ANNA: Then I'll wait.
 NURSE: You're having a baby. You can't wait.
 ANNA: My sister went in that one.
+*The camera goes towards Door One.*
+ANNA: One in ten don't come out.
 *The nurse looks at Door One. She sits down on the floor beside her.*
 *Behind them, a third door opens. Round, copper, in the middle of a stone wall. It does not belong there. DES, with a spanner and a sandwich.*
 DES: Sorry. Is this the shed?
 *Something like a small walking tree looks out past him, writing in a notebook. MATE. The next voice is hers.*
-MATE (voice): Behind Door One are the best doctors in Vienna. One mother in ten dies there.
+MATE (voice): Behind Door One are the best doctors in Vienna.
 *Door Two.*
 MATE (voice): Behind Door Two are the midwives. It is much safer.
 *Des, chewing.*
@@ -18,7 +20,9 @@ MATE (voice): And that is Desmond. He is from 2026. He was looking for his mower
 *TITLE, over the two doors: THE BEST DOCTOR IN VIENNA*
 
 ## 2. The good one
-*Mate and Jayden climb out after him. The copper door swings shut behind them. Now there's only wall.*
+*JAYDEN, fourteen, in the copper doorway. He looks up the corridor, then down it.*
+JAYDEN: Des. This isn't the shed.
+*He climbs out. The copper door swings shut behind them. Now there's only wall.*
 DES: Jayden. The door's gone.
 JAYDEN: Mate, your door's gone.
 *Mate's hand has already gone straight to the right spot on the wall. She takes it away again.*
@@ -35,12 +39,17 @@ SEMMELWEIS: No. I wouldn't either.
 *That isn't what doctors say.*
 ANNA: You work in there.
 SEMMELWEIS: It's called childbed fever. I'm trying to find out what causes it.
+DES (off screen): Any luck?
+*Semmelweis looks up at him.*
+SEMMELWEIS: I've got a list of everything it isn't.
 
 ## 3. Everything it isn't
 *His office, next to the doors. A long list on the wall, nearly all of it crossed out. The corridor clock shows through the open door. Quarter to four.*
 JAYDEN: So what's different about Door Two?
 SEMMELWEIS: They've got midwives. We've got doctors. We're supposed to be the safe one.
-*Des is reading the list.*
+*Des has been reading down the list. The last line, crossed out: THE BELL.*
+DES: The bell?
+SEMMELWEIS: The priest's.
 DES: You thought the priest was killing them?
 SEMMELWEIS: Not on purpose.
 *He's a bit embarrassed about this one.*

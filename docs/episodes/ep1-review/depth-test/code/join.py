@@ -7,8 +7,8 @@ def level(p,out,I=-16.4):
     R('ffmpeg','-y','-v','error','-i',p,'-af',f'volume={I-lufs(p)[0]}dB,alimiter=limit=0.82:attack=3:release=60:level=0','-ar','48000',out)
 def fit(p,n):x,_=sf.read(p);b=np.zeros((n*2000,2));b[:min(len(b),len(x))]=x[:len(b)];return b
 n6=['s6n_0.mp4','s6n_1.mp4'];nb=['s6b_0.mp4','s6b_1.mp4'];sf.write('pre6all.wav',np.vstack([fit('pre6.wav',nf(n6)),fit('pre6b.wav',nf(nb))]),48000)
-R('ffmpeg','-y','-v','error','-i','ep1-scenes-1-3.mp4','-vn','-ar','48000','s13.wav')
-SC=[('s13.wav',['op4_0.mp4','op5_1.mp4','of3_0.mp4','of3_1.mp4']),('pre4.wav',['s4g_0.mp4','s4g_1.mp4']),('pre5.wav',['s5g_0.mp4','s5g_1.mp4']),('pre6all.wav',n6+nb)]
+op=['op6_0.mp4','op6_1.mp4'];of=['of4_0.mp4','of4_1.mp4'];sf.write('s13.wav',np.vstack([fit('mix.wav',nf(op)),fit('mix3.wav',nf(of))]),48000)
+SC=[('s13.wav',op+of),('pre4.wav',['s4g_0.mp4','s4g_1.mp4']),('pre5.wav',['s5g_0.mp4','s5g_1.mp4']),('pre6all.wav',n6+nb)]
 X=[];L=[]
 for i,(w,P) in enumerate(SC):level(w,f'_l{i}.wav');n=nf(P);X.append(fit(f'_l{i}.wav',n));L+=[f'file {q}' for q in P];print(w,n,round(n/24,2),lufs(f'_l{i}.wav'))
 open('jall.txt','w').write('\n'.join(L));sf.write('mixall.wav',np.vstack(X),48000)

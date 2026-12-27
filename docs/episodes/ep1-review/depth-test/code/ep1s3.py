@@ -191,10 +191,31 @@ def c6(t):
     if t<1.75:
         k_=OFB;OFB=OFC;g=_oc6(t);OFB=k_;u=min(1,max(0,(t-.42)/1.2));x=int(430+1050*u);f=np.hstack([f[:,:x],g[:,x:]])
     return f
-S3=[(0,3.6,c1),(3.6,1.9,office(3.6,1.22,960,455,4,A0)),(5.5,5.9,office(5.5,1.,960,540,7.,A_)),(11.4,4.6,office(11.4,1.55,1225,400,7,B_)),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
+bell2=lambda t:_bell2(t)
+S3=[(0,3.6,c1),(3.6,1.9,office(3.6,1.22,960,455,4,A0)),(5.5,5.9,office(5.5,1.,960,540,7.,A_)),(9.65,6.35,bell2),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,1.95,office(22.95,1.7,470,455,3,D_,X=900)),(24.9,2.1,office(24.9,1.22,960,455,4,D2)),(27.,4.4,c4),(31.4,2.1,office(31.4,1.22,960,455,4,E_)),(33.5,3.15,office(33.5,1.42,700,440,4,F_)),
     (36.65,2.55,c2h(36.65,1.92,470,470,'j',3,X=930,jy=lambda T:ez(T,36.72,.5),rise=lambda T:.34*(1-ez(T,36.62,.34)))),
     (39.2,1.4,office(39.2,1.38,1170,470,3,G_)),(40.6,3.1,office(40.6,1.06,960,520,4,H_3)),(43.7,1.3,slide),(45.,1.8,lambda t:c5(t+1.3,1.72,1245,455)),(46.8,2.,lambda t:c5(t+3.1,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
-def frame(T):
-    for a,n,f in S3:
-        if T<a+n-1e-6:return f(T-a)
+# "the bell?" he's been reading down the list. these two shots run on film time, the rest of the scene on its own
+LX=[('des',*ln('desXa',1,.42)),('semm',*ln('semmXb',1,10.0))]
+_two=office(9.65,1.55,1225,400,8.5,B_)
+def bell1(t):
+    """what he's reading: the last line on the list"""
+    k=ez(t,-.05,.95);u=t/1.6;cam=(0,-.16,2.10,mx(1.02,1.62,k)+.05*u,mx(972,1330,k)+16*u,mx(560,298,k)-10*u);d=OFA.draw(cam,b=0,dark=.94);d=motes(d,t,.4,14,5);return finish(d,t)
+def _bell2(t):
+    if t>=1.75:return _two(t)
+    k=list(LN);LN[:]=[LX[1]];d=_two(t);LN[:]=k;return d
+ED3=[(0.,11.4),(900.,901.6),(9.65,57.2)]   # story ranges in the order they play
+S3=[q for q in S3[:3]]+[(900.,1.6,bell1)]+S3[3:]
+FEND3=sum(b-a for a,b in ED3)
+def frame(F):
+    for n,(a,b) in enumerate(ED3):
+        if F<b-a-1e-6:break
+        F-=b-a
+    else:return c6(6.45)
+    T=a+F
+    if n==0:Q=S3[:3]
+    elif n==1:Q=S3[3:4]
+    else:Q=S3[4:]
+    for a,n_,f in Q:
+        if a-1e-6<=T<a+n_-1e-6:return f(max(0.,T-a))
     return c6(6.45)

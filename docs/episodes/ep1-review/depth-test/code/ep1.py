@@ -38,11 +38,12 @@ class Cast:
 A='/home/claude/w/ep1d/aud/'
 L=[('nurse','a',0.05,2.29,1.14),('nurse','a',2.43,3.54,3.61),('anna','a',3.26,4.44,4.97),('nurse','a',4.81,7.36,6.50),('anna','a',6.51,8.24,9.56),
    ('des','a',0.05,2.44,15.66),
-   ('mate','a',0.05,3.50,19.59),('mate','a',3.50,5.44,23.42),('mate','a',7.03,9.30,25.71),('mate','a',9.27,10.50,28.17),('mate','a',11.73,13.41,29.99),('mate','a',13.41,15.36,31.93),('mate','a',15.33,16.68,34.14),
+   ('mate','a',0.05,3.50,19.59),('mate','a',7.03,9.30,25.71),('mate','a',9.27,10.50,28.17),('mate','a',11.73,13.41,29.99),('mate','a',13.41,15.36,31.93),('mate','a',15.33,16.68,34.14),
    ('des','a',4.16,6.48,42.42),('jay','a',0.10,2.31,44.94),('mate','a',17.97,19.03,47.89),('mate','a',19.03,20.09,49.15),('mate','a',20.09,21.34,50.42),
    ('anna','a',9.49,10.84,54.29),('nurse','a',8.39,9.68,55.95),('nurse','a',9.65,10.33,57.44),
    ('nurse','a',11.33,12.67,59.59),('nurse','a',12.66,14.90,61.06),('nurse','a',14.89,16.94,63.39),
-   ('semm','a',0.12,2.26,66.80),('anna','a',12.02,13.46,69.31),('semm','a',3.17,5.07,71.11),('anna','a',14.55,15.98,73.53),('semm','a',6.10,8.24,75.54),('semm','a',8.23,10.46,77.89)]
+   ('semm','a',0.12,2.26,66.80),('anna','a',12.02,13.46,69.31),('semm','a',3.17,5.07,71.11),('anna','a',14.55,15.98,73.53),('semm','a',6.10,8.24,75.54),('semm','a',8.23,10.46,77.89),
+   ('anna','x',0.31,2.64,900.55),('jay','x',0.17,2.32,1000.40),('des','x',0.07,0.85,80.95),('semm','x',6.95,9.43,82.35)]
 SW=dict(nurse=.05,anna=.05)
 _E={}
 def bit(T,a,up,hold,dn=.3):
@@ -117,6 +118,9 @@ def s2(t0,k0=0.):
 # ------------------------------------------------ 3  Door One
 def s3(t):
     k=ez(t,-.2,2.9);cam=(mx(.3,-1.45,k),mx(-.05,-.35,k),mx(5.2,11.0,k),1.,960,mx(610,560,k));d=HALL.draw(cam,b=0,dark=.90-.16*k);d=motes(d,t+11,.4,18,5);return finish(d,t)
+def s3L(t):
+    """'one in ten don't come out.' the door just stands there"""
+    k=ez(t,-.2,4.4);cam=(mx(.3,-1.45,k),mx(-.05,-.35,k),mx(5.2,11.35,k),1.,960,mx(610,560,k));d=HALL.draw(cam,b=0,dark=.90-.20*k);d=motes(d,t+11,.4,18,5);return finish(d,t)
 # ------------------------------------------------ 4  a door opens where there is no door
 WALL=cv2.imread(CUT+'bg-ward-bedside.png')
 _a,_b_,_c_,_d_=1400,1800,2290,2710;_p2=WALL[_a:_b_,_c_-560:_d_-560].copy();_w=np.zeros((_b_-_a,_d_-_c_),np.float32);_w[24:-8,24:-24]=1;_w=cv2.GaussianBlur(_w,(0,0),8)[...,None];WALL[_a:_b_,_c_:_d_]=(WALL[_a:_b_,_c_:_d_]*(1-_w)+_p2*_w).astype(np.uint8)
@@ -151,11 +155,21 @@ def s4(t):
     d=motes(d,T,.5,26,7);return finish(d,t)
 # ------------------------------------------------ 5  Mate explains the doors
 def s6(t):
-    T=t+19.4;k=ez(T,25.05,1.6);p=ez(t,0,6)*(1-k)+ez(T,26.2,4)*k*.8;cam=(mx(-1.52,.02,k),-.32,11.05+.45*p-.35*math.sin(k*math.pi),1.,960,548);d=HALL.draw(cam,b=0,dark=mx(.70,.98,k));d=motes(d,T,.4,18,5)
-    if k<1:d=cv2.convertScaleAbs(d,alpha=1-.0*k)
-    return finish(d,t)
+    u=t if t<4.7 else t-1.75   # one line shorter now: the camera has its own clock
+    k=ez(u,3.95,1.6);p=ez(u,0,6)*(1-k)+ez(u,5.1,4)*k*.8;cam=(mx(-1.52,.02,k),-.32,11.05+.45*p-.35*math.sin(k*math.pi),1.,960,548);d=HALL.draw(cam,b=0,dark=mx(.70,.98,k));d=motes(d,u+19.4,.4,18,5);return finish(d,u)
 def s7(t):
     T=t+29.7;k=ez(t,-.3,6.2);z=1.34+.16*k;d=wall(z,900,520,2.6,.80);s=1.42+.10*k;fx,fy=1040,1420+60*k;m=[None,'deschew'][int(T*3.3)%2] if T<36.0 else None;d=pod(d,fx,fy,s,1,True,T,[m,blink('des',T,(31.3,33.6,35.4))],Tw=podT(T,chew=1));d=glow(d,fx+20,fy-560*s,900,.20,(120,205,255));d=motes(d,T,.5,26,7);return finish(d,t)
+def sJ(t):
+    """and there's a kid with them"""
+    T=t+1000.;k=ez(t,-.3,4.);z=1.34+.10*k;d=wall(z,900,520,2.6,.80);s=1.42+.07*k;fx,fy=1040,1420+40*k;d=pod(d,fx,fy,s,1,False);d=glow(d,fx+20,fy-560*s,900,.20,(120,205,255));u=ez(t,2.25,.62);w=ez(t,.05,.45);n=lambda f,p=0:math.sin(t*f+p)
+    q=s*mx(mx(.80,.86,w),1.12,u);X=fx+mx(34,4,w)-330*u;Y=mx(mx(585,560,w),500,u)+34*bit(t,2.25,.16,.0,.2)-22*bit(t,2.52,.14,.0,.2);M=np.array([[q,0,X-985*q],[0,q,Y-330*q]],float);im=CR.im([mouth('jay',T),blink('jay',T,(1000.30,1001.95))])
+    tj=rot((975,770),.6*n(1.5,1)-2.5*u*(1-u)*4*.5,(975,770-2*n(1.9)));hj=rot((990,380),1.2*n(1.2,2)-5*bit(t,.10,.22,.30,.25)+3.5*bit(t,.95,.25,.7,.3)+1.3*n(2.7)*said1('jay',T),tj[0]@np.array([990,380.])+tj[1]);q_=CJ.draw([ID_,tj,hj,hj,tj],M,im)
+    if u<1:
+        a=1-.22*(1-u)*(1-.5*w);q_=cv2.multiply(q_,(a,a,a,1.))
+    d=wshadow(d,q_,u);d=motes(d,T,.5,26,7);return finish(d,t)
+def wshadow(d,q,u):
+    if u<=0:return over(d,q)
+    s=cv2.warpAffine(q[...,3],np.float32([[1,0,46*u],[0,1,14*u]]),(W,H));s=cv2.convertScaleAbs(cv2.GaussianBlur(s,(0,0),1.6),alpha=.24*u);return over(cv2.multiply(d,cv2.merge([255-s]*3),scale=1/255.),q)
 # ------------------------------------------------ 6  title
 def s8(t):
     k=ez(t,-.3,5);cam=(-.55,-.30,9.3+.8*k,1.,960,590);d=HALL.draw(cam,b=0,dark=.90-.38*ez(t,.05,.7));a=ez(t,.35,.6);d=label(d,TX['t0'],960,470,a);d=label(d,TX['t1'],960,604,a);d=label(d,TX['t2'],960,746,ez(t,.75,.6));return finish(d,t)
@@ -280,24 +294,34 @@ def s10(t):
     else:d=e
     d=motes(d,T,.35,16,11);a=ez(t,4.35,.5);d=label(d,TX['n1'],1550,150,a);return finish(d,t)
 # ------------------------------------------------ 9  down on the floor with her
+import expr as _ex
+SA.drawn('semmup',_ex.slide(SA.raw,[(676,303,8,9),(755,302,7,9)],(-9,-7),(-5,-5)),ROOM2)
 def s11(t):
     T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=0,dark=.88);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
-    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn*said1('semm',T))-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));ct=bit(T,71.6,.5,.9,.8);TA=rot((1560,1010),1.1*n(2.1,1)+2.6*ct+.5*ct*math.sin(T*13),(1560,1010-4*n(2.1,.3)-7*ct));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn*said1('anna',T))-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
-    im=SA.im([an,se,'annasoft' if T>73.43 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=settle(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im),yf=1130,wall=(130,26,1.02,.34,5),wallx=(M@np.array([1240,500,1]))[0]);d=motes(d,T,.45,22,3);return finish(d,t)
-SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(11.5,2.4,s3),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,15.6,s11)];END=81.6
+    q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn*said1('semm',T))-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6))-7*ez(T,81.35,.35)+3*ez(T,83.7,.4),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));ct=bit(T,71.6,.5,.9,.8);TA=rot((1560,1010),1.1*n(2.1,1)+2.6*ct+.5*ct*math.sin(T*13),(1560,1010-4*n(2.1,.3)-7*ct));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn*said1('anna',T))-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
+    im=SA.im([an,se,'annasoft' if T>73.43 else None,'semmup' if T>81.4 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7,80.4,81.36,84.55)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=settle(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im),yf=1130,wall=(130,26,1.02,.34,5),wallx=(M@np.array([1240,500,1]))[0]);d=motes(d,T,.45,22,3);return finish(d,t)
+SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(900.,3.35,s3L),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(1000.,2.9,sJ),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,19.4,s11)];END=85.4
 _b2=s2(17.8,.2)
 def s5(t):return _b2(t)
 SH[4]=(17.8,1.6,s5)
-CUTS=[(29.4,29.7),(39.55,40.5),(51.95,54.1)]
+# what plays, in order, in story time. 900 and 1000 are shots that were added later
+EDL=[(0,11.5),(900.,903.35),(13.9,23.2),(24.95,29.4),(29.7,39.55),(1000.,1002.9),(40.5,51.95),(54.1,85.4)]
 def story(F):
     """film time -> story time"""
-    for a,b in CUTS:
-        if F>=a-1e-6:F+=b-a
-    return F
-def film(T):return T-sum(min(max(T-a,0),b-a) for a,b in CUTS)
-FEND=film(END)
+    for a,b in EDL:
+        if F<b-a-1e-6:return a+F
+        F-=b-a
+    return EDL[-1][1]-.05
+def film(T):
+    o=0
+    for i,(a,b) in enumerate(EDL):
+        if a-1e-9<=T<=b+1e-9:return o+T-a
+        if T<900 and a<900 and T<a:return o
+        o+=b-a
+    return o
+FEND=sum(b-a for a,b in EDL)
 def frame(F):
     T=story(F)
     for a,n,f in SH:
-        if T<a+n-1e-6:return f(T-a)
-    return s11(15.55)
+        if a-1e-6<=T<a+n-1e-6:return f(max(0.,T-a))
+    return s11(19.35)
