@@ -5,7 +5,7 @@ LN5=[('jay',*ln('jay1a',8,1.7)),('semm',*ln('semm2b',0,3.75)),('jay',*ln('jay1a'
 END=62.4
 LN[:]=LN5   # the mouths follow this scene's lines
 MORG=Room('morgue',(1215,597),-2.24,1.74,1.9,11.7)
-CO=dict(side=1,k=.95,spread=1.,amb=(.68,.60,.55),keyc=(.24,.32,.40),rim=.85,rimc=(205,195,160))
+CO=dict(fit=dict(L=(1,-.35),lit=(.86,.84,.80),shade=(.60,.56,.53)))
 def look(im,T):return im
 def coat_mouth():
     """his mouth from the coat drawing, same head, laid over the full cheeks"""
