@@ -1,4 +1,17 @@
-# Newest: ep1-so-far.mp4 (138 seconds)
+# Newest: ep1-scenes-1-6.mp4 (5 minutes 7 seconds, watch with sound)
+The first half of Episode 1, scenes 1 to 6 joined. Script: `../script-v18.md`. Scenes 4 and the second half of 6 are new.
+
+| Time | Scene |
+|---|---|
+| 0:00 | 1 and 2: the corridor, the copper door, Semmelweis and Anna |
+| 1:18 | 3: his office, the list, the priest, the microscope |
+| 2:15 | 4: the board of deaths; Jayden lifts the paper off April |
+| 3:01 | 5: the morgue, Jakob's coat |
+| 4:03 | 6: "They're clean", "It's me", he pushes the clock to four, Door Two |
+
+---
+
+# Older: ep1-so-far.mp4 (138 seconds)
 The same opening as `ep1-first-minute.mp4` with a new drawing of Semmelweis on the stairs (0:59), followed by all of scene 3, his office (from 1:21). Script: `../script-v18.md`.
 
 | Time | Shot |

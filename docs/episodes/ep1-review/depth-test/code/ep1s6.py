@@ -4,6 +4,8 @@ import ep1s5,ep1s3,wall
 LN6=[('anna',*ln('anna1b',0,.7)),('nurse',*ln('nurse1b',1,2.2)),('anna',*ln('anna1b',1,8.3)),('semm',*ln('semm3b',0,9.75)),('anna',*ln('anna1b',2,11.55)),('anna',*ln('anna1b',3,14.3)),('semm',*ln('semm3b',1,28.6)),('semm',*ln('semm3b',2,32.0))]
 END=34.4
 LN[:]=LN6;ep1.mouth=mo
+from wallclock import clock as _ck
+HALL.im=cv2.imread(CUT+'bg-corridor.png');_ck(HALL.im,2360,958,96,3,54)   # nearly four
 # ---- one drawing of him, warm and then with all the colour gone
 def warmed(n):
     b=rd(n).copy();c=b.astype(np.float32);z=np.zeros(b.shape[:2],np.uint8);cv2.ellipse(z,(980,330),(150,215),0,0,360,255,-1);z=cv2.GaussianBlur(z,(0,0),5)/255.

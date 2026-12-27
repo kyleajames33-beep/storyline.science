@@ -4,19 +4,21 @@ CUT='/home/claude/w/ep1d/cut/';BX,BY=759,335
 from board import PX,PY,BW,BH,FR,CW
 W0=cv2.imread(CUT+'wallboard.png');SH=cv2.imread(CUT+'sheet.png',-1);F=1500.
 def comp(lift=0.):
-    """the wall with the sheet down (0) to lifted (1). its bottom edge swings out towards us and up"""
-    o=W0.copy();h,w=SH.shape[:2];a=math.radians(128*lift);D=2300.;z=h*math.sin(a);y1=h*math.cos(a);k=D/(D-z);x0,y0=BX+PX,BY+PY
-    S=np.float32([[0,0],[w,0],[w,h],[0,h]]);c=w/2;v=.55*h*0-h*.35;Q=np.float32([[x0,y0+44],[x0+w,y0+44],[x0+c+c*k,y0+44+(y1-h*.3)*k+h*.3*1],[x0+c-c*k,y0+44+(y1-h*.3)*k+h*.3]]);Q[:2,1]-=44 if lift==0 else 44
-    if lift==0:Q=S+np.float32([x0,y0])
-    M=cv2.getPerspectiveTransform(S,Q);p=cv2.warpPerspective(SH,M,(o.shape[1],o.shape[0]),flags=cv2.INTER_AREA,borderValue=(0,0,0,0))
-    if lift>.02:
-        s=np.zeros(o.shape[:2],np.uint8);R=Q.copy();R[2:]+=np.float32([40+120*math.sin(a),60*math.sin(a)]);cv2.fillPoly(s,[np.int32(R)],255);s=cv2.GaussianBlur(cv2.resize(s,None,fx=.25,fy=.25),(0,0),10);s=cv2.resize(s,(o.shape[1],o.shape[0]))[...,None]/255.;o=(o*(1-.45*s)).astype(np.uint8)
-        if math.cos(a)<0:p[...,:3]=(p[...,:3]*.80).astype(np.uint8)
-        else:p[...,:3]=(p[...,:3]*(1-.10*math.sin(a))).astype(np.uint8)
-    al=p[...,3:]/255.;return(o*(1-al)+p[...,:3]*al).astype(np.uint8)
+    """the wall with the sheet down (0), its bottom edge being folded up over itself (0..1), or gone (2)"""
+    o=W0.copy();h,w=SH.shape[:2];x0,y0=BX+PX,BY+PY
+    if lift>=1.5:return o
+    def lay(p,x,y):
+        a,b=max(0,y),min(o.shape[0],y+p.shape[0])
+        if b<=a:return
+        p=p[a-y:b-y];r=o[a:b,x:x+p.shape[1]];al=p[...,3:]/255.;r[:]=(r*(1-al)+p[...,:3]*al).astype(np.uint8)
+    f=int(round(h*(1-lift)))      # the fold, down from the top of the sheet
+    lay(SH[:f],x0,y0)
+    if lift>0:
+        b=SH[f:][::-1].copy();b[...,:3]=(b[...,:3]*.84).astype(np.uint8);t=y0+f-b.shape[0];q=np.zeros((b.shape[0]+26,w+26),np.uint8);q[26:,26:]=b[...,3];a0=max(0,t);r=o[a0:t+q.shape[0],x0:x0+q.shape[1]];r[:]=(r*(1-.30*(q[a0-t:]/255.)[...,None])).astype(np.uint8);lay(b,x0,t);cv2.line(o,(x0+14,y0+f),(x0+w-14,y0+f),(24,30,42),8,cv2.LINE_AA)
+    return o
 _c={}
 def plane(l):
-    l=round(l*40)/40
+    l=round(l*400)/400
     if l not in _c:
         if len(_c)>3:_c.pop(next(iter(_c)))
         w=comp(l);_c[l]=(w,cv2.resize(w,None,fx=.5,fy=.5,interpolation=cv2.INTER_AREA))

@@ -11,12 +11,12 @@ def poly(im,P,w,c=255,close=False):cv2.polylines(im,[np.round(np.array(P)*8).ast
 def stroke(L,a,b,w,wob=2.2):
     n=9 if np.hypot(b[0]-a[0],b[1]-a[1])>200 else 4;a=np.array(a,float);b=np.array(b,float);d=(b-a);q=np.array([-d[1],d[0]])/max(1,np.hypot(*d));P=[a+d*i/(n-1)+q*r.normal(0,wob) for i in range(n)];poly(L,P,w)
 def make():
-    n=noise(BH,BW,240,1)*.6+noise(BH,BW,60,2)*.3+noise(BH,BW,14,3)*.1;b=np.float32([54,58,50])[None,None]*(.86+.42*(n-.5)[...,None]*2)   # slate
+    n=noise(BH,BW,240,1)*.6+noise(BH,BW,60,2)*.3+noise(BH,BW,14,3)*.1;b=np.float32([54,58,50])[None,None]*(1.+0*n[...,None])   # slate
     # old rubbed-out chalk
     sm=np.zeros((BH,BW),np.uint8)
     for _ in range(26):
         x,y=r.integers(200,BW-200),r.integers(520,BH-200);cv2.ellipse(sm,(int(x),int(y)),(int(r.integers(120,330)),int(r.integers(26,60))),float(r.integers(-25,25)),0,360,int(r.integers(18,40)),-1,cv2.LINE_AA)
-    b+=cv2.GaussianBlur(sm,(0,0),16)[...,None]*np.float32([.8,.86,.86])*.75
+    b+=(cv2.GaussianBlur((sm>0).astype(np.uint8)*255,(0,0),1.5)/255.)[...,None]*np.float32([7,8,8])
     L=np.zeros((BH,BW),np.uint8)
     y0=FR+34
     for i in range(1,8):stroke(L,(FR+30+CW*i,y0),(FR+30+CW*i,BH-FR-40),5,1.6)
@@ -33,15 +33,15 @@ def make():
             for j in range(min(q,4)):stroke(L,(gx+16+s*j+r.normal(0,2),gy+r.normal(0,5)),(gx+14+s*j+r.normal(0,3),gy+104+r.normal(0,6)),8,.9)
             if q==5:stroke(L,(gx-6,gy+84+r.normal(0,5)),(gx+gw-10,gy+22+r.normal(0,5)),8,1.)
             g+=1
-    gr=noise(BH,BW,3,9);a=(L/255.)*np.clip(.62+1.0*gr,0,1);a=np.maximum(a,cv2.GaussianBlur(L,(0,0),7)/255.*.16)
+    gr=noise(BH,BW,3,9);a=(L/255.)*np.clip(.80+.5*gr,0,1)
     b=b*(1-a[...,None])+np.float32([222,236,238])*a[...,None]
     # wooden frame, inked like the paintings
     e=np.zeros((BH,BW),np.float32);wood=cv2.resize(np.random.default_rng(4).random((BH//9,7)).astype(np.float32),(BW,BH),interpolation=cv2.INTER_CUBIC);wv=cv2.resize(np.random.default_rng(5).random((5,BW//9)).astype(np.float32),(BW,BH),interpolation=cv2.INTER_CUBIC);top=np.zeros((BH,BW),np.uint8)
     for pts in([(0,0),(BW,0),(BW-FR,FR),(FR,FR)],[(0,BH),(BW,BH),(BW-FR,BH-FR),(FR,BH-FR)]):cv2.fillPoly(top,[np.int32(pts)],255)
     side=np.full((BH,BW),255,np.uint8);side[FR:BH-FR,FR:BW-FR]=0;side[top>0]=0
     for m,g,c in((top,wood,(44,66,98)),(side,wv,(38,58,88))):
-        q=np.float32(c)[None,None]*(.82+.36*g[...,None]);b=np.where((m>0)[...,None],q,b)
-    b[BH-FR:BH]*=.82;sh=np.zeros((BH,BW),np.uint8);cv2.rectangle(sh,(FR,FR),(BW-FR,FR+34),255,-1);cv2.rectangle(sh,(FR,FR),(FR+22,BH-FR),255,-1);b*=1-.42*cv2.GaussianBlur(sh,(0,0),12)[...,None]/255
+        q=np.float32(c)[None,None]*(1.+0*g[...,None]);b=np.where((m>0)[...,None],q,b)
+    b[BH-FR:BH]*=.86;sh=np.zeros((BH,BW),np.uint8);cv2.rectangle(sh,(FR,FR),(BW-FR,FR+34),255,-1);cv2.rectangle(sh,(FR,FR),(FR+22,BH-FR),255,-1);b*=1-.30*cv2.GaussianBlur(sh,(0,0),1.2)[...,None]/255
     ink=np.zeros((BH,BW),np.uint8)
     poly(ink,[(5,5),(BW-6,5),(BW-6,BH-6),(5,BH-6)],12,close=True);poly(ink,[(FR,FR),(BW-FR,FR),(BW-FR,BH-FR),(FR,BH-FR)],9,close=True)
     for p,q in(((5,5),(FR,FR)),((BW-6,5),(BW-FR,FR)),((5,BH-6),(FR,BH-FR)),((BW-6,BH-6),(BW-FR,BH-FR))):poly(ink,[p,q],7)
@@ -51,13 +51,16 @@ def make():
     return np.clip(b,0,255).astype(np.uint8)
 def paper():
     """the sheet pinned over the last month: BGRA"""
-    w,h=int(CW)-4,1560;P=[(14,10),(w-18,16),(w-10,h*.5),(w-22,h-16),(w*.5,h-6),(12,h-22),(18,h*.45)];m=np.zeros((h,w),np.uint8);cv2.fillPoly(m,[np.int32(P)],255,cv2.LINE_AA);n=noise(h,w,150,11)*.8+noise(h,w,5,12)*.2;c=np.float32([172,206,226])[None,None]*(.94+.10*(n-.5)[...,None]*2)
-    f=np.zeros((h,w),np.float32);f[int(h*.33):int(h*.33)+3]=1;f[int(h*.66):int(h*.66)+3]=1;c*=1-.20*cv2.GaussianBlur(f,(0,0),3)[...,None]*6*.5;c*=1-.16*np.linspace(0,1,h)[:,None,None]
+    w,h=int(CW)-4,1560;P=[(14,10),(w-18,16),(w-10,h*.5),(w-22,h-16),(w*.5,h-6),(12,h-22),(18,h*.45)];m=np.zeros((h,w),np.uint8);cv2.fillPoly(m,[np.int32(P)],255,cv2.LINE_AA);n=noise(h,w,150,11)*.8+noise(h,w,5,12)*.2;c=np.float32([172,206,226])[None,None]*(.97+0*n[...,None])
+    f=np.zeros((h,w),np.float32);f[int(h*.33):int(h*.33)+3]=1;f[int(h*.66):int(h*.66)+3]=1;c*=1-.22*cv2.GaussianBlur(f,(0,0),1.2)[...,None]*2
     ink=np.zeros((h,w),np.uint8);poly(ink,P,8,close=True);c=c*(1-ink[...,None]/255.)+np.float32([24,30,42])*(ink[...,None]/255.)
     for x in(46,w-50):cv2.circle(c,(x,50),17,(20,26,34),-1,cv2.LINE_AA);cv2.circle(c,(x,50),12,(70,120,170),-1,cv2.LINE_AA);cv2.circle(c,(x-4,46),4,(170,210,240),-1,cv2.LINE_AA)
     return np.dstack([np.clip(c,0,255).astype(np.uint8),np.maximum(m,ink)])
 PX,PY=int(FR+30+CW*7+2),FR+30    # where the sheet sits on the board
+def _moon(q):
+    """the lamp's painted circle is on this bit of wall: paint it out"""
+    b=q.astype(int);m=((b[...,2]-b[...,0]>58)&(b[...,2]>212)).astype(np.uint8);m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((25,25),np.uint8));n,l,st,_=cv2.connectedComponentsWithStats(m);k=np.isin(l,[i for i in range(1,n) if st[i,4]>5000]);k=cv2.dilate(k.astype(np.uint8),np.ones((15,15),np.uint8));k=cv2.GaussianBlur(k*255,(0,0),6)[...,None]/255.;t=np.median(q[600:900,200:320].reshape(-1,3),0);return (q*(1-k)+t*k).astype(np.uint8)
 if __name__=='__main__':
     b=make();p=paper();W=cv2.imread(CUT+'bg-office-noclock.png')[360:1650,1020:3010];W=cv2.resize(W,None,fx=2.25,fy=2.25,interpolation=cv2.INTER_CUBIC);x,y=(W.shape[1]-BW)//2,335;W[1840:,2478:]=W[1840:,:2000][:,::-1]
-    sh=np.zeros(W.shape[:2],np.uint8);cv2.rectangle(sh,(x-10,y+20),(x+BW+34,y+BH+60),255,-1);W=(W*(1-.55*cv2.GaussianBlur(sh,(0,0),22)[...,None]/255.)).astype(np.uint8);W[y:y+BH,x:x+BW]=b;cv2.imwrite(CUT+'wallboard.png',W);cv2.imwrite(CUT+'sheet.png',p);print(W.shape,x,y,PX,PY)
+    sh=np.zeros(W.shape[:2],np.uint8);cv2.rectangle(sh,(x+20,y+30),(x+BW+40,y+BH+52),255,-1);W=(W*(1-.34*cv2.GaussianBlur(sh,(0,0),1.5)[...,None]/255.)).astype(np.uint8);W[y:y+BH,x:x+BW]=b;W[300:1846,3740:]=_moon(W[300:1846,3740:]);cv2.imwrite(CUT+'wallboard.png',W);cv2.imwrite(CUT+'sheet.png',p);print(W.shape,x,y,PX,PY)
     o=W.copy();q=o[y+PY:y+PY+p.shape[0],x+PX:x+PX+p.shape[1]];a=p[...,3:]/255.;q[:]=q*(1-a)+p[...,:3]*a;cv2.imwrite('/tmp/b.jpg',np.hstack([cv2.resize(W,(1100,int(1100*W.shape[0]/W.shape[1]))),cv2.resize(o,(1100,int(1100*W.shape[0]/W.shape[1])))]))
