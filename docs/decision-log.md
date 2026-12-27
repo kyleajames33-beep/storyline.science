@@ -245,3 +245,6 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 
 - **2026-12-27 (Decided, Kyle):** ChatGPT Pro reviews the clips; I may press "Allow once" for its Video Understanding app. Third review: Episode 1 7.3, Episode 2 opening 8.4 (`docs/episodes/ep1-review/chatgpt-review-3.md`).
 - **2026-12-27 (Proposed, Claude):** before building more of Episode 1, add listening and reacting poses, starting with the office scene.
+
+- **2026-12-27 (Decided, Kyle):** keep the characters flat and drawn: "let's not overdo the realistic stuff", Simpsons season 12 over season 22. Characters must still look like they belong in the set.
+- **2026-12-27 (Proposed, Claude):** how to do both: flat colour, clean lines, one flat shadow tone on the side away from the light, colours toned to the room, one simple shadow on the floor and wall. No texture, no glow, no soft 3D shading on people (`depth-test/code/lit.py`).

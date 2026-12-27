@@ -1,6 +1,9 @@
 from hall import *
 from shots import txt,label
 from expr import bend
+import lit;from lit import settle,window
+_grade=grade
+def grade(im,fit=None,**g):return lit.relit(im,**fit) if fit else _grade(im,**g)
 DAY=dict(side=-1,k=.85,spread=1.,amb=(.66,.63,.62),keyc=(.40,.50,.56),rim=.75,rimc=(150,185,205))
 def shut(im,E,ink=(16,16,24),lw=4):
     o=im.copy()
@@ -18,7 +21,7 @@ class Cast:
         for w,E in eyes_.items():s.p[w+'blink']=s.crop(pmul(grade(shut(b,E,lw=lw),**g)))
         s.c={}
     def look(s,name,E,gx,gy,g,lid=.16,skin=(170,200,245)):s.p[name]=s.crop(pmul(grade(eyes(s.raw,E,gx,gy,lid,skin),**g)))
-    def face(s,name,F,g):s.p[name]=s.crop(pmul(grade(bend(s.raw,F),**g)))
+    def face(s,name,F,g,see=None):s.p[name]=s.crop(pmul(grade(bend(eyes(s.raw,*see) if see else s.raw,F),**g)))
     def crop(s,im):
         d=np.abs(im.astype(int)-s.base).max(2)>2;ys,xs=np.where(d);x0,x1,y0,y1=xs.min(),xs.max()+1,ys.min(),ys.max()+1;return x0,y0,im[y0:y1,x0:x1].copy(),d[y0:y1,x0:x1]
     def im(s,keys):
@@ -52,16 +55,18 @@ def mouth(who,T):
     return None
 def blink(who,T,ts):return who+'blink' if any(b<=T<b+.13 for b in ts) else None
 # ------------------------------------------------ people
-AN=Cast('annanurse',DAY,dict(nurse=((725,307,123,99),(800,345),16),anna=((1385,332,90,82),(1422,358),15)),dict(nurse=[(781,257,25,19,818,262),(846,261,17,17,818,262)],anna=[(1387,282,20,22,1428,268),(1460,281,25,23,1428,268)]))
-AN.look('nurseaway',[(781,257,21,15),(846,261,13,14)],-.9,.1,DAY);AN.look('annaaway',[(1387,282,16,19),(1460,281,21,20)],-.95,.0,DAY,lid=.02)
-AN.face('nursesad',[('ends',800,345,52,34,17),('tilt',782,222,44,30,7),('tilt',846,226,36,28,-6)],DAY)
-AN.face('nursestare',[('ends',800,345,52,34,14),('up',782,222,48,32,11),('up',846,226,40,32,11)],DAY)
-AN.face('annastare',[('up',1387,240,46,34,11),('up',1462,240,52,34,11)],DAY)
+ROOM=dict(fit=dict(figs=((320,960),(1040,1640))));ROOM2=dict(fit=dict(figs=((180,900),(1130,1740))))
+AN=Cast('annanurse',ROOM,dict(nurse=((725,307,123,99),(800,345),16),anna=((1385,332,90,82),(1422,358),15)),dict(nurse=[(781,257,25,19,818,262),(846,261,17,17,818,262)],anna=[(1387,282,20,22,1428,268),(1460,281,25,23,1428,268)]))
+AN.look('nurseaway',[(781,257,21,15),(846,261,13,14)],-.9,.1,ROOM);AN.look('annaaway',[(1387,282,16,19),(1460,281,21,20)],-.95,.0,ROOM,lid=.02)
+AN.face('nursesad',[('ends',800,345,52,34,17),('tilt',782,222,44,30,7),('tilt',846,226,36,28,-6)],ROOM)
+AN.face('nursestare',[('ends',800,345,52,34,14),('up',782,222,48,32,11),('up',846,226,40,32,11)],ROOM)
+AN.face('annastare',[('up',1387,240,46,34,11),('up',1462,240,52,34,11)],ROOM,([(1387,282,16,19),(1460,281,21,20)],-.95,.0,.02,(170,200,245)))
+AN.face('nursestaraway',[('ends',800,345,52,34,14),('up',782,222,48,32,11),('up',846,226,40,32,11)],ROOM,([(781,257,21,15),(846,261,13,14)],-.9,.1,.16,(170,200,245)))
 ANs=Skin(AN.g,[((600,960),(640,440)),((705,370),(760,110)),((820,610),(1070,640)),((1450,940),(1430,470)),((1440,410),(1440,170)),((900,980),(1180,720)),((560,300),(600,120))],sig=60,step=24)
-SA=Cast('semmanna',DAY,dict(semm=((585,363,203,136),(695,425),18),anna=((1410,400,130,105),(1460,440),17)),dict(semm=[(672,302,29,20,712,312),(752,301,20,20,712,312)],anna=[(1415,340,24,18,1457,352),(1503,340,31,20,1457,352)]))
-SA.face('annasoft',[('tilt',1415,296,46,34,11),('tilt',1503,296,54,34,-11),('up',1415,296,46,34,4),('up',1503,296,54,34,4)],DAY)
+SA=Cast('semmanna',ROOM2,dict(semm=((585,363,203,136),(695,425),18),anna=((1410,400,130,105),(1460,440),17)),dict(semm=[(672,302,29,20,712,312),(752,301,20,20,712,312)],anna=[(1415,340,24,18,1457,352),(1503,340,31,20,1457,352)]))
+SA.face('annasoft',[('tilt',1415,296,46,34,11),('tilt',1503,296,54,34,-11),('up',1415,296,46,34,4),('up',1503,296,54,34,4)],ROOM2)
 SAs=Skin(SA.g,[((430,1040),(420,540)),((590,450),(640,130)),((800,650),(650,840)),((1560,1010),(1480,580)),((1490,510),(1490,190)),((1050,1040),(1240,880)),((440,250),(480,140))],sig=66,step=24)
-CG=dict(side=-1,k=.75,spread=1.,amb=(.74,.71,.70),keyc=(.34,.42,.47),rim=.6,rimc=(150,185,205))
+CG=dict(fit=dict(lit=(.84,.90,.93)))
 CR=Cast('crew3',CG,dict(des=((262,238,125,90),(318,262),14),jay=((955,232,92,78),(1010,257),13),mate=((1540,290,110,80),(1605,330),13)),dict(des=[(294,181,17,17,318,205),(341,187,20,17,318,205)],jay=[(982,197,20,18,1010,200),(1036,196,14,17,1010,200)],mate=[(1563,282,38,40,1500,300),(1629,258,35,39,1500,300)]))
 CR.look('desright',[(294,181,14,14),(341,187,17,14)],.95,.0,CG,lid=.06)
 side_=lambda a,b:lay(CR.g,a,b)
@@ -89,18 +94,18 @@ def beams(d,t,a=.10):
 def at(room,cam,X,Z,hu,hpx,ax,ay,Y=1.):
     """place a drawing in the room. hu: height in room units of hpx drawing pixels"""
     x,y=room.P(X,Y,Z,cam);s=room.k(Z,cam)*hu/hpx;return np.array([[s,0,x-ax*s],[0,s,y-ay*s]],float),s,x,y
+WIN2=window([(560,330),(1010,250),(1330,1010),(760,1080)],3,4,7);WIN11=window([(330,250),(800,200),(1190,1010),(560,1080)],3,4,7)
 def pair1(d,T,cam,look=0,b=0,anna_up=0,dread=0,nl=0,bl=((),()),away=()):
     M,s,x,y=at(HALL,cam,1.12,4.6,.88,1000,980,1050);u=T;br=math.sin(u*2.1);bN=math.sin(u*1.6+1)
-    for ex,w in((560,330),(1300,360)):q=M@np.array([ex,1040,1]);d=shadow(d,q[0],q[1]-6*s,w*s,40*s,.50,max(8,26*s))
     tn=math.sin(u*2.6)*.5;an=mouth('anna',T);nu=mouth('nurse',T);TN=rot((600,1000),.35*bN+.8*nl);TA=rot((1450,960),.5*br-1.2*dread,(1450,960-3*br));hn=rot((705,370),1.6*math.sin(u*1.3)+(1.6*tn if nu else 0)-7*nl,TN[0]@np.array([705,370])+TN[1]);ha=rot((1440,400),1.2*math.sin(u*1.1+2)+(1.4*tn if an else 0)+look,TA[0]@np.array([1440,400])+TA[1]+np.array([0,-anna_up]));I=(np.eye(2),np.zeros(2))
-    im=AN.im([an,nu,blink('nurse',T,bl[0]),blink('anna',T,bl[1])]+list(away));return over(d,blur4(ANs.draw([TN,hn,I,TA,ha,I,hn],M,im),b))
+    im=AN.im([an,nu,blink('nurse',T,bl[0]),blink('anna',T,bl[1])]+list(away));q=ANs.draw([TN,hn,I,TA,ha,I,hn],M,im);cu=s>.75;return settle(d,q,yf=(M@np.array([980,1046,1]))[1],wall=(120*s,26*s,1.02,.42,12*s+2),floor=(.75,.17,.42,10*s+2))
 # ------------------------------------------------ 1  a corridor, two doors, twenty to four
 def s1(t):
     k=ez(t,-.5,5);cam=(.05+.30*k,-.02,.0+1.15*k,1.02,1190-60*k,640);d=HALL.draw(cam,dark=.94);d=pair1(d,t,cam,bl=((2.1,),(1.2,)));d=beams(d,t,.10);d=motes(d,t);return finish(d,t,1-ez(t,.05,.8))
 # ------------------------------------------------ 2  close on the two of them
 def s2(t0,k0=0.):
     def f(t):
-        T=t+t0;k=ez(t,0,9)+k0;cam=(1.04+.03*k,.40,3.40+.10*k,1.03,935-14*k,352);d=HALL.draw(cam,b=6,dark=.80);nl=ez(T,10.75,.5)*(T<20);d=pair1(d,T,cam,away=(['nurseaway'] if 10.8<T<11.5 or 17.8<T<19.4 else [])+(['nursesad'] if 10.6<T<15 else [])+(['nursestare','annastare'] if 17.8<T<19.4 else [])+(['nursestare'] if 53.8<T<55.9 else [])+(['annaaway'] if 17.8<T<18.4 or 18.53<T<19.4 or 54.<T<56.2 else []),nl=nl,dread=ez(T,9.4,1.2)*(T<20),look=-3*ez(T,9.5,.8)*(T<20),bl=((4.4,8.1,10.5,56.0),(5.9,8.9,18.4,56.3)));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t)
+        T=t+t0;k=ez(t,0,9)+k0;cam=(1.04+.03*k,.40,3.40+.10*k,1.03,935-14*k,352);d=HALL.draw(cam,b=2.6,dark=.86);nl=ez(T,10.75,.5)*(T<20);d=pair1(d,T,cam,away=(['nurseaway'] if 10.8<T<11.5 else [])+(['nursesad'] if 10.6<T<15 else [])+(['nursestaraway','annastare'] if 17.8<T<19.4 else [])+(['nursestare'] if 53.8<T<55.9 else [])+(['annaaway'] if 54.<T<56.2 else []),nl=nl,dread=ez(T,9.4,1.2)*(T<20),look=-3*ez(T,9.5,.8)*(T<20),bl=((4.4,8.1,10.5,56.0),(5.9,8.9,56.3)));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t)
     return f
 # ------------------------------------------------ 3  Door One
 def s3(t):
@@ -149,12 +154,12 @@ def s8(t):
 # ------------------------------------------------ 7  the crew. the door goes
 def crew(d,T,s,x,y,arm=0,des=0,jay=0,mat=0,bl=((),(),())):
     M=np.array([[s,0,x],[0,s,y]],float)
-    for ex,w in((330,170),(985,165),(1545,170)):q=M@np.array([ex,1050,1]);d=shadow(d,q[0],q[1],w*s,24*s,.5,9)
+    st=lambda d,q:settle(d,q,yf=y+1064*s,wall=(95*s,-150*s,.93,.30,16*s+3),floor=(.55,.10,.38,9*s+2))
     im=CR.im([mouth('des',T),'desright' if 41.75<T<44.95 else None,mouth('jay',T),mouth('mate',T),blink('des',T,bl[0]),blink('jay',T,bl[1]),blink('mate',T,bl[2])]);n=lambda f,p=0:math.sin(T*f+p)
     def big(S,b,extra):return over(d,S.draw(b,M,im))
-    td=rot((330,730),.6*n(1.7));hd=rot((325,380),1.5*n(1.1)+des,td[0]@np.array([325,380])+td[1]);d=over(d,CD.draw([ID_,td,hd,rot((420,640),1.2*n(1.7,.6)-6*arm*0,td[0]@np.array([420,640])+td[1]),ID_,hd],M,im))
-    tj=rot((975,770),.6*n(1.5,1));hj=rot((990,380),1.4*n(1.2,2)+jay,tj[0]@np.array([990,380])+tj[1]);d=over(d,CJ.draw([ID_,tj,hj,hj,tj],M,im))
-    tm=rot((1570,760),1.2*n(1.4,2));hm=rot((1580,430),2.2*n(1.6,1)+mat,tm[0]@np.array([1580,430])+tm[1]);sh=tm[0]@np.array([1580,520])+tm[1];a=62*arm;up=rot((1580,520),a,sh);E1=up[0]@np.array([1695,520])+up[1];fo=rot((1695,520),a+34*arm,E1);W1=fo[0]@np.array([1830,470])+fo[1];ha=rot((1830,470),(a+34*arm)+58*arm,W1);lf=rot((1520,190),5*n(1.9),hm[0]@np.array([1520,190])+hm[1]);rf=rot((1640,180),-5*n(1.9,.8)+9*arm,hm[0]@np.array([1640,180])+hm[1]);d=over(d,CM.draw([ID_,tm,hm,up,fo,tm,lf,rf,hm,ha],M,im));return d
+    td=rot((330,730),.6*n(1.7));hd=rot((325,380),1.5*n(1.1)+des,td[0]@np.array([325,380])+td[1]);d=st(d,CD.draw([ID_,td,hd,rot((420,640),1.2*n(1.7,.6)-6*arm*0,td[0]@np.array([420,640])+td[1]),ID_,hd],M,im))
+    tj=rot((975,770),.6*n(1.5,1));hj=rot((990,380),1.4*n(1.2,2)+jay,tj[0]@np.array([990,380])+tj[1]);d=st(d,CJ.draw([ID_,tj,hj,hj,tj],M,im))
+    tm=rot((1570,760),1.2*n(1.4,2));hm=rot((1580,430),2.2*n(1.6,1)+mat,tm[0]@np.array([1580,430])+tm[1]);sh=tm[0]@np.array([1580,520])+tm[1];a=62*arm;up=rot((1580,520),a,sh);E1=up[0]@np.array([1695,520])+up[1];fo=rot((1695,520),a+34*arm,E1);W1=fo[0]@np.array([1830,470])+fo[1];ha=rot((1830,470),(a+34*arm)+58*arm,W1);lf=rot((1520,190),5*n(1.9),hm[0]@np.array([1520,190])+hm[1]);rf=rot((1640,180),-5*n(1.9,.8)+9*arm,hm[0]@np.array([1640,180])+hm[1]);d=st(d,CM.draw([ID_,tm,hm,up,fo,tm,lf,rf,hm,ha],M,im));return d
 def s9(t):
     T=t+40.5;cl2=T>=44.95;k=ez(t,-.5,5) if not cl2 else ez(T,44.6,10);z=1.10+.04*k if not cl2 else 1.62+.12*k;d=wall(z,960+10*k if not cl2 else 1020+20*k,560 if not cl2 else 470,1.6 if not cl2 else 2.6,.90 if not cl2 else .84);s=.80*z/1.10 if not cl2 else 1.26+.07*k;x,y=(960-985*s-14*k,1022-1050*s+8*k) if not cl2 else (895-1290*s,96-60*s-8*k);px,py=x+1800*s,y+1062*s;ps=.86*s/.8
     cl_=ez(t,.15,.45);go=ez(t,1.0,.32)
@@ -163,7 +168,7 @@ def s9(t):
         if go>0:d=glow(d,px,py-520*ps,700,.5*math.sin(go*math.pi),(150,220,255))
     d=crew(d,T,s,x,y,arm=ez(T,46.75,.17),des=-3*ez(T,41.7,.4)+5*ez(T,42.3,.3),jay=3*ez(T,45.1,.4),mat=-4*ez(T,46.7,.2),bl=((42.0,44.9,49.6),(43.6,46.9,51.2),(44.2,46.72,49.05,51.6)));d=motes(d,T,.45,24,9);return finish(d,t)
 # ------------------------------------------------ 8  he comes up two at a time
-SG=dict(side=-1,k=.85,spread=1.,amb=(.62,.56,.52),keyc=(.18,.42,.60),rim=1.,rimc=(80,160,235));_sm=rd('semmw')
+SG=dict(fit=dict(L=(-.9,-.25),lit=(.72,.84,.92),shade=(.50,.48,.50),width=44));_sm=rd('semmw')
 def towel(im):
     o=im.copy();P=np.array([(742,985),(790,1010),(850,1030),(905,1000),(918,1040),(900,1120),(912,1205),(868,1190),(836,1215),(806,1180),(770,1192),(758,1110),(740,1050)],np.int32);m=np.zeros(o.shape[:2],np.uint8);cv2.fillPoly(m,[P],255,cv2.LINE_AA);b=np.zeros_like(o);b[...,:3]=(226,234,238);b[...,3]=m
     for l in([(790,1030),(784,1100),(792,1170)],[(846,1050),(838,1120),(842,1190)],[(885,1040),(878,1110),(886,1170)]):cv2.polylines(b,[np.array(l,np.int32)],False,(170,180,188,255),5,cv2.LINE_AA)
@@ -173,18 +178,21 @@ def towel(im):
 _st=towel(_sm);SMg=grade(_st,**SG);SMb=pmul(grade(shut(_st,[(597,338,36,26,560,330),(686,340,24,26,640,330)],lw=6),**SG));SMs=Skin(SMg,[((520,1500),(520,680)),((540,540),(620,180)),((420,900),(740,960)),((760,960),(890,1000)),((800,1080),(840,1180))],sig=70,step=30)
 _ed=np.zeros((H,W),np.uint8);cv2.fillPoly(_ed,[np.array([(-400,1000),(330,905),(420,900),(620,905),(1270,928),(1690,940),(1760,930),(2320,1010),(2320,1400),(-400,1400)],np.int32)],255,cv2.LINE_AA)
 _sf=rd('semm-front');SFg=grade(_sf,**SG);SFb=pmul(grade(shut(_sf,[(961,242,24,17,1000,235),(1040,241,21,16,1000,235)]),**SG));SFs=Skin(SFg,[((985,1075),(985,860)),((985,800),(985,440)),((985,370),(975,120)),((860,640),(1030,620)),((1200,640),(1110,560)),((780,560),(1200,560))],sig=60,step=24)
+def _stair(d,q,v,g):
+    """behind the top step: him, his shadow on the wall to the right"""
+    V=cv2.merge([v]*3);b=settle(d.copy(),q,wall=(330,50,1.12,.40*g,16));return cv2.add(cv2.multiply(b,V,scale=1/255.),cv2.multiply(d,255-V,scale=1/255.))
 def s10(t):
     T=t+59.0;k=ez(t,-.4,7);cam=(0,0,.02+.16*k,1.03+.05*k,1205-20*k,650);d=STAIR.draw(cam,b=.6,dark=.82);zq=cam[3]*(1+.10*k);d=glow(d,mx(425,360,k),mx(292,250,k),430,.20*flick(t),(70,150,250))
     # four bounds, each two steps
     u=t/2.35;n=min(3.999,max(0,u*4));i=int(n);f=n-i;g=(i+ez(f,0,.72))/4 if u<1 else 1.;hop=math.sin(min(1,f/.72)*math.pi)*34*(u<1);sd=(1 if i%2 else -1)*math.sin(min(1,f/.8)*math.pi)*(u<1);sq=1+.030*math.sin(min(1,f/.72)*2*math.pi)*(u<1);out=ez(t,2.75,1.5);s=.40+.16*g+.13*out;x=mx(1010,1040,g)+40*out;head=mx(930,360,g)-hop-90*out;P=np.array([[s,0,x-560*s],[0,s,head-80*s]],float);rb=math.sin(t*9)*(1-.55*ez(t,2.6,.5));lk=ez(t,2.6,.4);TT=[rot((520,1500),.8*math.sin(t*2)),rot((540,540),2.5*lk+1.2*math.sin(t*1.7)),rot((420,900),.6*rb),rot((760,960),3.*rb,(760+5*rb,960+4*rb)),rot((800,1050),-5*rb+3*math.sin(t*3),(800+5*rb,1050+4*rb))]
     sn=s*1.24;_q=math.radians(2.6*sd);PN=np.array([[sn*math.cos(_q)/sq,-sn*math.sin(_q),x+20*sd-985*sn],[sn*math.sin(_q),sn*math.cos(_q)*sq,head-62*sn-16*sd*(i%2)*0]],float);br=math.sin(t*1.8);tb=rot((980,1000),.6*rb*.5+.4*br);hb=rot((985,400),2.2*lk*0+1.1*math.sin(t*1.5)-.5*rb,tb[0]@np.array([985,400])+tb[1]);r1=rot((800,640),2.4*rb,tb[0]@np.array([800+3*rb,640])+tb[1]);r2=rot((1180,640),-2.6*rb,tb[0]@np.array([1180-3*rb,640])+tb[1]);q=SFs.draw([ID_,tb,hb,r1,r2,tb],PN,SFb if any(b<t<b+.13 for b in(2.62,4.6)) else None)
     # he is on the stairs behind the top step until he is up
-    hide=cv2.warpAffine(_ed,np.array([[zq,0,cam[4]-1205*zq],[0,zq,650-650*zq+170*out]],float),(W,H));v=255-hide;q=cv2.multiply(q,cv2.merge([v]*4),scale=1/255.);d=over(d,q);d=motes(d,T,.35,16,11);a=ez(t,2.5,.5);d=label(d,TX['n1'],1455,170,a);return finish(d,t)
+    hide=cv2.warpAffine(_ed,np.array([[zq,0,cam[4]-1205*zq],[0,zq,650-650*zq+170*out]],float),(W,H));ao=cv2.resize(cv2.GaussianBlur(cv2.resize(hide,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),7),(W,H));dm=mx(.72,1.,g);v=255-hide;k3=cv2.convertScaleAbs(255-cv2.convertScaleAbs(ao,alpha=.5),alpha=dm);q=cv2.multiply(q,cv2.merge([k3,k3,k3,np.full((H,W),255,np.uint8)]),scale=1/255.);d=_stair(d,q,v,g);d=motes(d,T,.35,16,11);a=ez(t,2.5,.5);d=label(d,TX['n1'],1455,170,a);return finish(d,t)
 # ------------------------------------------------ 9  down on the floor with her
 def s11(t):
-    T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=6.5,dark=.78);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
+    T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=3.,dark=.84);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
     q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn if se else 0)-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));TA=rot((1560,1010),.5*n(2.1,1));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn if an else 0)-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
-    im=SA.im([an,se,'annasoft' if T>73.43 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=over(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t)
+    im=SA.im([an,se,'annasoft' if T>73.43 else None,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=settle(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im),yf=1130,wall=(130,26,1.02,.42,14));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t)
 SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(11.5,2.4,s3),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,15.6,s11)];END=81.6
 _b2=s2(17.8,.2)
 def s5(t):return _b2(t)
