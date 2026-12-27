@@ -13,7 +13,7 @@ def mo(who,T):
             if f not in _E2:_E2[f]=env(A2+f+'.mp3')
             e=_E2[f];i=int((T-t+a)*24);v=max(e[min(i,len(e)-1)],e[min(i+1,len(e)-1)]);return who+'open' if v>.62 else(who+'half' if v>.16 else None)
     return None
-IN=dict(side=1,k=.75,spread=1.,amb=(.74,.70,.68),keyc=(.22,.42,.56),rim=.55,rimc=(110,175,235))
+IN=dict(fit=dict(L=(1,-.35),lit=(.83,.90,.94),shade=(.62,.62,.64),width=26))
 # ------------------------------------------------ the wall: every idea he has already crossed out
 _bg=cv2.imread(CUT+'bg-office.png')
 def write(im,items,x,y,dy,size):
@@ -29,6 +29,7 @@ _w1=write(_bg,ITEMS,1475,545,136,100);_w2=write(_bg,ITEMS+[('Tiny living things'
 cv2.imwrite(CUT+'bg-officeA.png',_w1);cv2.imwrite(CUT+'bg-officeB.png',_w2)
 OFA=Room('officeA',(1018,553),-1.61,1.546,1.365,4.06);OFB=Room('officeB',(1018,553),-1.61,1.546,1.365,4.06)
 def lampglow(d,cam,t,R=OFA,a=.22):
+    return d   # the pool of light is drawn on the wall now
     x,y=R.P((1555-1018)/1300*3.0,(620-553)/1300*3.0,3.0,cam);s=R.k(3.0,cam)/430;return glow(d,x,y,360*s,a*flick(t),(90,175,255))
 # ------------------------------------------------ people
 OG=Cast('office3',IN,dict(jay=((410,415,118,98),(488,447),14),semm=((872,345,138,98),(926,375),17),des=((1432,374,134,102),(1490,402),17)),
@@ -47,8 +48,36 @@ def trio(d,T,M,bl=((),(),()),who='jsd',turn=0,keys=(),des=0,semm=0,jay=0,chew=Fa
     if 'd' in who:
         t=rot((1525,920),.6*n(1.5,.5));h=rot((1520,440),1.3*n(1.1,.7)+tk('des')+des-3*turn,t[0]@np.array([1520,440])+t[1]);a=rot((1400,670),1.8*n(1.5,.3),t[0]@np.array([1400,670])+t[1]);d=over(d,OD_.draw([ID_,t,h,h,a,a,t],M,im))
     return d
+# second set of poses: his hands up, his palms, that sandwich
+OH=Cast('officeh',IN,dict(jay=((410,416,118,98),(488,448,),14),semm=((894,352,116,94),(930,380),17),des=((1431,374,134,102),(1489,402),17)),
+  dict(jay=[(451,375,23,19,480,390),(514,375,16,20,480,390)],semm=[(885,289,19,14,908,306),(950,287,24,15,908,306)],des=[(1460,306,17,13,1496,296),(1528,309,20,14,1496,296)]))
+OH.look('semmup',[(885,290,15,11),(950,288,20,12)],-.85,-.1,IN,lid=.30,skin=(150,190,245));OH.look('semmjay',[(885,290,15,11),(950,288,20,12)],-.95,.55,IN,lid=.34,skin=(150,190,245))
+_h=lambda a,b:lay(OH.g,a,b)
+def _only(o,x0,x1,y0,y1):o=o.copy();o[y0:y1,x0:x1]=0;return o
+HJ=Skin(_only(_h(0,692),655,692,628,800),[((420,1075),(420,900)),((440,860),(445,520)),((455,440),(440,230)),((300,640),(290,725)),((300,735),(420,690)),((430,680),(400,560)),((560,640),(570,720)),((585,715),(625,660)),((640,650),(655,560))],sig=30,step=16)
+HS=Skin(_only(_only(_h(660,1235),660,700,0,628),660,675,0,1080),[((960,1075),(960,840)),((965,790),(965,470)),((945,380),(970,130)),((860,520),(830,680)),((790,690),(690,740)),((1150,520),(1170,690)),((1090,700),(960,780))],sig=36,step=18)
+HD=Skin(_h(1235,1920),[((1530,1075),(1530,920)),((1525,870),(1530,500)),((1500,420),(1540,130)),((1350,190),(1730,300)),((1420,600),(1355,670)),((1340,650),(1310,520)),((1300,470),(1400,430)),((1740,640),(1620,760))],sig=44,step=20)
+def bit(T,t0,a=.25,h=1.,c=.35):return ez(T,t0,a)*(1-ez(T,t0+a+h,c))
+def hands3(d,T,M,bl=((),(),()),who='jsd',jy=0,sm=0,ds=0,keys=()):
+    """jay shows his hands: a small push, then turns them. semm brings his own up to look. des eyes the sandwich"""
+    n=lambda f,p=0:math.sin(T*f+p);im=OH.im([mo('jay',T),mo('semm',T),mo('des',T),blink('jay',T,bl[0]),blink('semm',T,bl[1]),blink('des',T,bl[2]),*keys]);tk=lambda w:1.2*math.sin(T*2.7) if mo(w,T) else 0
+    if 'j' in who:
+        t=rot((430,900),.6*n(1.6));h=rot((455,455),1.1*n(1.15)+tk('jay')+1.5*jy,t[0]@np.array([455,455.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];w=5*math.sin(T*8.5)*jy;up=-16*jy
+        ul=rot((300,600),-3*jy,p((300,600)));eL=ul[0]@np.array([292,730.])+ul[1];fl=rot((292,730),-5*jy+.4*w,eL);wl=fl[0]@np.array([430,690.])+fl[1];hl=rot((430,690),-5*jy+1.3*w,wl)
+        ur=rot((560,600),3*jy,p((560,600)));eR=ur[0]@np.array([575,722.])+ur[1];fr=rot((575,722),5*jy-.4*w,eR);wr=fr[0]@np.array([628,660.])+fr[1];hr=rot((628,660),5*jy-1.3*w,wr);d=over(d,HJ.draw([ID_,t,h,ul,fl,hl,ur,fr,hr],M,im))
+    if 's' in who:
+        t=rot((960,860),.5*n(1.4,1));h=rot((950,390),.9*n(1.05,2)+tk('semm')-3.*sm,t[0]@np.array([950,390.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];dn=1-sm;ua=rot((860,540),-2*dn,p((860,540)));wa=ua[0]@np.array([800,694.])+ua[1];ha=rot((800,694),(-7+1.2*n(2.3))*dn+4*sm*n(1.9),wa);ub=rot((1150,540),2*dn,p((1150,540)));wb=ub[0]@np.array([1090,705.])+ub[1];hb=rot((1090,705),(6-1.2*n(2.1,.7))*dn-4*sm*n(1.7,1),wb);d=over(d,HS.draw([ID_,t,h,ua,ha,ub,hb],M,im))
+    if 'd' in who:
+        t=rot((1525,920),.5*n(1.5,.5));h=rot((1520,440),1.*n(1.1,.7)+tk('des')-3.5*ds,t[0]@np.array([1520,440.])+t[1]);p=lambda q:t[0]@np.array(q,float)+t[1];u=rot((1420,600),-1.5*ds,p((1420,600)));e=u[0]@np.array([1352,668.])+u[1];f=rot((1352,668),2.5*ds+.8*n(1.6),e);w=f[0]@np.array([1312,535.])+f[1];sd=rot((1312,535),6*math.sin(T*2.4)*ds,w);d=over(d,HD.draw([ID_,t,h,h,u,f,sd,t],M,im))
+    return d
+def c2h(t0,s0,cx,cy,who='jsd',dur=5.,X=960,Y=540,**k_):
+    def f(t):
+        T=t+t0;k=ez(t,-.5,dur);s=s0*(1+.04*k);d=roomB(T,k,cam=(-.10+.05*k+(cx-960)/2600,0,.55+.10*k+(s0-1)*.9,1.06,960,560));kw={a:(v(T) if callable(v) else v) for a,v in k_.items()};d=hands3(d,T,sc_(s,cx,cy,X,Y),BLH,who,**kw);d=motes(d,T,.4,18,8);return finish(d,t)
+    return f
+BLH=((37.9,42.0),(39.6,41.9),(40.3,42.9))
 sc_=lambda s,cx,cy,X=960,Y=540:np.array([[s,0,X-cx*s],[0,s,Y-cy*s]],float)
-def roomB(T,k,b=4.5,cam=None,dark=.84):
+def roomB(T,k,b=4.5,cam=None,dark=.88):
+    b=0
     cam=cam or(-.10+.05*k,.0,.55+.10*k,1.06,960,560);d=OFA.draw(cam,b=b,dark=dark);return lampglow(d,cam,T)
 # 1 the list
 def c1(t):
@@ -61,7 +90,7 @@ def c2(t0,s0,cx,cy,who='jsd',dur=8.,**k_):
 # the priest and his bell
 def nobell(im):
     o=im.copy();P=np.array([(486,622),(520,614),(536,650),(556,716),(560,732),(505,734),(494,690)],np.int32);Q=np.array([(540,826),(610,826),(640,800),(664,850),(706,868),(735,900),(738,960),(722,1034),(640,1044),(600,1032),(516,1026),(508,1000),(528,930),(526,850)],np.int32);m=np.zeros(o.shape[:2],np.uint8);cv2.fillPoly(m,[P,Q],255);b,g,r=[o[...,i].astype(int) for i in range(3)];skin=(r>170)&(b>r*.52)&(b<r*.82);skin=cv2.morphologyEx(skin.astype(np.uint8),cv2.MORPH_OPEN,np.ones((5,5),np.uint8));skin=cv2.dilate(skin,np.ones((11,11),np.uint8));skin[852:]=0;m[skin>0]=0;0;gold=((r>105)&(b<r*.56)&(g>r*.55)).astype(np.uint8);z_=np.zeros_like(m);cv2.rectangle(z_,(490,600),(720,1050),255,-1);gold=cv2.dilate(gold,np.ones((9,9),np.uint8));o[m>0]=(56,58,60,255);cv2.fillPoly(o,[np.array([(528,838),(560,850),(616,842),(625,870),(520,880)],np.int32)],(56,58,60,255));cv2.polylines(o,[np.array([(606,1034),(650,1046),(700,1042),(724,1032),(742,1000),(748,960)],np.int32)],False,(20,20,24,255),9,cv2.LINE_AA);cv2.polylines(o,[np.array([(560,840),(548,900),(540,960),(534,1024)],np.int32)],False,(20,20,24,255),6,cv2.LINE_AA);return o
-PRG=dict(side=-1,k=.8,spread=1.,amb=(.60,.56,.55),keyc=(.42,.50,.56),rim=.9,rimc=(170,200,215));_pr=rd('priest');_h=np.zeros(_pr.shape[:2],np.uint8);cv2.rectangle(_h,(610,790),(680,905),255,-1);_pr[(_h>0)&(_pr[...,:3].min(2)>205)]=(40,42,44,255);PRI=pmul(grade(_pr,**PRG));_nb=nobell(_pr);_yy,_xx=np.mgrid[0:_pr.shape[0],0:_pr.shape[1]].astype(np.float32)
+PRG=dict(fit=dict(lit=(.80,.82,.82),shade=(.56,.55,.55)));_pr=rd('priest');_h=np.zeros(_pr.shape[:2],np.uint8);cv2.rectangle(_h,(610,790),(680,905),255,-1);_pr[(_h>0)&(_pr[...,:3].min(2)>205)]=(40,42,44,255);PRI=pmul(grade(_pr,**PRG));_nb=nobell(_pr);_yy,_xx=np.mgrid[0:_pr.shape[0],0:_pr.shape[1]].astype(np.float32)
 _mg=np.exp(-((_xx-680)/52)**2-((_yy-496)/40)**2);PRN=pmul(grade(_nb,**PRG));_mo=_nb.copy();cv2.ellipse(_mo,(672,499),(27,17),0,0,360,(30,26,60,255),-1,cv2.LINE_AA);cv2.ellipse(_mo,(672,499),(27,17),0,0,360,(16,16,24,255),4,cv2.LINE_AA);PRO=pmul(grade(_mo,**PRG))
 _PB=[((560,1900),(560,1250)),((560,1100),(520,620)),((640,480),(620,170)),((400,300),(850,200)),((560,700),(580,980)),((250,900),(450,850))]
 PRs=Skin(grade(_pr,**PRG),_PB,sig=80,step=34);PRn=Skin(grade(_nb,**PRG),_PB,sig=80,step=34)
@@ -69,7 +98,7 @@ def priest(d,T,x,y,s,ph,ring=0,bell=True,im=None,nod=0):
     b=abs(math.sin(ph*math.pi));sw=math.sin(ph*math.pi);t=rot((560,1250),2.2*sw,(560+10*sw,1250-26*b));h=rot((620,540),-1.6*sw+nod,t[0]@np.array([620,540])+t[1]);r=rot((560,760),19*ring,t[0]@np.array([560,760])+t[1]);lg=rot((560,1700),-1.5*sw,(560,1700-18*b));return over(d,(PRs if bell else PRn).draw([lg,t,h,h,r,t],np.array([[s,0,x-620*s],[0,s,y-540*s]],float),im))
 def c3(t):
     """what he means: the ward at night, a black hat, a bell"""
-    T=t+16.;k=t/3.6;cam=(-.55+.62*k,-.12,3.2+.35*k,1.05,960,560);d=HALL.draw(cam,b=5,dark=.46);d=cv2.multiply(d,np.full_like(d,1),scale=1) if 0 else d;d=cv2.merge([cv2.convertScaleAbs(d[...,0],alpha=1.18),d[...,1],cv2.convertScaleAbs(d[...,2],alpha=.80)]);d=glow(d,1500,330,620,.16*flick(t),(90,170,255));ph=t/.62;rg=math.sin(t*2*math.pi/.62)*(1 if t>.2 else 0)
+    T=t+16.;k=t/3.6;cam=(-.55+.62*k,-.12,3.2+.35*k,1.05,960,560);d=HALL.draw(cam,b=0,dark=.46);d=cv2.multiply(d,np.full_like(d,1),scale=1) if 0 else d;d=cv2.merge([cv2.convertScaleAbs(d[...,0],alpha=1.18),d[...,1],cv2.convertScaleAbs(d[...,2],alpha=.80)]);d=glow(d,1500,330,620,.16*flick(t),(90,170,255));ph=t/.62;rg=math.sin(t*2*math.pi/.62)*(1 if t>.2 else 0)
     d=priest(d,T,mx(690,1010,k),430,.94,ph,ring=rg);d=fog(d,t,.25,800);return finish(d,t,max(1-ez(t,0,.18),0)*.6)
 # ding
 _DZ=2.35;_dp=lambda P:np.array([((x*1.4545-430)*_DZ+960,(y*1.4545-470)*_DZ+540) for x,y in P])
@@ -85,9 +114,9 @@ _mk=np.zeros(MG.g.shape[:2],np.uint8);cv2.fillPoly(_mk,[np.array([(0,948),(1920,
 def ml(inv,a=0,b=1920):o=lay(MG.g,a,b);o[...,3]=cv2.min(o[...,3],255-_mk if inv else _mk);return o
 MJ=Skin(ml(True,0,900),[((480,940),(520,760)),((690,700),(700,520)),((340,900),(420,760))],sig=60,step=22);MS_=Skin(ml(True,1100,1920),[((1480,1080),(1480,900)),((1480,860),(1480,460)),((1450,370),(1490,130)),((1440,830),(1420,880))],sig=54,step=22);MT=ml(False);MTp=pmul(MT)
 def cutm(im):o=im.copy();q=(_mk>127);o[q]=0;return o
-def c5(t):
-    T=t+43.7;k=ez(t,-.4,7);s=1.02+.05*k;M=sc_(s,960-20*k,540-10*k);d=roomB(T,k,cam=(.12,.02,.75+.08*k,1.06,960,540),b=6);n=lambda f,p=0:math.sin(T*f+p);im=cutm(MG.im([mo('jay',T),mo('semm',T),blink('semm',T,(45.0,46.2,48.55)),blink('jay',T,(46.0,46.35))]))
-    q=ez(t,4.45,.5);t1=rot((1480,940),.4*n(1.4));h1=rot((1450,390),.8*n(1.1)+3.2*ez(t,1.2,.6)-2*q,t1[0]@np.array([1450,390])+t1[1]);d=over(d,MS_.draw([ID_,t1,h1,t1],M,im));t2=rot((480,948),.35*n(1.7));h2=rot((640,820),.7*n(1.5)+1.1*math.sin(T*2.7)*(mo('jay',T) is not None),t2[0]@np.array([640,820])+t2[1]);d=over(d,MJ.draw([t2,h2,t2],M,im));d=over(d,cv2.warpAffine(MTp,M,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_LINEAR));d=motes(d,T,.4,18,9);return finish(d,t)
+def c5(t,z=1.,zx=960,zy=540):
+    T=t+43.7;k=ez(t,-.4,7);s=(1.02+.05*k)*z;M=sc_(s,960-20*k if z==1 else zx,540-10*k if z==1 else zy);d=roomB(T,k,cam=(.12-(.18 if z>1 else 0),.02,.75+.08*k+(z-1)*.7,1.06,960,540),b=6);n=lambda f,p=0:math.sin(T*f+p);im=cutm(MG.im([mo('jay',T),mo('semm',T),blink('semm',T,(45.0,46.2,48.55)),blink('jay',T,(46.0,46.35))]))
+    q=ez(t,4.45,.5);t1=rot((1480,940),.4*n(1.4));h1=rot((1450,390),.8*n(1.1)+3.2*ez(t,1.2,.6)-2*q,t1[0]@np.array([1450,390])+t1[1]);d=over(d,MS_.draw([ID_,t1,h1,t1],M,im));t2=rot((480,948),.35*n(1.7));sq=bit(T,44.6,.5,.5,.5)-.8*bit(T,45.9,.4,.3,.4);h2=rot((640,820),.7*n(1.5)+1.6*sq+1.1*math.sin(T*2.7)*(mo('jay',T) is not None),t2[0]@np.array([640,820])+t2[1]);d=over(d,MJ.draw([t2,h2,t2],M,im));d=over(d,cv2.warpAffine(MTp,M,(W,H),flags=cv2.INTER_AREA if s<1 else cv2.INTER_LINEAR));d=motes(d,T,.4,18,9);return finish(d,t)
 # the bottom line, and the photo
 _vf=np.zeros((H,W,4),np.uint8)
 for (x,y,a,b) in((170,120,1,1),(1750,120,-1,1),(170,960,1,-1),(1750,960,-1,-1)):cv2.polylines(_vf,[np.array([(x+90*a,y),(x,y),(x,y+90*b)],np.int32)],False,(245,245,245,235),7,cv2.LINE_AA)
@@ -104,7 +133,10 @@ def c6(t):
     else:d=motes(d,T,.4,16,2)
     return finish(d,t) if not ph else d
 aw=lambda T:['jayaway','semmaway','desaway'] if T>31.35 else []
-S3=[(0,3.6,c1),(3.6,7.8,c2(3.6,1.,960,540)),(11.4,4.6,c2(11.4,1.34,1240,450,'sd',7,des=lambda T:-2*ez(T,11.5,.4),semm=lambda T:3*ez(T,14.2,.4))),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,4.05,c2(22.95,1.08,900,520,'jsd',6)),(27.,4.4,c4),(31.4,2.1,c2(31.4,1.,960,540,'jsd',4,keys=aw,turn=lambda T:ez(T,31.3,.3))),(33.5,10.2,c2(33.5,1.42,700,440,'js',11,jay=lambda T:2*ez(T,36.7,.4),semm=lambda T:-3*ez(T,35.2,.3)+2*ez(T,40.6,.4))),(43.7,7.,c5),(50.7,6.5,c6)]
+S3=[(0,3.6,c1),(3.6,7.8,c2(3.6,1.,960,540)),(11.4,4.6,c2(11.4,1.34,1240,450,'sd',7,des=lambda T:-2*ez(T,11.5,.4),semm=lambda T:3*ez(T,14.2,.4))),(16.,3.55,c3),(19.55,3.4,c2(19.55,1.62,990,400,'s',5,semm=lambda T:-2*ez(T,20.,.6))),(22.95,4.05,c2(22.95,1.08,900,520,'jsd',6)),(27.,4.4,c4),(31.4,2.1,c2(31.4,1.,960,540,'jsd',4,keys=aw,turn=lambda T:ez(T,31.3,.3))),(33.5,3.15,c2(33.5,1.42,700,440,'js',4,semm=lambda T:-3*ez(T,35.2,.3))),
+    (36.65,2.55,c2h(36.65,1.40,575,470,'js',3,jy=lambda T:ez(T,36.7,.35))),
+    (39.2,1.4,c2h(39.2,1.38,1170,470,'sd',3,ds=lambda T:ez(T,39.5,.5),sm=0)),
+    (40.6,3.1,c2h(40.6,1.06,960,520,'jsd',4,jy=lambda T:1-ez(T,41.3,.5),sm=lambda T:ez(T,40.55,.3),ds=lambda T:1-ez(T,41.6,.6),keys=['semmup'])),(43.7,3.15,c5),(46.85,1.95,lambda t:c5(t+3.15,1.95,700,690)),(48.8,1.9,lambda t:c5(t+5.1)),(50.7,6.5,c6)]
 def frame(T):
     for a,n,f in S3:
         if T<a+n-1e-6:return f(T-a)
