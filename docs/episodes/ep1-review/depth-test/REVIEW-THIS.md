@@ -1,3 +1,21 @@
+# Newest: ep1-so-far.mp4 (138 seconds)
+The same opening as `ep1-first-minute.mp4` with a new drawing of Semmelweis on the stairs (0:59), followed by all of scene 3, his office (from 1:21). Script: `../script-v18.md`.
+
+| Time | Shot |
+|---|---|
+| 1:21 | The list on his wall, everything crossed out |
+| 1:24 | "So what's different about Door Two?" |
+| 1:32 | "You thought the priest was killing them?" |
+| 1:37 | The priest and his bell |
+| 1:48 | The priest walks past the door: "Ding." |
+| 1:54 | "It's germs." "Show me one." |
+| 2:04 | The microscope, wrong end |
+| 2:11 | TINY LIVING THINGS goes on the list; Jayden photographs it |
+
+Extra questions: does the priest joke land? Is it clear at 2:11 that the last line is the only one not crossed out, and that Jayden is the one taking the photo?
+
+---
+
 # Please review: ep1-first-minute.mp4 (82 seconds, watch with sound)
 Scenes 1 and 2 of the new Episode 1, "The Best Doctor in Vienna" (`../script-v18.md`). New voices, new drawings, and a corridor painting folded into a real 3D room so the camera can move through it. It is a test of the look and the opening, not the finished episode. It stops partway through scene 2.
 Audience: curious 14 to 24 year olds.

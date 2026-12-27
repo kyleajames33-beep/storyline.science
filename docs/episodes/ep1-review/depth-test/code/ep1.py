@@ -66,11 +66,13 @@ PG=dict(side=1,k=.25,spread=1.,amb=(.88,.88,.88),keyc=(.10,.22,.30),rim=.0)
 PD=Cast('podes',PG,dict(des=((985,408,112,102),(1040,452),14)),dict(des=[(1050,380,21,17,1072,372),(1094,384,14,16,1072,372)]));PE=pmul(grade(rd('pod-empty'),**PG))
 # ------------------------------------------------ shared
 TX=dict(t0=Sp(txt('Des & Mate',54,col=(240,190,110))),t1=Sp(txt('THE BEST DOCTOR',118)),t2=Sp(txt('IN VIENNA',118)),n1=Sp(txt('Doctor Ignaz Semmelweis',74)))
+_MK={q:np.exp(-(np.add.outer((np.arange(2*q+5)-q-2)**2,(np.arange(2*q+5)-q-2)**2))/(2*(q*.62)**2))[...,None] for q in range(2,7)}
 def motes(d,t,a=.5,n=34,seed=1,x0=0,x1=W,y0=60,y1=900):
     r=np.random.default_rng(seed)
     for i in range(n):
         x=(r.random()*(x1-x0)+x0+t*(8+10*r.random())+14*math.sin(t*.7+i));y=y0+((r.random()*(y1-y0)-t*(5+9*r.random()))%(y1-y0));s=r.random();g=a*(.35+.65*abs(math.sin(t*.6+i*1.7)));q=int(2+3*s)
-        x=int(x)%W;y=int(y);R=d[max(0,y-q):y+q+1,max(0,x-q):x+q+1];R[:]=cv2.add(R,(np.full_like(R,1)*np.array([150,190,215])*g*.45).astype(np.uint8))
+        x=int(x)%W;y=int(y);K=_MK[q]
+        if q+4<x<W-q-5 and q+4<y<H-q-5:R=d[y-q-2:y+q+3,x-q-2:x+q+3];R[:]=cv2.add(R,(K*(np.array([150,190,215])*g*.6)).astype(np.uint8))
     return d
 def beams(d,t,a=.10):
     """daylight through the left windows"""
@@ -163,18 +165,19 @@ def towel(im):
     sk=(o[...,2].astype(int)-o[...,0]>60)&(o[...,3]>128);sk=cv2.dilate(sk.astype(np.uint8),np.ones((9,9),np.uint8));hz=np.zeros_like(m);cv2.fillPoly(hz,[np.array([(700,870),(920,870),(925,1060),(700,1060)],np.int32)],1);a=np.where(((sk>0)&(hz>0))[...,None],0,a);o[...,:3]=(o[...,:3]*(1-a)+b[...,:3]*a).astype(np.uint8);o[...,3]=np.maximum(o[...,3],(a[...,0]*255).astype(np.uint8));return o
 _st=towel(_sm);SMg=grade(_st,**SG);SMb=pmul(grade(shut(_st,[(597,338,36,26,560,330),(686,340,24,26,640,330)],lw=6),**SG));SMs=Skin(SMg,[((520,1500),(520,680)),((540,540),(620,180)),((420,900),(740,960)),((760,960),(890,1000)),((800,1080),(840,1180))],sig=70,step=30)
 _ed=np.zeros((H,W),np.uint8);cv2.fillPoly(_ed,[np.array([(-400,1000),(330,905),(420,900),(620,905),(1270,928),(1690,940),(1760,930),(2320,1010),(2320,1400),(-400,1400)],np.int32)],255,cv2.LINE_AA)
+_sf=rd('semm-front');SFg=grade(_sf,**SG);SFb=pmul(grade(shut(_sf,[(961,242,24,17,1000,235),(1040,241,21,16,1000,235)]),**SG));SFs=Skin(SFg,[((985,1075),(985,860)),((985,800),(985,440)),((985,370),(975,120)),((860,640),(1030,620)),((1200,640),(1110,560)),((780,560),(1200,560))],sig=60,step=24)
 def s10(t):
     T=t+59.0;k=ez(t,-.4,7);cam=(0,0,.02+.16*k,1.03+.05*k,1205-20*k,650);d=STAIR.draw(cam,b=.6,dark=.82);zq=cam[3]*(1+.10*k);d=glow(d,mx(425,360,k),mx(292,250,k),430,.20*flick(t),(70,150,250))
     # four bounds, each two steps
     u=t/2.35;n=min(3.999,max(0,u*4));i=int(n);f=n-i;g=(i+ez(f,0,.72))/4 if u<1 else 1.;hop=math.sin(min(1,f/.72)*math.pi)*26*(u<1);out=ez(t,2.75,1.5);s=.40+.16*g+.13*out;x=mx(1010,1040,g)+40*out;head=mx(930,360,g)-hop-90*out;P=np.array([[s,0,x-560*s],[0,s,head-80*s]],float);rb=math.sin(t*9)*(1-.55*ez(t,2.6,.5));lk=ez(t,2.6,.4);TT=[rot((520,1500),.8*math.sin(t*2)),rot((540,540),2.5*lk+1.2*math.sin(t*1.7)),rot((420,900),.6*rb),rot((760,960),3.*rb,(760+5*rb,960+4*rb)),rot((800,1050),-5*rb+3*math.sin(t*3),(800+5*rb,1050+4*rb))]
-    q=SMs.draw(TT,P,SMb if any(b<t<b+.13 for b in(2.62,4.6)) else None)
+    sn=s*1.24;PN=np.array([[sn,0,x-985*sn],[0,sn,head-62*sn]],float);br=math.sin(t*1.8);tb=rot((980,1000),.6*rb*.5+.4*br);hb=rot((985,400),2.2*lk*0+1.1*math.sin(t*1.5)-.5*rb,tb[0]@np.array([985,400])+tb[1]);r1=rot((800,640),2.4*rb,tb[0]@np.array([800+3*rb,640])+tb[1]);r2=rot((1180,640),-2.6*rb,tb[0]@np.array([1180-3*rb,640])+tb[1]);q=SFs.draw([ID_,tb,hb,r1,r2,tb],PN,SFb if any(b<t<b+.13 for b in(2.62,4.6)) else None)
     # he is on the stairs behind the top step until he is up
     hide=cv2.warpAffine(_ed,np.array([[zq,0,cam[4]-1205*zq],[0,zq,650-650*zq+170*out]],float),(W,H));v=255-hide;q=cv2.multiply(q,cv2.merge([v]*4),scale=1/255.);d=over(d,q);d=motes(d,T,.35,16,11);a=ez(t,2.5,.5);d=label(d,TX['n1'],1455,170,a);return finish(d,t)
 # ------------------------------------------------ 9  down on the floor with her
 def s11(t):
     T=t+66.;k=ez(T,74.8,3.2);k2=ez(t,0,10);cam=(1.02-.05*k-.02*k2,.34,3.45+.10*k2+.10*k,1.05,935+20*k,280);d=HALL.draw(cam,b=6.5,dark=.78);s=1.08+.02*k2+.13*k;M=np.array([[s,0,mx(960,900,k)-mx(925,800,k)*s],[0,s,mx(-28,-46,k)-4*k2]],float);dn=ez(t,.05,.75);n=lambda f,p=0:math.sin(T*f+p)
     q=M@np.array([500,1080,1]);an=mouth('anna',T);se=mouth('semm',T);tn=math.sin(T*2.7);TS=rot((430,1050),-3.5*(1-dn)+.5*n(1.7)+1.4*ez(T,75.3,.8),(430+30*(1-dn),1050-46*(1-dn)-2*n(1.7)));HS=rot((590,450),1.0*n(1.2)+(1.3*tn if se else 0)-3*ez(T,71.2,.4)*(1-ez(T,73.4,.4))+4*ez(T,74.95,.5)*(1-ez(T,77.6,.6)),TS[0]@np.array([590,450])+TS[1]);AR_=(np.eye(2),np.array([20*(1-dn),-46*(1-dn)]));TA=rot((1560,1010),.5*n(2.1,1));HA=rot((1490,510),1.0*n(1.3,2)+(1.4*tn if an else 0)-3*ez(T,69.2,.3)*(1-ez(T,70.9,.4))+3.5*ez(T,73.3,.4),TA[0]@np.array([1490,510])+TA[1])
-    im=SA.im([an,se,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=over(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t,ez(t,14.75,.75))
+    im=SA.im([an,se,blink('semm',T,(66.75,69.9,71.15,74.8,77.7)),blink('anna',T,(68.8,71.3,73.35,76.9))]);d=over(d,SAs.draw([TS,HS,AR_,TA,HA,ID_,HS],M,im));d=beams(d,T,.07);d=motes(d,T,.45,22,3);return finish(d,t)
 SH=[(0,3.45,s1),(3.45,8.05,s2(3.45)),(11.5,2.4,s3),(13.9,3.9,s4),(17.8,1.6,None),(19.4,10.3,s6),(29.7,6.7,s7),(36.4,4.1,s8),(40.5,13.3,s9),(53.8,5.2,s2(53.8,.3)),(59.,7.,s10),(66.,15.6,s11)];END=81.6
 _b2=s2(17.8,.2)
 def s5(t):return _b2(t)
