@@ -35,7 +35,7 @@ click(55.62,-17)
 def cue(c):
     global X
     o,y=render(c);e=min(N,o+len(y));X[o:e]+=y[:e-o]
-c=Cue('list','x','',open=-33,seed=21,wet=.3,fade=(10.6,11.6))
+c=Cue('list','x','',open=-40,seed=21,wet=.3,fade=(10.6,11.6))
 for t,k,d in((.2,43,2.6),(3.0,40,2.6)):c.n('cb',k-12,t,d,.36,0,swell=(.8,.4),rel=.6);c.n('vc',k+7,t+.2,d-.2,.26,.15,swell=(.7,.4),rel=.6)
 cue(c)
 c=Cue('priest','x','',open=-31,seed=22,wet=.35,fade=(19.3,20.2))

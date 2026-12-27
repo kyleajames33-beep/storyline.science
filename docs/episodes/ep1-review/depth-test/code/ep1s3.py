@@ -66,7 +66,7 @@ _mg=np.exp(-((_xx-680)/52)**2-((_yy-496)/40)**2);PRN=pmul(grade(_nb,**PRG));_mo=
 _PB=[((560,1900),(560,1250)),((560,1100),(520,620)),((640,480),(620,170)),((400,300),(850,200)),((560,700),(580,980)),((250,900),(450,850))]
 PRs=Skin(grade(_pr,**PRG),_PB,sig=80,step=34);PRn=Skin(grade(_nb,**PRG),_PB,sig=80,step=34)
 def priest(d,T,x,y,s,ph,ring=0,bell=True,im=None,nod=0):
-    b=abs(math.sin(ph*math.pi));sw=math.sin(ph*math.pi);t=rot((560,1250),2.2*sw,(560+10*sw,1250-26*b));h=rot((620,540),-1.6*sw+nod,t[0]@np.array([620,540])+t[1]);r=rot((560,760),11*ring,t[0]@np.array([560,760])+t[1]);lg=rot((560,1700),-1.5*sw,(560,1700-18*b));return over(d,(PRs if bell else PRn).draw([lg,t,h,h,r,t],np.array([[s,0,x-620*s],[0,s,y-540*s]],float),im))
+    b=abs(math.sin(ph*math.pi));sw=math.sin(ph*math.pi);t=rot((560,1250),2.2*sw,(560+10*sw,1250-26*b));h=rot((620,540),-1.6*sw+nod,t[0]@np.array([620,540])+t[1]);r=rot((560,760),19*ring,t[0]@np.array([560,760])+t[1]);lg=rot((560,1700),-1.5*sw,(560,1700-18*b));return over(d,(PRs if bell else PRn).draw([lg,t,h,h,r,t],np.array([[s,0,x-620*s],[0,s,y-540*s]],float),im))
 def c3(t):
     """what he means: the ward at night, a black hat, a bell"""
     T=t+16.;k=t/3.6;cam=(-.55+.62*k,-.12,3.2+.35*k,1.05,960,560);d=HALL.draw(cam,b=5,dark=.46);d=cv2.multiply(d,np.full_like(d,1),scale=1) if 0 else d;d=cv2.merge([cv2.convertScaleAbs(d[...,0],alpha=1.18),d[...,1],cv2.convertScaleAbs(d[...,2],alpha=.80)]);d=glow(d,1500,330,620,.16*flick(t),(90,170,255));ph=t/.62;rg=math.sin(t*2*math.pi/.62)*(1 if t>.2 else 0)
