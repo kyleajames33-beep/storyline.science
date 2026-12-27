@@ -242,3 +242,6 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Done (Claude):** `docs/episodes/ep2-review/depth-test/new-opening-v3.mp4` and `docs/episodes/ep1-review/depth-test/ep1-first-minute.mp4` (script v18, scene 1 and part of scene 2). Waiting on Kyle.
 - **Yes (Kyle, 2:15 pm):** record and animate the rest of Episode 1 in this style, and keep checking it with ChatGPT.
 - **Done (Claude):** all Episode 1 v18 voices recorded; new voices for Klein, Hervieux, the priest, the student and Pasteur (not yet heard by Kyle on their own). Scene 3 animated: `docs/episodes/ep1-review/depth-test/ep1-so-far.mp4`.
+
+- **2026-12-27 (Decided, Kyle):** ChatGPT Pro reviews the clips; I may press "Allow once" for its Video Understanding app. Third review: Episode 1 7.3, Episode 2 opening 8.4 (`docs/episodes/ep1-review/chatgpt-review-3.md`).
+- **2026-12-27 (Proposed, Claude):** before building more of Episode 1, add listening and reacting poses, starting with the office scene.
