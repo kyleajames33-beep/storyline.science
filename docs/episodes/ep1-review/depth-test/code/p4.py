@@ -106,11 +106,12 @@ def desb(T,M,tip,ha=-72.,lean=0,head=0,lat=0.,bl=(),dip=0.,yaw=0.,pitch=0.):
     q=over4(q,DAs.draw([A,F_,w],M,_part(im,_da)));return over4(q,DBs.draw([ID_,t,h,la],M,_part(im,_db)))
 # ---- Jayden with that arm up, from the board drawing: same sums as Des
 JSH4,JEL4,JWR4,JTIP=np.array([1082.,548.]),np.array([1200.,518.]),np.array([1238.,376.]),np.array([1272.,284.])
+JW4=Skin(_lay(_jb|_ja),[((980,1075),(980,880)),((980,850),(990,540)),((985,480),(960,280)),((835,640),(820,930)),((1128,546),(1186,522)),((1206,500),(1230,405)),((1240,366),(1275,286))],sig=34,step=12)
 def jayb(T,M,p,tip,ha=-70.,k=1.,ey=None,bl=()):
     s=float(M[0,0]);im=B4.im([mo('jay',T),blink('jay',T,bl),ey]);im=turn(im,(1015,380),(62,78),(930,385),(26,40),p['yaw']*12,p['pitch']*7,(850,230,1080,500))
     t=rot((980,1000),p['lean']+.35*_nn(T,1.6),(980+p['sx'],1000+p['drop']-1.8*_nn(T,1.75)));P=lambda q,b:b[0]@np.array(q,float)+b[1];h=rot((985,490),p['tilt']+.6*_nn(T,1.2),P((985,490),t)+np.array([0,-p['shr']*.3]));la=rot((835,640),1.*_nn(T,1.5),P((835,640),t))
     tl=np.linalg.inv(M[:,:2])@(np.array(tip,float)-M[:,2]);S=P(JSH4,t)+np.array([0,-p['shr']]);l1,l2=np.hypot(*(JEL4-JSH4)),np.hypot(*(JWR4-JEL4));hv=JTIP-JWR4;W0=tl-_dir(ha)*np.hypot(*hv);D=np.hypot(*(W0-S));W0=S+(W0-S)*min(1,(l1+l2)*.985/D)
-    E,W1=ik(S,W0,l1,l2,1);q=np.zeros((H,W,4),np.uint8);q=over4(q,JAs.draw([aff(JSH4,JEL4,S,E),aff(JEL4,JWR4,E,W1),rot(JWR4,ha-math.degrees(math.atan2(hv[1],hv[0])),W1)],M,_part(im,_ja)));return over4(q,JBs.draw([ID_,t,h,la],M,_part(im,_jb)))
+    E,W1=ik(S,W0,l1,l2,1);q=np.zeros((H,W,4),np.uint8);return JW4.draw([ID_,t,h,la,aff(JSH4,JEL4,S,E),aff(JEL4,JWR4,E,W1),rot(JWR4,ha-math.degrees(math.atan2(hv[1],hv[0])),W1)],M,_part(im,_jb|_ja))
 # ---- Semmelweis with his arms folded: he breathes under them, and they tighten when it hurts
 FAs=Skin(_lay(_sb),[((1545,1075),(1545,920)),((1545,860),(1545,760)),((1545,500),(1545,420)),((1560,395),(1580,170)),((1400,660),(1620,600))],sig=54,step=22)
 def semf(T,M,A,ey=None,bl=(),tight=None):

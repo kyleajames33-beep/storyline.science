@@ -32,9 +32,12 @@ KSB=cutp(KSB,_arm,True);KSB=cutp(KSB,gr_([(880,400),(1100,400),(1100,790),(905,7
 _tr=bgrmed(_S,[(880,830),(925,830),(925,880),(880,880)])
 KSB=paint(KSB,gr_([(812,806),(836,797),(868,793),(905,793),(930,800),(940,815),(900,830),(830,830)]),_tr,[gr_([(806,808),(836,797),(868,792),(905,792),(935,801),(950,814)])],6)
 KSB=cloud(KSB);KSB[1050:]=KSB[1049:1050]
+def kneelarm(P):
+    """his cuff, forearm and open hand: the cuff's outline is traced, the skin finds itself"""
+    a=_LG;C=curve([(846,657),(834,650),(822,668),(806,688),(799,716),(797,752),(800,782),(812,797),(840,800),(866,796),(888,784),(902,768),(866,779),(852,752),(850,712),(858,684),(870,672),(889,660),(882,652),(866,650),(855,656)]);o=cutp(a,[(888,650),(1005,565),(1055,465),(1130,465),(1202,495),(1202,560),(1190,610),(1062,668),(945,757),(900,780),(868,787),(846,745),(848,690),(868,664)]);q=cutp(_LG,C);_ink(q,np.vstack([C,C[:1]]),4);A=q[...,3:]/255.;o[...,:3]=(o[...,:3]*(1-A)+q[...,:3]*A).astype(np.uint8);o[...,3]=np.maximum(o[...,3],q[...,3]);return o
 _LG=grade(rd('letgo'),**ROOM2);_skm=lambda g,P:np.median(g[(pmask(P)>200)&(g[...,2]>150)&(g[...,2].astype(int)-g[...,0]>50)][:,:3],0);_gn=_skm(_S,[(1230,700),(1560,700),(1560,830),(1230,830)])/_skm(_LG,[(1300,640),(1480,740),(1480,850),(1400,830)]);_LG[...,:3]=np.clip(_LG[...,:3]*_gn,0,255).astype(np.uint8)
-_kl=lift(_LG,[(812,640),(885,640),(1010,560),(1060,470),(1120,470),(1112,530),(1180,495),(1205,520),(1180,590),(1150,630),(1060,665),(935,765),(905,800),(812,812),(790,770),(790,690)],grow=4)
-_E=gr_([(862,732)])[0];KLOW=Low(_kl,(842,728),(1018,628),(1120,575),sig=34);KLA=math.degrees(math.atan2(628-728,1018-842))
+_kp=[(812,640),(885,640),(1010,560),(1060,470),(1120,470),(1112,530),(1180,495),(1205,520),(1180,590),(1150,630),(1060,665),(935,765),(905,800),(812,812),(790,770),(790,690)];_kl=kneelarm(_kp)
+_kc=bgrmed(_G,gr_([(760,640),(785,650),(785,680),(760,670)]));_kd=tuple(v*.74 for v in _kc);_E=gr_([(862,732)])[0];KLOW=Low(_kl,(842,728),(1018,628),(1120,575),sig=34);KLA=math.degrees(math.atan2(628-728,1018-842))
 KSS=Skin(KSB,[((430,1040),(420,540)),((590,450),(640,130)),((480,250),(500,140)),((760,560),(845,700)),((640,900),(900,1000)),((300,900),(380,740))],sig=60,step=22)
 KHM=pmask([(380,40),(860,40),(860,440),(770,470),(715,478),(640,478),(590,470),(560,440),(530,380),(430,330)],1.2)   # his head only
 KSF=[(640,392)]
@@ -44,6 +47,7 @@ def kneel(q,T,M,p,keys):
     ts=rot((430,1050),.45*n_(T,1.7)+p.get('lean',0));P=lambda c,b:b[0]@np.array(c,float)+b[1];sh=rot((742,560),p.get('up',0),P((742,560),ts));hs=rot((590,450),.9*n_(T,1.2)+p.get('tilt',0),P((590,450),ts));dn=np.array([0,p.get('dip',0)*.4]);S=lambda c:M[:,:2]@c+M[:,2]
     body=pmul(KSB);a=KHM.astype(np.uint16)[...,None];h=((im*a)//255).astype(np.uint8);h[:,1000:]=0;body=over4((body*(1-(KHM>250)[...,None])).astype(np.uint8),h)
     q=over4(q,KSS.draw([ts,hs,hs,sh,ID_,ts],M,body));e=S(P(_E,sh));a0=KLA;hb=math.degrees(math.atan2(575-628,1120-1018));f=a0+p.get('up',0)+p.get('fo',0)
+    PU.limb(q,np.linspace(S(P((792,706),sh)),e+(e-S(P((792,706),sh)))*.05,6),116*s,112*s,_kc,_kd,-1,4.,s=s)   # sleeve behind the cuff
     l,_=KLOW.draw(e,f,f+(hb-a0)+p.get('ha',0),s,False,p.get('fs',1.));return over4(q,l)
 # ---- her: both arms are free. body and face from the talking drawing, arms from the new one
 AB=_S.copy();AB[:, :1000]=0
@@ -52,11 +56,12 @@ AB=cutp(AB,[(1180,622),(1300,622),(1326,620),(1328,650),(1336,700),(1350,745),(1
 AB=paint(AB,[(1326,640),(1370,664),(1420,680),(1500,690),(1516,672),(1562,660),(1596,655),(1624,690),(1606,730),(1576,752),(1566,790),(1362,792),(1350,745),(1334,700)],_bl)
 AB=paint(AB,[(1284,796),(1326,776),(1362,772),(1440,776),(1520,776),(1566,772),(1566,800),(1590,830),(1592,872),(1540,876),(1440,866),(1390,850),(1300,850),(1240,846),(1258,822)],_cr)
 _ink(AB,curve([(1326,640),(1329,670),(1336,704),(1350,745),(1363,774)]),5);_ink(AB,curve([(1228,848),(1256,818),(1292,792),(1326,776),(1362,771),(1440,776),(1520,778),(1568,774)]),5);_ink(AB,curve([(1470,622),(1462,680),(1468,730),(1478,774)]),2);_ink(AB,curve([(1360,776),(1430,800),(1510,802),(1570,794)]),2)
+_ink(AB,curve([(1560,774),(1572,800),(1587,826),(1593,850),(1594,884)]),5)
 ABS=Skin(AB,[((1560,1010),(1490,600)),((1490,500),(1490,190)),((1050,1040),(1240,900)),((1690,200),(1600,560))],sig=62,step=22)
 def armlift(P):
     """skin and rolled blue cuff inside P, with the ink round them"""
-    m=pmask(P)>127;b,gr,r_=[_LG[...,i].astype(int) for i in range(3)];wt=_LG[...,:3].min(2)>150;c=(((r_-b>40)&(r_>130)&(gr>90))|((b>112)&(b>=r_-2)&(gr>95)))&m&~wt;c=c.astype(np.uint8)*255;c=cv2.morphologyEx(c,cv2.MORPH_OPEN,np.ones((3,3),np.uint8));c=cv2.morphologyEx(c,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(15,15)));c[cv2.dilate(wt.astype(np.uint8),np.ones((3,3),np.uint8))>0]=0;n,l,st,_=cv2.connectedComponentsWithStats(cv2.dilate(c,np.ones((7,7),np.uint8)));c[l!=1+int(np.argmax(st[1:,4]))]=0;cn=cv2.findContours(c,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0];core=np.zeros_like(c);cv2.drawContours(core,cn,-1,255,-1);core[(wt)&(cv2.boxFilter(wt.astype(np.float32),-1,(5,5))>.8)&(l==0)]=0;f=cv2.GaussianBlur(cv2.dilate(core,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11))),(0,0),1.1);o=_LG.copy();a=o[...,:3].astype(float);t=np.clip((a.mean(2)-46)/30.,0,1)*(core==0);o[...,:3]=(a*(1-t[...,None])+np.array(INK)*t[...,None]).astype(np.uint8);o[...,3]=f;return o
-_nr=armlift([(1226,578),(1230,532),(1246,513),(1262,519),(1276,511),(1290,521),(1306,515),(1319,516),(1333,532),(1345,570),(1344,612),(1382,664),(1428,706),(1462,700),(1500,708),(1552,755),(1560,805),(1530,852),(1492,872),(1470,866),(1436,846),(1390,808),(1338,745),(1284,656),(1255,628)])
+    xx_=np.arange(1920)[None,:];m=pmask(P)>127;b,gr,r_=[_LG[...,i].astype(int) for i in range(3)];wt=_LG[...,:3].min(2)>150;c=(((r_-b>40)&(r_>130)&(gr>90)&(gr<.84*r_))|((b>104)&(b>=r_-2)&(gr>88)&(xx_>1430)&~((r_<104)&(b-r_>24))))&m&~wt;c=c.astype(np.uint8)*255;c=cv2.morphologyEx(c,cv2.MORPH_OPEN,np.ones((3,3),np.uint8));c=cv2.morphologyEx(c,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(15,15)));c[cv2.dilate(wt.astype(np.uint8),np.ones((3,3),np.uint8))>0]=0;n,l,st,_=cv2.connectedComponentsWithStats(cv2.dilate(c,np.ones((7,7),np.uint8)));c[l!=1+int(np.argmax(st[1:,4]))]=0;cn=cv2.findContours(c,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0];core=np.zeros_like(c);cv2.drawContours(core,cn,-1,255,-1);core=cv2.morphologyEx(core,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(7,7)));k_,l,st,_=cv2.connectedComponentsWithStats(core);core[l!=1+int(np.argmax(st[1:,4]))]=0;core=(cv2.GaussianBlur(core,(0,0),2.2)>127).astype(np.uint8)*255;f=cv2.GaussianBlur(cv2.dilate(core,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(11,11))),(0,0),1.1);o=_LG.copy();a=o[...,:3].astype(float);t=np.clip((a.mean(2)-46)/30.,0,1)*(core==0);o[...,:3]=(a*(1-t[...,None])+np.array(INK)*t[...,None]).astype(np.uint8);o[...,3]=f;return o
+_nr=armlift([(1226,578),(1230,532),(1246,513),(1262,519),(1276,511),(1290,521),(1306,515),(1319,516),(1333,532),(1345,570),(1344,612),(1382,664),(1428,706),(1462,700),(1500,708),(1552,755),(1560,805),(1530,852),(1492,872),(1472,862),(1441,836),(1400,798),(1349,735),(1291,648),(1255,628)])
 _fr=armlift([(1196,558),(1208,492),(1262,466),(1288,482),(1282,506),(1262,511),(1244,514),(1231,532),(1228,574),(1242,604),(1262,628),(1258,700),(1250,752),(1240,818),(1206,836),(1172,806),(1166,748),(1180,708),(1206,640),(1210,612)])
 ALOW=Low(_nr,(1490,800),(1305,640),(1262,540),sig=30);AFAR=Low(_fr,(1225,795),(1236,610),(1250,510),sig=30)
 AEL=(1580,806);AFE=(1312,792);AFS=(1352,640)      # her near elbow, far elbow and far shoulder, sitting back
@@ -69,7 +74,7 @@ def annasit(q,T,M,p,keys):
     q=over4(q,ABS.draw([ta,ha,ID_,ha],M,im));f2=p.get('go',273.);l,_=AFAR.draw(e2,f2,f2+(FH0-FA0)+p.get('gh',0),s*k,False);q=over4(q,l)
     e=S(P((AEL[0]+p.get('ex',0),AEL[1]+p.get('ey',0)),ta));f=p.get('fo',225.);l,_=ALOW.draw(e,f,f+(NH0-NA0)+p.get('ha',0),s*k,False,p.get('fs',1.));return over4(q,l)
 # =============================================================== him from the front, looking at his hands
-HPUP=[(924,342,11,11),(1031,342,11,11)]
+HPUP=[(926.3,341.6,12.,11.2),(1030.6,341.6,12.,11.2)]
 FACES=dict(suspect=(283,437,466,0),suspectL=(283,437,466,1),guilt=(880,1037,470,0),decided=(1487,1642,466,0))
 def brows(C,g,F=None):
     F=rd('semmfaces') if F is None else F
@@ -77,7 +82,11 @@ def brows(C,g,F=None):
         k=107/(x1-x0)*1.03;cx=(x0+x1)/2;a=F[...,:3].astype(np.float32);sk=lambda im,P:np.median(im[pmask(P)>200][:,:3],0);gn=sk(C.raw,[(890,388),(925,392),(925,405),(890,402)])/sk(F,[(cx-115,y+55),(cx-70,y+58),(cx-70,y+75),(cx-115,y+72)]);A=np.float32([[k*(-1 if mir else 1),0,977-cx*k*(-1 if mir else 1)],[0,k,341-y*k]]);w=np.clip(cv2.warpAffine(a,A,(1920,1080),flags=cv2.INTER_AREA)*gn,0,255);m=pmask([(884,262),(935,250),(1020,250),(1072,262),(1080,300),(1074,350),(1050,378),(1000,384),(990,366),(966,366),(956,384),(904,378),(880,350),(874,300)],2.6)[...,None]/255.;o=C.raw.copy();o[...,:3]=(o[...,:3]*(1-m)+w*m).astype(np.uint8);C.drawn(n,o,g)
 def handsface(C,g):
     """eyes on one hand, then the other. another face: C.drawn('name', picture, g)"""
-    C.drawn('eyeL',expr.slide(C.raw,HPUP,(-10,-7),2),g);C.drawn('eyeR',expr.slide(C.raw,HPUP,(7,10),2),g);C.drawn('eyeup',expr.slide(C.raw,HPUP,0,-9),g);brows(C,g)
+    def lids(o):   # the lower lid goes back over the moved eye
+        for L in([(910,350),(918,352.8),(926,353.8),(934,353),(942,350)],[(1015,350),(1022,352.6),(1030,353.6),(1039,352.8),(1047,349.6)]):
+            m=np.zeros(o.shape[:2],np.uint8);cv2.polylines(m,[_fp(curve(L))],False,255,2,cv2.LINE_AA,4);k=m[...,None]/255.;o[...,:3]=(o[...,:3]*(1-k)+np.array((30,28,44))*k).astype(np.uint8)
+        return o
+    C.drawn('eyeL',lids(expr.slide(C.raw,HPUP,(-10,-7),2)),g);C.drawn('eyeR',lids(expr.slide(C.raw,HPUP,(7,10),2)),g);C.drawn('eyeup',lids(expr.slide(C.raw,HPUP,0,-9)),g);brows(C,g)
 class Hands:
     def __init__(s,HW,HP,g):
         s.HW,s.HP=HW,HP

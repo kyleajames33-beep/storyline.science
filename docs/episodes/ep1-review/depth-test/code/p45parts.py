@@ -49,7 +49,8 @@ def dessand(T,K,bl=(),ey=None,chew=False):
     return q,[mo('des',T) or('deschew' if chew and int(T*3.4)%2==0 else None),pick(T,ey) if ey else None,blink('des',T,bl)]
 # ---------------------------------------------------------------- Jayden's hand that takes hold of things (from the board drawing)
 _B4g=grade(cv2.imread(CUT+'board4.png',-1),**IN)
-LJ['far','pinch']=Low(skinlift(_B4g,[(1168,470),(1200,430),(1200,250),(1320,250),(1320,360),(1262,420),(1250,520),(1205,560),(1150,556),(1150,490)]),(1196,512),(1238,372),(1262,300),sig=22);LJ['far','pinch1']=LJ['far','pinch'];WJ['far','pinch']=56
+_pe,_pw=np.array([1196.,512.]),np.array([1238.,372.]);_pf=(_pw-_pe)/np.linalg.norm(_pw-_pe);_pz=_pe+_pf*4;_pn=np.array([-_pf[1],_pf[0]])
+LJ['far','pinch']=Low(cutp(skinlift(_B4g,[(1168,470),(1200,430),(1200,250),(1320,250),(1320,360),(1262,420),(1250,520),(1205,560),(1150,556),(1150,490)]),[_pz+_pn*200,_pz-_pn*200,_pz-_pn*200-_pf*300,_pz+_pn*200-_pf*300],True),_pe,_pw,(1262,300),sig=22);LJ['far','pinch1']=LJ['far','pinch'];WJ['far','pinch']=56
 LJ['far','pinch'].sk=[(k[0],)+tuple(k[1:]) for k in LJ['far','pinch'].sk]
 def jayS(T,M,p,far=True):
     """where Jayden's shoulder is on screen in jay2, same sums"""

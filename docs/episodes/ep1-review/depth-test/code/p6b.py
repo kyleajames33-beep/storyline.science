@@ -28,7 +28,7 @@ NCS=Skin(NCs,[((1920-500,980),(1920-520,560)),((1920-520,520),(1920-520,320)),((
 BBS=Skin(BB,[((500,925),(500,1050)),((470,920),(480,700)),((560,920),(560,700)),((540,660),(530,340)),((530,290),(500,150)),((620,280),(680,230)),((672,210),(690,120)),((693,100),(745,55)),((450,360),(385,470)),((375,500),(340,570))],sig=36,step=16)
 BFS=Skin(BF,[((1375,930),(1375,1050)),((1375,900),(1375,560)),((1375,530),(1375,330)),((1375,270),(1375,90)),((1290,340),(1240,440)),((1235,460),(1170,530)),((1465,340),(1515,440)),((1520,460),(1590,530))],sig=40,step=18)
 from parts2 import curve as curve_
-LEAP=K.Leap((RCs,RCh,RCo));CALL=K.Caller((NCs,NCh,NCo));PAIR=K.pairskirt(NA);MR=[K.runner(MLa,0),K.runner(MLb,1)];FIST=K.clockfist(CGx);BF=K.paint(BF,[(1352,270),(1359,265),(1378,263),(1397,265),(1404,270),(1402,280),(1354,280)],K.bgrmed(BF,[(1366,284),(1390,284),(1390,288),(1366,288)]),[curve_([(1365,272),(1378,270),(1391,272)])],3);ALONE=K.Alone(BF);REACH=K.Reach(BB)
+LEAP=K.Leap((RCs,RCh,RCo));CALL=K.Caller((NCs,NCh,NCo));PAIR=K.pairskirt(NA);MR=[K.runner(MLa,0),K.runner(MLb,1)];FIST=K.clockfist(CGx);BF=K.paint(BF,[(1351,271),(1354,265),(1362,262),(1370,260),(1378,257),(1386,260),(1394,262),(1402,265),(1405,271),(1402,280),(1354,280)],K.bgrmed(BF,[(1366,284),(1390,284),(1390,288),(1366,288)]),[curve_([(1368,271),(1378,270),(1388,271)])],2);ALONE=K.Alone(BF);REACH=K.Reach(BB)
 # ---------------------------------------------------------------- the end of the corridor, seen flat on
 EX,EY,EW,EH,ES=1500,560,1720,1280,2.4
 _e=cv2.imread(CUT+'bg-corridor.png')[EY:EY+EH,EX:EX+EW].copy();_m=np.zeros(_e.shape[:2],np.uint8);cv2.circle(_m,(2360-EX,958-EY),104,255,-1);cv2.circle(_m,(2370-EX,968-EY),104,255,-1)
@@ -149,9 +149,9 @@ def g7(t):
     """the door flies open. they don't ask"""
     T=t+14.2;o=ez(t,.18,.20)+.05*bit(t,.36,.06,.02,.12);d,M=eview(_V7(ez(t,-.3,3)),(4,0),min(1.04,o),dark=.92);z=M[0,0];d=onbench(d,T,M);S=lambda x,y:M@np.array([x,y,1.])
     L_=[]
-    for R_,ax,t0,x1,sg,ph in((MR[1],1610,.36,DXM-1180,.67,.1),(MR[0],1005,.66,DXM-760,.66,.45)):
+    for R_,ax,t0,x1,sg,ph in((MR[1],1610,.36,DXM-1180,.62,.1),(MR[0],1005,.66,DXM-760,.63,.45)):
         if t<t0:continue
-        v=(t-t0)/1.9;u=min(1,v*1.02);x=mx(DX1+60,x1,u);sw=mx(.60,sg,min(1,u*1.35));y=mx(DY1+14,DY1+232,min(1,u*1.35));D=(DX1+60-x)/((.60+sw)/2);s=sw*z;sx,sy=S(x,y);q=R_.draw(np.array([[s,0,sx-ax*s],[0,s,sy-1012*s]]),D,-1,S=105,duty=.42,lift=62,bob=17,phase=ph,sway=1.8)
+        v=(t-t0)/1.9;u=min(1,v*1.02);x=mx(DX1+60,x1,u);sw=mx(.60,sg,min(1,u*1.35));y=mx(DY1+14,DY1+240,min(1,u*1.35));D=(DX1+60-x)/((.60+sw)/2);s=sw*z;sx,sy=S(x,y);q=R_.draw(np.array([[s,0,sx-ax*s],[0,s,sy-1012*s]]),D,-1,S=105,duty=.42,lift=62,bob=17,phase=ph,sway=1.8)
         if u<.30:
             x0,xx=S(DX0+6,0)[0],S(DX1-6,0)[0];a=ez(u,.13,.16);c=q.copy();c[:, :max(0,int(x0-700*a))]=0;c[:,int(xx+700*a):]=0;c[:max(0,int(S(0,DY0)[1]))]=0;q=c
         L_.append((u,q,sx,sy,s))
@@ -170,7 +170,7 @@ def g9(t):
     def folk(a):person_big(a,cl((t-.95)/.85))
     d,M=eview(_V7(1.),(4,0),max(op,0),folk if .95<=t<1.9 and op>0 else None,dark=.92);z=M[0,0];d=onbench(d,T,M);S=lambda x,y:M@np.array([x,y,1.]);u=t/.95
     if t<.95:
-        x=mx(DXM-175,DXM-8,u);sw=mx(.76,.70,ez(u,-.1,1.05));y=mx(DY1+200,DY1+18,ez(u,-.1,1.05));s=sw*z;sx,sy=S(x,y);q=PAIR.draw(np.array([[s,0,sx-1390*s],[0,s,sy-1012*s]]),(x-DXM+900)/.74,1,S=56,duty=.58,lift=28,bob=11,sway=1.5);a=ez(u,.62,.35)
+        x=mx(DXM-122,DXM-8,u);sw=mx(.76,.70,ez(u,-.1,1.05));y=mx(DY1+200,DY1+18,ez(u,-.1,1.05));s=sw*z;sx,sy=S(x,y);q=PAIR.draw(np.array([[s,0,sx-1390*s],[0,s,sy-1012*s]]),(x-DXM+900)/.74,1,S=48,duty=.58,lift=26,bob=11,sway=1.5);a=ez(u,.62,.35)
         if a>0:c=q.copy();x0,x1=S(DX0+4,0)[0],S(DX1-4,0)[0];c[:,int(mx(W,x1,min(1,a*1.6))):]=0;c[:,:max(0,int(mx(0,x0,ez(u,.80,.2))))]=0;q=c;q[...,:3]=cv2.convertScaleAbs(q[...,:3],alpha=1-.20*a)
         else:d=feetsh(d,sx,sy,s,1.4)
         d=wsh(d,q,30*(1-a)+4,12*(1-a)+3,.22*(1-a))

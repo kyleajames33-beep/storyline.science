@@ -151,7 +151,7 @@ def crewpod(d,T,M,m,keys=(),pop=0.,bg=None):
 # the close pod shot: the painting is never cut. one mesh, everybody bends inside it, the doorway is held still by its own edges
 PWS=Skin(PD.g,[((785,60),(785,1030)),((1246,60),(1246,1030)),((820,75),(1210,75)),((820,985),(1210,985)),((858,210),(858,520)),((1000,945),(1000,770)),((985,720),(1000,540)),((1025,475),(1055,300)),((900,350),(1160,330)),((1030,250),(1030,200)),
   ((845,628),(905,664)),((952,682),(1036,578)),((960,692),(934,738)),((1112,612),(1115,706)),((1150,640),(1156,690)),((1085,945),(1088,770)),((1130,745),(1185,745)),((1160,555),(1205,505)),((1150,440),(1185,428)),((1100,500),(1110,470)),((1190,655),(1210,612))],sig=24,step=12)
-JAMB=PE.copy();JAMB[:, :1231]=0
+JAMB=PE.copy();JAMB[:, :1235]=0
 def crewwhole(d,T,M,m,keys=()):
     n=lambda f,p=0:math.sin(T*f+p);im=turn(PD.im([k for k in keys if k]).copy(),(1065,405),(62,82),(985,400),(22,36),8*m('dyaw',T),5*m('dpit',T),(900,310,1140,500))
     sh=m('dshr',T);t=rot((1000,760),.35*n(2.)+.7*m('dlean',T));up=(t[0],t[1]+np.array([0,-1.4*n(2.)-sh*.8]));c=m('chew',T);h=rot((1010,480),.6*n(1.2)+.8*m('dtilt',T)+c*.7*math.sin(T*9),ap(up,(1010,480))+np.array([0,c*1.5*math.sin(T*9)]))
@@ -181,11 +181,12 @@ def three(d,T,M,m,keys=(),st=None,jay=True):
 # Mate's talking jaw is bigger than her shut one: the whole jaw comes from the talking drawing for as long as a line lasts
 _tk=rd('crew3b-talk');_mf=Face(CR.raw,_tk,(1475,280,195,100),(1605,330),13,None)
 def _shutjaw():
-    yy,xx=np.mgrid[0:1080,0:1920].astype(np.float32);g=np.exp(-((xx-1612)/30)**2);dy=yy-334;k=1+3.4*np.exp(-(dy/9.)**2)*g;return _mf.mix(cv2.remap(_tk,xx,334+dy*k,cv2.INTER_LINEAR))
+    o=_mf.v['open'].copy();c=med(o,1572,326,3);P=np.array([(1586,338),(1590,326),(1604,314),(1622,311),(1630,314),(1627,330),(1622,344),(1610,349),(1594,348)],np.int32);m=np.zeros(o.shape[:2],np.uint8);cv2.fillPoly(m,[P],255,cv2.LINE_AA);m=m[...,None]/255.;o[...,:3]=(o[...,:3]*(1-m)+np.array(c)*m).astype(np.uint8)
+    l=np.zeros(o.shape[:2],np.uint8);cv2.polylines(l,[np.round(curve([(1593,336),(1602,329),(1613,326),(1624,327)])*16).astype(np.int32)],False,255,4,cv2.LINE_AA,4);l=l[...,None]/255.;o[...,:3]=(o[...,:3]*(1-l)+np.array([14,22,52])*l).astype(np.uint8);return o
 for _k,_v in(('mateopen',_mf.v['open']),('matehalf',_mf.v['half']),('mateshut',_shutjaw())):CR.p[_k]=CR.crop(pmul(grade(_v,**CG)))
 CR.c.clear()
 _mu=lay(CR.g,1250,1920);_mu[...,3]=np.maximum(_mu[...,3],lay(_mf.v['open'],1250,1920)[...,3]);CMT=Skin(_mu,CM.B,sig=27,step=14)
-def matemouth(T):return mouth('mate',T) or ('mateshut' if any(w=='mate' and t-.05<=T<t+b-a+.08 for w,k,a,b,t in L) else None)
+def matemouth(T):return mouth('mate',T) or ('mateshut' if 47.84<=T<51.80 else None)
 def mate(d,T,M,m,keys=(),st=None,im=None):
     n=lambda f,p=0:math.sin(T*f+p);im=CR.im([k for k in keys if k]) if im is None else im;st=st or (lambda d,q:over(d,q))
     mi=im.copy();mi[:, :1250]=0;tm=rot((1570,760),.8*n(1.4,2)+m('mlean',T));hm=rot((1580,400),1.4*n(1.6,1)+m('mtilt',T),ap(tm,(1580,400))+np.array([0,m('mhy',T)]));lag=lambda q:(m('mtilt',T-q)-m('mtilt',T))*1.1+.8*(m('mlean',T-q)-m('mlean',T))
