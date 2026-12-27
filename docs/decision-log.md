@@ -237,3 +237,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Passed on (Kyle):** outside review of Episode 1 and the season. Its verdict: rewrite Episode 1 for older viewers, starting at the two doors.
 - **Proposed (Claude):** Episode 1 version 18, "The Best Doctor in Vienna" (`docs/episodes/ep1-review/script-v18.md`), and `docs/episodes/season-fixes-proposed.md`. Not recorded. Waiting on Kyle.
 - **Fixed (Claude):** Episode 2 v7, scene 9: the notebook mixed up who drank the water with who died. Columns are now drank it / didn't, with a cross for dead and a tick for living. No spoken lines changed.
+- **Asked for (Kyle):** ChatGPT to check the new Episode 1 script. Its review and what we changed: `docs/episodes/ep1-review/chatgpt-review-2.md`. Script updated; still waiting on Kyle's yes to record.

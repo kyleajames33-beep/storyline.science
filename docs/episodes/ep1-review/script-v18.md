@@ -2,7 +2,7 @@
 
 ## 1. Twenty to four
 *Black. A woman breathing slowly. Vienna, 1847. A long stone corridor with two doors at the end, ONE and TWO. A clock above them: twenty to four. ANNA is about to have a baby. She is sitting on the floor with her back to the wall and her arms folded.*
-NURSE: The doors take turns, love. It's Door One till four.
+NURSE: It's Door One till four, love. Then it's Door Two.
 ANNA: Then I'll wait.
 NURSE: You're having a baby. You can't wait.
 ANNA: My sister went in that one.
@@ -10,39 +10,36 @@ ANNA: My sister went in that one.
 *Behind them, a third door opens. Round, copper, in the middle of a stone wall. It does not belong there. DES, with a spanner and a sandwich.*
 DES: Sorry. Is this the shed?
 *Something like a small walking tree looks out past him, writing in a notebook. MATE. The next voice is hers.*
-MATE (voice): Behind Door One are the best doctors in Vienna. One mother in ten does not come out again.
+MATE (voice): Behind Door One are the best doctors in Vienna. One mother in ten dies there.
 *Door Two.*
-MATE (voice): Behind Door Two are the midwives. Nearly everybody comes out.
+MATE (voice): Behind Door Two are the midwives. It is much safer.
 *Des, chewing.*
 MATE (voice): And that is Desmond. He is from 2026. He was looking for his mower.
 *TITLE, over the two doors: THE BEST DOCTOR IN VIENNA*
 
 ## 2. The good one
-*Jayden and Mate climb out after him.*
-JAYDEN: Des, that's not the shed.
-*The copper door swings shut behind them. Now there's only wall.*
-JAYDEN: ...Mate?
-MATE: I am a tourist. It is a hired pod. I do not know how it works.
+*Mate and Jayden climb out after him. The copper door swings shut behind them. Now there's only wall.*
+DES: Jayden. The door's gone.
+JAYDEN: Mate, your door's gone.
+*Mate's hand has already gone straight to the right spot on the wall. She takes it away again.*
+MATE: It is not my door. I am a tourist. It is a hired pod. I do not know how it works.
 *Anna is staring at Mate.*
 ANNA: Is that a plant?
 NURSE: Don't look at it, love. Breathe.
-*A doctor comes up the stairs two at a time, sleeves rolled up, drying his hands. He hasn't slept much. SEMMELWEIS.*
-NURSE: Here he is. He's the good one. First in, last out, every day.
+*A doctor comes up the stairs two at a time, sleeves rolled up, drying his hands. He hasn't slept much. ON SCREEN: Doctor Ignaz Semmelweis.*
+NURSE: Doctor Semmelweis. You're in luck, love. He's the good one. First in, last out.
 *He gets straight down on the floor with them.*
 SEMMELWEIS: How far apart are the pains?
 ANNA: I'm not going in there.
 SEMMELWEIS: No. I wouldn't either.
 *That isn't what doctors say.*
 ANNA: You work in there.
-SEMMELWEIS: I'm trying to find out what's killing them.
+SEMMELWEIS: It's called childbed fever. I'm trying to find out what causes it.
 
 ## 3. Everything it isn't
 *His office, next to the doors. A long list on the wall, nearly all of it crossed out. The corridor clock shows through the open door. Quarter to four.*
-SEMMELWEIS: Are you the family?
-DES: Nah. Just after a mower.
-*He is too tired for this.*
 JAYDEN: So what's different about Door Two?
-SEMMELWEIS: Nothing. Same food. Same beds. It's more crowded, if anything. They're all trying to get in there.
+SEMMELWEIS: They've got midwives. We've got doctors. We're supposed to be the safe one.
 *Des is reading the list.*
 DES: You thought the priest was killing them?
 SEMMELWEIS: Not on purpose.
@@ -53,31 +50,34 @@ SEMMELWEIS: I took his bell.
 *A PRIEST walks past the open door, looking straight ahead.*
 PRIEST: Ding.
 *They watch him go.*
-SEMMELWEIS: It wasn't the bell.
 JAYDEN: It's germs.
-SEMMELWEIS: What's a germ?
-JAYDEN: They're, like, alive. But really tiny. They get on your hands, and they make people sick.
+SEMMELWEIS: It's what?
+JAYDEN: Germs. Tiny living things. You get them on your hands.
 SEMMELWEIS: Show me one.
-*Jayden opens his mouth. He shuts it.*
-JAYDEN: You can't see them.
+JAYDEN: Have you got a microscope?
+*He has. He slides it across the desk. It's brass, and about a hundred years older than anything Jayden has ever used. Jayden looks into the wrong end.*
+JAYDEN: ...Ours plugs in.
 SEMMELWEIS: Ah.
-*He is very polite about it. He writes it at the bottom of the list, under THE BELL. TINY ANIMALS.*
+*He is very polite about it. He adds it to the bottom of the list, under THE BELL. TINY LIVING THINGS. Jayden takes a photo of the wall on his phone.*
 
 ## 4. April
-*The other wall. A board: every month, and a number. Des is standing in front of it the way he stands in front of a mower that won't start.*
+*The other wall. A board: every month, and how many mothers died. September, 39. October, 38. November, 32. December, 16. January, 10. February, 6. March, 11. The last one has a sheet of paper pinned over it. Des is standing in front of it the way he stands in front of a mower that won't start.*
 DES: Does it do it all the time?
 SEMMELWEIS: Sorry?
 DES: The fault. Is it always there, or does it come and go?
 *Nobody has ever asked him that. He looks at his own board.*
-SEMMELWEIS: It comes and goes. January, ten dead. February, six. March, eleven.
-JAYDEN: What's April?
+SEMMELWEIS: It comes and goes.
+*Des runs his finger along the board.*
+DES: Thirty-nine. Thirty-eight. Then it drops right off. Ten. Six. What'd you do there?
+SEMMELWEIS: Nothing. They gave my job to somebody else for the winter.
+JAYDEN: What's under here?
+*He lifts the paper. APRIL.*
 SEMMELWEIS: Fifty-seven.
 *Through the wall, Anna, breathing.*
-DES: What'd you change in April?
-SEMMELWEIS: Nothing. That's when I came back.
-MATE: Where were you?
-SEMMELWEIS: Another doctor had my job over the winter.
-DES: Any good?
+DES: What'd you change?
+SEMMELWEIS: Nothing. I got my job back.
+*Des looks at the board. He looks at Semmelweis. He's got the look he gets when he's found the fault and doesn't want to tell the owner.*
+DES: This other bloke. Was he any good?
 SEMMELWEIS: Not really. He hardly ever went downstairs.
 JAYDEN: What's downstairs?
 
@@ -90,17 +90,17 @@ JAYDEN: Oh.
 JAYDEN: You brought the sandwich?
 DES: It's a good sandwich.
 *Semmelweis straightens a sheet, gently.*
-SEMMELWEIS: Every mother we lose, I open her up and try to see why. Every morning, before anyone's awake. I haven't missed one.
+SEMMELWEIS: Every mother we lose, I open her up and try to see why. Nearly every morning, before anyone's awake.
 MATE: And then?
 SEMMELWEIS: Then I wash, and I go up and look after the living ones.
 *He does it while he talks. Soap, basin, three seconds, done. He holds up his hands. Spotless. The water in the basin has gone grey. Jayden looks at the water. He looks at Semmelweis. For once he doesn't say anything.*
 *Des has stopped at a hook on the wall. A coat. A pair of glasses in the pocket.*
 DES: Whose is this?
-SEMMELWEIS: Jakob's. My friend. A student's knife slipped, and it nicked his finger.
-DES: And he died of that?
-SEMMELWEIS: He got a fever. I was away. All I could do was read what they found when they opened him up.
+SEMMELWEIS: Jakob's. My friend. A student was cutting open a body. The knife slipped, and it caught Jakob's finger.
+DES: How bad?
+SEMMELWEIS: Barely a scratch. I went on holiday. When I got back he was dead.
 *He puts the glasses straight in the pocket.*
-SEMMELWEIS: It was all through him. The same thing I find in the mothers.
+SEMMELWEIS: I read what they found inside him. Pus, everywhere. It's what I find in the mothers.
 JAYDEN: But he wasn't having a baby.
 SEMMELWEIS: No.
 *He hears it.*
@@ -117,13 +117,13 @@ ANNA: They smell like her.
 *He doesn't understand.*
 ANNA: My sister. When they let me see her. She smelled like that.
 *He lifts his hands to his face. He breathes in. And we see it with him: the knife. Jakob's finger. The grey water. The stairs, down and up, down and up, every morning. The board. FIFTY-SEVEN. All the colour goes out of his face.*
-SEMMELWEIS: I came back.
+SEMMELWEIS: I got my job back.
 *Nobody moves.*
 SEMMELWEIS: It's me.
 ANNA: Doctor, please!
 *She reaches for him. He jumps away from her, hands in the air.*
-SEMMELWEIS: Don't touch me! It's on my hands! Get the midwives!
-NURSE: It's five to! They'll have your job!
+SEMMELWEIS: I can't examine her! Not with these! Get the midwives!
+NURSE: Door Two's not open! It's five to!
 *He looks at the clock. He drags the bench under it, climbs up, opens the glass and pushes the big hand to twelve.*
 *BONG. BONG. BONG. BONG.*
 SEMMELWEIS: It's four o'clock.
@@ -135,7 +135,7 @@ SEMMELWEIS: I've been carrying it up the stairs.
 ## 7. Clean hands
 *Morning. An enormous basin. Everybody's eyes are watering.*
 DES: Swimming pool.
-SEMMELWEIS: It's chlorine. They use it on the drains. Nothing else gets rid of the smell.
+SEMMELWEIS: It's chlorine. Nothing else gets rid of the smell.
 JAYDEN: We just use soap.
 SEMMELWEIS: Do you cut up dead people?
 JAYDEN: No.
@@ -144,16 +144,17 @@ SEMMELWEIS: Then soap's fine.
 STUDENT: They're clean.
 DES: Smell 'em.
 *He does. He rolls up his sleeves.*
-*CLOSE on his hands. Closer. Down into the cracks of the skin, where nobody has ever looked. Violet beads, in long chains, thousands of them. They're moving. Then the chlorine comes in like a tide.*
+*CLOSE on his hands. Closer. Down into the cracks of the skin, where nobody has ever looked. Violet beads, in long chains, thousands of them, drifting in the wet. Then the chlorine comes in like a tide.*
 JAYDEN: What if you're wrong?
 SEMMELWEIS: Then we'll have very clean hands.
 JAYDEN: How long till you know?
 SEMMELWEIS: Months.
 *The copper door is back in the wall. Des points at it with his thumb.*
 DES: We've got a thing for that.
+MATE: It does not always go where you ask.
 
 ## 8. March
-*The board, nearly a year later. 1848 across the top. Small numbers all the way along, and one empty square. Jayden runs his finger along it.*
+*ON SCREEN: April 1848. The board. After APRIL, 57, the numbers fall off a cliff. June, 6. July, 3. Small numbers all the way along, and an empty square at the end. Jayden runs his finger along it.*
 JAYDEN: You forgot to fill in March.
 SEMMELWEIS: No. I didn't.
 JAYDEN: Nobody died?
@@ -169,18 +170,17 @@ SEMMELWEIS: I never missed a morning.
 SEMMELWEIS: Wait.
 *He goes to the basin. He washes slowly, every finger. She waits. He dries them. He comes back and gives her his hand. CLOSE. She takes it in both of hers. She lifts it up and smells it.*
 *She nods.*
-NURSE: Doctor. Professor Klein's read your numbers. He wants to see you.
 
 ## 9. Professor Klein
-*A warm office. PROFESSOR KLEIN, sixty, polite, tired. Semmelweis's numbers are on his desk. He has read every page.*
+*ON SCREEN: March 1849. A warm office. PROFESSOR KLEIN, who runs Door One, sixty, polite, tired. Semmelweis's numbers are on his desk. He has read every page.*
 KLEIN: What was on your hands?
 SEMMELWEIS: I don't know.
 KLEIN: Can you show me?
 SEMMELWEIS: No.
 *At the back, Jayden looks at the floor.*
-KLEIN: There was a revolution in March. My students were out in the street, not in here touching patients. Of course nobody died.
-SEMMELWEIS: Nobody died in August either.
-*Klein turns the page. August. A nought. He looks at it for a while.*
+KLEIN: Last March there was a revolution. My students were out in the street. Of course your numbers were good.
+SEMMELWEIS: And the other eleven months?
+*Klein looks down the column. All of it. He takes his time.*
 KLEIN: Do you know who first sent the students downstairs?
 SEMMELWEIS: You did.
 KLEIN: Twenty-five years ago. I thought it would make them better doctors.
@@ -189,44 +189,41 @@ KLEIN: Then what are you telling me?
 *Semmelweis could be kind here.*
 SEMMELWEIS: That it was us.
 *Klein looks at his hands, flat on the numbers. He takes them off the desk and puts them in his lap, where he can't see them.*
-KLEIN: Your contract ends in March. I won't be renewing it.
+KLEIN: Your post ends on the twentieth. We've chosen Doctor Braun.
 *They're nearly at the door.*
-KLEIN: And Doctor. The clock in the corridor is five minutes fast.
-*Outside. The door closes.*
-DES: He went the same colour you went.
+KLEIN: And Doctor. The corridor clock's been five minutes fast for two years.
 
 ## 10. Letters
-*Budapest, 1861. Rain. A table covered in letters. Semmelweis is older, thinner, writing fast. Mate reads one out.*
+*ON SCREEN: Pest, Hungary, 1861. Rain. A table covered in letters. Semmelweis is older, thinner, writing fast. Mate reads one out.*
 MATE: "Dear Professor. You are a murderer."
 DES: Bit strong.
 SEMMELWEIS: Is he washing his hands?
-DES: ...No.
+DES: Doesn't sound like it.
 MATE: "Dear Professor. You are also a murderer."
 JAYDEN: Did you ever write to them before? Like, nicely?
 *He stops.*
-SEMMELWEIS: I thought the numbers were enough. It took me thirteen years.
+SEMMELWEIS: I thought the numbers were enough. I waited thirteen years.
 *He starts again, faster.*
 JAYDEN: Come with us. We know people who'd believe you.
 SEMMELWEIS: And who'd write to these ones?
 *He doesn't look up. We pull away. The rain. The light in the window. It goes out.*
-MATE (voice): He got angrier, and then he got ill. They put him in an asylum. Two weeks later he was dead. A wound on his hand had got into his blood.
-*Jakob's coat, on its hook. Now there are two coats.*
-JAYDEN (voice): Same as Jakob.
+MATE (voice): Four years later he fell ill. They took him to an asylum in Vienna. In two weeks he was dead. Blood poisoning.
+*Jakob's coat, on its hook, the glasses still in the pocket. A second coat is hung up next to it.*
 
 ## 11. Show me one
-*ON SCREEN: Paris, 1879. Rows of old men in a lecture hall. Des, Jayden and Mate are squashed in at the back.*
-SPEAKER: ...and as for what causes this fever, gentlemen, I'm afraid it will never be found.
-*In the front row a man stands up. He limps to the blackboard and takes the chalk out of the speaker's hand. ON SCREEN: Louis Pasteur. He draws a row of little circles, all joined up, like a string of beads.*
-PASTEUR: There. That's what it looks like.
+*ON SCREEN: Paris, 1879. Rows of old men in a lecture hall. CHILDBED FEVER, in chalk, across the top of the blackboard. Des, Jayden and Mate are squashed in at the back. A grand old doctor, HERVIEUX, is speaking.*
+HERVIEUX: ...and I'll be dead, gentlemen, before anybody finds this germ of yours.
+*In the front row a man stands up. He limps to the blackboard and takes the chalk out of Hervieux's hand. ON SCREEN: Louis Pasteur. He draws a row of little circles, all joined up, like a string of beads.*
+PASTEUR: I think it looks like this.
 *We've seen those before, down in the cracks of somebody's hands.*
-*Jayden takes a folded paper out of his pocket. Semmelweis's list. FOOD, crossed out. CROWDING, crossed out. THE BELL, crossed out. CLOSE on the last line, the only one he never crossed out. TINY ANIMALS. Jayden holds it up next to the drawing.*
+*Jayden gets out his phone. The photo of the wall. FOOD, crossed out. CROWDING, crossed out. THE BELL, crossed out. CLOSE on the last line, the only one he never crossed out. TINY LIVING THINGS. He holds it up next to the drawing.*
 JAYDEN: He asked me to show him one.
 
 ## 12. Home
-*The yard, evening. Des is washing his hands under the tank tap. He's really going for it. Backs. Thumbs. In between. Jayden and Mate watch. It's quite moving.*
+*The yard, evening. CRAIG, a very large wombat, is asleep against the mower. Mate shuts her notebook on an empty box marked RECOMMENDATION. One of Craig's eyes opens. It closes. Des is washing his hands under the tank tap. He's really going for it. Backs. Thumbs. In between. Jayden and Mate watch. It's quite moving.*
 *He turns off the tap. He holds them up. Perfect.*
 *He wipes them dry on his filthy shorts.*
-*He picks up his sandwich off the mower and takes a bite.*
+*He picks up his sandwich off the mower seat and takes a bite.*
 JAYDEN: Des.
 DES: Mm?
 JAYDEN: Is that the same sandwich?
