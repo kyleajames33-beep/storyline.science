@@ -1,6 +1,6 @@
 // Scene 12, Home. Evening. He washes his hands beautifully.
 const S=require('./stage'),{Place}=require('./place');const {cam,put,inv,shadow,lerp,stand,dirs,wrist,trk,st,blink,cl,mix,sm,rot,sin,cos}=S;const fs=require('fs');
-const old=require('/home/claude/w/desflat/scene.js');const LIP=JSON.parse(fs.readFileSync(__dirname+'/lips/s12.json'));
+const old=require('/home/claude/w/desflat/scene.js'),{walk}=require('./stepper');const LIP=JSON.parse(fs.readFileSync(__dirname+'/lips/s12.json'));
 const Y=new Place('yard'),des=S.make('des'),jay=S.make('jayden'),mate=S.make('mate'),craig=new S.CAST_.Lump();
 const EVE=S.tinter([1,.955,.895]);for(const f of[des,jay,mate,craig])f.tint=EVE;
 const END=31.2,OFF=13.89,C1=2.4,C2=5.2,C3=8.1,C4=12.3,C5=13.75,C6=16.55,BLACK=23.75;
@@ -11,37 +11,43 @@ const breath=(t,k=1,p=0)=>sin(t*1.55+p)*k;
 const DS=.285,AT1={x:1168,y:960,s:DS,dir:1},AT2={x:1440,y:962,s:DS,dir:-1};
 const sp=trk(0,[[-1,.3,1.9],[2.2,.5,1.4],[5.4,.4,2.1],[8.9,.3,2.6],[9.9,.3,1.7],[10.75,.25,0]]),PH=(()=>{const a=[0];for(let i=1;i<48*13;i++)a.push(a[i-1]+Math.max(0,sp(i/48))/48);return t=>{const x=cl(t*48,0,a.length-2),i=Math.floor(x);return mix(a[i],a[i+1],x-i);};})();
 const between=trk(0,[[1.6,.4,1],[3.4,.4,0],[6.2,.4,1],[9.35,.35,1],[10.1,.35,0]]);           // rubbing palms / working in between the fingers
-const off=trk(0,[[10.85,.42,1,.9],[11.72,.45,0,.9]]),twist=trk(0,[[11.25,.22,1,.9]]),WATER=11.36;
+const off=trk(0,[[10.85,.42,1,.9]]),twist=trk(0,[[11.25,.22,1,.9]]),WATER=11.36;
+// tap off, and he is already on his way round: hands up and dripping, a look back at the kids, one step past the tap. The cut lands in the middle of it
+const away=trk(0,[[11.68,.56,1,.92]]),goR=walk(des,0,[['N',11.98,330],['F',12.34,760]],.34);
 function washing(t){const a=PH(t)*2*Math.PI,k=between(t),e=cl(sp(t)/1.6),r=sin(a)*e,r2=sin(a-1.1)*e,up=off(t);
   const p={x:14+3*sin(a*.5),y:16+4*Math.abs(cos(a))*e,hip:3,chest:10+r*2.2-up*5,sh:4+3*r2,head:7+1.6*sin(a-.8)*e-up*10,hat:-1.2*sin(a-1.6)*e,haty:1.5*cos(a*2-1)*e,hair:2*sin(a-1.9)*e,legs:stand(des,{f:26,n:-20})};
   const ang=22*S.R,am=mix(26,13,k);p.armN={v:'washN',w:[742+cos(ang)*r*am+k*10*sin(a*.5),1052+sin(ang)*r*am-k*10],h:mix(4,17+6*sin(a*.5),k)+r*3};
   const hx=832,hy=1036;p.armF={v:'washF',sx:26,sy:44,w:[hx-cos(ang)*r*am*.45,hy-sin(ang)*r*am*.45+k*5],h:-r*4-k*8};
   if(up>.02){const h=inv('des',AT1,1268,600);p.armF={v:up>.12?'armF':'washF',sx:26*(1-up),sy:44*(1-up),w:[mix(hx,h[0]-44,up),mix(hy,h[1]+72,up)],h:mix(30,-52+34*twist(t),up)};p.armN={v:'washN',w:[742,1052-up*24],h:4};}
-  p.face={lid:Math.max(mix(.26,.02,up),blink(t,[1.1,6.0,10.6,11.9])),gaze:[mix(.75,1,up),mix(1,-.5,up)],brow:.25+.5*up,smile:.8,tash:1.5*sin(a*.5)*e};return p;}
+  const aw=away(t);if(aw>.004){const g=goR(t);p.armF={v:'armF',w:[mix(p.armF.w[0],880,aw)+34*sin(Math.PI*cl(aw)),mix(p.armF.w[1],800,aw)],h:mix(p.armF.h,-50,aw)};p.armN={v:'washN',w:[mix(742,728,aw),mix(1028,880,aw)],h:mix(4,-34,aw)};p.wx=g.x;const gx=g.x+16*sm(t,11.9,12.3);p.x+=gx;p.armF.w[0]+=gx;p.armN.w[0]+=gx;p.y=mix(p.y,8,aw)+g.y;p.legs={F:{...g.legs.F,x:g.legs.F.x+26*(1-sm(t,12.0,12.3))},N:{...g.legs.N,x:g.legs.N.x-20*(1-sm(t,12.0,12.3))}};p.chest=mix(p.chest,3,aw)+3*sm(t,11.95,12.3);p.head=mix(p.head,-6,aw)-5*sm(t,11.86,12.15);p.hat+=3*sm(t,12.0,12.3);p.sh+=6*aw;}
+  p.face={lid:Math.max(mix(.26,.02,up),blink(t,[1.1,6.0,10.6,11.9])),gaze:[mix(mix(.75,1,up),-1,sm(t,11.84,11.96)),mix(mix(1,-.5,up),.1,sm(t,11.70,11.84))],brow:.25+.5*up,smile:.8+.2*away(t),tash:1.5*sin(a*.5)*e};return p;}
 // ---------------------------------------------------------------- Des showing them off, wiping them, and the sandwich
-const uL=trk(-52,[[12.02,.52,0,.72],[14.05,.35,-20]]),wipe=trk(0,[[13.98,.52,1,.95]]),grab=trk(0,[[15.22,.42,1,.92]]),lift=trk(0,[[15.80,.7,1,.86]]),GOT=15.74,strk=t=>t<14.42?0:t<15.14?(1-cos((t-14.42)/.36*2*Math.PI))/2:0;
+const uL=trk(-86,[[12.22,.56,0,.70],[14.05,.35,-20]]),wipe=trk(0,[[13.98,.52,1,.95]]),grab=trk(0,[[15.22,.42,1,.92]]),lift=trk(0,[[15.80,.7,1,.86]]),GOT=15.74,strk=t=>t<14.42?0:t<15.14?(1-cos((t-14.42)/.36*2*Math.PI))/2:0;
 const SW=[1345,712];
 function showing(t){const g=grab(t),l=lift(t),w=wipe(t),s=strk(t),n=sin((t-12.5)*5)*Math.exp(-Math.max(0,t-12.5)*1.6)*3;
-  const p={x:-6*w+18*g*(1-l),y:4+10*w+s*8+26*g*(1-l),hip:-1+2*w+3*g*(1-l),chest:-3+6*w+s*2+11*g*(1-l)-3*l,sh:10*(1-w)+breath(t,1.5),head:-3+trk(0,[[12.75,.35,6],[13.25,.35,-3],[14.2,.4,9],[15.0,.3,-2],[15.2,.35,9],[15.85,.5,2]])(t),hat:-n*.6,haty:n*.4,hair:n,legs:stand(des,{f:10,n:-8})};
-  {const k=cl(1+uL(t)/52),e=sm(w,0,1),ha=mix(-86+n,80-4*s,e),hf=mix(-86+n,92+4*s,e);
-    p.armN=dirs(des,'N',ha<-6?'upN':'armN',mix(mix(108,128,k)+n,mix(121,98,s),e),mix(mix(-60,-96,k)+n,mix(33,66,s),e),ha);
+  const cr=1-trk(0,[[12.12,.62,1,.86]])(t);   // the end of the turn: weight still travelling, hat and hair late
+  const p={x:-6*w+18*g*(1-l)+230*cr,y:4+10*w+s*8+26*g*(1-l)+34*cr,hip:-1+2*w+3*g*(1-l)-5*cr,chest:-3+6*w+13*cr+s*2+11*g*(1-l)-3*l,sh:10*(1-w)+breath(t,1.5),head:-3+9*cr+trk(0,[[12.75,.35,6],[13.25,.35,-3],[14.2,.4,9],[15.0,.3,-2],[15.2,.35,9],[15.85,.5,2]])(t),hat:-n*.6-7*cr,haty:n*.4,hair:n+16*cr,legs:stand(des,{f:10,n:-8+190*sm(cr,.05,.5)})};
+  {const k=1+uL(t)/52,kN=(k+.65)/1.65,e=sm(w,0,1),ha=mix((t<13.5?mix(-118,-86,kN):-86)+n,80-4*s,e),hf=mix(-86+n,92+4*s,e);
+    p.armN=dirs(des,'N',ha<-6||t<13.5?'upN':'armN',mix((t<13.5?mix(140,128,kN):mix(108,128,k))+n,mix(121,98,s),e),mix((t<13.5?mix(-146,-96,kN):mix(-60,-96,k))+n,mix(33,66,s),e),ha);
     p.armF={over:hf>-45,...dirs(des,'F',hf<-45?'up':'armF',mix(mix(52,68,k)-n,mix(117,92,s),e),mix(mix(10,-64,k)-n,mix(37,78,s),e),hf)};}
   if(g>.004&&t<GOT){const h=inv('des',AT2,SW[0]-19,SW[1]+3),wf=wrist(des,p,'F'),wn=wrist(des,p,'N');p.armF={v:'armF',w:[mix(wf[0],h[0],g)+30*sin(Math.PI*cl(g)),mix(wf[1],h[1],g)],h:mix(102,-52,g)};p.armN={w:[mix(wn[0],330,g),mix(wn[1],1090,g)],h:mix(-5,0,g)};}
-  if(t>=GOT){const h=inv('des',AT2,SW[0]-19,SW[1]+3);p.armF={v:'whole',w:[mix(h[0],848,l),mix(h[1],792,l)-40*sin(Math.PI*cl(l))],h:mix(6,6,l)};p.armN={w:[330,1090],h:0};}
-  const lk=trk(1,[[12.78,.14,.2],[13.22,.14,1.05],[14.15,.14,.3],[15.0,.14,1],[15.2,.14,.7],[15.9,.2,.6]])(t),ly=trk(-.1,[[12.78,.14,-.35],[13.22,.14,-.1],[14.15,.14,1],[15.0,.14,-.05],[15.2,.14,1],[15.9,.2,.6]])(t);
+  if(t>=GOT){const h=inv('des',AT2,SW[0]-19,SW[1]+3);p.armF={v:'sand',w:[mix(h[0],848,l),mix(h[1],792,l)-40*sin(Math.PI*cl(l))],h:mix(6,6,l)};p.armN={w:[330,1090],h:0};}
+  const lk=trk(-.5,[[12.42,.14,1],[12.78,.14,.2],[13.22,.14,1.05],[14.15,.14,.3],[15.0,.14,1],[15.2,.14,.7],[15.9,.2,.6]])(t),ly=trk(-.1,[[12.78,.14,-.35],[13.22,.14,-.1],[14.15,.14,1],[15.0,.14,-.05],[15.2,.14,1],[15.9,.2,.6]])(t);
   p.face={lid:Math.max(trk(.05,[[14.15,.2,.25],[15.0,.2,0],[15.25,.2,.25]])(t),blink(t,[13.2,14.9,15.86])),gaze:[lk,ly],brow:trk(.8,[[14.2,.3,.3],[15.0,.3,.7]])(t),smile:1,open:0};return p;}
 function eating(t){const q=old.P(t-OFF),F=old.P(20).x-old.P(20).legs.F.x+626;const base=2170;q.legs=stand(des,{f:10,n:-8});return q;}
 const FINX=(()=>{const p=old.P(9);return p.legs.F.x-626;})();
-function desP(t){if(t<C4)return washing(t);const a=()=>showing(t),b=()=>{const q=eating(t);q.x-=FINX;q.armF={v:q.bitten?'sand':'whole',w:[q.armF.w[0]-FINX,q.armF.w[1]],h:q.armF.h};return q;};const u=sm(t,16.35,16.85);return u<=0?a():u>=1?b():lerp(a(),b(),u);}
+function desP(t){if(t<C4)return washing(t);const a=()=>showing(t),b=()=>{const q=eating(t);q.x-=FINX;q.armF={v:q.bitten?'sand2':'sand',w:[q.armF.w[0]-FINX,q.armF.w[1]],h:q.armF.h};return q;};const u=sm(t,16.35,16.85);return u<=0?a():u>=1?b():lerp(a(),b(),u);}
 // mud: he has been wearing these all day
 const MUD=[[438,1122,13,46,0],[462,1130,12,54,0],[486,1126,11,44,0],[668,1140,12,44,1],[690,1146,12,52,1],[712,1138,9,38,1],[560,1236,22,11,0]];
 function mud(c,S_){const f=S_.shortsFn(false),g=S_.shortsFn(true);MUD.forEach(([x,y,a,b,far],i)=>{const o=[];for(let j=0;j<20;j++){const u=j/20*2*Math.PI,r=1+.10*sin(j*2.3+i*4);o.push([x+a*r*cos(u)+(b>a?sin(y+i)*2:0),y+b*(sin(u)>0?1.15:.85)*r*sin(u)]);}S_.poly(o,far?g:f,i===6?'#a37a48':'#96683c');});}
-des.onShorts=(S_)=>mud(null,S_);const BREAD=[[785,690,12,8],[806,712,11,8],[768,664,9,7],[842,640,8,6]];const crumbs=(S_,W)=>BREAD.forEach(([x,y,a,b],i)=>{const o=[];for(let j=0;j<14;j++){const u=j/14*2*Math.PI;o.push([x+a*cos(u)*(1+.15*sin(j*2+i)),y+b*sin(u)]);}S_.poly(o,W,'#b98652');});
-let NOW=0;des.onTop=(S_,p)=>{const v=(p.armF||{}).v,m=NOW>14.45;if(v==='sand'||v==='whole'){crumbs(S_,S_.arm.F.hand);handMud(S_,S_.arm.F,[[905,690,12,7],[912,722,13,7],[890,752,10,6]]);}else if(m&&v==='armF')handMud(S_,S_.arm.F,[[955,800,20,13],[1010,770,13,7],[985,822,12,7]]);if(m)handMud(S_,S_.arm.N,[[300,1190,15,20],[318,1240,10,12]]);};
+des.onShorts=(S_)=>mud(null,S_);const BREAD=[[785,690,12,8],[806,712,11,8],[768,664,9,7],[842,640,8,6]];const crumbs=(S_,W,two)=>BREAD.forEach(([x,y,a,b],i)=>{if(two&&y<680&&x<800)return;const o=[];for(let j=0;j<14;j++){const u=j/14*2*Math.PI;o.push([x+a*cos(u)*(1+.15*sin(j*2+i)),y+b*sin(u)]);}S_.poly(o,W,'#b98652');});
+// one sandwich the whole way through: it came home with a bite out of it, and at 17.5 he takes the second (build_bite2.py)
+des.cfg.arms.sand2={...des.cfg.arms.sand,front:[['foreF'],['handS2','hand']]};
+let NOW=0;des.onTop=(S_,p)=>{const v=(p.armF||{}).v,m=NOW>14.45;if(v==='sand'||v==='sand2'){crumbs(S_,S_.arm.F.hand,v==='sand2');handMud(S_,S_.arm.F,[[905,690,12,7],[912,722,13,7],[890,752,10,6]]);}else if(m&&v==='armF')handMud(S_,S_.arm.F,[[955,800,20,13],[1010,770,13,7],[985,822,12,7]]);if(m)handMud(S_,S_.arm.N,[[300,1190,15,20],[318,1240,10,12]]);};
 function handMud(S_,arm,pts){pts.forEach(([x,y,a,b],i)=>{const o=[];for(let j=0;j<14;j++){const u=j/14*2*Math.PI,r=1+.25*sin(j*2.1+i*3);o.push([x+a*r*cos(u),y+b*r*sin(u)]);}S_.poly(o,arm.hand,'#8a5a34');});}
 // a sandwich by itself: the one in his hand, with the fingers' side finished off
 function sandwich(c,T,s){des.set(c,T,s);const I=(x,y)=>[x,y],X=(a,b)=>[(a*1.087-30)/2.5+729.7,(b*1.087-30)/2.5+573.7];const E=[X(300,20),X(520,20),X(600,200),X(520,470),X(470,600),X(0,640),X(0,0)];des.poly([X(385,185),X(455,175),X(476,250),X(470,470),X(440,560),X(250,572),X(300,470),X(385,430)],I,'#b07a45');
-  des.within([X(-20,-10),X(500,-10),X(500,190),X(388,196),X(352,260),X(352,330),X(385,430),X(410,445),X(405,570),X(320,575),X(-20,640)],I,()=>des.part('handW',I));des.poly([X(380,190),X(446,190),X(452,330),X(430,452),X(300,462),X(300,300)],I,'#f1deae');crumbs(des,I);des.line([X(468,180),X(474,260),X(466,400),X(452,478),X(448,540),X(320,572)],I,9);des.line([X(300,480),X(450,462)],I,7);des.line([X(330,515),X(448,496)],I,7,'#7f9f49');}
+  des.within([X(-20,-10),X(500,-10),X(500,190),X(388,196),X(352,260),X(352,330),X(385,430),X(410,445),X(405,570),X(320,575),X(-20,640)],I,()=>des.part('handS',I));des.poly([X(380,190),X(446,190),X(452,330),X(430,452),X(300,462),X(300,300)],I,'#f1deae');crumbs(des,I);des.line([X(468,180),X(474,260),X(466,400),X(452,478),X(448,540),X(320,572)],I,9);des.line([X(300,480),X(450,462)],I,7);des.line([X(330,515),X(448,496)],I,7,'#7f9f49');}
 // ---------------------------------------------------------------- Jayden
 function jayP(t){const T4=t<C4,at={x:T4?900:1172,y:T4?948:952,s:.247,dir:1};const near=trk(0,[[14.55,.5,1],[17.4,.5,2],[L1-.15,.35,3],[L2,.6,2.4],[L3-.2,.4,4],[22.4,.8,3]])(t);
   const op1=lip('jay2b10',L1,t),op2=lip('jay2a11',L3,t),o=Math.max(op1[0],op2[0]),w=op1[0]>op2[0]?op1[1]:op2[1],talk=cl((t-L3+.2)/.3)*(1-cl((t-L3-2.2)/.5));
@@ -71,18 +77,19 @@ function waterBack(c,t){if(t<WATER)sheet(c,TAP[0],TAP[1],HY,4.4,3.6,t);else if(t
 function drips(c,t){for(let i=0;i<5;i++){const T=.42,k=Math.floor((t+i*.09)/T),u=((t+i*.09)%T)/T;const late=k*T-i*.09;if(late>WATER+.4)continue;const x=1190+i*9+4*Math.sin(k*9.1+i);if(late<C4)drop(c,x,768+164*u*u,1.4,0,1);}}
 function runoff(c,t){for(let i=0;i<9;i++){const T=.19,ph=i*.0737,k=Math.floor((t+ph)/T),u=((t+ph)%T)/T;if(k*T-ph>WATER+.12)continue;const x=1222+((k*29+i*13)%46),y=mix(722,752,u*u*.7+u*.3);streak(c,x,y,9+9*u,2.1);}}
 function wet(c,t){c.fillStyle='rgba(70,40,30,.34)';c.beginPath();c.ellipse(1236,752,58,8,.05,0,7);c.fill();const r=cl(t/9);c.fillStyle='#8f4226';c.beginPath();c.ellipse(1212,934,52+34*r,9+4*r,0,0,7);c.fill();c.fillStyle='#d79a86';c.beginPath();c.ellipse(1206+3*sin(t*2),932,(30+22*r),3.6+1.6*r,0,0,7);c.fill();}
-function splash(c,t){runoff(c,t);if(t<WATER+.25)for(let i=0;i<9;i++){const T=.27+.02*(i%4),k=Math.floor((t+i*.077)/T),u=((t+i*.077)%T)/T;if((k*T-i*.077)>WATER)continue;const s1=Math.sin((k*37+i*91)*12.9),s2=Math.sin((k*17+i*53)*78.2)*.5+.5,vx=s1*95,vy=-40-60*s2,x=1251+s1*5+vx*u*T,y=702+vy*u*T+420*(u*T)**2;drop(c,x,y,(1+.8*s2)*(1-.4*u),vx,vy+840*u*T);}
-  for(const [q,x,y0,y1]of[[WATER+.62,1251,665,744],[WATER+1.25,1251,665,744],[13.9,1251,665,744],[18.0,1251,665,744],[22.75,1251,665,744]]){const u=(t-q)/.27;if(u>-1.6&&u<0)drop(c,x,y0+1.5,2.4*(1+u/1.7));else if(u>=0&&u<1)drop(c,x,mix(y0,y1,u*u),2.4,0,1);}}
+function splash(c,t){runoff(c,t);if(t<WATER+.25)for(let i=0;i<9;i++){const T=.27+.02*(i%4),k=Math.floor((t+i*.077)/T),u=((t+i*.077)%T)/T;if((k*T-i*.077)>WATER)continue;const s1=Math.sin((k*37+i*91)*12.9),s2=Math.sin((k*17+i*53)*78.2)*.5+.5,vx=s1*95,vy=-40-60*s2,x=1251+s1*5+vx*u*T,y=702+vy*u*T+420*(u*T)**2;drop(c,x,y,(1+.8*s2)*(1-.4*u),vx,vy+840*u*T);}}
+// the last drops off the tap. they fall behind him while he steps past
+function tapDrops(c,t){for(const [q,x,y0,y1]of[[WATER+.62,1251,665,744],[WATER+1.25,1251,665,744],[13.9,1251,665,744],[18.0,1251,665,744],[22.75,1251,665,744]]){const u=(t-q)/.27;if(u>-1.6&&u<0)drop(c,x,y0+1.5,2.4*(1+u/1.7));else if(u>=0&&u<1)drop(c,x,mix(y0,y1,u*u),2.4,0,1);}}
 // ---------------------------------------------------------------- the picture
 function ground(c,t){Y.sky(c,t);Y.layer(c,'land',t);c.fillStyle='rgba(96,26,12,.40)';c.beginPath();[[1230,884],[1396,948],[1470,952],[1780,912],[1880,900],[1900,880],[1700,850],[1300,840]].forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.fill();c.beginPath();[[110,930],[590,930],[800,902],[770,872],[160,868]].forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.fill();}
 function world(c,t){NOW=t;ground(c,t);Y.layer(c,'tank',t);Y.layer(c,'tap',t);if(t<C5+20)wet(c,t);Y.layer(c,'table',t);
   const [jp,ja]=jayP(t),[mp,ma]=mateP(t),dp=desP(t),da=t<C4?AT1:AT2;
-  shadow(c,ma.x+12,ma.y-2,48,230);shadow(c,ja.x,ja.y-2,44,220);shadow(c,da.x+(t<C4?0:8),da.y-3,54,250);
+  shadow(c,ma.x+12,ma.y-2,48,230);shadow(c,ja.x,ja.y-2,44,220);shadow(c,da.x+(t<C4?(dp.wx||0)*da.s:8),da.y-3,54,250);
   if(t<GOT){c.fillStyle='rgba(40,18,10,.45)';c.beginPath();c.ellipse(SW[0]+8,SW[1]+1,26,4,0.12,0,7);c.fill();}if(t<GOT)sandwich(c,q=>[SW[0]-(q[0]-800)*DS,SW[1]+(q[1]-806)*DS],DS);
   put(c,mate,'mate',mp,ma);put(c,jay,'jayden',jp,ja);
   if(t<C4){waterBack(c,t);drips(c,t);}
-  des.after=null;put(c,des,'des',dp,da);
-  splash(c,t);
+  const past=t>WATER+.3&&t<C4;if(past)tapDrops(c,t);des.after=null;put(c,des,'des',dp,da);
+  splash(c,t);if(!past)tapDrops(c,t);
   if(t<9){shadow(c,340,1034,250,560);craig.draw(c,craigP(t),S.spot('craig',{x:330,y:1040,s:.34}),.34);}
   Y.leaves(c,t);}
 // the page

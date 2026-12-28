@@ -21,8 +21,10 @@ c=ld(FX+'chalk.mp3');m=np.abs(c).max(1);e=np.convolve(m,np.ones(2400)/2400,'same
 for i in range(10):
     t=11.95+.38*i;n=int(.31*SR);u=np.arange(n)/n;b=a0+(a1-a0-.33)*((i*.37)%1);seg=c[int(b*SR):int(b*SR)+n].mean(1);k=np.interp(u,[0,.06,.45,.62,.9,1],[0,1,.75,.9,.6,0]);nz=sosfilt(butter(2,[1800,6500],'bp',fs=SR,output='sos'),r.normal(0,1,n));nz*=.5+.5*np.sin(u*2*np.pi*(23+2*i))**2;s=seg/np.sqrt(np.mean(seg**2)+1e-9)*.7+nz/np.sqrt(np.mean(nz**2))*.45;X[int(t*SR):int(t*SR)+n]+=(s*k*10**(-35/20))[:,None]*np.array([1,.9])
     q=int(.03*SR);v=np.arange(q)/SR;X[int(t*SR):int(t*SR)+q]+=(.035*np.sin(2*np.pi*430*v)*np.exp(-v*170))[:,None]
-for t in(11.36,12.80,13.74,14.68,15.60):cloth(t-.2,.22,.010,200,1300)
-cloth(15.85,.4,.022)
+# he turns to the board, then three times along it: the good boot, and the one that drags after it (feet land where they are drawn)
+cloth(11.30,.34,.022)
+for k,(t,q) in enumerate(((12.88,13.08),(14.18,14.38),(15.18,15.34))):step(t,-39,k,.10+.05*k);cloth(q-.17,.19,.013,200,1500,.10+.05*k);step(q,-43,k+3,.10+.05*k)
+cloth(15.80,.42,.024)
 # down among them: the same soft bubbling as before, a long way off
 gl=len(ld(FX+'germs.mp3'))/SR;add(X,FX+'germs.mp3',0,min(gl,2.5),18.8,-39,.5,.5,lp=2200)
 cloth(21.45,.45,.030,pan=-.2);cloth(28.0,.3,.012);cloth(30.4,.4,.014)

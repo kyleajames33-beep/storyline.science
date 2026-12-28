@@ -3,18 +3,26 @@ const S=require('./stage'),{cam,cl,mix,sm,rot,sin,cos,trk,dirs,gest}=S;const V=S
 const RM=require('./room'),R=RM.make('night'),{size}=RM,L=require('./rcast')(V,R),{p:P,person:PE}=L;
 const snow=L.get('snow'),white=L.get('white'),jay=L.get('jayden'),des=L.get('desl'),mate=L.get('mate');
 //        1 plan  2 room  3 plan   4 Jayden, Snow  5 Mate, Snow, Whitehead  6 room: the cough  7 the two of them
-const C=[0,1.52,5.24,6.72,13.12,22.40,25.72],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
+const C=[0,1.52,5.24,7.0,13.12,22.40,25.72],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
 const look=K=>{const a=K.map(q=>[q[0],.16,q[1]]),b=K.map(q=>[q[0],.16,q[2]]),x=trk(K[0][1],a.slice(1)),y=trk(K[0][2],b.slice(1));return t=>[x(t),y(t)];};
 const AT=(n,x,y,dir)=>({x,y,dir,s:L.CAST[n].s*size(y)});
 const at={white:AT('white',560,1000,1),snow:AT('snow',826,962,1),jayden:AT('jayden',1146,960,-1),mate:AT('mate',1322,962,-1),desl:AT('desl',1534,1004,-1)};
 // ---------------------------------------------------------------- Snow draws
 // a stroke starts at each of these moments. the pencil goes to the next door between them
-const ST_=[.45,1.47,2.49,3.51,4.53],FAST=[5.30,5.64,5.98,6.32];
-const drawn=t=>{let n=0;ST_.forEach((q,i)=>{n+=cl((t-q)/.32);});if(t>5.2)n+=mix(0,RM.BARS.length-5,Math.pow(cl((t-5.26)/1.36),1.25));return n;};
+const ST_=[.45,1.47,2.49,3.51,4.53,5.30,5.64],LEN=i=>i<5?.32:.24;
+// seven he really draws, one after the other. then it is much later in the night: the picture melts, the moon goes over the map and the marks have come in groups
+{const B=RM.BARS;[B[6],B[7]]=[B[7],B[6]];}      // his last stroke goes right under one that is there already: the same front door, and he can reach it
+const LATER=5.93,GROUPS=[[5.93,30],[6.08,56],[6.20,84],[6.32,112],[6.44,RM.BARS.length]];
+const drawn=t=>{let n=0;ST_.forEach((q,i)=>{n+=cl((t-q)/LEN(i));});return n;},after=t=>GROUPS.reduce((m,[a,n])=>t>=a?n:m,7);
 const TIP=[819,937];                                   // the point of the pencil in the drawing
-const FI=[26,60,96,122].map((q,j)=>{for(let k=q;k<RM.BARS.length;k++)if(RM.BARS[k][0]>(j===3?-20:30)&&RM.BARS[k][0]<120)return k;return q;});
-const nib=(()=>{const seq=[...ST_,...FAST],pt=i=>i<5?RM.penAt(i):RM.penAt(FI[i-5]),e=i=>{const p=pt(i);return[p[0]+15,p[1]-3.2];};return t=>{let i=-1;while(i+1<seq.length&&t>=seq[i+1])i++;const d=i<5?.32:.24;if(i<0){const q=pt(0),u=sm(t,0,.42);return{p:[q[0]+mix(16,0,u),q[1]+mix(16,0,u)],up:1-u};}const a=pt(i),b=e(i),f=cl((t-seq[i])/d);if(f<1)return{p:[mix(a[0],b[0],f),mix(a[1],b[1],f)],up:0};const n=seq[i+1];if(n===undefined){const u=sm(t,seq[i]+d,seq[i]+d+.4);return{p:[b[0]+18*u,b[1]+30*u],up:u};}const w=Math.max(.16,Math.min(.5,n-seq[i]-d)),c=pt(i+1),u=sm(t,n-w,n-.02);{const lg=n-seq[i]-d>.3,dr=lg?sm(t,seq[i]+d,seq[i]+d+.26)*(1-u):0;return{p:[mix(b[0],c[0],u)+5*sin(Math.PI*u)-34*dr,mix(b[1],c[1],u)+44*dr],up:dr};}};})();
-function snowDraw(t){const p=P('snow',t),n=nib(t);p.chest=8+.5*sin(t*1.6);p.hip=2.5;p.head+=1;const h=-30+2*sin(t*2.2),o=rot([TIP[0]-655,TIP[1]-975],[0,0],h),g=S.inv('snow',at.snow,...n.p);p.armN={v:'note',late:1,w:[g[0]-o[0],g[1]-o[1]],h};p.face.gaze=[1,.18];p.face.brow=.05;p.face.lid=Math.max(p.face.lid,.10);p.face.smile=-.12;return p;}
+const nib=(()=>{const seq=ST_,pt=i=>RM.penAt(i),e=i=>{const p=pt(i);return[p[0]+15,p[1]-3.2];};return t=>{let i=-1;while(i+1<seq.length&&t>=seq[i+1])i++;const d=LEN(i);if(i<0){const q=pt(0),u=sm(t,0,.42);return{p:[q[0]+mix(16,0,u),q[1]+mix(16,0,u)],up:1-u};}const a=pt(i),b=e(i),f=cl((t-seq[i])/d);if(f<1)return{p:[mix(a[0],b[0],f),mix(a[1],b[1],f)],up:0};const n=seq[i+1];if(n===undefined){const u=sm(t,seq[i]+d,seq[i]+d+.4);return{p:[b[0]+18*u,b[1]+30*u],up:u};}const w=Math.max(.16,Math.min(.5,n-seq[i]-d)),c=pt(i+1),u=sm(t,n-w,n-.02);{const lg=n-seq[i]-d>.3,dr=lg?sm(t,seq[i]+d,seq[i]+d+.26)*(1-u):0;return{p:[mix(b[0],c[0],u)+5*sin(Math.PI*u)-34*dr,mix(b[1],c[1],u)+44*dr],up:dr};}};})();
+// the doors on the far side of the pump are a long way off: he leans across to them, so the point is always where the line is
+const lean=trk(.42,[[.86,.4,0,.95],[4.0,.48,1.32,.95],[4.92,.36,.56,.95],[5.50,.2,0,.95]]);
+function snowDraw(t){const p=P('snow',t),n=nib(t),le=lean(t);p.x=48*le;p.chest=8+8*le+.5*sin(t*1.6);p.hip=2.5+3*le;p.head+=1;const h=-30+2*sin(t*2.2),o=rot([TIP[0]-655,TIP[1]-975],[0,0],h),g=S.inv('snow',at.snow,...n.p);p.armN={v:'note',late:1,w:[g[0]-o[0],g[1]-o[1]],h};p.face.gaze=[1,.18];p.face.brow=.05;p.face.lid=Math.max(p.face.lid,.10);p.face.smile=-.12;return p;}
+// later: the pencil is down, he only looks
+function snowLater(t){const p=P('snow',t);p.chest=1+.5*sin(t*1.6);p.head+=2;p.sh=-5;p.armN={u:2,f:-24};p.face.gaze=[.98,.16];p.face.brow=.15;p.face.worry=.7;p.face.lid=Math.max(p.face.lid,.24);p.face.smile=-.35;return p;}
+// the name of the pump, in the map's own lettering, on a slip of paper with a line to the ring
+function label(c){const m=RM.M,a=-13*S.R,q=(u,v)=>m(u,v),W_=142,u0=30,v0=80,h=25;RM.poly(c,[q(u0+2,v0+3),q(u0+W_+3,v0+3),q(u0+W_+3,v0+h+3),q(u0+2,v0+h+3)],'rgba(60,40,24,.35)');RM.line(c,[q(8,9),q(u0+10,v0+2)],'#a5342a',2.6);RM.poly(c,[q(u0,v0),q(u0+W_,v0),q(u0+W_,v0+h),q(u0,v0+h)],'#efe3c4','#3a2a1e',2);const p=q(u0+W_/2,v0+h/2+.5);c.save();c.translate(...p);c.rotate(a);c.font='17.5px FELL';c.fillStyle='#3a2a1e';c.textAlign='center';c.textBaseline='middle';c.fillText('Broad Street pump',0,0);c.restore();}
 // ---------------------------------------------------------------- the ether mask and its hose. on the table, then in Jayden's hand, then back
 const JAR=[1038,715],JN=[JAR[0],JAR[1]-84*.8],ON={x:1080,y:707,a:0,k:.62};
 const HOLD=[966,690];                                  // where it sits in his drawn hand
@@ -25,8 +33,8 @@ function drawMask(c,t,inHand){const u=t-12.70,fall=u<0||u>3?0:-11*(1-cl(u/.07))-
 function jayP(t){const p=P('jayden',t),n=shot(t),g=n<3?0:up(t);p.face.gaze=[.9,-.1];
   if(n<=2){p.armN={u:4,f:-6,h:-4};}
   if(n===3){const near=trk(0,[[6.75,.5,1,.9],[8.05,.42,.18,.85],[9.4,.5,.42],[11.4,.4,0]])(t);             // up near his own face, then quickly away from it
-    const hold=[mix(905,846,near),mix(800,722,near)],K=sm(t,11.95,12.60),out=sm(t,12.74,13.1),g=S.inv('jayden',at.jayden,ON.x,ON.y-11),D=[g[0]-(HOLD[0]-892),g[1]-(HOLD[1]-790)];
-    const w=[mix(mix(hold[0],D[0],K),D[0]-70,out),mix(mix(hold[1],D[1],K)-30*sin(Math.PI*K),D[1]-34,out)];p.armF={w,h:mix(mix(0,-14,near),0,K)-10*out,over:K>0?1:0};
+    const hold=[mix(905,846,near),mix(800,722,near)],K=sm(t,11.95,12.60),out=sm(t,12.74,12.92),dn=sm(t,12.88,13.09),g=S.inv('jayden',at.jayden,ON.x,ON.y-11),D=[g[0]-(HOLD[0]-892),g[1]-(HOLD[1]-790)];
+    jay.pose({...p,armF:{u:40,f:94,h:98}});const R0=jay.arm.F.W.slice(),w=[mix(mix(mix(hold[0],D[0],K),D[0]-88,out),R0[0],dn),mix(mix(mix(hold[1],D[1],K)-30*sin(Math.PI*K),D[1]-96,out),R0[1],dn)];p.armF=dn>=1?{u:40,f:94,h:98}:{w,h:mix(mix(mix(0,-14,near),0,K)-10*out,98,dn),over:K>0&&dn<.05?1:0};
     p.armN={u:mix(4,-14,near),f:mix(-6,-50,near),h:mix(-4,-56,near)};
     p.head+=trk(3,[[6.75,.4,7],[8.0,.3,-4],[9.45,.35,1],[11.0,.3,-3],[12.0,.5,7],[12.8,.35,0]])(t);p.chest+=trk(0,[[8.0,.35,-4],[9.45,.5,0],[12.0,.5,2],[12.8,.4,0]])(t);p.sh+=trk(0,[[12.0,.5,-10],[12.8,.4,0]])(t);
     p.face.gaze=look([[6.7,.55,.75],[7.15,.95,-.15],[8.6,.5,.7],[9.35,.95,-.15],[11.55,.45,.8],[12.75,.95,-.1]])(t);p.face.brow=trk(.6,[[7.9,.2,1.2],[9.3,.3,.7],[11.0,.18,1.3],[12.6,.4,.4]])(t);p.face.worry=trk(0,[[8.1,.3,.5],[11.1,.25,.9],[12.9,.4,.3]])(t);p.face.smile=trk(.3,[[8.1,.3,-.1],[11.1,.25,-.45],[12.9,.4,0]])(t);}
@@ -34,7 +42,7 @@ function jayP(t){const p=P('jayden',t),n=shot(t),g=n<3?0:up(t);p.face.gaze=[.9,-
   return p;}
 function drawJay(c,t){PE(c,'jayden',jayP(t),at.jayden);}
 function jayHand(c,t){const B=jay,sp=S.spot('jayden',at.jayden),H=B.arm.F.hand,low=sm(t,12.0,12.2);B.set(c,sp,at.jayden.s);
-  if(low>0&&t<13.1){c.save();c.beginPath();c.rect(900,690,at.jayden.x-900+90,70);c.clip();B.part('armF',B.arm.F.fn);c.restore();}
+  if(low>0&&t<12.90){c.save();c.beginPath();c.rect(900,690,at.jayden.x-900+90,70);c.clip();B.part('armF',B.arm.F.fn);c.restore();}
   if(t>=12.70)return drawMask(c,t);const a=mix(-6,4,sm(t,12.0,12.6)),kk=ON.k/at.jayden.s;const T=q=>{const r=rot([q[0]*kk,q[1]*kk],[0,0],a);return sp(H(HOLD[0]+r[0],HOLD[1]+r[1]));};
   drawMask(c,t,T);                                     // his thumb is over it, his fingers under it
   B.set(c,sp,at.jayden.s);c.save();B.trace([[[880,610],[944,610],[950,668],[944,716],[900,740],[872,700]]],H);c.clip();B.part('armF',B.arm.F.fn);c.restore();}
@@ -68,10 +76,13 @@ function stream(c,t){const k=sm(t,24.02,24.2)*(1-sm(t,25.55,25.72));if(k<=0)retu
 let MB=null;function mugOn(c){const D=des.D.parts.mug;if(!MB){let a=1e9,b=-1e9,y=-1e9;for(const q of D.sil)for(const v of q){a=Math.min(a,v[0]);b=Math.max(b,v[0]);y=Math.max(y,v[1]);}MB=[(a+b)/2,y];}RM.shade(c,MUG[0],MUG[1]-2,22);des.set(c,q=>[MUG[0]-(q[0]-MB[0])*.372,MUG[1]+(q[1]-MB[1])*.372],.372);des.mug((x,y)=>[x,y]);}
 // ---------------------------------------------------------------- the whole room
 const Z=[[1002,424,3.05],[1010,638,1.235],[1002,424,3.05],[986,612,1.80],[920,628,1.62],[1010,638,1.235],[704,604,1.95]];
-function frame(c,t){const n=shot(t);cam(c,...Z[n]);R.back(c,t,{map:drawn(t)});
-  if(n===0||n===2){PE(c,'snow',snowP(t),at.snow);c.setTransform(1,0,0,1,0,0);return;}
+function frame(c,t){const n=shot(t);cam(c,...Z[n]);if(n===0||n===2){const k=n===2?sm(t,LATER,LATER+.24):0;if(k<1){R.back(c,t,{map:drawn(t)});label(c);PE(c,'snow',snowP(t),at.snow);}if(k>0){const x=k<1?melt(c):c;if(x!==c)cam(x,...Z[n]);R.back(x,t,{map:after(t)});label(x);moon(x,t);PE(x,'snow',snowLater(t),at.snow);if(x!==c){c.save();c.setTransform(1,0,0,1,0,0);c.globalAlpha=k;c.drawImage(x.canvas,0,0);c.restore();}}c.setTransform(1,0,0,1,0,0);return;}
+  R.back(c,t,{map:n>2?after(t):drawn(t)});label(c);
   if(n<=3){PE(c,'snow',snowP(t),at.snow);PE(c,'white',whiteP(t),at.white);}else{PE(c,'snow',snowT(t),snow2);PE(c,'white',whiteP(t),white2);}
   if(n!==6){PE(c,'mate',mateP(t),at.mate);drawJay(c,t);R.table(c);things(c,t);if(n===3)jayHand(c,t);PE(c,'desl',desP(t),at.desl);if(n===5)stream(c,t);}
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
+let MC=null;const melt=c=>{const W=c.canvas.width,H=c.canvas.height;if(!MC||MC.width!==W||MC.height!==H)MC=S.createCanvas(W,H);const x=MC.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,W,H);return x;};
+// hours in half a second: the moon through the window, going over the map
+function moon(c,t){const u=cl((t-LATER)/.72),k=sin(Math.PI*u);if(k<=0)return;c.save();c.beginPath();RM.FRAME.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.clip();RM.panes(c,mix(1190,770,u),232,150,320,'rgba(196,216,246,'+.34*k+')',-.14,0);c.restore();}
 function things(c,t){const n=shot(t);RM.bottle(c,1404,727,.78);RM.tubes(c,1238,716,.62);RM.jar(c,...JAR,.8);mugOn(c);if(n===5&&t>24.3)RM.steam(c,MUG[0]-8,MUG[1]-62,t,sm(t,24.4,25));if(n!==3)drawMask(c,t);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

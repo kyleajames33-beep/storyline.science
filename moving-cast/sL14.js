@@ -2,11 +2,11 @@
 const S=require('./stage'),{Place}=require('./place'),K=require('./gkit');const {cam,put,inv,lerp,stand,dirs,gest,wrist,trk,st,blink,cl,mix,sm,rot,sin,cos,R}=S;
 // Des with a hand that closes on the glass (the one glass goes from Mate's hand to his, over the kettle and down on the table). p.glass={full,at:[x,y] where its foot is from his wrist, flip, frog}; p.glassN: the same glass is held by his near hand too
 function desGl(){const d=S.make('desl'),B=new S.Biped({...d.cfg,arms:{...d.cfg.arms,gs:{E:[722,918],W:[868,812],ew:30,parts:[['armHs']]},half:{E:[722,918],W:[868,812],parts:[['armFr']]},nf:{E:[312,905],W:[306,1122],hand:92,parts:[['armNf']]},np:{E:[312,905],W:[304,1120],hand:85,parts:[['armNp']]}}});const Z=.325/.372;
-  B.arms=function(k,front){const g=this.p.glass;if(k==='F'&&!front&&this.skipF)return;if(k==='F'&&!front&&g&&!g.off){const H=this.arm.F.hand,f=g.flip?-1:1,G=(x,y)=>H(868+g.at[0]+(x-914)*Z*f,812+g.at[1]+(y-899)*Z),K_=require('./gkit');K_.glass(this.c,(x,y)=>this.T(G(x,y)),this.s*Z,g.full);const r=K_.GL.r0;this.lip=[this.T(G(914+r,719)),this.T(G(914,719)),this.T(G(914,839))];const u=g.frog;if(u>0&&u<1){const a=this.lip[2],b=this.lip[1];frogAt(this.c,mix(a[0],b[0]+8,u),mix(a[1],b[1]+3,u),.036,60);}}return S.Biped.prototype.arms.call(this,k,front);};
+  B.arms=function(k,front){if(k==='N'&&!front&&this.p.hold)this.p.hold();const to=!front&&(this.p['arm'+k]||{}).to;if(to){const A=this.arm[k],d=[to[0]-A.W[0],to[1]-A.W[1]];if(Math.hypot(...d)>1){const fn=A.fn,hd=A.hand,v=A.v,o=this.J['S'+k],L2=(v.W[0]-o[0])**2+(v.W[1]-o[1])**2;this.p={...this.p,['arm'+k]:{...this.p['arm'+k],to:null},hold:null};A.fn=(x,y)=>{const q=fn(x,y),u=cl(((x-o[0])*(v.W[0]-o[0])+(y-o[1])*(v.W[1]-o[1]))/L2);return[q[0]+d[0]*u,q[1]+d[1]*u];};A.hand=(x,y)=>{const q=hd(x,y);return[q[0]+d[0],q[1]+d[1]];};this.arms(k,front);A.fn=fn;A.hand=hd;return;}}const g=this.p.glass;if(k==='F'&&!front&&this.skipF)return;if(k==='F'&&!front&&g&&!g.off){const H=this.arm.F.hand,f=g.flip?-1:1,G=(x,y)=>H(868+g.at[0]+(x-914)*Z*f,812+g.at[1]+(y-899)*Z),K_=require('./gkit');K_.glass(this.c,(x,y)=>this.T(G(x,y)),this.s*Z,g.full);const r=K_.GL.r0;this.lip=[this.T(G(914+r,719)),this.T(G(914,719)),this.T(G(914,839))];const u=g.frog;if(u>0&&u<1){const a=this.lip[2],b=this.lip[1];frogAt(this.c,mix(a[0],b[0]+8,u),mix(a[1],b[1]+3,u),.036,60);}}return S.Biped.prototype.arms.call(this,k,front);};
   // a wrist or sleeve that folds a long way is filled in, never a hole
   B.part=function(n,W){if(n==='sleeveF'&&this.skipF)return;if(n==='sleeveN'){S.Fig.prototype.part.call(this,n,W);if(this.p.tuckN)this.poly([[366,664],[436,664],[436,724],[366,724]],this.arm.N.up,'#75818b');return;}if(!/^arm(Hs|Nf)$/.test(n))return S.Fig.prototype.part.call(this,n,W);const d=this.D.parts[n],c=this.c;c.fillStyle=this.tint(S.INK);this.trace(d.sil,W);c.fill('nonzero');for(const [k,q]of d.cols){c.fillStyle=this.tint(k);this.trace(q,W);c.fill('nonzero');}};return B;}
 const V=S.talk('L14'),A=require('./acting')(S,V,{light:[1,.955,.895],des:desGl()}),{des,jay,TI}=A,mate=K.mateG(),craig=new S.CAST_.Lump(),frog=new S.Fig('frog'),P=new Place('yard2');mate.tint=craig.tint=frog.tint=TI;K.rest(des);K.rest(jay);
-const END=29.5,C1=6.72,C2=8.17,C3=10.68,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
+const END=29.5,C1=6.72,C2=8.17,C3=10.60,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
 const KX=1513,KY=572,KS=.372,br=A.br;
 // ---------------------------------------------------------------- the yard
 function yard(c,t){P.sky(c,t+20);for(const l of['land','stand','tank','table'])P.layer(c,l,t);
@@ -49,10 +49,10 @@ function askShot(c,t){cam(c,1032,590,1.72);yard(c,t);K.kettle(c,KX,KY,KS);
   const d=A.desP(t,{empty:1});d.armF=K.gestR(des,0);op=T(0,[[8.98,.22,1],[9.55,.55,0]])(t);d.face.open=op*17;d.face.jaw=op*11;d.face.wide=.5*op;
   A.add(d,t,{chest:T(1,[[8.95,.4,5],[9.52,.5,9],[10.36,.4,2]]),head:T(0,[[8.95,.35,-6],[9.5,.55,8],[10.4,.35,3]]),brow:T(.3,[[8.95,.25,1.0],[9.45,.5,.2]]),worry:T(0,[[9.4,.5,.9]]),smile:T(.6,[[8.95,.3,1],[9.45,.5,-.1]]),gx:T(.9,[[9.35,.16,.75]]),gy:T(0,[[9.35,.16,.55]]),lid:T(.03,[[9.5,.4,.12]])});
   const re=sm(t,9.58,GRIP-.08),cl_=sm(t,GRIP-.09,GRIP);
-  if(re>0){const w0=wrist(des,d,'F'),B0=foot0(Math.min(t,LETS)),br=sm(t,LETS+.02,C3-.02),ft=[mix(B0[0],1176,br),mix(B0[1],594,br)-9*sin(Math.PI*br)],h=mix(2,0,br),of=cl_<=0?[84,-14]:[mix(84,35,cl_),mix(-14,-30,cl_)],w=inv('des',D1,ft[0],ft[1]),o=rot(of,[0,0],h),v=cl_<=0?(re>.35?'armF':'rest'):cl_<.75?'half':'gs';
+  if(re>0){const w0=wrist(des,d,'F'),B0=foot0(Math.min(t,LETS)),br=sm(t,LETS+.02,10.66),ft=[mix(B0[0],1176,br),mix(B0[1],594,br)-9*sin(Math.PI*br)],h=mix(2,0,br),of=cl_<=0?[84,-14]:[mix(84,35,cl_),mix(-14,-30,cl_)],w=inv('des',D1,ft[0],ft[1]),o=rot(of,[0,0],h),v=cl_<=0?(re>.35?'armF':'rest'):cl_<.75?'half':'gs';
     d.armF={v,w:[mix(w0[0],w[0]-o[0],re),mix(w0[1],w[1]-o[1],re)+46*sin(Math.PI*re)],h:mix(88,h,re),open:1};d.glass={full:.78,at:of,flip:1,off:t<LETS};
     // his other hand comes up for it: that is the one he pours with
-    const nn=sm(t,10.34,C3-.09);if(nn>0){d.tuckN=1;const n0=wrist(des,d,'N'),q=inv('des',D1,ft[0]-2,ft[1]-37),k=rot([1,60],[0,0],-140);d.armN={v:nn>.3?'nf':'armN',w:[mix(n0[0],q[0]-k[0],nn),mix(n0[1],q[1]-k[1],nn)+30*sin(Math.PI*nn)],h:mix(-6,-140,nn),late:1,bend:1};}}
+    const nn=sm(t,10.34,10.59);if(nn>0){d.tuckN=1;const n0=wrist(des,d,'N'),q=inv('des',D1,ft[0]-2,ft[1]-37),k=rot([1,60],[0,0],-140);d.armN={v:nn>.3?'nf':'armN',w:[mix(n0[0],q[0]-k[0],nn),mix(n0[1],q[1]-k[1],nn)+30*sin(Math.PI*nn)],h:mix(-6,-140,nn),late:1,bend:1};}}
   const under=re>0&&cl_<=0;
   sh(c,MAT.x,MAT.y-2,50,250);sh(c,D1.x+6,D1.y-3,72,300);if(under)put(c,des,'des',d,D1);put(c,mate,'mate',m,MAT);des.skipF=under;put(c,des,'des',d,D1);des.skipF=false;P.leaves(c,t,{x:200,y:60});}
 // where the foot of the glass in Mate's hand is
@@ -60,28 +60,34 @@ function foot0(t){const m=mateGl(t);A.add(m,t,ASKM);mate.pose(m);const q=mate.ar
 // ---------------------------------------------------------------- shot 3: into the kettle, and the gas on
 const LIT=11.80;
 function frogAt(c,x,y,s,a){frog.set(c,q=>{const r=rot(q,[500,440],a);return[x+(r[0]-500)*s,y+(r[1]-440)*s];},s);frog.part('frog',(x,y)=>[x,y]);}
-const D3={x:1275,y:984,s:DS,dir:1},GT=[1413,634],DOWN=12.18,tilt=T(.25,[[10.62,.34,1,.95],[11.40,.30,0,.95]]);
+const D3={x:1322,y:984,s:DS,dir:1},GT=[1413,634],DOWN=12.18,tilt=T(.10,[[10.68,.34,1,.95],[11.34,.30,0,.95]]);
+// the lid: he has hold of its knob when the shot opens, lifts it off, keeps it in his hand while he pours, and drops it back on
+const LK=[KX-1,KY-88],OFF=[10.63,10.97],ON=[11.22,11.54],FALL=11.60;
+const lidAt=t=>{const u=t<11.1?sm(t,...OFF):1-sm(t,...ON),q=[LK[0]-88*sm(u,.22,1),LK[1]-22*sin(Math.PI*cl(u*1.25))*(u<.8?1:cl((1-u)*5))+104*sm(u,.35,1)-(t>11.1?9*sm(t,ON[0],ON[1])*(1-Math.pow(cl((t-ON[1])/(FALL-ON[1])),2)):0),-24*sm(u,.3,1)];return{x:q[0],y:q[1]-(t>FALL?2.4*Math.abs(sin((t-FALL)*34))*Math.exp(-(t-FALL)*16):0),a:q[2]};};
+const lidDraw=(c,q)=>{c.save();c.translate(q.x,q.y);c.rotate(q.a*R);c.translate(-LK[0],-LK[1]);K.lid(c,KX,KY,KS);c.restore();};
 const tableGlass=(c,q=GT)=>{c.fillStyle='rgba(70,26,12,.34)';c.beginPath();c.ellipse(q[0]-9,q[1]+1,20,4.5,0,0,7);c.fill();K.glass(c,(x,y)=>[q[0]+(x-914)*MS,q[1]+(y-899)*MS],MS,0);};
 function pour(c,t){cam(c,1262,612,1.6);yard(c,t);flame(c,t,sm(t,LIT,LIT+.12)*(1+.9*(1-sm(t,LIT+.05,LIT+.35))));
-  const k=K.kettle(c,KX,KY,KS,{open:t<C4,level:t>11.0});K.lid(c,1652,741,KS);      // the lid waits on the table, on the other side
+  const lq=lidAt(t),held=t<ON[1],k=K.kettle(c,KX,KY,KS,{open:true,level:t>11.05});if(!held)lidDraw(c,lq);
   // the two of them are where they were
   const m=A.mateP(t,{shut:1});m.armF={v:'glass',w:[846,930],h:14};A.add(m,t,{gx:T(1,[[10.95,.14,.95]]),gy:T(-.3,[[10.95,.14,-.25]]),head:T(0,[[10.95,.35,-5],[11.7,.5,-1]]),chest:T(4,[]),lid:T(.05,[[10.98,.14,0]])});m.face.big=T(1,[[11.0,.2,.72],[12.0,.6,1]])(t);m.lv.droop=T(0,[[11.0,.4,-.25],[12,.6,.1]])(t);
   const j=jaySitTank(t);A.add(j,t,{gx:()=>.95,gy:T(-.4,[[11.75,.16,-.1]]),head:T(1,[[10.5,.5,3],[11.8,.3,-3]]),brow:T(.3,[[11.8,.2,.9]]),smile:T(0,[[11.9,.3,.4]])});
   sh(c,JAT.x-20,JAT.y,46,150);put(c,jay,'jayden',j,JAT);sh(c,MAT.x,MAT.y-2,50,250);put(c,mate,'mate',m,MAT);
   // Des: he pours, steps in and lights the gas, then puts the empty glass down beside the stove
-  const u=tilt(t),kn=T(0,[[11.40,.36,1,.95],[11.92,.36,0]])(t),st_=sm(t,11.42,11.78),dn=sm(t,11.86,DOWN),up=sm(t,DOWN+.08,DOWN+.5),d=A.desP(t,{empty:1}),at={...D3,x:mix(D3.x,1320,st_)};
-  d.chest=7+T(0,[[11.36,.4,11],[12.24,.45,-4]])(t);d.hip=1+3*kn;d.legs=stand(des,{f:26,n:-26});for(const [k,t0]of[['F',11.42],['N',11.58]]){const v=cl((t-t0)/.2);d.legs[k].x+=(mix(0,1320-D3.x,v*v*(3-2*v))-(at.x-D3.x))/DS;d.legs[k].y-=22*sin(Math.PI*v);}d.y=5+10*kn+9*sin(Math.PI*st_)+8*dn*(1-up);d.x=0;
+  const u=tilt(t),kn=T(0,[[11.54,.23,1,.95],[11.94,.36,0]])(t),st_=0,dn=sm(t,11.86,DOWN),up=sm(t,DOWN+.08,DOWN+.5),d=A.desP(t,{empty:1}),at={...D3};
+  d.chest=7+T(15,[[10.72,.30,2],[11.26,.24,17],[11.52,.3,10],[12.24,.45,-4]])(t);d.hip=1+3*kn+T(5,[[10.72,.3,0],[11.26,.24,5],[11.6,.3,0]])(t);d.legs=stand(des,{f:26,n:-26});d.y=5+10*kn+9*sin(Math.PI*st_)+8*dn*(1-up);d.x=0;
   A.add(d,t,{head:T(0,[[10.5,.4,-3],[11.4,.35,6],[12.35,.35,-3]]),brow:T(.4,[[11.85,.25,.9]]),worry:()=>0,smile:T(.5,[[11.9,.3,.9]]),gx:T(.7,[[11.4,.14,1],[11.98,.14,.8],[12.4,.16,.9]]),gy:T(.1,[[11.4,.14,.9],[12.4,.16,.1]])});
   const a=mix(0,82,u)+10*sm(t,11.05,11.35)*u,A0=[35,22],LP=[KX-7,476],hang=[1440,560];
   const wOf=(q,o,h)=>{const w=inv('des',at,q[0],q[1]),z=rot(o,[0,0],h);return[w[0]-z[0],w[1]-z[1]];};
   const wP=wOf([mix(1452,LP[0],Math.min(1,u*1.2)),mix(436,LP[1],Math.min(1,u*1.2))],[A0[0]+50*MS/DS,A0[1]-157],a);
-  const e0=sm(t,11.42,11.56),e1=sm(t,11.44,11.84),wH=wOf(hang,A0,0),wT=wOf(GT,A0,0),W_=[mix(mix(wP[0],wH[0],e1),wT[0],dn),mix(mix(wP[1],wH[1],e1),wT[1],dn)],held_=t<DOWN+.05,full=.78*(1-sm(t,10.80,11.40)),fg=(t-10.98)/.16;
-  d.glass={full,at:A0,frog:t<10.98?0:fg,off:!held_};
-  if(held_)d.armF={v:'gs',w:W_,h:a,bend:mix(-1,1,e0)};
+  const e1=sm(t,11.44,11.84),wH=wOf(hang,A0,0),wT=wOf(GT,A0,0),W_=[mix(mix(wP[0],wH[0],e1),wT[0],dn),mix(mix(wP[1],wH[1],e1),wT[1],dn)],held_=t<DOWN+.05,full=.78*(1-sm(t,10.88,11.32)),fg=(t-11.02)/.15;
+  d.glass={full,at:A0,frog:t<11.02?0:fg,off:!held_};
+  if(held_)d.armF={v:'gs',w:W_,h:a,bend:1};
   else{des.pose({...d,armF:{v:'gs',w:wT,h:0,bend:1}});const q=des.arm.F,an=(p,o)=>Math.atan2(o[1]-p[1],o[0]-p[0])/R;d.armF=up<.12?{v:'half',u:q.u,f:q.f,h:10*up}:K.gestR(des,1-up,'armF',[an(q.S,q.E),an(q.E,q.W),-6]);d.armF.open=1;}
   // the knob, with one finger
-  if(kn>.01){d.tuckN=1;const w0=wrist(des,d,'N'),tw=st(t,LIT-.14,.18),h=mix(-6,-66,kn)+16*tw*kn,tp=rot([46,203],[0,0],-66+16*tw),q=inv('des',at,1508,609),v=kn>.35?'np':'armN';d.armN={v,w:[mix(w0[0],q[0]-tp[0],kn),mix(w0[1],q[1]-tp[1],kn)-18*sin(Math.PI*cl(kn))],h,late:1,bend:1};}
-  const flow=sm(t,10.80,10.88)*(1-sm(t,11.36,11.46));
+  {const w0=wrist(des,d,'N'),h1=-108,kq=rot([lq.x,lq.y-16],[lq.x,lq.y],lq.a),q1=inv('des',at,kq[0],kq[1]),o1=rot([0,64],[0,0],h1),wl=[q1[0]-o1[0],q1[1]-o1[1]],tw=st(t,LIT-.14,.18),h2=-66+16*tw,tp=rot([46,203],[0,0],h2),q2=inv('des',at,1508,609),wk=[q2[0]-tp[0],q2[1]-tp[1]];
+    if(t<ON[1]+.02){d.tuckN=1;d.hold=()=>{lidDraw(c,lq);des.set(c,S.spot('des',at),at.s);};d.armN={v:'nf',w:wl,h:h1,late:1,bend:1,to:wl};}
+    else if(kn>.01){d.tuckN=1;const up_=t<11.93,a0=up_?wl:w0,h0=up_?h1:-6,v=kn>.35?'np':up_?'nf':'armN';d.armN={v,w:[mix(a0[0],wk[0],kn),mix(a0[1],wk[1],kn)-(up_?0:18)*sin(Math.PI*cl(kn))],h:mix(h0,h2,kn),late:1,bend:1};}}
+  const flow=sm(t,10.88,10.95)*(1-sm(t,11.28,11.37));
   if(!held_)tableGlass(c);sh(c,at.x,D3.y-2,72,300);put(c,des,'des',d,at);
   if(flow>0){const [lp]=des.lip,m=k.mouth,x0=lp[0],y0=lp[1],w=6.5*flow,q=(u,s_)=>{const x=mix(x0,m[0]-3,1-(1-u)*(1-u))+s_*(w*(1-.35*u)+1.2*sin(t*40+u*9)),y=mix(y0,m[1]+2,u*u*.6+u*.4);return[x,y];};c.beginPath();for(let i=0;i<=8;i++)c.lineTo(...q(i/8,-1));for(let i=8;i>=0;i--)c.lineTo(...q(i/8,1));c.closePath();c.fillStyle='#bfe3ec';c.fill();c.lineWidth=1.8;c.strokeStyle='#4d8296';c.stroke();}
   if(fg>=1&&fg<1.75){const v=(fg-1)/.75,lp=des.lip[0];frogAt(c,mix(lp[0]+4,k.mouth[0],v),mix(lp[1],k.mouth[1]+8,v*v),.036,80);}

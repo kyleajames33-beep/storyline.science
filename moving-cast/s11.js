@@ -1,9 +1,9 @@
 // Scene 11, Paris, 1879. Somebody finally draws it.
-const S=require('./stage'),R=require('./room_c'),OF=require('./office'),micro=require('./micro_c');const {cam,put,shadow,stand,trk,blink,cl,mix,sm,sin,cos,rot,mouth}=S;
+const S=require('./stage'),R=require('./room_c'),OF=require('./office'),micro=require('./micro_c'),BB=require('./backs');const {cam,put,shadow,stand,trk,blink,cl,mix,sm,sin,cos,rot,mouth}=S;
 const V=S.talk('11'),END=32.4,room=new R.Room('parishall'),side=new R.Room('parishall',null,true);
 const herv=S.make('hervieux'),past=S.make('pasteur'),jb=S.make('jayback'),db=S.make('desback'),mb=S.make('mateback'),ob=S.make('oldback'),oa=S.make('olda'),o2=S.make('oldb'),des=S.make('des'),jay=S.make('jay2'),mate=S.make('mate');
 Object.assign(S.SOLE,{hervieux:1936,pasteur:1890});Object.assign(S.MID,{hervieux:405,pasteur:385,mate:570});
-const CUT=[0,4.6,7.75,11.4,19.0,21.2,24.15,27.55],br=(t,k=1,p=0)=>sin(t*1.5+p)*k;
+const TURN=15.80,CUT=[0,4.6,7.75,11.4,19.0,21.2,24.15,27.55],br=(t,k=1,p=0)=>sin(t*1.5+p)*k;
 const FS=.158,FY=838,CHALK='#e9ebe1',BRD='#3f5847';
 // ------------------------------------------------ the board
 const N0=10,CH=i=>[796+27*i,597+4*sin(i*.8)],CR=14.5,T0=11.95,PER=.38,DR=.31;
@@ -29,7 +29,7 @@ const place=(n,at,wx,wy)=>S.inv(n,at,wx,wy);
 const HA={x:668,y:FY,s:FS,dir:1},hTip=(p,cfg=herv)=>{cfg.pose(p);return S.spot('hervieux',HA)(cfg.arm.F.hand(...cfg.cfg.tip));};
 const hWx=trk(842,[[2.12,.35,800],[2.72,.3,862],[3.32,.35,778],[4.08,.35,866],[4.72,.35,790],[5.48,.4,858],[6.28,.35,812],[7.2,.6,856],[9.35,.75,900],[10.66,.75,704],[12.9,.7,716],[16.5,.45,742],[17.6,.8,704]]),hWy=trk(640,[[2.12,.35,520],[2.72,.3,620],[3.32,.35,500],[4.08,.35,650],[4.72,.35,520],[5.48,.4,640],[6.28,.35,560],[7.2,.6,650],[9.35,.75,712],[10.66,.75,985],[16.5,.45,948],[17.6,.8,985]]),hH=trk(0,[[2.15,.35,-10],[2.75,.3,6],[3.35,.35,-14],[4.1,.35,6],[4.75,.35,-12],[5.5,.4,4],[7.2,.6,6],[9.35,.75,34],[10.66,.75,80],[16.5,.45,66],[17.6,.8,80]]);
 const TK=10.52,CK=(S_,H_,q)=>{const P=q.map(([x,y])=>[x,y]);S_.poly(P,H_,'#f4f2ea');S_.line(P.concat([P[0]]),H_,6);};
-const HPP=[985.7,482.2],PPP=[995.6,526.2];                                  // where thumb and finger meet, in their own drawings
+const HPP=[977.4,469.9],PPP=[987.3,513.9];                                  // where thumb and finger meet, in their own drawings
 const stub=(o,a,b0,b1,w=13)=>{const c=cos(a*S.R),s=sin(a*S.R);return[[b0,-w],[b1,-w],[b1,w],[b0,w]].map(([u,v])=>[o[0]+u*c-v*s,o[1]+u*s+v*c]);};
 const HSTUB=stub(HPP,-34,-46,112);
 function hervP(t){const [op,wd]=V.lip('herv',t),k=V.on('herv',t),p={x:trk(0,[[2.0,.6,14],[3.3,.6,-6],[4.7,.6,14],[6.2,.6,-4],[7.4,.7,8],[9.4,.7,16],[10.7,.8,-26],[12.9,.8,18],[14.6,.9,-6],[16.45,.5,-30],[17.7,.8,-12]])(t),chest:trk(0,[[2.1,.4,3],[3.4,.4,-2],[4.7,.4,3],[6.3,.5,-2],[7.3,.6,2],[9.0,.5,-3],[9.5,.7,3],[10.7,.7,-5],[12.9,.8,6],[14.6,.8,2],[16.45,.45,-5],[17.7,.8,2]])(t)+br(t,.4),head:trk(-2,[[2.1,.35,4],[3.3,.35,-4],[4.0,.4,3],[4.75,.35,-3],[5.6,.4,4],[6.4,.4,-3],[7.3,.4,2],[8.9,.4,-4],[10.5,.35,7],[11.5,.5,-3],[12.95,.5,7],[13.9,.4,2],[14.6,.6,4],[16.5,.35,-6],[17.7,.6,6]])(t)+op*1.4*sin(t*6),sh:trk(0,[[2.1,.3,12],[3.4,.5,0],[4.7,.3,12],[6.0,.6,0],[8.9,.4,12],[10.9,.8,-6]])(t)+br(t,2),legs:stand(herv,{ny:28}),chalk:t<7.75};p.y=4+Math.abs(p.x)*.25;p.coat=-p.x*.01;
@@ -88,7 +88,18 @@ function wide(c,t){cam(c,960,600,1.12);hall(c,t);folk(c,t);rows(c,t);R.dust(c,t,
   OF.caption(c,'Paris, 1879','Fourteen years after he died',cl((t-.5)/.4)*(1-cl((t-3.8)/.4)));}
 function mid(c,t){cam(c,846,656,2.2);hall(c,t);folk(c,t);rows(c,t);R.dust(c,t,400,350,1300,800,12);}
 function takes(c,t){cam(c,896,692,2.9);hall(c,t);folk(c,t);R.dust(c,t,500,400,1250,800,12);{const a=cl((t-8.0)/.3)*(1-cl((t-11.0)/.35)),x=960+(PA.x-go.root(t-.06)*FS-896)*2.9;if(a>0){scr(c);c.globalAlpha=a;c.font='700 58px KA';const w=c.measureText('Louis Pasteur').width,X=Math.min(1920-w-70,Math.max(x-w/2,700));c.fillStyle='rgba(22,16,13,.82)';c.fillRect(X-36,978,w+72,88);c.fillStyle='#f3e6c9';c.textAlign='left';c.textBaseline='alphabetic';c.fillText('Louis Pasteur',X,1042);c.globalAlpha=1;}}}
-function draws(c,t){cam(c,916,634,2.12);hall(c,t);folk(c,t);for(const [x,i]of ROW1)old(c,t,i,x,884,.30);R.dust(c,t,500,400,1350,800,12);}
+// he has his back to us and draws. he stands for a few circles, takes one step along the board, and stands again. his right arm is on the far side of him
+const BX_=[[11.3,905],[12.60,905],[13.08,985],[13.90,985],[14.38,1060],[14.95,1060],[15.34,1118],[20,1118]],SB_=.1545,BST=[[12.60,13.08],[13.90,14.38],[14.95,15.34]];
+function backP(t){const bx=along(BX_,t),n=nib(t),ru=(bx-n[0]-85),FT=(f0,f1)=>{let x=BX_[0][1],y=0,a=0;BST.forEach(([t0,t1],i)=>{const A=t0+(t1-t0)*f0,B=t0+(t1-t0)*f1,q=cl((t-A)/(B-A)),e=q*q*(3-2*q),x1=[985,1060,1118][i];if(t>=A){const x0=[905,985,1060][i];x=mix(x0,x1,e);y=-34*sin(Math.PI*q);a=q<1?7*sin(Math.PI*q):0;}});return{x:(x-bx)/SB_,y,a};};
+  const su=BST.reduce((m,[t0,t1])=>m+(t>t0&&t<t1?sin(Math.PI*(t-t0)/(t1-t0)):0),0),off=sm(t,15.66,15.86);
+  return[{nib:[n[0]+14*off,n[1]+8*off],h:-4+5*sin(t*2.7)+3*sin(t*6.1),lean:cl(-ru*.09,-5,4)+1.2*su+3*off,x:cl(-ru*.35,-16,12),dn:10*su+2*sin(t*1.6),head:cl(-ru*.06,-3,3)+2*sin(t*1.9)-3*su-9*off,hx:-10*off,coat:-1.1*su+.25*sin(t*2.1),armL:2.5*su+1*sin(t*1.7),feet:{R:FT(.0,.58),P:FT(.42,1)}},{x:bx,y:FY,s:SB_}];}
+BB.PB.tint=past.tint;
+function board1(c,t){cam(c,930,640,2.34);hall(c,t);shadow(c,HA.x,HA.y-3,26,60,'rgba(40,24,14,.34)');const [p,at]=backP(t);shadow(c,at.x,FY-3,28,60,'rgba(40,24,14,.34)');put(c,herv,'hervieux',hervP(t),HA);BB.pastBack(c,at,p);for(const [x,i]of ROW1)old(c,t,i,x,884,.30);R.dust(c,t,500,400,1350,800,12);}
+// and turns round to them
+function draws(c,t){if(t<TURN)return board1(c,t);cam(c,1042,694,2.94);hall(c,t);{shadow(c,HA.x,HA.y-3,26,60,'rgba(40,24,14,.34)');const p=pastP(t),rd=1-sm(t,TURN-.12,TURN+.42),x=PA.x-p.x*FS;p.chest+=-7*rd;p.hip+=-3*rd;p.head+=-9*(1-sm(t,TURN-.2,TURN+.26));p.coat+=1.7*rd-1.0*Math.exp(-(((t-TURN-.46)/.11)**2));p.armN.u+=9*rd;p.armN.f+=14*rd;
+    {const q=cl((t-TURN+.05)/.30);if(q<1){const g=p.legs.N;p.legs={...p.legs,N:{...g,x:g.x-70*(1-q*q*(3-2*q)),y:g.y-24*sin(Math.PI*q),a:-10*sin(Math.PI*q),air:1}};}}
+    shadow(c,x,PA.y-3,26,60,'rgba(40,24,14,.34)');put(c,herv,'hervieux',hervP(t),HA);const kx=1-.17*rd,sp=S.spot('pasteur',PA);past.draw(c,p,q=>{const v=sp(q);return[x+(v[0]-x)*kx,v[1]];},PA.s);}
+  for(const [x,i]of ROW1)old(c,t,i,x,884,.30);R.dust(c,t,500,400,1350,800,12);}
 // the photo of the wall, on his phone. k 0 = all of it, 1 = the last line
 let PIC=null;function photo(c,t,k=0){if(!PIC){PIC=S.createCanvas(1236,1500);const x=PIC.getContext('2d');x.scale(2,2);x.translate(-694+0,-75);OF.O.layer(x,'room',0);OF.list(x,{tiny:1});}
   const w=mix(640,430,k),z=300/w,cx=mix(1003,941,k),cy=mix(462,578,k);c.fillStyle='#8a7560';c.fillRect(0,0,300,540);c.save();c.translate(150,mix(250,190,k));c.scale(z,z);c.translate(-cx,-cy);c.drawImage(PIC,694,75,618,750);c.restore();}

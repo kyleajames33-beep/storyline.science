@@ -33,7 +33,7 @@ function group(c,t,X){PE(c,'mate',mateA(t),AT('mate',X.mate,PV-22,-1));PE(c,'des
 // ---------------------------------------------------------------- at the factory door
 const EY={x:452,y:1392,s:.395},BT={x:640,y:1292};           // where Mr Eley stands (bottom step), and where the bottle ends up (top step)
 const X4={snow:890,white:1225,desl:1475,jayden:1705,mate:1905},T0=20.75;
-const low=trk(0,[[21.0,.75,1,.9],[22.0,.7,.62,.9],[22.45,.7,0,.9]]),bend=trk(0,[[40.0,1.25,1,.98],[42.05,1.2,0,.98]]),let_=sm;
+const low=trk(0,[[21.0,.75,1,.9],[22.0,.7,.62,.9],[22.45,.7,0,.9]]),bend=trk(0,[[40.0,1.25,1,.98],[42.00,.74,0,.98]]),let_=sm;
 function eleyP(t){const p=P('eley',t),dn=low(t),bd=bend(t);p.chest=.8+.4*sin(t*1.3)+13*dn;p.hip+=4*dn;p.head+=trk(5,[[20.9,.5,16],[22.5,.6,4],[23.2,.4,-4],[26.8,.4,2],[28.9,.5,-2],[32.3,.7,13],[34.9,.6,8],[37.5,.5,-4],[39.3,.35,3]])(t);
   p.armF={v:'bot',u:-6+1.2*sin(t*1.3-.4)+26*dn+trk(0,[[32.3,.8,-10],[35.2,1,0]])(t),f:-4+1.5*sin(t*1.3-.8)+24*dn+trk(0,[[32.3,.8,-18],[35.2,1,0]])(t),h:-2+10*dn+trk(0,[[32.3,.8,-12],[35.2,1,0]])(t)};
   p.face.gaze=look([[20.7,.5,.9],[22.6,.7,.7],[23.3,.95,.05],[27.4,.6,.6],[28.7,.95,.05],[31.0,.3,.4],[32.2,.75,.8],[35.9,.5,.9],[37.4,.95,.0],[39.6,.6,.6],[40,.7,.95]])(t);p.face.worry=trk(.5,[[26.8,.4,.7],[30.6,.5,1],[37.5,.4,.7]])(t);p.face.brow=trk(0,[[23.2,.3,.5],[26.7,.4,.1],[33.3,.5,.4]])(t);p.face.smile=trk(-.35,[[30.4,.6,-.05],[32.4,.6,-.4]])(t);p.face.lid=Math.max(p.face.lid,trk(.1,[[23.1,.25,0],[32.2,.5,.2],[35.5,.6,.3],[37.4,.3,.05]])(t));
@@ -59,9 +59,15 @@ function mateB(t){const p=P('mate',t);go('mate',p,t,{t0:T0+.05,from:420,dt:.40,f
 const stood=(c,t)=>{c.fillStyle='rgba(48,44,60,.34)';c.beginPath();c.ellipse(BT.x+20,BT.y+1,34,6,0,0,7);c.fill();eley.bottle(c,BT.x,BT.y,EY.s,{a:13*0});};
 function factory(c,t){if(t>=41.63)eley.onTop=null;const w=n=>PV+{mate:-22,desl:-10,jayden:4,snow:2,white:14}[n];{const p=eleyP(t);eley.left=t>=41.63?()=>{const T=eley.T,z=eley.s;stood(c,t);eley.set(c,T,z);if(t<42.0)eley.part('thru',eley.arm.F.hand);}:null;PE(c,'eley',p,AT('eley',EY.x,EY.y,1,EY.s));}const n=shot(t);if(n===3){PE(c,'mate',mateB(t),AT('mate',X4.mate,w('mate'),-1));PE(c,'jayden',jayB(t),AT('jayden',X4.jayden,w('jayden'),-1));}if(n!==4)PE(c,'desl',desB(t),AT('desl',X4.desl,w('desl'),-1));PE(c,'snow',snowB(t),AT('snow',X4.snow,w('snow'),-1));PE(c,'white',whiteB(t),AT('white',X4.white,w('white'),-1));}
 // ---------------------------------------------------------------- the bottle on the step. He goes in
-function step(c,t){const u=t-C[6];const d=trk(1,[[43.0,.34,0,.99]])(t);
-  ST.back(c,t,{d1:d,in1:c=>{const g=sm(u,.10,.95);if(g>=1)return;const p=P('eley',t),at=AT('eley',mix(560,440,g),mix(1284,1232,g),-1,mix(.385,.36,g));const h=u*6.6;p.legs.F.x+=60*cos(h);p.legs.N.x-=60*cos(h);p.legs.F.y-=Math.max(0,-sin(h))*36;p.legs.N.y-=Math.max(0,sin(h))*36;p.y=10;p.armF={};S.put(c,eley,'eley',p,at);}});
-  stood(c,t);}
+// the shot opens on his fingers coming off it. he straightens up out of sight, the door opens, and his boots go up the step and in
+const EF={F:[[0,EY.x,EY.y],[42.56,520,1300],[43.00,704,1248]],N:[[0,EY.x,EY.y],[42.79,604,1264],[43.22,836,1240]]};
+const EH=(()=>{const O={...EF,dir:1,s:y=>mix(.36,EY.s,cl((y-1240)/150)),air:.27,lift:20},raw=T=>{const q={chest:0},a=L.path('eley',q,T,O).at;return a.y+(1060-1662+q.y)*a.s;};return(t,at)=>{let v=0,w=0;for(let i=-4;i<=4;i++){let m=-1e9;for(let j=-3;j<=3;j++)m=Math.max(m,raw(t+(i+j)/32));const g=1+cos(i*Math.PI/5);v+=m*g;w+=g;}return(v/w-at.y)/at.s+1662-1060;};})();
+function step(c,t){const d=trk(0,[[42.16,.40,1,.99],[43.04,.34,0,.99]])(t),p=eleyP(t),y0=p.y,off=sm(t,42.15,42.48),wk=t>42.2;let at=AT('eley',EY.x,EY.y,1,EY.s);
+  if(wk){at=L.path('eley',p,t,{...EF,dir:1,s:y=>mix(.36,EY.s,cl((y-1240)/150)),lean:4*sm(t,42.3,42.6),air:.27,lift:20}).at;p.y=Math.max(y0,EH(t,at));}
+  p.armF={u:0,f:0,under:1};{const g=sm(t,42.4,42.7),b=bend(t);p.armN={u:-8*g+34*b,f:-14*g+22*b,h:-14*g+10*b};}eley.pose(p);const W=eley.arm.F.W.slice(),h=mix(-30,0,off),tip=S.inv('eley',at,mix(632,598,sm(t,41.98,42.24)),mix(1236,1206,sm(t,41.98,42.24))),o=rot([2,142],[0,0],h);p.armF={w:[mix(tip[0]-o[0],W[0],off),mix(tip[1]-o[1],W[1],off)],h,bend:t<42.10?-1:1,under:1};
+  const inside=at.y<1283&&t>42.6,him=()=>S.put(c,eley,'eley',p,at);
+  ST.back(c,t,{d1:d,in1:inside&&t<43.4?him:null});const front=t<42.3;
+  if(!front&&!inside)him();stood(c,t);if(front)him();}
 const V_=[[1885,1180,1.16],[1660,1090,1.74],[1845,1180,1.16],[1130,1130,1.08],[845,1052,1.70],[985,1106,1.36],[600,1228,3.0]];
 function frame(c,t){const n=shot(t);cam(c,...V_[n]);if(n===6){step(c,t);c.setTransform(1,0,0,1,0,0);return;}ST.back(c,t,{});if(n>=3)board(c);if(n>=3)factory(c,t);ST.pump(c,t,{});if(n<3)group(c,t,X1);ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

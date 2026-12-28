@@ -94,17 +94,29 @@ const hips=(n,F,o)=>{const memo={},raw=t=>{const k=Math.round(t*96);if(memo[k]==
 const HC=hips('cop',CF,{dir:-1,s:sc(.37,.335),lift:13}),HL=hips('liz',LF,{dir:-1,s:sc(.285,.258),lift:13});
 function home(t){const p=P('cop',t),q=P('liz',t);p.sweat=t;const a=L.path('cop',p,t,{...CF,dir:-1,s:sc(.37,.335),lean:17,lift:13}),b=L.path('liz',q,t,{...LF,dir:-1,s:sc(.285,.258),lean:2,lift:13});HC(p,a.at,t);HL(q,b.at,t);p.y+=9;p.head+=6+2*sin(t*4);p.hip+=6+2*sin(t*4.1);p.face.lid=.55;p.face.worry=.9;p.face.gaze=[.7,.6];q.face.worry=.7;q.face.gaze=[-.6,-.7];q.head-=3;
   p.armF={u:-10,f:-13,h:-8,over:1};cop.pose(p);let h=S.spot('cop',a.at)(cop.arm.F.hand(950,1262));{liz.pose({...q,armN:{}});const A=liz.arm.N,Q=S.spot('liz',b.at),s0=Q(A.S),ln=(Math.hypot(A.E[0]-A.S[0],A.E[1]-A.S[1])+Math.hypot(A.W[0]-A.E[0],A.W[1]-A.E[1])+72)*b.at.s*.93,d=Math.hypot(h[0]-s0[0],h[1]-s0[1]);if(d>ln){const m=[mix(s0[0],h[0],ln/d),mix(s0[1],h[1],ln/d)],w=S.inv('cop',a.at,m[0],m[1]);cop.pose(p);const W=cop.arm.F.W,H=cop.arm.F.hand(950,1262);p.armF={w:[W[0]+w[0]-H[0],W[1]+w[1]-H[1]],h:-8,over:1,bend:1};cop.pose(p);h=S.spot('cop',a.at)(cop.arm.F.hand(950,1262));}}const w=S.inv('liz',b.at,h[0],h[1]);const o=rot([470-462,1140-1066],[0,0],50);q.armN={w:[w[0]-o[0],w[1]-o[1]],h:50,bend:-1,late:1};return{p,q,a:a.at,b:b.at};}
-const DOOR=trk(1,[[21.14,.42,0,.99]]);
+// up the steps they go away from us (people/lizback.js, people/copback.js): his arm across her shoulders, hers round his back. One boot at a time, she is always a step ahead
+const UPC=19.78,climb=require('./people/climb'),HA=require('./handacts');Object.assign(L.CAST,{lizback:{sole:1588,mid:625,s:.311,f:0,n:0,ny:6,step:230},copback:{sole:1762,mid:590,s:.405,f:0,n:0,ny:-20,step:280}});const lizb=L.get('lizback'),copb=L.get('copback');
+const LU={start:{x:2070,y:1391},steps:[['F',19.88,20.12,2070,1306],['N',20.28,20.50,2072,1306],['F',20.56,20.80,2094,1246],['N',20.92,21.12,2112,1238]],rise:.36};
+const CU={start:{x:2240,y:1496},steps:[['F',19.46,19.74,2238,1391],['N',20.02,20.26,2236,1391],['F',20.32,20.58,2232,1306],['N',20.76,20.98,2228,1306],['F',20.94,21.16,2222,1246],['N',21.18,21.36,2216,1238]],rise:.38};
+function upHome(t){const p=P('copback',t),q=P('lizback',t),z=climb(t,CU),y=climb(t,LU),a=AT('copback',z.x,z.y,-1,sc(.405,.367)(z.y)),b=AT('lizback',y.x,y.y,-1,sc(.311,.283)(y.y));climb.legs(p,z,a,copb.J);climb.legs(q,y,b,lizb.J);
+  const h=(t-19.6)*Math.PI/.62,k=1-sm(t,21.2,21.5);p.chest=9+2.2*sin(h)*k;p.hip=3+1.4*sin(h)*k;p.head=11+2*sin(h-.6)*k;p.sh=-8;p.coat=-.35*sin(h+.5)*k;q.chest=1-1.6*sin(h)*k;q.hip=-1.2*sin(h)*k;q.head=-2-1.6*sin(h-.5)*k;q.skirt=.3*sin(h+.6)*k;q.braid=4*sin(h-.7)*k;
+  q.armN={u:0,f:0,skip:1};q.armF={u:4*sin(h),f:6*sin(h)-4};lizb.pose(q);const S1=S.spot('lizback',b)(lizb.body(770,662)),w=S.inv('copback',a,S1[0]+44,S1[1]-20);p.armF={w,h:24,bend:1,skip:1};
+  copb.pose(p);const B=S.spot('copback',a)(copb.body(560,930)),g=S.inv('lizback',b,B[0]-22,B[1]);q.armN={v:'hug',w:g,h:0,bend:1,skip:1};lizb.pose(q);q.armN.h=lizb.arm.N.f+14;return{p,q,a,b};}
+function drawUp(c,t){const {p,q,a,b}=upHome(t);PE(c,'lizback',q,b);PE(c,'copback',p,a);lizb.set(c,S.spot('lizback',b),b.s);lizb.pose(q);lizb.arms('N');copb.set(c,S.spot('copback',a),a.s);copb.pose(p);copb.arms('F');}
+// the door lands on its sound. Her hand has hold of the edge and draws it shut behind them
+const SLAM=21.71,DOOR=t=>1-Math.pow(cl((t-21.27)/(SLAM-21.27)),1.6);
+function doorHand(c,t){const o=DOOR(t),k=sm(t,21.27,21.33)*(1-sm(t,SLAM-.13,SLAM-.04));if(k<=0)return;const d=LS.DOORS[1],W_=d.x1-d.x,an=o*74*S.R,x=d.x+W_*cos(an)*mix(1,1/(1+sin(an)/sin(74*S.R)*.194),.3),y=1088;c.save();c.beginPath();c.rect(x-60,y-80,63,160);c.clip();lizb.set(c,v=>v,1);HA.hand(lizb,'hold',[x+17+24*(1-k),y+4],180,.2,['#fbcaa9','#d99981','#9a5f42','#fde0c8'],{fat:1.6,flip:true});c.restore();}
 // ---------------------------------------------------------------- pictures
 const V_=[[2461,1110,.88],[2116,1150,1.62],[2984,1134,1.7],[2844,1186,1.36],[2470,1096,1.13],[2874,1162,1.42],[2650,1112,2.08]];
-function frame(c,t){const n=shot(t);cam(c,...V_[n]);let H_=null;if(n===4)H_=home(t);const inside=n===4&&H_.b.y<1262,inC=n===4&&H_.a.y<1262;
-  const lizD=c=>{S.put(c,liz,'liz',H_.q,H_.b);},copD=c=>{S.put(c,cop,'cop',H_.p,H_.a);};
-  ST.back(c,t,{d2:n===4?DOOR(t):0,in2:c=>{if(inC)copD(c);if(inside)lizD(c);c.fillStyle=`rgba(20,14,16,${.42*sm(t,20.5,21.2)})`;c.fillRect(1900,500,500,800);}});
+const VUP=[2212,1066,1.46];
+function frame(c,t){const n=shot(t),up_=n===4&&t>=UPC;cam(c,...(up_?VUP:V_[n]));let H_=null;if(n===4)H_=home(up_?UPC:t);const inside=n===4&&H_.b.y<1262,inC=n===4&&H_.a.y<1262;
+  
+  ST.back(c,t,{d2:n===4?DOOR(t):0,in2:c=>{if(up_&&t>=21.27){drawUp(c,t);c.fillStyle=`rgba(20,14,16,${.34*sm(t,21.27,21.6)})`;c.fillRect(1900,500,500,800);}}});
   const pump=()=>ST.pump(c,t,{handle:t<CL});
   if(n===0){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();PE(c,'jayden',jayP(t),AT('jayden',3440,PV,-1));desAll(c,t);}
   else if(n===1){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();}
   else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?copC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO+.09){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
-  else if(n===4){PE(c,'white',whiteP(t),AT('white',WX,PV+2,-1));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(!inside){const a=H_.b,w=a.s*170;c.fillStyle=L.shade;c.beginPath();c.ellipse(a.x+14,a.y+2,w*1.15,w*.17,0,0,7);c.fill();c.beginPath();c.ellipse(a.x+w,a.y-6,w*1.2,w*.11,-.05,0,7);c.fill();}if(!inC)PE(c,'cop',H_.p,H_.a);if(!inside)S.put(c,liz,'liz',H_.q,H_.b);}
+  else if(n===4){PE(c,'white',whiteP(t),AT('white',WX,PV+2,-1));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(up_){if(t<21.27)drawUp(c,t);doorHand(c,t);return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));}if(!inside){const a=H_.b,w=a.s*170;c.fillStyle=L.shade;c.beginPath();c.ellipse(a.x+14,a.y+2,w*1.15,w*.17,0,0,7);c.fill();c.beginPath();c.ellipse(a.x+w,a.y-6,w*1.2,w*.11,-.05,0,7);c.fill();}if(!inC)PE(c,'cop',H_.p,H_.a);if(!inside)S.put(c,liz,'liz',H_.q,H_.b);}
   else{PE(c,'white',whiteP(t),AT('white',WX,PV+2));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(n===5){PE(c,'jayden',jayP(t),AT('jayden',3066,PV+4,-1));desAll(c,t);}}
   ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
-module.exports={END,frame,C};if(require.main===module)S.run(module.exports);
+module.exports={END,frame,C:[...C,UPC].sort((a,b)=>a-b)};if(require.main===module)S.run(module.exports);
