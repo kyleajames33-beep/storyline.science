@@ -4,26 +4,42 @@ const V=S.talk('6b'),END=32.9,Y=new H.Hall(),LW=new H.Flat('longwall');X.setTint
 const anna=mk('annas'),semk=mk('semmk'),semf=mk('semmf'),ss=mk('semm');Object.assign(ss.D.parts,S.art('semup').parts);ss.cfg.arms.upN={E:[-15,650],W:[79,390],hand:-75,ew:44,sew:[-30,90],parts:[['upN']]};ss.cfg.arms.upF={E:[906,535],W:[786,335],hand:-100,ew:44,sew:[-30,90],parts:[['upF']]};
 //        1  2    3    4    5     6     7     8     9     10    11    12
 const C=[0,1.95,5.72,8.72,10.55,11.32,13.22,16.42,18.72,20.42,22.6,28.2];const shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
-X.neckFix(ss);semk.tint=pale(.75);ss.tint=pale(.7);X.BK.tint=pale(.6);
+X.neckFix(ss);
+// behind a sharply bent knee, so the fold never shows the coat or the floor through it
+{const p0=ss.part;ss.part=function(n,f,...a){if(this.knees&&(n==='legN'||n==='legF')){const K=this.leg[n[3]],vx=(K.h[0]+K.an[0])/2-K.kn[0],vy=(K.h[1]+K.an[1])/2-K.kn[1],l=Math.hypot(vx,vy)||1,d=cl((l-90)/160)*62,o=[];for(let i=0;i<20;i++)o.push([K.kn[0]+vx/l*d+40*cos(i*Math.PI/10),K.kn[1]+vy/l*d+40*sin(i*Math.PI/10)]);this.poly(o,(x,y)=>[x,y],'#645c53');}return p0.call(this,n,f,...a);};}
+semk.tint=pale(.75);ss.tint=pale(.7);X.BK.tint=pale(.6);
 const TK=[11.47,11.85,12.05,12.27,12.47,12.57,12.69],BONG=[12.90,13.55,14.20,14.85];
 const ps=y=>1.39*(y-646);                       // how tall a grown-up is, in corridor px, with their feet at y
 // ------------------------------------------------------------------ 1. she reaches for him
-function one(c,t){cam(c,1200,668,2.05);Y.draw(c,t,{mins:235.6,one:1});c.fillStyle='rgba(38,48,62,.16)';c.fillRect(1034,577,98,172);c.setTransform(1,0,0,1,0,0);const s=.86,ox=150,oy=1080-1068*s,T=q=>[ox+q[0]*s,oy+q[1]*s],at={x:ox+1685*s,y:oy+1330*s,s};flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);
+function one(c,t){cam(c,1200,668,2.05);Y.draw(c,t,{mins:235.6});c.setTransform(1,0,0,1,0,0);const s=.86,ox=150,oy=1080-1068*s,T=q=>[ox+q[0]*s,oy+q[1]*s],at={x:ox+1685*s,y:oy+1330*s,s};flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);
   const [o,w]=V.lip('anna',t),e=em(V,'anna',t),r=trk(0,[[.12,.5,1,.9]])(t),b=sin(t*2.6);
   const p={chest:-6*r+b*.8+e*1.5,sh:3*b+8*r,x:-10*r,head:trk(0,[[.1,.4,-7],[1.2,.5,-3]])(t)-e*2,belly:.5+.5*b,plait:2*r,armN:{bend:-1,v:'ln',w:[mix(1372,1196,r),mix(660,612,r)+4*b],h:mix(0,-14,r)},armF:{bend:-1,v:'lf',w:[mix(1262,1130,r),mix(662,628,r)+4*b],h:mix(0,-22,r)},face:{open:o,wide:w,worry:1,brow:.45,lid:Math.max(.02,blink(t,[1.75])),gaze:[-1,-.05]}};anna.draw(c,p,annaT(at),s);
-  const l=trk(0,[[.75,.3,1],[1.62,.25,1.6]])(t);semk.draw(c,{chest:-2-5*sm(t,1.55,1.95),sh:2*sin(t*2)+10*sm(t,1.6,1.95),head:trk(10,[[.7,.3,-3],[1.55,.3,-6]])(t),armN:{},armF:{v:'armF',w:[900-50*sm(t,1.45,1.95),742-120*sm(t,1.45,1.95)],h:14-52*sm(t,1.45,1.95)},face:{worry:1,brow:trk(.4,[[.72,.2,.9]])(t),lid:Math.max(.02,blink(t,[.7])),gaze:looks([[0,.5,.9],[.76,1,-.05],[1.5,.6,.6],[1.75,1,-.05]])(t),smile:-.3}},T,s);}
+  // he sees his own hand next to hers. then the hand comes away, the shoulders go back, and the weight comes up off the knee: the wide shot goes on from there
+  const l=trk(0,[[.75,.3,1]])(t),bk=sm(t,1.34,1.62),up=sm(t,1.50,2.02)**1.15,dx=-120*up,dy=-96*up,T2=q=>{const w=sm(q[1],1088,820);return T([q[0]+dx*w,q[1]+dy*w]);};
+  semk.draw(c,{chest:-2-15*bk-3*up,sh:2*sin(t*2)*(1-bk)+16*bk,head:trk(10,[[.7,.3,-3],[1.34,.2,4],[1.52,.3,-3]])(t),hair:trk(0,[[1.36,.16,8],[1.62,.3,2]])(t),armN:{u:-8*up,f:-10*up},armF:{v:'armF',w:[mix(900,838,bk)-14*sin(bk*Math.PI),mix(742,566,bk)],h:mix(14,-62,bk)},face:{worry:1,brow:trk(.4,[[.72,.2,.9],[1.34,.18,1.25]])(t),lid:Math.max(-.08*bk+.02*(1-bk),blink(t,[.7])),gaze:looks([[0,.5,.9],[.76,1,-.05],[1.10,.7,.55],[1.40,1,-.05]])(t),smile:-.3-.3*bk,open:0}},T2,s);}
 // ------------------------------------------------------------------ 2. he jumps away from her, hands in the air
 const SM=.42;
+const trk2=(t,K)=>{const n=K.length;if(t<=K[0][0])return K[0][1];if(t>=K[n-1][0])return K[n-1][1];let i=0;while(t>K[i+1][0])i++;const sl=j=>j<=0||j>=n-1?0:(K[j][1]-K[j-1][1])*(K[j+1][1]-K[j][1])<=0?0:(K[j+1][1]-K[j-1][1])/(K[j+1][0]-K[j-1][0]),h=K[i+1][0]-K[i][0],u=(t-K[i][0])/h;return(2*u**3-3*u*u+1)*K[i][1]+(u**3-2*u*u+u)*h*sl(i)+(-2*u**3+3*u*u)*K[i+1][1]+(u**3-u*u)*h*sl(i+1);};
 function handsUp(t,k=1){const [o,w]=V.lip('semm',t),e=em(V,'semm',t),b=sin(t*3.1);const p={x:0,y:6,hip:0,chest:0,sh:3*b,head:0,hair:0,coat:0,coaty:0,legs:stand(ss,{f:14,n:-14}),armN:{v:'upN',u:0,f:0},armF:{v:'upF',u:0,f:0},face:{open:o,wide:w,smile:-.3,brow:.9,worry:1,lid:-.08,gaze:[.8,.1]}};live(V,'semm',p,t,.6);
   const sh=trk(0,[[3.32,.16,1],[3.5,.16,-1],[3.68,.16,1],[3.86,.18,0]])(t);p.armN.u+=4*e-2*b;p.armN.f+=9*e-5*b+16*sh;p.armN.h=(p.armN.f||0)+8*sh;p.armF.u+=5+2*e+2*b;p.armF.f+=15+7*e+5*b+16*sh;p.armF.h=(p.armF.f||0)+8*sh;return p;}
 function two(c,t){cam(c,1110,690,1.9);Y.draw(c,t,{mins:235.7,one:.0});c.setTransform(1,0,0,1,0,0);const as=.455,at={x:1900,y:1062,s:as};annaShade(c,at);const r=1-sm(t,2.1,2.7),b=sin(t*2.6),b1=Math.sin(t*5);
   anna.draw(c,{chest:-5*r+b,sh:3*b,head:trk(-6,[[2.2,.4,-2],[4.6,.5,2]])(t),belly:.5+.5*b,armN:{bend:-1,v:'ln',w:[mix(1366,1210,r),mix(640,612,r)+3*b],h:-10*r},armF:{bend:-1,v:'lf',w:[mix(1256,1140,r),mix(642,626,r)+3*b],h:-16*r},face:{worry:1,brow:.8,lid:Math.max(.02,blink(t,[3.1,5.2])),gaze:[-1,-.25],open:trk(0,[[2.0,.15,.35],[2.9,.4,0]])(t),grit:sm(t,4.4,4.8)*.7}},annaT(at),as);
-  // two boots: 2.00 and 2.34
-  const u=trk(0,[[1.88,.48,1,.9]])(t),A0=960,A1=640,ax={x:mix(A0,A1,u),y:1010,s:SM,dir:1},p=handsUp(t);const J=ss.J,ank=(X0,k,dx)=>[X0+(J.legs[k].ank[0]+dx-S.MID.semm)*SM,ax.y+(J.legs[k].ank[1]-S.SOLE.semm)*SM];
-  const ft=(k,dx,t0,t1,h)=>{const q=cl((t-t0)/(t1-t0)),e=q*q*(3-2*q),a=ank(A0,k,dx),b2=ank(A1,k,dx),v=inv('semm',ax,mix(a[0],b2[0],e),mix(a[1],b2[1],e)-h*sin(Math.PI*q));return{x:v[0],y:v[1],a:q>0&&q<1?-22*sin(Math.PI*q):0};};
-  if(t<2.7){p.legs={N:ft('N',-46,1.72,2.02,40),F:ft('F',34,1.86,2.36,92)};const im=Math.exp(-(((t-2.06)/.09)**2))*30+Math.exp(-(((t-2.42)/.10)**2))*34;p.y+=im+20;}else p.legs=stand(ss,{f:34,n:-46});p.y+=8;
-  p.chest+=trk(-4,[[1.9,.28,-13],[2.45,.5,-4],[3.2,.4,-7],[4.35,.4,3],[5.1,.5,-2]])(t);p.head+=trk(-2,[[2.0,.3,8],[2.6,.5,1],[3.25,.3,6],[3.95,.4,-2],[4.4,.3,4]])(t);p.coat=trk(0,[[1.9,.3,2.4],[2.35,.6,0]])(t);p.hair=trk(0,[[1.95,.2,-9],[2.3,.5,0]])(t);p.face.gaze=looks([[1.9,1,.3],[2.9,.7,-.05],[3.2,-.9,-.6],[3.6,.8,-.6],[4.0,.8,.25],[4.4,.9,-.1]])(t);p.face.lid=Math.max(-.08,blink(t,[2.95,4.1,5.5]));
-  oval(c,ax.x+14,ax.y+4,190*SM,26*SM,SH);put(c,ss,'semm',p,ax);}
+  // he is still coming up off the floor. a boot goes down behind him (2.00), then two big steps backwards: 2.34, and the last one at 2.68 stops him falling over
+  const X=trk2(t,[[1.95,1322],[2.05,1296],[2.34,1066],[2.60,846],[2.82,736],[3.08,730],[3.4,738]]),gy=x=>mix(1012,1050,sm(x,900,1320)),ax={x:X,y:gy(X),s:SM,dir:1},p=handsUp(t),J=ss.J;
+  const ank=(X0,k)=>[X0+(J.legs[k].ank[0]-S.MID.semm)*SM,gy(X0)+(J.legs[k].ank[1]-S.SOLE.semm)*SM];
+  // a foot: [when it lands, where]. in the air just before that
+  const ft=(k,P,h)=>{let i=0;while(i+1<P.length&&t>P[i+1][0]-P[i+1][2])i++;const [t1,x1,air]=P[i],b2=ank(x1,k);if(!i||t>=t1){const v=inv('semm',ax,...b2),nx=P[i+1],r=nx?18*sm(t,nx[0]-nx[2]-.10,nx[0]-nx[2]):0;return{x:v[0],y:v[1]-r*1.2,a:-r+(i&&t<t1+.12?0:0)};}const q=cl((t-t1+air)/air),e=q*q*(3-2*q),a=ank(P[i-1][1],k),L=cl(Math.abs(x1-P[i-1][1])/300),v=inv('semm',ax,mix(a[0],b2[0],e),mix(a[1],b2[1],e)-h*L*sin(Math.PI*q));return{x:v[0],y:v[1],a:mix(-18,20,sm(q,.1,.8))*(1-sm(q,.82,1))*L,air:1};};
+  p.legs={N:ft('N',[[0,1262,0],[2.00,1168,.24],[2.68,700,.30]],44),F:ft('F',[[0,1372,0],[2.34,930,.27],[3.06,764,.27]],40)};
+  const hit=(q,w,k)=>t>q-.05?k*Math.exp(-(((t-q-.05)/w)**2)):0;p.x=0;p.y=trk2(t,[[1.95,470],[2.05,400],[2.34,150],[2.55,92],[2.68,96],[2.95,40],[3.4,14]])+hit(2.00,.06,20)+hit(2.34,.07,34)+hit(2.68,.09,60)+5;
+  // hips go first, the chest is thrown back, folds forward over the second step, then tips back again when the last boot catches him
+  p.hip=trk2(t,[[1.95,10],[2.34,-2],[2.7,4],[3.1,0]]);p.chest+=trk2(t,[[1.95,-2],[2.10,-9],[2.36,7],[2.56,-3],[2.80,-19],[3.12,1],[3.5,-5]])+trk(0,[[4.35,.4,7],[5.1,.5,2]])(t);
+  p.head+=trk2(t,[[1.95,4],[2.12,10],[2.36,-8],[2.60,2],[2.80,14],[3.1,-1],[3.3,2]])+trk(0,[[3.3,.3,4],[3.95,.4,-4],[4.4,.3,2]])(t);p.coat=trk2(t,[[1.95,.6],[2.2,2.6],[2.6,2.0],[2.8,-.6],[3.1,0]]);p.hair=trk2(t,[[1.95,-4],[2.15,-9],[2.45,2],[2.7,-8],[2.95,4],[3.3,0]]);
+  // hands: the far one is already up between them, the near one shoves off his knee; both go up out of her reach, and swing wide while he is falling
+  const kN=sm(t,1.98,2.30),kF=sm(t,1.93,2.20),wob=trk2(t,[[2.36,0],[2.58,.3],[2.78,1],[3.02,-.25],[3.25,0]]);
+  {const un=mix(-92,p.armN.u-26*wob,kN),fn=mix(-138,p.armN.f-30*wob,kN);p.armN=kN<1?{...p.armN,u:un,f:fn,h:mix(-120,p.armN.h,kN)}:{...p.armN,u:un,f:fn,h:p.armN.h-20*wob};}
+  p.armF={...p.armF,u:mix(52,p.armF.u+26*wob,kF),f:mix(26,p.armF.f+34*wob,kF),h:mix(20,p.armF.h+22*wob,kF)};
+  p.face.gaze=looks([[1.9,1,.4],[2.9,.7,-.05],[3.2,-.9,-.6],[3.6,.8,-.6],[4.0,.8,.25],[4.4,.9,-.1]])(t);p.face.lid=Math.max(-.08,blink(t,[2.95,4.1,5.5]));
+  ss.knees=t<3.3;oval(c,ax.x+14+(t<2.4?30*(2.4-t):0),ax.y+4,(190+60*sm(t,2.3,2.0))*SM,26*SM,SH);put(c,ss,'semm',p,ax);ss.knees=false;}
 // ------------------------------------------------------------------ 3. it isn't open
 function three(c,t){cam(c,985,676,2.0);Y.draw(c,t,{mins:235.8});c.setTransform(1,0,0,1,0,0);const [o,w]=V.lip('nurse',t),e=em(V,'nurse',t),b=sin(t*2.2);const ax={x:430,y:1015,s:SM,dir:1};const p=handsUp(t);p.chest+=trk(2,[[6.9,.4,-1],[7.45,.35,-5],[8.4,.5,4]])(t);p.head+=trk(2,[[7.5,.3,-8],[8.3,.4,-3]])(t);p.face.gaze=looks([[5,1,-.05],[6.55,1,-.35],[7.05,1,-.05],[7.55,.95,-.95],[8.55,1,-.3]])(t);p.face.lid=Math.max(-.08,blink(t,[6.5,7.5,8.5]));p.face.brow=trk(.9,[[7.5,.25,1.3],[8.45,.35,.5]])(t);p.face.worry=trk(1,[[8.45,.35,.4]])(t);const dn=trk(0,[[8.35,.5,1]])(t);p.armN.u-=30*dn;p.armF.u+=24*dn;p.armN.f=(p.armN.f||0)-20*dn;p.armF.f=(p.armF.f||0)+20*dn;
   oval(c,ax.x+14,ax.y+4,190*SM,26*SM,SH);put(c,ss,'semm',p,ax);
@@ -86,22 +102,36 @@ const dOp=t=>{const a=sm(t,16.66,16.86),b=1-sm(t,22.02,22.30)**1.4;return t<20?a
 // a walk through the corridor: P = where the feet go, [x,y] from first to last. A step takes dt; how long a step is follows from the way there, so no foot slides. h(y) = size there
 function route(P,h,t0,t1,dt){const X=P.map(q=>q[0]),sg=Math.sign(X[X.length-1]-X[0]),n=600,C=[];for(let i=0;i<=n;i++){const u=i/n*(P.length-1),k=Math.min(P.length-2,Math.floor(u)),f=u-k,p=j=>P[Math.max(0,Math.min(P.length-1,j))],cr=a=>{const[A,B,D,E]=[p(k-1)[a],p(k)[a],p(k+1)[a],p(k+2)[a]];return .5*(2*B+(D-A)*f+(2*A-5*B+4*D-E)*f*f+(3*B-A-3*D+E)*f*f*f);};C.push([cr(0),cr(1)]);}
   const L=[0];for(let i=1;i<=n;i++)L.push(L[i-1]+Math.abs(C[i][0]-C[i-1][0])/h((C[i][1]+C[i-1][1])/2));const tot=L[n],st=tot/((t1-t0)/dt),at=d=>{d=Math.max(0,Math.min(tot,d));let lo=0,hi=n;while(hi-lo>1){const m=(lo+hi)>>1;if(L[m]<=d)lo=m;else hi=m;}const f=(d-L[lo])/((L[hi]-L[lo])||1);return[mix(C[lo][0],C[hi][0],f),mix(C[lo][1],C[hi][1],f)];};
-  return t=>{const d=tot*(t-t0)/(t1-t0),[x,y]=at(d);return{x,y,s:h(y),dist:d,st,yAt:q=>at(q)[1],u:(t-t0)/(t1-t0)};};}
+  return Object.assign(t=>{const d=tot*(t-t0)/(t1-t0),[x,y]=at(d);return{x,y,s:h(y),dist:d,st,yAt:q=>at(q)[1],u:(t-t0)/(t1-t0)};},{tot,st});}
 const inDoor=(c,y,f)=>{c.save();if(y<757){c.beginPath();c.rect(1233,577,98,172+(y>750?7:0));c.clip();}f();c.restore();};
 const hM=y=>ps(y)/930*.97,hP=y=>ps(y)/950;
-const R1=route([[1283,746],[1302,772],[1392,832],[1585,925]],hM,16.80,18.62,.235),R2=route([[1282,746],[1294,766],[1350,808],[1500,872]],hM,17.14,18.92,.235);
-function eight(c,t){view(c,[1262,706,2.6]);Y.draw(c,t,{mins:240.2,two:dOp(t)});X.bench(c,BX,BYY,BWD,{tint:TI});
-  onBench(c,t,{gaze:looks([[16,.95,.1],[17.4,.9,.45],[18.2,1,.4]])(t),brow:trk(.6,[[16.72,.15,1.2],[17.4,.4,.6]])(t),worry:.7,head:trk(0,[[16.7,.2,5],[17.6,.5,2]])(t),out:trk(0,[[16.72,.2,-10],[17.5,.5,0]])(t),pale:.6,bl:[16.9,18.1]});
-  const L=[];if(t>=16.80)L.push([1,R1(t)]);if(t>=17.14)L.push([2,R2(t)]);L.sort((a,b)=>a[1].y-b[1].y);
-  for(const [n,r]of L)inDoor(c,r.y,()=>{oval(c,r.x,r.y+1,150*r.s,16*r.s,SH);X.midwife(c,n,{x:r.x,y:r.y,s:r.s,dir:-1},{dist:r.dist,st:r.st,yAt:r.yAt,run:1,lean:n===1?-2:-4,head:3*sin(t*9+n),armF:6*sin(t*13+n),foreF:4*sin(t*13+n+1),armN:(n===2?22:7)*sin(t*13.4+n+3),foreN:5*sin(t*13+n)});});}
-// the nurse walks Anna in, the two midwives come behind them. He stays where he is, on the bench, and watches them go
-const RA=route([[1520,884],[1440,842],[1370,803],[1318,772],[1288,752],[1262,741],[1206,736]],hP,18.60,21.75,.37),RB=route([[1700,966],[1600,922],[1500,872],[1400,820],[1325,776],[1288,752],[1262,741],[1206,736]],hM,18.50,22.05,.31),RC=route([[2010,1110],[1860,1040],[1740,985],[1600,922],[1470,856],[1360,797],[1312,768],[1286,750],[1262,741],[1206,736]],hM,18.40,22.42,.30);
-function nine(c,t){view(c,[1322,690,2.35]);const op=dOp(t);Y.draw(c,t,{mins:240.4,two:op});X.bench(c,BX,BYY,BWD,{tint:TI});
-  onBench(c,t,{gaze:looks([[18,1,.4],[20.2,1,.3],[21.2,.95,.1],[22.35,.95,.05]])(t),brow:trk(.5,[[19.4,.4,.8],[22.3,.2,.95]])(t),worry:.9,head:trk(3,[[20.3,.6,1],[22.3,.2,-2]])(t),pale:.65,out:trk(0,[[19.0,.5,-5],[21.4,.8,0]])(t),sh:trk(0,[[21.6,.9,-5]])(t),bl:[19.3,20.8,22.34]});
-  const L=[];const a=RA(t),b=RB(t),d=RC(t);
-  if(t<22.3){L.push([a.y,()=>{oval(c,a.x,a.y+1,170*a.s,16*a.s,SH);X.pair(c,{x:a.x,y:a.y,s:a.s,dir:-1},{dist:a.dist,st:a.st,yAt:a.yAt,plait:2*sin(t*8),aface:{grit:.55+.35*sin(t*3),worry:1,brow:.2,lid:Math.max(.12,blink(t,[19.35,20.2])),gaze:looks([[18,-1,.2],[19.4,-.9,-.1]])(t)},nface:{smile:.35,worry:.5,brow:.5,lid:Math.max(.02,blink(t,[19.0,19.95])),gaze:looks([[18,-.6,.2],[19.5,.9,0]])(t)},ahead:trk(3,[[19.3,.4,-3]])(t),nhead:trk(4,[[19.5,.4,-2]])(t),alean:1.5});}]);
-    for(const [n,r]of[[2,b],[1,d]])L.push([r.y,()=>{oval(c,r.x,r.y+1,140*r.s,15*r.s,SH);X.midwife(c,n,{x:r.x,y:r.y,s:r.s,dir:1},{dist:r.dist,st:r.st,yAt:r.yAt,run:.12,lean:0,head:-2+2*sin(t*5+n),armF:-6+3*sin(t*6+n),foreF:-4,armN:7*sin(t*6+n)});}]);}
-  L.sort((p,q)=>p[0]-q[0]);for(const [y,f]of L)if(y<748)inDoor(c,y,f);if(op>0)H.leaves(c,TI,2,op);for(const [y,f]of L)if(y>=748)inDoor(c,y,f);}
+// the same, but how far along is up to us: w.at(d), w.dOf(x) how far somebody is who has got to x
+function way(P,h){const r=route(P,h,0,1,1),W=r(0),tot=r.tot,n=400,X=[];for(let i=0;i<=n;i++)X.push(W.yAt?r(i/n).x:0);const sg=Math.sign(X[n]-X[0]);return{tot,at:d=>{const q=r(d/tot);return{x:q.x,y:q.y,s:q.s};},yAt:W.yAt,dOf:x=>{if((x-X[0])*sg<=0)return 0;let i=0;while(i<n&&(X[i+1]-x)*sg<0)i++;return i>=n?tot:tot*(i+(x-X[i])/((X[i+1]-X[i])||1))/n;}};}
+// out they come, one, then the other, and they are gone past the edge of the picture before it changes
+const V8=[1246,702,2.62],V9=[1200,650,2.3];      // V9 is the empty corridor's picture too: he is left standing in the same frame they walked out of
+const R1=route([[1283,746],[1306,772],[1420,846],[1560,905],[1790,985]],hM,16.80,18.52,.249),R2=route([[1282,746],[1296,766],[1392,826],[1530,884],[1790,968]],hM,17.08,18.64,.236);
+// a runner: weight comes down on each boot, one hand has a fistful of skirt, the other arm pumps
+function runner(c,n,r,t){const ph=r.dist/r.st*Math.PI,a=sin(ph-.2),l=Math.exp(-((((ph/Math.PI)%1)/.22)**2));oval(c,r.x+4*r.s,r.y+1,(150-26*Math.abs(sin(ph-.42)))*r.s,16*r.s,SH);
+  X.midwife(c,n,{x:r.x,y:r.y,s:r.s,dir:-1},{dist:r.dist,st:r.st,yAt:r.yAt,run:1,wt:1.15,lean:n===1?-8-2*l:-9-2.4*l,head:(n===1?3:4)+5*l,...(n===1?{armN:-44+4*a,foreN:4+3*a,armF:-30+17*a,foreF:22+12*a}:{armN:20-19*a,foreN:-10-15*a,armF:-34+20*a,foreF:-6+16*a})});}
+function eight(c,t){view(c,V8);Y.draw(c,t,{mins:240.2,two:dOp(t)});X.bench(c,BX,BYY,BWD,{tint:TI});
+  // the door flies open next to him: up go his hands, out of everybody's way
+  onBench(c,t,{gaze:looks([[16,.95,.1],[17.4,.9,.45],[18.2,1,.4]])(t),brow:trk(.6,[[16.72,.15,1.2],[17.4,.4,.6]])(t),worry:.7,head:trk(0,[[16.7,.2,5],[17.6,.5,2]])(t),out:trk(-4,[[16.72,.26,31],[17.7,.7,25]])(t),sh:trk(0,[[16.72,.22,10],[17.8,.8,5]])(t),pale:.6,bl:[16.9,18.1]});
+  const L=[];if(t>=16.80)L.push([1,R1(t)]);if(t>=17.08)L.push([2,R2(t)]);L.sort((a,b)=>a[1].y-b[1].y);for(const [n,r]of L)inDoor(c,r.y,()=>runner(c,n,r,t));}
+// they bring her in from the edge of the picture: the nurse has her arm, the young midwife's hand is on her back, the old one comes last. Anna's steps are short and not even
+const PA=[[1830,990],[1690,934],[1585,888],[1480,840],[1385,795],[1322,768],[1288,752],[1262,741],[1200,735],[1040,731]],WA=way(PA,hP),WB=way([[2100,1100],...PA.map(([x,y])=>[x+4,y+7])],hM),WC=way([[2300,1190],...PA.map(([x,y])=>[x+10,y+12])],hM);
+const STA=185,LIMP=-.26,goA=t=>{const u=WA.dOf(trk2(t,[[18.4,1812],[18.72,1722],[19.30,1558],[19.95,1424],[20.5,1346],[21.1,1272],[21.6,1214],[22.3,1120]]));return u+STA*.13*sin(Math.PI*u/STA+2.6);};
+const hurt=t=>trk(0,[[19.62,.3,1],[20.25,.6,.25]])(t);           // one bad moment on the way
+const backAt=(a)=>[a.x+(X.PP_[0]-392)*a.s/2,a.y+(782-X.PP_[1])*a.s/2];
+function group(t){const d=goA(t),a={...WA.at(d),dist:d,st:270,yAt:WA.yAt},bx=a.x+430*a.s,cx0=a.x+735*a.s,B=WB.at(WB.dOf(bx)),C_=WC.at(WC.dOf(cx0));return{a,b:{...B,dist:WB.dOf(bx),st:270,yAt:WB.yAt},d:{...C_,dist:WC.dOf(cx0),st:285,yAt:WC.yAt}};}
+function nine(c,t){view(c,V9);const op=dOp(t);Y.draw(c,t,{mins:mix(240.4,241,sm(t,21,22.5)),two:op});X.bench(c,BX,BYY,BWD,{tint:TI});
+  // he holds his hands clear while they pass, and only lets them sink as she goes in through the door
+  const low=trk(0,[[20.55,1.75,1,1]])(t);
+  onBench(c,t,{gaze:looks([[18,1,.4],[19.9,1,.32],[20.9,.95,.15],[22.35,.95,.05]])(t),brow:trk(.5,[[19.4,.4,.8],[21.0,1.0,.55],[22.26,.2,.95],[22.38,.22,.7]])(t),worry:.9,head:trk(3,[[20.3,.9,1],[22.26,.2,-1]])(t),pale:mix(.65,.85,sm(t,21,22.5)),out:mix(25+3*hurt(t),0,low),sh:mix(6,0,low),bl:[19.3,20.8,22.34]});
+  const L=[],G=group(t),{a,b,d}=G;
+  if(t<22.3){const hu=hurt(t),pa=Math.PI*a.dist/STA;L.push([a.y,()=>{oval(c,a.x,a.y+1,170*a.s,16*a.s,SH);X.pair(c,{x:a.x,y:a.y,s:a.s,dir:-1},{dist:a.dist,st:a.st,sta:STA,limp:LIMP,yAt:a.yAt,plait:2*sin(t*8),aface:{grit:.45+.5*hu,worry:1,brow:.2-.3*hu,lid:Math.max(.12+.75*hu,blink(t,[19.35])),gaze:looks([[18,-1,.2],[19.4,-.9,-.1]])(t)},nface:{smile:.35-.5*hu,worry:.5+.4*hu,brow:.5,lid:Math.max(.02,blink(t,[19.0,20.3])),gaze:looks([[18,-.6,.2],[19.5,.9,0]])(t)},ahead:trk(3,[[19.3,.4,-3]])(t)-7*hu,nhead:trk(4,[[19.5,.4,-3]])(t),alean:1.5+1.2*sin(pa+.4)+3*hu,dip:9*Math.max(0,sin(pa+.9))+10*hu,nlean:.6*sin(pa+.4)});}]);
+    {const ph=Math.PI*b.dist/b.st;L.push([b.y,()=>{oval(c,b.x,b.y+1,140*b.s,15*b.s,SH);const q={dist:b.dist,st:b.st,yAt:b.yAt,run:.16,wt:.55,lean:-3,head:-3+1.5*sin(ph)-4*hu,reach:backAt(a),armN:26+9*sin(ph),foreN:10+6*sin(ph)};X.midwife(c,2,{x:b.x,y:b.y,s:b.s,dir:1},q);if(process.env.DBG)console.log(t.toFixed(2),'reach short by',q.miss.toFixed(0),q.armF.toFixed(0),q.foreF.toFixed(0));}]);}
+    {const ph=Math.PI*d.dist/d.st;L.push([d.y,()=>{oval(c,d.x,d.y+1,140*d.s,15*d.s,SH);X.midwife(c,1,{x:d.x,y:d.y,s:d.s,dir:1},{dist:d.dist,st:d.st,yAt:d.yAt,run:.22,wt:.6,lean:-2,head:-2+2*sin(ph+.6),armF:-50+6*sin(ph),foreF:-24+5*sin(ph),armN:-42+4*sin(ph),foreN:4});}]);}}
+  L.sort((p,q)=>p[0]-q[0]);for(const [y,f]of L)if(y<748)inDoor(c,y,f);if(op>0)H.leaves(c,TI,2,op);for(const [y,f]of L)if(y>=748)inDoor(c,y,f);motes(c,t,10,900,1500,480,740);}
 const ten=nine;
 // left standing there. the clock says how long
 function late(c,t){const w=sm(t,24.55,25.35),V0=[1200,650,2.3];const all=(m,dusk,tt)=>{const L=dusk?S.tinter([.70,.72,.86]):x=>x;Y.tint=L;view(c,V0);Y.draw(c,tt,{mins:m,sun:dusk?.55:1});Y.tint=x=>x;X.bench(c,BX,BYY,BWD,{tint:dusk?x=>L(TI(x)):TI});};
@@ -114,4 +144,4 @@ const G=S.tinter([.60,.64,.80]);
 function last(c,t){LW.tint=x=>G(x==='#aca694'?'#a8a393':x);cam(c,1010,470,2.2);LW.layer(c);c.setTransform(1,0,0,1,0,0);const [o,w]=V.lip('semm',t),e=em(V,'semm',t),b=sin(t*1.3),z=1.52;const f=trk(0,[[30.95,1.1,1]])(t);
   semf.draw(c,{x:0,y:0,chest:0,hands:{L:{up:3*b-14*f,a:1.8*b-4*f+.8*sin(t*17)*(1-f)},R:{up:3*sin(t*1.3-.4)-14*f,a:1.8*sin(t*1.3-.6)-4*f+.8*sin(t*18+1)*(1-f)}},sh:3*b+4*e-7*f,head:1.2*sin(t*.6)-2*e+3*f,hair:.5*b,legs2:false,pale:1,armN:{v:'upN',w:[826+4*f,586+12*f+3*b],h:2*b},armF:{v:'upF',bend:-1,w:[1154-4*f,586+12*f+3*sin(t*1.3-.4)],h:-2*b},face:{open:o,wide:w,smile:-.35,brow:trk(.4,[[28.8,.4,.8],[30.9,.8,.35]])(t),worry:1,wide_:trk(0,[[28.75,.4,.35],[31,.6,0]])(t),lid:Math.max(trk(.12,[[28.75,.3,.02],[31.0,.8,.3]])(t),blink(t,[28.7,30.3,31.05])),gaze:looks([[28,0,.95],[28.78,0,.02],[30.4,-.5,.9],[31.1,.5,.95]])(t)}},q=>[960+(q[0]-1000)*z,350+(q[1]-262)*z],z);const k=sm(t,32.05,32.8);if(k>0){c.fillStyle=`rgba(8,6,6,${k})`;c.fillRect(0,0,1920,1080);}}
 function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);[one,two,three,four,five,six,seven,eight,nine,ten,late,last][n](c,t);}
-module.exports={END,frame,C};if(require.main===module)S.run(module.exports);
+module.exports={END,frame,C,R1,R2,group,STA,LIMP,goA};if(require.main===module)S.run(module.exports);

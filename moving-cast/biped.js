@@ -1,6 +1,13 @@
 // anyone on two legs, standing in the three-quarter view. cfg.J holds the joints measured off the drawing
 const C=require('./core');const {cl,mix,sm,rot,R,sin,cos}=C;
-class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;const J=this.J=cfg.J;this.L1=J.knee[1]-J.hipF[1];this.L2=J.ank[1]-J.knee[1];}
+// see smooth.js: rec = we are only noting where everybody is; tab = what to add, frame by frame, to take the snaps out
+const FIX={rec:null,tab:null,frame:0,cnt:new Map(),made:0,
+  step(S,c,p,T){const k=FIX.cnt.get(S)||0;FIX.cnt.set(S,k+1);const id=S.no+'.'+k;
+    if(FIX.rec){const m=c.getTransform(),A=S.arm,J=S.J,o=T([0,0]),x=T([100,0]);FIX.rec[id]={m:[m.a,0,0,0,m.e,m.f],dir:Math.sign(x[0]-o[0]),hip:[J.hip[0]+(p.x||0),(T([J.hip[0],J.hip[1]+(p.y||0)])[1])/(S.s||1)],wN:A.N.W,wF:A.F.W,sN:A.N.S,sF:A.F.S,onN:!!(p.armN||{}).w,onF:!!(p.armF||{}).w,chest:p.chest||0,head:p.head||0,hipa:p.hip||0};return null;}
+    const q=FIX.tab.get(FIX.frame+'|'+id);if(!q)return p;p={...p};if(q.y)p.y=(p.y||0)+q.y[0];if(q.chest)p.chest=(p.chest||0)+q.chest[0];if(q.head)p.head=(p.head||0)+q.head[0];if(q.hipa)p.hip=(p.hip||0)+q.hipa[0];S.pose(p);
+    let again=0;for(const n of['N','F']){const d=q['w'+n];if(!d)continue;const a=S.arm[n],cr=(a.W[0]-a.S[0])*(a.E[1]-a.S[1])-(a.W[1]-a.S[1])*(a.E[0]-a.S[0]);p['arm'+n]={...(p['arm'+n]||{}),w:[a.W[0]+d[0],a.W[1]+d[1]],h:a.h,bend:cr<0?-1:1,sx:0,sy:0,...((p['arm'+n]||{}).sx||(p['arm'+n]||{}).sy?{sx:p['arm'+n].sx,sy:p['arm'+n].sy}:{})};again=1;}
+    if(again)S.pose(p);return p;}};
+class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;this.no='p'+(FIX.made++);const J=this.J=cfg.J;this.L1=J.knee[1]-J.hipF[1];this.L2=J.ank[1]-J.knee[1];}
   pose(p){const S=this,J=S.J,g=S.cfg,H=[J.hip[0]+(p.x||0),J.hip[1]+(p.y||0)],hipA=p.hip||0,chA=p.chest||0,len=J.hip[1]-J.top;S.p=p;
     const N=24,cv=[H],A=[hipA];for(let i=1;i<=N;i++){const s=i/N,a=mix(hipA,chA,sm(s,0,.85)),q=cv[i-1],l=len/N;cv.push([q[0]+sin(a*R)*l,q[1]-cos(a*R)*l]);A.push(a);}
     S.body=(x,y)=>{const s=(J.hip[1]-y)/len*N;if(s<=0)return rot([x,y],J.hip,hipA,H);let c,a;if(s>=N){a=A[N];const e=(s-N)/N*len;c=[cv[N][0]+sin(a*R)*e,cv[N][1]-cos(a*R)*e];}else{const i=Math.floor(s),u=s-i;c=[mix(cv[i][0],cv[i+1][0],u),mix(cv[i][1],cv[i+1][1],u)];a=mix(A[i],A[i+1],u);}
@@ -18,8 +25,9 @@ class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;const J=t
   arms(k,front){const S=this,A=S.arm[k];
     // a far hand that only hangs is drawn loose; the open palm is kept for when the arm comes up
     if(k==='F'&&!front&&S.cfg.relaxed&&S.D.parts[S.cfg.relaxed]&&A.v===S.cfg.arms.armF&&!((S.p||{}).armF||{}).open){const a=Math.atan2(A.W[1]-A.E[1],A.W[0]-A.E[0])*180/Math.PI;if(a>30&&a<150){S.part(S.cfg.relaxed,A.fn);return;}}
+    if(A.v.pad&&!front){const q=S.T(A.E);S.c.fillStyle=A.v.pad[1];S.c.beginPath();S.c.arc(q[0],q[1],A.v.pad[0]*S.s,0,7);S.c.fill();}      // behind a sharply bent elbow, so the fold never shows the wall through it
     for(const [n,how]of(front?A.v.front||[]:A.v.parts))S.part(n,how==='hand'?A.hand:A.fn);}
-  draw(c,p,T,s){const S=this,g=S.cfg;S.set(c,T,s);S.pose(p);if(g.draw)return g.draw(S,p),S;if(p.noLegs!==true){for(const k of(p.legOrder||['F','N'])){S.part('leg',S.leg[k].fn);S.part('boot',S.leg[k].boot);}}
+  draw(c,p,T,s){const S=this,g=S.cfg;S.set(c,T,s);S.pose(p);if(FIX.rec||FIX.tab){p=FIX.step(S,c,p,T);if(!p)return S;}if(g.draw)return g.draw(S,p),S;if(p.noLegs!==true){for(const k of(p.legOrder||['F','N'])){S.part('leg',S.leg[k].fn);S.part('boot',S.leg[k].boot);}}
     const fb=(p.armF||{}).over;if(!fb){S.arms('F');if(S.D.parts.sleeveF)S.part('sleeveF',S.arm.F.sl);}
     S.part('shortsF',S.shortsFn(true));S.part('shorts',S.shortsFn(false));if(S.onShorts)S.onShorts(S,p);S.part('neck',S.neck);S.part('shirt',S.body);
     if(fb){S.arms('F');if(S.D.parts.sleeveF)S.part('sleeveF',S.arm.F.sl);}
@@ -31,4 +39,4 @@ function foot(J,falls,at,t,o={}){let i=0;while(i+1<falls.length&&t>=falls[i+1]-(
   const b0=i?big:0,d=cl((t-t1)/.10),nx=falls[i+1];let a=-17*b0*(1-d*d*(3-2*d)),pv=heel;if(nx!==undefined){const bn=cl(Math.abs(at[i+1]-x1)/300),h=cl((t-(nx-A-.20))/.20);if(h>0){a=20*bn*h*h;pv=toe;}}return{...pl(x1,a,pv),air:0};}
 // how far the hips must drop so the planted legs reach
 const sink=(B,x,legs)=>{const J=B.J,L=B.L1+B.L2;let m=0;for(const k of['N','F']){const f=legs[k];if(f.air)continue;const d=Math.min(Math.abs(f.x-(J['hip'+k][0]+x)-(J.ank[0]-J.hipF[0])*(k==='F'?1:1)),L*.7);m=Math.max(m,f.y-(f.dy||0)-Math.sqrt(L*L-d*d)-(J.ank[1]-L));}return Math.max(0,m);};
-module.exports={Biped,foot,sink,...C};
+module.exports={Biped,foot,sink,FIX,...C};

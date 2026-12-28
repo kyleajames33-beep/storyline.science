@@ -23,13 +23,15 @@ function s1(c,t){const v={cx:1010,cy:500,z:1.3,dim:.26};way.draw(c,t,v,{moths:0}
   const gulp=t>1.9&&t<3.14?Math.max(0,sin((t-1.92)*1.7*2*Math.PI))*sm(t,1.9,2.05)*(1-sm(t,3.0,3.14)):0;
   const hd=T(1.5,[[.35,.35,-.5],[1.0,.35,1.2],[1.40,.34,-6.5,.8],[3.12,.3,-4]])(t)-1.6*gulp,H=(x,y)=>rot([x,y],[1500,640],hd,bd(1500,640));
   const A=t<SW,p=cl((t-1.42)/(SW-1.42)),q=cl((t-SW)/.25),a=A?-2.6*sm(t,1.24,1.42)+12.6*p*p:-10.5*Math.pow(1-q,2.3)+1.5*gulp-1.2*sm(t,3.12,3.3)+.3*br(t,1),piv=A?NE:[1752,925];
-  const hand=(x,y)=>{const e=bd(...piv),r=rot([x,y],piv,a,e),b=bd(x,y),w=sm(x,1610,1750);return[mix(r[0],b[0],w),mix(r[1],b[1],w)];};
+  const in_=A?104*Math.pow(p,1.7):-82*Math.pow(1-q,4);      // his hands are already on their way in when the raised pair takes over, so they never jump
+  const hand=(x,y)=>{const e=bd(...piv),r=rot([x,y],piv,a,e),b=bd(x,y),w=sm(x,1610,1750);return[mix(r[0],b[0],w)+in_*(1-sm(x,1290,1710)),mix(r[1],b[1],w)];};
   const lid=T(.04,[[1.40,.16,1,.95]])(t),g=[T(-.45,[[.2,.12,-.35],[1.0,.14,-.55]])(t),T(.35,[[.2,.14,.55]])(t)];
   F1.set(c,id2,1);F1.tint=IRON;F1.part('pump',id);
   lit(c,[[[1500,0,WARM],[1100,500,NONE]],[[1100,1080,NO],[1920,900,COLD]]],x=>{const F=F1.set(x,id2,1);F.tint=NEAR;
     F.part(A?'bodyA':'bodyB',bd);
     F.part(A?'farS':'farT',(X,Y)=>{const b=bd(X,Y),h=hand(X,Y),w=sm(Y,560,800);return[mix(b[0],h[0],w),mix(b[1],h[1],w)];});
-    const farW=(X,Y)=>{const h=hand(X,Y),b=bd(X,Y),w=1-.7*sm(Y,806,1040);return[mix(b[0],h[0],w),mix(b[1],h[1],w)];};if(!A)F.part('farB',farW);
+    const farW=(X,Y)=>{const h=hand(X,Y),b=bd(X,Y),w=1-.7*sm(Y,806,1040);return[mix(b[0],h[0],w),mix(b[1],h[1],w)];};if(!A&&q<.45){F.poly([[1180,850],[1277,850],[1287,900],[1290,950],[1262,984],[1220,984]],bd,'#a68f74');F.line([[1290,951],[1262,985]],bd,5);}      // his shirt goes on behind the sleeve
+    if(!A)F.part('farB',farW);
     F.part('head',H);if(!A)F.poly([[1212,592],[1240,586],[1270,580],[1300,568],[1330,550],[1350,548],[1348,572],[1330,600],[1300,618],[1260,622],[1234,612]],H,'#f7b592');
     eyes(F,H,Math.max(lid,A?S.blink(t,[.92]):0),g,E1);F.part(A?'armsA':'armsB',hand);
     if(!A){const a0=hand(1085,800),a1=hand(1240,800),y=Math.round(Math.min(a0[1],a1[1]))-7;x.save();x.beginPath();x.rect(1040,y,230,Math.round(Math.abs(a0[1]-a1[1]))+14);x.clip();F.part('farB',farW);x.restore();}});

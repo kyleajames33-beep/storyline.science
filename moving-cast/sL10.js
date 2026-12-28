@@ -19,10 +19,14 @@ function jayP(t){const p=P('jayden',t);const g=trk(0,[[27.05,.4,1,.8],[28.9,.6,0
 function mateP(t){const p=P('mate',t),g=trk(0,[[17.15,.42,1,.85],[18.9,.5,.3],[19.75,.42,1,.85],[22.4,.6,0]])(t);p.armF={u:mix(6,-30,g),f:mix(16,-40,g),h:mix(16,-30,g)};p.head+=trk(0,[[13.6,.5,4],[17.0,.35,-4],[18.6,.5,1],[19.7,.35,-5],[22.3,.5,1],[31.5,.6,4],[34.5,.8,9]])(t);p.chest+=trk(0,[[17.1,.4,3],[19.7,.4,4],[22.4,.6,0]])(t);p.lv.droop=trk(0,[[8.3,.7,.4],[17,.4,-.1],[31.6,.7,.5],[34.5,.8,1]])(t);p.face.gaze=look([[0,.9,.1],[1.9,.95,-.15],[13.4,.98,-.15],[15.6,.4,-.6],[16.9,.95,-.1],[22.6,.95,0],[27.1,.8,-.1],[28.9,.95,-.05],[33,.95,.2],[34.6,.9,-.05]])(t);return p;}
 // ---------------------------------------------------------------- the two books
 const NB={cover:'#6b4a2f',side:'#4a3120'},RG={cover:'#3a3f4a',side:'#262a33'};const tint=R.PT,TY=733;
+// the other book (all from 31.32): he shuts the notebook and pushes it away, brings the register into the space by its spine, and opens it with both hands
+const DK=31.32,K2={shut:[31.45,31.73],push:[31.75,32.04],pull:[32.06,32.36],open:[32.52,32.91]},ez=(t,k)=>sm(t,...K2[k]);
+const nbAt=t=>({x:mix(1128,1022,ez(t,'push')),y:TY-2,w:84,d:19,tl:17.4,tr:3.4,open:1-ez(t,'shut'),label:1,tint,...NB}),rgAt=t=>{const u=ez(t,'pull');return{x:mix(1264,1212,u),y:TY+3-7*sin(Math.PI*u),w:88,d:20,tl:6,tr:9,open:ez(t,'open'),page:'#ece6d0',cols:1,tint,...RG};};
+{const g=white.cfg.arms;white.cfg={...white.cfg,arms:{...g,armFo:{...g.armF}}};}      // the same far arm, laid over the coat instead of behind it
 const HUG=t=>t<4.98;const LAND=5.43,LET=5.27,NX=1128;
 function whiteBody(t){const p=P('white',t),n=shot(t);const lean=trk(0,[[4.9,.35,5],[5.7,.5,1],[13.4,.4,0],[22.42,.45,8],[26.4,.6,3],[28.9,.4,2],[31.9,.4,7],[34.2,.7,2]])(t);p.chest+=lean;
   p.head+=trk(-2,[[3.25,.35,3],[4.4,.4,-1],[5.0,.35,9],[5.8,.45,-2],[7.3,.5,4],[8.3,.4,-3],[11.3,.4,-4],[12.5,.5,1],[13.6,.5,3],[15.7,.5,6],[18.55,.3,-3],[19.6,.4,1],[22.45,.45,17],[24.25,.4,8],[25.6,.4,11],[26.4,.4,4],[27.05,.35,-1],[28.9,.35,-3],[30.6,.4,2],[31.3,.35,-1],[31.95,.45,13],[33.0,.4,17],[34.1,.8,19],[35.9,.9,14]])(t);
-  p.face.gaze=look([[0,.95,-.05],[4.95,.7,.8],[5.75,-.95,-.05],[8.2,-.95,-.05],[10.2,-.95,-.05],[11.3,-.9,0],[12.6,-.95,0],[13.4,-.95,-.05],[15.6,.4,.8],[16.9,.95,-.05],[22.45,.6,.95],[24.3,.6,.9],[25.4,.8,.9],[26.4,.95,-.05],[28.9,.95,-.05],[30.7,.8,-.3],[31.35,.3,.1],[31.9,-.7,.85],[32.6,.4,.95],[34.2,.5,.95],[35.7,.8,.35]])(t);
+  p.face.gaze=look([[0,.95,-.05],[4.95,.7,.8],[5.75,-.95,-.05],[8.2,-.95,-.05],[10.2,-.95,-.05],[11.3,-.9,0],[12.6,-.95,0],[13.4,-.95,-.05],[15.6,.4,.8],[16.9,.95,-.05],[22.45,.6,.95],[24.3,.6,.9],[25.4,.8,.9],[26.4,.95,-.05],[28.9,.95,-.05],[30.7,.8,-.3],[31.30,.3,.1],[31.42,.6,.9],[31.62,-.6,.9],[32.1,.0,.95],[32.6,.1,.95],[34.2,.5,.95],[35.7,.8,.35]])(t);
   p.face.brow=trk(.3,[[3.3,.3,.6],[5.8,.4,.3],[8.4,.3,.6],[11.4,.3,1],[12.8,.5,.4],[15.6,.4,.1],[18.5,.2,1.3],[19.8,.4,.6],[22.5,.4,.1],[24.3,.3,.7],[26.5,.4,.4],[29.0,.3,.6],[31.2,.18,1.4],[32.0,.4,.2],[33.9,.4,.6],[34.9,.6,.2]])(t);p.face.worry=trk(.4,[[8.3,.4,.8],[11.5,.4,.3],[15.6,.4,.6],[19.7,.4,.2],[29,.4,.1],[31.2,.25,1],[34,.4,1.3]])(t);p.face.smile=trk(-.15,[[5.9,.4,0],[8.4,.4,-.35],[11.3,.35,.25],[13.7,.5,-.25],[18.7,.4,.05],[24.4,.4,.15],[29,.3,.2],[31.2,.2,-.4],[34.0,.4,-.8]])(t);p.face.lid=Math.max(p.face.lid,trk(0,[[34.6,.8,.35],[35.95,.5,.55]])(t));p.sh+=trk(0,[[8.3,.4,-8],[11.4,.4,4],[13,.6,0],[31.2,.2,8],[31.8,.6,0],[34.4,1,-16]])(t);
   const a=at.white,to=(x,y)=>S.inv('white',a,x,y);p.armF={u:0,f:-6};p.armN={u:p.armN.u,f:-6};
   // the fat notebook: hugged to his chest, then out over the table, and let go
@@ -34,15 +38,20 @@ function whiteBody(t){const p=P('white',t),n=shot(t);const lean=trk(0,[[4.9,.35,
   // back to page one: his hand takes the page over
   if(n===4){const f=flip(t);const g=trk(0,[[22.45,.35,1,.95],[24.4,.5,.0]])(t);let X=mix(1258,NX+34,g),Y=mix(703,704,g);if(f){const u=f.k;X=NX+76*cos(u*Math.PI);Y=704-58*sin(u*Math.PI);}p.armN={w:to(X+22,Y-26),h:mix(4,24,g),late:1,bend:1};const r=trk(0,[[24.3,.4,1,.9],[25.3,.9,1.9],[26.4,.6,0]])(t);p.armF={w:to(mix(1060,1072+18*r,cl(r)),mix(703,690+5*r,cl(r))),h:10,bend:1};}
   // the other book
-  if(n>=6&&n!==9||t>31.32){const re=sm(t,31.92,32.22),pl=sm(t,32.26,32.66),dn=sm(t,32.95,33.3);p.armN={w:to(mix(mix(1258,1306,re),1236,pl)+18*dn,mix(703,700,re)-26*sin(Math.PI*pl)+4*dn),h:mix(4,-8,re),late:re>.02&&dn<1?1:0,bend:1};const op=sm(t,32.7,32.98);p.armF={w:to(mix(mix(1060,1168,sm(t,32.3,32.64)),1080,op),mix(703,694,sm(t,32.3,32.64))-44*sin(Math.PI*op)),h:8,bend:1};const fg=sm(t,33.05,33.4);if(fg>0)p.armF={w:to(mix(1080,1092,fg),mix(694,686,fg)),h:14,bend:1};}
+  if(t>=DK){const N=BK.swingAt(nbAt(t)),G=BK.swingAt(rgAt(t)),G2=BK.swingAt(rgAt(Math.max(t,32.69))),k=(o,h)=>rot(o,[0,0],h),at2=(q,o,h)=>{const w=to(q[0],q[1]),z=k(o,h);return[w[0]-z[0],w[1]-z[1]];},bl=(A,B,u,up=0)=>[mix(A[0],B[0],u),mix(A[1],B[1],u)-up*sin(Math.PI*u)],OF=[-10,96],ON=[49,75],IX=[39,146];
+    // his far hand: takes the page's edge, folds the book shut, slides it away, comes back for the cover
+    const f0=to(1060,703),sh=ez(t,'shut'),f1=at2(N(mix(.93,.58,sh),.3),OF,mix(2,-6,sh)),f2=at2(G2(mix(.68,.95,sm(t,32.70,32.90)),.55),OF,-4),go=sm(t,32.32,32.68),u0=sm(t,DK,31.45);p.armF={v:'armFo',w:t<32.30?bl(f0,f1,u0,6*(1-u0)):bl(f1,f2,go,40),h:mix(2,-5,go),bend:-1};
+    // his near hand: takes the register by its spine, brings it over, lifts the cover and lets the other hand have it, then runs a finger down the page
+    const n0=to(1258,703),n1=at2(G(.05,.35),ON,0),n2=at2(G(mix(.95,.60,sm(t,32.52,32.70)),.25),ON,0),g1=sm(t,31.62,31.96),g2=sm(t,32.36,32.52),g3=sm(t,32.72,32.98),tip=[1246-3*sm(t,33.0,33.4),mix(708,722,sm(t,33.0,33.42))],n3=at2(tip,IX,6);
+    p.armN={w:t<32.0?bl(n0,n1,g1,16):t<32.72?bl(n1,n2,g2,8):bl(n2,n3,g3,10),h:mix(mix(4,0,g1),6,g3),late:1,bend:1};}
   return p;}
 // pages going back, right to left: the first at the sound at 22.89, the next at 23.49
 const FL=[[22.80,23.14],[23.42,23.76]];const flip=t=>{for(const [a,b]of FL)if(t>a&&t<b)return{k:sm(t,a,b)};return null;};
 white.onTop=null;
 function hugBook(B,p){const t=white.now;if(t>=LET)return;const c=B.c,s=B.s,o=sm(t,4.88,5.24),h=B.arm.N.hand(478,1168),q=B.T(h);const m=B.T(B.body(700,900));const x=mix(m[0],q[0]-16,o),y=mix(m[1],q[1]+18,o);BK.closed(c,{x,y,w:104,h:74,d:30,lie:mix(.04,.86,o),roll:mix(-9,-4,o),label:1,tint,...NB});B.arms('N');}
 function drawWhite(c,t){const p=whiteBody(t);white.now=t;white.onTop=t<LET?hugBook:null;PE(c,'white',p,at.white);white.onTop=null;return p;}
-function hands(c,t,p){const B=white,a=at.white;B.set(c,S.spot('white',a),a.s);c.save();c.beginPath();c.rect(980,690,420,70);c.clip();B.arms('F');B.arms('N');c.restore();if(t>4.9&&t<LET){}}
-function books(c,t,n){const u=cl((t-LET)/(LAND-LET)),bump=t>LAND?-3.4*Math.abs(sin((t-LAND)*24))*Math.exp(-(t-LAND)*11):0;const regOn=t>=32.26;
+function hands(c,t,p){const B=white,a=at.white;B.set(c,S.spot('white',a),a.s);c.save();c.beginPath();if(t>=DK)c.rect(900,560,520,210);else c.rect(980,690,420,70);c.clip();B.arms('F');B.arms('N');c.restore();if(t>4.9&&t<LET){}}
+function books(c,t,n){if(t>=DK){const a=nbAt(t),b=rgAt(t);RM.shade(c,a.x+mix(48,0,a.open),TY+1,mix(50,86,a.open));BK.swing(c,a);RM.shade(c,b.x+mix(48,0,b.open),TY+4,mix(50,88,b.open));BK.swing(c,b);return;}const u=cl((t-LET)/(LAND-LET)),bump=t>LAND?-3.4*Math.abs(sin((t-LAND)*24))*Math.exp(-(t-LAND)*11):0;const regOn=t>=32.26;
   // the register waits at the end of the table
   const pl=sm(t,32.26,32.66);if(!regOn)BK.closed(c,{x:1312,y:722,w:96,h:66,d:17,lie:1,cover:RG.cover,side:RG.side,tint});
   if(t>=LET){RM.shade(c,NX+4,TY+1,mix(30,54,u));const op=t>=22.42?sm(t,22.42,22.78):0;
@@ -66,4 +75,12 @@ function frame(c,t){const n=shot(t);if(n===7){page(c,t);c.setTransform(1,0,0,1,0
   PE(c,'snow',snowP(t),at.snow);const wp=drawWhite(c,t);R.table(c);RM.flask(c,1396,727,.62);books(c,t,n);hands(c,t,wp);
   for(const k of['mate','jayden','desl'])if(out(k))PE(c,k,AP[k],A[k]);
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
-module.exports={END,frame,C};if(require.main===module)S.run(module.exports);
+// ---------------------------------------------------------------- "And?": the winter's count, in his own notebook (Whitehead 1855: 80 of the 137 who drank fell ill, 20 of the 299 who didn't)
+const INS={at:10.95,d:3.2},BOOK=require('./lbook')();
+function tally(c,t){frame(c,INS.at-.001);c.setTransform(1,0,0,1,0,0);c.fillStyle='rgba(20,16,24,.34)';c.fillRect(0,0,1920,1080);const u1=sm(t,.62,1.02),u2=sm(t,1.62,2.02),gx=sm(t,1.12,1.56),go=sm(t,2.2,2.8);
+  const p=u1<1?[mix(-440,-64,u1),-156]:[mix(-64,64,gx)+(u2>0?mix(0,376,u2):0),-156-26*sin(Math.PI*gx)];
+  BOOK.draw(c,{x:960,y:mix(690,556,sm(t,0,.26))+3*sin(t*1.7),k:1.36,a:mix(1.5,-1,sm(t,0,.26))+.3*sin(t*1.7)},{drank:[],didnt:[],extra:c=>{const G=(x0,n,ill)=>{for(let i=0;i<n;i++){const x=x0+(i%21)*21.6+((i*37)%5-2)*.6,y=-112+Math.floor(i/21)*28+((i*53)%5-2)*.6;c.lineCap='round';c.beginPath();if(i<ill){c.strokeStyle='#b23a2a';c.lineWidth=4.2;c.moveTo(x-7,y-7);c.lineTo(x+7,y+7);c.moveTo(x+7,y-7);c.lineTo(x-7,y+7);}else{c.strokeStyle='#a79c84';c.lineWidth=3;c.moveTo(x-6,y+1);c.lineTo(x-2,y+6);c.lineTo(x+7,y-6);}c.stroke();}};
+    G(-468,137,80);G(36,299,20);c.fillStyle='#33302f';c.font='700 56px KA';c.textAlign='center';c.textBaseline='middle';c.fillText('80 of 137 fell ill',-252,-190);c.fillText('20 of 299 fell ill',252,-190);
+    c.strokeStyle='#33302f';c.lineWidth=4.6;const ul=(a,b,u)=>{if(u<=0)return;c.beginPath();c.moveTo(a,-156);c.lineTo(mix(a,b,u),-156+2*sin(u*3));c.stroke();};ul(-440,-64,u1);ul(64,440,u2);}},{p,up:10*(u1<=0||u1>=1&&u2<=0?1:0)+60*sm(t,.55,.2)+560*go});c.setTransform(1,0,0,1,0,0);}
+const film=(c,t)=>t<INS.at?frame(c,t):t<INS.at+INS.d?tally(c,t-INS.at):frame(c,t-INS.d);
+module.exports={END:END+INS.d,frame:film,C:[...C.filter(q=>q<INS.at),INS.at,INS.at+INS.d,...C.filter(q=>q>INS.at).map(q=>q+INS.d)]};if(require.main===module)S.run(module.exports);

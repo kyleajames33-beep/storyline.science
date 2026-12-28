@@ -1,0 +1,3 @@
+// times where smooth.js moves a hand, with the arm drawings either side
+process.chdir(__dirname);const k=process.argv[2],B=require('./biped');const S=require('./s'+k+'.js');(async()=>{if(S.init)await S.init();const tab=await require('./smooth').prepare(S,1);const ev={};for(const [key,o]of tab){const [i,id]=key.split('|');for(const w of['wN','wF'])if(o[w]&&Math.hypot(...o[w])>15)(ev[id+w]=ev[id+w]||[]).push(+i);}
+for(const k2 in ev){const r=[];let a=ev[k2].sort((x,y)=>x-y),s=a[0],p=a[0];for(const i of a.slice(1).concat(1e9)){if(i>p+1){r.push(((s+p)/48).toFixed(2));s=i;}p=i;}console.log(k,k2,r.join(' '));}})();

@@ -1,5 +1,5 @@
 // Scene 7, Clean hands. An enormous basin of chlorine, a queue of students, and down in the cracks of a finger.
-const S=require('./stage'),{Flat,poly,line}=require('./hall'),A=require('./act5'),K=require('./props5'),M=require('./micro7'),{walk}=require('./stepper'),{wash}=require('./handacts');const {cam,put,spot,inv,lerp,stand,dirs,trk,blink,cl,mix,sm,rot,sin,cos}=S;const {live,em,breath,chew,looks,weight,oval,arc,ikd}=A;const INK='#1a1512';
+const S=require('./stage'),{Flat,poly,line}=require('./hall'),A=require('./act5'),K=require('./props5'),M=require('./micro7'),{walk}=require('./stepper'),{hold:grip,scrub,flex,laced,tip,slip}=require('./handacts');const {cam,put,spot,inv,lerp,stand,dirs,trk,blink,cl,mix,sm,rot,sin,cos}=S;const {live,em,breath,chew,looks,weight,oval,arc,ikd}=A;const INK='#1a1512';
 S.SOLE.student=1968;S.MID.student=560;S.SOLE.student2=1950;S.MID.student2=560;S.SOLE.student3=1952;S.MID.student3=560;
 const V=S.talk('7'),END=42.6,RN=[104,78,78],RF=[82,82,83];
 const jay=S.make('jay2'),jayM=S.make('jayden_mask'),des=S.make('des'),desT=S.make('des_thumb'),mate=S.make('mate'),semm=S.make('semm'),stu=S.make('student'),st2=S.make('student2'),st3=S.make('student3');
@@ -46,13 +46,18 @@ function mateP(t){const n=shot(t),e=em(V,'mate',t);const at=n>=8?{x:1238,y:992,s
 function semmP(t){const n=shot(t),[o,w]=V.lip('semm',t),e=em(V,'semm',t);const at={x:948,y:946,s:sz(946)*.985,dir:-1};
   const p={...weight([[2.6,.9,-7],[8.3,.9,7],[13,.9,-6],[28.6,.9,7],[33,.9,-6]])(t),legs:legs(semm,6,-4),chest:4+e*3,sh:breath(t,2)*2,head:2-e*3,coat:0,armN:{},armF:{},face:{open:o*.95,wide:w,smile:-.1,brow:.1+e*.45,worry:.45,lid:.16,gaze:[1,.2]}};
   p.chest+=trk(1,[[3.0,.6,4],[5.7,.6,0],[7.55,.5,4],[10.5,.6,1],[12.3,.6,-1],[15,.5,0],[29.0,.6,3],[31.5,.6,0],[33.6,.6,4]])(t);
-  p.head+=trk(0,[[1.3,.4,-3],[2.95,.4,3],[4.3,.4,-1],[5.75,.35,-3],[7.55,.4,2],[9.5,.35,-3],[10.55,.4,5],[11.6,.4,-2],[12.4,.4,3],[15.75,.25,8],[16.05,.35,3],[27.1,.4,-1],[29.1,.4,2],[30.5,.35,5],[31.7,.4,-1],[33.6,.45,8],[34.9,.5,3]])(t);
+  p.head+=trk(0,[[1.3,.4,-3],[2.95,.4,3],[4.3,.4,-1],[5.75,.35,-3],[7.55,.4,2],[9.5,.35,-3],[10.55,.4,5],[11.6,.4,-2],[12.4,.4,3],[15.75,.25,8],[16.05,.35,3],[27.1,.4,-1],[29.1,.4,2],[29.9,.4,-5],[30.8,.4,4],[31.7,.4,-1],[33.6,.45,8],[34.9,.5,3]])(t);
   const rim=inv('semm',at,BAS[0]-BS*67,BAS[1]-2),rock=2*sin(t*1.1),HA=34,go_=rot([1106,812],[982,802],HA+20);p.armF={v:'fGrip',w:[rim[0]-(go_[0]-982),rim[1]-(go_[1]-802)+rock*.3],h:HA+20-0,bend:1};
-  const pt=trk(0,[[2.75,.55,1,.85],[5.3,.7,0],[10.35,.5,1,.86],[11.7,.7,0]])(t),dip=sin(cl((t-3.35)/.4)*Math.PI)+sin(cl((t-4.35)/.4)*Math.PI)+sin(cl((t-10.95)/.4)*Math.PI),st_=5*sin(t*1.25)+3*sin(t*2.3),REST=[96+.5*st_,62+st_,70+st_];
+  const pt=trk(0,[[2.75,.55,1,.85],[5.3,.7,0],[10.35,.5,1,.86],[11.7,.7,0]])(t),dip=sin(cl((t-3.35)/.4)*Math.PI)+sin(cl((t-4.35)/.4)*Math.PI)+sin(cl((t-10.95)/.4)*Math.PI),st_=2*sin(t*1.25)+sin(t*2.3),REST=[102+.5*st_,80+st_,80+st_];
   // the tip of the finger lands on the water: from there back to the wrist
-  const HP=48,tip=inv('semm',at,BAS[0]-48,BAS[1]-1+13*dip),o_=rot([857,692],[622,806],HP+23.2),PW=[tip[0]-(o_[0]-622),tip[1]-(o_[1]-806)],up=trk(0,[[28.75,.6,1,.86],[31.2,.7,0]])(t);
-  p.armN=up>.004?arc(semm,'N',up,REST.map((a,i)=>a+[52,-26,-10][i]*sin(cl(up)*Math.PI)),[112,-6-5*e,-26+4*sin(t*2.1)],'nBack','nBack'):arc(semm,'N',pt,REST,[...ikd(semm,p,'N','nPoint',PW),HP],'nBack','nPoint',.42);
-  p.face.gaze=looks([[0,.9,.6],[1.35,1,.05],[2.9,.9,.75],[4.2,1,.3],[5.8,1,.35],[7.5,1,.35],[10.5,.8,.8],[11.35,1,.35],[12.3,-.9,.1],[14.35,1,.1],[15.0,-1,.1],[16.5,-.6,.8],[26.6,1,.35],[28.75,.8,.55],[29.35,1,.35],[30.3,.75,.5],[31.6,1,.35],[33.55,.7,.85],[34.7,1,.4]])(t);p.face.worry=trk(.45,[[33.5,.6,.9]])(t);p.face.lid=wet(t,[1.25,4.15,6.6,7.45,9.8,11.3,12.25,14.3,16.0,28.0,30.4,31.55,33.5,34.65],trk(.24,[[7.5,.4,.12],[10.4,.4,.24],[33.6,.5,.36]])(t));p.face.smile=trk(-.1,[[30.3,.6,.25],[33.4,.6,-.2]])(t);return[p,at];}
+  const HP=48,HP2=43,o_=rot([857,692],[622,806],HP+23.2),o2=rot([857,692],[622,806],HP2+23.2),tipTo=(x,y,o_)=>{const q=inv('semm',at,x,y);return[q[0]-(o_[0]-622),q[1]-(o_[1]-806)];},PW=tipTo(BAS[0]-48,BAS[1]-1+13*dip,o_),up=0;   // "very clean hands": the student is holding them up, so he only looks round at them
+  // "between the fingers. now the backs": he watches the student's hands and points at what has been missed
+  const su=trk(0,[[16.45,.6,1,.88],[27.0,.65,0]])(t),jab=t=>[17.42,17.66,18.24,18.5].reduce((m,q)=>m+sin(cl((t-q)/.2)*Math.PI),0)+.6*[26.72].reduce((m,q)=>m+sin(cl((t-q)/.2)*Math.PI),0),SW=tipTo(BAS[0]-33+6*jab(t)+2*sin(t*2.3),BAS[1]-38+9*jab(t)-4*sm(t,18.05,18.3),o2);
+  // the hand comes up behind the bowl and over the rim, never through it
+  const LFT=(k,A)=>{const z=sin(cl(k)*Math.PI);return A.map((v,i)=>v+[26,-52,-34][i]*z);};p.over=0;if(up>.004)p.armN=arc(semm,'N',up,LFT(up*.9,REST),[112,-6-5*e,-26+4*sin(t*2.1)],'nBack','nBack');
+  else if(su>.004){p.armN=arc(semm,'N',su,LFT(su,REST),[...ikd(semm,p,'N','nPoint',SW),HP2],'nBack','nPoint',.42);p.over=su>.55;}
+  else{p.armN=arc(semm,'N',pt,LFT(pt,REST),[...ikd(semm,p,'N','nPoint',PW),HP],'nBack','nPoint',.42);p.over=pt>.55;}
+  p.face.gaze=looks([[0,.9,.6],[1.35,1,.05],[2.9,.9,.75],[4.2,1,.3],[5.8,1,.35],[7.5,1,.35],[10.5,.8,.8],[11.35,1,.35],[12.3,-.9,.1],[14.35,1,.1],[15.0,-1,.1],[16.5,-.6,.8],[26.6,1,.35],[28.75,.8,.55],[29.2,1,.35],[29.95,-1,.15],[30.85,1,.35],[31.6,1,.35],[33.55,.7,.85],[34.7,1,.4]])(t);p.face.worry=trk(.45,[[33.5,.6,.9]])(t);p.face.lid=wet(t,[1.25,4.15,6.6,7.45,9.8,11.3,12.25,14.3,16.0,28.0,30.4,31.55,33.5,34.65],trk(.24,[[7.5,.4,.12],[10.4,.4,.24],[33.6,.5,.36]])(t));p.face.smile=trk(-.1,[[30.3,.6,.25],[33.4,.6,-.2]])(t);return[p,at];}
 // ------------------------------------------------------------------ the student
 const GO=15.85,STEP=78,stX=t=>t<17.2?1203:1125;
 const washing=t=>t>=16.5;
@@ -69,22 +74,26 @@ function stuP(t){const n=shot(t),[o,w]=V.lip('stu',t),e=em(V,'stu',t);const at={
     p.face.gaze=looks([[11.9,1,0],[13.9,1,0],[14.3,1,-.05],[14.62,.6,.9],[15.4,.9,.5],[15.72,1,.1],[16.2,.8,.9]])(t);p.face.lid=wet(t,[12.2,13.6,15.7],trk(.03,[[14.8,.2,.75],[15.36,.12,-.05],[16.15,.35,.42]])(t));p.face.brow=trk(.35,[[14.3,.3,.7],[14.7,.3,.2],[15.38,.15,1.2],[16.0,.4,.5]])(t)+e*.4;p.face.worry=trk(0,[[15.36,.2,1.1]])(t);p.face.smile=trk(.8,[[14.4,.4,.35],[15.36,.18,-.9]])(t);if(t>15.36&&t<16.1)p.face.open=Math.max(p.face.open,.42*sin(cl((t-15.36)/.7)*Math.PI));
     // one step to the basin, sleeves going up on the way
     const st=(t0)=>{const u=cl((t-t0)/.36),q=u*u*(3-2*u);return{x:STEP/at.s*q,y:-30*sin(Math.PI*u),a:u<=0||u>=1?0:u<.4?16*sin(u/.4*Math.PI/2):mix(16,0,sm(u,.4,.95)),air:u>0&&u<1};},f=st(GO),g=st(GO+.32),bx=STEP/at.s*sm(t,GO-.02,GO+.66);p.legs.F.x+=f.x;p.legs.F.y+=f.y;p.legs.F.a=f.a;p.legs.N.x+=g.x;p.legs.N.y+=g.y;p.legs.N.a=g.a;p.x+=bx;p.y+=trk(6,[[16.2,.4,20]])(t);
-    if(dn>0){const q=washS(t,{...at,x:at.x-STEP},p),sh1=v=>[v[0]+STEP/at.s,v[1]],tn=ikd(stu,p,'N','nWash',sh1(q.N.w)),tf=ikd(stu,p,'F','fWash',sh1(q.F.w));p.armN=arc(stu,'N',dn,uN,[...tn,q.N.h-23.2],'up','nWash',.45);p.armF=arc(stu,'F',dn,uF,[...tf,q.F.h-23.2],'upF','fWash',.45);}
+    p.y+=58*cl(deep(t));p.chest+=5*cl(deep(t));if(dn>0){const q=washS(t,{...at,x:at.x-STEP},p),sh1=v=>[v[0]+STEP/at.s,v[1]],tn=ikd(stu,p,'N','nWash',sh1(q.N.w)),tf=ikd(stu,p,'F','fWash',sh1(q.F.w));p.armN=arc(stu,'N',dn,uN,[...tn,q.N.h-23.2],'up','nWash',.45);p.armF=arc(stu,'F',dn,uF,[...tf,q.F.h-23.2],'upF','fWash',.45);if(dn>.985){p.armN={...q.N,w:sh1(q.N.w)};p.armF={...q.F,w:sh1(q.F.w)};}}
     return[p,at];}
   // hands in the bowl. later: a last rub, out, a look at both, a sniff ("Smell 'em"), and a step back out of the way
-  const g=GOBACK(t);p.legs=g.legs;p.x+=g.x;const L1=lift(t),L2=sm(L1,.42,1),dn=trk(0,[[31.35,.7,1,.92]])(t),m=cl(rub(t)/1.5),r=sin(PH(t)*2*Math.PI)*m,ln=1-sm(t,27.0,27.8);
-  p.y=mix(g.y,26,ln)+2*Math.abs(r);p.chest+=3+8*ln+1.4*r;p.sh+=3*sin(PH(t)*2*Math.PI-1)*m;p.head+=trk(-3,[[26.9,.4,1],[27.5,.45,5],[28.7,.4,1],[29.75,.45,11],[30.45,.3,-5],[31.0,.4,1],[33.5,.4,-3]])(t);
+  const g=GOBACK(t);p.legs=g.legs;p.x+=g.x;const L1=lift(t),L2=sm(L1,.42,1),dn=trk(0,[[31.35,.7,1,.92]])(t),m=cl(rub(t)/2)*(1-cl(deep(t))),r=sin((PH(t)-.1)*2*Math.PI)*m,ln=1-sm(t,27.0,27.8);
+  p.y=mix(g.y,26,ln)+4*Math.abs(r)+58*cl(deep(t));p.chest+=3+8*ln+2.6*r+5*cl(deep(t));p.sh+=7*sin((PH(t)-.1)*2*Math.PI-1)*m;p.head+=trk(-3,[[26.9,.4,1],[27.5,.45,5],[28.7,.4,1],[29.75,.45,11],[30.45,.3,-5],[31.0,.4,1],[33.5,.4,-3]])(t);
   const q=washS(t,at,p);p.armN=q.N;p.armF=q.F;
   if(L2>.004){const sn=trk(0,[[29.7,.5,1,.88],[30.75,.5,0]])(t),tw=8*sin(cl((t-28.1)/1.1)*2*Math.PI),a0=[...ikd(stu,p,'N','nWash',q.N.w),q.N.h-23.2],b0=[...ikd(stu,p,'F','fWash',q.F.w),q.F.h-23.2],mx=(A,B,u)=>A.map((v,i)=>mix(v,B[i],u));
     if(dn<.004){p.armN=arc(stu,'N',L2,a0,mx([88,-34,-40+tw],[68,-70,-52],sn),'nWash','nBack',.3);p.armF=arc(stu,'F',L2,b0,[86,-42,-46-tw],'fWash','fPalm',.3);}
     else{p.armN=arc(stu,'N',dn,[88,-34,-40+tw],[102+breath(t),82,80],'nBack','nBack');p.armF=arc(stu,'F',dn,[86,-42,-46-tw],[84,80,80],'fPalm','fRelax',.45);}
     p.armN.late=sn>.2;}
   p.face.gaze=looks([[17,.85,.9],[27.45,1,.3],[28.1,.9,.45],[28.6,1,.2],[29.7,.9,.7],[30.55,1,.1],[31.3,1,.15],[33.65,1,-.05]])(t);p.face.lid=wet(t,[27.1,28.5,30.5,31.9,33.6],trk(.36,[[27.3,.3,.12],[29.85,.25,.6],[30.4,.15,0],[31.2,.4,.12]])(t));p.face.worry=trk(.8,[[28.0,.5,.35],[30.4,.25,0],[33.6,.4,.5]])(t);p.face.brow=trk(.2,[[27.5,.4,.5],[30.4,.2,1.05],[31.2,.5,.4],[33.6,.3,.8]])(t);p.face.smile=trk(-.6,[[28.0,.5,-.25],[30.42,.3,.45],[33.6,.5,-.2]])(t);return[p,at];}
-const GOBACK=walk(stu,0,[['N',31.45,-165],['F',31.9,-165]],.4,true),lift=trk(0,[[27.0,.95,1,.9]]);
-// how fast he rubs: a careful start, then properly
-const rub=trk(0,[[17.0,.4,.5],[17.55,.15,.12],[17.95,.35,1.9],[26.95,.3,0]]),PH=(()=>{const a=[0];for(let i=1;i<48*12;i++)a.push(a[i-1]+Math.max(0,rub(16.4+i/48))/48);return t=>{const x=cl((t-16.4)*48,0,a.length-2),i=Math.floor(x);return mix(a[i],a[i+1],x-i);};})();
-// palms together: into the water, up to rub, in again. the near wrist leads
-function washS(t,at,p){const m=cl(rub(t)/1.5),r=sin(PH(t)*2*Math.PI)*m,dp=trk(1,[[17.75,.4,0],[18.5,.4,1],[26.0,.1,.3],[26.75,.3,1]])(t),b=inv('student',at,BAS[0]+44,BAS[1]-4),a=22-6*dp,up=cl(lift(t)/.42);return wash(stu,p,{x:b[0]-112*cos(a*S.R)-10*up,y:b[1]-112*sin(a*S.R)-34+46*dp-70*up,a:a-4*up,r:r*(1-.5*dp),tw:.8*sin(t*2.3)*m,amp:17});}
+const GOBACK=walk(stu,0,[['N',31.45,-165],['F',31.9,-165]],.4,true),lift=trk(0,[[27.08,.9,1,.9]]);
+// hard and fast, because somebody is watching: between the fingers, down, the backs, down, between the fingers again, and out
+const rub=trk(0,[[17.26,.16,2.5],[17.93,.1,.5],[18.28,.14,3.0],[26.72,.12,.3],[26.9,.2,0]]),PH=(()=>{const a=[0];for(let i=1;i<48*12;i++)a.push(a[i-1]+Math.max(0,rub(16.4+i/48))/48);return t=>{const x=cl((t-16.4)*48,0,a.length-2),i=Math.floor(x);return mix(a[i],a[i+1],x-i);};})();
+const deep=trk(0,[[16.34,.4,1,.92],[17.12,.34,0,.88],[17.86,.28,1,.94],[18.16,.26,0,.88],[26.66,.28,1,.94],[27.04,.46,0,.92]]);
+// two people's worth of nerves in one pair of hands: the hold changes only while they are under the water
+const kindS=t=>t<17.15?'palm':t<18.13?'lace':t<20?'over':t<26.95?'lace':'palm';
+function washS(t,at,p){const k=kindS(t),m=1.12*cl(rub(t)/2),d=cl(deep(t),0,1.05),up=1-d,b=inv('student',at,BAS[0]+24,BAS[1]-4),q=scrub(k,PH(t)-.1,m),A_=16+11*d,L=cl(lift(t)/.42),sw=sin(t*9)*d,fold=k==='palm'?30:k==='lace'?44:26;
+  const n=q.n.map((w,i)=>w*(i===0&&k==='lace'?1.5:1)*up+[-8+9*sw,-6-5*sw,-5+4*sw][i]*d),SL=slip(k,d,sw),f=q.f.map((w,i)=>w*up+SL[i]),sp=(g,s_)=>g&&g.map((z,i)=>z&&[z[0]*up+(s_>0?(i===4?fold:k==='lace'?[26,12,4,0][i]:0)*sm(d,.35,.9):0),z[1]*up,z[2]*up]);
+  const g=grip(k,{x:b[0]-mix(118,72,d)-10*L,y:b[1]-mix(k==='over'?134:k==='lace'?122:104,k==='over'?-88:-122,d)-60*L,a:A_-3*L,n,f,fn:sp(q.fn,1),ff:sp(q.ff,-1),fl:q.fl});if(d>.7)g.F.apart=1;return g;}
 // ------------------------------------------------------------------ the queue
 const qP=(i,t)=>{const s=i*2.7,a=A.live;const w=u=>.6*sin(u*.8+s)+.4*sin(u*1.37+s*3);const p={x:16*w(t),chest:1.4*w(t-.3),head:2*w(t*1.1-.6),arm:4*w(t-.5),sh:2*sin(t*1.6+s),face:{lid:0,gaze:[1,.1]}};
   if(i===2){p.head+=trk(0,[[6.1,.5,-5],[7.8,.4,4],[12.8,.4,-4],[14.4,.4,2],[15.45,.25,-9],[16.3,.5,-2]])(t);p.chest+=trk(0,[[15.45,.25,-4],[16.4,.5,0]])(t);p.face.gaze=looks([[0,1,.1],[6,.9,-.3],[7.8,1,.1],[12.8,1,-.1],[14.6,1,.1],[15.9,.1,.9],[16.6,1,.1]])(t);p.face.lid=blink(t,[1.7,4.4,7.7,10.1,12.7,14.5,15.85]);p.arm+=trk(0,[[15.8,.4,-9],[16.8,.5,0]])(t);}
@@ -99,13 +108,17 @@ function stool(c){const T=ROOM.tint,x=BAS[0],W1=T('#8a5d3b'),W2=T('#64422b'),W3=
 const wob=t=>t<16.6?.18+.3*sin(cl((t-3.3)/1.6)*Math.PI):.85-.65*sm(t,27.4,29.4);
 // rings on the water, from where the fingers go in
 function rings(c,t){const pk=[3.55,4.55,11.15].reduce((a,k)=>Math.max(a,t>k?1-sm(t,k+.2,k+1.3):0),0),A_=t>16.5?.25+.6*cl(rub(t)/1.4)*(1-sm(t,27.0,27.5))-.25*sm(t,28.4,30):pk*.7;if(A_<.03)return;const x0=BAS[0]+(t>16.5?0:-48);c.save();c.beginPath();c.ellipse(BAS[0],BAS[1]+8,99,16.2,0,0,7);c.clip();c.strokeStyle='#f4fcfa';for(let i=0;i<4;i++){const T=1.05,u=((t+i*T/4)%T)/T,a=(1-u)*A_;if(a<.03)continue;c.lineWidth=1.5*(1-.5*u);c.globalAlpha=a;c.beginPath();c.ellipse(x0,BAS[1]+9,14+80*u,3+13*u,0,0,7);c.stroke();}c.restore();}
+// the water climbs for a moment where the hands go in
+const HUMP=t=>[16.62,17.15,18.15,26.95].reduce((m,q)=>m+11*Math.exp(-(((t-q)/(t<q?.07:.10))**2)),0);
 // whatever is below the water line is seen through the water
-function under(c,t){c.save();c.beginPath();c.ellipse(BAS[0],BAS[1]+8.2,98,15.6,0,0,7);c.clip();const y=BAS[1]+10,P=[[BAS[0]-110,y+30]];for(let i=0;i<=44;i++){const x=BAS[0]-110+i*5;P.push([x,y+.8*sin(x*.16+t*3)+.5*sin(x*.31-t*4.1)]);}P.push([BAS[0]+110,y+30]);c.globalAlpha=.66;poly(c,P,'#bfe0d6');c.restore();}
+function under(c,t){c.save();c.beginPath();c.ellipse(BAS[0],BAS[1]+8.2,98,15.6,0,0,7);c.rect(BAS[0]-10,BAS[1]-4,96,14);c.clip();const y=BAS[1]+10,P=[[BAS[0]-110,y+30]];for(let i=0;i<=44;i++){const x=BAS[0]-110+i*5;P.push([x,y-HUMP(t)*Math.exp(-(((x-BAS[0]-36)/44)**2))+.8*sin(x*.16+t*3)+.5*sin(x*.31-t*4.1)]);}P.push([BAS[0]+110,y+30]);c.globalAlpha=.66;poly(c,P,'#bfe0d6');c.restore();}
 const dropAt=(c,x,y,k,b=.5)=>{c.fillStyle='#d9efe9';c.strokeStyle='#5f8a86';c.lineWidth=.5;c.beginPath();c.ellipse(x,y,(1.7+.8*b)*k,(2+.9*b)*k*1.15,0,0,7);c.fill();c.stroke();};
-function drops(c,t){const m=cl(rub(t)/1.5);
+function drops(c,t){const m=cl(rub(t)/2);
   if(t>16.55&&t<27.05&&(m>.1||t<17.0)){const k0=t<17.0?1:m;for(let i=0;i<8;i++){const T=.42+.03*(i%3),k=Math.floor((t+i*.09)/T),u=((t+i*.09)%T)/T,a=sin((k*37+i*91)*12.9),b=sin((k*17+i*53)*78.2)*.5+.5,v=t<17.0?1.4:1;if(b>k0+.05)continue;const x=BAS[0]+a*40+a*60*u*T,y=BAS[1]-4-(60+50*b)*v*u*T+300*(u*T)**2;if(y<BAS[1]+6)dropAt(c,x,y,1-.45*u,b);}}
-  // off his fingertips, back into the bowl
-  if(t>27.2&&t<29.6){const at={x:stX(t),y:965,s:sz(965),dir:-1};for(const [i,[k,t0]]of[['N',27.42],['F',27.5],['N',27.62],['F',27.78],['N',27.95],['F',28.2],['N',28.45],['F',28.95]].entries()){const u=(t-t0)/.36;if(u<0||u>1)continue;const A_=stu.arm[k],h=k==='N'?[850,735]:[1130,730],q=spot('student',at)(A_.hand(...h)),y=q[1]+3+(BAS[1]+6-q[1])*u*u,x=cl(q[0],BAS[0]-90,BAS[0]+92);if(Math.abs(q[0]-x)<30)dropAt(c,x,y,1,.4);}}}
+  // off the lowest point of each hand, wherever that is just then, straight back into the bowl
+  if(t>27.2&&t<29.6)for(const [k,t0]of DRIP7){const u=(t-t0)/.34;if(u<-.35||u>1)continue;const q=lowest(k,t0),y1=BAS[1]+6;if(!q||Math.abs(q[0]-BAS[0])>88||q[1]>y1-8)continue;if(u<0){const w=lowest(k,t);if(w)dropAt(c,w[0],w[1]+1,.55*(1+u/.35),.2);continue;}dropAt(c,q[0],mix(q[1]+2,y1,u*u),1,.35);}}
+const DRIP7=[['N',27.34],['F',27.38],['N',27.50],['F',27.56],['N',27.74],['F',27.86],['N',28.10],['F',28.30],['N',28.72]],LOW={};
+function lowest(k,t0){const id=k+t0.toFixed(3);if(id in LOW)return LOW[id];const [p,at]=stuP(t0);live(V,'student',p,t0,.4);stu.set(null,spot('student',at),at.s);stu.pose(p);flex(stu,p);const A_=stu.arm[k],v=A_.v,ax=v.W[0]-v.E[0],ay=v.W[1]-v.E[1],T=spot('student',at);let b=null;for(const Q of stu.D.parts[v.parts[0][0]].sil)for(const z of Q){if((z[0]-v.W[0])*ax+(z[1]-v.W[1])*ay<0)continue;const w=T(A_.fn(z[0],z[1]));if(!b||w[1]>b[1])b=w;}return LOW[id]=b;}
 // the smell: thin flat ribbons off the water, drifting to whoever isn't used to it
 function fumes(c,t){for(let i=0;i<5;i++){const T=5.2,u=((t+i*T/5)%T)/T,x0=BAS[0]-90+i*42,dir=i<3?-1:-.35,P=[],Q=[];for(let k=0;k<=14;k++){const v=k/14,g=v*.42,y=BAS[1]-8-(u*230+g*170),x=x0+dir*(u*170+g*120)+16*sin(v*6+t*1.5+i*2)*(.3+u),w=(1-Math.abs(v*2-1))*(5+9*u);P.push([x-w,y]);Q.push([x+w,y]);}c.fillStyle='rgba(222,236,180,'+(.46*Math.min(1,u*5)*(1-u))+')';poly(c,P.concat(Q.reverse()),c.fillStyle);}}
 function motes(c,t,f){for(let i=0;i<22;i++){const s=(i*.618)%1,x=140+((s*1700+t*(5+6*s)+16*sin(t*.4+i))%1700),y=300+(((i*.377)%1)*600+16*sin(t*.5+i*2)-t*(2+s*3)+6000)%600;c.fillStyle='rgba(255,246,214,'+(.22+.16*sin(t*.7+i*3))+')';c.beginPath();c.arc(x,y,1+s*1.2,0,7);c.fill();}}
@@ -125,8 +138,8 @@ function world(c,t){const n=shot(t);ROOM.layer(c,'room');ROOM.sun(c,t,.9);beams(
   stool(c);oval(c,BAS[0]+4,BAS[1]+68,92,9,'rgba(40,24,14,.35)');K.basinBack(c,BAS[0],BAS[1],BS,0,wob(t),t,BO);
   rings(c,t);
   // hands on the rim and in the water go between the back of the bowl and the front
-  const arms=(k,ks,x0,x1,y0)=>{const [B,p,at]=P[k];c.save();const m=c.getTransform(),X=v=>(Math.round(v*m.a+m.e)-m.e)/m.a,Y_=v=>(Math.round(v*m.d+m.f)-m.f)/m.d;c.beginPath();c.rect(X(x0),Y_(y0),X(x1)-X(x0),Y_(BAS[1]+30)-Y_(y0));c.clip();B.set(c,spot(k,at),at.s);B.pose(p);for(const a of ks){const A_=B.arm[a];for(const [nm,how]of A_.v.parts)B.part(nm,how==='hand'?A_.hand:A_.fn);}c.restore();};
-  arms('semm',['F'],BAS[0]-170,BAS[0]-97,BAS[1]-34);arms('semm',['N'],BAS[0]-170,BAS[0]+60,BAS[1]-34);if(washing(t)&&t<28.2)arms('student',['F','N'],BAS[0]-130,BAS[0]+118,BAS[1]-40);under(c,t);drops(c,t);K.basinFront(c,BAS[0],BAS[1],BS,0,BO);fumes(c,t);motes(c,t);}
+  const arms=(k,ks,x0,x1,y0,oval_)=>{const [B,p,at]=P[k];c.save();const m=c.getTransform(),X=v=>(Math.round(v*m.a+m.e)-m.e)/m.a,Y_=v=>(Math.round(v*m.d+m.f)-m.f)/m.d;c.beginPath();c.rect(X(x0),Y_(y0),X(x1)-X(x0),Y_(BAS[1]+30)-Y_(y0));c.clip();if(oval_){c.beginPath();c.ellipse(BAS[0],BAS[1],129,30,0,0,7);c.clip();}B.set(c,spot(k,at),at.s);B.pose(p);flex(B,p);for(const a of ks){const A_=B.arm[a];for(const [nm,how]of A_.v.parts)B.part(nm,how==='hand'?A_.hand:A_.fn);if(a==='N')laced(B,p);}c.restore();};
+  arms('semm',['F'],BAS[0]-170,BAS[0]-97,BAS[1]-34);if(P.semm[1].over)arms('semm',['N'],BAS[0]-170,BAS[0]+60,BAS[1]-34);if(washing(t)&&t<27.6){arms('student',['F'],BAS[0]-130,BAS[0]+130,BAS[1]-40,1);arms('student',['N'],BAS[0]-130,BAS[0]+160,BAS[1]-40);}under(c,t);drops(c,t);K.basinFront(c,BAS[0],BAS[1],BS,0,BO);fumes(c,t);motes(c,t);}
 // ------------------------------------------------------------------ the other wall, where there is a door again
 const DS=.6,DX=650,DY=292,openT=trk(0,[[35.45,1.0,1,.80]]);
 function pod(c,t){const O=openT(t),f=q=>[DX+(q[0]-812)*DS,DY+(q[1]-76)*DS];oval(c,DX+165,DY+576,205,14,'rgba(40,24,14,.35)');

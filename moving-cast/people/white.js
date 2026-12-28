@@ -1,10 +1,10 @@
 // The Reverend Henry Whitehead, traced from masters/ep2/people/white.png and its pose sheets.
-// armN: down. armF: down | knock (fist up) | list (holds the paper) | hanky (over his nose) | low (hanky in his hand, lowered). p.scarf: winter scarf
+// armN: down. armF: down | knock (fist up) | list (holds the paper) | hanky (over his nose) | low (hanky in his hand, lowered) | hank (hanky in his hand, any bend). p.scarf: winter scarf
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[480,640],SF=[842,640];
 return {art:'white',J:{hip:[650,1100],top:600,neck:[668,520],neckY:[560,480],hipN:[562,1110],hipF:[742,1110],knee:[740,1400],ank:[736,1600],toe:[900,1680],heel:[684,1670],
   legs:{N:{hip:[562,1110],knee:[556,1420],ank:[548,1640],toes:0},F:{hip:[742,1110],knee:[740,1400],ank:[736,1606],toes:0}},SN,SF},
-  arms:{armN:{E:[418,850],W:[436,1075],hand:85,ew:44,sew:[-40,110],parts:[['armN']]},armF:{E:[888,850],W:[922,1048],hand:80,ew:38,sew:[-40,90],parts:[['armF']]},
-    count:{E:[930,810],W:[1040,610],hand:-70,ew:44,sew:[-40,90],parts:[['armFq']]},knock:{E:[930,810],W:[1040,610],hand:-70,ew:44,sew:[-40,90],parts:[['armFk']]},list:{E:[905,850],W:[1000,770],ew:44,sew:[-40,90],parts:[['armFl']]},low:{E:[930,870],W:[1020,770],hand:-60,ew:44,sew:[-40,90],parts:[['armFd']]},hanky:{E:[940,790],W:[850,570],hand:-130,ew:44,sew:[-40,90],parts:[['armFh']]}},
+  arms:{armN:{E:[418,850],W:[436,1075],hand:85,ew:44,sew:[-40,110],parts:[['armN']]},armF:{E:[888,850],W:[922,1048],hand:80,ew:38,sew:[-40,90],pad:[40,'#28282d'],parts:[['armF']]},
+    count:{E:[930,810],W:[1040,610],hand:-70,ew:44,sew:[-40,90],parts:[['armFq']]},knock:{E:[930,810],W:[1040,610],hand:-70,ew:44,sew:[-40,90],parts:[['armFk']]},list:{E:[905,850],W:[1000,770],ew:44,sew:[-40,90],parts:[['armFl']]},low:{E:[930,870],W:[1020,770],hand:-60,ew:44,sew:[-40,90],parts:[['armFd']]},hank:{E:[888,850],W:[922,1048],hand:80,ew:38,sew:[-40,90],pad:[40,'#28282d'],parts:[['armFw']]},hanky:{E:[940,790],W:[850,570],hand:-130,ew:44,sew:[-40,90],parts:[['armFh']]}},
   draw(S,p){const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
     const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,960,1390);return[b[0]+u*u*(cs*k*24),b[1]-u*u*(Math.abs(cs*k)*6+cy*10)];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1100,1230);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};

@@ -11,25 +11,54 @@ function spanner(c,x,y,a,s=1){c.save();c.translate(x,y);c.rotate(a*S.R);c.scale(
 const KW=LS.K*.85,AX=68.8;           // the handle, held: eye at a, pointing along f
 const hW=(a,f)=>(x,y)=>{const v=rot([x,y],[1580,478],f-AX,[0,0]);return[a[0]+v[0]*KW,a[1]+v[1]*KW];};
 function iron(c,a,f){PUMP.set(c,q=>q,KW);PUMP.part('handle',hW(a,f));}
-const on=(a,f,s)=>hW(a,f)(...[[1586,505],[1604,520],[1608,560],[1612,600],[1621,640],[1636,670]].reduce((m,q,i,A)=>{const u=s*(A.length-1);return i===Math.floor(u)?[mix(q[0],(A[i+1]||q)[0],u-i),mix(q[1],(A[i+1]||q)[1],u-i)]:m;},[1636,670]));
-const SA=trk(17,[[1.0,.5,21],[2.4,.4,24],[4.2,.5,27],[6.75,.35,31,.6],[7.35,.3,34,.6],[7.9,.3,37,.6],[8.5,.35,41,.6],[9.15,.45,50,.9]]);
-// where the eye of the handle is, its angle, and where he stands, once it's off
-const T=trk,OX=T(284,[[CL,.40,214,.62],[10.55,.5,208],[11.05,.38,196],[11.86,.45,190]]),HY=T(BOLT[1],[[CL,.40,1078,.55],[10.15,.5,1050],[11.05,.38,1064],[11.86,.5,1044]]),HF=T(AX,[[CL,.45,24,.6],[10.3,.6,32],[11.05,.38,20],[11.86,.45,40]]),S2=.44,DX=T(3196,[[CL+.05,.4,3222],[10.62,.5,3190],[11.1,.4,3238],[11.32,.5,3240],[11.86,.45,3336]]);
-const held=t=>{const n=shot(t),w=sin(t*1.5),q=sin(t*7.3)*.6;if(n<=3)return{a:[DX(t)-OX(t)+(t>12?3*w:0),HY(t)+(t>10.4?2*q:0)+T(0,[[12.6,2.2,10],[16.4,.5,-4],[17,1,8]])(t)],f:HF(t)+(t>12?1.2*w:0),x:DX(t)};const x=3398;return{a:[x-194+3*w,1042+T(0,[[24.5,2.5,12],[27.2,.4,-4],[28,2.4,10]])(t)+q],f:39+1.5*w,x};};
-function desP(t){const p=P('desl',t),n=shot(t);if(t<CL){const a=SA(t),e=[BOLT[0]+cos(a*S.R)*212,BOLT[1]+sin(a*S.R)*212],e2=[BOLT[0]+cos(a*S.R)*136,BOLT[1]+sin(a*S.R)*136],ps=T(0,[[1.0,.4,1],[1.5,.4,.3],[2.4,.4,1],[3.0,.5,.4],[4.2,.4,1],[5,.5,.4],[6.7,.3,1],[7.55,.3,.55],[7.9,.3,1],[8.3,.3,.7],[8.5,.3,1],[9.1,.2,1.3]])(t);
-    const at=AT('desl',3196,PV-6,-1);p.hip=5+5*ps;p.chest=14+15*ps+.8*sin(t*13)*ps;p.y=10+22*ps;p.x=10*ps;p.head=2+6*ps+(t>7.5&&t<9?-10:0)*sm(t,7.45,7.7)*(1-sm(t,8.85,9.1));p.sh=8*ps;const g=(q,o)=>{const h=S.inv('desl',at,q[0],q[1]);return[h[0]-52+o[0],h[1]-62+o[1]];};
-    p.armF={v:'kettle',w:g(e2,[0,0]),h:-6,over:1};p.ket={off:1};p.armN={v:'fistN',w:g(e,[0,0]),h:-6,late:1};p.face.gaze=look([[0,.8,.5],[7.5,.95,-.15],[8.75,.8,.6]])(t);p.face.worry=.3+.5*ps;p.face.lid=Math.max(p.face.lid,.35*ps*(t<7.4||t>9?1:.4));p.face.smile=T(.1,[[7.5,.3,.8],[9,.3,0]])(t);p.face.brow=T(0,[[7.5,.3,.6],[9,.2,-.2]])(t);if(t<7.5||t>8.95)p.face.open=Math.max(p.face.open,4*ps*0);return p;}
-  const h=held(t),at=AT('desl',h.x,n<=3?PV+T(0,[[CL,.5,10]])(t):PV+4,-1),sag=T(0,[[CL,.3,1,.55],[10.55,.5,.5],[11.05,.35,.9],[11.32,.5,.4],[11.86,.5,.8]])(t),g=(q,o)=>{const k=S.inv('desl',at,q[0],q[1]);return[k[0]+o[0],k[1]+o[1]];};const cu=sm(t,CL,CL+.22);
-  p.hip=3+4*sag;p.chest=4+10*sag+1.2*sin(t*1.5);p.y=8+34*sag;p.head=-2+4*sag+T(0,[[12.12,.4,-4],[14.9,.5,3],[16.6,.4,-3]])(t);p.sh=-6*sag;
-  p.armF={v:'kettle',w:g(on(h.a,h.f,.10),[-50,-58]),h:h.f-62,over:1};p.ket={off:1};p.armN={v:'fistN',w:g(on(h.a,h.f,S2),[-46,-54]),h:h.f-70,late:1};
-  p.face.gaze=n<=3?look([[CL,.7,.9],[10.55,.95,.2],[11.1,.6,.8],[11.35,-.9,0],[11.95,.95,.0],[14.0,.9,.1],[15.0,.95,.5]])(t):look([[17.9,.95,0],[23,.95,0],[25.5,.6,.9],[26.4,.95,0]])(t);p.face.brow=T(.9,[[10.5,.4,.3],[11.3,.3,.7],[12.1,.4,.5]])(t);p.face.worry=T(.7,[[12.1,.4,.6],[14.4,.5,1]])(t);p.face.smile=T(-.2,[[12.1,.4,.35],[14.4,.4,0]])(t);p.face.lid=Math.max(p.face.lid,t<10?.0:0);
-  if(n<=3&&t<12){const k=Math.abs(DX(t+.05)-DX(t-.05))>1.2?1:0;const st=(t*5.2)%1,ft=Math.floor(t*5.2)%2;if(k){const L_=p.legs[ft?'F':'N'];L_.y-=16*sin(Math.PI*st);L_.a=6*sin(Math.PI*st);}}
+// a place on the iron handle, s 0 (by the eye) .. 1 (where the hook turns up), measured from the eye when it lies at f degrees
+const off=(s,f)=>{const A=[[1586,505],[1604,520],[1608,560],[1612,600],[1621,640],[1636,670]],u=cl(s)*(A.length-1),i=Math.min(A.length-2,Math.floor(u)),q=[mix(A[i][0],A[i+1][0],u-i),mix(A[i][1],A[i+1][1],u-i)],v=rot(q,[1580,478],f-AX,[0,0]);return[v[0]*KW,v[1]*KW];};
+des.cfg={...des.cfg,arms:{...des.cfg.arms,openN:{E:[444,844],W:[566,936],hand:30,ew:34,sew:[-30,60],parts:[['armOpN']]}}};
+const T=trk,SF=.46,SN=.85,LETGO=CL+.125,LANDS=CL+.42,GRAB=CL+.44;        // his far hand never leaves its place on the iron. the near one drops the spanner and comes under it
+// the spanner: three hard pulls, each one moves it a little, and on the last it gives
+const SA=trk(17,[[1.0,.5,21],[2.4,.4,24],[4.2,.5,27],[6.75,.35,29,.6],[7.62,.42,33,.9],[8.42,.46,38,.9],[9.12,.62,44,.95],[CL,.08,50,.9],[CL+.045,.2,24,.9]]);
+const heave=t=>t<7?T(.45,[[1.0,.4,.95],[1.5,.4,.5],[2.4,.4,.95],[3.0,.5,.5]])(t):T(.4,[[7.58,.30,1.15,.8],[8.06,.3,.5],[8.38,.32,1.35,.8],[8.88,.26,.7],[9.10,.42,1.65,.95]])(t);
+// where his feet are: [when, how long, where to]
+const STEP={F:[3126,[9.70,.15,3104],[10.62,.2,3140],[11.12,.2,3204],[11.64,.2,3337]],N:[3262,[10.36,.2,3236],[10.90,.2,3286],[11.42,.2,3408]]};
+const footAt=(k,t)=>{const [x0,...Q]=STEP[k];let x=x0,l=0;for(const [t0,d,x1]of Q){const u=cl((t-t0)/d);if(u<=0)break;l=u<1?sin(Math.PI*u):0;x=mix(x,x1,u*u*(3-2*u));}return[x,l];};
+const BX=T(3194,[[CL,.3,3178,.8],[10.2,.5,3190],[10.80,.42,3228],[11.14,.36,3262],[11.44,.44,3372,.95]]);
+const plant=(p,at,t)=>{for(const [k,ax]of[['F',626],['N',459]]){const [x,l]=footAt(k,t);p.legs[k]={x:545+(at.x-x)/at.s,y:1735-15*l-(at.y-at.y0)/at.s,a:k==='N'?5*l:6*l};}};
+// the iron, once it is off: where his far hand has it and how it lies
+const HG=t=>{if(t>=C[4])return[3420-90+1.2*sin(t*1.5),1188+1.6*sin(t*1.5-.5)];const x=BX(t);return[mix(BOLT[0]+off(SF,AX)[0],x,T(0,[[CL,.55,1,.9]])(t))+T(0,[[CL,.5,-92],[10.62,.4,-108],[11.08,.4,-80],[11.62,.5,-90]])(t),T(BOLT[1]+off(SF,AX)[1],[[CL+.01,.27,1232,.66],[10.12,.40,1190,.7],[10.60,.34,1200,.8],[10.98,.34,1174,.7],[11.48,.45,1190]])(t)+(t>12?1.6*sin(t*1.5-.5):0)];},
+  HF=t=>t>=C[4]?8+.8*sin(t*1.5):T(AX,[[CL+.02,.2,77,.8],[CL+.15,.42,-7,.7],[10.14,.4,9,.8],[10.60,.36,2],[11.0,.36,-3],[11.50,.45,8]])(t)+(t>12?.8*sin(t*1.5):0);
+const held=t=>{const g=HG(t),f=HF(t),o=off(SF,f);return{a:[g[0]-o[0],g[1]-o[1]],f,x:t>=C[4]?3420:BX(t)};};
+// hands: where the thing he holds goes through each closed hand, from the wrist
+const inF=(p,at,q,h)=>{const w=S.inv('desl',at,q[0],q[1]),o=rot([54,-34],[0,0],h);p.armF={v:'hold',w:[w[0]-o[0],w[1]-o[1]],h,over:1};},
+  inN=(p,at,q,h,v='fistN')=>{const w=S.inv('desl',at,q[0],q[1]),o=rot([47,38],[0,0],h);p.armN={v,w:[w[0]-o[0],w[1]-o[1]],h,late:1};};
+const spEnd=(o,a)=>[o[0]+cos(a*S.R)*188,o[1]+sin(a*S.R)*188];
+// the spanner's jaw: on the bolt; it slips off as the nut goes; then it drops from his hand and lands when we hear it
+const HN0=t=>{const e=spEnd(BOLT,SA(CL)),u=cl((t-CL)/(LETGO-CL));return[e[0]+10*u,e[1]+31*u*u+20*u];};
+const spanAt=t=>{if(t<CL)return{x:BOLT[0],y:BOLT[1],a:SA(t)};const pull=t=>{const h=HN0(t),a=SA(t);return{x:h[0]-188*cos(a*S.R),y:h[1]-188*sin(a*S.R),a};};if(t<LETGO)return pull(t);const q=pull(LETGO),u=cl((t-LETGO)/(LANDS-LETGO));return{x:mix(q.x,3022,u),y:mix(q.y,1572,.35*u+.65*u*u),a:mix(q.a,4,sm(u,0,1))};};
+function desP(t){const p=P('desl',t),n=shot(t),h0=t<CL,h=h0?null:held(t),E=h0?heave(t):0;
+  const at=AT('desl',h0?3194:h.x,PV,-1);at.y0=PV;if(t<C[4]){at.y=PV+T(-6,[[CL,.5,4]])(t);at.y0=at.y;plant(p,at,t);}else at.y=PV+4;
+  p.at=at;p.ket={off:1};
+  if(h0){p.hip=4+7*E;p.chest=11+16*E+(t>9.2?.7*sin(t*34)*sm(t,9.2,9.4):0);p.y=5+44*E;p.x=8+8*E;p.sh=6+7*E;p.head=0+5*E+T(0,[[7.5,.3,-9],[8.95,.3,3]])(t);
+    const a=SA(t),e=spEnd(BOLT,a),g=off(SF,AX);inF(p,at,[BOLT[0]+g[0],BOLT[1]+g[1]],90-AX);inN(p,at,e,-a-6);
+    p.face.gaze=look([[0,.8,.5],[7.5,.95,-.15],[8.95,.8,.6]])(t);p.face.worry=.3+.4*E;p.face.lid=Math.max(p.face.lid,t>9.05?.75*sm(t,9.08,9.35):.35*E*(t<7.4?1:.5));p.face.smile=T(.1,[[7.5,.3,.8],[9,.3,-.3]])(t);p.face.brow=T(0,[[7.5,.3,.6],[9,.2,-.5]])(t);return p;}
+  p.tuck=t>CL+.1;
+  // the weight comes on: knees go, shoulders go, then he gets his back into it and leans away from it
+  const w=t<C[4]?T(1.75,[[CL,.24,2.1,.6],[10.14,.42,.7,.7],[10.58,.34,1.5,.8],[10.96,.34,.55,.7],[11.62,.45,.7]])(t):.7,lean=t<C[4]?T(37,[[CL,.26,42,.6],[10.14,.44,-3,.75],[10.58,.36,17,.8],[10.96,.36,-7,.7],[11.62,.5,-3]])(t):-3;
+  p.hip=T(14,[[10.1,.5,-2]])(t);p.chest=lean+.8*sin(t*1.5);p.y=8+40*w+(t>12?2*sin(t*1.5):0);p.x=T(18,[[10.1,.5,0]])(t);p.sh=T(15,[[CL,.22,-20,.6],[10.5,.5,-13]])(t);
+  p.head=T(8,[[CL,.3,14],[10.14,.4,2],[10.60,.32,8],[10.98,.32,-3],[11.62,.4,0],[12.12,.4,-1],[14.9,.5,4],[16.6,.4,0]])(t);
+  const gf=[h.a[0]+off(SF,h.f)[0],h.a[1]+off(SF,h.f)[1]],gn=[h.a[0]+off(SN,h.f)[0],h.a[1]+off(SN,h.f)[1]];inF(p,at,gf,90-h.f);
+  const sp=spanAt(Math.min(t,LETGO)),e=spEnd([sp.x,sp.y],sp.a),hn=-h.f-6;
+  if(t<LETGO)inN(p,at,e,-sp.a-6);else if(t<GRAB){const u=sm(t,LETGO,GRAB);inN(p,at,e,-sp.a-6);const w0=p.armN.w;inN(p,at,gn,hn);const w1=p.armN.w;p.armN={v:'openN',w:[mix(w0[0],w1[0],u)-26*sin(Math.PI*u),mix(w0[1],w1[1],u)-20*sin(Math.PI*u)],h:mix(-8,38,u),late:1};}else inN(p,at,gn,hn);
+  p.face.gaze=n<=3?look([[CL,.7,.9],[10.36,.95,-.1],[10.58,.95,.8],[11.0,-.95,.05],[11.52,.95,.1],[12.0,.95,.0],[14.0,.9,.1],[15.0,.95,.5]])(t):look([[17.9,.95,0],[23,.95,0],[25.5,.6,.9],[26.4,.95,0]])(t);p.face.brow=T(1.2,[[10.2,.3,.2],[10.62,.3,.5],[11.05,.3,.9],[11.7,.3,.3],[12.1,.4,.5]])(t);p.face.worry=T(.7,[[12.1,.4,.6],[14.4,.5,1]])(t);p.face.smile=T(-.4,[[12.1,.4,.35],[14.4,.4,0]])(t);p.face.lid=Math.max(p.face.lid,t<11?T(0,[[10.06,.08,.9],[10.34,.2,0]])(t):0);
+  if(t<11)p.face.open=Math.max(p.face.open,T(0,[[CL+.02,.12,17,.9],[10.0,.2,0]])(t));
   return p;}
-function desAll(c,t){const p=desP(t),h=t<CL?null:held(t),n=shot(t),at=AT('desl',h?h.x:3196,h?(n<=3?PV+T(0,[[CL,.5,10]])(t):PV+4):PV-6,-1);
-  des.onTop=null;des.mid=()=>{const TT=des.T,s=des.s;if(h)iron(c,h.a,h.f);else spanner(c,...BOLT,SA(t));des.set(c,TT,s);};
-  PE(c,'desl',p,at);}
+function desAll(c,t){const p=desP(t),h=t<CL?null:held(t),sp=spanAt(t);
+  des.onTop=null;des.mid=()=>{const TT=des.T,s=des.s;if(h)iron(c,h.a,h.f);if(t<LETGO)spanner(c,sp.x,sp.y,sp.a);des.set(c,TT,s);};
+  des.mid2=t>=LETGO&&t<LETGO+.09?()=>{const TT=des.T,s=des.s;spanner(c,sp.x,sp.y,sp.a,.98);des.set(c,TT,s);}:null;
+  PE(c,'desl',p,p.at);}
 // what he is holding goes in front of his body and behind his fists: drawn just before his far arm
-{const arms=des.arms;des.arms=function(k,front){if(k==='F'&&!front&&des.mid){const m=des.mid;des.mid=null;m();}return arms.call(this,k,front);};}
+// the far sleeve lies on the shirt: no gap at the armpit, and its fold line starts softly
+{const part=des.part;des.part=function(n,W){if(n!=='sleeveF'||!(this.p||{}).tuck)return part.call(this,n,W);this.poly([[612,664],[648,650],[676,852],[640,846]],W,'#75818b');part.call(this,n,W);this.poly([[634,632],[656,640],[668,742],[657,752],[642,742]],W,'#75818b');};}
+{const arms=des.arms;des.arms=function(k,front){if(k==='F'&&!front&&des.mid){const m=des.mid;des.mid=null;m();}if(k==='N'&&!front&&des.mid2){const m=des.mid2;des.mid2=null;m();}return arms.call(this,k,front);};}
 // ---------------------------------------------------------------- the crowd, and the policeman
 function crowd(c,t){const push=T(0,[[.3,.6,1],[1.7,.5,.4],[3.3,.6,.2],[5.2,.4,1],[6.9,.6,.3]])(t);
   let p=P('widow',t);p.head+=4;p.chest+=3*push;p.face.gaze=[.95,-.05];p.face.worry=.7;PE(c,'widow',p,AT('widow',1452,PV-18));
@@ -55,21 +84,27 @@ function copC(c,t){const p=P('cop',t);p.sweat=t;p.face.smile=T(.1,[[13.7,.4,.45]
 function lizC(c,t,hand){if(t<13.2)return;const p=P('liz',t);const g=go('liz',p,t,{t0:13.3,from:760,dt:.235,step:235,lean:3});p.face.worry=.7;p.face.smile=-.05;p.head+=-7*sm(t,15.2,15.9);p.face.gaze=look([[13.4,.95,-.3],[15.6,.8,-.95]])(t);const r=T(0,[[15.72,.42,1,.95]])(t);if(r>.01){const at=AT('liz',LX,LY);const w=S.inv('liz',at,hand[0],hand[1]);liz.pose(p);const w0=liz.arm.F.W.slice(),h=-96;const o=rot([898-896,1118-1044],[0,0],h);p.armF={w:[mix(w0[0],w[0]-o[0],r),mix(w0[1],w[1]-o[1],r)],h:mix(0,h,r),bend:-1,over:1};}PE(c,'liz',p,AT('liz',LX,LY));}
 // ---------------------------------------------------------------- she walks him home
 const sc=(a,b)=>y=>mix(a,b,cl((1560-y)/(1560-1236)));
-const CF={F:[[17.5,2480,1586],[18.32,2345,1548],[19.08,2245,1392],[19.84,2184,1262],[20.5,2172,1240]],N:[[17.2,2510,1590],[17.92,2412,1572],[18.7,2292,1500],[19.46,2208,1296],[20.2,2176,1240]]};
-const LF={F:[[17.3,2262,1590],[17.98,2168,1560],[18.62,2090,1476],[19.26,2036,1294],[19.9,2040,1240]],N:[[17.6,2214,1580],[18.3,2126,1520],[18.94,2060,1392],[19.58,2034,1258],[20.2,2042,1240]]};
-function home(t){const p=P('cop',t),q=P('liz',t);p.sweat=t;const a=L.path('cop',p,t,{...CF,dir:-1,s:sc(.37,.335),lean:9,lift:13}),b=L.path('liz',q,t,{...LF,dir:-1,s:sc(.285,.258),lean:2,lift:13});p.head+=9+2*sin(t*4);p.hip+=2*sin(t*4.1);p.face.lid=.55;p.face.worry=.9;p.face.gaze=[.7,.6];q.face.worry=.7;q.face.gaze=[-.6,-.7];q.head-=3;
+// they set off from where he was leaning, right of the pump, and cross in front of the pump, Snow and Whitehead to number forty
+const CF={F:[[17.70,3020,1540],[18.24,2830,1588],[18.96,2560,1592],[19.70,2305,1588],[20.40,2146,1440],[21.0,2146,1248]],N:[[17.9,2930,1575],[18.60,2695,1592],[19.33,2430,1592],[20.06,2196,1556],[20.72,2146,1330],[21.2,2152,1240]]};
+const LF={F:[[17.65,2770,1592],[18.1,2600,1592],[18.8,2355,1592],[19.48,2116,1560],[20.1,2046,1330],[20.7,2030,1240]],N:[[17.8,2690,1592],[18.45,2480,1592],[19.14,2232,1592],[19.8,2066,1450],[20.42,2032,1262],[20.95,2036,1240]]};
+// their weight never jumps: the hips stay as low as the lower foot needs until it has left the step, then rise smoothly
+const hips=(n,F,o)=>{const memo={},raw=t=>{const k=Math.round(t*96);if(memo[k]===undefined){const q={chest:0},a=L.path(n,q,k/96,{...F,...o}).at;memo[k]=a.y+(L.get(n).J.hip[1]-S.SOLE[n]+q.y)*a.s;}return memo[k];};return(p,at,t)=>{let v=0,w=0;const up=sm(t,19.2,19.5);for(let i=-3;i<=3;i++){let m=-1e9;let f=-1e9;for(let j=-3;j<=3;j++){const r=raw(t+(i+j)/32);m=Math.max(m,r);if(Math.abs(j)<2)f=Math.max(f,r);}m=mix(f+1,m,up);const g=1+cos(i*Math.PI/4);v+=m*g;w+=g;}p.y=(v/w-at.y)/at.s-L.get(n).J.hip[1]+S.SOLE[n];};};
+// a trouser leg bent double never shows through itself
+{const part=cop.part;cop.part=function(n,W){const l=/^leg[NF]$/.test(n)&&this.leg&&this.leg[n[3]];if(!l||Math.abs(l.a1-l.a2)<48)return part.call(this,n,W);const d=this.D.parts[n],c=this.c;c.fillStyle=this.tint(S.INK);this.trace(d.sil,W);c.fill('nonzero');const kn=this.J.legs[n[3]].knee,far=r=>{let x=0,y=0;for(const v of r){x+=v[0]/r.length;y+=v[1]/r.length;}return Math.hypot(x-kn[0],y-kn[1])>95;};d.cols.forEach(([k,q],i)=>{c.fillStyle=this.tint(k);this.trace(i?q.filter(far):q,W);c.fill('nonzero');});};}
+const HC=hips('cop',CF,{dir:-1,s:sc(.37,.335),lift:13}),HL=hips('liz',LF,{dir:-1,s:sc(.285,.258),lift:13});
+function home(t){const p=P('cop',t),q=P('liz',t);p.sweat=t;const a=L.path('cop',p,t,{...CF,dir:-1,s:sc(.37,.335),lean:17,lift:13}),b=L.path('liz',q,t,{...LF,dir:-1,s:sc(.285,.258),lean:2,lift:13});HC(p,a.at,t);HL(q,b.at,t);p.y+=9;p.head+=6+2*sin(t*4);p.hip+=6+2*sin(t*4.1);p.face.lid=.55;p.face.worry=.9;p.face.gaze=[.7,.6];q.face.worry=.7;q.face.gaze=[-.6,-.7];q.head-=3;
   p.armF={u:-10,f:-13,h:-8,over:1};cop.pose(p);let h=S.spot('cop',a.at)(cop.arm.F.hand(950,1262));{liz.pose({...q,armN:{}});const A=liz.arm.N,Q=S.spot('liz',b.at),s0=Q(A.S),ln=(Math.hypot(A.E[0]-A.S[0],A.E[1]-A.S[1])+Math.hypot(A.W[0]-A.E[0],A.W[1]-A.E[1])+72)*b.at.s*.93,d=Math.hypot(h[0]-s0[0],h[1]-s0[1]);if(d>ln){const m=[mix(s0[0],h[0],ln/d),mix(s0[1],h[1],ln/d)],w=S.inv('cop',a.at,m[0],m[1]);cop.pose(p);const W=cop.arm.F.W,H=cop.arm.F.hand(950,1262);p.armF={w:[W[0]+w[0]-H[0],W[1]+w[1]-H[1]],h:-8,over:1,bend:1};cop.pose(p);h=S.spot('cop',a.at)(cop.arm.F.hand(950,1262));}}const w=S.inv('liz',b.at,h[0],h[1]);const o=rot([470-462,1140-1066],[0,0],50);q.armN={w:[w[0]-o[0],w[1]-o[1]],h:50,bend:-1,late:1};return{p,q,a:a.at,b:b.at};}
-const DOOR=trk(1,[[20.62,.42,0,.99]]);
+const DOOR=trk(1,[[21.14,.42,0,.99]]);
 // ---------------------------------------------------------------- pictures
-const V_=[[2461,1110,.88],[2116,1150,1.62],[2984,1134,1.7],[2844,1186,1.36],[2420,1082,1.15],[2874,1162,1.42],[2650,1112,2.08]];
+const V_=[[2461,1110,.88],[2116,1150,1.62],[2984,1134,1.7],[2844,1186,1.36],[2470,1096,1.13],[2874,1162,1.42],[2650,1112,2.08]];
 function frame(c,t){const n=shot(t);cam(c,...V_[n]);let H_=null;if(n===4)H_=home(t);const inside=n===4&&H_.b.y<1262,inC=n===4&&H_.a.y<1262;
   const lizD=c=>{S.put(c,liz,'liz',H_.q,H_.b);},copD=c=>{S.put(c,cop,'cop',H_.p,H_.a);};
-  ST.back(c,t,{d2:n===4?DOOR(t):0,in2:c=>{if(inC)copD(c);if(inside)lizD(c);c.fillStyle=`rgba(20,14,16,${.42*sm(t,20.0,20.7)})`;c.fillRect(1900,500,500,800);}});
-  const off=t>=CL;const pump=()=>ST.pump(c,t,{handle:!off});
+  ST.back(c,t,{d2:n===4?DOOR(t):0,in2:c=>{if(inC)copD(c);if(inside)lizD(c);c.fillStyle=`rgba(20,14,16,${.42*sm(t,20.5,21.2)})`;c.fillRect(1900,500,500,800);}});
+  const pump=()=>ST.pump(c,t,{handle:t<CL});
   if(n===0){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();PE(c,'jayden',jayP(t),AT('jayden',3440,PV,-1));desAll(c,t);}
   else if(n===1){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();}
-  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?copC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+22*T(0,[[11.4,.25,1],[12.0,.5,.4]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(off){const u=Math.min(1,(t-CL)/.42),b=u<1?0:0;const sx=3010+30*u,sy=mix(1040,1572,u*u);spanner(c,sx,sy,mix(37,4,u),.98);}}
-  else if(n===4){PE(c,'white',whiteP(t),AT('white',2572,PV-2,-1));PE(c,'snow',snowP(t),AT('snow',3030,PV-10,-1));pump();if(!inC)PE(c,'cop',H_.p,H_.a);if(!inside)PE(c,'liz',H_.q,H_.b);}
-  else{PE(c,'white',whiteP(t),AT('white',WX,PV+2));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(n===5){PE(c,'jayden',jayP(t),AT('jayden',3084,PV+4,-1));desAll(c,t);}}
+  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?copC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO+.09){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
+  else if(n===4){PE(c,'white',whiteP(t),AT('white',WX,PV+2,-1));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(!inside){const a=H_.b,w=a.s*170;c.fillStyle=L.shade;c.beginPath();c.ellipse(a.x+14,a.y+2,w*1.15,w*.17,0,0,7);c.fill();c.beginPath();c.ellipse(a.x+w,a.y-6,w*1.2,w*.11,-.05,0,7);c.fill();}if(!inC)PE(c,'cop',H_.p,H_.a);if(!inside)S.put(c,liz,'liz',H_.q,H_.b);}
+  else{PE(c,'white',whiteP(t),AT('white',WX,PV+2));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));pump();if(n===5){PE(c,'jayden',jayP(t),AT('jayden',3066,PV+4,-1));desAll(c,t);}}
   ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

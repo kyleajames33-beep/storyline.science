@@ -82,9 +82,9 @@ function Ff(c,t){cam(c,...(shot(t)===5?[812,834,1.36]:[772,752,1.78]));lightOn(O
 const HP=()=>0;
 function whH(t){const p=P('white',t);white.bk=false;p.scarf=1;p.scarfx=12*sin(t*1.5);const a=T(0,[[38.35,.7,1],[41.05,.8,0]])(t);const b=HP(t),out=sm(t,42.35,42.95);
   p.head+=T(-3,[[38.4,.6,9],[40.6,.5,11],[42.4,.7,-5]])(t);p.face.gaze=look([[37.7,.6,-.2],[38.4,.7,.75],[40.4,.75,.75],[41.2,.4,.95],[42.4,.9,-.25]])(t);p.face.worry=T(.7,[[42.4,.6,.35]])(t);p.face.brow=T(.1,[[39.6,.5,.4],[42.4,.5,.3]])(t);p.face.smile=T(-.3,[[42.4,.7,-.05]])(t);p.face.lid=Math.max(p.face.lid,T(.12,[[40.3,.5,.3],[42.3,.5,.05]])(t));p.chest+=T(0,[[40.2,.7,3],[42.4,.8,-1]])(t);
-  const o1=sm(t,40.85,41.32),o2=sm(t,41.27,41.72),o3=sm(t,41.66,42.02),hold=[1006+2*sin(t*1.4),776-24*a];white.pkt=t>40.8&&t<42.66;const u1=sm(t,42.3,42.64),u2=sm(t,42.6,43.0);
-  const Wx=mix(mix(mix(hold[0],1118,o1),842,o2),838,o3),Wy=mix(mix(mix(hold[1]+70*(1-a)*(1-o1),884,o1),906,o2),1100,o3);
-  if(t<42.04)p.armF={v:'low',w:[Wx,Wy],h:mix(mix(-4+3*sin(t*1.3),84,o1),163,o2),bend:t<41.32?1:-1};else p.armF={v:'armF',w:[mix(mix(846,884,u1),922,u2),mix(mix(1100,914,u1),1046,u2)],h:mix(mix(10,4,u1),2,u2),bend:-1};p.pk=b;return p;}
+  // the hanky goes away for good: down and out, elbow up, into the pocket, and the hand stays there out of the cold
+  const o1=sm(t,40.88,41.56),o2=sm(t,41.58,42.12),u0=mix(21.6,14.6,a),f0=mix(-88.9,-111,a)+1.5*sin(t*1.4);white.pkt=t>41.40;void out;
+  p.armF={v:'hank',u:mix(mix(u0,-33.7,o1),1.1,o2),f:mix(mix(f0,76.6,o1),32.6,o2),h:mix(mix(-162+3*sin(t*1.3),8,o1),6,o2)};p.pk=b;return p;}
 function Hh(c,t){street(c,t,win,shot(t)===7?[2480,1120,1.18]:[2352,1136,2.25],{num:40,paint:DYE.brown,d2:0});win.pump(c,t,{handle:false,drip:false});const p=whH(t),at=AT('white',2300,1560,1);
   person(c,'white',p,at);win.air(c,t);}
 function frame(c,t){const n=shot(t);white.bk=false;white.pkt=false;white.seam=n===8;[A,Bb,Cc,Dd,Ee,Ff,Ff,Hh,Hh][n](c,t);c.setTransform(1,0,0,1,0,0);}

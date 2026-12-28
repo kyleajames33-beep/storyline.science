@@ -1,14 +1,15 @@
 // the student with the clean hands (build_student.py). p.roll 0..1: how far his sleeves are pushed up
-module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;
+module.exports=K=>{const {cl,mix,sm,rot,mouth}=K,HA=()=>require('../handacts'),wet=p=>['armN','armF'].some(k=>p[k]&&(p[k].fx||/^(nLace|fLace)$/.test(p[k].v)));   // handacts is loaded only for washing hands: loading it (act5.js) moves the ground line of scenes that use acting.js
+
 return {art:'student',J:{hip:[530,1080],top:640,neck:[530,560],neckY:[620,520],hipN:[440,1100],hipF:[560,1100],knee:[560,1460],ank:[560,1836],toe:[752,1925],heel:[508,1905],
   legs:{N:{hip:[440,1100],knee:[405,1480],ank:[378,1870]},F:{hip:[560,1100],knee:[560,1460],ank:[560,1836]}},SN:[340,690],SF:[648,690]},
   // new hands, the same as Semmelweis's (build_semmhands.py): nWash fWash nBack nPoint fPalm fPoint fGrip fRelax fPinch
-  arms:{...Object.fromEntries(['nBack','nPoint','nWash'].map(k=>[k,{E:[345,975],W:[677,846],ew:50,sew:[-50,110],parts:[[k],['slNn']]}])),...Object.fromEntries(['fPinch','fGrip','fPoint','fRelax','fPalm','fWash'].map(k=>[k,{E:[639,956],W:[954,847],ew:50,sew:[-50,110],parts:[[k],['slFn']]}])),
+  arms:{...Object.fromEntries(['nBack','nPoint','nWash','nOver','nLace','nFistw'].map(k=>[k,{E:[345,975],W:[677,846],ew:50,sew:[-50,110],parts:[[k],['slNn']]}])),...Object.fromEntries(['fPinch','fGrip','fPoint','fRelax','fPalm','fWash','fOver','fLace','fThumb'].map(k=>[k,{E:[639,956],W:[954,847],ew:50,sew:[-50,110],parts:[[k],['slFn']]}])),
     armN:{E:[292,930],W:[312,1165],hand:84,ew:44,sew:[-40,100],parts:[['armN']]},armF:{E:[668,905],W:[695,1130],hand:84,ew:44,sew:[-40,90],parts:[['armF']]},
     up:{E:[286,950],W:[446,905],hand:-78,ew:44,sew:[-40,100],split:['upNs','upNh'],parts:[]},upF:{E:[756,968],W:[804,872],hand:-74,ew:40,sew:[-40,90],split:['upFs','upFh'],parts:[]},washN:{E:[427,928],W:[706,986],ew:46,sew:[-50,110],parts:[['hN'],['slN']]},washF:{E:[640,925],W:[779,982],ew:34,sew:[-40,90],parts:[['hF'],['slF']]}},
-  draw(S,p){const hd=S.head,f=p.face||{},cs=p.coat||0,J=S.J;const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,980,1480);return[b[0]+u*u*cs*k*26,b[1]-u*u*Math.abs(cs*k)*6];};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1070,1240);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
+  draw(S,p){if(wet(p))HA().flex(S,p);const hd=S.head,f=p.face||{},cs=p.coat||0,J=S.J;const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,980,1480);return[b[0]+u*u*cs*k*26,b[1]-u*u*Math.abs(cs*k)*6];};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1070,1240);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
     // raised arms: hand, bare forearm, then the sleeve, which can slide back towards the elbow
-    const arm=k=>{const A=S.arm[k],v=A.v;if(!v.split){S.arms(k);return;}const r=p.roll||0,e=v.E,w=v.W,n=Math.hypot(w[0]-e[0],w[1]-e[1]),d=[(w[0]-e[0])/n,(w[1]-e[1])/n],q=[-d[1],d[0]];const L=(a,b)=>[e[0]+d[0]*a+q[0]*b,e[1]+d[1]*a+q[1]*b],R0=(x,y)=>rot([x,y],e,A.f,A.E);
+    const arm=k=>{const A=S.arm[k],v=A.v;if(!v.split){S.arms(k);if(k==='N'&&wet(p))HA().laced(S,p);return;}const r=p.roll||0,e=v.E,w=v.W,n=Math.hypot(w[0]-e[0],w[1]-e[1]),d=[(w[0]-e[0])/n,(w[1]-e[1])/n],q=[-d[1],d[0]];const L=(a,b)=>[e[0]+d[0]*a+q[0]*b,e[1]+d[1]*a+q[1]*b],R0=(x,y)=>rot([x,y],e,A.f,A.E);
       if(r>.02){S.poly([L(n*.1,-27),L(n+14,-24),L(n+14,24),L(n*.1,30)],R0,'#f7c4a0');S.poly([L(n*.1,10),L(n+14,8),L(n+14,24),L(n*.1,30)],R0,'#dc9a78');S.line([L(n*.1,-27),L(n+16,-24)],R0,9);S.line([L(n*.1,30),L(n+16,24)],R0,9);}S.part(v.split[1],A.hand);
       S.part(v.split[0],(x,y)=>{const a=(x-e[0])*d[0]+(y-e[1])*d[1],b=(x-e[0])*q[0]+(y-e[1])*q[1],m=a>0?r*a*.62*(1-sm(Math.abs(b),62,84)):0,z=L(a-m,b*(1+.10*r*sm(a,0,60)));return A.fn(z[0],z[1]);});};
     S.part('coatB',skirt(.7));for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}

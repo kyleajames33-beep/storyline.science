@@ -1,7 +1,12 @@
 // Episode 2, scene 14: Home. The yard, evening. A glass of tank water, a kettle, and one thing Mate noticed
 const S=require('./stage'),{Place}=require('./place'),K=require('./gkit');const {cam,put,inv,lerp,stand,dirs,gest,wrist,trk,st,blink,cl,mix,sm,rot,sin,cos,R}=S;
-const V=S.talk('L14'),A=require('./acting')(S,V,{light:[1,.955,.895]}),{des,jay,TI}=A,mate=K.mateG(),craig=new S.CAST_.Lump(),frog=new S.Fig('frog'),P=new Place('yard2');mate.tint=craig.tint=frog.tint=TI;K.rest(des);K.rest(jay);
-const END=29.5,C1=6.72,C2=8.17,C3=10.45,C4=12.39,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
+// Des with a hand that closes on the glass (the one glass goes from Mate's hand to his, over the kettle and down on the table). p.glass={full,at:[x,y] where its foot is from his wrist, flip, frog}; p.glassN: the same glass is held by his near hand too
+function desGl(){const d=S.make('desl'),B=new S.Biped({...d.cfg,arms:{...d.cfg.arms,gs:{E:[722,918],W:[868,812],ew:30,parts:[['armHs']]},half:{E:[722,918],W:[868,812],parts:[['armFr']]},nf:{E:[312,905],W:[306,1122],hand:92,parts:[['armNf']]},np:{E:[312,905],W:[304,1120],hand:85,parts:[['armNp']]}}});const Z=.325/.372;
+  B.arms=function(k,front){const g=this.p.glass;if(k==='F'&&!front&&this.skipF)return;if(k==='F'&&!front&&g&&!g.off){const H=this.arm.F.hand,f=g.flip?-1:1,G=(x,y)=>H(868+g.at[0]+(x-914)*Z*f,812+g.at[1]+(y-899)*Z),K_=require('./gkit');K_.glass(this.c,(x,y)=>this.T(G(x,y)),this.s*Z,g.full);const r=K_.GL.r0;this.lip=[this.T(G(914+r,719)),this.T(G(914,719)),this.T(G(914,839))];const u=g.frog;if(u>0&&u<1){const a=this.lip[2],b=this.lip[1];frogAt(this.c,mix(a[0],b[0]+8,u),mix(a[1],b[1]+3,u),.036,60);}}return S.Biped.prototype.arms.call(this,k,front);};
+  // a wrist or sleeve that folds a long way is filled in, never a hole
+  B.part=function(n,W){if(n==='sleeveF'&&this.skipF)return;if(n==='sleeveN'){S.Fig.prototype.part.call(this,n,W);if(this.p.tuckN)this.poly([[366,664],[436,664],[436,724],[366,724]],this.arm.N.up,'#75818b');return;}if(!/^arm(Hs|Nf)$/.test(n))return S.Fig.prototype.part.call(this,n,W);const d=this.D.parts[n],c=this.c;c.fillStyle=this.tint(S.INK);this.trace(d.sil,W);c.fill('nonzero');for(const [k,q]of d.cols){c.fillStyle=this.tint(k);this.trace(q,W);c.fill('nonzero');}};return B;}
+const V=S.talk('L14'),A=require('./acting')(S,V,{light:[1,.955,.895],des:desGl()}),{des,jay,TI}=A,mate=K.mateG(),craig=new S.CAST_.Lump(),frog=new S.Fig('frog'),P=new Place('yard2');mate.tint=craig.tint=frog.tint=TI;K.rest(des);K.rest(jay);
+const END=29.5,C1=6.72,C2=8.17,C3=10.68,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
 const KX=1513,KY=572,KS=.372,br=A.br;
 // ---------------------------------------------------------------- the yard
 function yard(c,t){P.sky(c,t+20);for(const l of['land','stand','tank','table'])P.layer(c,l,t);
@@ -15,8 +20,11 @@ const JAT={x:742,y:936,s:JS,dir:1};
 function jaySitTank(t){const p=sitJay(t,JAT,150);p.armN={v:'armN',u:8,f:-22,h:-8};p.armF=dirs(jay,'F','rest',80,50,66);return p;}
 // ---------------------------------------------------------------- Mate and the glass
 const MAT={x:948,y:986,s:MS,dir:1};
-function mateGl(t){const p=A.mateP(t,{shut:1}),up=T(.0,[[-.35,1.2,1,.95],[6.15,.5,.55],[C2-.3,.45,.62],[9.05,.5,.72]])(t);
-  p.armF={v:'glass',w:[mix(846,902,up)+3*sin(t*1.3),mix(930,596,up)+3*sin(t*1.9)],h:2.4*sin(t*1.5)-3};p.glass={full:.78,extra:null};return p;}
+const GRIP=10.10,LETS=10.33;       // his fingers are shut on it; hers open
+function mateGl(t){const p=A.mateP(t,{shut:1}),up=T(.0,[[-.35,1.2,1,.95],[6.15,.5,.55],[C2-.3,.45,.62],[9.05,.5,.72]])(t),of=sm(t,9.60,10.02),aw=sm(t,LETS,LETS+.36),q=[mix(mix(mix(846,902,up),944,of),850,aw),mix(mix(mix(930,596,up),770,of),930,aw)];
+  p.armF={v:'glass',w:[q[0]+3*sin(t*1.3)*(1-of),q[1]+3*sin(t*1.9)*(1-of)],h:(2.4*sin(t*1.5)-3)*(1-of)-2*of+14*aw};p.glass=t<LETS?{full:.78,extra:null}:{};p.open=sm(t,LETS-.04,LETS+.12);return p;}
+// her fingers and thumb swing open (the same drawing, turned at the knuckles)
+{const arms=mate.arms;mate.arms=function(k,front){const o=(this.p||{}).open||0;if(k!=='F'||front||o<=0)return arms.call(this,k,front);const A_=this.arm.F,fn=A_.fn,hd=A_.hand,wp=(x,y)=>{let q=[x,y];const f=sm(x,908,940)*sm(y,905,880),h=1-sm(x,872,890);if(f>0)q=rot(q,[925,892],34*o*f);if(h>0&&y<850)q=rot(q,[868,852],-20*o*h*sm(y,850,815));return q;};A_.fn=(x,y)=>fn(...wp(x,y));A_.hand=(x,y)=>hd(...wp(x,y));arms.call(this,k,front);A_.fn=fn;A_.hand=hd;return this;};}
 // ---------------------------------------------------------------- shot 1: she holds it to the light
 const ce=T(0,[[17.9,.5,.6,.95]]),CRG={x:388,y:1046,s:.35};
 function wombat(c,t){sh(c,CRG.x+20,CRG.y-8,230,420);craig.draw(c,{breath:.5+.5*sin(t*1.35-1),head:-.7*sin(t*1.35-1.4)-1.2*ce(t),eye:ce(t),gaze:[T(.2,[[18.6,.2,.9],[20.4,.6,1]])(t),-.7]},S.spot('craig',CRG),CRG.s);}
@@ -33,38 +41,50 @@ function page(c,t){const u=t-C1;c.setTransform(1,0,0,1,0,0);c.fillStyle='#7a4e34
   F.poly([P2(0,-17),P2(900,-26),P2(900,26),P2(0,17)],Wp,'#f0954f');F.poly([P2(0,6),P2(900,9),P2(900,26),P2(0,17)],Wp,'#bd6130');F.line([P2(0,-17),P2(900,-26)],Wp,8);F.line([P2(0,17),P2(900,26)],Wp,8);F.within([[790,600],[1100,600],[1100,1100],[838,1100],[818,960],[790,905]],Wp,()=>F.part('armF',Wp));}
 const mateOld=S.make('mate');mateOld.tint=TI;
 // ---------------------------------------------------------------- shot 2: is it clean?
+const ASKM={head:T(2,[[8.1,.4,-3],[9.4,.5,3]]),chest:T(0,[[8.05,.45,5]]),gx:T(.9,[[8.05,.16,1],[9.6,.16,.85],[10.0,.16,.9]]),gy:T(-.2,[[8.05,.16,-.7],[9.62,.16,-.25],[9.98,.16,.5],[10.5,.16,-.5]])};
 function askShot(c,t){cam(c,1032,590,1.72);yard(c,t);K.kettle(c,KX,KY,KS);
   const j=jaySitTank(t);A.add(j,t,{head:T(0,[[9.35,.4,-5],[10.0,.4,2]]),brow:T(.2,[[9.4,.25,1.2]]),smile:T(.3,[[9.4,.4,-.1]]),gx:T(.95,[[8.1,.16,.95]]),gy:T(-.4,[[9.3,.16,-.5]])});sh(c,JAT.x-20,JAT.y,46,150);put(c,jay,'jayden',j,JAT);
-  const m=mateGl(t);A.add(m,t,{head:T(2,[[8.1,.4,-3],[9.4,.5,3]]),chest:T(0,[[8.05,.45,5]]),gx:T(.9,[[8.05,.16,1],[9.6,.16,.85],[10.0,.16,1]]),gy:T(-.2,[[8.05,.16,-.7],[9.62,.16,-.25],[10.0,.16,-.7]])});
+  const m=mateGl(t);A.add(m,t,ASKM);
   // he goes to say yes. then he remembers London
-  const d=A.desP(t,{empty:1});d.armF=K.gestR(des,0);const re=T(0,[[9.86,.5,1,.92]])(t),op=T(0,[[8.98,.22,1],[9.55,.55,0]])(t);d.face.open=op*17;d.face.jaw=op*11;d.face.wide=.5*op;
-  A.add(d,t,{chest:T(1,[[8.95,.4,5],[9.6,.5,-1],[9.86,.5,9]]),head:T(0,[[8.95,.35,-6],[9.5,.55,6],[9.95,.5,8]]),brow:T(.3,[[8.95,.25,1.0],[9.45,.5,.2]]),worry:T(0,[[9.4,.5,.9]]),smile:T(.6,[[8.95,.3,1],[9.45,.5,-.1]]),gx:T(.9,[[9.35,.16,.75]]),gy:T(0,[[9.35,.16,.55]]),lid:T(.03,[[9.5,.4,.12]])});
-  if(re>.01){const w0=wrist(des,d,'F'),g=glassXY(t),h=inv('des',D1,g[0]+30,g[1]+26);d.armF={v:re>.4?'armF':'rest',w:[mix(w0[0],h[0],re),mix(w0[1],h[1],re)-20*sin(Math.PI*cl(re))],h:mix(88,-6,re)};}
-  sh(c,MAT.x,MAT.y-2,50,250);sh(c,D1.x+6,D1.y-3,72,300);put(c,mate,'mate',m,MAT);put(c,des,'des',d,D1);P.leaves(c,t,{x:200,y:60});}
-function glassXY(t){const m=mateGl(t);mate.pose(m);const q=mate.arm.F.hand(K.GL.x,820);return[MAT.x+(q[0]-S.MID.mate)*MAT.s,MAT.y+(q[1]-S.SOLE.mate)*MAT.s];}
+  const d=A.desP(t,{empty:1});d.armF=K.gestR(des,0);op=T(0,[[8.98,.22,1],[9.55,.55,0]])(t);d.face.open=op*17;d.face.jaw=op*11;d.face.wide=.5*op;
+  A.add(d,t,{chest:T(1,[[8.95,.4,5],[9.52,.5,9],[10.36,.4,2]]),head:T(0,[[8.95,.35,-6],[9.5,.55,8],[10.4,.35,3]]),brow:T(.3,[[8.95,.25,1.0],[9.45,.5,.2]]),worry:T(0,[[9.4,.5,.9]]),smile:T(.6,[[8.95,.3,1],[9.45,.5,-.1]]),gx:T(.9,[[9.35,.16,.75]]),gy:T(0,[[9.35,.16,.55]]),lid:T(.03,[[9.5,.4,.12]])});
+  const re=sm(t,9.58,GRIP-.08),cl_=sm(t,GRIP-.09,GRIP);
+  if(re>0){const w0=wrist(des,d,'F'),B0=foot0(Math.min(t,LETS)),br=sm(t,LETS+.02,C3-.02),ft=[mix(B0[0],1176,br),mix(B0[1],594,br)-9*sin(Math.PI*br)],h=mix(2,0,br),of=cl_<=0?[84,-14]:[mix(84,35,cl_),mix(-14,-30,cl_)],w=inv('des',D1,ft[0],ft[1]),o=rot(of,[0,0],h),v=cl_<=0?(re>.35?'armF':'rest'):cl_<.75?'half':'gs';
+    d.armF={v,w:[mix(w0[0],w[0]-o[0],re),mix(w0[1],w[1]-o[1],re)+46*sin(Math.PI*re)],h:mix(88,h,re),open:1};d.glass={full:.78,at:of,flip:1,off:t<LETS};
+    // his other hand comes up for it: that is the one he pours with
+    const nn=sm(t,10.34,C3-.09);if(nn>0){d.tuckN=1;const n0=wrist(des,d,'N'),q=inv('des',D1,ft[0]-2,ft[1]-37),k=rot([1,60],[0,0],-140);d.armN={v:nn>.3?'nf':'armN',w:[mix(n0[0],q[0]-k[0],nn),mix(n0[1],q[1]-k[1],nn)+30*sin(Math.PI*nn)],h:mix(-6,-140,nn),late:1,bend:1};}}
+  const under=re>0&&cl_<=0;
+  sh(c,MAT.x,MAT.y-2,50,250);sh(c,D1.x+6,D1.y-3,72,300);if(under)put(c,des,'des',d,D1);put(c,mate,'mate',m,MAT);des.skipF=under;put(c,des,'des',d,D1);des.skipF=false;P.leaves(c,t,{x:200,y:60});}
+// where the foot of the glass in Mate's hand is
+function foot0(t){const m=mateGl(t);A.add(m,t,ASKM);mate.pose(m);const q=mate.arm.F.hand(914,899);return[MAT.x+(q[0]-S.MID.mate)*MAT.s,MAT.y+(q[1]-S.SOLE.mate)*MAT.s];}
 // ---------------------------------------------------------------- shot 3: into the kettle, and the gas on
-const D3={x:1300,y:984,s:DS,dir:1},tilt=T(0,[[10.56,.34,1,.95],[11.42,.34,0,.95]]),LIT=11.80;
-function desGlass(){const d=S.CAST.des,B=new S.Biped({...d,arms:{...d.arms,fist:{E:[722,918],W:[868,812],ew:30,parts:[['armH']]}}});B.tint=TI;B.arms=function(k,front){if(k==='F'&&!front&&(this.p.armF||{}).v==='fist'&&this.p.glass){const H=this.arm.F.hand,z=MS/DS,G=(x,y)=>H(908+(x-K.GL.x)*z,690+(y-808)*z);K.glass(this.c,(x,y)=>this.T(G(x,y)),this.s*z,this.p.glass.full);this.lip=[this.T(G(K.GL.x+K.GL.r0,K.GL.top)),this.T(G(K.GL.x,K.GL.top)),this.T(G(K.GL.x,K.GL.bot-60))];const f=this.p.glass.frog;if(f>0&&f<1){const a=this.lip[2],b=this.lip[1];const q=[mix(a[0],b[0]+8,f),mix(a[1],b[1]+3,f)];frogAt(this.c,q[0],q[1],.036,60);}}return S.Biped.prototype.arms.call(this,k,front);};return B;}
+const LIT=11.80;
 function frogAt(c,x,y,s,a){frog.set(c,q=>{const r=rot(q,[500,440],a);return[x+(r[0]-500)*s,y+(r[1]-440)*s];},s);frog.part('frog',(x,y)=>[x,y]);}
-const desG=desGlass();
-// the wrist folds a long way when he pours: fill the fold instead of leaving a hole
-desG.part=function(n,W){if(n!=='armH')return S.Fig.prototype.part.call(this,n,W);const d=this.D.parts[n],c=this.c;c.fillStyle=this.tint(S.INK);this.trace(d.sil,W);c.fill('nonzero');for(const [k,q]of d.cols){c.fillStyle=this.tint(k);this.trace(q,W);c.fill('nonzero');}};
-function pour(c,t){cam(c,1290,612,1.6);yard(c,t);flame(c,t,sm(t,LIT,LIT+.12)*(1+.9*(1-sm(t,LIT+.05,LIT+.35))));const on=sm(t,LIT,LIT+.1);
-  const k=K.kettle(c,KX,KY,KS,{open:t<C4,level:t>11.0});K.lid(c,1402,739,KS);      // the lid waits on the table
-  const J3={x:1052,y:992,s:JS,dir:1},M3={x:838,y:986,s:MS,dir:1};
-  const m=A.mateP(t,{shut:1});m.armF={u:10,f:26,h:20};m.armF.v='armF';A.add(m,t,{gx:T(1,[[10.95,.14,.95]]),gy:T(-.1,[[10.95,.14,-.25]]),head:T(0,[[10.95,.35,-5],[11.7,.5,-1]]),lid:T(.05,[[10.98,.14,0]])});m.face.big=T(1,[[11.0,.2,.72],[12.0,.6,1]])(t);m.lv.droop=T(0,[[11.0,.4,-.25],[12,.6,.1]])(t);
-  const j=A.jayP(t);j.armF=K.gestR(jay,0);A.add(j,t,{gx:()=>1,gy:T(-.2,[[11.75,.16,.05]]),head:T(1,[[10.5,.5,4],[11.8,.3,-3]]),brow:T(.2,[[11.8,.2,.9]])});
-  sh(c,M3.x,M3.y,50,230);sh(c,J3.x,J3.y,54,230);sh(c,D3.x,D3.y-2,72,300);put(c,mate,'mate',m,M3);put(c,jay,'jayden',j,J3);
-  // Des: he pours without looking, then turns the knob
-  const u=tilt(t),kn=T(0,[[11.38,.42,1,.95]])(t),d=A.desP(t,{empty:1});d.chest=6+T(0,[[10.4,.4,4],[11.36,.4,9]])(t);d.hip=1+3*kn;d.x=T(0,[[11.34,.4,16]])(t);d.legs=stand(des,{f:26,n:-26});d.y=5;
-  A.add(d,t,{head:T(0,[[10.5,.4,-3],[11.4,.35,7],[11.95,.35,-3]]),brow:T(.4,[[11.85,.25,.9]]),worry:()=>0,smile:T(.5,[[11.9,.3,.9]]),gx:T(.3,[[10.45,.01,.2],[11.4,.14,1],[12.1,.16,.8]]),gy:T(-.55,[[11.4,.14,.9],[11.95,.16,.1]])});
-  const lipAt=[KX-10,456],a=100*u,fr=rot([42,-190],[0,0],a),w=[lipAt[0]-fr[0]*DS,lipAt[1]-fr[1]*DS],rest=[1432,470],bk=T(0,[[11.45,.45,1]])(t),wx=mix(mix(rest[0],w[0],u),1418,bk),wy=mix(mix(rest[1],w[1],u),552,bk),h=inv('des',D3,wx,wy);
-  const full=.78*(1-sm(t,10.76,11.38));d.armF={v:'fist',w:h,h:a+4*sin(t*2)};const fg=(t-10.98)/.16;d.glass={full,frog:t<10.98?0:fg};
-  if(kn>.01){const w0=wrist(desG,d,'N'),g=inv('des',D3,KX-34,KY+20),tw=st(t,LIT-.16,.2);d.armN={v:'armN',w:[mix(w0[0],g[0],kn),mix(w0[1],g[1],kn)],h:mix(-6,-78,kn)+16*tw,late:1};}
-  const flow=sm(t,10.78,10.86)*(1-sm(t,11.32,11.42));
-  put(c,desG,'des',d,D3);
-  if(flow>0){const [lp]=desG.lip,m=k.mouth,x0=lp[0],y0=lp[1],w=6.5*flow,q=(u,s_)=>{const x=mix(x0,m[0]-3,1-(1-u)*(1-u))+s_*(w*(1-.35*u)+1.2*sin(t*40+u*9)),y=mix(y0,m[1]+2,u*u*.6+u*.4);return[x,y];};c.beginPath();for(let i=0;i<=8;i++)c.lineTo(...q(i/8,-1));for(let i=8;i>=0;i--)c.lineTo(...q(i/8,1));c.closePath();c.fillStyle='#bfe3ec';c.fill();c.lineWidth=1.8;c.strokeStyle='#4d8296';c.stroke();}
-  if(fg>=1&&fg<1.75){const v=(fg-1)/.75,lp=desG.lip[0];frogAt(c,mix(lp[0]+4,k.mouth[0],v),mix(lp[1],k.mouth[1]+8,v*v),.036,80);}
+const D3={x:1275,y:984,s:DS,dir:1},GT=[1413,634],DOWN=12.18,tilt=T(.25,[[10.62,.34,1,.95],[11.40,.30,0,.95]]);
+const tableGlass=(c,q=GT)=>{c.fillStyle='rgba(70,26,12,.34)';c.beginPath();c.ellipse(q[0]-9,q[1]+1,20,4.5,0,0,7);c.fill();K.glass(c,(x,y)=>[q[0]+(x-914)*MS,q[1]+(y-899)*MS],MS,0);};
+function pour(c,t){cam(c,1262,612,1.6);yard(c,t);flame(c,t,sm(t,LIT,LIT+.12)*(1+.9*(1-sm(t,LIT+.05,LIT+.35))));
+  const k=K.kettle(c,KX,KY,KS,{open:t<C4,level:t>11.0});K.lid(c,1652,741,KS);      // the lid waits on the table, on the other side
+  // the two of them are where they were
+  const m=A.mateP(t,{shut:1});m.armF={v:'glass',w:[846,930],h:14};A.add(m,t,{gx:T(1,[[10.95,.14,.95]]),gy:T(-.3,[[10.95,.14,-.25]]),head:T(0,[[10.95,.35,-5],[11.7,.5,-1]]),chest:T(4,[]),lid:T(.05,[[10.98,.14,0]])});m.face.big=T(1,[[11.0,.2,.72],[12.0,.6,1]])(t);m.lv.droop=T(0,[[11.0,.4,-.25],[12,.6,.1]])(t);
+  const j=jaySitTank(t);A.add(j,t,{gx:()=>.95,gy:T(-.4,[[11.75,.16,-.1]]),head:T(1,[[10.5,.5,3],[11.8,.3,-3]]),brow:T(.3,[[11.8,.2,.9]]),smile:T(0,[[11.9,.3,.4]])});
+  sh(c,JAT.x-20,JAT.y,46,150);put(c,jay,'jayden',j,JAT);sh(c,MAT.x,MAT.y-2,50,250);put(c,mate,'mate',m,MAT);
+  // Des: he pours, steps in and lights the gas, then puts the empty glass down beside the stove
+  const u=tilt(t),kn=T(0,[[11.40,.36,1,.95],[11.92,.36,0]])(t),st_=sm(t,11.42,11.78),dn=sm(t,11.86,DOWN),up=sm(t,DOWN+.08,DOWN+.5),d=A.desP(t,{empty:1}),at={...D3,x:mix(D3.x,1320,st_)};
+  d.chest=7+T(0,[[11.36,.4,11],[12.24,.45,-4]])(t);d.hip=1+3*kn;d.legs=stand(des,{f:26,n:-26});for(const [k,t0]of[['F',11.42],['N',11.58]]){const v=cl((t-t0)/.2);d.legs[k].x+=(mix(0,1320-D3.x,v*v*(3-2*v))-(at.x-D3.x))/DS;d.legs[k].y-=22*sin(Math.PI*v);}d.y=5+10*kn+9*sin(Math.PI*st_)+8*dn*(1-up);d.x=0;
+  A.add(d,t,{head:T(0,[[10.5,.4,-3],[11.4,.35,6],[12.35,.35,-3]]),brow:T(.4,[[11.85,.25,.9]]),worry:()=>0,smile:T(.5,[[11.9,.3,.9]]),gx:T(.7,[[11.4,.14,1],[11.98,.14,.8],[12.4,.16,.9]]),gy:T(.1,[[11.4,.14,.9],[12.4,.16,.1]])});
+  const a=mix(0,82,u)+10*sm(t,11.05,11.35)*u,A0=[35,22],LP=[KX-7,476],hang=[1440,560];
+  const wOf=(q,o,h)=>{const w=inv('des',at,q[0],q[1]),z=rot(o,[0,0],h);return[w[0]-z[0],w[1]-z[1]];};
+  const wP=wOf([mix(1452,LP[0],Math.min(1,u*1.2)),mix(436,LP[1],Math.min(1,u*1.2))],[A0[0]+50*MS/DS,A0[1]-157],a);
+  const e0=sm(t,11.42,11.56),e1=sm(t,11.44,11.84),wH=wOf(hang,A0,0),wT=wOf(GT,A0,0),W_=[mix(mix(wP[0],wH[0],e1),wT[0],dn),mix(mix(wP[1],wH[1],e1),wT[1],dn)],held_=t<DOWN+.05,full=.78*(1-sm(t,10.80,11.40)),fg=(t-10.98)/.16;
+  d.glass={full,at:A0,frog:t<10.98?0:fg,off:!held_};
+  if(held_)d.armF={v:'gs',w:W_,h:a,bend:mix(-1,1,e0)};
+  else{des.pose({...d,armF:{v:'gs',w:wT,h:0,bend:1}});const q=des.arm.F,an=(p,o)=>Math.atan2(o[1]-p[1],o[0]-p[0])/R;d.armF=up<.12?{v:'half',u:q.u,f:q.f,h:10*up}:K.gestR(des,1-up,'armF',[an(q.S,q.E),an(q.E,q.W),-6]);d.armF.open=1;}
+  // the knob, with one finger
+  if(kn>.01){d.tuckN=1;const w0=wrist(des,d,'N'),tw=st(t,LIT-.14,.18),h=mix(-6,-66,kn)+16*tw*kn,tp=rot([46,203],[0,0],-66+16*tw),q=inv('des',at,1508,609),v=kn>.35?'np':'armN';d.armN={v,w:[mix(w0[0],q[0]-tp[0],kn),mix(w0[1],q[1]-tp[1],kn)-18*sin(Math.PI*cl(kn))],h,late:1,bend:1};}
+  const flow=sm(t,10.80,10.88)*(1-sm(t,11.36,11.46));
+  if(!held_)tableGlass(c);sh(c,at.x,D3.y-2,72,300);put(c,des,'des',d,at);
+  if(flow>0){const [lp]=des.lip,m=k.mouth,x0=lp[0],y0=lp[1],w=6.5*flow,q=(u,s_)=>{const x=mix(x0,m[0]-3,1-(1-u)*(1-u))+s_*(w*(1-.35*u)+1.2*sin(t*40+u*9)),y=mix(y0,m[1]+2,u*u*.6+u*.4);return[x,y];};c.beginPath();for(let i=0;i<=8;i++)c.lineTo(...q(i/8,-1));for(let i=8;i>=0;i--)c.lineTo(...q(i/8,1));c.closePath();c.fillStyle='#bfe3ec';c.fill();c.lineWidth=1.8;c.strokeStyle='#4d8296';c.stroke();}
+  if(fg>=1&&fg<1.75){const v=(fg-1)/.75,lp=des.lip[0];frogAt(c,mix(lp[0]+4,k.mouth[0],v),mix(lp[1],k.mouth[1]+8,v*v),.036,80);}
   P.leaves(c,t,{x:200,y:60});}
 // ---------------------------------------------------------------- shot 4: they wait
 const LOGY=848;
@@ -74,7 +94,7 @@ function log(c){const x0=606,x1=1268,h=122,y=LOGY;c.fillStyle='rgba(92,28,14,.42
 const sitY=(at,sole,foot,s)=>0;
 const C5=20.2;
 function wait(c,t){t<C5?cam(c,1080,640,1.28):cam(c,1122,506,1.84);yard(c,t);const w=sm(t,13.0,14.7),ra=w*(.55*sin(t*47)+.35*sin(t*31));flame(c,t,1);
-  const k=K.kettle(c,KX,KY,KS,{a:ra,lid:w*(3+3*Math.abs(sin(t*19)))});K.jet(c,t,k.spout[0],k.spout[1],w,1,-52);K.steam(c,t,k.spout[0]+8,k.spout[1]-14,.12+.88*w,{vx:26,vy:-92,s:1.05});
+  tableGlass(c);const k=K.kettle(c,KX,KY,KS,{a:ra,lid:w*(3+3*Math.abs(sin(t*19)))});K.jet(c,t,k.spout[0],k.spout[1],w,1,-52);K.steam(c,t,k.spout[0]+8,k.spout[1]-14,.12+.88*w,{vx:26,vy:-92,s:1.05});
   log(c);const D={x:1150,y:986,s:DS,dir:1},J={x:918,y:990,s:JS,dir:1},M={x:716,y:988,s:MS,dir:1};
   // Craig, asleep in front of them. one eye opens at the end
   sh(c,D.x+60,D.y,70,240);sh(c,J.x+40,J.y,50,190);sh(c,M.x+40,M.y,50,190);

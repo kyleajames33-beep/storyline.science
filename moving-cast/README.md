@@ -12,3 +12,8 @@ Rules learnt: one drawing gives one angle (facing the other way = flipped, on a 
 Keep Des's lids and brows kind when his head tips. Pencils, sandwiches and books belong to the hand that holds them.
 `people/NAME.js` holds each guest character. `acting.js` is ready-made talking, listening, blinking and chewing. `office.js` is the hospital office and blackboard. `mux.sh` puts an approved sound under a scene, `join.sh` joins scenes. Finished scenes, small size: `clips/`.
 The paths inside point at Claude's workspace (`/home/claude/w`); the approved drawings are the masters in `masters/ep1/`.
+
+## Before you render (29 Dec 2026)
+- `smooth.js` runs by itself at every render: it takes one-frame snaps out of hands and bodies. `node pops.js L6` lists the jumps in a scene; `FIX=1 node pops.js L6` lists what is left after smoothing; `FIX=1 node sL6.js sheet ...` previews with it on.
+- `captions.js` lays dates, names and the map key over finished scenes.
+- `phones.py` (and `phones12.py` for Episode 1's last scene) shape mouths from speech sounds. Run after any line in `lips/talk.json` is added or moved.

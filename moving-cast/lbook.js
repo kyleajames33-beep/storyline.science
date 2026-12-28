@@ -14,7 +14,7 @@ module.exports=()=>{const HA=require('./handacts'),HL=JSON.parse(require('fs').r
      c.strokeStyle='rgba(120,130,150,.30)';c.lineWidth=2;for(let y=-150;y<330;y+=62){c.beginPath();c.moveTo(s*18,y+18);c.lineTo(s*474,y+18);c.stroke();}
      const g=c.createLinearGradient(0,0,s*70,0);g.addColorStop(0,'rgba(70,46,30,.42)');g.addColorStop(1,'rgba(70,46,30,0)');c.fillStyle=g;c.fillRect(s<0?-70:0,-334,70,668);}
    c.fillStyle=PEN;c.font='700 66px KA';c.textAlign='center';c.textBaseline='middle';c.fillText('DRANK IT',-252,-278);c.fillText('DIDN\u2019T',252,-278);c.strokeStyle='#8a3a2e';c.lineWidth=5;c.lineCap='round';for(const s of[-1,1]){c.beginPath();c.moveTo(s*30,-234);c.quadraticCurveTo(s*250,-229,s*470,-235);c.stroke();}
-   data.drank.forEach((q,i)=>mark(c,q,...slot(0,i),i));data.didnt.forEach((q,i)=>mark(c,q,...slot(1,i),i));c.restore();
+   data.drank.forEach((q,i)=>mark(c,q,...slot(0,i),i));data.didnt.forEach((q,i)=>mark(c,q,...slot(1,i),i));if(data.extra)data.extra(c);c.restore();
    // the thumb of his left hand comes over the edge of the page
    lefty(c,at,1);
    // his right hand with the pencil; its point is where the mark is

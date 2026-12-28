@@ -58,8 +58,8 @@ JAYDEN: Aren't you going to write her down?
 WHITEHEAD: She was five months old. Babies die of everything.
 *Lizzie fills her jug.*
 SNOW: Who's that for?
-LIZZIE: My dad.
-SNOW: Don't give him that.
+LIZZIE: My mum.
+SNOW: Don't give her that.
 *She looks at the thin stranger. She looks at her vicar.*
 WHITEHEAD: It's all right, Lizzie. It's only water.
 JAYDEN: Lizzie, don't...
@@ -143,8 +143,8 @@ DES: There was a fella in front of me, Thursday. He didn't boil his.
 *Whitehead finds the line on his list. He doesn't read it out.*
 *Des gets up and takes the kettle.*
 *Number forty. He holds it out to Lizzie.*
-DES: For your dad, love. It's been boiled.
-LIZZIE: He's already had his.
+DES: For your mum, love. It's been boiled.
+LIZZIE: She's already had hers.
 *He keeps holding it out. She takes it.*
 
 ## 7. The table
@@ -248,7 +248,7 @@ JAYDEN: Oh, no. They were drinking the nappies.
 WHITEHEAD: Her husband fell ill on the Friday. She emptied his in there too.
 JAYDEN: Friday. That's the day Des took the handle off.
 *They all look at the pump with no handle. The drip goes on underneath.*
-WHITEHEAD: If that handle had been on, it would have started all over again.
+WHITEHEAD: If that handle had been on, it could have started all over again.
 *He sits down on the kerb.*
 WHITEHEAD: I told Lizzie it was only water.
 SNOW: You drank it too.

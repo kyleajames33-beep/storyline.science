@@ -1,0 +1,1 @@
+process.chdir(__dirname);const k=process.argv[2];const S=require('./s'+k+'.js');(async()=>{if(S.init)await S.init();process.stdout.write(k+': ');await require('./smooth').prepare(S);})();
