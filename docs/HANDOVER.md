@@ -1,8 +1,8 @@
 # HANDOVER: start here (new chat)
 
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
-> - **Movement was reset today.** Kyle: the bent-picture method isn't good enough; everything is built in code. Rule: top of `CLAUDE.md`.
-> - **Waiting on Kyle:** the proof shot of Des in `characters-in-code/` (washing his hands, the sandwich). If he likes it: build Jayden, Mate and Semmelweis the same way, then Episode 1 scene by scene.
+> - **How characters move is not settled.** Read the box at the top of `CLAUDE.md` and ask Kyle first.
+> - **Rejected by Kyle:** the shot in `characters-in-code/`. Kept for the record only; don't build on it.
 > - **Episode 1 "The Best Doctor in Vienna":** script v18 and all voices are done and stay. Scenes 1 to 10 exist in the old bent-picture look, for timing and sound only. Scenes 11 and 12 were stopped.
 > - **Episode 2:** only the opening exists in the old look. Version 7 voices still to record.
 > - ChatGPT (GPT-6.3 Astra, never Sol) checks clips: `docs/episodes/ep1-review/chatgpt-review-*.md`. Working branch: `review/ep2-best-water-in-london`.

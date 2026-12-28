@@ -1,5 +1,5 @@
 # Characters built in code (28 Dec 2026)
-Status: **one proof shot of Des, waiting on Kyle.** Don't animate other scenes this way until he likes it.
+Status: **REJECTED by Kyle, 28 Dec 2026** ("that's terrible don't do that"). Kept for the record. Don't build on it.
 
 Des has no picture behind him. He is joints and 3D curves, drawn flat with an ink outline and one shadow tone, so he turns, walks, reaches and holds things for real.
 

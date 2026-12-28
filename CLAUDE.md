@@ -5,17 +5,13 @@
 > (append every new decision of Kyle's there, oldest first; mark Claude ideas as Proposed until Kyle agrees).
 > Full pre-tidy version: `docs/archive/CLAUDE-full-2026-12-01.md`.
 
-> ## HOW CHARACTERS MOVE (read this before animating anything)
-> **Decided (Kyle, 22 Dec 2026, repeated 28 Dec 2026):** characters, sets and props are **built in code**, not pictures in
-> front of pictures. This overrides every older animation method in this file and in `docs/`.
-> - Every part moves: feet, knees, hips, back, shoulders, elbows, wrists, fingers, neck, head, eyes, brows, mouth.
-> - A head turn is a real turn (nose, hat, ears and moustache travel round the head). Never stretch a flat face.
-> - No slow zooms, face pulses or constant wobble to fake life. If someone is still, they are still for a reason.
-> - No cutting up, warping or swapping finished pictures (Gemini/ChatGPT drawings are for reference only).
-> - Characters stand in the set, walk behind and in front of things, and touch them.
-> **Where it went wrong:** from 23 to 28 Dec Episode 1 slid back to bending finished pictures with mostly the arms jointed.
-> Kyle: "their parts should move, that's the animation that we agreed on, we seem to have lost our way."
-> **Now:** one proof shot of Des. No other scene is animated until Kyle likes it.
+> ## HOW CHARACTERS MOVE: NOT SETTLED (28 Dec 2026). Ask Kyle before animating anything
+> - **What Kyle wants (his words, 28 Dec):** "natural movement not this zoom in/face pulse stuff, their parts should move";
+>   characters and backgrounds that "seem real, not pictures in front of pictures".
+> - **Rejected, 28 Dec 12:54 pm:** finished pictures bent by code with mostly the arms jointed (Episode 1 scenes 1 to 11).
+> - **Rejected, 28 Dec 1:22 pm:** Des rebuilt from scratch as code shapes (`characters-in-code/`): "that's terrible don't do that".
+>   Don't build any other character that way.
+> - **Liked before:** the torchlight test of Des and Mate, 22 Dec ("outstanding").
 
 ## What it is
 Story-driven cartoon YouTube videos about the wildest true stories behind science: "OverSimplified meets Horrible
