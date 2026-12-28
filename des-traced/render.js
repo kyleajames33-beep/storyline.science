@@ -1,0 +1,3 @@
+const {spawn}=require('child_process'),S=require('./scene');const {createCanvas}=require('./des2d');const [a,b,out]=[+process.argv[2],+process.argv[3],process.argv[4]];
+(async()=>{await S.init();const cv=createCanvas(S.W,S.H),c=cv.getContext('2d');const ff=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r','24','-i','-','-c:v','libx264','-crf','15','-preset','veryfast','-pix_fmt','yuv420p',out],{stdio:['pipe','inherit','inherit']});ff.on('close',q=>process.exit(q));
+for(let i=a;i<b;i++){S.frameAt(c,i/24);if(!ff.stdin.write(Buffer.from(cv.data())))await new Promise(r=>ff.stdin.once('drain',r));}ff.stdin.end();})();

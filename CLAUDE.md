@@ -12,6 +12,8 @@
 > - **Rejected, 28 Dec 1:22 pm:** Des rebuilt from scratch as code shapes (`characters-in-code/`): "that's terrible don't do that".
 >   Don't build any other character that way.
 > - **Liked before:** the torchlight test of Des and Mate, 22 Dec ("outstanding").
+> - **Why it failed (agreed with Kyle, 28 Dec 1:24 pm):** it was 3D underneath, and Des was made up instead of traced from his approved drawing.
+> - **Waiting on Kyle:** the real Des traced flat from his approved drawing with every joint moving: `des-traced/`.
 
 ## What it is
 Story-driven cartoon YouTube videos about the wildest true stories behind science: "OverSimplified meets Horrible

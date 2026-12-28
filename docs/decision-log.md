@@ -264,3 +264,5 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **2026-12-28 (Proposed, Claude):** build Des fully in code with every joint and a head that really turns, prove it in one shot (washing his hands at the tank, the end of Episode 1), and only then rebuild the other characters and scenes the same way. Story, voices, sound and timing carry over.
 - **2026-12-28 (Done, Claude, waiting on Kyle):** proof shot of Des built fully in code, 18 seconds: `characters-in-code/des-moving-test-720.mp4`.
 - **2026-12-28 (Decided, Kyle, 1:22 pm):** rejected the shot of Des built from scratch in code: "Woah that's terrible don't do that". No other character gets built that way. How characters should move is open again.
+- **2026-12-28 (Kyle, 1:24 pm: "Yeh I agree with you"):** agreed the code-built Des failed because it was 3D underneath and made up from scratch. Next: a few seconds of the real Des, traced from his approved drawing, flat, with the whole body moving, before anything else is touched.
+- **2026-12-28 (Done, Claude, waiting on Kyle):** that test, 10 seconds: `des-traced/real-des-720.mp4`.
