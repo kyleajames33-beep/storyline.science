@@ -1,4 +1,4 @@
 const K=require('./cast');const B=K.make('mate'),s=+(process.argv[2]||.5),cv=K.createCanvas(3400,1080),c=cv.getContext('2d');c.fillStyle='#d8c9b0';c.fillRect(0,0,3400,1080);
 const base=()=>({legs:{N:{x:425,y:1845},F:{x:694,y:1845}},armN:{},armF:{},face:{},lv:{t:1}});
 const T=[p=>{},p=>{p.armN={v:'book'};p.face={gaze:[.9,.9],lid:.18};p.head=5;p.lv.bloom=1;},p=>{p.y=20;p.chest=5;p.hip=2;p.legs.F={x:800,y:1835,a:-8};p.legs.N={x:350,y:1810,a:24};p.armN={u:-30,f:-50};p.face={gaze:[1,0]};},p=>{p.lv.droop=1;p.head=-6;p.face={gaze:[0,.3],lid:.3,worry:.8,big:.8};p.armF={u:-10,f:-40};},p=>{p.face={lid:1,low:.1};p.lv.bloom=1;p.head=4;p.chest=-3;p.armN={v:'book',u:-4,f:-20};}];
-T.forEach((f,i)=>{const p=base();f(p);B.draw(c,p,q=>[680*i+290+(q[0]-560)*s,1050+(q[1]-1960)*s],s);});K.fs.writeFileSync('/tmp/main/des/t1.jpg',cv.toBuffer('image/jpeg',92));
+T.forEach((f,i)=>{const p=base();f(p);B.draw(c,p,q=>[680*i+290+(q[0]-560)*s,1050+(q[1]-1960)*s],s);});K.fs.writeFileSync((process.env.PV||'/tmp/main/des')+'/t1.jpg',cv.toBuffer('image/jpeg',92));

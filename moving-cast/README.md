@@ -10,4 +10,5 @@ Preview: `node s12.js sheet out.jpg 1,5,9 3 640`.
 
 Rules learnt: one drawing gives one angle (facing the other way = flipped, on a cut). When a hand changes shape, bring the old and new hand to the same place and angle first (`dirs`, `wrist` in `stage.js`).
 Keep Des's lids and brows kind when his head tips. Pencils, sandwiches and books belong to the hand that holds them.
+`people/NAME.js` holds each guest character. `acting.js` is ready-made talking, listening, blinking and chewing. `office.js` is the hospital office and blackboard. `mux.sh` puts an approved sound under a scene, `join.sh` joins scenes. Finished scenes, small size: `clips/`.
 The paths inside point at Claude's workspace (`/home/claude/w`); the approved drawings are the masters in `masters/ep1/`.

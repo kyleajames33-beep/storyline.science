@@ -1,0 +1,10 @@
+// the nurse on her knees (depth/annanurse.png). Below the waist she stays put; above it she bends, breathes, reaches
+module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;
+return {art:'nursek',J:{hip:[665,660],top:420,neck:[705,392],neckY:[410,340],hipN:[600,700],hipF:[720,700],knee:[700,800],ank:[700,900],SN:[590,440],SF:[792,440]},
+  arms:{armN:{E:[568,640],W:[694,770],hand:45,ew:30,sew:[-40,80],parts:[['armN']]},armF:{E:[818,600],W:[968,620],hand:0,ew:26,sew:[-30,70],parts:[['armF']]}},
+  draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*13,aF=p.armF||{},aN=p.armN||{};if(!aF.over)S.arms('F');S.part('low',S.body);S.part('neck',S.neck);S.poly([[586,392],[600,376],[636,362],[660,376],[650,410],[600,410]],S.body,'#857b76');S.line([[588,380],[604,373],[632,364]],S.body,6);S.part('bodice',S.body);if(aF.over)S.arms('F');
+    S.part('bun',hd);S.poly([[690,250],[690,205],[740,166],[800,138],[856,146],[884,200],[880,240],[862,240],[838,190],[812,176],[776,208],[736,232],[706,262]],hd,'#6f5d49');S.part('face',(x,y)=>{const w=sm(y,316,356)*sm(x,690,740);return hd(x-w*jw*.1,y+w*jw);});S.part('collar',S.body);if(!aN.late)S.arms('N');
+    for(const [k,e]of[['N',{pc:[783,257],pr:[6.4,8.4],pk:[9,6],lw:5,flick:[-4,3,7,-1],rim:3.4,low:f.low}],['F',{pc:[846,260],pr:[5.6,8],pk:[6,6],lw:4.6,flick:[-1,1,4,3],rim:3.2,low:f.low}]])S.eye(S.D.eyes[k],hd,cl((f.lid||0)+.04),f.gaze||[.4,0],e);
+    const mv=(x,y)=>hd(x,y+jw*.12);if(op>.07)mouth(S,mv,[772,322],[826,338],{open:op,wide:f.wide,smile:(f.smile??.6)*.7},{h:32,lw:4.4,sag:9,tick:0});else{const s=(f.smile??.8);S.line([[768,322+4*(1-s)],[782,328+6*s],[800,331+8*s],[818,333+4*s],[830,334-2*s]],hd,4.2);}
+    const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[788,216],-wr*8);return hd(q[0],q[1]-br*9);});S.part('browF',(x,y)=>{const q=rot([x,y],[860,222],wr*8);return hd(q[0],q[1]-br*8);});
+    S.part('hair',hd);S.part('cap',(x,y)=>{const q=rot([x,y],[740,200],(p.cap||0)*sm(700-x+ (200-y)*.6,0,140));return hd(...q);});if(aN.late)S.arms('N');if(S.onTop)S.onTop(S,p);}};};

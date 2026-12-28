@@ -33,4 +33,4 @@ const mate={art:'mate',J:{hip:[590,1300],top:640,neck:[590,590],neckY:[720,590],
 class Lump extends C.Fig{constructor(){super('craig');}
   draw(c,p,T,s){const S=this.set(c,T,s),b=p.breath||0,h=p.head||0;const W=(x,y)=>{const u=cl((905-y)/700),back=sm(x,1180,760),v=b*(9*u*u+16*u*back),hd=sm(x,1000,1180);let q=[x-(x-700)*b*.006*u,y-v*(1-.45*hd)];if(hd>0){const r=rot(q,[1250,880],h);q=[mix(q[0],r[0],hd),mix(q[1],r[1],hd)];}return q;};
     S.part('all',W);S.eye(S.D.eyes.N,W,1-cl(p.eye||0),p.gaze||[.3,0],{pc:[1300,598],pr:[21,21],pk:[34,10],lw:8,flick:[-6,2,6,-2]});}}
-module.exports={Lump,Biped,foot,sink,...C,CAST:{des,jayden,mate},CAST_:{Lump},make:n=>new Biped(module.exports.CAST[n])};
+module.exports={Lump,Biped,foot,sink,...C,CAST:{des,jayden,mate},CAST_:{Lump},make:n=>{if(module.exports.CAST[n])return new Biped(module.exports.CAST[n]);const f=__dirname+'/people/'+n+'.js',q=require(f)(module.exports);return q.draw&&q.set?q:new Biped(q);}};

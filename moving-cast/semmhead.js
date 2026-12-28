@@ -1,0 +1,7 @@
+// Semmelweis's standing head (art/semm.json), so other poses of him can wear it. F: a Fig of 'semm', hd: where a point of that head goes
+module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;return (F,hd,p)=>{const S=F,f=p.face||{},h=p.hair||0,hr=(x,y)=>{const w=sm(Math.hypot(x-590,y-420),190,360),q=rot([x,y],[560,330],h*w);return hd(q[0],q[1]);},op=f.open||0,jw=op*20,ch=f.chin||0;
+    S.part('hairF',hr);S.part('face',(x,y)=>{const w=sm(y,474,520)*sm(x,500,570);return hd(x-w*jw*.1,y+w*(jw+ch));});
+    for(const [k,e]of[['N',{pc:[602,340],pr:[9,11],pk:[13,9],lw:7,flick:[-7,3,9,0],rim:5,low:f.low,white:'#fffdf8'}],['F',{pc:[684,340],pr:[8,10.5],pk:[8,9],lw:6.4,flick:[-2,1,7,3],rim:5,low:f.low,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??.0)+.14),f.gaze||[0,0],e);
+    const mv=(x,y)=>hd(x,y+jw*.2);if(op>.07)mouth(S,mv,[600,487],[668,485],{open:op,wide:f.wide,smile:(f.smile||0)*.6-.1},{h:44,lw:6,sag:10,tick:0});else{const s=(f.smile??-.15)*7;S.line([[616,497],[628,496+s],[646,495+s],[660,491]],hd,4.6);}
+    S.part('burnF',hd);S.part('tash',(x,y)=>{const w=Math.abs(x-640)/90;return hd(x,y-op*3+(f.tashy||0)*w-(f.smile||0)*3*w*w);});S.part('nose',hd);S.part('hair',hr);S.part('ear',hd);
+    const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[606,272],-wr*9);return hd(q[0],q[1]-br*14);});S.part('browF',(x,y)=>{const q=rot([x,y],[694,278],wr*9);return hd(q[0],q[1]-br*13);});};};

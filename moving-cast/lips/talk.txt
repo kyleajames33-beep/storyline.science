@@ -1,0 +1,162 @@
+
+== scene 1  84.1s  mix.wav
+    1.14 +2.24 nurse: 
+    3.61 +1.11 nurse: 
+    4.97 +1.18 anna: 
+    6.50 +2.55 nurse: 
+    9.56 +1.73 anna: 
+   12.05 +2.33 anna: 
+   16.61 +2.39 des: 
+   20.54 +3.45 mate: 
+   24.91 +2.27 mate: 
+   27.37 +1.23 mate: 
+   28.89 +1.68 mate: 
+   30.83 +1.95 mate: 
+   33.04 +1.35 mate: 
+   38.85 +2.15 jay: 
+   43.27 +2.32 des: 
+   45.79 +2.21 jay: 
+   48.74 +1.06 mate: 
+   50.00 +1.06 mate: 
+   51.27 +1.25 mate: 
+   52.99 +1.35 anna: 
+   54.65 +1.29 nurse: 
+   56.14 +0.68 nurse: 
+   58.29 +1.34 nurse: 
+   59.76 +2.24 nurse: 
+   62.09 +2.05 nurse: 
+   65.50 +2.14 semm: 
+   68.01 +1.44 anna: 
+   69.81 +1.90 semm: 
+   72.23 +1.43 anna: 
+   74.24 +2.14 semm: 
+   76.59 +2.23 semm: 
+   79.65 +0.78 des: 
+   81.05 +2.48 semm: 
+
+== scene 3  60.5s  mix3.wav
+    3.00 +2.18 jay: So what's different about Door Two?
+    5.70 +5.22 semm: They've got midwives. We've got doctors. We're supposed to be the safe one.
+   11.75 +1.99 des: You thought the priest was killing them?
+   14.45 +1.13 semm: Not on purpose.
+   16.35 +6.22 semm: When a mother's dying, he walks through ringing a little bell. I thought he might be frightening the others to death.
+   23.20 +1.41 jay: What'd you do?
+   25.45 +1.02 semm: I took his bell.
+   29.35 +0.74 priest: Ding.
+   33.90 +0.91 jay: It's germs.
+   35.35 +0.85 semm: It's what?
+   36.80 +3.39 jay: Germs. Tiny living things. You get them on your hands.
+   40.75 +0.73 semm: Show me one.
+   42.10 +1.40 jay: Have you got a microscope?
+   47.00 +1.15 jay: Ours plugs in.
+   49.30 +0.48 semm: Ah.
+
+== scene 4  45.6s  pre4.wav
+    1.35 +1.54 des: Does it do it all the time?
+    3.75 +0.50 semm: Sorry?
+    4.75 +4.03 des: The fault. Is it always there, or does it come and go?
+   10.00 +1.76 semm: It comes and goes.
+   12.70 +7.54 des: Thirty-nine. Thirty-eight. Then it drops right off. Ten. Six. What'd you do there?
+   20.75 +2.95 semm: Nothing. They gave my job to somebody else for the winter.
+   24.70 +0.94 jay: What's under here?
+   27.55 +0.98 semm: Fifty-seven.
+   31.30 +1.08 des: What'd you change?
+   33.00 +1.70 semm: Nothing. I got my job back.
+   37.10 +2.13 des: This other bloke. Was he any good?
+   39.75 +2.88 semm: Not really. He hardly ever went downstairs.
+   43.10 +1.26 jay: What's downstairs?
+
+== scene 5  62.4s  pre5.wav
+    1.70 +1.34 jay: What's that smell?
+    3.75 +1.09 semm: Dead people.
+    5.95 +0.58 jay: Oh.
+    7.50 +1.61 jay: You brought the sandwich?
+    9.75 +1.25 des: It's a good sandwich.
+   12.20 +7.09 semm: Every mother we lose, I open her up and try to see why. Nearly every morning, before anyone's awake.
+   20.15 +0.78 mate: And then?
+   21.85 +3.22 semm: Then I wash, and I go up and look after the living ones.
+   30.90 +0.82 des: Whose is this?
+   32.45 +7.27 semm: Jakob's. My friend. A student was cutting open a body. The knife slipped, and it caught Jakob's finger.
+   40.55 +0.91 des: How bad?
+   42.20 +4.68 semm: Barely a scratch. I went on holiday. When I got back he was dead.
+   47.95 +5.33 semm: I read what they found inside him. Pus, everywhere. It's what I find in the mothers.
+   54.00 +1.94 jay: But he wasn't having a baby.
+   57.00 +0.98 semm: No.
+   59.90 +1.92 nurse: Doctor! She can't wait!
+
+== scene 6  34.4s  pre6.wav
+    0.70 +1.20 anna: Is it four?
+    2.20 +1.04 nurse: Nearly, love.
+    8.30 +0.95 anna: Your hands.
+    9.75 +1.04 semm: They're clean.
+   11.55 +1.17 anna: They smell like her.
+   14.30 +4.12 anna: My sister. When they let me see her. She smelled like that.
+   28.60 +1.67 semm: I got my job back.
+   32.00 +0.85 semm: It's me.
+
+== scene 6b  32.9s  pre6b.wav
+    0.20 +1.52 anna: Doctor, please!
+    2.00 +3.56 semm: I can't examine her! Not with these! Get the midwives!
+    5.85 +2.74 nurse: Door Two's not open! It's five to!
+   15.35 +1.02 semm: It's four o'clock.
+   28.90 +2.09 semm: I've been carrying it up the stairs.
+
+== scene 7  42.6s  pre7.wav
+    1.30 +1.18 des: Swimming pool.
+    3.00 +2.52 semm: It's chlorine. Nothing else gets rid of the smell.
+    5.85 +1.34 jay: We just use soap.
+    7.65 +1.45 semm: Do you cut up dead people?
+    9.55 +0.74 jay: No.
+   10.60 +1.06 semm: Then soap's fine.
+   12.70 +1.02 stu: They're clean.
+   14.30 +0.72 des: Smell 'em.
+   27.20 +1.33 jay: What if you're wrong?
+   29.15 +1.82 semm: Then we'll have very clean hands.
+   31.80 +1.37 jay: How long till you know?
+   33.70 +0.86 semm: Months.
+   36.50 +1.28 des: We've got a thing for that.
+   38.50 +2.84 mate: It does not always go where you ask.
+
+== scene 8  50.2s  pre8.wav
+    5.20 +1.57 jay: You forgot to fill in March.
+    7.30 +1.78 semm: No. I didn't.
+    9.60 +1.42 jay: Nobody died?
+   11.50 +0.95 semm: Nobody.
+   16.10 +1.17 jay: What are you doing?
+   18.00 +1.15 semm: The ones before.
+   21.90 +1.12 des: You weren't to know.
+   24.00 +1.48 semm: I never missed a morning.
+   33.20 +0.69 semm: Wait.
+
+== scene 9  62.6s  pre9.wav
+    2.40 +1.55 klein: What was on your hands?
+    4.60 +0.77 semm: I don't know.
+    6.00 +0.84 klein: Can you show me?
+    7.60 +0.44 semm: No.
+   11.30 +6.21 klein: Last March there was a revolution. My students were out in the street. Of course your numbers were good.
+   18.40 +1.45 semm: And the other eleven months?
+   24.60 +3.00 klein: Do you know who first sent the students downstairs?
+   28.60 +0.65 semm: You did.
+   30.00 +4.24 klein: Twenty-five years ago. I thought it would make them better doctors.
+   35.20 +0.98 semm: So did I.
+   37.40 +1.62 klein: Then what are you telling me?
+   41.40 +0.89 semm: That it was us.
+   48.20 +3.61 klein: Your post ends on the twentieth. We've chosen Doctor Braun.
+   55.00 +4.89 klein: And Doctor. The corridor clock's been five minutes fast for two years.
+
+== scene 10  46.8s  pre10.wav
+    3.00 +2.85 mate: Dear Professor. You are a murderer.
+    6.30 +0.84 des: Bit strong.
+    7.75 +1.36 semm: Is he washing his hands?
+    9.60 +1.19 des: Doesn't sound like it.
+   13.00 +3.15 mate: Dear Professor. You are also a murderer.
+   17.00 +3.18 jay: Did you ever write to them before? Like, nicely?
+   22.10 +3.39 semm: I thought the numbers were enough. I waited thirteen years.
+   27.60 +2.53 jay: Come with us. We know people who'd believe you.
+   30.80 +1.51 semm: And who'd write to these ones?
+   35.90 +7.71 mate: Four years later he fell ill. They took him to an asylum in Vienna. In two weeks he was dead. Blood poisoning.
+
+== scene 11  32.4s  
+    2.20 +5.18 herv: And I'll be dead, gentlemen, before anybody finds this germ of yours.
+   16.30 +2.37 past: I think it looks like this.
+   28.20 +1.87 jay: He asked me to show him one.

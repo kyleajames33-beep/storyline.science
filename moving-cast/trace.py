@@ -26,6 +26,12 @@ class Pic:
         m=pm(s.U.shape,P);a=np.bincount(s.l.ravel(),minlength=s.n);b=np.bincount(s.l[m],minlength=s.n);lt=np.bincount(s.l.ravel(),s.g.min(2).ravel(),s.n)/np.maximum(a,1);return [i for i in range(1,s.n) if a[i]>mn and a[i]<mx and b[i]/a[i]>most and lt[i]<225 and s.fat[i]>=thin or a[i]<k_]
     def at(s,*Q):      # the drawn shapes under these points
         return s.keep([int(v) for v in {int(s.l[int(y),int(x)]) for x,y in Q}-{0}])
+    def solid(s,P,paper=232,fill=False):      # everything drawn inside this outline, black or not
+        m=pm(s.U.shape,P)&(s.g.min(2)<paper);pw=cv2.dilate((s.g.min(2)>=paper).astype(np.uint8),np.ones((7,7),np.uint8))>0;m&=~(pw&(s.g.max(2)>90))
+        if fill:c,_=cv2.findContours(m.astype(np.uint8),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);f=np.zeros(m.shape,np.uint8);cv2.drawContours(f,c,-1,1,-1);m=f>0
+        s.U|=m;return s
+    def fill(s):      # close every hole inside what is kept so far (eyes, mouths, buttons)
+        d=(s.g.max(2)<70)&(cv2.dilate(s.U.astype(np.uint8),np.ones((9,9),np.uint8))>0);m=(s.U|d).astype(np.uint8);c,_=cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);f=np.zeros(m.shape,np.uint8);cv2.drawContours(f,c,-1,1,-1);f=cv2.erode(f,np.ones((3,3),np.uint8));s.U|=(f>0);return s
     def area(s,P,most=.6):return s.keep(s.ids(P,most),None)
     def clip(s,P):return s.keep(s.ids(P,.02),P)
     def paint(s,P,c,curve=False):      # new flat colour where something was in the way

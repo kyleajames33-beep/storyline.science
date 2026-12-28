@@ -1,0 +1,17 @@
+// the student with the clean hands (build_student.py). p.roll 0..1: how far his sleeves are pushed up
+module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;
+return {art:'student',J:{hip:[530,1080],top:640,neck:[530,560],neckY:[620,520],hipN:[440,1100],hipF:[560,1100],knee:[560,1460],ank:[560,1836],toe:[752,1925],heel:[508,1905],
+  legs:{N:{hip:[440,1100],knee:[405,1480],ank:[378,1870]},F:{hip:[560,1100],knee:[560,1460],ank:[560,1836]}},SN:[340,690],SF:[648,690]},
+  arms:{armN:{E:[292,930],W:[312,1165],hand:84,ew:44,sew:[-40,100],parts:[['armN']]},armF:{E:[668,905],W:[695,1130],hand:84,ew:44,sew:[-40,90],parts:[['armF']]},
+    up:{E:[286,950],W:[446,905],hand:-78,ew:44,sew:[-40,100],split:['upNs','upNh'],parts:[]},upF:{E:[756,968],W:[804,872],hand:-74,ew:40,sew:[-40,90],split:['upFs','upFh'],parts:[]},washN:{E:[427,928],W:[745,995],ew:46,sew:[-50,110],parts:[['armNw']]},washF:{E:[640,925],W:[752,985],ew:40,sew:[-40,90],parts:[['armFw']]}},
+  draw(S,p){const hd=S.head,f=p.face||{},cs=p.coat||0,J=S.J;const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,980,1480);return[b[0]+u*u*cs*k*26,b[1]-u*u*Math.abs(cs*k)*6];};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1070,1240);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
+    // raised arms: hand, bare forearm, then the sleeve, which can slide back towards the elbow
+    const arm=k=>{const A=S.arm[k],v=A.v;if(!v.split){S.arms(k);return;}const r=p.roll||0,e=v.E,w=v.W,n=Math.hypot(w[0]-e[0],w[1]-e[1]),d=[(w[0]-e[0])/n,(w[1]-e[1])/n],q=[-d[1],d[0]];const L=(a,b)=>[e[0]+d[0]*a+q[0]*b,e[1]+d[1]*a+q[1]*b],R0=(x,y)=>rot([x,y],e,A.f,A.E);
+      if(r>.02){S.poly([L(n*.1,-27),L(n+14,-24),L(n+14,24),L(n*.1,30)],R0,'#f7c4a0');S.poly([L(n*.1,10),L(n+14,8),L(n+14,24),L(n*.1,30)],R0,'#dc9a78');S.line([L(n*.1,-27),L(n+16,-24)],R0,9);S.line([L(n*.1,30),L(n+16,24)],R0,9);}S.part(v.split[1],A.hand);
+      S.part(v.split[0],(x,y)=>{const a=(x-e[0])*d[0]+(y-e[1])*d[1],b=(x-e[0])*q[0]+(y-e[1])*q[1],m=a>0?r*a*.62*(1-sm(Math.abs(b),62,84)):0,z=L(a-m,b*(1+.10*r*sm(a,0,60)));return A.fn(z[0],z[1]);});};
+    S.part('coatB',skirt(.7));for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
+    const aF=p.armF||{},aN=p.armN||{};if(!aF.over)arm('F');S.part('torso',(x,y)=>y<620?S.neck(x,y):S.body(x,y));S.part('coatF',skirt(1));S.part('coatN',skirt(1));if(aF.over)arm('F');if(!aN.late)arm('N');
+    const op=f.open||0,jw=op*17;S.part('head',(x,y)=>{const w=sm(y,424,480)*sm(x,500,560),h=sm(Math.hypot(x-560,y-380),200,330),q=rot([x,y],[560,330],(p.hair||0)*h*(1-w));return hd(q[0]-w*jw*.1,q[1]+w*jw);});
+    for(const [k,e]of[['N',{pc:[604,322],pr:[9.5,11.5],pk:[15,11],lw:7,flick:[-5,2,6,1],rim:5,low:f.low,white:'#fffdf8'}],['F',{pc:[676,322],pr:[8.5,11],pk:[9,10],lw:6.4,flick:[-3,2,5,2],rim:5,low:f.low,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid||0)+.05),f.gaze||[0,0],e);
+    const mv=(x,y)=>hd(x,y+jw*.15);if(op>.07)mouth(S,mv,[584,434],[666,446],{open:op,wide:f.wide,smile:(f.smile||0)*.8},{h:44,lw:6,sag:12});else{const s=(f.smile??.5);S.line([[576,428-3*s],[592,436+3*s],[618,443+8*s],[646,446+5*s],[664,444-2*s]],hd,5.4);if(s>.2)S.line([[571,421],[576,427-3*s],[574,435]],hd,4);}
+    const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[600,252],-wr*9);return hd(q[0],q[1]-br*14);});S.part('browF',(x,y)=>{const q=rot([x,y],[690,258],wr*9);return hd(q[0],q[1]-br*13);});if(aN.late)arm('N');if(S.onTop)S.onTop(S,p);}};};

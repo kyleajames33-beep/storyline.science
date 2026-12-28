@@ -1,0 +1,8 @@
+// Des from behind, face in profile (depth/board4). p: {lean, head, sh, arm:{u,f,h}, open, blink}
+module.exports=K=>{const {Fig,rot,sm,mix,cl}=K;const F=new Fig('desback');F.draw=(c,p,T,s)=>{F.set(c,T,s);const L=p.lean||0,body=(x,y)=>{const w=sm(y,1150,700);const q=rot([x,y],[585,1120],L*w);return[q[0],q[1]-(p.sh||0)*sm(y,900,680)];},hdp=[600,640],hd=(x,y)=>{const o=body(...hdp);return rot([x,y],hdp,(p.head||0)+L,o);};
+  const S=[690,752],E=[952,776],W=[1040,510],a=p.arm||{},u=a.u||0,f=a.f||0,h=a.h??f,S2=body(...S),E2=rot(E,S,u,S2),W2=rot(W,E,f,E2);F.tip=rot([1118,340],W,h,W2);
+  F.part('low',(x,y)=>[x,y]);const l=p.larm||0;F.part('armS',(x,y)=>{const w=sm(y,780,980),b=body(x,y),q=rot([x,y],[360,800],l,body(360,800));return[mix(b[0],q[0],w),mix(b[1],q[1],w)];});F.part('shirt',body);
+  F.part('armP',(x,y)=>{const b=body(x,y),q=rot([x,y],S,u,S2),r=rot([x,y],E,f,E2),z=rot([x,y],W,h,W2),w0=sm(x,690,800);const along=((x-E[0])*(W[0]-E[0])+(y-E[1])*(W[1]-E[1]))/280,dv=sm((x-E[0])*.72-(y-E[1])*.69,-45,45),w2=sm(along,250,300);let m=[mix(b[0],q[0],w0),mix(b[1],q[1],w0)];m=[mix(m[0],r[0],dv),mix(m[1],r[1],dv)];return[mix(m[0],z[0],w2*dv),mix(m[1],z[1],w2*dv)];});
+  const op=p.open||0;F.part('head',(x,y)=>{const w=sm(y,572,596)*sm(x,640,700);return hd(x-w*op*4,y+w*op*20);});if(op>.08){const m=op*20;F.poly([[716,586],[738,582],[752,584],[748,588+m*.9],[726,590+m]],hd,'#4a1a1a');F.line([[752,584],[738,582],[716,586],[726,590+m],[748,588+m*.9]],hd,5);}
+  if(p.blink>.5){F.poly([[684,440],[712,434],[724,450],[720,470],[690,470]],hd,'#f3a56f');F.line([[686,456],[704,462],[722,456]],hd,5);}
+  F.part('hat',(x,y)=>{const q=rot([x,y],[570,420],p.hat||0);return hd(...q);});return F;};return F;};
