@@ -1,7 +1,7 @@
 # HANDOVER: start here (new chat)
 
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
-> - **How characters move is not settled.** Read the box at the top of `CLAUDE.md` and ask Kyle first.
+> - **How things move is settled:** the box at the top of `CLAUDE.md`, worked example in `des-traced/`. Episodes 1 and 2 are being re-animated that way, scene by scene.
 > - **Rejected by Kyle:** the shot in `characters-in-code/`. Kept for the record only; don't build on it.
 > - **Episode 1 "The Best Doctor in Vienna":** script v18 and all voices are done and stay. Scenes 1 to 10 exist in the old bent-picture look, for timing and sound only. Scenes 11 and 12 were stopped.
 > - **Episode 2:** only the opening exists in the old look. Version 7 voices still to record.

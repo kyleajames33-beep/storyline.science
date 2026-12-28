@@ -266,3 +266,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **2026-12-28 (Decided, Kyle, 1:22 pm):** rejected the shot of Des built from scratch in code: "Woah that's terrible don't do that". No other character gets built that way. How characters should move is open again.
 - **2026-12-28 (Kyle, 1:24 pm: "Yeh I agree with you"):** agreed the code-built Des failed because it was 3D underneath and made up from scratch. Next: a few seconds of the real Des, traced from his approved drawing, flat, with the whole body moving, before anything else is touched.
 - **2026-12-28 (Done, Claude, waiting on Kyle):** that test, 10 seconds: `des-traced/real-des-720.mp4`.
+- **2026-12-28 (Decided, Kyle, 1:35 pm):** the traced Des is approved ("Yes way better"). Re-animate the rest of Episodes 1 and 2 this way, "so the background and people can move better". Backgrounds get moving layers too.

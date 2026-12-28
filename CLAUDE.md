@@ -5,15 +5,15 @@
 > (append every new decision of Kyle's there, oldest first; mark Claude ideas as Proposed until Kyle agrees).
 > Full pre-tidy version: `docs/archive/CLAUDE-full-2026-12-01.md`.
 
-> ## HOW CHARACTERS MOVE: NOT SETTLED (28 Dec 2026). Ask Kyle before animating anything
-> - **What Kyle wants (his words, 28 Dec):** "natural movement not this zoom in/face pulse stuff, their parts should move";
->   characters and backgrounds that "seem real, not pictures in front of pictures".
-> - **Rejected, 28 Dec 12:54 pm:** finished pictures bent by code with mostly the arms jointed (Episode 1 scenes 1 to 11).
-> - **Rejected, 28 Dec 1:22 pm:** Des rebuilt from scratch as code shapes (`characters-in-code/`): "that's terrible don't do that".
->   Don't build any other character that way.
-> - **Liked before:** the torchlight test of Des and Mate, 22 Dec ("outstanding").
-> - **Why it failed (agreed with Kyle, 28 Dec 1:24 pm):** it was 3D underneath, and Des was made up instead of traced from his approved drawing.
-> - **Waiting on Kyle:** the real Des traced flat from his approved drawing with every joint moving: `des-traced/`.
+> ## HOW EVERYTHING MOVES (settled 28 Dec 2026): read before animating anything
+> **Decided (Kyle, 28 Dec 1:35 pm, on `des-traced/`):** "Yes way better, we need to re animate the rest of ep 1 and 2 so the
+> background and people can move better." This overrides every older animation method in this file and in `docs/`.
+> - **People:** traced from their approved drawings into separate flat shapes on joints (`des-traced/`). Never made up from
+>   scratch, never 3D, never a finished picture bent or swapped. The whole body moves, not just the arms.
+> - **Backgrounds:** real layers with parts that move by themselves, and people walk between them. Not one flat painting.
+> - No slow zooms, face pulses or constant wobble. One drawing gives one angle; a real turn needs a second approved drawing.
+> - **Rejected:** finished pictures bent by code (Episode 1 up to 28 Dec), and Des made from scratch as 3D shapes (`characters-in-code/`).
+> - Episode 1's story, voices, sound and timing stay. Episode 2 needs its version 7 voices first.
 
 ## What it is
 Story-driven cartoon YouTube videos about the wildest true stories behind science: "OverSimplified meets Horrible
