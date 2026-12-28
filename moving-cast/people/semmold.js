@@ -1,7 +1,7 @@
 // Semmelweis in 1861, writing. Traced from depth/semmold.png. He faces left and down; his desk and letters come with him. p.w (0..1): where the pen is along its line
 module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K;const J={hip:[975,960],top:500,neck:[1012,500],neckY:[560,470],hipN:[950,960],hipF:[1000,960],knee:[1000,1160],ank:[1000,1360],toe:[1060,1400],heel:[980,1400],SN:[1262,500],SF:[832,510]};
 return {art:'semmold',J,arms:{armN:{E:[1392,790],W:[1176,830],hand:176,ew:46,sew:[-60,80],parts:[['armN']]},armF:{E:[690,776],W:[752,808],hand:20,ew:30,sew:[-60,70],parts:[['armF']],front:[['handF','hand']]}},
-  draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*16;S.part('back',S.body);S.part('neck',S.neck);S.part('body',S.body);
+  draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*16;S.part('back',S.body);S.part('neck',S.neck);if(S.D.parts.lap)S.part('lap',S.body);S.part('body',S.body);
     const jaw=(x,y)=>{const w=sm(y,470,506)*(1-sm(x,1010,1050));return hd(x,y+w*jw);};S.part('head',jaw);
     for(const [k,e]of[['N',{pc:[970,362],pr:[9,9.5],pk:[12,8],lw:6,flick:[-4,4,8,-2],rim:3.4,white:'#fbf6ec'}],['F',{pc:[888,371],pr:[7.5,9.5],pk:[8,8],lw:5.6,flick:[-5,4,4,-3],rim:3.4,white:'#fbf6ec'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)+.14),f.gaze||[0,0],e);
     if(op>.07)mouth(S,(x,y)=>hd(x,y+jw*.2),[926,478],[978,476],{open:op,wide:f.wide,smile:-.1},{h:36,lw:5,sag:8,tick:0});else S.line([[937,480],[950,478+((f.smile||0)*4)],[966,479]],hd,4);

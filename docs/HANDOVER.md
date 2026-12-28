@@ -12,7 +12,7 @@ Kept up to date during every session. If you're a new Claude chat picking this p
 first, then the files in "Read next". Last updated: 2026-12-02 (evening).
 
 
-> **28 Dec, afternoon:** `moving-cast/` is the working kit for re-animating both episodes (read its README). All of Episode 1 is re-animated, joined (9 min 44) and sent to Kyle at 3:10 pm (`moving-cast/clips/des-and-mate-ep1-720.mp4`; join with `moving-cast/joinep1.sh`). ChatGPT (6.3 Astra) check is next. Episode 2 (script version 7, voices recorded) is being animated the same way, scene by scene.
+> **28 Dec, afternoon:** `moving-cast/` is the working kit for re-animating both episodes (read its README). All of Episode 1 is re-animated, joined (9 min 44) and sent to Kyle at 3:10 pm (`moving-cast/clips/des-and-mate-ep1-720.mp4`; join with `moving-cast/joinep1.sh`). ChatGPT's check of that cut is in `docs/episodes/ep1-review/chatgpt-review-10.md`. Kyle then sent 15 screenshots of faults; every scene is being corrected from both lists (hands, far arms, washing, listeners, mouths), then rendered and joined again under the same name. Episode 2 (script version 7, voices recorded) is being animated the same way, scene by scene.
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true

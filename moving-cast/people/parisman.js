@@ -2,7 +2,7 @@
 module.exports=(K,g)=>{const {cl,mix,sm,rot,mouth}=K;g.draw=(S,p)=>{const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
   const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,960,1420);return[b[0]+u*u*(cs*k*26),b[1]-u*u*(Math.abs(cs*k)*5+cy*9)];},leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1050,1220);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
   S.part('coatB',skirt(.7));for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
-  const aF=p.armF||{},aN=p.armN||{};const far=()=>{S.arms('F');if(p.chalk){S.poly(g.chalk,S.arm.F.hand,'#f4f2ea');S.line(g.chalk.concat([g.chalk[0]]),S.arm.F.hand,6);const c=g.chalk;S.line([c[1],[(c[1][0]+c[4][0])/2+2,(c[1][1]+c[4][1])/2+4],c[4]],S.arm.F.hand,3.4,'#9d9a90');}};
+  const aF=p.armF||{},aN=p.armN||{};const far=()=>{if(p.preF)p.preF(S);S.arms('F');if(p.chalk){S.poly(g.chalk,S.arm.F.hand,'#f4f2ea');S.line(g.chalk.concat([g.chalk[0]]),S.arm.F.hand,6);const c=g.chalk;S.line([c[1],[(c[1][0]+c[4][0])/2+2,(c[1][1]+c[4][1])/2+4],c[4]],S.arm.F.hand,3.4,'#9d9a90');}};
   S.part('vest',S.body);S.part('neck',S.neck);S.part('coatF',skirt(1));if(!aF.over)far();S.part('coatN',skirt(1));if(aF.over)far();if(!aN.late)S.arms('N');
   if(g.gold)S.line([[392,936],[420,950],[446,946],[462,920],[472,878]],S.body,6,'#c9a03c');
   const op=f.open||0,M=g.mouth,jw=op*17,jaw=(x,y)=>{const w=sm(y,M.jaw[0],M.jaw[1])*sm(x,320,390);return hd(x-w*jw*.1,y+w*jw);};S.part('head',jaw);

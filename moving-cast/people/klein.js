@@ -1,7 +1,18 @@
 // Professor Klein at his desk, traced from depth/klein.png. He faces left. p.under: hands gone into his lap (behind the desk)
 module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K;const J={hip:[1290,980],top:500,neck:[1252,430],neckY:[475,415],hipN:[1250,980],hipF:[1330,980],knee:[1330,1200],ank:[1330,1400],toe:[1400,1440],heel:[1300,1440],SN:[1528,530],SF:[1040,520]};
-return {art:'klein',J,arms:{armN:{E:[1562,800],W:[1384,888],hand:172,ew:50,sew:[-60,90],parts:[['armN']]},armF:{E:[948,702],W:[864,806],hand:150,ew:40,sew:[-60,80],parts:[['armF']]}},
-  draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*17;S.part('body',S.body);if(p.underF)S.arms('F');if(p.underN)S.arms('N');S.part('neck',S.neck);S.part('collar',S.neck);
+
+// his papers: the month tables. page: {A:[dx,dy,degrees], B:[...]} moves the top sheet of the pile on the left, and the sheet on the right
+const PA='#f1e8d6',PS='#cbbfb0',WD='#6e4e39',PEN='#6d6358';
+const A1=[[555,933],[800,980],[1018,874],[788,852]],A2=[[563,953],[810,995],[1022,888],[790,866]],B1=[[913,1000],[1220,1039],[1369,911],[1110,882]];
+const sheet=(S,Q,m=[0,0,0],marks,sh=9)=>{const o=[(Q[0][0]+Q[2][0])/2,(Q[0][1]+Q[2][1])/2],W=(x,y)=>rot([x,y],o,m[2]||0,[o[0]+(m[0]||0),o[1]+(m[1]||0)]);S.poly(Q.map(([x,y])=>[x+7,y+sh]),W,WD);S.poly(Q,W,PA);
+  const at=(u,v)=>{const a=[mix(Q[0][0],Q[1][0],u),mix(Q[0][1],Q[1][1],u)],b=[mix(Q[3][0],Q[2][0],u),mix(Q[3][1],Q[2][1],u)];return[mix(a[0],b[0],v),mix(a[1],b[1],v)];};if(marks)marks(at,W);S.line(Q.concat([Q[0]]),W,4.6);};
+const table=(S,seed)=>(at,W)=>{const h=i=>{const x=sin(i*12.9898+seed*78.2)*43758.5;return x-Math.floor(x);};for(let r=0;r<8;r++){const v=.88-r*.085;S.line([at(.10,v),at(.10+.16+.10*h(r),v)],W,2.6,PEN);S.line([at(.42,v),at(.50+.05*h(r+20),v)],W,2.6,PEN);
+    for(let k=0;k<3;k++){const u=.66+k*.075,q=[];for(let j=0;j<5;j++)q.push(at(u+.04*h(r*7+k*3+j),v+.028*(j/2-1)));S.line(q,W,2.4,PEN);}}S.line([at(.08,.19),at(.90,.19)],W,2.6,PEN);const g=[];for(let j=0;j<=16;j++)g.push(at(.52+j*.021,.10+.022*sin(j*2.3)*(1-j/24)));S.line(g,W,2.4,PEN);};
+const papers=(S,g)=>{sheet(S,A2,[0,0,0],null,9);sheet(S,A1,g.A,table(S,3),5);sheet(S,B1,g.B,table(S,8),9);if(g.L)letter(S,g.L);};
+// the letter: folded once, his seal on it. L: [x,y,degrees] of its middle on the desk
+const letter=(S,m)=>{const W=(x,y)=>rot([x,y],[0,0],m[2]||0,[m[0],m[1]]),Q=[[-118,8],[20,38],[118,-12],[-14,-36]];if(!m[3])S.poly(Q.map(([x,y])=>[x+6,y+7]),W,WD);S.poly(Q,W,'#f7f0e0');S.poly([[-118,8],[20,38],[26,29],[-100,1]],W,PS);S.line(Q.concat([Q[0]]),W,4.6);S.line([[-66,-14],[70,14]],W,2.6,PEN);const e=[];for(let i=0;i<22;i++)e.push([2+15*Math.cos(i/22*2*Math.PI)*(1+.07*sin(i*2.1)),1+9*sin(i/22*2*Math.PI)*(1+.07*sin(i*2.1))]);S.poly(e,W,'#8e2f2a');S.line(e.concat([e[0]]),W,3.4);S.poly(e.map(([x,y])=>[2+(x-2)*.45-2,1+(y-1)*.45-1.5]),W,'#b4483c');};
+return {letter,art:'klein',J,arms:{armN:{E:[1562,800],W:[1384,888],hand:172,ew:50,sew:[-60,90],parts:[['armN']]},armF:{E:[948,702],W:[864,806],hand:150,ew:40,sew:[-60,80],parts:[['armF']]}},
+  draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*17;S.part('lap',S.body);S.part('body',S.body);S.poly([[1069,840],[1276,840],[1281,910],[1062,910]],S.body,'#8c877f');S.poly([[1261,834],[1276,834],[1281,910],[1264,910]],S.body,'#6f6a64');S.poly([[1069,834],[1087,834],[1080,910],[1062,910]],S.body,'#6f6a64');S.poly([[1275,834],[1556,834],[1556,910],[1280,910]],S.body,'#393a42');for(const [q,w]of[[[[1068,832],[1061,910]],5],[[[1142,832],[1140,910]],4],[[[1275,832],[1280,910]],5]])S.line(q,S.body,w);if(S.preDesk)S.preDesk(S,p);if(p.underF)S.arms('F');if(p.underN)S.arms('N');S.part('neck',S.neck);S.part('collar',S.neck);
     const jaw=(x,y)=>{const w=sm(y,358,404)*sm(x,1130,1165)*(1-sm(x,1300,1340));return hd(x,y+w*jw);};S.part('head',jaw);
     for(const [k,e]of[['N',{pc:[1262,267],pr:[6,6.6],pk:[11,7],lw:5,flick:[-3,2,5,2],rim:3,iris:'#7e878c',white:'#fdfaf3'}],['F',{pc:[1172,266],pr:[5.6,6.6],pk:[10,7],lw:5,flick:[-5,2,2,2],rim:3,iris:'#7e878c',white:'#fdfaf3'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)+.2),f.gaze||[0,0],e);
     S.line([[1143,238],[1139,258],[1138,296],[1141,328]],hd,5);
@@ -11,4 +22,4 @@ return {art:'klein',J,arms:{armN:{E:[1562,800],W:[1384,888],hand:172,ew:50,sew:[
     if(op>.07)mouth(S,(x,y)=>hd(x,y+jw*.15),[1184,358],[1250,360],{open:op,wide:f.wide,smile:(f.smile||0)*.5},{h:42,lw:5,sag:8,tick:0});else{const s=(f.smile??0)*6;S.line([[1178,360-s*.4],[1184,358],[1200,360+s],[1220,360+s],[1240,359+s*.5],[1250,358],[1256,364-s]],hd,4.4);}
     const br=f.brow||0,wr=f.worry||0,bw=(Q,o,a)=>{const W=(x,y)=>{const q=rot([x,y],o,a);return hd(q[0],q[1]-br*11);};S.poly(Q,W,'#8d877d');S.line(Q.concat([Q[0]]),W,4.4);};
     bw([[1229,216],[1238,211],[1262,215],[1284,221],[1296,234],[1303,248],[1286,236],[1262,230],[1238,229]],[1262,222],wr*9);bw([[1141,240],[1146,228],[1158,220],[1176,217],[1189,213],[1194,220],[1190,229],[1172,232],[1154,235]],[1168,224],-wr*9);
-    const ext=p.ext||0,dk=(x,y)=>[x,y>1076?y+ext:y];S.part('desk',dk);if(S.onDesk)S.onDesk(S,p);if(!p.underF)S.arms('F');if(!p.underN)S.arms('N');}};};
+    const ext=p.ext||0,dk=(x,y)=>[x,y>1076?y+ext:y];S.part('desk',dk);papers(S,p.page||{});if(S.onDesk)S.onDesk(S,p);if(!p.underF)S.arms('F');if(!p.underN)S.arms('N');}};};

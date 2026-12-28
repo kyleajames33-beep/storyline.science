@@ -3,7 +3,7 @@ const S=require('./stage'),{Place}=require('./place');const {cam,put,inv,shadow,
 const old=require('/home/claude/w/desflat/scene.js');const LIP=JSON.parse(fs.readFileSync(__dirname+'/lips/s12.json'));
 const Y=new Place('yard'),des=S.make('des'),jay=S.make('jayden'),mate=S.make('mate'),craig=new S.CAST_.Lump();
 const EVE=S.tinter([1,.955,.895]);for(const f of[des,jay,mate,craig])f.tint=EVE;
-const END=29.6,OFF=13.89,C1=2.4,C2=5.2,C3=8.1,C4=12.3,C5=13.75,C6=16.55,BLACK=23.75;
+const END=31.2,OFF=13.89,C1=2.4,C2=5.2,C3=8.1,C4=12.3,C5=13.75,C6=16.55,BLACK=23.75;
 const L1=19.03,L2=19.77,L3=20.41;
 const lip=(k,t0,t)=>{const a=LIP[k],i=(t-t0)*48;if(i<0||i>=a.length-1)return[0,0];const j=Math.floor(i),u=i-j;return[mix(a[j][0],a[j+1][0],u),mix(a[j][1],a[j+1][1],u)];};
 const breath=(t,k=1,p=0)=>sin(t*1.55+p)*k;

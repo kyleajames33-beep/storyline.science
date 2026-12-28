@@ -1,0 +1,6 @@
+// the thin man at the parish table (Episode 2 scene 7), from officials.png: he is drawn facing left. Cut at y 1097. B.over() = his arm on the table
+module.exports=K=>{const {cl,mix,sm,rot}=K;const B=new K.Biped({art:'offb',J:{hip:[1300,1140],top:700,neck:[1320,650],neckY:[690,610],hipN:[1400,1150],hipF:[1200,1150],knee:[1200,1300],ank:[1200,1500],toe:[1140,1520],heel:[1220,1520],SN:[1500,770],SF:[1140,800]},
+  arms:{armN:{E:[1545,1075],W:[1290,1085],hand:175,ew:44,sew:[-40,110],parts:[['armN']]},armF:{E:[1060,1040],W:[1130,1090],parts:[]}},
+  draw(S,p){const hd=S.head,f=p.face||{};S.part('body',S.body);S.part('head',hd);for(const [k,e]of[['N',{pc:[1303,392],pr:[7.4,9.4],pk:[14,8],lw:6,flick:[-3,2,4,-1],rim:4,white:'#fffdf8'}],['F',{pc:[1221,389],pr:[7,9],pk:[10,8],lw:5.4,flick:[-3,2,1,1],rim:4,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)*.8+.2),f.gaze||[0,0],e);
+    S.line([[1240,366],[1244,384],[1238,402],[1227,424]],hd,6);const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[1305,336],wr*8);return hd(q[0],q[1]-br*14);});S.part('browF',(x,y)=>{const q=rot([x,y],[1210,352],-wr*8);return hd(q[0],q[1]-br*13);});S.arms('N');}});
+B.over=function(){this.arms('N');};const d0=B.draw.bind(B);B.draw=(c,p,T,s)=>{p.legs=p.legs||{N:{x:1400,y:1500,a:0},F:{x:1200,y:1500,a:0}};return d0(c,p,T,s);};return B;};

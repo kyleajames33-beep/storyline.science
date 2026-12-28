@@ -3,14 +3,16 @@ module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;
 const S0=[285,650],SF=[676,645];
 return {art:'semm',J:{hip:[520,1090],top:620,neck:[505,560],neckY:[640,520],hipN:[430,1100],hipF:[560,1100],knee:[560,1440],ank:[552,1800],toe:[770,1900],heel:[484,1886],
   legs:{N:{hip:[430,1100],knee:[385,1460],ank:[338,1835]},F:{hip:[560,1100],knee:[560,1440],ank:[552,1800]}},SN:S0,SF},
-  arms:{armN:{E:[222,935],W:[258,1165],hand:80,ew:46,sew:[-50,110],parts:[['armN']]},point:{E:[290,935],W:[640,800],ew:50,sew:[-50,110],parts:[['armNp']]},washN:{E:[372,888],W:[690,955],ew:46,sew:[-50,110],parts:[['armNw']]},
-    armF:{E:[700,925],W:[722,1140],hand:85,ew:44,sew:[-40,90],parts:[['armF']]},palm:{E:[738,935],W:[880,790],hand:-8,ew:44,sew:[-40,90],parts:[['armFp']]},washF:{E:[668,880],W:[780,940],ew:40,sew:[-40,90],parts:[['armFw']]},headF:{E:[905,745],W:[720,560],ew:50,sew:[-40,90],parts:[['armFh']]}},
+  // new hands (build_semmhands.py). His right arm (near): nBack nPencil nPoint nWash. His left arm (far): fPencil fPinch fGrip fPoint fFlat fRelax fPalm fUp fWave fHold fFist fWash
+  arms:{...Object.fromEntries(['nBack','nPencil','nPoint','nWash'].map(k=>[k,{E:[290,935],W:[622,806],hand:-22,ew:50,sew:[-50,110],parts:[[k],['slNn']]}])),...Object.fromEntries(['fPencil','fPinch','fGrip','fPoint','fFlat','fRelax','fPalm','fUp','fWave','fHold','fFist','fWash'].map(k=>[k,{E:[667,911],W:[982,802],hand:-20,ew:50,sew:[-50,110],parts:[[k],['slFn']]}])),
+    armN:{E:[222,935],W:[258,1165],hand:80,ew:46,sew:[-50,110],parts:[['armN']]},point:{E:[290,935],W:[640,800],ew:50,sew:[-50,110],parts:[['armNp']]},washN:{E:[372,888],W:[690,955],ew:46,sew:[-50,110],parts:[['armNw']]},
+    armF:{E:[690,925],W:[722,1140],hand:85,ew:44,sew:[-40,90],parts:[['armF']]},pointF:{E:[667,911],W:[999,783],ew:50,sew:[-50,110],parts:[['armFq']]},palm:{E:[738,935],W:[880,790],hand:-8,ew:44,sew:[-40,90],parts:[['armFp']]},washF:{E:[668,880],W:[780,940],ew:40,sew:[-40,90],parts:[['armFw']]},headF:{E:[905,745],W:[720,560],ew:50,sew:[-40,90],parts:[['armFh']]}},
   draw(S,p){const J=S.J,hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
     // the skirts of the coat swing after him
     const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,980,1500);return[b[0]+u*u*(cs*k*26),b[1]-u*u*(Math.abs(cs*k)*6+cy*10)];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1070,1240);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
     S.part('coatB',skirt(.7));const LO=p.legOrder||['F','N'];for(const k of LO){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
-    const aF=p.armF||{},aN=p.armN||{};if(!aF.over)S.arms('F');S.part('neck',S.neck);S.part('vest',S.body);S.part('coatF',skirt(1));S.part('coatN',skirt(1));if(aF.over)S.arms('F');if(!aN.late)S.arms('N');
+    const aF=p.armF||{},aN=p.armN||{};if(!aF.over)S.arms('F');S.part('neck',S.neck);S.line([[461,478],[458,506],[465,534],[482,566]],S.neck,9);S.part('vest',S.body);S.part('coatF',skirt(1));S.part('coatN',skirt(1));if(aF.over)S.arms('F');if(!aN.late)S.arms('N');
     // head
     const h=p.hair||0,hr=(x,y)=>{const w=sm(Math.hypot(x-590,y-420),190,360),q=rot([x,y],[560,330],h*w);return hd(q[0],q[1]);},op=f.open||0,jw=op*20,ch=f.chin||0;
     S.part('hairF',hr);S.part('face',(x,y)=>{const w=sm(y,474,520)*sm(x,500,570);return hd(x-w*jw*.1,y+w*(jw+ch));});

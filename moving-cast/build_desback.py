@@ -12,3 +12,14 @@ HD=A([(270,340),(440,262),(500,240),(540,330),(520,430),(470,440),(420,430),(330
 p=N().solid(HD,232,True);p.paint(A([(300,300),(440,264),(474,256),(470,270),(440,290),(330,350)]),GRS);P['head']=p.trace([SK,SKS,GR,GRS,'#4a4542','#fdf9f1'],th=60)
 p=N().solid(A([(180,340),(262,170),(300,110),(420,100),(470,170),(580,160),(584,190),(500,258),(440,268),(330,325),(240,360),(185,355)]),232);P['hat']=p.trace([KH,KHS,KHD,'#4d4038'],th=60)
 save('desback',P)
+# head and pointing arm traced again with the careful tracer (hitrace.py): no coloured rim, no grey specks on his skin
+import hitrace as H,json
+def up(P,k=1.5):f=lambda Q:[[[round(x*k,1),round(y*k,1)] for x,y in q] for q in Q];return dict(sil=f(P['sil']),cols=[[c,f(q)] for c,q in P['cols']])
+D_=json.load(open('art/desback.json'));LN='#a8552f'
+hd=[(270,340),(440,262),(500,240),(540,330),(520,430),(470,440),(420,430),(330,420),(280,400)]
+D_['parts']['head']=up(H.hi('depth/board4.png',hd,[SK,SKS,GR,GRS,'#fdf9f1',LN],ink=66,w=3,paint=[([(300,300),(440,264),(474,256),(470,270),(440,290),(330,350)],GRS)]))
+ap=[(452,470),(500,440),(590,440),(660,340),(664,280),(760,205),(764,340),(735,370),(664,500),(590,540),(588,562),(500,580),(462,560),(444,520)]
+D_['parts']['armP']=up(H.hi('depth/board4.png',ap,[SH,SHS,SK,SKS,LN],ink=66,w=3,holes_=120,paint=[([(440,470),(500,452),(500,560),(452,560)],SH)]))
+ht=[(180,340),(262,170),(300,110),(420,100),(470,170),(580,160),(584,190),(500,258),(440,268),(330,325),(240,360),(185,355)]
+D_['parts']['hat']=up(H.hi('depth/board4.png',ht,[KH,KHS,KHD,'#4d4038'],ink=52,w=3))
+json.dump(D_,open('art/desback.json','w'))

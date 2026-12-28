@@ -8,7 +8,7 @@ return {art:'snow',J:{hip:[650,1180],top:640,neck:[680,560],neckY:[600,505],hipN
     const skirt=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,1020,1480);return[b[0]+u*u*(cs*k*26),b[1]-u*u*(Math.abs(cs*k)*6+cy*10)];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1180,1330);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
     S.part('coatB',skirt(.7));const LO=p.legOrder||['F','N'];if(!p.noLegs)for(const k of LO){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
-    const aF=p.armF||{},aN=p.armN||{};if(aF.under)S.arms('F');S.part('neck',S.neck);S.part('vest',S.body);S.part('coatF',skirt(1));S.part('coatN',skirt(1));if(!aF.under&&!aF.late)S.arms('F');if(!aN.late)S.arms('N');S.part('collar',S.neck);
+    const aF=p.armF||{},aN=p.armN||{};const uF=aF.under||!aF.v||aF.v==='armF';if(uF)S.arms('F');S.part('neck',S.neck);S.part('vest',S.body);S.part('coatF',skirt(1));S.part('coatN',skirt(1));if(!uF&&!aF.late)S.arms('F');if(!aN.late)S.arms('N');S.part('collar',S.neck);
     const op=f.open||0,jw=op*22;S.part('hairF',hd);S.part('ear',hd);S.part('face',(x,y)=>{const w=sm(y,446,500)*sm(x,650,720);return hd(x-w*jw*.08,y+w*jw);});
     for(const [k,e]of[['N',{pc:[728,340],pr:[8,10.5],pk:[13,9],lw:7,flick:[-7,4,5,-1],rim:5,white:'#fffdf8'}],['F',{pc:[812,340],pr:[7.4,10],pk:[8,9],lw:6.4,flick:[-1,1,7,4],rim:5,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)+.04),f.gaze||[0,0],e);
     S.line([[787,316],[789,334],[796,350],[803,368]],hd,7);

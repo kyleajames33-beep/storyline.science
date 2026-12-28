@@ -1,0 +1,12 @@
+// the old man in perfect health, traced from masters/ep2/people/oldman.png. armN down; armF: up, waving it away | v:'rest' hanging by his side
+module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K;return{art:'oldman',J:{hip:[650,1090],top:680,neck:[680,610],neckY:[660,600],ny:36,hipN:[550,1130],hipF:[750,1130],knee:[742,1450],ank:[740,1730],toe:[930,1836],heel:[668,1812],legs:{N:{hip:[550,1130],knee:[540,1470],ank:[524,1766],toes:0},F:{hip:[750,1130],knee:[742,1450],ank:[740,1730],toes:0}},SN:[470,740],SF:[826,740]},
+ arms:{armN:{E:[388,1000],W:[388,1220],hand:85,ew:40,sew:[-40,110],parts:[['armN']]},armF:{E:[912,930],W:[1050,760],hand:-50,ew:40,sew:[-30,90],parts:[['armF']]},rest:{E:[908,1000],W:[908,1220],hand:95,ew:40,sew:[-110,40],parts:[['armFr']]}},
+ draw(S,p){require('../soft')(S);const hd=S.head,f=p.face||{};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1110,1250);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
+  for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}const aF=p.armF||{},aN=p.armN||{};
+  if(!aF.late)S.arms('F');S.part('vest',(x,y)=>{const w=sm(y,650,600),a=S.body(x,y);if(!w)return a;const b=hd(x,y);return[mix(a[0],b[0],w),mix(a[1],b[1],w)];});if(!aN.late)S.arms('N');
+  const op=f.open||0,jw=op*20,hr=p.hair||0;for(const [a,b,c,q]of[[[632,246],[632,222],[640,206],[648,197]],[[649,246],[656,224],[672,206],[690,196]],[[666,246],[684,224],[712,212],[742,216]]]){const sway=(x,y)=>hd(x+hr*(246-y)*.12,y);S.line([a,b,c,q],sway,3.4,'#4a3a34');}
+  S.part('head',(x,y)=>{const w=sm(y,560,612)*sm(x,640,700),b=sm(x,520,420);const q=b?rot([x,y],[540,420],hr*b):[x,y];return hd(q[0],q[1]+w*jw);});
+  for(const [k,e]of[['N',{pc:[684,432],pr:[10.6,13],pk:[14,13],lw:7,flick:[0,2,0,2],rim:4.6,white:'#fffdf8'}],['F',{pc:[799,430],pr:[9.6,12.4],pk:[11,13],lw:6.4,flick:[0,2,0,2],rim:4.6,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl(f.lid??0),f.gaze||[0,0],e);
+  const mv=(x,y)=>hd(x,y+jw*.12);if(op>.07)mouth(S,mv,[664,532],[812,532],{open:op,wide:f.wide,smile:(f.smile??.8)*.9},{h:52,lw:6.6,sag:26,tick:0});else{const s=(f.smile??.8)*30;S.line([[664,533-s*.1],[690,540+s*.35],[720,546+s*.6],[752,546+s*.6],[784,540+s*.4],[814,532-s*.1]],hd,6);}
+  const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[672,358],-wr*9);return hd(q[0],q[1]-br*15);});S.part('browF',(x,y)=>{const q=rot([x,y],[812,358],wr*9);return hd(q[0],q[1]-br*14);});
+  if(aN.late)S.arms('N');if(aF.late)S.arms('F');if(S.onTop)S.onTop(S,p);}};};

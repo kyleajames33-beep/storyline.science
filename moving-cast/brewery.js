@@ -49,7 +49,7 @@ function back(c,t){room.draw(c);
   // vents and the hot pipe
   steam(c,t,316,336,{h:330,w:23,n:11,sp:.12,lean:-66,a:.17,seed:1});steam(c,t,1436,330,{h:300,w:21,n:10,sp:.13,lean:180,a:.16,seed:6});steam(c,t,1506,590,{h:150,w:15,n:7,sp:.19,lean:30,a:.15,seed:11});steam(c,t,1608,322,{h:200,w:13,n:7,sp:.15,lean:26,a:.10,seed:23});
   for(const [x,y,w,hh]of PUD){for(let i=0;i<4;i++){const k=sin(t*(.8+.2*i)+i*2+x);c.fillStyle=`rgba(255,196,120,${.10+.12*(.5+.5*k)})`;c.beginPath();c.ellipse(x+(h(i,x*.01)-.5)*w*1.1+7*k,y+(h(i,x*.013)-.5)*hh*.7,w*(.12+.08*k),1.9,0,0,7);c.fill();}}
-  drip(c,t,404,196,930,2.6,0);drip(c,t,1424,250,918,3.4,1.2,24);}
+  drip(c,t,1424,250,918,3.4,1.2,24);}
 function front(c,t,o={}){const L=(k)=>{for(const [col,Q]of room.Y.layers[k]){c.fillStyle=room.tint(col);room.path(c,Q);c.fill('evenodd');}};if(o.barrel!==false){c.fillStyle=INK;c.beginPath();[[-4,774],[90,770],[131,779],[137,792],[150,850],[154,900],[151,962],[140,1014],[122,1030],[70,1036],[-4,1036]].forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.fill();L('barrel');}if(o.sack!==false)L('sack');}
 function air(c,t){steam(c,t,-40,1060,{h:240,w:60,n:7,sp:.07,lean:260,a:.07,seed:31});steam(c,t,1990,1060,{h:260,w:66,n:7,sp:.06,lean:-240,a:.07,seed:37});R.dust(c,t,300,300,1640,900,20,'255,220,160');}
 module.exports={back,front,air,cask,tub,TB,steam,puff,size,poly,line,room,R,INK,flick};

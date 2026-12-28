@@ -15,7 +15,10 @@ class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;const J=t
       const sew=v.sew,un1=[du[0]/n1,du[1]/n1];const fn=(x,y)=>{let a1=up(x,y);if(sew){const t=(x-s[0])*un1[0]+(y-s[1])*un1[1],w0=sm(t,sew[0],sew[1]);if(w0<1){const b0=S.body(x,y);a1=[mix(b0[0],a1[0],w0),mix(b0[1],a1[1],w0)];}}const a2=rot([x,y],e,f,E2),we=sm(((x-e[0])*bx+(y-e[1])*by)/bn,-ew,ew),ww=v.rigid?0:sm(((x-w[0])*df[0]+(y-w[1])*df[1])/n2,-24,22),q=[mix(a1[0],a2[0],we),mix(a1[1],a2[1],we)];if(ww<=0)return q;const a3=hand(x,y);return[mix(q[0],a3[0],ww*we),mix(q[1],a3[1],ww*we)];};
       const e0=g.arms['arm'+k].E,off=(Math.atan2(e[1]-s[1],e[0]-s[0])-Math.atan2(e0[1]-s[1],e0[0]-s[0]))/R;const sl=(x,y)=>{const a0=S.body(x,y),b=rot([x,y],s,u+off,S2),t=((x-s[0])*(e0[0]-s[0])+(y-s[1])*(e0[1]-s[1]))/Math.hypot(e0[0]-s[0],e0[1]-s[1]),w0=sm(t,...(g.sleeve||[-40,70]));return[mix(a0[0],b[0],w0),mix(a0[1],b[1],w0)];};S.arm[k]={v,S:S2,E:E2,W:W2,u,f,h,up,hand,fn,sl};}
     return S;}
-  arms(k,front){const S=this,A=S.arm[k];for(const [n,how]of(front?A.v.front||[]:A.v.parts))S.part(n,how==='hand'?A.hand:A.fn);}
+  arms(k,front){const S=this,A=S.arm[k];
+    // a far hand that only hangs is drawn loose; the open palm is kept for when the arm comes up
+    if(k==='F'&&!front&&S.cfg.relaxed&&S.D.parts[S.cfg.relaxed]&&A.v===S.cfg.arms.armF&&!((S.p||{}).armF||{}).open){const a=Math.atan2(A.W[1]-A.E[1],A.W[0]-A.E[0])*180/Math.PI;if(a>30&&a<150){S.part(S.cfg.relaxed,A.fn);return;}}
+    for(const [n,how]of(front?A.v.front||[]:A.v.parts))S.part(n,how==='hand'?A.hand:A.fn);}
   draw(c,p,T,s){const S=this,g=S.cfg;S.set(c,T,s);S.pose(p);if(g.draw)return g.draw(S,p),S;if(p.noLegs!==true){for(const k of(p.legOrder||['F','N'])){S.part('leg',S.leg[k].fn);S.part('boot',S.leg[k].boot);}}
     const fb=(p.armF||{}).over;if(!fb){S.arms('F');if(S.D.parts.sleeveF)S.part('sleeveF',S.arm.F.sl);}
     S.part('shortsF',S.shortsFn(true));S.part('shorts',S.shortsFn(false));if(S.onShorts)S.onShorts(S,p);S.part('neck',S.neck);S.part('shirt',S.body);

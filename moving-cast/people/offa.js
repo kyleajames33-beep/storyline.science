@@ -1,0 +1,7 @@
+// the stout man at the parish table (Episode 2 scene 7), from officials.png, cut at the table's back edge (y 1097). B.over() = his arm, for the part on the table
+module.exports=K=>{const {cl,mix,sm,rot}=K;const B=new K.Biped({art:'offa',J:{hip:[480,1140],top:740,neck:[480,690],neckY:[730,650],hipN:[380,1150],hipF:[580,1150],knee:[580,1300],ank:[580,1500],toe:[640,1520],heel:[560,1520],SN:[235,800],SF:[690,800]},
+  arms:{armN:{E:[165,1075],W:[436,1092],hand:5,ew:46,sew:[-40,110],parts:[['armN']]},armF:{E:[830,1040],W:[760,1090],parts:[]}},
+  draw(S,p){const hd=S.head,f=p.face||{};S.part('body',S.body);S.part('head',hd);for(const [k,e]of[['N',{pc:[477,529],pr:[6.6,8],pk:[13,8],lw:5,flick:[-3,2,3,2],rim:3.4,white:'#fffdf8'}],['F',{pc:[572,526],pr:[6.4,8],pk:[11,8],lw:5,flick:[-2,1,3,2],rim:3.4,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)*.8+.2),f.gaze||[0,0],e);
+    for(const [x,y,a,b]of[[478,535,33,34],[574,530,29.5,32]]){const o=[];for(let i=0;i<=30;i++)o.push([x+a*Math.cos(i/15*Math.PI),y+b*Math.sin(i/15*Math.PI)]);S.line(o,hd,5);S.line([[x-a*.55,y-b*.35],[x-a*.15,y-b*.68]],hd,3.4,'#ffffff');}
+    const br=f.brow||0,wr=f.worry||0;S.part('browN',(x,y)=>{const q=rot([x,y],[465,480],-wr*8);return hd(q[0],q[1]-br*14);});S.part('browF',(x,y)=>{const q=rot([x,y],[570,474],wr*8);return hd(q[0],q[1]-br*13);});S.arms('N');}});
+B.over=function(){this.arms('N');};const d0=B.draw.bind(B);B.draw=(c,p,T,s)=>{p.legs=p.legs||{N:{x:380,y:1500,a:0},F:{x:580,y:1500,a:0}};return d0(c,p,T,s);};return B;};

@@ -3,7 +3,7 @@ const S=require('./stage');const {cl,mix,sm,rot,sin,cos}=S;const F=new S.Fig('co
 const HK=[983,190];
 // x,y: the hook. sw: degrees of swing. straight 0..1: the glasses, crooked to straight. pull: his sleeve lifted by a hand (world px)
 function coat(c,x,y,s,sw=0,straight=0,tint,pull=[0,0]){if(tint)F.tint=tint;const T=q=>[x+(q[0]-HK[0])*s,y+(q[1]-HK[1])*s];F.set(c,T,s);
-  const W=(px,py)=>{const u=sm(py,230,980),q=rot([px,py],HK,sw*(.55+.6*u)),k=sm(px,960,800)*sm(py,330,560)*(1-.45*sm(py,620,800));return[q[0]+pull[0]*k/s,q[1]+pull[1]*k/s];};
+  const W=(px,py)=>{const u=sm(py,230,980),q=rot([px,py],HK,sw*(.55+.6*u)),k=sm(px,1140,1178)*sm(py,400,740);return[q[0]+pull[0]*k/s,q[1]+pull[1]*k/s];};
   F.part('coat',W);
   // his glasses, folded, in the top pocket
   const a=mix(-26,0,straight),dy=mix(9,0,straight),dx=mix(7,0,straight),o=[1080,492],G=(px,py)=>{const q=rot([px+dx,py+dy],o,a);return W(q[0],q[1]);};
