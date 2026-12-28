@@ -8,13 +8,13 @@ def ed(g,pre=(),inkl=()):
         q=spline(Q) if len(Q)>4 else np.array(Q,float);x0,y0=np.maximum(np.floor(q.min(0)).astype(int)-2,0);x1,y1=np.ceil(q.max(0)).astype(int)+3;y1=min(y1,g.shape[0]);x1=min(x1,g.shape[1]);m=np.zeros(((y1-y0)*S,(x1-x0)*S),np.uint8);cv2.fillPoly(m,[np.round((q-[x0,y0])*S).astype(np.int32)],255);a=cv2.resize(m,(x1-x0,y1-y0),interpolation=cv2.INTER_AREA)[...,None]/255.;r=g[y0:y1,x0:x1];g[y0:y1,x0:x1]=(r*(1-a)+np.array(hx(col))*a).round().astype(np.uint8)
     for L,w,*c in inkl:q=spline(L,False) if len(L)>2 else np.array(L,float);cv2.polylines(g,[np.round(q*16).astype(np.int32)],False,hx(c[0] if c else INK),int(w),cv2.LINE_AA,4)
     return g
-def cut(g0,Q,pal,outs=(),bars=(),open_=(),pre=(),inkl=(),k=3,ink=74,barrier=76,w=1,auto=True,small=.12,thin=11,paper=236,keep=.02,min_=0,edge=215,med=7,bhat=40,zone=(),sl=9,ins=(),foreign=(),far=30,fillh=90,cap=0):
+def cut(g0,Q,pal,outs=(),bars=(),open_=(),pre=(),inkl=(),k=3,ink=74,barrier=76,w=1,auto=True,small=.12,thin=11,paper=236,keep=.02,min_=0,edge=215,med=7,bhat=40,zone=(),sl=9,ins=(),foreign=(),far=30,fillh=90,cap=0,big=15):
     if isinstance(g0,str):g0=rd(g0)
     g=ed(g0,pre,inkl);Q=np.array(Q,float);x0,y0=np.floor(Q.min(0)).astype(int)-10;x1,y1=np.ceil(Q.max(0)).astype(int)+10;x0=max(x0,0);y0=max(y0,0)
     c0=g[y0:y1,x0:x1];c=cv2.resize(c0,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);H,W=c.shape[:2];Pin=pm(c.shape,(Q-[x0,y0])*k)
     free=(c.max(2)>=barrier).astype(np.uint8)
     for L in bars:cv2.polylines(free,[np.round((np.array(L,float)-[x0,y0])*k).astype(np.int32)],False,0,5)
-    free[~Pin]=0;n,l=cv2.connectedComponents(free,connectivity=4);bad=(c.min(2)>=paper)&Pin;nb,lb,sb,_=cv2.connectedComponentsWithStats(bad.astype(np.uint8));bad=np.isin(lb,[i for i in range(1,nb) if sb[i,4]>15*k*k]);
+    free[~Pin]=0;n,l=cv2.connectedComponents(free,connectivity=4);bad=(c.min(2)>=paper)&Pin;nb,lb,sb,_=cv2.connectedComponentsWithStats(bad.astype(np.uint8));bad=np.isin(lb,[i for i in range(1,nb) if sb[i,4]>big*k*k]);
     O=np.zeros((H,W),bool)
     for z in open_:O|=pm(c.shape,(np.array(z,float)-[x0,y0])*k)
     band=Pin&~(cv2.erode(cv2.copyMakeBorder(Pin.astype(np.uint8),1,1,1,1,cv2.BORDER_CONSTANT,value=0),np.ones((5,5),np.uint8))[1:-1,1:-1]>0)&~O;ar=np.bincount(l.ravel(),minlength=n);AU={int(i) for i in np.unique(l[band]) if i and ar[i]<small*Pin.sum()} if auto else set()

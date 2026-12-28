@@ -18,9 +18,9 @@ function gaitBody(g,t){const u=cl((t-g.t0+g.dt*.4)/(g.t1-g.t0)),r=mix(g.x0,g.x1,
 // ---- Des
 const DB=(t,B)=>blink(t,B);
 function desBase(t){const q=V.lip('des',t),p={x:0,y:0,hip:-1,chest:2+br(t,1,.5),sh:br(t,1,2),head:nod('des',t)*-3+trk(1,[[3.2,.6,-2],[5.8,.5,2],[9.0,.6,-1],[11.6,.35,6],[12.9,.4,-2],[14.9,.35,3],[17.9,.5,-3],[20.0,.6,2],[24.0,.6,-2],[31.0,.4,4],[33.4,.5,-2],[37.4,.5,2],[41,.6,-1]])(t),legs:stand(des,{f:14,n:-10}),face:{}};
-  p.armN={u:-2,f:-8,h:-6};const up=biteT(t);p.armF={v:'sand',w:[mix(842,770,up)+3*sin(t*1.1),mix(846,690,up)],h:mix(0,-12,up)};
+  p.armN={u:-2,f:-8,h:-6};const up=biteT(t);{const lo=LOW(t);p.armF={v:'sand',w:[mix(mix(842,770,up),900,lo)+3*sin(t*1.1),mix(mix(846,690,up),986,lo)],h:mix(mix(0,-12,up),36,lo)};}
   const ch=chew(t),a=t*2*Math.PI*1.7;p.face={open:Math.max(q[0]*30,up>.5?26*sm(up,.5,.9):0),wide:q[1],jaw:q[0]*16+(up>.5?24*sm(up,.5,.9):0)+ch*(4-4*cos(a)),chew:ch*sin(a),bulge:ch*.8,tash:ch*1.4*sin(a+.6),smile:.45,brow:trk(.15,[[11.6,.3,.9],[12.9,.4,.4],[15.0,.3,1.1],[18.2,.5,.3],[32.6,.2,1],[33.8,.4,.4]])(t),worry:trk(0,[[15.0,.4,.5],[19.5,.6,.1]])(t),lid:Math.max(.04,blink(t,[1.2,4.4,7.7,10.6,13.0,16.4,19.4,22.7,25.8,28.4,31.3,34.4,38.0,41.6,44.9])),gaze:[.8,.05]};return p;}
-const BITES=[8.3,23.6,40.9];const biteT=t=>BITES.reduce((m,b)=>Math.max(m,sm(t,b-.55,b-.05)*(1-sm(t,b+.12,b+.6))),0);const chew=t=>BITES.reduce((m,b)=>Math.max(m,sm(t,b+.2,b+.45)*(1-sm(t,b+1.9,b+2.4))),0)*(1-V.on('des',t));
+const BITES=[8.3,40.9],LOW=trk(0,[[20.9,.9,.75],[24.6,.8,1],[29.4,.9,.35]]);const biteT=t=>BITES.reduce((m,b)=>Math.max(m,sm(t,b-.55,b-.05)*(1-sm(t,b+.12,b+.6))),0);const chew=t=>BITES.reduce((m,b)=>Math.max(m,sm(t,b+.2,b+.45)*(1-sm(t,b+1.9,b+2.4))),0)*(1-V.on('des',t));
 // ---- Semmelweis
 function semmBase(t){const q=V.lip('semm',t),p={x:0,y:0,hip:0,chest:2+br(t,2,.5),sh:br(t,2,2),head:-nod('semm',t)*3,legs:stand(semm,{f:8,n:-4}),armN:{u:2+br(t,2,.5),f:-4},armF:{u:2,f:-4},face:{open:q[0],wide:q[1],smile:-.1,lid:Math.max(.02,blink(t,[1.9,5.4,7.0,9.8,12.6,14.9,17.5,21.0,24.2,27.6,30.2,34.9,38.4,42.2,44.0,48.4,51.8])),gaze:[.8,.05],brow:.1},coat:0};return p;}
 // ---- Jayden

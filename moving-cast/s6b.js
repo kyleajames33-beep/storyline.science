@@ -54,7 +54,7 @@ function four(c,t){view(c,[1150,667,3.2]);Y.draw(c,t,{mins:236});
     // near arm swings back down to his side, far arm goes up towards the clock
     ss.set(c,z=>z,1);ss.pose({...p,armN:{},armF:{}});const sN=ss.arm.N.S,sF=ss.arm.F.S,kN=sm(t,9.98,10.36),kF=sm(t,10.06,10.46);
     p.armN=t<10.06?{v:'nWash',w:[mix(rN[0],sN[0]+150,sm(t,9.94,10.2)),mix(rN[1],sN[1]+500,sm(t,9.94,10.2))],h:mix(hN,60,lift)}:S.dirs(ss,'N','armN',mix(50,98,kN),mix(36,74,kN),mix(40,78,kN));
-    p.armF=t<10.10?{v:'fGrip',w:[mix(rF[0],sF[0]+400,far),mix(rF[1],sF[1]+120,far)],h:mix(hF,0,far)}:S.dirs(ss,'F','fPinch',mix(38,-52,kF),mix(10,-96,kF),mix(4,-92,kF));}
+    p.armF=t<10.10?{v:'fGrip',w:[mix(rF[0],sF[0]+400,far),mix(rF[1],sF[1]+120,far)],h:mix(hF,0,far)}:S.dirs(ss,'F','fPinch',mix(50,-52,kF),mix(26,-96,kF),mix(18,-92,kF));}
   oval(c,at.x+4,t<10.05?BYY+1.6:TOP+3,t<10.05?24:18,2.6,SH);
   const infront=t<10.0;if(!infront)seat();
   ss.mid=()=>{if(infront)seat();if(clipN){c.save();c.beginPath();[B(-90,-90),B(90,-90),B(90,-14.1),B(-90,-14.1)].forEach((z,i)=>i?c.lineTo(...z):c.moveTo(...z));c.closePath();c.clip();}armsOf.call(ss,'N');if(clipN){c.restore();c.beginPath();c.moveTo(...B(-34,-14.4));c.lineTo(...B(-8,-14.4));c.strokeStyle='#1a1512';c.lineWidth=1;c.stroke();}};

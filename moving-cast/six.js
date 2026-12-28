@@ -4,7 +4,7 @@ const each=[];const mk=(n,tint)=>{const f=new Fig(n);each.push(f);return f;};
 // ------------------------------------------------------------------ the nurse's head, wherever she is (from nursek.js)
 function nhead(F,hd,p){const S_=F,f=p.face||{},op=f.open||0,jw=op*13;S_.part('bun',hd);S_.poly([[690,250],[690,205],[740,166],[800,138],[856,146],[884,200],[880,240],[862,240],[838,190],[812,176],[776,208],[736,232],[706,262]],hd,'#6f5d49');S_.part('face',(x,y)=>{const w=sm(y,316,356)*sm(x,690,740);return hd(x-w*jw*.1,y+w*jw);});
   for(const [k,e]of[['N',{pc:[783,257],pr:[6.4,8.4],pk:[9,6],lw:5,flick:[-4,3,7,-1],rim:3.4,low:f.low}],['F',{pc:[846,260],pr:[5.6,8],pk:[6,6],lw:4.6,flick:[-1,1,4,3],rim:3.2,low:f.low}]])S_.eye(S_.D.eyes[k],hd,cl((f.lid||0)+.04),f.gaze||[.4,0],e);
-  const mv=(x,y)=>hd(x,y+jw*.12);if(op>.07)mouth(S_,mv,[772,322],[826,338],{open:op,wide:f.wide,smile:(f.smile??.6)*.7},{h:32,lw:4.4,sag:9,tick:0});else{const s=(f.smile??.8);S_.line([[768,322+4*(1-s)],[782,328+6*s],[800,331+8*s],[818,333+4*s],[830,334-2*s]],hd,4.2);}
+  const mv=(x,y)=>hd(x,y+jw*.12);const sd=cl(-(f.smile??.6)*1.6);if(op>.07)mouth(S_,mv,[772+4*sd,322+11*sd],[826,338],{open:op,wide:f.wide,smile:sd?-1.6*sd:(f.smile??.6)*.7},{h:32,lw:4.4,sag:9,tick:0});else{const s=(f.smile??.8);S_.line([[768,322+4*(1-s)],[782,328+6*s],[800,331+8*s],[818,333+4*s],[830,334-2*s]],hd,4.2);}
   const br=f.brow||0,wr=f.worry||0;S_.part('browN',(x,y)=>{const q=rot([x,y],[788,216],-wr*8);return hd(q[0],q[1]-br*9);});S_.part('browF',(x,y)=>{const q=rot([x,y],[860,222],wr*8);return hd(q[0],q[1]-br*8);});S_.part('hair',hd);S_.part('cap',hd);}
 // Anna's head (from annas.js), here looking the other way
 function ahead(F,hd,p){const S_=F,f=p.face||{},op=f.open||0,jw=op*13;const pl=p.plait||0;S_.part('plait',(x,y)=>{const q=rot([x,y],[1645,410],pl*sm(y,400,560));return hd(...q);});S_.poly([[1484,226],[1530,262],[1590,296],[1606,350],[1600,420],[1566,408],[1562,330],[1520,290],[1484,262]],hd,'#893720');S_.part('hair',hd);S_.part('face',(x,y)=>{const w=sm(y,414,456)*(1-sm(x,1540,1590));return hd(x+w*jw*.08,y+w*jw);});
@@ -20,7 +20,7 @@ const NP=[1190,2080];
 function nurseStand(c,at,p){const s=at.s/2,d=at.dir||1,T=q=>[at.x+d*(q[0]-NP[0])*s,at.y+(q[1]-NP[1])*s];N_.set(c,T,s);NH.set(c,T,s*1.366);
   const ln=p.lean||0,W=(x,y)=>{const w=sm(y,1300,700),q=rot([x,y],[1190,1000],ln*w);return[q[0]+(p.x||0)*sm(y,2000,1000),q[1]-(p.sh||0)*sm(y,1000,700)];},sw=p.sway||0,K=(x,y)=>{const u=sm(y,1000,1900),q=W(x,y);return[q[0]+sw*u*u*16,q[1]];};
   N_.part('shoeR',(x,y)=>[x,y]);N_.part('shoeL',(x,y)=>[x,y]);N_.part('skirt',K);N_.part('bow',K);N_.part('apron',K);
-  const hd0=J([1230,590],p.head||0,W),hd=(x,y)=>hd0(((x-783)*.683+653)*2,((y-257)*.683+193)*2);N_.part('bodice',W);NH.part('neck',hd);N_.part('collar',W);
+  const hd0=J([1230,590],p.head||0,W),hd=(x,y)=>hd0(((x-783)*.683+653)*2,((y-257)*.683+193)*2);N_.part('bodice',W);N_.poly([[1106,580],[1146,544],[1200,560],[1290,590],[1262,640],[1200,612]],W,'#b9a27e');NH.part('neck',hd);N_.part('collar',W);
   const A=p.arm||0,B=p.fore||0,up=J([1030,680],A,W),fo=J([830,790],B,up),ha=J([650,860],p.hand||0,fo);
   N_.part('armN',(x,y)=>{const w0=sm(1080-x,0,90),b=W(x,y),u=up(x,y),f=fo(x,y),h=ha(x,y),w=sm(860-x,-40,60),v=sm(660-x,-30,30);const z=[mix(u[0],f[0],w),mix(u[1],f[1],w)],y2=[mix(z[0],h[0],v),mix(z[1],h[1],v)];return[mix(b[0],y2[0],w0),mix(b[1],y2[1],w0)];});
   const cf=J([1420,720],p.cheek||0,W);N_.part('armF',cf);N_.part('handF',cf);nhead(NH,hd,p);}
@@ -37,8 +37,8 @@ function pair(c,at,p){const s=at.s/2,d=at.dir||1,T=q=>[at.x+d*(q[0]-PP_[0])*s,at
   const Hd=f=>hold(p,D,s,f),fN=Hd(step(D,st*.86,.5)),fN2=Hd(step(D,st*.86,1.5)),fA=Hd(step(D,st,0)),fA2=Hd(step(D,st,1));
   const put=(n,cx,hx,f,by)=>{if(p.go===0){PW.part(n,(x,y)=>[x,y]);return;}PW.part(n,(x,y)=>{const piv=f.a<0?[cx-50,by]:[cx+50,by],q=rot([x,y],piv,f.a);return[q[0]+hx-cx+f.x*2,q[1]+f.y*2];});};
   put('nshoeB',890,1090,fN2,2000);put('nshoeF',1300,1100,fN,1990);PW.part('nskirt',hem(Nn,1060,16));PW.part('napron',hem(Nn,1060,16));
-  const nh0=J([1090,590],p.nhead||0,Nn),nh=(x,y)=>nh0(((x-783)*.683+571)*2,((y-257)*.683+210)*2);PW.part('nneck',Nn);PW.part('nbody',Nn);PW.part('aarm2',An);nhead(NH,nh,{face:p.nface||{}});PW.part('ahand2',Nn);
-  put('bootB',330,590,fA2,2050);put('bootF',820,590,fA,2050);PW.part('askirt',hem(An,560,20));PW.part('aapron',hem(An,560,20));PW.part('atorso',An);AH.part('neck',(x,y)=>An((345-(x-1500)*.556)*2,(227+(y-337)*.556)*2));
+  const nh0=J([1090,590],p.nhead||0,Nn),nh=(x,y)=>nh0(((x-783)*.683+571)*2,((y-257)*.683+210)*2);PW.part('aarm2',An);PW.part('nneck',Nn);PW.part('nbody',Nn);nhead(NH,nh,{face:p.nface||{}});PW.part('ahand2',Nn);
+  put('bootB',330,590,fA2,2050);put('bootF',820,590,fA,2050);PW.part('askirt',hem(An,560,20));PW.poly([[420,850],[530,850],[536,968],[506,1040],[492,1092],[424,1040]],An,'#506079');PW.part('aapron',hem(An,560,20));PW.part('atorso',An);AH.part('neck',(x,y)=>An((345-(x-1500)*.556)*2,(227+(y-337)*.556)*2));
   PW.part('aarm',(x,y)=>An(x,y));PW.part('nhand',An);PW.part('shawl',An);const ah0=J([650,640],p.ahead||0,An),ah=(x,y)=>ah0((345-(x-1500)*.556)*2,(227+(y-337)*.556)*2);ahead(AH,ah,{face:p.aface||{},plait:-(p.plait||0)-2.5*sin(ph*1-.8)*(p.go??1)});}
 // ------------------------------------------------------------------ midwives, running. n 1 or 2
 const MW=[{F:M1,o:[620,100],ref:[1010,1010],foot:[870,1010],hip:[1010,560],neck:[965,365],shN:[1060,400],elN:[1030,560],shF:[885,390],elF:[830,490],st:330,hipx:1010},{F:M2,o:[1240,60],ref:[1580,1015],foot:[1470,1015],hip:[1590,510],neck:[1545,315],shN:[1640,335],elN:[1720,400],shF:[1490,345],elF:[1440,460],st:330,hipx:1585}];
