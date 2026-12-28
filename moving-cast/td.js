@@ -1,0 +1,4 @@
+const K=require('./cast');const B=K.make('des'),J=B.J,s=.5,cv=K.createCanvas(3700,1080),c=cv.getContext('2d');c.fillStyle='#d8c9b0';c.fillRect(0,0,3700,1080);const D=J.hipN[0]-J.hipF[0];
+const base=()=>({legs:{N:{x:J.ank[0]+D,y:J.ank[1]+18},F:{x:J.ank[0],y:J.ank[1]}},armN:{},armF:{},face:{smile:.6}});
+const T=[p=>{},p=>{p.armN={v:'washN'};p.armF={v:'washF'};p.face.gaze=[.6,1];p.face.lid=.2;p.head=6;},p=>{p.armN={v:'washN',u:-6,f:6,h:10};p.armF={v:'washF',u:3};p.chest=8;p.face.gaze=[.6,1];p.head=4;},p=>{p.armN={v:'upN',u:-8,f:26,h:20};p.armF={v:'up',u:8,f:-10,h:-8};p.face={smile:1,brow:.8,open:0};p.chest=-3;},p=>{p.armN={u:8,f:-10};p.armF={u:20,f:70};p.y=20;p.chest=6;p.face={smile:.8,lid:.2,gaze:[.2,1]};}];
+T.forEach((f,i)=>{const p=base();f(p);B.draw(c,p,q=>[740*i+300+(q[0]-560)*s,1050+(q[1]-1960)*s],s);});K.fs.writeFileSync('/tmp/main/des/t1.jpg',cv.toBuffer('image/jpeg',92));

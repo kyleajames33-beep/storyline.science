@@ -11,6 +11,9 @@
 Kept up to date during every session. If you're a new Claude chat picking this project up, read this whole file
 first, then the files in "Read next". Last updated: 2026-12-02 (evening).
 
+
+> **28 Dec, afternoon:** `moving-cast/` is the working kit for re-animating both episodes (read its README). Scene 12 of Episode 1 is done and sent. Next: Semmelweis, then scenes 1 to 11 in the same kit, then Episode 2.
+
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true
 stories behind science, for curious teens and adults. Made by Kyle (Australian science teacher) with Claude
