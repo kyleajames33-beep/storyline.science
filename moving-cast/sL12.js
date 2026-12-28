@@ -7,7 +7,7 @@ const G=n=>L.get(n);const nav2=G('navvy2'),TWO=S.CAST.navvy2.TWO,t0=nav2.tint;na
 // their scarves: it is still cold
 const sn=G('snow');sn.D.parts.scarf=S.art('snowsit').parts.scarf;{const part=sn.part;sn.part=function(n,W){part.call(this,n,W);if(n==='collar'&&!this.noScarf)part.call(this,'scarf',(x,y)=>{const a=this.neck(x,y),u=sm(y,700,1000);return[a[0]+u*(this.p.scarfx||0),a[1]];});};}
 const des=G('desl'),jay=G('jayden');K.rest(jay);G('mate');G('white');
-const C=[0,1.62,14.42,27.75,28.32,29.92,34.02,39.72,47.16],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
+const C=[0,1.62,14.42,28.32,28.32,29.92,34.02,39.72,47.16],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
 const poly=(c,Q,f,w,st)=>{c.beginPath();Q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();if(f){c.fillStyle=f;c.fill();}if(w){c.strokeStyle=st||INK;c.lineWidth=w;c.lineJoin='round';c.stroke();}};
 const line=(c,Q,w,st=INK)=>{c.beginPath();Q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.strokeStyle=st;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke();};
 // ---------------------------------------------------------------- the lantern. (x,y) = where it hangs from

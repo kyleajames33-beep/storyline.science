@@ -6,7 +6,7 @@ const {p:P,at:AT,get}=L;const {GlobalFonts}=require('@napi-rs/canvas');GlobalFon
 const white=get('white'),widow=get('widow'),oldman=get('oldman'),woman=get('woman'),eley=get('eley'),navvy=get('navvy');get('brewer2');get('brewer4');const BOOK=require('./lbook')();
 const T=trk,look=K=>{const x=trk(K[0][1],K.slice(1).map(q=>[q[0],.16,q[1]])),y=trk(K[0][2],K.slice(1).map(q=>[q[0],.16,q[2]]));return t=>[x(t),y(t)];};
 //        A widow  B cross  C old man  D doors, the book  E the woman  F office  G closer  H alone
-const C=[0,4.98,5.88,11.70,19.34,23.5,30.2,37.7,39.75],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
+const C=[0,4.98,6.30,11.70,19.34,23.5,30.2,37.7,39.75],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
 // colours of the light on everyone
 const tints={};const lightOn=(l,sh)=>{const k=l.join();const f=tints[k]||(tints[k]=S.tinter(l));for(const n in L.F)L.F[n].tint=f;L.shade=sh;};
 const person=(c,n,p,at)=>L.person(c,n,p,at);

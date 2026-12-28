@@ -4,7 +4,8 @@
 > - **How things move is settled:** the box at the top of `CLAUDE.md`, worked example in `des-traced/`. Episodes 1 and 2 are being re-animated that way, scene by scene.
 > - **Rejected by Kyle:** the shot in `characters-in-code/`. Kept for the record only; don't build on it.
 > - **Episode 1 "The Best Doctor in Vienna":** script v18 and all voices are done and stay. Re-animated the traced way on 28 Dec (see below); the older bent-picture scenes are only history.
-> - **Episode 2:** only the opening exists in the old look. Version 7 voices are recorded (28 Dec); next is timing them into scenes, then tracing the London cast.
+> - **Episode 2 "Best Water in London":** finished the traced way on 28 Dec, script version 7, 10 min 8, sent to Kyle (`moving-cast/clips/des-and-mate-ep2-720.mp4`). Four small-part voices he hasn't heard before: policeman, widow, old man, Mrs Lewis.
+- **Waiting on Kyle:** his notes on the corrected Episode 1 and on Episode 2.
 > - ChatGPT (GPT-6.3 Astra, never Sol) checks clips: `docs/episodes/ep1-review/chatgpt-review-*.md`. Working branch: `review/ep2-best-water-in-london`.
 
 
