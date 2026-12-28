@@ -3,7 +3,7 @@
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
 > - **How things move is settled:** the box at the top of `CLAUDE.md`, worked example in `des-traced/`. Episodes 1 and 2 are being re-animated that way, scene by scene.
 > - **Rejected by Kyle:** the shot in `characters-in-code/`. Kept for the record only; don't build on it.
-> - **Episode 1 "The Best Doctor in Vienna":** script v18 and all voices are done and stay. Scenes 1 to 10 exist in the old bent-picture look, for timing and sound only. Scenes 11 and 12 were stopped.
+> - **Episode 1 "The Best Doctor in Vienna":** script v18 and all voices are done and stay. Re-animated the traced way on 28 Dec (see below); the older bent-picture scenes are only history.
 > - **Episode 2:** only the opening exists in the old look. Version 7 voices are recorded (28 Dec); next is timing them into scenes, then tracing the London cast.
 > - ChatGPT (GPT-6.3 Astra, never Sol) checks clips: `docs/episodes/ep1-review/chatgpt-review-*.md`. Working branch: `review/ep2-best-water-in-london`.
 
@@ -12,7 +12,7 @@ Kept up to date during every session. If you're a new Claude chat picking this p
 first, then the files in "Read next". Last updated: 2026-12-02 (evening).
 
 
-> **28 Dec, afternoon:** `moving-cast/` is the working kit for re-animating both episodes (read its README). Episode 1 scenes 3, 4, 8, 9, 10 and 12 are done and sent. Scenes 1, 2, 5, 6, 7 and 11 are being built, then Episode 2.
+> **28 Dec, afternoon:** `moving-cast/` is the working kit for re-animating both episodes (read its README). All of Episode 1 is re-animated, joined (9 min 44) and sent to Kyle at 3:10 pm (`moving-cast/clips/des-and-mate-ep1-720.mp4`; join with `moving-cast/joinep1.sh`). ChatGPT (6.3 Astra) check is next. Episode 2 (script version 7, voices recorded) is being animated the same way, scene by scene.
 
 ## What this is
 **Des & Mate** (channel name chosen 2026-12-01, pending Kyle's handle checks; Season 1 is *Germ Wars*): story-driven cartoon YouTube videos about the wild true

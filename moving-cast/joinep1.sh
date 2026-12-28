@@ -1,0 +1,2 @@
+cd /home/claude/w/send && python3 ../kit/joinep.py "Des and Mate - Episode 1 (full quality).mp4" "1=Ep1 scenes 1 and 2.mp4" "3=Ep1 scene 3.mp4" "4=Ep1 scene 4.mp4" "5=Ep1 scene 5.mp4" "6=Ep1 scene 6 part 1.mp4" "6b=Ep1 scene 6 part 2.mp4" "7=Ep1 scene 7.mp4" "8=Ep1 scene 8.mp4" "9=Ep1 scene 9.mp4" "10=Ep1 scene 10.mp4" "11=Ep1 scene 11.mp4" "12=Ep1 scene 12 - home.mp4"
+ffmpeg -v error -y -i "Des and Mate - Episode 1 (full quality).mp4" -vf scale=1280:-2:flags=lanczos -c:v libx264 -preset fast -crf 25 -c:a copy -movflags +faststart "Des and Mate - Episode 1.mp4"

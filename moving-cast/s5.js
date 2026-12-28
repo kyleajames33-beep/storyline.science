@@ -1,9 +1,8 @@
 // Scene 5, Downstairs. Cold stone, sheets, a basin, and Jakob's coat.
 const S=require('./stage'),{Place}=require('./place'),A=require('./act5'),K=require('./props5');const {cam,put,inv,lerp,stand,dirs,foot,trk,blink,cl,mix,sm,rot,sin,cos}=S;const {live,em,breath,chew,looks,weight,oval,arc,ikd}=A;const RN=[104,78,78],RF=[82,82,83];
 const V=S.talk('5'),END=62.4,Y=new Place('morgue'),old=require('/home/claude/w/desflat/scene.js');
-const jay=S.make('jayden'),des=S.make('des'),mate=S.make('mate'),semm=S.make('semm');
-semm.D.parts.armFw.cols.push(['#1a1512',[[[898,918],[889,932],[884,950],[882,976],[873,1004],[862,1020],[869,1024],[881,1008],[890,978],[892,952],[897,935],[906,922]]]]);
-const PT=S.tinter([.90,.905,.96]),RT=S.tinter([.77,.80,.88]),LT=S.tinter([1.02,1,.94]);for(const f of[jay,des,mate,semm])f.tint=PT;Y.tint=RT;
+const jay=S.make('jayden'),des=S.make('des'),mate=S.make('mate'),semm=S.make('semm'),semmW=S.make('semm_wash');
+const PT=S.tinter([.90,.905,.96]),RT=S.tinter([.77,.80,.88]),LT=S.tinter([1.02,1,.94]);for(const f of[jay,des,mate,semm,semmW])f.tint=PT;Y.tint=RT;
 const C=[0,5.3,7.3,11.75,21.3,25.4,28.0,30.2,41.9,47.3,53.6,59.5];
 const shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
 const sz=y=>.32*(y-480)/570;
@@ -59,7 +58,7 @@ function mateP(t){const n=shot(t),e=em(V,'mate',t);let at;const p={x:0,y:6,chest
   return[p,at];}
 // ------------------------------------------------------------------ Semmelweis
 const rub=trk(0,[[21.55,.3,2.0],[24.6,.4,1.5],[25.5,.3,2.2],[26.95,.25,0]]),PH=(()=>{const a=[0];for(let i=1;i<48*8;i++)a.push(a[i-1]+Math.max(0,rub(21.3+i/48))/48);return t=>{const x=cl((t-21.3)*48,0,a.length-2),i=Math.floor(x);return mix(a[i],a[i+1],x-i);};})();
-const outT=trk(0,[[27.0,.5,1,.85],[27.62,.6,2,.85]]);        // hands come out of the water, then up
+const outT=t=>t<28?trk(0,[[27.15,.6,1,.9]])(t):1.55+.45*sm(t,27.8,28.45);        // hands come out of the water, then up
 const SHEET=[1372,772],pullT=trk(0,[[12.6,.8,1,.9],[14.4,.7,.35],[15.3,.8,1.05,.9],[16.9,.9,.62]]);
 const RUN0=60.45;
 function semmP(t){const n=shot(t),[o,w]=V.lip('semm',t),e=em(V,'semm',t);let at,p={legs:stand(semm,{f:6,n:-4}),chest:2+e*3,sh:breath(t,2)*2,head:2-e*3,coat:0,armN:{u:2+breath(t)*.7,f:-3,h:-2},armF:{u:-3,f:-2},face:{open:o*.95,wide:w,smile:-.1,brow:.1+e*.45,worry:.45,lid:.12,gaze:[.8,0]}};
@@ -70,9 +69,10 @@ function semmP(t){const n=shot(t),[o,w]=V.lip('semm',t),e=em(V,'semm',t);let at,
     p.face.gaze=looks([[11,.7,.9],[14.1,.95,.4],[15.0,.7,.95],[17.2,.6,1],[19.95,.8,-.1],[20.5,.2,0]])(t);p.face.lid=Math.max(trk(.2,[[17.1,.5,.42],[20,.3,.1]])(t),blink(t,[13.6,16.3,18.6,20.0]));p.face.worry=.6;return[p,at];}
   if(n<=6){at={x:694,y:1000,s:sz(1000)*.985,dir:-1};const a=PH(t)*2*Math.PI,m=cl(rub(t)/1.6),r=sin(a)*m,r2=sin(a-1)*m,u=outT(t),b=inv('semm',at,BAS[0],BAS[1]);
     p.x=10;p.y=12+3*Math.abs(cos(a))*m;p.hip=2;p.chest=8+r*2-trk(0,[[27.2,.6,8]])(t);p.head=trk(8,[[21.8,.5,4],[24.2,.5,8],[27.8,.5,-1],[29.2,.5,3]])(t)-e*3;p.sh+=r2*3;
-    const hx=b[0]-96,hy=b[1]-30,L1=cl(u),L2=cl(u-1);
-    p.armN={v:'washN',w:[hx+r*22,hy+r*9-L1*95],h:12+r*3-L1*10};p.armF={v:'washF',w:[hx+92-r*10,hy-22-r*5-L1*92],h:r*-4};
-    if(L2>.02){const a0=ikd(semm,p,'N','washN',[hx,hy-95]),b0=ikd(semm,p,'F','washF',[hx+92,hy-114]);p.armN=arc(semm,'N',L2,[...a0,20],[50,-36,-66],'washN','armN',.5);p.armF=arc(semm,'F',L2,[...b0,24],[67,-60,-82],'washF','palm',.5);}
+    const hx=b[0]-128,hy=b[1]-44,L1=cl(u),L2=cl(u-1),up=L1*66;
+    // wrists: the far hand lies inside the near one, so it is always placed from it
+    p.armN={v:'washN',w:[hx+r*17,hy+r*8-up],h:3+r*3-L1*7};p.armF={v:'washF',w:[hx+158-r*13,hy-38-r*5-up],h:1-r*4-L1*7};
+    if(L2>.02){const a0=ikd(semmW,p,'N','washN',[hx,hy-66]),b0=ikd(semmW,p,'F','washF',[hx+158,hy-104]);p.armN=arc(semm,'N',L2,[...a0,20],[50,-36,-66],'washN','armN',.5);p.armF=arc(semm,'F',L2,[...b0,24],[67,-60,-82],'washF','palm',.5);}
     p.coat=r*.10;p.face.gaze=looks([[21,.75,.95],[22.5,1,.3],[24.3,.75,.95],[28,.9,.35],[29.0,.9,-.1]])(t);p.face.lid=Math.max(trk(.28,[[22.5,.3,.14],[24.3,.3,.28],[28,.3,.12]])(t),blink(t,[22.4,24.2,28.9]));return[p,at];}
   if(n<=8){at={x:790,y:1000,s:sz(1000)*.985,dir:-1};Object.assign(p,weight([[32.0,.8,8],[35.6,.9,-8],[40.0,.8,6],[43.4,.9,-8]])(t));
     p.chest+=trk(1,[[32.2,.6,4],[35.2,.6,0],[37.3,.5,5],[40.0,.7,1],[42.0,.6,-1],[45.4,.7,5]])(t);p.head+=trk(0,[[30.9,.4,-3],[32.3,.5,5],[33.4,.5,0],[35.0,.6,3],[37.3,.5,8],[39.6,.6,3],[42.1,.5,-2],[43.6,.6,2],[45.3,.7,11]])(t);
@@ -111,7 +111,7 @@ function water(c,t){ // splashes while he washes, drips after
   if(t>27.1&&t<C[7])for(let i=0;i<4;i++){const T=.46,k=Math.floor((t+i*.115)/T),u=((t+i*.115)%T)/T;if(t>28.0+i*.35)continue;const x=BAS[0]-26+i*17,y=BAS[1]-26+30*u*u;c.fillStyle='#b9c4c4';c.beginPath();c.ellipse(x,y,1.3,2.3,0,0,7);c.fill();}}
 function shade(c,at,n){oval(c,at.x+4*(at.dir||1),at.y-3,225*at.s,34*at.s*1.05,'rgba(28,24,30,.34)');}
 function world(c,t){const n=shot(t);Y.layer(c,'land',t);light(c,t);lamp(c,t);K.coat(c,HOOK[0],HOOK[1],CS,swT(t),strT(t),S.tinter([.86,.86,.92]),t>=30.2&&t<47.3?[7*liftT(t),-10*liftT(t)]:[0,0]);
-  const P={jayden:[jay,...jayP(t)],des:[des,...desP(t)],mate:[mate,...mateP(t)],semm:[semm,...semmP(t)]};
+  const P={jayden:[jay,...jayP(t)],des:[des,...desP(t)],mate:[mate,...mateP(t)],semm:[n===4||n===5?semmW:semm,...semmP(t)]};
   for(const k in P)live(V,k,P[k][1],t,k==='semm'&&(n===4||n===5||n===11)?.35:k==='jayden'&&t<1.3?sm(t,.9,1.3):1);
   const go=k=>{const [B,p,at]=P[k];put(c,B,k,p,at);},sh=k=>shade(c,P[k][2]);
   const washstand=()=>{c.save();c.translate(DX,0);Y.layer(c,'stand',t);c.restore();oval(c,BAS[0]+4,BAS[1]+37,58,7,'rgba(30,18,12,.35)');};

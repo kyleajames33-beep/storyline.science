@@ -45,8 +45,9 @@ function mateP(t){const n=shot(t),e=em(V,'mate',t),k=V.on('mate',t),l=V.lip('mat
   if(n===4){p.face.gaze=looks([[20,.95,-.1],[21.9,.8,.75],[22.7,1,-.1],[24.5,1,-.15],[25.9,.8,.75],[26.9,1,-.15]])(t);p.head+=trk(-4,[[21.85,.4,5],[22.7,.4,-4],[24.5,.5,-7],[25.9,.4,5],[26.95,.4,-4]])(t);p.chest+=trk(0,[[24.5,.7,4]])(t);p.lv.bloom=trk(.1,[[25.0,.7,.9]])(t);const wr=trk(0,[[21.8,.3,1],[22.75,.3,0],[25.85,.3,1],[26.95,.3,0]])(t),a=write(t),b=write(t,0);p.armF={w:[mix(b.w[0]+14,a.w[0],cl(wr)),mix(b.w[1]-24,a.w[1],cl(wr))],h:a.h*cl(wr)-5*(1-cl(wr))};}
   if(n===5){p.face.gaze=looks([[28,-.5,-.55],[29.45,.7,.8],[30.7,-.5,-.5],[31.5,.7,.8],[32.9,-.5,-.45],[34.0,.7,.75]])(t);p.head+=trk(0,[[28.8,.4,-4],[29.5,.35,4],[30.7,.35,-4],[31.5,.35,4],[32.9,.4,-3]])(t);const g=p.face.gaze[1];p.armF=write(t,cl((g-.2)*2));}
   if(n>=7){ // her hand is on the wall before anyone has said a word
-    const h=trk(0,[[42.25,.34,1,.9],[48.12,.5,0,.9]])(t);p.armN={v:t>42.2?'shut':'book',u:-3,f:mix(-12,-26,sm(t,42.0,42.5))};
-    if(t>42.1){const hang=[62,40,30];p.armF=h>.5?{...dirs(mate,'F','wall',mix(74,14,h),mix(24,-14,h),mix(20,-14,h))}:{...dirs(mate,'F','armF',mix(70,38,cl(h*2)),mix(22,4,cl(h*2)),mix(18,0,cl(h*2)))};}
+    const h=t<48?trk(0,[[42.16,.36,1,.9]])(t):trk(1,[[48.12,.55,0,.9]])(t);p.armN={v:t>42.12?'shut':'book',u:-3,f:mix(-12,-26,sm(t,42.0,42.5))};
+    // she shuts the book on the pencil, and the empty hand goes to the wall
+    if(t>42.12){const w0=write(42.1),q=t<48?[...A.ikd(mate,{...p,armF:{}},'F','wall',w0.w),24]:[70,34,46];p.armF=dirs(mate,'F','wall',mix(q[0],14,h),mix(q[1],-14,h),mix(q[2],-14,h));}
     p.x+=trk(0,[[42.2,.4,16],[48.2,.5,-8]])(t);p.chest+=trk(0,[[42.2,.4,6],[48.15,.4,-5],[49.9,.5,0]])(t);
     p.face.gaze=looks([[37,.9,-.05],[41.75,.6,-.1],[42.2,.7,-.1],[43.4,.9,-.1],[45.9,1,-.1],[48.1,.45,.2],[48.5,1,-.1],[49.75,.3,-.5],[50.2,1,-.05],[51.15,-.4,.1],[51.6,1,-.1],[52.3,.5,.6]])(t);p.face.big=trk(1,[[47.6,.25,1.12],[49.2,.6,1]])(t);p.lv.droop=trk(.05,[[41.95,.3,-.3],[43,.6,.05],[48.1,.4,.45],[50.9,.6,.1]])(t);p.lv.bloom=trk(.1,[[49.8,.5,.8],[51.0,.5,.15]])(t);p.head+=trk(0,[[42.2,.4,-3],[48.1,.35,7],[48.7,.35,-4],[49.95,.4,-8],[51.15,.4,4],[52.35,.5,8]])(t);p.face.worry=trk(0,[[48.0,.3,.6],[50.0,.5,.15],[51.2,.4,.5]])(t);}
   p.face.lid=Math.max(p.face.lid,blink(t,BLM));return p;}
@@ -65,7 +66,7 @@ function jayP(t){const n=shot(t),[o,w]=V.lip('jay',t),e=em(V,'jay',t);const u=n=
 const MW=t=>walk(mate,'mate',t,{x0:488,x1:763,y0:808,s0:.243,t0:17.05,steps:4,dt:.27}),podIn=(c,t)=>{oval(c,662,814,62,8,'rgba(120,80,40,.5)');mateIn(c,t);put(c,des,'des',desP(t),{x:642,y:814,s:.27,dir:1});},podOut=(c,t)=>{c.save();c.beginPath();c.rect(806,340,300,400);c.clip();mateIn(c,t);c.restore();},mateIn=(c,t)=>{if(t<17.05)return;const w=MW(t),p=mateP(t);p.legs=w.legs;p.y+=w.on?6:0;put(c,mate,'mate',p,w.at);};
 const shade=(c,x,y,s,n=1)=>oval(c,x+12*n,y+2,185*s,30*s,SH);
 const DO=t=>t<20?trk(0,[[15.62,.95,1,.9]])(t):1-sm(t,41.36,41.98)**1.6;     // the leaf: 0 shut, 1 open
-function wallScene(c,t,n){LW.layer(c);LW.sun(c,t,.9);
+function wallScene(c,t,n){LW.layer(c);LW.sun(c,t,.9);if(n>=7){c.fillStyle='#76856a';c.fillRect(418,608,40,42);}
   if(n===3){const u=cl((t-14.92)/.34),a=1-sm(t,15.36,15.62),f=sm(t,15.22,15.46);
     pod(c,PA,{open:cl(DO(t),0,1.05),fade:f,in:c=>podIn(c,t),over:t>17.2?c=>podOut(c,t):null});outline(c,PA,u,a);return;}
   if(n===5){pod(c,PA,{open:1,in:c=>podIn(c,t),over:c=>podOut(c,t)});return;}

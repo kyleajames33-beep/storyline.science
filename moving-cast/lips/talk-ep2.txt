@@ -1,0 +1,278 @@
+
+== L2  92.3 s
+    0.00    [0.0-2.2 Sunday. street by day, every door shut, Des with his mug]
+    2.15 des: Quiet, isn't it.  (1.4)
+    3.56    [3.6-7.0 cart with a sheet rolls past, Des lifts his hat]
+    5.61 des: Morning.  (0.6)
+    6.23    [6.2-7.9 Whitehead knocking on a door, hanky; nobody answers; he sees them]
+    7.88 white: Cover your noses! It's in the air!  (2.2)
+   10.62 mate: I do not have a nose.  (1.8)
+   13.06 white: ...Lucky you.  (1.1)
+   14.53 jay: What's in the air?  (1.2)
+   16.02 white: Cholera. It's the cesspits. There's a pit of it under every house.  (4.5)
+   20.94 des: A pit of what?  (1.3)
+   22.54 white: What do you think?  (0.9)
+   23.39    [23.4-24.7 Des looks at his boots]
+   24.74 white: A hundred and twenty-seven people, yesterday.  (2.9)
+   27.96 jay: A hundred and twenty-seven people got sick?  (2.9)
+   31.39 white: No.  (0.6)
+   31.94    [31.9-33.1 Jayden looks at all the shut doors]
+   33.19 white: They're well at breakfast. By bedtime they're dead.  (3.1)
+   36.75 jay: But you don't get cholera from air. You get it from water.  (3.3)
+   40.40 white: Are you a doctor?  (1.1)
+   41.67 jay: I'm in Year Nine.  (1.2)
+   42.86    [42.9-44.8 he thinks; turns round slowly; Des finishing his tea]
+   44.71 jay: Des. Where'd you get the water for that?  (3.0)
+   48.45 des: Beautiful.  (0.7)
+   49.50 jay: How many have you had?  (1.3)
+   51.19 des: Today?  (0.6)
+   52.38 snow: When was the first one?  (1.4)
+   54.14 des: Thursday.  (0.8)
+   54.93    [54.9-56.4 Snow takes his wrist, looks in one eye then the other]
+   56.38 jay: Is he alright?  (1.0)
+   57.78 snow: So far.  (0.9)
+   58.64    [58.6-59.8 he writes Des on a list]
+   59.79 snow: It can take days. Don't go home.  (2.4)
+   62.18    [62.2-64.1 Lizzie comes out of number forty with a jug]
+   64.03 white: Lizzie. How's the baby?  (1.8)
+   66.48 liz: She died, Reverend. Yesterday.  (2.6)
+   69.77 white: Oh, Lizzie.  (1.2)
+   70.99    [71.0-72.7 he has his pencil out; he puts it away again]
+   72.64 jay: Aren't you going to write her down?  (1.6)
+   74.66 white: She was five months old. Babies die of everything.  (3.3)
+   77.97    [78.0-80.6 Lizzie fills her jug at the pump]
+   80.52 snow: Who's that for?  (0.8)
+   81.57 liz: My dad.  (0.8)
+   82.61 snow: Don't give him that.  (1.1)
+   83.68    [83.7-85.5 she looks at the stranger, then at her vicar]
+   85.43 white: It's all right, Lizzie. It's only water.  (2.3)
+   87.93 jay: Lizzie, don't...  (1.2)
+   89.12    [89.1-92.3 she takes it in; the door shuts; Jayden looks at the door]
+
+== L3  37.0 s
+    0.00    [0.0-1.6 night, Snow's room; he draws a short black line on the street plan]
+    1.55 white: Broad Street. Broad Street. Broad Street.  (3.7)
+    5.22    [5.2-6.8 the lines pile up until you can't see the pump]
+    6.77 jay: What's this do?  (0.9)
+    8.01 snow: Puts people to sleep.  (1.2)
+    9.53 jay: What people?  (0.8)
+   10.84 snow: Me, mostly.  (1.2)
+   11.97    [12.0-13.3 Jayden puts the mask down]
+   13.22 mate: They are all beside the pump.  (1.8)
+   15.39 white: They're all beside the smell. And I've drunk from that pump. With brandy. I'm perfectly well.  (5.8)
+   21.63 snow: So far.  (0.8)
+   22.40    [22.4-25.8 Whitehead has a small cough; everyone looks at him, then at Des, who is pouring a cup of tea]
+   25.75 snow: I need somebody who breathed that air, and never drank the water.  (3.8)
+   30.11 white: And I need the opposite.  (1.4)
+   31.96 snow: Yes. That would do it.  (1.5)
+   33.96 white: You won't find either.  (1.5)
+   35.43    [35.4-37.0 they look at each other]
+
+== L4  25.8 s
+    0.00    [0.0-2.4 BREWERY: steam, barrels, enormous pink healthy men]
+    2.35 jay: Oh, that is feral.  (2.2)
+    5.19 snow: Seventy men. How many have you lost?  (2.6)
+    8.20 brew: None.  (0.8)
+    9.44 white: None?  (0.6)
+   10.39 snow: Do they drink from the pump?  (1.6)
+   12.21 brew: What for? They get free beer.  (2.6)
+   14.83    [14.8-17.2 nobody says anything]
+   17.18 des: Are you hiring?  (0.9)
+   18.08    [18.1-20.4 Whitehead isn't laughing, he is counting the men; Jayden looks at Des]
+   20.33 jay: Des. You're sweating.  (2.0)
+   22.75 des: It's a brewery.  (1.2)
+   23.87    [23.9-25.8 Des wipes his forehead]
+
+== L5  44.5 s
+    0.00    [0.0-0.9 the street; Whitehead walks fast to catch Snow]
+    0.85 white: Here! An old lady, in Hampstead. Same sickness. Died Saturday.  (4.2)
+    5.63 snow: Hampstead.  (1.0)
+    6.93 white: Miles from your pump, Doctor Snow. Up on a hill. Trees. Lovely fresh...  (5.4)
+   12.95 white: ...air.  (0.7)
+   14.22 jay: So how'd she get it?  (1.7)
+   15.90    [15.9-17.1 neither of them knows]
+   17.05 snow: Did she have family?  (1.1)
+   18.51 white: Sons. That's their factory.  (2.3)
+   20.77    [20.8-23.2 Mr Eley at the factory door with an empty bottle; he goes to put it down, and doesn't]
+   23.12 snow: Mr Eley. Where did your mother get her water?  (3.0)
+   26.85 eley: Here.  (0.9)
+   27.74    [27.7-28.9 Whitehead's list comes down]
+   28.89 eley: She used to live on this street. She missed the taste of it.  (3.5)
+   32.36    [32.4-33.5 he looks at the bottle]
+   33.41 eley: I sent her one every day.  (1.6)
+   34.96    [35.0-37.5 nobody helps him; Des takes his hat off]
+   37.41 des: That was good of you.  (1.2)
+   39.39 eley: Yes.  (0.6)
+   39.93    [39.9-44.5 he puts the bottle on the step, very carefully, and goes in]
+
+== L6  52.3 s
+    0.00    [0.0-1.5 evening; Des in a chair with a blanket he didn't ask for; Snow has his wrist]
+    1.45 jay: That's three days.  (1.5)
+    3.42 snow: How do you feel?  (1.2)
+    4.91 des: Bit peckish.  (1.1)
+    6.03    [6.0-7.7 Snow frowns, sniffs the mug]
+    7.68 snow: How do you make this?  (1.4)
+    9.56 des: ...Tea?  (0.6)
+   10.46 snow: From the beginning.  (1.0)
+   11.89 des: Well. You boil the kettle.  (2.3)
+   14.17    [14.2-15.4 Snow lets go of his wrist]
+   15.32 snow: I've been telling people to boil it for five years.  (3.2)
+   18.96 des: Do they?  (0.6)
+   19.91 snow: No.  (0.6)
+   20.91 jay: So he's not going to die?  (1.8)
+   23.09 snow: It could be the boiling. It could be luck. Plenty of people drink it and never get sick.  (5.4)
+   28.44    [28.4-29.4 he looks at Whitehead]
+   29.39 des: I won a ham once.  (1.3)
+   30.70    [30.7-32.7 Jayden breathes out; Des doesn't, he is thinking]
+   32.65 des: There was a fella in front of me, Thursday. He didn't boil his.  (4.7)
+   37.27    [37.3-39.9 Whitehead finds the line on his list; he doesn't read it out]
+   39.87    [39.9-41.4 Des gets up and takes the kettle]
+   41.37    [41.4-43.1 number forty; Lizzie at the door]
+   43.02 des: For your dad, love. It's been boiled.  (2.3)
+   46.00 liz: He's already had his.  (1.9)
+   47.86    [47.9-52.3 he keeps holding it out; she takes it]
+
+== L7  50.0 s
+    0.00    [0.0-1.9 Thursday night; a long table; the chairman pours a glass of water]
+    1.85 chair: You put people to sleep, Doctor Snow.  (2.8)
+    5.07 snow: I do.  (0.7)
+    6.05 chair: Anyone we'd know?  (1.1)
+    7.62 snow: The Queen.  (0.8)
+    8.36    [8.4-9.6 the chairman sits up a little]
+    9.51 chair: And you say it's the water. What's in it?  (3.0)
+   12.98 snow: I don't know.  (0.9)
+   14.19 jay: Poo, probably.  (1.4)
+   16.08 chair: Who is that?  (1.1)
+   17.43 white: He's in Year Nine.  (1.5)
+   19.38 chair: Can you show us, Doctor?  (1.3)
+   21.00 snow: No. I've looked. It looks clean.  (2.3)
+   23.57 chair: Then how do you know?  (1.4)
+   25.33 snow: A lady in Hampstead drank it. She never came near your air.  (3.5)
+   28.77    [28.8-29.7 the chairman looks past him]
+   29.62 chair: Reverend? Do you believe this?  (1.9)
+   32.19 white: No.  (0.7)
+   32.87    [32.9-34.0 Snow nods, fair enough]
+   33.92 white: But I can't explain her.  (1.6)
+   36.27 chair: Well, I don't believe it either.  (2.0)
+   38.63 snow: You don't have to. Take the handle off. If I'm wrong, put it back.  (3.9)
+   42.46    [42.5-44.3 they look at each other along the table]
+   44.21 chair: ...It's only a handle.  (1.6)
+   45.80    [45.8-50.0 he goes to drink, looks at the glass, slides it away]
+
+== L8  38.7 s
+    0.00    [0.0-1.6 Friday; the pump, a crowd, a grey sweating policeman; Des leans on the spanner]
+    1.55 woman: What are we meant to drink?  (1.5)
+    3.40 snow: Use the one in the next street.  (1.7)
+    5.35 woman: That one stinks!  (1.9)
+    7.55 des: Yeah. That's the good one.  (1.8)
+    9.33    [9.3-12.2 clunk; the handle comes away, far heavier than he expected; he can't find anywhere to put it; the policeman leans on the wall]
+   12.18 des: You right, mate?  (0.9)
+   13.74 cop: Long week.  (1.3)
+   15.05    [15.1-16.6 Lizzie comes and takes his hand]
+   16.60 liz: Come on, Dad.  (1.4)
+   17.95    [17.9-22.1 she walks him home; the door shuts; number forty; Whitehead watches it shut]
+   22.10 jay: So that's it? It's over?  (1.9)
+   24.44 snow: Until they put it back.  (1.6)
+   26.33 white: They will. It was already slowing down. You haven't proved a thing.  (3.9)
+   30.67 snow: No. They won't talk to me. They'd talk to you.  (3.0)
+   34.04 white: I'd be doing it to prove you wrong.  (2.0)
+   36.42 snow: Good.  (0.5)
+   36.89    [36.9-38.7 Whitehead looks at the pump]
+
+== L9  43.3 s
+    0.00    [0.0-1.7 notebook, two columns, DRANK IT / DIDN'T; he knocks; a widow]
+    1.65 white: Did he drink from the pump?  (1.5)
+    3.65 widow: Every day.  (1.4)
+    4.99    [5.0-7.9 a cross under DRANK IT; leaves blow past; another door; an old man]
+    7.84 oldman: That stuff? Can't stand it. It's got bubbles.  (3.9)
+   11.70    [11.7-20.1 a tick under DIDN'T; doors, faces, marks; nearly every cross in the same column; a few ticks there too, one is his own; it is snowing; a door opens before he can knock]
+   20.05 woman: She drank it, Reverend. Same as last time you asked.  (3.5)
+   23.50    [23.5-25.9 the factory; the bottle on a shelf by Mr Eley's desk]
+   25.85 white: They say the lad who carried it was lazy. That he filled it at some other pump.  (4.0)
+   30.35 eley: I asked him. It was this one.  (2.2)
+   33.15 white: I'm sorry. I had to be sure.  (2.3)
+   36.29 eley: I wish he'd been lazy.  (1.4)
+   37.71    [37.7-43.3 Whitehead outside, alone, in the snow; he looks at his hanky; he puts it in his pocket]
+
+== L10  38.3 s
+    0.00    [0.0-1.9 Snow's room; the round copper door in the wall; Des, Jayden and Mate step out]
+    1.85 des: Did we miss much?  (1.0)
+    3.30 white: It's April.  (1.7)
+    4.93    [4.9-6.0 he drops the fat notebook on the table]
+    5.98 white: All winter. Four hundred and ninety-seven people.  (3.7)
+   10.10 snow: And?  (0.6)
+   11.42 white: It's the pump.  (1.0)
+   12.42    [12.4-13.6 Snow doesn't smile]
+   13.57 snow: So how did it get in there?  (2.0)
+   15.56    [15.6-17.3 nobody knows]
+   17.21 mate: Who was first?  (1.1)
+   18.65 white: Sorry?  (0.8)
+   19.72 mate: On your list. Somebody has to be first.  (2.8)
+   22.49    [22.5-24.3 he goes back to page one]
+   24.24 white: Thursday. They all start on the Thursday.  (2.5)
+   27.13 jay: What about Lizzie's sister?  (1.6)
+   28.96 white: She's not on it. She was only a ba...  (2.4)
+   31.37    [31.4-34.4 he stops; gets another book; finds the page; wishes he hadn't]
+   34.32 white: She fell ill on the Monday.  (1.8)
+   36.09    [36.1-38.3 they all look at him]
+
+== L11  25.6 s
+    0.00    [0.0-3.2 Lizzie opens the door; she has the kettle, polished; gives it back to Des; inside, a woman in black, a policeman's hat on a hook, an empty chair]
+    3.15 white: Mrs Lewis. When the baby was ill. Her nappies.  (4.0)
+    7.64 mum: I washed them in a bucket.  (2.0)
+   10.13 white: And where did you empty the bucket?  (2.1)
+   12.69 mum: In the cesspit. Same as everybody. It's just there, at the front.  (3.9)
+   16.58    [16.6-19.2 through the window behind her: the pump; everyone has seen it except her]
+   19.13 mum: Why?  (0.8)
+   19.87    [19.9-21.9 Whitehead looks at the hat on the hook]
+   21.82 white: No reason, Mrs Lewis.  (1.7)
+   23.44    [23.4-25.6 nobody moves]
+
+== L12  50.9 s
+    0.00    [0.0-2.4 two workmen lift a slab outside number forty and lower a lantern]
+    2.40    [2.4-15.0 down with it: the brick pit, full; soft bricks; brown water through a crack, an arm's length of dirt, drips into a well; up the pipe; daylight; the pump]
+   14.95 jay: Oh, no. They were drinking the nappies.  (3.7)
+   18.63    [18.6-20.3 nobody tells him he is wrong]
+   20.28 white: Her husband fell ill on the Friday. She emptied his in there too.  (4.1)
+   24.87 jay: Friday. That's the day Des took the handle off.  (2.9)
+   27.71    [27.7-30.0 they all look at the pump with no handle; the drip goes on underneath]
+   29.96 white: If that handle had been on, it would have started all over again.  (3.4)
+   33.33    [33.3-35.1 he sits down on the kerb]
+   35.08 white: I told Lizzie it was only water.  (2.0)
+   37.76 snow: You drank it too.  (1.3)
+   39.02    [39.0-40.6 Snow sits down next to him]
+   40.57 snow: They'll stop all this one day. You and I may not live to see it. My name may be forgotten when it comes.  (6.0)
+   47.39 mate: How do you spell it?  (1.3)
+   48.66    [48.7-50.9 Mate has her notebook out]
+
+== L13  46.5 s
+    0.00    [0.0-1.6 1855; new bricks go in the pit]
+    1.55 mate: They fixed the leak. Then they voted on the handle. Ten to two, put it back.  (5.1)
+    6.66    [6.7-10.1 a workman screws the handle back on; the whole street watching; the woman pumps; water; a huge cheer]
+   10.01 woman: Best water in London!  (2.0)
+   12.85 jay: Are you serious?  (1.3)
+   14.10    [14.1-17.1 SUMMER 1858; the river, brown and steaming; everyone has a hanky on except Whitehead]
+   17.05 jay: Where's Doctor Snow?  (1.4)
+   19.05 white: He died. In June.  (1.8)
+   21.54 jay: Did they believe him?  (1.2)
+   22.67    [22.7-24.9 Whitehead shakes his head; behind him, men in top hats unroll an enormous drawing of a tunnel]
+   24.82 white: They're going to build sewers. Take all of it out of the river.  (3.1)
+   28.32 jay: So they did believe him.  (1.6)
+   30.49 white: No. It stinks.  (1.8)
+   32.29    [32.3-39.9 the tunnel, huge and new; clean water from a tap; ON SCREEN: 1866. London's last cholera. It hit the streets the new sewers hadn't reached yet.]
+   39.89    [39.9-46.5 a quiet room, years later; Whitehead, old, hangs a picture; straightens it; it is Doctor Snow]
+
+== L14  29.5 s
+    0.00    [0.0-1.8 the yard, evening; Mate holds a glass of tank water up to the light]
+    1.75 mate: You have so much of it.  (1.8)
+    3.98 des: What, water? Falls out of the sky.  (2.8)
+    6.72    [6.7-8.2 she writes that down]
+    8.17 mate: Is it clean?  (0.9)
+    8.99    [9.0-12.4 Des goes to say yes; he stops; he tips the glass into the kettle and lights the gas]
+   12.39    [12.4-17.6 the three of them sit and wait; it starts to whistle]
+   17.54 mate: Desmond. There was a frog in that.  (2.6)
+   20.09    [20.1-22.5 three faces slowly turn to the kettle]
+   22.49    [22.5-23.5 black]
+   23.49    [23.5-24.5 croak]
+   24.49    [24.5-29.5 card: One in four people still can't get safe water at home. credits]
+total 609.1
