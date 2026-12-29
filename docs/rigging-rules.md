@@ -1,0 +1,72 @@
+# Rigging rules: how a drawn person becomes a moving one
+
+> Why this exists: on 29 Dec 2026 Kyle sent 40 screenshots of broken arms, hands and legs from Episodes 1 and 2 ("the main problems are just the character rigging").
+> The drawings were fine. We had bent a few hanging arms into every other pose. **Read this before building or moving anybody.**
+
+## The one rule
+**If a pose was never drawn, nobody gets bent into it.** Find the drawing, or get it drawn. A drawn arm may only move a little way from how it was drawn.
+
+## Order of work, every time
+1. **Look for a drawing of the pose first:** `masters/ep1`, `masters/ep2` (Kyle's approved set). Lizzie holding the kettle, Snow with his palm out, Whitehead sitting, Des with the kettle and the mug, Semmelweis with open palms were all there and not used.
+2. **Trace the whole arm, shoulder to fingertips, with the thing it holds,** from that one drawing. Never a hand on somebody else's forearm, never a sleeve made of a tube.
+3. **No drawing? Put it on the wanted list** (bottom of this page) and stage the shot so it isn't needed. Whole person each time, from the approved drawing; never loose arms.
+4. **Pass the test page, then the checker, then your own eyes at full size,** before the person goes into a scene.
+
+## Limits (checked by `node anatomy.js <scene>`)
+| | furthest from the drawing |
+|---|---|
+| shoulder turn | 38 degrees |
+| elbow bend | 48 degrees |
+| wrist turn | 38 degrees |
+| shoulder moved sideways | 26 units (about a finger) |
+| hand sent somewhere it can't reach | never |
+| knees when standing still | as drawn: straight |
+Closer is better: under 20 looks drawn. If you need more, you need another drawing.
+
+## What a body must always have
+- **Shoulders:** the sleeve grows out of the coat. No black line across the shoulder, no blob on the chest, no gap. A flap of coat goes over the top of the sleeve (see `shN`, `shF` in `build_semm7.py`).
+- **Far arm:** when it lifts, its shoulder and upper sleeve show. It never comes out of the middle of the chest.
+- **Both arms, all the way to the fingers,** or clearly behind something. Never a cuff with nothing in it.
+- **Hands:** thumb on the right side (near arm hanging: thumb forward). Hanging hands are loose, never pointing. A hand that holds something is traced together with that thing: fingers round it, thumb the other side.
+- **Two people touching** (holding a wrist, helping a father through a door): one drawing with both in it.
+- **Legs:** straight when standing, both feet flat, near foot lower on the page than the far one (`J.ny`). Cloth keeps its stripes and folds above and below the knee.
+- **Proportions come from one full-body drawing.** Don't put one drawing's coat on another drawing's legs.
+
+## Walking
+Use `gait.js` (`walk(...)`, then `W.dress(p,t)`): heel lands, body sinks, rises over the straight leg, the other foot passes high, heel peels off, arms swing against the legs, the coat is pushed by the knees. Measured from the drawn cycle in `public/motion-ib/semmelweis/walk`. A step is at most 0.7 of a leg and at least 0.36 s; if he has to cover more ground, start him closer or cut. Never slide anyone.
+
+## Changing from one drawn arm to another
+Swap while the arm is moving fast, when both are within the limits and the hand is in nearly the same place. Better still: swap behind a body, or on a cut.
+
+## Who is the model
+Semmelweis (`people/semm.js`, `build_semm7.py`, `build_semm7b.py`, `test-semm.js`). Everyone else gets the same treatment.
+
+## Wanted list (poses we don't have)
+Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses; always give it the approved drawing and ask for the same person, same line, plain white behind.
+
+- **Blond student (Ep 1, scene 7, 14.6–15.4 and 29.7–30.7): sniffing his own hands,** both hands near his nose, sleeves down once and rolled up once. Give: `vienna/student1.png`. Until then he raises his palms as drawn and bends his head to them.
+- **Anna and Semmelweis (Ep 1, scene 8, 40.6–49): she holds his hand to her nose,** child on her other arm, his far shoulder and whole sleeve showing, one hand simply lying in the other. Give: `depth/annasmell.png` (its hands are knotted and his arm starts under the lapel) and `vienna/semm-wash.png`. Until then: his open palm on hers.
+- **Hervieux handing Pasteur the chalk (Ep 1, scene 11, 10–11.3), both men in one drawing.** Give: `depth/paris2.png`. Until then: Hervieux's drawn chalk arm to Pasteur's drawn open palm.
+- **Pasteur and Hervieux with the far arm hanging (Ep 1, scene 11).** Give: `depth/paris2.png`. Until then: the blond student's far arm, dyed.
+- **The old nurse standing with her hands folded in front of her (Ep 1, scene 1, 65–84).** Give: `vienna/nurse.png`.
+- **Doctor Snow holding Des's wrist to feel his pulse (Ep 2, scene 6, 0–14.4), both in one drawing:** Des in the armchair, mug in his other hand. Give: `ep1/crew/des-day-crouch.png` and `ep2/people/snow.png`. Until then: they don't touch; Snow's drawn open palm, Des's hand on his knee.
+- **Doctor Snow reaching up to mark the map on the wall (Ep 2, scene 3, 0–6),** pencil in his near hand, whole sleeve showing. Give: `ep2/people/snow.png`. Until then: he stands beside the map with his drawn notebook and pencil.
+- **Whitehead pointing with one hand / counting on his fingers (Ep 2, scene 4, 18–26).** Give: `ep2/people/white.png`. Until then: his drawn list or his hanging arms.
+- **Old Whitehead hanging the portrait with both hands (Ep 2, scene 13, 40–45),** grey hair, picture frame between his hands. Give: `ep2/people/white.png`. Until then: he holds it by the edge with one drawn hand (`frame`), cut, and it is on the wall.
+- **The chairman pouring from the jug, and the chairman drinking (Ep 2, scene 7, 0–2.3, 13.5–19 and 46–48),** sitting at the table. Give: `ep2/people/chair.png` and `ep2/people/officials.png`. Until then: the glass is already full, and he holds it (`grip`) without lifting it to his mouth.
+- **Whitehead and Snow half-way down to the kerb (Ep 2, scene 12, 33.3–34.6 and 39–40).** Give: `ep2/people/white-sit.png`, `ep2/people/snow-sit.png`. Until then: cut from standing to sitting.
+- **Lizzie helping her father through the door (Ep 2, scene 8, 18.8–21.7), both in ONE drawing:** (a) from the front, his arm over her shoulders, her arm round him, his other hand on his stomach; (b) the same from behind, going up a step. Give: `ep2/people/cop.png` + `lizzie.png`, and `cop-back.png` + `lizzie-back.png`. Until then: she walks close in front of him holding his hand, both arms as drawn.
+- **PC Lewis leaning on the wall with one hand on his stomach (Ep 2, scene 8, 12–16.5).** Give: `ep2/people/cop.png`. Until then: both arms hanging, bent forward, head down.
+- **PC Lewis from the front holding a crowd back with one arm out (Ep 2, scene 8, 0–7.3).** Give: `ep2/people/cop.png`. Until then: `copback`, who is drawn with his arm out.
+- **Lizzie working the pump handle (Ep 2, scene 2, 78–80.6), and Lizzie with one hand reaching for the kettle (Ep 2, scenes 6 and 11).** Give: `ep2/people/lizzie.png` and `lizzie-kettle.png` (not `lizzie-kettle2.png` or `lizzie-out.png`: those are patched copies). Until then: from behind with both drawn arms forward (`lizback`, hold `grip`); the kettle changes hands on a cut.
+- **Mr Eley bending down to put the bottle on the step, and Mr Eley with both arms hanging (Ep 2, scene 5, 40–43).** Give: `ep2/people/eley.png`. Until then: he doesn't bend; his hanging far arm is his near one mirrored.
+- **The London workman: arms hanging; laying a brick; one fist on a pump handle; waving his hat (Ep 2, scenes 9, 12, 13).** Give: `ep2/people/workman.png`. Until then: his drawn crowbar pose, the brewer's hanging arms and the old man's raised arm in his colours.
+- **Mrs Lewis's neighbour clapping (Ep 2, scene 13, 9–12).** Give: `ep2/people/mum.png`. Until then: one hand on her shawl.
+- **A brewer bending to roll a barrel, one stirring a tub with a pole, one laughing with a hand on his belly (Ep 2, scene 4).** Give: `ep2/people/brewer.png`. Until then: standing with the mug, or his drawn fist on the pole.
+- **Des with both arms hanging, and Des with his near arm working (Ep 1, scenes 5, 7, 12; Ep 2, scenes 5, 8, 14):** (a) both arms hanging; (b) near thumb pointing back over his shoulder; (c) near hand raised, palm out. Give: `ep1/crew/des-day.png`. Until then: (a) and (c) are his other arm turned over (`hang`, `upN`); (b) isn't drawn: both arms hang and he nods at the door with his head and eyes (Ep 1, scene 7, 36-42).
+- **Des lifting and tipping the kettle, and Des taking his hat off with one hand (Ep 2, scenes 1, 5, 11, 14).** Give: `ep2/people/des-kettle.png`, `ep1/crew/des-day.png`. Until then: `kettle` as drawn, held low, turned no more than the limits.
+- **Jayden looking through his curled hand like a telescope (Ep 1, scene 3, 45.4-46.4), and Jayden pinching something between finger and thumb (scene 3, 40-44).** Give: `ep1/crew/jayden-point.png`. Until then: both hands turned out (`spreadN` + `spread`) for the microscope; the pinch is the old hand on his drawn arm.
+- **Jayden holding the breathing mask to his face (Ep 2, scene 7).** Give: `ep1/fit/jay-mask.png` and the mask. Until then: arms folded (`foldN` + `foldF`), or his hand at his collar (`mask`).
+- **Mate with both arms hanging, nothing in her hands (both episodes, walking).** Her near arm hanging IS drawn, in `ep2/people/mate-glass.png` (not traced yet); only the far one is missing. Give: `ep1/crew/mate.png`. Until then: she carries her pencil (`armF`) or holds the notebook to her chest (`hug`).
+- **Lizzie picking her full jug up from the basin (Ep 2, scene 2, 80.6-82).** Give: `ep2/people/lizzie-jug.png`. Until then: we are close on Doctor Snow, and on the cut she has it in her arms.
+- **Whitehead with a pencil in his hand over his list (Ep 2, scene 2, 70.7-72.5).** Give: `ep2/people/white-list.png`. Until then: no pencil; he lifts his hand a little towards the list and lets it sink.

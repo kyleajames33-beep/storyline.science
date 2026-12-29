@@ -27,7 +27,7 @@ class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;this.no='
     if(k==='F'&&!front&&S.cfg.relaxed&&S.D.parts[S.cfg.relaxed]&&A.v===S.cfg.arms.armF&&!((S.p||{}).armF||{}).open){const a=Math.atan2(A.W[1]-A.E[1],A.W[0]-A.E[0])*180/Math.PI;if(a>30&&a<150){S.part(S.cfg.relaxed,A.fn);return;}}
     if(A.v.pad&&!front){const q=S.T(A.E);S.c.fillStyle=A.v.pad[1];S.c.beginPath();S.c.arc(q[0],q[1],A.v.pad[0]*S.s,0,7);S.c.fill();}      // behind a sharply bent elbow, so the fold never shows the wall through it
     for(const [n,how]of(front?A.v.front||[]:A.v.parts))S.part(n,how==='hand'?A.hand:A.fn);}
-  draw(c,p,T,s){const S=this,g=S.cfg;S.set(c,T,s);S.pose(p);if(FIX.rec||FIX.tab){p=FIX.step(S,c,p,T);if(!p)return S;}if(g.draw)return g.draw(S,p),S;if(p.noLegs!==true){for(const k of(p.legOrder||['F','N'])){S.part('leg',S.leg[k].fn);S.part('boot',S.leg[k].boot);}}
+  draw(c,p,T,s){const S=this,g=S.cfg;S.set(c,T,s);S.pose(p);if(FIX.rec||FIX.tab){p=FIX.step(S,c,p,T);if(!p)return S;}if(FIX.anat)FIX.anat(S,p,T);if(g.draw)return g.draw(S,p),S;if(p.noLegs!==true){for(const k of(p.legOrder||['F','N'])){S.part('leg',S.leg[k].fn);S.part('boot',S.leg[k].boot);}}
     const fb=(p.armF||{}).over;if(!fb){S.arms('F');if(S.D.parts.sleeveF)S.part('sleeveF',S.arm.F.sl);}
     S.part('shortsF',S.shortsFn(true));S.part('shorts',S.shortsFn(false));if(S.onShorts)S.onShorts(S,p);S.part('neck',S.neck);S.part('shirt',S.body);
     if(fb){S.arms('F');if(S.D.parts.sleeveF)S.part('sleeveF',S.arm.F.sl);}

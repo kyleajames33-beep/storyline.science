@@ -17,3 +17,10 @@ The paths inside point at Claude's workspace (`/home/claude/w`); the approved dr
 - `smooth.js` runs by itself at every render: it takes one-frame snaps out of hands and bodies. `node pops.js L6` lists the jumps in a scene; `FIX=1 node pops.js L6` lists what is left after smoothing; `FIX=1 node sL6.js sheet ...` previews with it on.
 - `captions.js` lays dates, names and the map key over finished scenes.
 - `phones.py` (and `phones12.py` for Episode 1's last scene) shape mouths from speech sounds. Run after any line in `lips/talk.json` is added or moved.
+
+## Before you build or move a person (29 Dec 2026, night)
+Read `docs/rigging-rules.md` first. In short: if a pose was never drawn, nobody gets bent into it.
+- `node anatomy.js s8` lists every arm bent too far from its drawing, every hand that can't reach and every bent standing knee. Must be clean, or each line looked at and written down.
+- `gait.js` is the walk. `semmacts.js`, `crewacts.js` and `lonacts.js` are ready-made poses made of whole drawn arms, with the changes between them worked out (`acts([[time,'pose',howlong],...])`).
+- `wholearm.py`, `rigtrace.py`, `ft.py` and `rigcut.py` trace a whole arm with what it holds out of one drawing; `tidy.py` pulls stray colour back inside the lines.
+- Not used any more: `tubearm.js`, `lizhands.js`, the old walk.

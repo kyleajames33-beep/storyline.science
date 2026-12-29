@@ -22,7 +22,7 @@ module.exports=R=>{const T=R.PT,RED=T('#93403a'),RD=T('#722f2d'),RL=T('#b05a4e')
  const COL=T('#7d8a5c'),CD=T('#5f6b45'),CS=T('#c9b98a');
  function lap(B,t){const h=B.leg.N.h,a=B.leg.N.kn,b=B.leg.F.kn,w=(i)=>3*sin(t*1.1+i);return[[h[0]-118,h[1]-128],[h[0]-20,h[1]-150],[h[0]+110,h[1]-128],[mix(h[0],b[0],.62)+10,b[1]-88],[b[0]-10,b[1]-82],[b[0]+58,b[1]-50],[b[0]+80,b[1]+24],[b[0]+70+w(1),b[1]+120],[b[0]+80+w(2),b[1]+205],[b[0]+36+w(3),b[1]+226],[b[0]-14+w(4),b[1]+204],[a[0]+20+w(5),a[1]+232],[a[0]-50+w(6),a[1]+214],[a[0]-110+w(7),a[1]+236],[h[0]+20+w(8),h[1]+214],[h[0]-60+w(9),h[1]+190],[h[0]-122,h[1]+120],[h[0]-140,h[1]-10]];}
  const HEAP=[[-104,-262],[-80,-276],[-40,-268],[-6,-250],[24,-232],[62,-222],[104,-206],[124,-176],[128,-128],[104,-112],[70,-126],[40,-104],[6,-122],[-26,-98],[-62,-120],[-92,-104],[-114,-150],[-118,-220]];
- function blanket(c,B,sp,t,u,x,y,s){const P=(u<1?lap(B,t).map(p=>sp(p)):HEAP.map(([a,b])=>[x+a,y+b])).map((p,i)=>{const h=[x+HEAP[i][0],y+HEAP[i][1]],k=sm(u,0,1);return[mix(p[0],h[0],k),mix(p[1],h[1],k)+ -18*sin(Math.PI*k)];});
+ function blanket(c,B,sp,t,u,x,y,s,o={}){const hs=o.hs||1,P=(u<1?(o.lap?o.lap(t):lap(B,t)).map(p=>sp(p)):HEAP.map(([a,b])=>[x+a,y+b*hs])).map((p,i)=>{const h=[x+HEAP[i][0],y+HEAP[i][1]*hs],k=sm(u,0,1);return[mix(p[0],h[0],k),mix(p[1],h[1],k)+ -18*sin(Math.PI*k)];});
    RM.curve(c,P);c.fillStyle=COL;c.fill();c.save();c.clip();
    const L=(i,j,v)=>[mix(P[i][0],P[j][0],v),mix(P[i][1],P[j][1],v)],band=(v,w,col)=>{RM.line(c,[L(17,6,.5*0+v*.0),L(16,7,0)],col,0);};void band;
    // stripes run along the cloth, over the knee and down

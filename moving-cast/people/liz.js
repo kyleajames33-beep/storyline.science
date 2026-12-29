@@ -2,11 +2,11 @@
 module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K;return{art:'liz',J:{hip:[690,1010],top:640,neck:[686,580],neckY:[640,560],hipN:[574,1180],hipF:[750,1180],knee:[750,1370],ank:[748,1560],toe:[900,1650],heel:[706,1640],ny:44,legs:{N:{hip:[574,1180],knee:[572,1390],ank:[570,1590]},F:{hip:[750,1180],knee:[750,1360],ank:[748,1546]}},SN:[512,690],SF:[826,690]},
  arms:{armN:{E:[466,890],W:[462,1066],hand:88,ew:40,sew:[-30,90],parts:[['armN']]},armF:{E:[866,880],W:[896,1044],hand:82,ew:36,sew:[-30,80],parts:[['armF']]},jug:{E:[470,930],W:[620,1000],ew:40,sew:[-30,90],parts:[['jugN']]},ket:{E:[590,900],W:[800,940],ew:40,sew:[-30,90],parts:[['kN']]},none:{E:[866,880],W:[896,1044],parts:[]}},
  draw(S,p){require('../soft')(S);const hd=S.head,f=p.face||{},J=S.J,sw=p.skirt||0,hold=p.hold;
-  const skirt=(x,y)=>{const q=S.body(x,y),u=sm(y,950,1420);return[q[0]+u*sw*30,q[1]-u*Math.abs(sw)*6];};
+  const push=require('./cloth')(S,1000,1420),skirt=(x,y)=>{const q=S.body(x,y),u=sm(y,950,1420),w=sm(x,480,860),h=push(x,y,'N',420,760)*(1-w)+push(x,y,'F',560,900)*w;return[q[0]+u*sw*30+h*.8,q[1]-u*Math.abs(sw)*6-Math.abs(h)*.08];};
   for(const k of(p.legOrder||['F','N'])){S.part('leg'+k,S.leg[k].fn);S.part('boot'+k,S.leg[k].boot2);}
   const br_=(o,a,b)=>(x,y)=>{const w=sm(y,o[1],o[1]+190),q=rot([x,y],o,(p.braid||0)*w),h=hd(x,y),c=S.body(...q);const m=.92*w;return[mix(h[0],c[0],m),mix(h[1],c[1],m)];};
   const O=p.ob||[0,0],kt=p.tilt||0,ks=p.ks||1;
-  if(hold==='jug')S.part('jugE',(x,y)=>{const q=S.body(x,y);return[q[0]+O[0],q[1]+O[1]];});else if(hold==='kettle')S.part('kF',(x,y)=>{const u=sm(x,830,1000),q=S.body(x,y);return[q[0]+u*O[0]+u*(ks-1)*95,q[1]+u*O[1]-u*(ks-1)*290];});else if(!(p.armF||{}).over)S.arms('F');
+  if(hold==='jug')S.part('jugE',(x,y)=>{const q=S.body(x,y);return[q[0]+O[0],q[1]+O[1]];});else if(hold==='kettle')S.part('kF',(x,y)=>{const u=sm(x,826,1000),q=S.body(x,y);return[q[0]+u*O[0]+u*(ks-1)*120,q[1]+u*O[1]-u*(ks-1)*294];});else if(!(p.armF||{}).over)S.arms('F');
   S.part('skirt',skirt);S.part('neck',S.neck);S.part('bodice',S.body);
   if(!hold&&(p.armF||{}).over)S.arms('F');
   S.part('braidF',br_([790,560]));

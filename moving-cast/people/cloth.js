@@ -1,0 +1,3 @@
+// a knee that comes forward or goes back takes the cloth in front of it along. const push=require('./cloth')(S,y0,y1); dx=push(x,y,'N'|'F'|'B',x0,x1): how far the cloth at (x,y) is moved. y0..y1: from the hip to the hem, x0..x1: across that side of the coat
+module.exports=(S,y0,y1)=>{const {mix,sm}=require('../core'),L=S.J.legs,kn=k=>S.leg[k].kn[0]-S.body(...L[k].hip)[0]-(L[k].knee[0]-L[k].hip[0]),N=kn('N'),F=kn('F');
+ return(x,y,k,x0,x1)=>{const q=k==='N'?N:k==='F'?F:(N+F)*.35,u=sm(y,y0,y1),w=x0===undefined?.5:sm(x,x0,x1);return u*(Math.max(0,q)*mix(.12,.62,w)+Math.min(0,q)*mix(.55,.10,w));};};

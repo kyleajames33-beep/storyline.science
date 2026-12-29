@@ -1,6 +1,6 @@
 // the brewer (Episode 2 scene 4), traced from masters/ep2/people/brewer.png. armF: mug | grip (a pole in his fist: S.pole(from,to) in drawing space). p.look: {beard,apron,hair..} colour changes
 module.exports=(K,o={})=>{const {cl,mix,sm,rot,mouth,sin}=K;const SN=[400,600],SF=[845,560];
-return {art:o.art||'brewer',J:{hip:[660,1120],top:520,neck:[640,480],neckY:[540,440],hipN:[510,1130],hipF:[752,1130],knee:[752,1360],ank:[764,1580],toe:[900,1660],heel:[700,1660],
+return {art:o.art||'brewer',J:{ny:28,hip:[660,1120],top:520,neck:[640,480],neckY:[540,440],hipN:[510,1130],hipF:[752,1130],knee:[752,1360],ank:[764,1580],toe:[900,1660],heel:[700,1660],
   legs:{N:{hip:[510,1130],knee:[494,1370],ank:[478,1608],toes:0},F:{hip:[752,1130],knee:[752,1360],ank:[764,1580],toes:0}},SN,SF},
   arms:{armN:{E:[330,860],W:[340,1075],hand:80,ew:60,sew:[-60,120],parts:[['armN']]},armF:{E:[945,810],W:[1050,700],hand:-20,ew:50,sew:[-50,90],parts:[['armFm']]},grip:{E:[945,810],W:[1050,700],hand:-20,ew:50,sew:[-50,90],parts:[['armFg']]}},
   draw(S,p){const hd=S.head,f=p.face||{},J=S.J;

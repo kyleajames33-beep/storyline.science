@@ -11,6 +11,7 @@
 > - **People:** traced from their approved drawings into separate flat shapes on joints (`des-traced/`). Never made up from
 >   scratch, never 3D, never a finished picture bent or swapped. The whole body moves, not just the arms.
 > - **Backgrounds:** real layers with parts that move by themselves, and people walk between them. Not one flat painting.
+> - **Before building or moving any person, read `docs/rigging-rules.md`** (29 Dec). If a pose was never drawn, nobody gets bent into it. Every scene must pass `node anatomy.js <scene>`.
 > - No slow zooms, face pulses or constant wobble. One drawing gives one angle; a real turn needs a second approved drawing.
 > - **Rejected:** finished pictures bent by code (Episode 1 up to 28 Dec), and Des made from scratch as 3D shapes (`characters-in-code/`).
 > - Episode 1's story, voices, sound and timing stay. Episode 2 needs its version 7 voices first.

@@ -1,2 +1,2 @@
-// Jayden, with a relaxed far arm as well (`rest`): build_jay2.py. everything else is jayden (cast.js)
-module.exports=K=>{const J=K.CAST.jayden;return {...J,art:'jay2',relaxed:null,arms:{...J.arms,rest:{E:[634,938],W:[652,1148],parts:[['armFr']]}}};};
+// Jayden. All his arms are in cast.js now (build_jayden3.py, build_jayden3b.py); `rest` = `hang`, his far arm as it was drawn hanging
+module.exports=K=>({...K.CAST.jayden});

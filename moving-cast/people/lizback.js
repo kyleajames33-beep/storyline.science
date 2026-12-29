@@ -1,11 +1,10 @@
 // Lizzie from behind, three-quarter back view, traced from masters/ep2/people/lizzie-back.png and lizzie-back-jug.png (build_lizback.py). Drawn facing away to the right, like everyone; dir -1 = away to the left
-// p.hold:'jug' = both arms round it (p.ob moves the jug and arms). otherwise armR / armL hang on joints. p.legs: where each ankle is (one boot, drawn flat, does for both feet). p.skirt, p.braid swing
+// p.hold:'jug' = both arms round it (p.ob moves the jug and arms). 'grip' = the same two drawn arms without the jug, her right hand closed: for a pump handle (S.gripAt = the inside of that hand; p.gripped(S) draws what she holds, between her arms). otherwise armR / armL hang on joints. p.legs: where each ankle is (one boot, drawn flat, does for both feet). p.skirt, p.braid swing
 module.exports=K=>{const {cl,mix,sm,rot}=K,AK=[738,1440];return{art:'lizback',J:{hip:[625,1010],top:600,neck:[626,560],neckY:[600,540],hipN:[512,1130],hipF:[738,1130],knee:[738,1290],ank:AK,toe:[860,1560],heel:[700,1580],ny:6,legs:{N:{hip:[512,1130],knee:[512,1290],ank:[512,1446]},F:{hip:[738,1130],knee:[738,1290],ank:AK}},SN:[500,668],SF:[768,660]},
- arms:{armN:{E:[442,830],W:[430,978],hand:95,ew:36,sew:[-30,80],parts:[['armL']]},armF:{E:[836,836],W:[874,980],hand:72,ew:36,sew:[-30,80],parts:[['armR']]},hug:{E:[432,844],W:[394,988],hand:108,ew:36,sew:[-30,80],parts:[['armR2']]}},
- // armN v:'hug': the whole arm and hand, to put round somebody. p.armN.skip: not drawn now, draw it later with near(c)
- draw(S,p){if(!S.D.parts.armR2){const m=Q=>Q.map(q=>q.map(([x,y])=>[1268-x,y+8])),a=S.D.parts.armR;S.D.parts.armR2={sil:m(a.sil),cols:a.cols.map(([c,q])=>[c,m(q)])};}const hd=S.head,O=p.ob||[0,0],sw=p.skirt||0,L=p.legs,up=k=>Math.max(0,S.J.legs[k].ank[1]-L[k].y+(p.y||0));
-  const jp=(x,y)=>{const b=S.body(x,y);return[b[0]+O[0],b[1]+O[1]];},hold=p.hold==='jug';S.jugAt=jp;
-  if(hold){S.part('jug',jp);S.part('jugL',S.body);}else if(!(p.armN||{}).over&&!(p.armN||{}).skip)S.arms('N');
+ arms:{armN:{E:[442,830],W:[430,978],hand:95,ew:36,sew:[-30,80],parts:[['armL']]},armF:{E:[836,836],W:[874,980],hand:72,ew:36,sew:[-30,80],parts:[['armR']]}},
+ draw(S,p){const hd=S.head,O=p.ob||[0,0],sw=p.skirt||0,L=p.legs,up=k=>Math.max(0,S.J.legs[k].ank[1]-L[k].y+(p.y||0));
+  const jp=(x,y)=>{const b=S.body(x,y);return[b[0]+O[0],b[1]+O[1]];},hold=p.hold==='jug'||p.hold==='grip';S.jugAt=jp;S.gripAt=jp(900,792);
+  if(hold){if(p.hold==='jug')S.part('jug',jp);S.part('jugL',S.body);if(p.gripped)p.gripped(S);}else if(!(p.armN||{}).over&&!(p.armN||{}).skip)S.arms('N');
   // the hem rides up over a knee that is lifted
   const uN=Math.min(70,up('N')*.24),uF=Math.min(70,up('F')*.24),skirt=(x,y)=>{const b=S.body(x,y),u=sm(y,900,1330),w=sm(x,470,780);return[b[0]+u*sw*28,b[1]-u*u*(mix(uN,uF,w)+Math.abs(sw)*5)];};
   for(const k of(p.legOrder||['F','N'])){const f=L[k],h=S.body(...S.J.legs[k].hip),a=Math.atan2(f.x-h[0],Math.max(60,f.y-h[1]))*-180/Math.PI*.8;S.part('sock',(x,y)=>rot([x,y],AK,cl(a,-24,24)+(f.a||0)*.35,[f.x,f.y]));S.part('boot',(x,y)=>rot([x,y],AK,f.a||0,[f.x,f.y]));}

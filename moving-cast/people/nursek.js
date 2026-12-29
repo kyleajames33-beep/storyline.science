@@ -1,6 +1,6 @@
 // the nurse on her knees (depth/annanurse.png). Below the waist she stays put; above it she bends, breathes, reaches
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;
-return {art:'nursek',J:{hip:[665,660],top:420,neck:[705,392],neckY:[410,340],hipN:[600,700],hipF:[720,700],knee:[700,800],ank:[700,900],SN:[590,440],SF:[792,440]},
+return {art:'nursek',J:{hip:[665,660],top:420,neck:[705,392],neckY:[410,340],hipN:[600,700],hipF:[720,700],knee:[700,800],ank:[700,900],legs:{N:{hip:[600,700],knee:[600,800],ank:[600,900]},F:{hip:[720,700],knee:[720,800],ank:[720,900]}},SN:[590,440],SF:[792,440]},
   arms:{armN:{E:[568,640],W:[694,770],hand:45,ew:30,sew:[-40,80],parts:[['armN']]},armF:{E:[818,600],W:[968,620],hand:0,ew:26,sew:[-30,70],parts:[['armF']]}},
   draw(S,p){const hd=S.head,f=p.face||{},op=f.open||0,jw=op*13,aF=p.armF||{},aN=p.armN||{};if(p.only!=='top')S.part('low',S.body);if(p.only==='low')return;S.arms('F');S.part('neck',(x,y)=>{const u=sm(y,392,340),a=S.body(x,y),b=S.neck(x,y);return[mix(a[0],b[0],u),mix(a[1],b[1],u)];});S.part('bodice',S.body);
     S.part('bun',hd);S.poly([[690,250],[690,205],[740,166],[800,138],[856,146],[884,200],[880,240],[862,240],[838,190],[812,176],[776,208],[736,232],[706,262]],hd,'#6f5d49');S.part('face',(x,y)=>{const w=sm(y,316,356)*sm(x,690,740);return hd(x-w*jw*.1,y+w*jw);});S.part('collar',S.body);if(!aN.late)S.arms('N');

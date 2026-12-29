@@ -2,43 +2,42 @@
 const S=require('./stage'),{Place}=require('./place'),{cam,cl,mix,sm,rot,sin,cos,trk,R}=S;const V=S.talk('L11'),END=25.6;V.END=END;const T=(v,K=[])=>trk(v,K);
 const LS=require('./lstreet'),ST=LS.make('day'),OUT=Object.assign(LS.make('day'),{num:['','']}),LC=require('./lcast'),L=LC(V,ST),LR=LC(V,{light:[1,.965,.93],shade:'rgba(38,22,24,.34)'}),K=require('./gkit'),INK='#1a1512',H=new Place('forty');
 for(const l of[L,LR])Object.assign(l.CAST,{mum:{sole:1732,mid:640,ny:36,s:.362,f:0,n:0,step:240}});
-//        0 the door  1 the room  2 the two of them  3 the window  4 the hat  5 the room, nobody moves
-const C=[0,3.08,7.56,16.46,19.86,23.52],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
+//        0 the door (and closer, from GIVE on: the kettle changes hands on that cut)  1 the room  2 the two of them  3 the window  4 the hat  5 the room, nobody moves
+const GIVE=1.96,C=[0,GIVE,3.08,7.56,16.46,19.86,23.52],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1]-1e-6)i++;return Math.max(0,i-1);};
+const ACT=require('./armacts'),climb=require('./people/climb');
 const poly=(c,Q,f,w,st)=>{c.beginPath();Q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();if(f){c.fillStyle=f;c.fill();}if(w){c.strokeStyle=st||INK;c.lineWidth=w;c.lineJoin='round';c.stroke();}};
 const line=(c,Q,w,st=INK)=>{c.beginPath();Q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.strokeStyle=st;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke();};
 const add=(p,t,o)=>{for(const k of['head','chest','hip','x'])if(o[k])p[k]+=o[k](t);for(const k of['brow','worry','smile'])if(o[k])p.face[k]=o[k](t);if(o.g){const G=o.g,i=j=>T(G[0][j],G.slice(1).map(q=>[q[0],.16,q[j]]))(t);p.face.gaze=[i(1),i(2)];}return p;};
-for(const l of[L,LR]){K.rest(l.get('jayden'));l.get('mate');l.get('white');l.get('desl');}
+for(const l of[L,LR]){l.get('jayden');l.get('mate');l.get('white');l.get('desl');}
 // ================================================================ the kettle goes back
 const des=L.get('desl'),liz=L.get('liz'),GX=des.G,kF=(x,y)=>[2*GX[0]-x,y],dk=des.kettle;des.kettle=W=>dk.call(des,(x,y)=>W(...kF(x,y)));
 {const d2=LR.get('desl'),k2=d2.kettle;void k2;}
 for(const l of[liz]){const Q0=l.D.parts.ket;if(!Q0.clean){const lo=q=>q.every(v=>v[1]>942)&&Math.max(...q.map(v=>v[0]))<962;Q0.cols=Q0.cols.map(([c,Q])=>[c,Q.filter(q=>!lo(q))]);Q0.sil=Q0.sil.map(q=>q.map(([x,y])=>[x,Math.min(y,967)]));Q0.clean=1;}}
-const dD={x:1882,y:1502,dir:1,s:.372},zK=1.377,TG=1.93,TR=2.16;      // his fingers close; hers open
-const holdG=t=>[2052-6*sm(t,1.2,1.9),1042+1.2*sin(t*2.3)];
-const desPull=t=>sm(t,TR+.04,TR+.72);
-function desD(t){const p=L.p('desl',t),o=rot([GX[0]-838,GX[1]-972],[0,0],-6),g=S.inv('desl',dD,...holdG(Math.min(t,TG))),W=[g[0]-o[0],g[1]-o[1]],u=sm(t,1.12,TG),away=desPull(t),far=[846,1026];
-  const w0=[812,1040];if(t<TG)p.armF={v:u>.3?'kettle':'armF',w:[mix(w0[0],W[0],u)-20*sin(Math.PI*u),mix(w0[1],W[1],u)-120*sin(Math.PI*Math.min(1,u*.96))],h:u>.3?mix(20,-6,u):mix(80,30,u/.3),bend:1};else p.armF={v:'kettle',w:[mix(W[0],far[0],away)-24*sin(Math.PI*away),mix(W[1],far[1],away)-26*sin(Math.PI*cl(away*1.6))],h:mix(-6,34,away),bend:1};p.ket={a:t<TR?0:5*sin((t-TR)*6)*Math.exp(-(t-TR)*1.6),off:t<TR};
+// (29 Dec) both have been drawn with it: she holds it up by its handle, and he carries it by its handle. So it changes hands on the cut, and nobody's arm is bent to get it across
+const dD={x:1882,y:1502,dir:1,s:.372},ZK=1.34;
+const DF=ACT.arm(des,'F',[[0,'hang'],[1.18,'palm',.5,[6,8,6]],[1.75,'palm',.4,[2,2,0]]]);
+function desD(t){const p=L.p('desl',t),b=sin(t*1.6);
+  if(t<GIVE){const a=DF(t);p.armF={...a,f:a.f+b,h:a.h+b};p.ket={off:1};}
+  else{const u=1-sm(t,2.12,2.86),w=t-2.5,sw=w>0?2.6*sin(w*5.6)*Math.exp(-w*1.7):0;p.armF={v:'kettle',u:-26*u+.4*b,f:-44*u+b,h:-30*u+b};p.ket={a:3*sin((t-GIVE)*6)*Math.exp(-(t-GIVE)*2)+sw};}
   add(p,t,{g:[[0,.9,-.1],[.95,.95,-.12],[1.25,.85,.25],[2.35,.95,-.12]],head:T(0,[[1.2,.4,3],[2.4,.45,-1]]),chest:T(0,[[1.15,.5,4],[2.3,.6,0]]),brow:T(.1,[[1.2,.25,.8],[2.5,.4,.4]]),worry:T(.4,[[2.3,.4,.7]]),smile:T(.0,[[1.3,.3,.3],[2.4,.3,.75]])});return p;}
-const lizAt=t=>{const u=sm(t,.62,1.22);return{x:mix(2176,2170,u),y:mix(1262,1300,u),dir:-1,s:mix(.275,.285,u),u};};
-function lizD(t,a){const p=L.p('liz',t),w=(t-.62)/.6;if(w>0&&w<1){const k=w<.5?'F':'N',v=w<.5?w*2:w*2-1;p.legs[k].y-=60*sin(Math.PI*v);p.skirt=.4*sin(w*Math.PI*2);}
+// she comes out over the sill, one foot and then the other
+const LST={start:{x:2182,y:1262},steps:[['F',.60,.88,2168,1300],['N',.90,1.18,2168,1300]]};
+const lizAt=t=>{const q=climb(t,LST,liz.J);return{x:q.x,y:q.y,dir:-1,s:.285,q};};
+function lizD(t,a){const p=L.p('liz',t);if(t>.5&&t<1.3)climb.legs(p,a.q,a,liz.J);
   add(p,t,{g:[[0,.9,-.1],[1.15,.8,.35],[1.55,.95,-.15],[1.9,.85,.25],[2.35,.95,-.15]],worry:T(.7,[[2.3,.4,.45]]),brow:T(.1,[[1.4,.3,.5]]),smile:T(-.25,[[1.5,.4,.05],[2.4,.4,.2]]),head:T(3,[[1.3,.4,-3],[2.4,.4,-4]])});
-  const G=holdG(Math.min(t,TG)),ob=[(a.x-G[0])/a.s-(1055-690),(G[1]-a.y)/a.s+(1712-557)],pull=1-sm(t,1.18,1.84);
-  // the same kettle all the way through: her far fist on its handle, her near hand under it, until he has it
-  const g=[1055+mix(ob[0],-6,pull),557+mix(ob[1],92,pull)],r=sm(t,TR,TR+.62);liz.kg=g;p.armN={v:'none'};p.armF={v:'none'};p.chest+=3*(1-pull)*(1-r);
-  liz.far=t<TR?{n:'fist',to:[g[0]-50,g[1]+46],k:.50}:{n:'relax',to:[mix(g[0]-60,905,r),mix(g[1]+30,1150,r)-40*sin(Math.PI*r)],k:.48};
-  liz.near=t<TR?{n:'palmup',to:[g[0]-96,g[1]+446],k:.50}:{n:'relax',to:[mix(g[0]-96,500,r),mix(g[1]+446,1165,r)],k:.48};
+  const out=sm(t,1.18,1.66);if(t<GIVE){p.hold='kettle';p.ks=ZK;p.chest+=3*out;p.ob=[10*out,-6*out];p.tilt=1.6*sin((t-.6)*7)*sm(t,.6,.75)*Math.exp(-Math.max(0,t-1.18)*2);}
+  else{const u=1-sm(t,2.0,2.7);p.chest+=3*u;p.armF={u:-9*u,f:-15*u,h:-17*u};p.armN={u:1.5*sin(t*1.7)*.4,f:sin(t*1.7-.4),h:sin(t*1.7-.4)};}
   return p;}
-const LH=require('./lizhands');
-function lizOut(c,t,a){const p=lizD(t,a);LH.draw(()=>S.put(c,liz,'liz',p,a),liz);
-  if(t<TR){const T=S.spot('liz',a),gw=T(liz.kg);des.set(c,S.spot('desl',dD),dD.s);const g=S.inv('desl',dD,...gw),an=2.2*sin(t*3)*(1-sm(t,1.5,TG));des.kettle((x,y)=>rot([x,y],GX,an,g));liz.kw=S.spot('desl',dD)(rot([GX[0]-60,GX[1]+215],GX,an,g));liz.set(c,T,a.s);LH.reachArm(liz,'F',liz.far,1);}}
-const glint=(c,x,y,k,s)=>{if(k<=0)return;const r=s*sin(Math.PI*k);c.fillStyle='#fffdf0';c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+.2*k,q=i&1?r*.16:r;c.lineTo(x+cos(a)*q,y+sin(a)*q);}c.closePath();c.fill();};
-function door(c,t){cam(c,1960,1122,1.27);const o=T(0,[[.10,.72,1,.97]])(t),a=lizAt(t),out=a.y>1270;
+function lizOut(c,t,a){S.put(c,liz,'liz',lizD(t,a),a);if(t<GIVE&&liz.ketAt)liz.kw=S.spot('liz',a)(liz.ketAt(1010,880));}
+const glint=(c,x,y,k,s)=>{if(k<=0||k>=1)return;const r=s*sin(Math.PI*k);c.fillStyle='#fffdf0';c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+.2*k,q=i&1?r*.16:r;c.lineTo(x+cos(a)*q,y+sin(a)*q);}c.closePath();c.fill();};
+function door(c,t){if(t<GIVE)cam(c,1960,1122,1.27);else cam(c,2026,1078,1.92);const o=T(0,[[.10,.72,1,.97]])(t),a=lizAt(t),out=a.y>1287;
   ST.back(c,t,{d2:o,in2:out?null:()=>lizOut(c,t,a)});ST.pump(c,t,{handle:false});
   const m=L.p('mate',t);add(m,t,{g:[[0,.9,-.05],[1.3,.95,.1]],head:T(1,[[1.3,.5,3]])});m.armN={v:'shut',u:-4,f:-16};m.lv.droop=.25;L.person(c,'mate',m,L.at('mate',1322,1512,1));
-  const j=L.p('jayden',t);j.armF=K.gestR(L.get('jayden'),0);add(j,t,{g:[[0,.9,-.1],[1.2,.95,.0]],head:T(1,[[.9,.4,-2]]),worry:T(.4),smile:T(-.1,[[2.4,.4,.25]]),brow:T(.3)});L.person(c,'jayden',j,L.at('jayden',1470,1508,1));
+  const j=L.p('jayden',t);j.armF={v:'hang',u:.3*sin(t*1.6),f:sin(t*1.6),h:sin(t*1.6)};add(j,t,{g:[[0,.9,-.1],[1.2,.95,.0]],head:T(1,[[.9,.4,-2]]),worry:T(.4),smile:T(-.1,[[2.4,.4,.25]]),brow:T(.3)});L.person(c,'jayden',j,L.at('jayden',1470,1508,1));
   const w=L.p('white',t);w.scarf=1;add(w,t,{g:[[0,.9,0],[1.1,.95,.05],[2.55,.95,-.2]],head:T(1,[[1.0,.5,4]]),worry:T(.9),brow:T(.1),smile:T(-.5)});L.person(c,'white',w,L.at('white',1672,1506,1));
   const lp=()=>{if(out){c.fillStyle='rgba(40,26,24,.40)';c.beginPath();c.ellipse(a.x+8,a.y+2,52,8,0,0,7);c.fill();}lizOut(c,t,a);};
   if(out)lp();L.person(c,'desl',desD(t),dD);
-  if(t>1.0){if(t<TR&&liz.kw)glint(c,liz.kw[0],liz.kw[1],(t-1.42)/.40,20);}
+  if(t>1.0){if(t<GIVE&&liz.kw)glint(c,liz.kw[0],liz.kw[1],(t-1.42)/.40,20);}
   ST.air(c,t,{});}
 // ================================================================ her front room
 const QS=.96,AT=(n,x,y,d)=>LR.at(n,x,y,d,LR.CAST[n].s*QS),WX=[400,709,118,603];
@@ -80,10 +79,10 @@ function room(c,t){const n=shot(t);cam(c,...[0,[1024,630,1.36],[966,560,1.88],[1
   const l=z(LR.p('liz',t));add(l,t,{g:[[3,.95,-.15],[7.5,.9,-.5],[10.1,.95,-.15],[12.7,.9,-.5],[16.9,.95,-.12],[19.3,.9,-.5],[20.2,.95,-.15]],worry:T(.7,[[15.8,.4,1]]),brow:T(.2,[[17.2,.4,.5]]),smile:T(-.3),head:T(0,[[7.6,.4,-3],[10.2,.4,1],[12.8,.4,-3],[17,.5,1],[19.3,.3,-3],[20.4,.4,1]])});LR.person(c,'liz',l,AT('liz',692,938,1));
   // the four of them, just inside the door
   const m=z(LR.p('mate',t));m.armN={v:'shut',u:-4,f:-16};add(m,t,{g:[[3,.95,-.05],[17.45,.98,-.12],[20.2,.95,0]],head:T(2,[[7.8,.5,4],[17.45,.4,-3],[20.3,.6,3]])});m.lv.droop=T(.45,[[17.5,.7,.95]])(t);m.lv.bloom=0;LR.person(c,'mate',m,AT('mate',1604,960,-1));
-  const j=z(LR.p('jayden',t));j.armF=K.gestR(LR.get('jayden'),0);add(j,t,{g:[[3,.95,-.05],[14.5,.95,-.02],[16.05,1,-.12],[19.2,.95,.0],[20.6,-.75,-.25],[22.0,.9,.75]],head:T(1,[[13.4,.4,-2],[16.05,.4,-5],[19.3,.4,0],[22.1,.6,7]]),chest:T(1,[[16.1,.4,-1.5],[19.4,.6,1]]),worry:T(.5,[[13.4,.3,.8],[16.1,.3,1]]),brow:T(.1,[[13.4,.25,.7],[16.05,.22,1.3],[19.4,.5,.4]]),smile:T(-.15,[[16.1,.3,-.6]])});LR.person(c,'jayden',j,AT('jayden',1290,952,-1));
+  const j=z(LR.p('jayden',t));j.armF={v:'hang',u:.3*sin(t*1.6),f:sin(t*1.6),h:sin(t*1.6)};add(j,t,{g:[[3,.95,-.05],[14.5,.95,-.02],[16.05,1,-.12],[19.2,.95,.0],[20.6,-.75,-.25],[22.0,.9,.75]],head:T(1,[[13.4,.4,-2],[16.05,.4,-5],[19.3,.4,0],[22.1,.6,7]]),chest:T(1,[[16.1,.4,-1.5],[19.4,.6,1]]),worry:T(.5,[[13.4,.3,.8],[16.1,.3,1]]),brow:T(.1,[[13.4,.25,.7],[16.05,.22,1.3],[19.4,.5,.4]]),smile:T(-.15,[[16.1,.3,-.6]])});LR.person(c,'jayden',j,AT('jayden',1290,952,-1));
   const d=z(LR.p('desl',t));d.armF={v:'kettle',u:sin(t*1.5),f:1.2*sin(t*1.5-.4)};d.ket={a:1.2*sin(t*1.9)};add(d,t,{g:[[3,.9,.0],[16.95,.98,-.05],[19.25,.95,.1],[22.0,.6,.8]],head:T(1,[[4.6,.5,4],[16.95,.4,-3],[19.4,.5,2],[22.2,.7,8]]),worry:T(.8,[[16.9,.3,1]]),brow:T(.1,[[16.95,.25,1],[19.4,.5,.3]]),smile:T(-.1,[[16.95,.3,-.4]])});LR.person(c,'desl',d,AT('desl',1462,966,-1));
   // Mrs Lewis. she points at it without looking
-  const M=z(LR.p('mum',t)),pt=T(0,[[14.55,.5,1,.86],[16.35,.8,0]])(t),op=M.face.open;M.armN={u:2+1.2*sin(t*1.5)+5*pt,f:4+1.5*sin(t*1.5-.5)+92*pt,h:4+96*pt};M.armF={u:.8*sin(t*1.6),f:-2-1.2*sin(t*1.6)};M.tail=1.4*sin(t*1.3);
+  const M=z(LR.p('mum',t)),pt=T(0,[[14.55,.5,1,.86],[16.35,.8,0]])(t),op=M.face.open;M.armN={u:2+1.2*sin(t*1.5)+20*pt,f:4+1.5*sin(t*1.5-.5)+42*pt,h:4+46*pt};M.armF={u:.8*sin(t*1.6),f:-2-1.2*sin(t*1.6)};M.tail=1.4*sin(t*1.3);
   add(M,t,{g:[[3,.95,-.12],[6.9,.75,.7],[7.6,.55,.85],[9.0,.92,-.1],[12.6,.95,-.12],[14.4,.8,.25],[15.3,.95,-.12],[17.75,.98,-.02],[18.45,.95,-.2],[21.95,.95,-.12]],head:T(0,[[7.0,.5,8],[9.1,.4,1],[12.7,.35,-1],[14.55,.4,3],[15.4,.4,0],[18.4,.35,-4],[19.1,.25,3],[20.0,.5,0],[24.0,.9,3]]),chest:T(1,[[7.0,.6,3],[9.2,.5,1],[14.55,.5,-2],[16.4,.6,1]]),worry:T(.9,[[14.5,.4,.6],[18.3,.3,1.1]]),brow:T(.1,[[9.1,.3,.35],[14.5,.3,.5],[18.3,.3,1.1],[21,.6,.9]])});M.face.smile=-.35-1.2*op;M.head+=0;LR.person(c,'mum',M,AT('mum',896,960,1));
   // Whitehead
   const w=z(LR.p('white',t));w.scarf=1;const g=T(0,[[10.25,.45,1,.85],[12.3,.7,0]])(t);w.armF={u:-3*g,f:-26*g,h:-20*g};

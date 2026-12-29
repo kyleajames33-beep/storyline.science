@@ -1,6 +1,6 @@
 // Anna standing with her baby on her hip (vienna/anna-baby.png), facing right
 module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K,ONE=require('./babyone')(K);return{      // p.baby.one: the child a year on (babyone.js) instead of the wrapped one
- art:'annab',J:{hip:[480,1070],top:590,neck:[530,600],neckY:[620,560],hipN:[360,1500],hipF:[620,1500],knee:[620,1620],ank:[620,1740],toe:[800,1880],heel:[550,1860],legs:{N:{hip:[360,1400],knee:[352,1560],ank:[345,1700]},F:{hip:[620,1400],knee:[614,1540],ank:[610,1680]}},SN:[230,820],SF:[690,770]},
+ art:'annab',J:{ny:20,hip:[480,1070],top:590,neck:[530,600],neckY:[620,560],hipN:[360,1400],hipF:[620,1400],knee:[620,1620],ank:[620,1740],toe:[800,1880],heel:[550,1860],legs:{N:{hip:[360,1400],knee:[352,1560],ank:[345,1700]},F:{hip:[620,1400],knee:[614,1540],ank:[610,1680]}},SN:[230,820],SF:[690,770]},
  arms:{armN:{E:[230,1000],W:[400,1040],parts:[]},armF:{E:[830,960],W:[975,770],hand:-12,ew:44,sew:[-30,70],parts:[['armF']]}},
  draw(S,p){const hd=S.head,f=p.face||{},J=S.J,sw=p.skirt||0,b=p.baby||{};
   for(const k of['F','N'])S.part('boot'+k,S.leg[k].boot2);S.part('skirt',(x,y)=>{const q=S.body(x,y),u=sm(y,1050,1650);return[q[0]+u*sw*30,q[1]-u*Math.abs(sw)*4];});

@@ -124,13 +124,15 @@ const AN=[[345,540],[300,800],[320,1010]],AF=[[822,540],[888,800],[895,990]],AP=
 // footfalls anywhere on a floor. list: [time it lands, x across, distance]. -> where the foot is now
 const stepAt=(L,t,air=.36)=>{let i=0;while(i+1<L.length&&t>=L[i+1][0])i++;const a=L[i],b=L[i+1];if(!b||t<b[0]-air)return{X:a[1],D:a[2],up:0,tip:b?.5*sm(t,b[0]-air-.16,b[0]-air):0,u:0,land:t-a[0]};const u=cl((t-b[0]+air)/air),e=u*u*(3-2*u);return{X:mix(a[1],b[1],e),D:mix(a[2],b[2],e),up:sin(Math.PI*u),tip:mix(.6,-1,sm(u,.2,.9)),u,land:9};};
 // ------------------------------------------------------------------ 5: home, whistling. The camera backs away in front of him, the street goes past
-let LD=null;const London=()=>LD||(LD=require('./lcast')(V,LS.make('day')));
+const FDX=+(process.env.FDX||24);let LD=null;const London=()=>LD||(LD=require('./lcast')(V,LS.make('day')));
+// his fist on the pump handle, as it is drawn (the handle lies across the fist), small and far away
+const farHand=(B,p,at,q,an)=>{const V=B.cfg.arms.hold,f0=[922-V.W[0],778-V.W[1]],w=S.inv('desl',at,...q);let h=20;for(let i=0;i<5;i++){const r=rot(f0,[0,0],h);p.armF={v:'hold',w:[w[0]-r[0],w[1]-r[1]],h,bend:1};B.pose(p);h=B.arm.F.f+18;}};
 function farDes(c,v,t){const L=London(),des=L.get('desl'),X=1040,Z=3.72,g=way.at(v,X,Z),s=.45*g[2],q=way.at(v,545,Z+.02),ps=4.05*s,cy=(t-11.2)/1.12,an=.5-.5*cos(cy*2*Math.PI);
   c.fillStyle='rgba(8,8,18,.45)';c.beginPath();c.ellipse(g[0],g[1],150*g[2],17*g[2],0,0,7);c.fill();c.beginPath();c.ellipse(q[0],q[1]-4*g[2],120*g[2],16*g[2],0,0,7);c.fill();
-  PU.set(c,p=>[q[0]+(p[0]-1520)*ps,q[1]+(p[1]-846)*ps],ps);PU.tint=tn(.72,.68,.76);PU.part('body',id);const hr=p=>rot(p,[1580,478],-22-20*an),HW=p=>{const h=hr(p);return[q[0]+(h[0]-1520)*ps,q[1]+(h[1]-846)*ps];};PU.part('handle',(x,y)=>hr([x,y]));
+  PU.set(c,p=>[q[0]+(p[0]-1520)*ps,q[1]+(p[1]-846)*ps],ps);PU.tint=tn(.72,.68,.76);PU.part('body',id);const hr=p=>rot(p,[1580,478],-22-14*an),HW=p=>{const h=hr(p);return[q[0]+(h[0]-1520)*ps,q[1]+(h[1]-846)*ps];};PU.part('handle',(x,y)=>hr([x,y]));
   const sp=[q[0]+(1444-1520)*ps,q[1]+(560-846)*ps];if(an<.6)stream(c,t,sp[0],sp[1],sp[0]-1,sp[1]+46*ps,5.5*ps,.9*(1-an));
   des.set(c,p=>p,s);des.tint=tn(.78,.72,.74);des.kettle((x,y)=>[sp[0]+(x-878)*s*.9,sp[1]+4*ps+(y-1010)*s*.9]);
-  const at={x:g[0]-6*g[2],y:g[1]+2,s,dir:-1},p=L.p('desl',t);p.ket={off:1};const gr=HW([1634,662]),w=S.inv('desl',at,...gr);p.chest=15-7*an;p.hip=5;p.head=(p.head||0)-6;p.y=(p.y||0)+10;p.armF={v:'kettle',w:[w[0]-40,w[1]-42],h:6};p.face.gaze=[.9,.5];S.put(c,des,'desl',p,at);}
+  const at={x:g[0]+FDX*g[2],y:g[1]+2,s,dir:-1},p=L.p('desl',t);p.ket={off:1};const gr=HW([1634,662]),w=S.inv('desl',at,...gr);p.chest=17-13*an;p.hip=5-3*an;p.head=(p.head||0)-6;p.y=(p.y||0)+10;farHand(des,p,at,gr,an);p.face.gaze=[.9,.5];S.put(c,des,'desl',p,at);}
 function s5(c,t){const u=t-11.7,VZ=.50,tz=1.30-VZ*u,v={cx:985,cy:592,z:1,tz,dim:.05};way.draw(c,t,v,{mist:.8});farDes(c,v,t);
   // where he is: a steady walk towards us and a little to our right
   const Dm=1.36,PX=q=>-470+100*(q),PZ=q=>(1.16-VZ*q)+Dm-.02*q,fall=k=>-.34+.5*k,F={N:[],F:[]};for(let k=-1;k<7;k++){const T0=fall(k),q=T0+.27;F[k%2?'N':'F'].push([T0,PX(q)+(k%2?-66:66),PZ(q)]);}

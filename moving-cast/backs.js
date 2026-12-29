@@ -35,8 +35,8 @@ function pastBack(c,at,p){const s=at.s,T=q=>[at.x+(q[0]-PG[0])*s,at.y+(q[1]-PG[1
   const ft=p.feet||{P:{x:0,y:0,a:0},R:{x:0,y:0,a:0}},leg=(k,o)=>(x,y)=>{const f=ft[k],w=sm(y,1440,1900),b=B(x,y),q=rot([x,y],o,f.a||0);return[mix(b[0],q[0]+f.x,w),mix(b[1],q[1]+f.y,w)];},boot=(k,o)=>(x,y)=>{const f=ft[k],q=rot([x,y],o,f.a||0);return[q[0]+f.x,q[1]+f.y];};
   F.part('bootR',boot('R',[700,1960]));F.part('legR',leg('R',[700,1960]));F.part('bootP',boot('P',[460,2010]));F.part('legP',leg('P',[460,2010]));
   // the arm he writes with is on the far side of him
-  if(p.nib){const h=p.h||0,n=[PG[0]+(p.nib[0]-at.x)/s,PG[1]+(p.nib[1]-at.y)/s],v=rot(HW,CT,h),w=[n[0]+v[0]-CT[0],n[1]+v[1]-CT[1]],S1=B(...PS),d=Math.hypot(w[0]-S1[0],w[1]-S1[1]),L=430,sag=Math.sqrt(Math.max(0,(L*L-Math.min(d,L*.99)**2)))*.9,ux=(w[0]-S1[0])/d,uy=(w[1]-S1[1])/d,E=[(w[0]+S1[0])/2-uy*-sag,(w[1]+S1[1])/2+ux*-sag+0];
-    const E2=[(w[0]+S1[0])/2+(uy)*-sag*-1,(w[1]+S1[1])/2+Math.abs(ux)*sag+20];reach(F,[S1,E2,w],150,96,'#745640','#5a4131');F.part('hand',(x,y)=>rot([x,y],CT,h,n));p.stretch=d;}
+  // the arm as it was drawn, sleeve to chalk in one piece (build_pastback7.py), the end of the chalk exactly on the nib. his elbow is behind him, so reaching further only brings out more sleeve. it leans a little towards his shoulder
+  if(p.nib){const n=[PG[0]+(p.nib[0]-at.x)/s,PG[1]+(p.nib[1]-at.y)/s],S1=B(560,900),a0=Math.atan2(900-CT[1],560-CT[0]),a1=Math.atan2(S1[1]-n[1],S1[0]-n[0]),h=cl((a1-a0)*180/Math.PI*.8,-13,13)+(p.h||0)*.35;F.part('armR',(x,y)=>rot([x,y],CT,h,n));p.stretch=n[0]-CT[0];p.turn=h;}
   F.part('coat',K);F.part('collar',B);const hd=(x,y)=>{const q=rot([x,y],PN,p.head||0);return B(q[0]+(p.hx||0),q[1]);};F.part('head',hd);F.part('armL',(x,y)=>{const o=[430,700],w=sm(y,660,860),q=rot([x,y],o,p.armL||0),a=K(x,y),b=B(q[0],q[1]);return[mix(a[0],b[0],w),mix(a[1],b[1],w)];});return p;}
 const CH2=mk('clockh2');
 module.exports={walker,walkFeet,feetAt,stepOf,pastBack,setTint,CH2,PB,W};

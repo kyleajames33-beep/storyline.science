@@ -1,8 +1,9 @@
-// a whole arm drawn as one smooth sleeve with a real hand from the hand library, for a reach no drawn arm fits. const arm=require('./people/tubearm')
-// arm(B,{s:shoulder,to:where the palm goes,el:elbow control point (optional),n:hand,k:size,ang:turn of the hand,flip,W:[wide at shoulder,at cuff],col:[cloth,shade],skin:[4 colours],hold:how far the wrist is from the palm},only) all in the person's own coordinates. only: just the hand
-const {rot,cos,sin,R}=require('../core'),HA=require('../handacts');
-const LIZ={W:[96,68],col:['#b8402c','#8b2f20'],skin:['#fbcaa9','#d99981','#9a5f42','#fde0c8'],k:.5},COP={W:[112,86],col:['#323b54','#252c41'],skin:['#f4c9ab','#d69a80','#80503c','#fde0c8'],k:.4};
-module.exports=(B,q,only)=>{const {s,to,n='relax',k,flip,W,col,skin,hold=50,ang}=q,d=Math.hypot(to[0]-s[0],to[1]-s[1]);let el=q.el;const m0=el||[(s[0]+to[0])/2,(s[1]+to[1])/2+Math.max(16,200-d*.42)];
-  const a=ang===undefined?Math.atan2(to[1]-m0[1],to[0]-m0[0])/R:ang,wr=[to[0]-hold*cos(a*R),to[1]-hold*sin(a*R)],hd=()=>HA.hand(B,n,wr,a,k,skin,{fat:2,flip});if(only){const u=[cos(a*R),sin(a*R)],z=[wr[0]+u[0]*4,wr[1]+u[1]*4],Z=(x,y)=>[z[0]+u[0]*x-u[1]*y,z[1]+u[1]*x+u[0]*y];B.within([Z(0,-400),Z(600,-400),Z(600,400),Z(0,400)],(x,y)=>[x,y],hd);return wr;}      // only the hand, from the cuff on
-  const cap=(r,f)=>B.poly(Array.from({length:22},(_,i)=>[s[0]+r*cos(i*Math.PI/11),s[1]+r*sin(i*Math.PI/11)]),(x,y)=>[x,y],f);cap(W[0]/2+8,'#17110f');HA.reach(B,[s,m0,wr],W[0],W[1],col[0],col[1],hd);cap(W[0]/2,col[0]);return wr;};
-module.exports.LIZ=LIZ;module.exports.COP=COP;
+// NO MORE TUBES (29 Dec, docs/rigging-rules.md). Same call as before, so scenes keep running, but what is drawn now is the person's own traced arm, turned towards the place only as far as a drawn arm may go.
+// If the hand doesn't get there, the shot needs another pose: restage it, don't stretch him. (B,{s: the shoulder it was meant for,to:[x,y] where the palm should be},onlyHand) in the person's own coordinates
+const {rot,cos,sin,R}=require('../core'),{Biped}=require('../biped'),MAX={u:34,e:44,h:30},cl=(v,m)=>Math.max(-m,Math.min(m,v)),w180=x=>{while(x>180)x-=360;while(x<-180)x+=360;return x;};
+// angles for the hanging arm k ('N'|'F') that bring its palm as near to `to` as the limits allow. the elbow only bends forwards
+const aim=(B,k,to)=>{const g=B.cfg.arms['arm'+k],s0=B.J['S'+k],s=B.body(...s0),e=g.E,w=g.W,a1=Math.atan2(e[1]-s0[1],e[0]-s0[0])/R,a2=Math.atan2(w[1]-e[1],w[0]-e[0])/R,l1=Math.hypot(e[0]-s0[0],e[1]-s0[1]),l2=Math.hypot(w[0]-e[0],w[1]-e[1])+55;let best=null;
+  for(let u=-MAX.u;u<=MAX.u;u+=2)for(let b=-MAX.e;b<=6;b+=2){const f=u+b,p=[s[0]+l1*cos((a1+u)*R)+l2*cos((a2+f)*R),s[1]+l1*sin((a1+u)*R)+l2*sin((a2+f)*R)],d=Math.hypot(p[0]-to[0],p[1]-to[1])+.12*Math.abs(u)+.10*Math.abs(b);if(!best||d<best.d)best={d,u,f,h:f};}return best;};
+const real=(B,k,to,only)=>{const p=B.p,a=aim(B,k,to);B.pose({...p,['arm'+k]:{u:a.u,f:a.f,h:a.h}});const W=B.arm[k].W.slice(),draw=()=>Biped.prototype.arms.call(B,k);if(only){const h=B.arm[k].hand,c=B.cfg.arms['arm'+k].W,o=Array.from({length:14},(_,i)=>h(c[0]+130*cos(i*Math.PI/7),c[1]+70+130*sin(i*Math.PI/7)));B.within(o,(x,y)=>[x,y],draw);}else draw();B.pose(p);return W;};
+module.exports=(B,q,only)=>{const n=B.body(...B.J.SN),f=B.body(...B.J.SF),d=z=>Math.hypot(z[0]-q.s[0],z[1]-q.s[1]);return real(B,d(n)<=d(f)?'N':'F',q.to,only);};
+module.exports.real=real;module.exports.aim=aim;module.exports.LIZ={};module.exports.COP={};

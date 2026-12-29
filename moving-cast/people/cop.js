@@ -2,12 +2,12 @@
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[470,690],SF=[868,700];
 return {art:'cop',J:{hip:[690,1050],top:640,neck:[690,590],neckY:[640,560],ny:30,hipN:[585,1080],hipF:[790,1080],knee:[766,1430],ank:[762,1770],toe:[925,1850],heel:[704,1838],
   legs:{N:{hip:[585,1080],knee:[558,1450],ank:[548,1800],toes:0},F:{hip:[790,1080],knee:[766,1430],ank:[762,1770],toes:0}},SN,SF},
-  arms:{armN:{E:[428,952],W:[434,1196],hand:85,ew:46,sew:[-40,110],parts:[['armN']]},armF:{E:[908,950],W:[942,1168],hand:82,ew:42,sew:[-40,100],parts:[['armF']]}},
+  arms:{/* both arms: cop.png, whole, hanging (build_cop9.py). He is never drawn with an arm up: to hold people back use copback */armN:{E:[428,952],W:[434,1196],hand:85,ew:46,sew:[-40,110],parts:[['armN']]},armF:{E:[908,950],W:[942,1168],hand:82,ew:42,sew:[-30,110],parts:[['armF']]}},
   draw(S,p){require('../soft')(S);const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
-    const tail=k=>(x,y)=>{const b=S.body(x,y),u=sm(y,1060,1480);return[b[0]+u*u*(cs*k*30),b[1]-u*u*(Math.abs(cs*k)*7+cy*10)];};
+    const push=require('./cloth')(S,1040,1480),tail=(k,q,x0,x1)=>(x,y)=>{const b=S.body(x,y),u=sm(y,1060,1480),h=push(x,y,q,x0,x1);return[b[0]+u*u*(cs*k*30)+h,b[1]-u*u*(Math.abs(cs*k)*7+cy*10)-Math.abs(h)*.10];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1230);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
-    S.part('tailB',tail(.7));for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
-    const aF=p.armF||{},aN=p.armN||{},und=!aF.over&&!aF.late;if(und)S.arms('F');S.part('neck',S.neck);S.part('tailF',tail(1));S.part('tailN',tail(1));S.part('coat',S.body);S.part('belt',S.body);if(aF.over)S.arms('F');if(!aN.late)S.arms('N');
+    const aF=p.armF||{},aN=p.armN||{},bh=aF.behind??((aF.u||0)>5&&!aF.v&&!aF.w);if(bh)S.arms('F');S.part('tailB',tail(.7,'B'));for(const k of(p.legOrder||['F','N'])){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
+    const und=!aF.over&&!aF.late&&!bh;if(und)S.arms('F');S.part('neck',S.neck);S.part('tailF',tail(1,'F',750,880));S.part('tailN',tail(1,'N',430,640));S.part('coat',S.body);S.part('belt',S.body);if(aF.over)S.arms('F');if(!aN.late)S.arms('N');
     const op=f.open||0,jw=op*18;S.part('burnF',hd);S.part('ear',hd);S.part('face',(x,y)=>{const w=sm(y,520,570)*sm(x,656,716);return hd(x,y+w*jw);});
     for(const [k,e]of[['N',{pc:[694,435],pr:[8.4,10],pk:[12,8],lw:6,flick:[-4,3,2,1],rim:4.4,white:'#fffdf8'}],['F',{pc:[781,435],pr:[7.8,9.6],pk:[8,8],lw:5.6,flick:[-1,1,3,2],rim:4.4,white:'#fffdf8'}]])S.eye(S.D.eyes[k],hd,cl((f.lid??0)*.88+.12),f.gaze||[0,0],e);
     S.line([[669,425],[680,413],[694,407],[706,409],[714,418]],hd,3.4,'#6a4030');S.line([[760,418],[772,409],[786,409],[797,420]],hd,3.4,'#6a4030');S.line([[758,398],[752,418],[756,430],[764,444],[766,456]],hd,6);
