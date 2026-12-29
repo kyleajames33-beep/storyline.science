@@ -1,15 +1,27 @@
 // the London workman, traced from masters/ep2/people/workman.png. p.hold(S) draws what is in his two fists (needs the crowbar arms). p.look: 2 = the other bloke
+// the raised arm (the old man's) had its sleeve cut through at the shoulder. its forearm, hand and rolled cuff stay as drawn; the sleeve above them is a whole one with an outline all the way 
+const CUFF=[[974,776],[966,784],[940,812],[921,848],[910,890],[912,928],[900,960],[930,1010],[1010,1010]],FORE=[[1300,900],[1400,600],[1300,380],[1050,380],[985,520],[985,640],[1000,740]];
+const spl=q=>{const p=[q[0],...q,q[q.length-1]],o=[];for(let i=1;i<p.length-2;i++)for(let k=0;k<8;k++){const t=k/8,f=j=>.5*(2*p[i][j]+(p[i+1][j]-p[i-1][j])*t+(2*p[i-1][j]-5*p[i][j]+4*p[i+1][j]-p[i+2][j])*t*t+(3*p[i][j]-p[i-1][j]-3*p[i+1][j]+p[i+2][j])*t*t*t);o.push([f(0),f(1)]);}o.push(q[q.length-1]);return o;};
+const FIST={cuff:[[966,764],[936,771],[911,789],[898,814],[896,852],[914,910],[926,952],[938,974],[980,990]],fore:[[1090,1040],[1240,980],[1240,740],[1160,640],[1050,640],[1040,700]],ct:[964,768],cb:[930,952],back:[[936,772],[911,790],[899,815],[897,852],[913,908]]};
+const raised=S=>{const V=((S.p||{}).armF||{}).v==='fistF'?FIST:null,A=S.arm.F,I=(x,y)=>[x,y],b=(x,y)=>S.body(x,y),a=(x,y)=>A.fn(x,y),mx=(p,q,u)=>[p[0]+(q[0]-p[0])*u,p[1]+(q[1]-p[1])*u],ct=V?a(...V.ct):a(978,792),cb=V?a(...V.cb):a(924,936),st=b(806,600),sb=b(812,846),d=[ct[0]-st[0],ct[1]-st[1]],L=Math.hypot(...d)||1,n=[d[1]/L,-d[0]/L],out=(p,k)=>[p[0]+n[0]*k,p[1]+n[1]*k];
+  // over the shoulder and down to the cuff; under the arm, with one sag of cloth
+  const T=spl([st,out(mx(st,ct,.28),20),out(mx(st,ct,.62),17),out(mx(st,ct,.86),6),ct]),e=[cb[0]-sb[0],cb[1]-sb[1]],M=Math.hypot(...e)||1,m=[-e[1]/M,e[0]/M],un=(p,k)=>[p[0]+m[0]*k,p[1]+m[1]*k],B=spl([cb,un(mx(cb,sb,.25),9),un(mx(cb,sb,.6),12),sb]);
+  S.poly([...T,...B],I,'#eadfc4');const mid=(u,k)=>{const p=mx(cb,sb,u),q=mx(ct,st,u);return mx(p,q,k);};S.poly([...spl([mid(0,.42),mid(.2,.30),mid(.42,.40),mid(.7,.22),mid(1,.30)]),...B.slice().reverse()],I,'#c9bb9b');
+  for(const [q,w]of[[[mid(.05,.86),mid(.26,.72),mid(.34,.52)],6],[[mid(.06,.22),mid(.24,.34),mid(.40,.30)],6],[[mid(.12,.55),mid(.26,.50)],5]])S.line(spl(q),I,w);S.line(T,I,9);S.line(B,I,9);
+  S.within([...(V?V.cuff:CUFF).map(z=>A.fn(...z)),...(V?V.fore:FORE).map(z=>A.hand(...z))],I,()=>S.part(V?'fistA':'waveF',A.fn));S.line(spl(V?[ct,...V.back.map(z=>a(...z)),cb]:[ct,a(938,814),a(920,850),a(909,892),a(912,930),cb]),I,8);};
+const wire=S=>{if(S.waved)return;S.waved=1;const ar=S.arms;S.arms=function(k,f){if(k==='F'&&this.arm&&this.arm.F&&/^(waveF|fistF)$/.test(((this.p||{}).armF||{}).v||''))return raised(this);return ar.call(this,k,f);};};
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[392,690],SF=[884,690];const TWO={'#86592f':'#5b6270','#5f3d20':'#3f4552','#a3754a':'#7b8494','#4a5a33':'#7a4a34','#36432a':'#573222','#5d6e42':'#91593f','#b8392c':'#3f6a86','#8c2820':'#2c4c62','#d25a45':'#5f8ca8','#6e4322':'#3a3230','#4a2c15':'#262020','#7a5433':'#5f5a50','#5a3b22':'#454138','#947049':'#7c766a'};
 return {art:'navvy',TWO,J:{ny:30,hip:[580,1080],top:600,neck:[640,560],neckY:[620,500],hipN:[486,1100],hipF:[728,1100],knee:[762,1440],ank:[746,1716],toe:[960,1830],heel:[676,1812],
   legs:{N:{hip:[486,1100],knee:[430,1450],ank:[392,1746],toes:0},F:{hip:[728,1100],knee:[768,1440],ank:[746,1716],toes:0}},SN,SF},
-  // hanging (default): the brewer's own hanging arm in his colours. waveF: the old man's raised arm. barN + barF: as he is drawn, both hands on a crowbar (build_navvy9.py)
-  arms:{armN:{E:[326,921],W:[341,1106],hand:86,ew:46,sew:[-30,110],parts:[['armN']]},armF:{E:[931,926],W:[918,1108],hand:94,ew:44,sew:[-30,110],parts:[['armF']]},waveF:{E:[956,892],W:[1096,718],hand:-50,ew:40,sew:[-20,90],parts:[['waveF']]},
+  // fistF: the brewer's drawn fist round a pole, in this man's colours: draw what he holds through its middle (1094,782), then S.part('fistG',S.arm.F.hand). hanging (default): the brewer's own hanging arm in his colours. waveF: the old man's raised arm. barN + barF: as he is drawn, both hands on a crowbar (build_navvy9.py)
+  arms:{armN:{E:[326,921],W:[341,1106],hand:86,ew:46,sew:[-30,110],parts:[['armN']]},armF:{E:[931,926],W:[918,1108],hand:94,ew:44,sew:[-30,110],parts:[['armF']]},fistF:{E:[956,892],W:[1061,782],hand:-20,ew:40,sew:[-20,90],parts:[['fistA']]},waveF:{E:[956,892],W:[1096,718],hand:-50,ew:40,sew:[-20,90],parts:[['waveF']]},
     barN:{E:[272,930],W:[440,872],hand:0,ew:46,sew:[-40,110],parts:[['barN']]},barF:{E:[904,952],W:[872,1120],hand:110,ew:42,sew:[-40,90],parts:[['barF']]}},
   // anything held (p.hold) goes in his two fists: the crowbar arms
   fists(S,p){if(!p.hold||(p.armN||{}).v||(p.armF||{}).v)return p;p={...p,armN:{...(p.armN||{}),v:'barN'},armF:{...(p.armF||{}),v:'barF'}};S.pose(p);return p;},
   far(S,p){const v=(p.armF||{}).v;return v!=='barF';},
   near(S,p){S.arms('N');if((p.armN||{}).v==='barN'){if(p.hold)p.hold(S);else S.part('bar',S.body);S.part('barNh',S.arm.N.fn);}else S.within([[370,540],[520,530],[520,770],[488,770],[470,700],[452,650],[424,606]],S.body,()=>S.part('vestN',S.body));},
-  draw(S,p){const g=S.cfg;p=g.fists(S,p);const hd=S.head,f=p.face||{};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1260);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
+  wire,
+  draw(S,p){wire(S);const g=S.cfg;p=g.fists(S,p);const hd=S.head,f=p.face||{};const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1260);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
     for(const k of p.legOrder||['F','N']){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
     const back=g.far(S,p);if(back&&!(p.armF||{}).late)S.arms('F');S.part('shirt',S.body);S.part('vestF',S.body);S.part('vestN',S.body);if(!(p.armN||{}).late)g.near(S,p);if(!back)S.arms('F');
     const op=f.open||0,jw=op*20;S.part('scarfB',S.neck);S.part('hair',hd);S.part('ear',hd);S.part('face',(x,y)=>{const w=sm(y,470,540)*sm(x,570,650);return hd(x,y+w*jw);});

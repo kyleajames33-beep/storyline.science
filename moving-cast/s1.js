@@ -45,16 +45,16 @@ function desP(t){const n=shot(t),[o,w]=V.lip('des',t),e=em(V,'des',t);
 // Mate. she writes; the pencil hand is armF
 const write=(t,k=1)=>{const ww=sin(t*9)+.5*sin(t*14.3);return{w:[863+9*ww*k+(k?((t*22)%46)-23:0),891+4*sin(t*18)*k],h:ww*2.5*k};};
 const BLM=[16.9,19.2,21.6,24.3,27.0,30.2,33.0,38.9,42.05,44.9,46.7,49.4,51.0,52.4];
-const wallF=acts(mate,'F',[[42.0,'pencil'],[42.05,'out',.42,[-4,-8,-12]],[48.12,'pencil',.6]]);
+const wallF=acts(mate,'F',[[42.0,'pencil'],[42.05,'out',.42,[-4,-8,-12]],[44.2,'pencil',.5]]);
 function mateP(t){const n=shot(t),e=em(V,'mate',t),k=V.on('mate',t),l=V.lip('mate',t)[0];const p={x:0,y:5,chest:3+e*2,head:3-e*4+1.6*l*sin(t*7.5),legs:stand(mate),armN:{v:'book',u:-3,f:-12},armF:write(t),lv:{t,wind:.6,bloom:.15+.45*k*l,droop:.05,kick:0},face:{gaze:[.8,.6],lid:.08,low:.2*l,worry:0,big:1}};p.x+=5*sin(t*.9);p.head+=1.5*sin(t*.77+1);
   if(n===3){const u=sm(t,17.25,18.05);p.x=8*sin(t*.9);p.chest=mix(14,4,u);p.head=mix(10,2,u)+trk(0,[[18.6,.4,-6],[19.7,.4,4]])(t);p.face.gaze=looks([[17,1,0],[18.75,-.8,-.5],[19.15,.8,-.05],[19.9,.75,.85]])(t);p.lv.kick=(sm(t,17.25,17.6)-sm(t,17.95,18.5))*8;}
   if(n===4){p.face.gaze=looks([[20,.75,-.45],[21.7,.9,-.35],[23.05,.75,.75],[24.05,.95,-.4],[25.5,1,-.35],[26.05,.75,.75],[26.75,.55,-.5],[27.6,1,-.4]])(t);p.head+=trk(-7,[[21.2,.5,-4],[22.95,.35,6],[24.0,.35,-8],[25.4,.5,-5],[25.95,.35,6],[26.7,.35,-9],[27.6,.4,-6]])(t);p.chest+=trk(0,[[21.0,.7,3],[22.95,.4,-1],[24.0,.6,6],[25.95,.4,1],[26.7,.6,5]])(t);p.lv.bloom=trk(.1,[[25.0,.7,.9]])(t);const wr=trk(0,[[23.05,.3,1],[24.0,.25,0],[26.05,.25,1],[26.72,.25,0]])(t),a=write(t),b=write(t,0);p.armF={w:[mix(b.w[0]+14,a.w[0],cl(wr)),mix(b.w[1]-24,a.w[1],cl(wr))],h:a.h*cl(wr)-5*(1-cl(wr))};}
   if(n===5){p.face.gaze=looks([[28,-.5,-.55],[29.45,.7,.8],[30.7,-.5,-.5],[31.5,.7,.8],[32.9,-.5,-.45],[34.0,.7,.75]])(t);p.head+=trk(0,[[28.8,.4,-4],[29.5,.35,4],[30.7,.35,-4],[31.5,.35,4],[32.9,.4,-3]])(t);const g=p.face.gaze[1];p.armF=write(t,cl((g-.2)*2));}
   if(n>=7){ // her hand is on the wall before anyone has said a word
-    p.armN={v:t>42.226&&t<48.372?'shut':'book',u:-3,f:mix(-12,-20,sm(t,42.0,42.5)*(1-sm(t,48.2,48.8)))};
+    p.armN={v:t>42.226&&t<44.4?'shut':'book',u:-3,f:mix(-12,-20,sm(t,42.0,42.5)*(1-sm(t,44.2,44.8)))};
     // she shuts the book on the pencil, and the empty hand goes to the wall. afterwards the book is opened again, and there is the pencil
     if(t>42.12)p.armF=wallF(t);
-    p.x+=trk(0,[[42.2,.4,16],[48.2,.5,-8]])(t);p.chest+=trk(0,[[42.2,.4,6],[48.15,.4,-5],[49.9,.5,0]])(t);
+    p.x+=trk(0,[[42.2,.4,16],[44.2,.5,0],[48.2,.5,-8]])(t);p.chest+=trk(0,[[42.2,.4,6],[44.2,.5,1],[48.15,.4,-5],[49.9,.5,0]])(t);
     p.face.gaze=looks([[37,.9,-.05],[41.75,.6,-.1],[42.2,.7,-.1],[43.4,.9,-.1],[45.9,1,-.1],[48.1,.45,.2],[48.5,1,-.1],[49.75,.3,-.5],[50.2,1,-.05],[51.15,-.4,.1],[51.6,1,-.1],[52.3,.5,.6]])(t);p.face.big=trk(1,[[47.6,.25,1.12],[49.2,.6,1]])(t);p.lv.droop=trk(.05,[[41.95,.3,-.3],[43,.6,.05],[48.1,.4,.45],[50.9,.6,.1]])(t);p.lv.bloom=trk(.1,[[49.8,.5,.8],[51.0,.5,.15]])(t);p.head+=trk(0,[[42.2,.4,-3],[48.1,.35,7],[48.7,.35,-4],[49.95,.4,-8],[51.15,.4,4],[52.35,.5,8]])(t);p.face.worry=trk(0,[[48.0,.3,.6],[50.0,.5,.15],[51.2,.4,.5]])(t);}
   p.face.lid=Math.max(p.face.lid,blink(t,BLM));return p;}
 // Jayden: he looks up the corridor, then down it, climbs out, and the door goes

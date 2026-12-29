@@ -52,7 +52,8 @@ function Dd(c,t){let k=0;while(k+1<HO.length&&t>=KN[k+1]-.13)k++;const h=HO[k],n
     else{p.face.smile=.9;p.face.brow=.5;p.armF={...(p.armF||{}),u:-6,f:-10};p.belly=3*sin(t*3);f=inHall(n,p,2160,1,.335);}}
   street(c,t,ST,[X,1010,1.5],{num:h.num,paint:h.paint,d2:op,in2:f});if(ST!==day)ST.pump(c,t,{handle:false,drip:false});else ST.pump(c,t,{handle:false,drip:false});
   // he strides along with the picture, so the street goes past him and his feet land each time
-  const wx=X-196,up=T(0,[[12.45,.35,1]])(t)*(1-.96*mv)*(h.shut?1-sm(t,18.05,18.4):1-.97*sm(t,KN[k]+.2,KN[k]+.36));const p=atDoor(t,{up:()=>up,stay:t<18.03,K:h.shut?KN:KN.map(q=>q-.05)});      // from door to door his fist never quite comes downp.scarf=ST===win;p.scarfx=6*sin(t*2);
+  const wx=X-196,up=k||t>12.8?(h.shut?1-sm(t,18.05,18.4):1)*Math.max(1-sm(t,KN[k]+(h.shut?9:.10),KN[k]+(h.shut?9.1:.36)),nx?sm(t,nx-.30,nx-.06):0)*(k?1:1):T(0,[[12.45,.35,1]])(t);const p=atDoor(t,{up:()=>up,stay:false,K:h.shut?KN:KN.map(q=>q-.05)});      // he knocks, the door opens and his hand drops; it comes up again on the way to the next door
+  p.scarf=ST===win;p.scarfx=6*sin(t*2);
   if(mv>.02){const q=(out>0&&nx?out*.5:.5+.5*(1-into)),a=sin(q*Math.PI);p.legs.F.x-=130*cos(q*Math.PI*2-.4)*a;p.legs.N.x+=130*cos(q*Math.PI*2-.4)*a;p.legs.F.y-=26*a*(k%2);p.legs.N.y-=26*a*(1-k%2);p.y=8+12*a;p.chest+=5*a;p.coat=-.8*a;}
   p.head+=T(0,[[13.1,.2,-3],[13.5,.2,4],[14.0,.2,-2],[14.35,.2,6],[14.85,.2,-2],[15.2,.2,6],[15.7,.2,-3],[16.0,.2,4],[16.4,.2,2],[16.75,.25,8],[17.1,.2,-1],[17.45,.2,5],[17.9,.3,9],[18.5,.4,14]])(t);p.face.worry=T(.3,[[14.2,.3,.7],[16.5,.4,1]])(t);p.face.smile=T(.1,[[14.2,.4,-.3],[16.5,.4,-.6]])(t);p.face.gaze=[.9,t%.85>.45?.6:0];if(t>18)p.face.gaze=[.6,.95];
   person(c,'white',p,AT('white',wx,1300,-1));ST.air(c,t,{leaves:1.7,flies:0});

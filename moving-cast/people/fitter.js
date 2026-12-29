@@ -6,7 +6,7 @@ const STY={fitter:{map:{'#4a5a33':'#3d4f70','#36432a':'#2a3852','#5d6e42':'#5368
 const make=(K,kind)=>{const {cl,mix,sm,rot,mouth}=K,Y=STY[kind],base=require('./navvy')(K),I=(x,y)=>[x,y];
  const sp=Q=>{const o=[],N=Q.length;for(let i=0;i<N;i++){const g=k=>Q[(i+k+N)%N],[a,b,c,e]=[g(-1),g(0),g(1),g(2)];for(let j=0;j<6;j++){const t=j/6;o.push([0,1].map(z=>.5*(2*b[z]+(c[z]-a[z])*t+(2*a[z]-5*b[z]+4*c[z]-e[z])*t*t+(3*b[z]-a[z]-3*c[z]+e[z])*t*t*t)));}}return o;};
  return{...base,art:'navvy',draw(S,p){if(!S.dyed){S.dyed=1;require('../soft')(S);for(const n in S.D.parts)for(const q of S.D.parts[n].cols)q[0]=Y.map[q[0]]||q[0];}
-  const g=S.cfg;p=g.fists(S,p);const hd=S.head,f=p.face||{},leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1260);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
+  base.wire(S);const g=S.cfg;p=g.fists(S,p);const hd=S.head,f=p.face||{},leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1260);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
   for(const k of p.legOrder||['F','N']){S.part('boot'+k,S.leg[k].boot2);S.part('leg'+k,leg(k));}
   const far=()=>{if(p.farHold)p.farHold(S);S.arms('F');},back=g.far(S,p);
   S.redo=k=>S.arms(k);if(back&&!(p.armF||{}).late)far();S.part('shirt',S.body);S.part('vestF',S.body);S.part('vestN',S.body);const near=()=>{if(p.nearHold)p.nearHold(S);g.near(S,p);};if(!(p.armN||{}).late)near();if(!back)far();

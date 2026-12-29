@@ -3,7 +3,7 @@ const S=require('./stage'),{cam,cl,mix,sm,rot,sin,cos,trk,dirs,gest}=S;const V=S
 const RM=require('./room'),R=RM.make('night'),{size}=RM,L=require('./rcast')(V,R),{p:P,person:PE}=L;
 const {arm}=require('./lonacts');const snow=L.get('snow'),white=L.get('white'),jay=L.get('jayden'),des=L.get('desl'),mate=L.get('mate');
 //        1 plan  2 room  3 plan   4 Jayden, Snow  5 Mate, Snow, Whitehead  6 room: the cough  7 the two of them
-const C=[0,1.52,5.24,7.0,13.12,22.40,25.72],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
+const DOWN=12.68,C=[0,1.52,5.24,7.0,DOWN,22.40,25.72],shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
 const look=K=>{const a=K.map(q=>[q[0],.16,q[1]]),b=K.map(q=>[q[0],.16,q[2]]),x=trk(K[0][1],a.slice(1)),y=trk(K[0][2],b.slice(1));return t=>[x(t),y(t)];};
 const AT=(n,x,y,dir)=>({x,y,dir,s:L.CAST[n].s*size(y)});
 const at={white:AT('white',560,1000,1),snow:AT('snow',826,962,1),jayden:AT('jayden',1146,960,-1),mate:AT('mate',1322,962,-1),desl:AT('desl',1534,1004,-1)};
@@ -30,29 +30,31 @@ function snowLater(t){const p=P('snow',t);p.chest=1+.5*sin(t*1.6);p.head+=2;p.sh
 function label(c){const m=RM.M,a=-13*S.R,q=(u,v)=>m(u,v),W_=142,u0=30,v0=80,h=25;RM.poly(c,[q(u0+2,v0+3),q(u0+W_+3,v0+3),q(u0+W_+3,v0+h+3),q(u0+2,v0+h+3)],'rgba(60,40,24,.35)');RM.line(c,[q(8,9),q(u0+10,v0+2)],'#a5342a',2.6);RM.poly(c,[q(u0,v0),q(u0+W_,v0),q(u0+W_,v0+h),q(u0,v0+h)],'#efe3c4','#3a2a1e',2);const p=q(u0+W_/2,v0+h/2+.5);c.save();c.translate(...p);c.rotate(a);c.font='17.5px FELL';c.fillStyle='#3a2a1e';c.textAlign='center';c.textBaseline='middle';c.fillText('Broad Street pump',0,0);c.restore();}
 // ---------------------------------------------------------------- the ether mask and its hose. on the table, then in Jayden's hand, then back
 const JAR=[1100,715],JN=[JAR[0],JAR[1]-84*.8],ON={x:1046,y:707,a:0,k:.62};       // the mask lands right under his hand
-const LET=12.50,HOLD=[966,690];                                  // where it sits in his drawn hand
+// (30 Dec) he holds it by its narrow end: that goes through his drawn fist, the cone sticks out on the side of his face and the hose comes out below, like an ice cream. He puts it down on the cut at DOWN (its soft tap in the sound), and his hand is just leaving it
+const FIST=[972,598],AX=42,JHD=require('./armacts').arm(jay,'F',[[0,'table',0,[8,26,20]],[12.86,'hang',.6]]);
 const up=trk(0,[[5.9,.6,1,.95],[12.05,.68,0,.97]]);
 const jayG=t=>up(t);
 let maskAt=null;
-function drawMask(c,t,inHand){const u=t-12.70,fall=u<0||u>3?0:-11*(1-cl(u/.07))-2.5*Math.abs(sin(u*22))*Math.exp(-u*9),rk=u<0||u>3?0:7*sin(u*20)*Math.exp(-u*7);const T=inHand||(p=>rot([-p[0]*ON.k,p[1]*ON.k],[0,0],-4+rk,[ON.x,ON.y+fall]));if(!inHand)RM.shade(c,ON.x-4,731,20);RM.hose(c,T(RM.MASK.end),JN,205);RM.mask(c,T,.8);}
+function drawMask(c,t){const u=t-DOWN,fall=0,rk=u<0||u>3?0:5*sin(u*20)*Math.exp(-u*8);const T=(p=>rot([-p[0]*ON.k,p[1]*ON.k],[0,0],-4+rk,[ON.x,ON.y+fall]));RM.shade(c,ON.x-4,731,20);RM.hose(c,T(RM.MASK.end),JN,205);RM.mask(c,T,.8);}
 function jayP(t){const p=P('jayden',t),n=shot(t),g=n<3?0:up(t);p.face.gaze=[.9,-.1];
   if(n<=2){p.armN={u:4,f:-6,h:-4};}
   if(n===3){const near=trk(0,[[6.75,.5,1,.9],[8.05,.42,.18,.85],[9.4,.5,.42],[11.4,.4,0]])(t);             // up near his own face, then quickly away from it
-    const off=sm(t,LET,LET+.10)*(1-.7*sm(t,LET+.16,LET+.5));      // he lets go as if it had bitten him
-    p.armF={v:'palm',u:-6*near-3*off,f:-9*near-16*off,h:-14-14*near-26*off,over:0};
+    const b=sin(t*1.6),dn=sm(t,12.34,DOWN);       // and just before the cut it starts on its way down
+    p.armF={v:'fist',u:9-9*near+.4*b+7*dn,f:15-19*near+b+17*dn,h:13-18*near+b+13*dn,over:0};
     p.armN={u:mix(4,-6,near),f:mix(-6,-30,near),h:mix(-4,-34,near)};
     p.head+=trk(3,[[6.75,.4,7],[8.0,.3,-4],[9.45,.35,1],[11.0,.3,-3],[12.0,.5,7],[12.8,.35,0]])(t);p.chest+=trk(0,[[8.0,.35,-4],[9.45,.5,0],[12.0,.5,2],[12.8,.4,0]])(t);p.sh+=trk(0,[[12.0,.5,-10],[12.8,.4,0]])(t);
     p.face.gaze=look([[6.7,.55,.75],[7.15,.95,-.15],[8.6,.5,.7],[9.35,.95,-.15],[11.55,.45,.8],[12.75,.95,-.1]])(t);p.face.brow=trk(.6,[[7.9,.2,1.2],[9.3,.3,.7],[11.0,.18,1.3],[12.6,.4,.4]])(t);p.face.worry=trk(0,[[8.1,.3,.5],[11.1,.25,.9],[12.9,.4,.3]])(t);p.face.smile=trk(.3,[[8.1,.3,-.1],[11.1,.25,-.45],[12.9,.4,0]])(t);}
-  if(n>=4){p.armF={u:40,f:94,h:98};p.head+=trk(0,[[15.6,.5,-2],[18.6,.5,3],[21.9,.4,-3]])(t);p.face.gaze=look([[13,.55,-.35],[15.3,.95,-.05],[21.6,.8,-.1],[22.65,.98,-.05],[23.9,-.95,.05],[25.6,.9,0]])(t);p.face.brow=trk(.2,[[18.0,.35,.8],[21.6,.3,.5],[22.7,.2,1.1],[23.9,.3,.6]])(t);p.face.worry=trk(.1,[[22.7,.3,.8]])(t);p.face.smile=trk(.2,[[18.2,.3,-.15],[22.7,.3,-.35]])(t);if(n===5)p.head+=trk(0,[[22.65,.3,3],[23.85,.45,-6]])(t);}
+  if(n>=4){p.armF=n===4&&t<13.6?{...JHD(t)}:{u:40,f:94,h:98};p.head+=trk(0,[[15.6,.5,-2],[18.6,.5,3],[21.9,.4,-3]])(t);p.face.gaze=look([[13,.55,-.35],[15.3,.95,-.05],[21.6,.8,-.1],[22.65,.98,-.05],[23.9,-.95,.05],[25.6,.9,0]])(t);p.face.brow=trk(.2,[[18.0,.35,.8],[21.6,.3,.5],[22.7,.2,1.1],[23.9,.3,.6]])(t);p.face.worry=trk(.1,[[22.7,.3,.8]])(t);p.face.smile=trk(.2,[[18.2,.3,-.15],[22.7,.3,-.35]])(t);if(n===5)p.head+=trk(0,[[22.65,.3,3],[23.85,.45,-6]])(t);}
   return p;}
 function drawJay(c,t){PE(c,'jayden',jayP(t),at.jayden);}
-function HB(t){const B=jay,A=B.arm.F,W=A.W,H=A.hand;B.pose({...jayP(LET-.01)});const q=B.arm.F.hand(...HOLD);B.pose(jayP(t));void A;void W;void H;return q;}
-function jayHand(c,t){const B=jay,sp=S.spot('jayden',at.jayden),H=B.arm.F.hand,low=0;B.set(c,sp,at.jayden.s);
-  if(low>0&&t<12.90){c.save();c.beginPath();c.rect(900,690,at.jayden.x-900+90,70);c.clip();B.part('armF',B.arm.F.fn);c.restore();}
-  const a=-6,kk=ON.k/at.jayden.s;const T=q=>{const r=rot([q[0]*kk,q[1]*kk],[0,0],a);return sp(H(HOLD[0]+r[0],HOLD[1]+r[1]));};
-  if(t>=LET){const u=(t-LET)/(12.70-LET);if(u>=1)return drawMask(c,t);const h0=sp(HB(t));const x=mix(h0[0],ON.x,u),y=mix(h0[1],ON.y,u*u);return drawMask(c,t,q=>rot([-q[0]*ON.k,q[1]*ON.k],[0,0],mix(a,-4,u)+26*sin(Math.PI*u)*.5,[x,y]));}
-  drawMask(c,t,T);                                     // his thumb is over it, his fingers under it
-  B.set(c,sp,at.jayden.s);c.save();B.trace([[[880,610],[944,610],[950,668],[944,716],[900,740],[872,700]]],H);c.clip();B.part('armF',B.arm.F.fn);c.restore();}
+function jayHand(c,t){const B=jay,sp=S.spot('jayden',at.jayden),H=B.arm.F.hand,kk=ON.k/at.jayden.s*1.12;B.set(c,sp,at.jayden.s);
+  const T=q=>{const r=rot([(q[0]-71)*kk,q[1]*kk],[0,0],AX);return sp(H(FIST[0]+r[0],FIST[1]+r[1]));};
+  RM.hose(c,T([93,2]),JN,205);RM.mask(c,T,.9);
+  // his fist goes round it: the hand once more, over the narrow end
+  B.set(c,sp,at.jayden.s);const cl_=Q=>{c.save();B.trace([Q],H);c.clip();};
+  cl_([[878,480],[1090,480],[1090,720],[966,740],[892,688]]);B.part('armK',B.arm.F.fn);c.restore();
+  // the colours a little further than the ink, so no hairline shows where the second drawing stops
+  cl_([[858,480],[1090,480],[1090,720],[950,752],[872,700]]);for(const [k,Q] of B.D.parts.armK.cols){c.fillStyle=B.tint(k);B.trace(Q,B.arm.F.fn);c.fill('evenodd');}c.restore();}
 // ---------------------------------------------------------------- Mate, Whitehead, Des
 function mateP(t){const p=P('mate',t),n=shot(t);p.face.gaze=look([[0,.55,-.35],[6.8,.9,-.05],[13.1,.55,-.4],[15.3,.95,-.1],[21.7,.8,-.1],[22.7,.98,-.05],[23.95,-.95,-.05],[25.6,.9,-.1]])(t);p.head+=trk(0,[[13.1,.4,-4],[15.4,.6,2],[18.8,.6,-2],[22.7,.4,3],[23.9,.5,-6]])(t);p.lv.droop=trk(0,[[19,.7,.35],[22.7,.6,.7]])(t);if(n===4&&t<15.3){const g=trk(0,[[13.15,.45,1,.85],[14.9,.55,0]])(t);p.armF={u:mix(6,-26,g),f:mix(16,-36,g),h:mix(16,-28,g)};}return p;}
 const list=(t,o={})=>{const b=sin(t*1.6);return{v:'list',u:.6*b+(o.u||0),f:b+(o.f||0),h:b+(o.h||0)};};

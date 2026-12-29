@@ -1,9 +1,9 @@
 // Episode 2, scene 14: Home. The yard, evening. A glass of tank water, a kettle, and one thing Mate noticed
 const S=require('./stage'),{Place}=require('./place'),K=require('./gkit');const {cam,put,inv,lerp,stand,dirs,gest,wrist,trk,st,blink,cl,mix,sm,rot,sin,cos,R}=S;
 // (29 Dec) everybody here has only drawn arms now. The glass goes from Mate's hand to his on the cut at SW: she holds it out over his open palm, and then it is in his fist (the fist of des-day-hold.png) and tips over the open kettle, close up.
-// p.glass={full,frog}: a glass stands in his far fist
+// p.glass={full,frog}: his far fist goes round a glass: it runs through the fist, and its upper part sticks out
 const ACT=require('./armacts');
-const GAT=[35,-30],GZ=.325/.372;
+const GAT=[37,32],GZ=.325/.372*1.2;
 function desGl(){const B=S.make('des'),arms=B.arms;B.arms=function(k,front){const g=this.p.glass;if(k==='F'&&!front&&g){const H=this.arm.F.hand,G=(x,y)=>H(868+GAT[0]+(x-914)*GZ,812+GAT[1]+(y-899)*GZ),K_=require('./gkit');K_.glass(this.c,(x,y)=>this.T(G(x,y)),this.s*GZ,g.full);const r=K_.GL.r0;this.lip=[this.T(G(914+r,719)),this.T(G(914,719)),this.T(G(914,839))];const u=g.frog;if(u>0&&u<1){const a=this.lip[2],b=this.lip[1];frogAt(this.c,mix(a[0],b[0]+8,u),mix(a[1],b[1]+3,u),.036,60);}}return arms.call(this,k,front);};return B;}
 const V=S.talk('L14'),A=require('./acting')(S,V,{light:[1,.955,.895],des:desGl()}),{des,jay,TI}=A,mate=K.mateG(),craig=new S.CAST_.Lump(),frog=new S.Fig('frog'),P=new Place('yard2');mate.tint=craig.tint=frog.tint=TI;
 const END=32.5,C1=6.72,C2=8.17,C3=10.10,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
@@ -79,16 +79,20 @@ function pour(c,t){cam(c,1500,503,3.3);yard(c,t);const k=K.kettle(c,KX,KY,KS,{op
   if(flow>0){const m=k.mouth,x0=lip[0][0],y0=lip[0][1],w=6.5*flow,q=(u,s_)=>{const x=mix(x0,m[0]-3,1-(1-u)*(1-u))+s_*(w*(1-.35*u)+1.2*sin(t*40+u*9)),y=mix(y0,m[1]+2,u*u*.6+u*.4);return[x,y];};c.beginPath();for(let i=0;i<=8;i++)c.lineTo(...q(i/8,-1));for(let i=8;i>=0;i--)c.lineTo(...q(i/8,1));c.closePath();c.fillStyle='#bfe3ec';c.fill();c.lineWidth=1.8;c.strokeStyle='#4d8296';c.stroke();}
   if(fg>=1&&fg<1.8){const v=(fg-1)/.8,lp=lip[0];c.save();c.beginPath();c.rect(k.mouth[0]-200,0,400,k.mouth[1]+3);c.clip();frogAt(c,mix(lp[0]+4,k.mouth[0],v),mix(lp[1],k.mouth[1]+14,v*v),.036,80);c.restore();}}
 // the lid goes on with a clink, and the same hand turns on the gas
-const PIN=[958,692],KNOB=[1500,602];
-const pinch=(d,at,q,rel)=>{const V=des.cfg.arms.reach,f0=[PIN[0]-V.W[0],PIN[1]-V.W[1]],w=S.inv('des',at,...q);let h=rel;for(let i=0;i<5;i++){const e=rot(f0,[0,0],h);d.armF={v:'reach',w:[w[0]-e[0],w[1]-e[1]],h,bend:1};des.pose(d);h=des.arm.F.f+rel;}return{v:'reach',u:des.arm.F.u,f:des.arm.F.f,h};};
+const KNOB=[1500,601],GRIP=[912,856],TIP=[748,1238];
+// how far a drawn arm turns to bring a point of its hand (pin) to a place of the picture
+const toPlace=(d,at,v,pin,q,rel)=>{const V=des.cfg.arms[v],f0=[pin[0]-V.W[0],pin[1]-V.W[1]],w=S.inv('des',at,...q);let h=rel;for(let i=0;i<6;i++){const e=rot(f0,[0,0],h);d.armF={v,w:[w[0]-e[0],w[1]-e[1]],h,bend:1};des.pose(d);h=des.arm.F.f+rel;}const a=des.arm.F;if(process.env.DBG)console.log(v,a.u.toFixed(0),a.f.toFixed(0),h.toFixed(0),'off',Math.hypot(d.armF.w[0]-a.W[0],d.armF.w[1]-a.W[1]).toFixed(0));return[a.u,a.f,h];};
 const lidUp=t=>t<FALL?14*(1-sm(t,ON,FALL))**.6:2.4*Math.abs(sin((t-FALL)*34))*Math.exp(-(t-FALL)*16);
 function lidOn(c,t){cam(c,1318,563,1.92);yard(c,t);flame(c,t,sm(t,LIT,LIT+.12)*(1+.9*(1-sm(t,LIT+.05,LIT+.35))));K.kettle(c,KX,KY,KS,{open:true,level:true});lidDraw(c,{x:LK[0],y:LK[1]-lidUp(t),a:0});tableGlass(c);
   const m=A.mateP(t);{const a=ACT.arm(mate,'F',[[0,'glass',0,[4,18,20]],[11.9,'glass',.8,[14,36,34]]])(t);m.armF={v:'glass',...a};m.glass={};}A.add(m,t,{gx:()=>.95,gy:T(-.25,[[12.2,.16,0]]),head:T(-5,[[11.7,.5,-1]]),chest:()=>4});m.face.big=T(.72,[[12.0,.6,1]])(t);m.lv.droop=T(-.25,[[12,.6,.1]])(t);
   sh(c,MAT.x,MAT.y-2,50,250);put(c,mate,'mate',m,MAT);
-  const at=D3,kn=T(0,[[11.62,.20,1,.95],[11.98,.36,0]])(t),d=A.desP(t,{empty:1});d.chest=T(5,[[11.62,.2,7],[12.0,.45,2]])(t);d.hip=T(1,[[12.0,.45,0]])(t);d.legs=stand(des,{f:26,n:-26});d.y=0;d.x=0;d.armN={u:br(t,1,.3),f:-3+br(t,1,.8),h:-2+br(t,1,.8)};
+  // (he stands a little further up here than in the wide view, his feet are out of the picture)
+  const at={...D3,x:1364,y:D3.y-98},kn=T(0,[[11.62,.20,1,.95],[11.98,.36,0]])(t),d=A.desP(t,{empty:1});d.chest=T(5,[[11.62,.2,7],[12.0,.45,2]])(t);d.hip=T(1,[[12.0,.45,0]])(t);d.legs=stand(des,{f:26,n:-26});d.y=0;d.x=0;d.armN={u:br(t,1,.3),f:-3+br(t,1,.8),h:-2+br(t,1,.8)};
   A.add(d,t,{head:T(5,[[12.35,.35,-3]]),brow:T(.4,[[11.85,.25,.9]]),worry:()=>0,smile:T(.5,[[11.9,.3,.9]]),gx:T(.85,[[11.62,.12,1],[11.98,.14,.8],[12.4,.16,.9]]),gy:T(.45,[[11.62,.12,.9],[12.4,.16,.1]])});
-  const g=sm(t,FALL+.01,LIT+.05),q=[mix(LK[0]-2,KNOB[0],g)-26*sin(Math.PI*g),mix(LK[1]-4-lidUp(Math.min(t,FALL)),KNOB[1],g)],tw=st(t,LIT-.08,.16),off=t>12.0;
-  const a=pinch(d,at,off?KNOB:q,mix(20,30,g)-14*tw);d.armF=off?ACT.arm(des,'F',[[0,'reach',0,[a.u,a.f,a.h]],[12.0,'hang',.6]])(t):{v:'reach',u:a.u,f:a.f,h:a.h};
+  // his fist has the knob of the lid, and sets it on. Then his hand comes down to the gas and turns it on
+  const tw=st(t,LIT-.08,.16),up=[LK[0],LK[1]-9-lidUp(Math.min(t,FALL))];
+  if(t<FALL+.02){const a=toPlace(d,at,'hold',GRIP,up,4);d.armF={v:'hold',u:a[0],f:a[1],h:a[2]};}
+  else{const q={...d},a=toPlace(q,at,'hold',GRIP,[LK[0],LK[1]-9],4),b=toPlace(q,at,'hang',TIP,KNOB,-6);d.armF=ACT.arm(des,'F',[[0,'hold',0,a],[FALL+.02,'hang',.26,b],[12.0,'hang',.55]])(t);d.armF.h-=12*tw*(1-sm(t,12.0,12.2));}
   sh(c,at.x,D3.y-2,72,300);put(c,des,'des',d,at);P.leaves(c,t,{x:200,y:60});}
 // ---------------------------------------------------------------- shot 4: they wait
 const LOGY=848;

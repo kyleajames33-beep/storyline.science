@@ -32,6 +32,17 @@ Closer is better: under 20 looks drawn. If you need more, you need another drawi
 - **Legs:** straight when standing, both feet flat, near foot lower on the page than the far one (`J.ny`). Cloth keeps its stripes and folds above and below the knee.
 - **Proportions come from one full-body drawing.** Don't put one drawing's coat on another drawing's legs.
 
+## What a second pair of eyes found on 30 Dec (check for these every time)
+The body checker measures angles. It can't see a torn drawing. Every one of these passed the checker and was still wrong:
+- **A sleeve cut off where something stood in front of it in the drawing.** Look for a flat patch with a straight edge and no outline. Redraw the hidden edge when tracing (`lines=` and `paint=` in `build_semm7c.py`).
+- **A sleeve drawn for a hanging arm, used on a lifted one:** it thins to a thread at the shoulder. The upper sleeve has to be round and as wide as the coat (see `UP` in `people/chair.js`, `raised` in `people/navvy.js`).
+- **A straight tube for a sleeve in close shots.** Use `sleeve.js`: wavy edges, folds, a dark underside.
+- **An open hand in front of a tool,** or a glass standing on a fist. Fingers go round it: thing behind the fingers, in front of the palm.
+- **A fist with the thumb up** reads as "thumbs up", whatever he is really doing.
+- **Hands left up after their job is done** (knocking on an open door, a palm on a door that has gone). Drop them.
+- **Going backwards** because the next shot has him walking away. Let him stand; cut to the walk.
+So: when a scene is finished, somebody who didn't make it goes through the whole film at one picture every 0.7 seconds, big enough to see fingers, and lists what's wrong.
+
 ## Walking
 Use `gait.js` (`walk(...)`, then `W.dress(p,t)`): heel lands, body sinks, rises over the straight leg, the other foot passes high, heel peels off, arms swing against the legs, the coat is pushed by the knees. Measured from the drawn cycle in `public/motion-ib/semmelweis/walk`. A step is at most 0.7 of a leg and at least 0.36 s; if he has to cover more ground, start him closer or cut. Never slide anyone.
 

@@ -90,12 +90,12 @@ const ALL=[[-900,-900],[2500,-900],[2500,2600],[-900,2600]],NOTCH=[[-900,-900],[
 const STUB=[[572,1024],[582,968]];
 // his notebook and his pencil are in his hands or in his pocket; they change on a cut
 const SW=stride(snow,{from:2100,step:300,dt:.38,t1:52.52,f:4}),SF_=arm(snow,'F',[[0],[82.56,'palm',.45,[2,8,2]],[83.90,,.6]]);
-let WP=null;const pulse=()=>{if(WP)return WP;const t=55.6,p=P('snow',t);p.chest=12+2;p.hip=4;const w=S.inv('snow',{...SA},...wristOfDes(t));return WP=arm(snow,'F',[[0],[54.98,'palm',.5,aimAt(snow,p,'F','palm',[w[0]-104,w[1]+62],0)],[56.72,,.6]]);};
+let WP=null;const pulse=()=>{if(WP)return WP;const t=55.6,p=P('snow',t);p.chest=12+2;p.hip=4;const w=S.inv('snow',{...SA},...wristOfDes(t));return WP=arm(snow,'F',[[0],[54.98,'palm',.5,aimAt(snow,p,'F','palm',[w[0]-92,w[1]+226],16)],[56.72,,.6]]);};
 function snowP(t){const p=P('snow',t),n=shot(t);p.face.brow=T(.1,[[52.4,.3,.7],[54.6,.4,.2],[57.7,.3,.5],[59.7,.4,.8],[80.4,.3,.6],[81.92,.2,1],[84.5,.4,.6],[90.9,.5,.3]])(t);p.face.worry=T(.2,[[59.7,.4,.7],[78,.3,.2],[81.95,.25,1.15]])(t);p.face.smile=T(-.28,[[80.4,.2,.12],[81.88,.16,-.55]])(t);
   if(n===6){p.stubbed=1;SW.dress(p,t);p.face.gaze=[.95,.1];return p;}
   if(n===7){const near=T(0,[[54.95,.35,1,.9],[56.8,.5,0]])(t),eye=T(0,[[55.3,.28,-1,.85],[55.95,.28,1,.85],[56.7,.4,0]])(t);p.chest+=T(9,[[54.2,.5,4],[55.0,.4,12],[56.9,.5,3],[58.7,.5,1],[59.9,.4,4]])(t);p.hip+=4*near;p.head+=T(4,[[55.1,.4,3],[57.3,.5,-1],[58.6,.4,9],[59.75,.35,-3]])(t)+7*eye;p.x+=16*eye*near;
     p.face.gaze=look([[52.3,.95,.05],[53.9,.8,.3],[55.2,.75,-.05],[55.95,.98,-.05],[56.7,.8,.4],[57.6,.95,.0],[58.6,.5,.95],[59.65,.95,-.05],[61.4,.95,.0]])(t);
-    // his open hand comes under Des's hand (the two of them holding was never drawn), and goes back. On the cut he has his notebook and writes
+    // he holds out his open hand below Des's mug, well clear of it: may I? (feeling his pulse was never drawn), and lets it sink again. On the cut he has his notebook and writes
     if(t<C[8]){p.stubbed=1;p.armF=pulse()(t,sin(t*1.5)*.6);p.armN={u:.3*sin(t*1.4),f:sin(t*1.4),h:sin(t*1.4)};}
     else{const wr=t>58.72&&t<60.0?1:0,z=wr*sin(t*31)*(.6+.4*sin(t*9));p.noBook=1;p.armF={v:'book',u:.4*sin(t*1.5),f:.8*sin(t*1.5)};p.armN={v:'note',u:z*.7,f:z*2.4,h:z*4};}
     return p;}

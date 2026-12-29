@@ -31,7 +31,7 @@ function bricks(c,t){cam(c,610,668,2.32);U.layer(c,'room',0);
   p.armF=t<2.42?{v:'waveF',u:-14-4*psh,f:12+3*psh-4*tap,h:16-2*tap}:one(B,'F','waveF',undefined,(t-2.42)/.56,[-18,15,14],[0,0,0]);p.armN={u:4-3*off+4*psh*(1-off),f:8-6*off,h:6-6*off};
   S.SOLE.navvy=NAV.sole;S.MID.navvy=NAV.mid;S.put(c,B,'navvy',p,at);U.layer(c,'front',0);newWall(c,in_);
   // the brick goes where his palm goes, until it is in
-  const palm=S.spot('navvy',at)(B.arm.F.hand(1150,640));if(!in_)brick(c,Math.min(home[0],palm[0]+31),home[1],0,1-sm(t,1.05,1.27));
+  const palm=S.spot('navvy',at)(B.arm.F.hand(1150,640));if(!in_)brick(c,Math.min(home[0],palm[0]+19),home[1],0,1-sm(t,1.05,1.27));
   // his hand comes over the edge of the wall
   B.set(c,S.spot('navvy',at),at.s);B.arms('F');const gx=c.createRadialGradient(560,640,80,560,640,430);gx.addColorStop(0,'rgba(12,8,14,0)');gx.addColorStop(1,'rgba(12,8,14,.52)');c.fillStyle=gx;c.fillRect(150,410,900,560);title(c,t,.12,3.0,'1855',960,190,130);}
 // ================================================================ 2: the vote
@@ -49,10 +49,12 @@ function vote(c,t){const u=t-C[1];c.setTransform(1,0,0,1,0,0);c.fillStyle='#7a4e
 const G=n=>L.get(n),PE=L.person,AT=L.at,P=L.p,PV=LS.PIVOT||[2910,985];const pmx=(x,y)=>[1534*1.85+(x-1534)*1.5725,842*1.85+(y-842)*1.5725],PIV=pmx(1580,478);
 function spanner(c,x,y,a,s=1){c.save();c.translate(x,y);c.rotate(a);c.scale(s,s);poly(c,[[16,-9],[118,-8],[122,0],[118,8],[16,9]],'#8b8f96',4);line(c,[[24,-3],[108,-3]],3,'#c3c8ce');c.beginPath();c.arc(0,0,23,0,7);c.fillStyle='#8b8f96';c.fill();c.strokeStyle=INK;c.lineWidth=4;c.stroke();poly(c,[[-10,-6],[0,-12],[10,-6],[10,6],[0,12],[-10,6]],'#4d5056',3.4);c.restore();}
 // he is somebody else than the bricklayer and the diggers: grey beard, bowler, mustard neckerchief (people/fitter.js)
-const FAT=AT('fitter',3100,PY-22,-1),FAS=AT('fitter',3152,PY-22,-1),SPL=1.18;
+const FAT=AT('fitter',3100,PY-22,-1),FAS=AT('fitter',+(process.env.FX||3108),PY-22,-1),SPL=1.5;
 const pal=[1150,650];                    // the middle of his palm in the raised arm
-function navScrew(c,t,at){const p=P('fitter',t),k=t-6.76,z=Math.abs(((k/.42)%1+1)%1*2-1),e=z*z*(3-2*z);p.chest=3+3*e;p.hip=1;p.head=-9;p.face={gaze:[.8,-.7],smile:.25,brow:.2,lid:Math.max(.06,p.face.lid||0),open:0};p.armN={u:3,f:5,h:4};p.armF={v:'waveF',u:-33+4*e,f:-19+9*e,h:-10+4*e};
-  const B=G('fitter');B.pose(p);const q=S.spot('fitter',at)(B.arm.F.hand(...pal));return{p,a:Math.atan2(q[1]-PIV[1],q[0]-PIV[0])-.10};}
+// his drawn fist is round the end of a long spanner (fistF); he pulls it towards him, lets it back, pulls again. the spanner turns about the nut and his hand goes with it
+const FC=[1094,782],WF=[1061,782],SPR=152;
+function navScrew(c,t,at){const p=P('fitter',t),k=t-6.76,z=Math.abs(((k/.62)%1+1)%1*2-1),e=z*z*(3-2*z),a=mix(94,79,e);p.x=26*e;p.chest=1-3*e;p.hip=1;p.head=-9;p.face={gaze:[.8,-.7],smile:.25,brow:.2,lid:Math.max(.06,p.face.lid||0),open:0};p.armN={u:3,f:5,h:4};
+  const B=G('fitter'),q=S.inv('fitter',at,PIV[0]+SPR*cos(a*S.R),PIV[1]+SPR*sin(a*S.R)),h=(90-a)*.9,o=rot([FC[0]-WF[0],FC[1]-WF[1]],[0,0],h),r=aim(B,p,'F','fistF',[q[0]-o[0],q[1]-o[1]],h);p.armF={v:'fistF',u:r[0],f:r[1],h:r[2]};if(process.env.SAY)console.log(t.toFixed(2),a.toFixed(0),r.map(v=>Math.round(v)));return{p,a:a*S.R};}
 // t<9.2 he pumps, two long strokes. Then he lets go and waves to everybody
 const FIST=[800,1180];
 function fitterB(t){const p=P('fitter',t),B=G('fitter'),g=LS.grip(ang(t),.80),dn=1-ang(t)/.31,on=1-sm(t,9.16,9.5);p.chest=-1+5*dn*on;p.hip=1+2*dn*on;p.armN={u:3+sin(t*1.7),f:5,h:4};
@@ -106,7 +108,7 @@ const bucketAt=[2700,1494];
 function bucket(c,t,full){const W=G('woman'),s=L.CAST.woman.s,q=p=>[bucketAt[0]-(p[0]-1096)*s,bucketAt[1]+(p[1]-1378)*s];W.set(c,q,s);W.part('bucket',(x,y)=>[x,y]);void full;}
 function street(c,t,n){const Z=[[2725,1100,1.778],[2520,1190,.985],[2792,1180,1.30]][n];/* the third frame starts to the right of Snow, so everyone who belongs in it is in it */cam(c,...Z);ST.back(c,t,{});
   crowdB(c,t);
-  if(n===0){ST.pump(c,t,{ang:0,flow:0});bucket(c,t);const {p,a}=navScrew(c,t,FAS);PE(c,'fitter',p,FAS);spanner(c,PIV[0],PIV[1],a,SPL);const B=G('fitter');B.set(c,S.spot('fitter',FAS),FAS.s);B.redo('F');loud(c,t);}
+  if(n===0){ST.pump(c,t,{ang:0,flow:0});bucket(c,t);const {p,a}=navScrew(c,t,FAS);PE(c,'fitter',p,FAS);const B=G('fitter');B.set(c,S.spot('fitter',FAS),FAS.s);B.redo('F');spanner(c,PIV[0],PIV[1],a,SPL);B.set(c,S.spot('fitter',FAS),FAS.s);B.part('fistG',B.arm.F.hand);loud(c,t);}
   else{const fl=flowT(t);ST.pump(c,t,{handle:false});pumper(c,t);ST.pump(c,t,{ang:ang(t),body:false,handle:false,flow:fl,to:bucketAt[1]-46,drip:t>10.2});if(t<TAKE)bucket(c,t);if(fl>.05)for(let i=0;i<7;i++){const T1=.32,q=((t+i*.047)%T1)/T1,j=Math.floor((t+i*.047)/T1),r=h1(j,i)-.5;const x=2699+r*70*q,y=bucketAt[1]-50-60*q+110*q*q;ell(c,x,y,3.2*(1-q*.5),4*(1-q*.5),'#d5ecf2',1.4,'#5f93a6');}loud(c,t);}
   ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
 // ================================================================ 6 to 8: the summer the river stank

@@ -115,7 +115,7 @@ const px0=t=>mix(945,800,SCX(t));
 function writing(c,t){cam(c,1000,560,3.0);const u=cl((t-54.08)/1.22);room(c,t,()=>{const wx=742+u*400+3*sin(t*31),wy=600+6*sin(t*24)-4*cos(t*17),lift=T(0,[[55.42,.4,1]])(t);const s=.40,ox=wx+lift*150,oy=wy+lift*110;c.save();semm.set(c,q=>[ox-(q[0]-829)*s,oy+(q[1]-773)*s],s);
       const A=6+3*sin(t*9);const W=(x,y)=>rot([x,y],[829,773],A);
       // his sleeve comes up from below the picture, then the hand with the pencil
-      semm.part('nPencil',W);const q0=[418,905],d=[-.92,.39],n=[.39,.92],P2=(a,o)=>[q0[0]+d[0]*a+n[0]*o,q0[1]+d[1]*a+n[1]*o];semm.poly([P2(60,-66),P2(1800,-142),P2(1800,142),P2(60,66)],W,'#70354d');semm.poly([P2(60,14),P2(1800,38),P2(1800,142),P2(60,66)],W,'#522337');semm.line([P2(60,-66),P2(1800,-142)],W,10);semm.line([P2(60,66),P2(1800,142)],W,10);semm.within([[336,800],[480,800],[480,1020],[336,1020]],W,()=>semm.part('slNn',W));c.restore();},{tiny:cl(u)});}
+      semm.part('nPencil',W);require('./sleeve')(semm,W,[428,901],[-.92,.39],70,140,1800,'#70354d','#522337',10,-1);semm.within([[424,800],[480,800],[480,1020],[352,1020],[384,900]],W,()=>semm.part('slNn',W));semm.line([[409,840],[402,856],[388,890],[371,944],[362,978]],W,9);c.restore();},{tiny:cl(u)});}
 // Jayden keeps a copy
 // all of him from behind, with the phone in the hand it was drawn in (depth/jayphone.png)
 const JB=S.make('jayback');JB.tint=EVE;
