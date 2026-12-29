@@ -70,10 +70,17 @@ const WX=2362,SX=2606,WX2=WX+66,SX2=SX+62;
 // two sidesteps to get out of the way, one foot and then the other. dx: how far off he still is when it starts, in his own units
 const aside=(p,t,t0,d,dx)=>{const e=(a)=>{const u=cl((t-a)/d);return[u*u*(3-2*u),u>0&&u<1?sin(Math.PI*u):0];},n=e(t0),f=e(t0+d*.95),w=sm(t,t0+.04,t0+d*1.9);p.legs.N={...p.legs.N,x:p.legs.N.x+dx*(1-n[0]),y:p.legs.N.y-24*n[1]};p.legs.F={...p.legs.F,x:p.legs.F.x+dx*(1-f[0]),y:p.legs.F.y-24*f[1]};p.x+=dx*(1-w);p.y=(p.y||0)+16*sin(Math.PI*w);return p;};
 function snowP(t){const p=P('snow',t),n=shot(t);const tk=T(0,[[3.35,.4,1],[5.2,.5,0],[24.4,.4,.7],[26.0,.5,0],[30.65,.4,1],[33.8,.6,0]])(t);p.chest+=2*tk;if(tk>.02)p.armN={u:p.armN.u-5*tk,f:p.armN.f-34*tk};p.head+=T(0,[[3.35,.4,-2],[7.5,.5,2],[12.2,.5,1],[22.1,.4,1],[24.4,.35,-2],[26.3,.5,2],[30.65,.4,4],[32.0,.4,-3],[34.0,.5,1],[36.4,.3,4],[36.9,.4,-2]])(t);
-  p.face.gaze=look([[0,.95,.02],[7.5,-.9,.0],[9.7,-1,.1],[12.12,.95,0],[16.5,-.9,.25],[17.3,-.2,.85],[17.72,.8,.5],[18.44,.9,.6],[19.5,.95,.35],[20.4,.95,.05],[22.1,-.95,0],[26.2,.95,.02]])(t);p.face.brow=T(.15,[[3.35,.3,.5],[5.3,.3,.8],[9.7,.15,1],[10.6,.5,.3],[18.42,.18,1],[19.3,.5,.4],[24.4,.3,.3],[30.65,.4,.5],[36.4,.25,.9]])(t);p.face.worry=T(.2,[[13.8,.5,.8],[24.4,.5,.4],[30.6,.4,.5],[36.4,.3,0]])(t);p.face.smile=T(0,[[36.4,.35,.75]])(t);return p;}
+  p.face.gaze=look([[0,.95,.02],[7.5,-.9,.0],[9.7,-1,.1],[12.12,.95,0],[16.5,-.9,.25],[17.3,-.2,.85],[17.72,.8,.5],[18.40,.95,.45],[19.5,.95,.25],[19.84,.95,-.05],[20.22,.95,-.28],[20.58,.95,-.5],[20.95,.95,-.45],[21.75,.95,-.1],[22.1,-.95,0],[26.2,.95,.02]])(t);p.face.brow=T(.15,[[3.35,.3,.5],[5.3,.3,.8],[9.7,.15,1],[10.6,.5,.3],[18.42,.18,1],[19.3,.5,.4],[24.4,.3,.3],[30.65,.4,.5],[36.4,.25,.9]])(t);p.face.worry=T(.2,[[13.8,.5,.8],[24.4,.5,.4],[30.6,.4,.5],[36.4,.3,0]])(t);p.face.smile=T(0,[[36.4,.35,.75]])(t);return p;}
+// from the stumble on, Snow is no onlooker: he starts and leans towards them, puts out a hand to help (19.7), and then he can only follow them with his eyes and his whole head
+function snowSees(p,t){const on=T(0,[[18.44,.16,1,.7],[19.3,.6,.8],[21.9,.3,0]])(t),up=T(0,[[19.80,.24,.35],[20.18,.24,.62],[20.55,.26,1],[21.5,.4,.7]])(t),h=T(0,[[19.64,.5,.62,.95],[20.36,.6,0]])(t);
+  p.chest+=T(0,[[18.44,.2,7,.7],[19.0,.5,4],[19.62,.3,8],[20.36,.6,3],[21.6,.5,0]])(t);p.hip+=1.5*on;p.sh=(p.sh||0)+T(0,[[18.44,.14,13,.7],[18.95,.4,6],[20.4,.7,0]])(t);p.head+=T(0,[[18.44,.16,-7,.7],[18.8,.3,2],[19.4,.4,0]])(t)-10*up;
+  if(h>.02)p.armF=S.gest(snow,'F',h,'palm',[60,10,2],undefined,.34);
+  p.face.brow=mix(p.face.brow,1.05,on);p.face.worry=mix(p.face.worry,1.3,on);p.face.smile=mix(p.face.smile,-.75,on);p.face.lid=t<19.5?mix(p.face.lid,0,on):p.face.lid;p.face.open=Math.max(p.face.open||0,T(0,[[18.46,.12,.32],[19.0,.3,.12],[19.72,.2,.22],[20.3,.3,0]])(t));return p;}
+function whiteSees(p,t){const on=sm(t,18.44,18.62)*(1-sm(t,21.8,22.08)),up=T(0,[[19.76,.24,.35],[20.12,.24,.65],[20.52,.26,1],[21.5,.4,.7]])(t),h=T(0,[[19.90,.62,1,.95],[21.5,.6,0]])(t);p.head-=11*up;p.chest-=2*up;p.sh=(p.sh||0)+T(0,[[19.62,.4,7],[20.7,.6,-2]])(t)*on;
+  p.armN={u:p.armN.u-2*h,f:p.armN.f-112*h,h:-118*h};p.face.brow=mix(p.face.brow,1,on);p.face.worry=mix(p.face.worry,1.3,on);p.face.smile=mix(p.face.smile,-.9,on);p.face.open=Math.max(p.face.open||0,T(0,[[19.7,.2,.2],[20.5,.4,.06],[21.2,.4,0]])(t));return p;}
 function whiteP(t){const p=P('white',t),n=shot(t);p.head+=T(0,[[3.4,.5,2],[17.9,.5,4],[21.1,.5,9],[22.1,.1,2],[26.2,.4,-4],[28.2,.4,3],[30.4,.5,0],[34.0,.35,-4],[35.6,.5,3],[36.95,.6,1]])(t);p.chest+=T(0,[[26.2,.4,3],[30.5,.5,0],[34.0,.4,3],[36.9,.6,-1]])(t);
   const a=T(0,[[26.25,.4,1],[27.6,.4,.35],[28.7,.4,.95],[30.4,.6,0],[34.0,.4,.9],[36.2,.6,0]])(t);p.armF={v:a>.45?'low':'armF',u:0,f:0};if(a<=.45)p.armF={u:-10*a,f:-20*a,h:-14*a};else p.armF={u:6*(1-a),f:26-30*a,h:24-30*a};if(a>.45)delete p.armF.v;p.armN={u:p.armN.u-6*a,f:p.armN.f-46*a,h:-40*a};
-  p.face.gaze=n===4?look([[16.4,-.9,.2],[17.5,-.4,.8],[17.85,.6,.8],[18.4,.9,.55],[19.35,.95,.5],[19.95,.95,.3],[20.9,.95,-.05],[21.3,.9,.05]])(t):look([[0,.95,-.1],[9.7,.95,.1],[22.1,.95,-.12],[28.9,.6,.6],[29.8,.95,-.12],[36.88,1,.18]])(t);p.face.brow=T(.2,[[9.7,.2,1],[11,.5,.2],[18.44,.18,1.1],[19.3,.5,.2],[21.1,.4,.3],[26.2,.3,.6],[30.7,.4,.2],[34,.3,.7],[36.9,.6,.1]])(t);p.face.worry=T(.3,[[17.9,.5,1],[26.2,.4,.3],[32.2,.4,.5],[36.9,.6,.9]])(t);p.face.smile=T(0,[[17.9,.4,-.5],[26.2,.4,.1],[36.9,.6,-.35]])(t);return p;}
+  p.face.gaze=n===4?look([[16.4,-.9,.2],[17.5,-.4,.8],[17.85,.6,.8],[18.4,.9,.55],[19.35,.95,.4],[19.80,.95,.05],[20.16,.95,-.2],[20.54,.95,-.5],[20.95,.95,-.45],[21.75,.9,.0]])(t):look([[0,.95,-.1],[9.7,.95,.1],[22.1,.95,-.12],[28.9,.6,.6],[29.8,.95,-.12],[36.88,1,.18]])(t);p.face.brow=T(.2,[[9.7,.2,1],[11,.5,.2],[18.44,.18,1.1],[19.3,.5,.2],[21.1,.4,.3],[26.2,.3,.6],[30.7,.4,.2],[34,.3,.7],[36.9,.6,.1]])(t);p.face.worry=T(.3,[[17.9,.5,1],[26.2,.4,.3],[32.2,.4,.5],[36.9,.6,.9]])(t);p.face.smile=T(0,[[17.9,.4,-.5],[26.2,.4,.1],[36.9,.6,-.35]])(t);return p;}
 function jayP(t){const p=P('jayden',t),n=shot(t);p.head+=T(0,[[7.5,.4,-3],[9.7,.12,-6],[10.6,.4,2],[22.1,.35,-2],[24.3,.4,2]])(t);
   const off=T(0,[[11.42,.28,1],[12.0,.5,.0]])(t),ask=T(0,[[22.15,.35,1],[24.3,.6,0]])(t);if(off>.02){p.armF={u:40-86*off,f:94-190*off,h:98-200*off};p.armN={u:4-34*off,f:-6-118*off,h:-4-112*off};p.chest-=6*off;p.head+=4*off*sin(t*16);}else if(ask>.02)p.armF={u:40-24*ask,f:94-66*ask,h:98-74*ask};
   p.face.gaze=look([[0,.95,-.1],[9.7,.9,.2],[10.6,.95,-.1],[13.7,.95,.0],[22,.95,-.12]])(t);p.face.brow=T(.2,[[9.68,.12,1],[11.0,.4,.3],[11.4,.2,.9],[12.2,.4,.3],[22.1,.3,.8]])(t);p.face.worry=T(.1,[[11.4,.2,.8],[14,.4,.9],[22.1,.4,.4],[24.4,.4,.8]])(t);p.face.smile=T(.2,[[13.7,.4,-.2],[22.1,.3,.2],[24.5,.4,-.2]])(t);return p;}
@@ -129,12 +136,12 @@ function drawPair(c,t){const {p,q,a,b,r,hand}=home(t),I=(x,y)=>S.inv('liz',b,x,y
   if(r<.3){cop.set(c,AW('cop',a),a.s);const A=cop.arm.F;cop.within([[850,1200],[1040,1190],[1060,1380],[840,1380]],A.hand,()=>cop.part('armF',A.fn));}
   if(grab>.6){liz.set(c,AW('liz',b),b.s);ARM(liz,fr,true);}}
 // up the steps they go away from us (people/lizback.js, people/copback.js). They have turned round, so she is on the other side of the picture now, but it is the same hold: his right arm across her back with the hand on her right shoulder, her left arm round him, his left hand on his stomach
-const UPC=19.62,climb=require('./people/climb'),HA=require('./handacts');Object.assign(L.CAST,{lizback:{sole:1588,mid:625,s:.311,f:0,n:0,ny:6,step:230},copback:{sole:1762,mid:590,s:.405,f:0,n:0,ny:-20,step:280}});const lizb=L.get('lizback'),copb=L.get('copback');
-// she goes up first, stands, and heaves. He puts one foot up, hangs on her while he gets over it, and drags the other one up after him to the same step
-const LU={start:{x:2238,y:1391},steps:[['F',19.66,19.90,2236,1306],['N',20.10,20.34,2234,1306],['F',20.52,20.76,2224,1246],['N',20.98,21.22,2216,1238]],rise:.34};
-const CU={start:{x:2070,y:1496},steps:[['F',19.30,19.60,2072,1391],['N',19.84,20.16,2076,1391],['F',20.24,20.50,2080,1306],['N',20.68,20.98,2086,1306],['F',21.02,21.24,2096,1246],['N',21.32,21.56,2104,1238]],rise:.42,lift:5};
+const UPC=19.62,ITC=20.88,climb=require('./people/climb'),HA=require('./handacts');Object.assign(L.CAST,{lizback:{sole:1588,mid:625,s:.311,f:0,n:0,ny:6,step:230},copback:{sole:1762,mid:590,s:.405,f:0,n:0,ny:-20,step:280}});const lizb=L.get('lizback'),copb=L.get('copback');
+// only the end of it is seen: his front foot comes down inside the door (20.98), he hangs on her while his weight goes over it, and the other foot is dragged in over the sill after it (21.24)
+const LU={start:{x:2206,y:1306},steps:[['F',20.10,20.34,2222,1246],['N',20.52,20.76,2222,1246],['F',21.02,21.22,2240,1243]],rise:.34};
+const CU={start:{x:2098,y:1306},steps:[['F',20.66,20.98,2110,1246],['N',21.01,21.24,2126,1246],['F',21.36,21.56,2128,1242]],rise:.36,lift:5};
 // how heavily he hangs on her: a drop each time his weight goes on to the next leg. It never lets go altogether
-const sagU=T(.8,[[19.68,.24,1.1,.8],[19.98,.3,.45],[20.44,.22,1.15,.8],[20.80,.3,.5],[21.20,.22,1.1,.8],[21.44,.3,.6]]),haulU=T(0,[[19.88,.22,1,.8],[20.16,.25,.15],[20.64,.22,1.1,.8],[20.96,.25,.15],[21.26,.2,.8,.8],[21.5,.2,0]]);
+const sagU=T(.8,[[20.95,.18,1.15,.8],[21.14,.2,.6]]),haulU=T(0,[[20.98,.24,.55,.9],[21.24,.26,.1]]);
 function upHome(t){const p=P('copback',t),q=P('lizback',t),z=climb(t,CU),y=climb(t,LU),g=sagU(t),v=haulU(t),a=AT('copback',z.x,z.y,1,sc(.405,.367)(z.y)),b=AT('lizback',y.x,y.y,1,sc(.311,.283)(y.y));climb.legs(p,z,a,copb.J);climb.legs(q,y,b,lizb.J);
   // the foot that is dragged hangs from the toe
   if(z.N.air)p.legs.N.a=24;
@@ -143,26 +150,31 @@ function upHome(t){const p=P('copback',t),q=P('lizback',t),z=climb(t,CU),y=climb
   q.y+=16+22*g;q.x=-12*g+16*v;q.hip=-6*g+5*v;q.chest=-6*g+11*v;q.head=-2-8*g+9*v;q.sh=-7*g+7*v;q.skirt=-.35*g+.45*v;q.braid=-4*g+6*v;
   q.armN={u:0,f:0,skip:1};q.armF={u:-14*v+5*g,f:-34*v+4*g};lizb.pose(q);
   // her other hand gets hold of the door frame and she pulls on it; the hand stays where it is while she goes past
-  const gr=sm(t,19.84,20.02)*(1-sm(t,21.04,21.24));if(gr>0){const J_=S.inv('lizback',b,2314,1108),W0=lizb.arm.F.W.slice(),F0=lizb.arm.F.f;q.armF={w:[mix(W0[0],J_[0],gr),mix(W0[1],J_[1],gr)],h:mix(F0,-46,gr),bend:1};lizb.pose(q);}
+  const gr=sm(t,19.84,20.02)*(1-sm(t,21.10,21.30));if(gr>0){const J_=S.inv('lizback',b,2314,1108),W0=lizb.arm.F.W.slice(),F0=lizb.arm.F.f;q.armF={w:[mix(W0[0],J_[0],gr),mix(W0[1],J_[1],gr)],h:mix(F0,-46,gr),bend:1};lizb.pose(q);}
   const S1=S.spot('lizback',b)(lizb.body(770,662)),w=S.inv('copback',a,S1[0]-44,S1[1]-20);p.armF={w,h:24,bend:1,skip:1};
   // his left hand is in front of him, on his stomach: from behind only the elbow shows
-  p.armN={u:16+3*g,f:-62,h:-70};copb.pose(p);const B=S.spot('copback',a)(copb.body(505,930)),k=S.inv('lizback',b,B[0]+22,B[1]);q.armN={v:'hug',w:k,h:0,bend:1,skip:1};lizb.pose(q);q.armN.h=lizb.arm.N.f+14;return{p,q,a,b};}
-function drawUp(c,t){const {p,q,a,b}=upHome(t);PE(c,'lizback',q,b);PE(c,'copback',p,a);lizb.set(c,S.spot('lizback',b),b.s);lizb.pose(q);lizb.arms('N');copb.set(c,S.spot('copback',a),a.s);copb.pose(p);copb.arms('F');}
+  p.coat+=1.1*sm(t,21.04,21.24);p.armN={u:16+3*g-14*sm(t,21.04,21.24),f:-62,h:-70};
+  // her left arm is round his back. It lets go of him, goes to the edge of the open door and has hold of it (21.12) before the door moves (21.27)
+  const e=REACH(t);q.chest-=2*e;q.sh+=3*e;q.head-=3*e;lizb.pose(q);copb.pose(p);const B=S.spot('copback',a)(copb.body(492,925)),k=S.inv('lizback',b,...B),d=S.inv('lizback',b,EDGE(t)+HO,DY),s0=lizb.body(506,684),wr=[mix(k[0]+30,d[0],e),mix(k[1],d[1],e)-34*sin(Math.PI*e)];
+  const hug={...ARM.LIZ,s:s0,to:[wr[0]-46,wr[1]],hold:46,el:[mix((s0[0]+wr[0])/2,Math.max((s0[0]+wr[0])/2,wr[0]+110),e),mix(Math.max(s0[1],wr[1])+54,wr[1]+34,e)],n:e>.55?'hold':'relax',flip:e>.55,ang:180,k:HK/b.s};q.armN={u:0,f:0,skip:1};lizb.pose(q);return{p,q,a,b,hug};}
+const DY=1050,HO=15,HK=.165,REACH=t=>sm(t,20.93,21.12);
+const EDGE=t=>{const o=DOOR(t),d=LS.DOORS[1],an=o*74*S.R;return d.x+(d.x1-d.x)*cos(an)*mix(1,1/(1+sin(an)/sin(74*S.R)*.194),.3);};
+function drawUp(c,t){const {p,q,a,b,hug}=upHome(t);PE(c,'lizback',q,b);PE(c,'copback',p,a);lizb.set(c,S.spot('lizback',b),b.s);lizb.pose(q);ARM(lizb,hug);copb.set(c,S.spot('copback',a),a.s);copb.pose(p);copb.arms('F');}
 // the door lands on its sound. Her hand has hold of the edge and draws it shut behind them
 const SLAM=21.71,DOOR=t=>1-Math.pow(cl((t-21.27)/(SLAM-21.27)),1.6);
-function doorHand(c,t){const o=DOOR(t),k=sm(t,21.27,21.33)*(1-sm(t,SLAM-.13,SLAM-.04));if(k<=0)return;const d=LS.DOORS[1],W_=d.x1-d.x,an=o*74*S.R,x=d.x+W_*cos(an)*mix(1,1/(1+sin(an)/sin(74*S.R)*.194),.3),y=1088;c.save();c.beginPath();c.rect(x-60,y-80,63,160);c.clip();lizb.set(c,v=>v,1);HA.hand(lizb,'hold',[x+17+24*(1-k),y+4],180,.2,['#fbcaa9','#d99981','#9a5f42','#fde0c8'],{fat:1.6,flip:true});c.restore();}
+function doorHand(c,t){const k=1-sm(t,SLAM-.13,SLAM-.04);if(t<21.27||k<=0)return;const x=EDGE(t);c.save();c.beginPath();c.rect(x-60,DY-80,63,160);c.clip();lizb.set(c,v=>v,1);HA.hand(lizb,'hold',[x+HO+24*(1-k),DY],180,HK,['#fbcaa9','#d99981','#9a5f42','#fde0c8'],{fat:1.6,flip:true});c.restore();}
 // ---------------------------------------------------------------- pictures
 const V_=[[2461,1110,.88],[2116,1150,1.62],[2984,1134,1.7],[2844,1186,1.36],[2400,1176,1.2],[2874,1162,1.42],[2650,1112,2.08]];
-const VUP=[2212,1066,1.46];
-function frame(c,t){const n=shot(t),up_=n===4&&t>=UPC;cam(c,...(up_?VUP:V_[n]));
+const VUP=[2044,1004,1.8],VTW=[2612,1060,2.86];
+function frame(c,t){const n=shot(t),up_=n===4&&t>=ITC,tw_=n===4&&t>=UPC&&!up_;cam(c,...(up_?VUP:tw_?VTW:V_[n]));
   ST.back(c,t,{d2:n===3?1:n===4?DOOR(t):0,in2:c=>{if(up_&&t>=21.27){drawUp(c,t);c.fillStyle=`rgba(20,14,16,${.34*sm(t,21.27,21.6)})`;c.fillRect(1900,500,500,800);}}});
   const pump=()=>ST.pump(c,t,{handle:t<CL});
   if(n===0){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();PE(c,'jayden',jayP(t),AT('jayden',3440,PV,-1));desAll(c,t);}
   else if(n===1){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();}
   else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?copC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO+.09){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
-  else if(n===4){PE(c,'white',aside(whiteP(t),t,16.72,.30,(WX2-WX)/.39),AT('white',WX2,PV+2,-1));PE(c,'snow',aside(snowP(t),t,16.98,.26,(SX2-SX)/.365),AT('snow',SX2,PV-4,-1));pump();
+  else if(n===4){PE(c,'white',aside(whiteSees(whiteP(t),t),t,16.72,.30,(WX2-WX)/.39),AT('white',WX2,PV+2,-1));PE(c,'snow',aside(snowSees(snowP(t),t),t,16.98,.26,(SX2-SX)/.365),AT('snow',SX2,PV-4,-1));pump();
     // the falter happens clear of the two men, in front of their own step, so nobody's face is behind his hat
-    if(!up_)drawPair(c,t);if(up_){if(t<21.27)drawUp(c,t);doorHand(c,t);return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));}}
+    if(tw_)return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));if(!up_)drawPair(c,t);if(up_){if(t<21.27)drawUp(c,t);doorHand(c,t);return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));}}
   else{PE(c,'white',whiteP(t),AT('white',WX2,PV+2));PE(c,'snow',snowP(t),AT('snow',SX2,PV-4,-1));pump();if(n===5){PE(c,'jayden',jayP(t),AT('jayden',3066,PV+4,-1));desAll(c,t);}}
   ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
-module.exports={END,frame,C:[...C,UPC].sort((a,b)=>a-b)};if(require.main===module)S.run(module.exports);
+module.exports={END,frame,C:[...C,UPC,ITC].sort((a,b)=>a-b)};if(require.main===module)S.run(module.exports);

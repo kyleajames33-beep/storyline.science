@@ -82,7 +82,7 @@ const PK={x0:533,x1:641,y0:1013,y1:1096},BKP=[[545,1018],[560,1020],[630,1056],[
   return arms.call(this,k,front);};}
 const ALL=[[-900,-900],[2500,-900],[2500,2600],[-900,2600]],NOTCH=[[-900,-900],[2500,-900],[2500,2600],[672,2600],[672,1106],[632,1104],[575,1097],[500,1080],[500,2600],[-900,2600]];
 const reach=(p,g)=>g>.02?S.gest(snow,'F',g,'palm',[70,46,34]):p.armF;
-const STUB=[[572,1024],[582,968]];const PUT={up:80.62,over:80.98,sw:81.04,in:81.28,out:81.40,end:81.92};
+const BOOK={go:56.40,open:57.74,at:t=>{const K=[[56.40,81.92],[56.90,81.42],[57.02,81.28],[57.28,81.02],[57.74,80.54]];let i=0;while(i<3&&t>K[i+1][0])i++;return mix(K[i][1],K[i+1][1],cl((t-K[i][0])/(K[i+1][0]-K[i][0])));}};const STUB=[[572,1024],[582,968]];const PUT={up:80.62,over:80.98,sw:81.04,in:81.28,out:81.40,end:81.92};
 function pocket(p,t){const a=sm(t,PUT.up-.06,PUT.over),d=sm(t,PUT.over,PUT.in),o=sm(t,PUT.out,PUT.out+.24),e=sm(t,PUT.out+.18,PUT.end),P0=[664,985],P1=[560,935],P2=[548,1012],P3=[516,930],P4=[446,1190];
   const M=(A,B_,u)=>[mix(A[0],B_[0],u),mix(A[1],B_[1],u)];snow.pose({...p,armN:{}});const b=(q)=>snow.body(...q);let w=M(P0,P1,a);w=M(w,P2,d);if(t<PUT.sw){p.armN={v:'note',w:b(w),h:mix(12,84,a)+p.chest,bend:1};}else if(t<PUT.out){p.armN={w:b(w),h:4-10*d+p.chest,bend:1};}
   else{const q=M(M(P2,P3,o),P4,e);p.armN={w:b(q),h:mix(mix(4,-10,o),0,e)+p.chest,bend:1};}
@@ -92,11 +92,14 @@ function pocket(p,t){const a=sm(t,PUT.up-.06,PUT.over),d=sm(t,PUT.over,PUT.in),o
   if(t>=PUT.sw){const u=sm(t,PUT.sw-.04,PUT.in);snow.pose({...p,armN:{v:'note',w:b(P1),h:84+p.chest,bend:1}});const H=snow.arm.N.hand,A=[H(800,915),H(705,803)],B=STUB.map(q=>snow.body(...q));p.stub=[M(A[0],B[0],u),M(A[1],B[1],u)];}
   p.put={clip,book};}
 function snowP(t){const p=P('snow',t),n=shot(t);p.face.brow=T(.1,[[52.4,.3,.7],[54.6,.4,.2],[57.7,.3,.5],[59.7,.4,.8],[80.4,.3,.6],[81.92,.2,1],[84.5,.4,.6],[90.9,.5,.3]])(t);p.face.worry=T(.2,[[59.7,.4,.7],[78,.3,.2],[81.95,.25,1.15]])(t);p.face.smile=T(-.28,[[80.4,.2,.12],[81.88,.16,-.55]])(t);
-  if(t<70)p.noBook=1;if(n===6){go('snow',p,t,{t0:50.62,from:760,dt:.27,step:330,lean:8});p.face.gaze=[.95,.1];return p;}
+  if(n===6){p.stubbed=1;go('snow',p,t,{t0:50.62,from:760,dt:.27,step:330,lean:8});p.face.gaze=[.95,.1];return p;}
   if(n===7){const near=T(0,[[54.95,.35,1,.9],[57.15,.5,0]])(t),eye=T(0,[[55.3,.28,-1,.85],[55.95,.28,1,.85],[56.7,.4,0]])(t);p.chest+=T(9,[[54.2,.5,4],[55.0,.4,12],[57.3,.5,3],[58.7,.5,1],[59.9,.4,4]])(t);p.hip+=4*near;p.head+=T(4,[[55.1,.4,3],[57.3,.5,-1],[58.6,.4,9],[59.75,.35,-3]])(t)+7*eye;p.x+=16*eye*near;
     p.face.gaze=look([[52.3,.95,.05],[53.9,.8,.3],[55.2,.75,-.05],[55.95,.98,-.05],[56.7,.8,.4],[57.6,.95,.0],[58.6,.5,.95],[59.65,.95,-.05],[61.4,.95,.0]])(t);
-    if(t<57.6){if(near>.02){const m=S.inv('snow',{...SA},...wristOfDes(t)),w0=[846,1150];const u=near;p.armF={v:u>.35?'palm':'armF',w:[mix(w0[0],m[0]-104,u),mix(w0[1],m[1]+62,u)],h:mix(60,4,u)};}}
-    else{const k=T(0,[[57.75,.42,1,.9]])(t),wr=t>58.72&&t<60.0?1:0,z=wr*sin(t*31)*(.6+.4*sin(t*9));p.armF=k>.4?{v:'book',u:14*(1-k)+.6*sin(t*1.5),f:30*(1-k)}:{u:-10*k/.4,f:-40*k/.4};p.armN=k>.4?{v:'note',u:12*(1-k)+z*.7,f:34*(1-k)+z*2.4,h:34*(1-k)+z*4}:{u:-8*k/.4,f:-50*k/.4};}
+    // his far hand has Des's wrist; it lets go and comes round, open, in front of him
+    if(t<BOOK.open){if(near>.02||t>57){const m=S.inv('snow',{...SA},...wristOfDes(t)),w0=t<56?[846,1150]:[838,1030],u=near;p.armF={v:t>56||u>.35?'palm':'armF',w:[mix(w0[0],m[0]-104,u),mix(w0[1],m[1]+62,u)],h:mix(t<56?60:12,4,u)};}
+      // meanwhile his near hand goes into the coat pocket (56.9) and brings the notebook and pencil out (57.2). He lays the book on his open hand and it falls open (57.74)
+      if(t>BOOK.go){const q=BOOK.at(t);p.noBook=q<PUT.in+.02;pocket(p,q);}else p.stubbed=1;}
+    else{const k=mix(.4,1,sm(t,BOOK.open,BOOK.open+.3)),wr=t>58.72&&t<60.0?1:0,z=wr*sin(t*31)*(.6+.4*sin(t*9));p.noBook=1;p.armF={v:'book',u:14*(1-k)+.6*sin(t*1.5),f:30*(1-k)};p.armN={v:'note',u:6*(1-k)+z*.7,f:10*(1-k)+z*2.4,h:10*(1-k)+z*4};}
     return p;}
   // by the pump: he is writing down what he sees. He looks up and asks, nearly smiling. Then he knows: eyes to the jug, head, the pencil drops away, and half a step
   const dn=T(0,[[82.02,.36,1,.9]])(t),bk=T(0,[[82.12,.5,1,.9]])(t),wr=t>78.75&&t<80.15?1:0,z=wr*sin(t*31)*(.6+.4*sin(t*9)),ln=n===11?T(.35,[[82.5,.36,1,.85],[83.8,.45,.35],[84.25,.45,.04]])(t):n===10?.35*sm(t,82.12,82.6):0;

@@ -61,4 +61,7 @@ w.cloth(39.40,.45,.016,pan=.1);w.boot(39.86,.044,.95,1200,.1);w.boot(39.94,.040,
 w=W('L14');w.clip(MG,.08,.5,6.58,.028,hi=5200,pan=-.05);w.clip(MG,.08,.5,12.18,.040,hi=5600,pan=.1);m=M.Mix('L14');m.X[:]=0;a,b=m.beat('Des goes to say');m.add(F1+'pour.mp3',.2,1.4,a+1.6,-34,.06,.3);n=min(len(w.x),len(m.X));o=np.zeros_like(w.x);o[:n]=m.X[:n];i,j=int((a+1.6)*SR),int((a+2.65)*SR);f=lambda q:round(20*np.log10(np.sqrt(np.mean(q**2))+1e-9),1)
 print('L14 old pour at',round(a+1.6,2),f(w.x[i:j]),'->',f((w.x-o)[i:j]),'bed before',f(w.x[int(10*SR):int(10.5*SR)]));w.x=w.x-o
 m.X[:]=0;m.add(F1+'pour.mp3',.24,.80,10.94,-32,.05,.20);o=np.zeros_like(w.x);o[:n]=m.X[:n];w.w+=o
+# the kettle's whistle comes down under Mate's last line, and a little all the way
+m.X[:]=0;_a,_=m.beat('the three of them');_b,_=m.beat('black');_K=len(M.ld(M.F2+'kettle.mp3'))/SR;m.add(M.F2+'kettle.mp3',.4,min(9.6,_K-.1),_a+.6,-31,1.6,.05);m.X[int(_b*SR):]*=0;o=np.zeros_like(w.x);o[:n]=m.X[:n];T_=np.arange(len(w.x))/SR;sm_=lambda x,p,q:np.clip((x-p)/(q-p),0,1);dn=.21+.23*sm_(T_,17.1,17.5)*(1-sm_(T_,20.15,20.6))
+z0=f(w.x[int(18*SR):int(18.4*SR)]);w.x=w.x-o*dn[:,None];print('whistle',f(o[int(21*SR):int(22*SR)]),'| picture sound at 21 to 22 s',f((w.x+o*dn[:,None])[int(21*SR):int(22*SR)]),'->',f(w.x[int(21*SR):int(22*SR)]))
 w.clip(CL,.40,.75,10.66,.034,lo=900,hi=7000,rate=1.55,pan=.1);w.clip(CL,.40,.85,11.60,.062,lo=700,hi=6500,rate=1.45,pan=.1);w.save()

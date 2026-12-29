@@ -1,9 +1,12 @@
 // Scenes 1 and 2. Twenty to four, and the good one. The corridor, the copper door, the crew, Semmelweis.
 const FL=require('./floor1');const {walk,S,A,H,TI,mk,annaT,nurseT,annaShade,nurseShade,flat,SH,pod,outline,poly,em,breath,looks,POD}=FL;const {cam,put,inv,lerp,stand,dirs,gest,trk,blink,cl,mix,sm,rot,sin,cos}=S;const {live,weight,oval}=A;
 const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath(__dirname+'/art/im-fell-double-pica.ttf','Fell');const {caption,motes}=require('./office');
+const X6=require('./six');X6.setTint(TI);
 const V=S.talk('1'),END=84.1,Y=new H.Hall(),LW=new H.Flat('longwall'),ST=new H.Flat('stairs');LW.tint=x=>x==='#aca694'?'#a8a393':x;
 const old=require('/home/claude/w/desflat/scene.js');
 const des=mk('des'),jay=mk('jayden'),mate=mk('mate'),anna=mk('annas'),nurse=mk('nursek'),semm=mk('semmk'),semf=mk('semmf');
+// getting up off her knees: her hips and back come up by p.up (art px), the skirt stretches after them and the hem and shoes stay on the floor. scene 6 uses this too
+const riser=n=>{const p0=n.part,d0=n.draw;n.part=function(k,f,...a){const u=this.up||0;return p0.call(this,k,k==='low'&&u>0?(x,y)=>{const q=f(x,y),w=(1-sm(y,690,975))*sm(x,350,480);return[mix(x,q[0],w),mix(y,q[1],w)];}:f,...a);};n.draw=function(c,p,...r){this.up=p.up||0;return d0.call(this,c,p.up?{...p,y:(p.y||0)-p.up}:p,...r);};return n;};riser(nurse);
 des.D.parts.armNsp=S.art('desx').parts.armNsp;des.cfg.arms.spanner={E:[312,905],W:[304,1120],hand:85,parts:[['armNsp']]};mate.D.parts.armFw=S.art('matex').parts.armFw;mate.cfg.arms.wall={E:[818,810],W:[1026,759],hand:-14,parts:[['armFw']]};
 //        A  B    C    D     E     G     H     I     K1    K2    L     M     N0    N
 const C=[0,3.5,11.5,14.85,20.35,28.75,34.7,37.9,43.02,45.68,52.8,57.45,62.0,64.95];
@@ -22,6 +25,8 @@ function nurseP(t){const [o,w]=V.lip('nurse',t),e=em(V,'nurse',t),b=sin(t*1.6+1)
   const p={x:0,y:0,hip:0,chest:1+.5*b+e*2,sh:1.6*b+3*e,head:1.2*sin(t*.71)-e*3,cap:.6*b,armN:{u:1*b,f:-1.5*b,h:0},armF:{u:.4*b-2*e,f:-2*e,h:0},face:{open:o,wide:w,smile:.8,brow:.2,worry:.25,lid:.04,gaze:[.8,.05]}};
   const pat=x=>{const u=t-x;return u>0&&u<.9?sin(u/.45*Math.PI*2-Math.PI/2)*.5+.5:0;};const pt=pat(7.55)+pat(56.15)+pat(63.2);p.armF.f-=pt*7;p.armF.u-=pt*2;p.armF.h=-pt*4;
   p.head+=trk(0,[[1.7,.4,-7],[2.7,.4,2],[5.0,.3,-4],[6.45,.4,6],[8.9,.5,1],[9.9,.5,5],[12.0,.45,-9],[13.6,.6,9],[54.5,.4,4],[57.0,.5,-3],[62.0,.4,2],[64.2,.4,-6]])(t);p.chest+=trk(0,[[1.7,.45,-2.5],[2.7,.5,1],[5.2,.4,-2],[6.4,.45,5],[8.6,.6,3],[9.9,.7,-3],[12.2,.6,-5],[13.7,.7,3],[52.9,.4,-3],[54.5,.5,3],[56.0,.5,6],[57.1,.6,2],[62.1,.5,5],[64.2,.5,-3]])(t);p.sh+=trk(0,[[5.1,.3,9],[6.3,.6,0],[9.9,.7,-7],[12.4,.5,5],[13.7,.8,-12],[52.9,.25,8],[54.3,.6,0]])(t);p.y+=trk(0,[[13.7,.7,9]])(t);{const g=trk(0,[[6.55,.35,1,.85],[7.35,.35,.7],[7.75,.3,1.1],[8.75,.7,0]])(t);p.armN.u-=9*g;p.armN.f-=30*g;p.armN.h=8*g;}
+  // he is here. she looks up at him, takes her hand off Anna's lap, puts the other on her knee, and starts to get up and out of his way
+  if(t>64.2){const g=trk(0,[[64.34,.34,1,.9]])(t),up=sm(t,64.46,65.10);p.up=150*up;p.x-=26*up;p.chest+=9*sm(t,64.40,64.66)-13*sm(t,64.66,65.05);p.head+=3*up;p.sh+=8*g*(1-up);p.armF.u+=24*g;p.armF.f+=52*g;p.armF.h=(p.armF.h||0)+34*g;p.armN.u+=-6*g+8*up;p.armN.f+=-10*g+26*up;p.armN.h=10*g;}
   p.face.gaze=looks([[0,.8,.1],[1.75,-.8,-.15],[2.75,.8,.05],[3.8,-.8,-.1],[4.75,.85,.05],[9.85,.95,.05],[10.5,.3,.8],[11.7,.9,.05],[12.45,-1,-.1],[13.7,.3,.9],[52,.9,.05],[55.0,.95,.1],[62,.9,.0],[64.25,-.8,-.5]])(t);
   p.face.smile=trk(.8,[[4.9,.3,.3],[6.4,.4,.7],[8.8,.4,.35],[9.75,.35,-.45],[12.2,.5,-.95],[52,.1,.4],[54.6,.4,.6],[62,.3,1]])(t);p.face.brow=trk(.2,[[4.9,.3,.9],[6.5,.4,.35],[9.75,.3,.85],[12.3,.4,.4],[54.5,.3,.5],[62,.3,.75]])(t);p.face.worry=trk(.2,[[9.75,.4,1],[52,.1,.5],[56,.5,.7],[62,.3,.15]])(t);
   p.face.lid=Math.max(trk(.04,[[12.6,.6,.18]])(t),blink(t,[.9,2.65,5.4,8.3,10.35,12.35,14.15,53.4,55.9,57.2,63.4]));return p;}
@@ -94,8 +99,12 @@ function semP(t){const [o,w]=V.lip('semm',t),e=em(V,'semm',t),b=sin(t*1.5+2);
   const rb=trk(0,[[73.7,.5,1],[75.4,.6,0]])(t)*sin(t*7);p.armF.f+=rb*2.4;p.armF.u+=rb*1;
   p.face.gaze=looks([[64,.95,0],[67.7,1,-.05],[69.35,.5,.8],[70.7,1,-.05],[73.35,.3,.95],[74.6,1,0],[75.85,.3,.9],[76.55,1,-.05],[78.6,.5,.8],[79.78,.2,-1],[80.9,.25,-1],[82.4,.5,.5],[83.2,.25,-.9]])(t);
   p.face.brow+=trk(0,[[65.4,.3,.35],[69.7,.4,.1],[70.9,.3,.5],[73.8,.5,0],[76.6,.4,.4],[79.78,.25,.8],[82.3,.4,.35]])(t);p.face.worry=trk(.4,[[69.6,.4,.8],[76.5,.5,.6],[79.8,.3,.3],[82.4,.4,.9]])(t);p.face.smile=trk(-.1,[[70.6,.5,.1],[73.6,.5,-.2],[82.9,.5,.35]])(t);p.face.lid=Math.max(trk(.05,[[73.7,.4,.2],[76.5,.3,.05],[79.75,.2,0]])(t),blink(t,[65.2,67.65,69.5,72.9,74.85,77.7,79.74,82.35]));return p;}
+// the old nurse has made room for him: she stands back by the doors, behind his shoulder, with her hands together. small, and quiet
+function standBy(c,t){const y=775,s=.42*1.39*(y-646)/382.25,b=sin(t*1.3),st=1-sm(t,64.95,65.75),j=trk(0,[[65.02,.6,1,.95]])(t),x=968+17*st;oval(c,x,y-5,34,5,SH);
+  X6.nurseStand(c,{x,y:y+3*sin(Math.PI*cl((t-64.95)/.5))*.6,s,dir:1},{loose:1,lean:1.5+.35*b-2*st+trk(0,[[74.4,.9,1.2],[79.9,.6,-.6]])(t),sh:4*b,x:4*sin(t*.6),sway:.25*sin(t*.8)-1.2*st,head:trk(5,[[65.7,.6,2],[68.1,.6,5],[72.3,.6,1],[74.6,.7,6],[79.95,.4,-5],[82.2,.8,4]])(t)+.6*sin(t*.55),arm:mix(-40,-74,j)+.6*b,fore:mix(-34,-66,j)+.8*b,hand:mix(-14,-30,j),cheek:mix(0,9,j)+.8*b,
+    face:{smile:trk(-.1,[[66,.8,.15],[76.6,.8,-.25],[82.5,.8,.2]])(t),brow:.45,worry:trk(.5,[[75.5,.8,.8],[82.5,.8,.5]])(t),lid:Math.max(.08,blink(t,[66.1,69.0,71.6,74.9,78.0,80.1,82.7])),gaze:looks([[64,.7,.5],[65.6,.9,.15],[68.1,1,.05],[69.9,.8,.3],[72.3,1,.05],[74.3,.75,.35],[79.95,.5,-.75],[81.1,.8,.25]])(t)}});}
 function floor2(c,t){const V_=t<73.9?0:t<79.45?1:2;const Z=[[.86,196],[1.0,20],[.86,196]][V_],s=Z[0],ox=[150,-90,150][V_],oy=1080-1068*s;
-  cam(c,...[[1236,668,2.05],[1262,676,2.5],[1236,668,2.05]][V_]);Y.draw(c,t,{mins:223+(t-60)/60});c.setTransform(1,0,0,1,0,0);
+  cam(c,...[[1236,668,2.05],[1262,676,2.5],[1236,668,2.05]][V_]);Y.draw(c,t,{mins:223+(t-60)/60});standBy(c,t);c.setTransform(1,0,0,1,0,0);
   const at={x:ox+(1720-35)*s,y:oy+1330*s,s};flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(q=>[ox+q[0]*s,oy+q[1]*s]),SH);annaShade(c,at);anna.draw(c,annaP(t),annaT(at),s);semm.draw(c,semP(t),q=>[ox+q[0]*s,oy+q[1]*s],s);}
 // looking out of the copper door from the inside: its rim around the picture
 const {Path2D}=require('@napi-rs/canvas');function rim(c,dx){const R=(x0,y0,x1,y1,r)=>{c.moveTo(x0+r,y0);c.lineTo(x1-r,y0);c.quadraticCurveTo(x1,y0,x1,y0+r);c.lineTo(x1,y1);c.lineTo(x0,y1);c.lineTo(x0,y0+r);c.quadraticCurveTo(x0,y0,x0+r,y0);c.closePath();};c.save();c.translate(dx,0);
@@ -119,5 +128,5 @@ function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);
   if(n===9){cam(c,690,650,1.95);return wallScene(c,t,n);}
   if(n===11)return stairs(c,t);
   return floor2(c,t);}
-module.exports={END,frame,C,stairs};
+module.exports={END,frame,C,stairs,riser};
 if(require.main===module)S.run(module.exports);

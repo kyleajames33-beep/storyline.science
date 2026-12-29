@@ -16,13 +16,16 @@ const setTint=f=>{for(const g of each)g.tint=f;};
 // a joint inside a joint: turn by a about o, then through W
 const J=(o,a,W=(x,y)=>[x,y])=>(x,y)=>{const q=rot([x,y],o,a);return W(q[0],q[1]);};
 // ------------------------------------------------------------------ the nurse on her feet, pointing behind her. at {x: between her feet, y, s: px per px of the drawing}
-const NP=[1190,2080];
+const NP=[1190,2080],D_=Math.PI/180;let LOOSE=['nback',.72,false,-4,695,-8,21];
 function nurseStand(c,at,p){const s=at.s/2,d=at.dir||1,T=q=>[at.x+d*(q[0]-NP[0])*s,at.y+(q[1]-NP[1])*s];N_.set(c,T,s);NH.set(c,T,s*1.366);
   const ln=p.lean||0,W=(x,y)=>{const w=sm(y,1300,700),q=rot([x,y],[1190,1000],ln*w);return[q[0]+(p.x||0)*sm(y,2000,1000),q[1]-(p.sh||0)*sm(y,1000,700)];},sw=p.sway||0,K=(x,y)=>{const u=sm(y,1000,1900),q=W(x,y);return[q[0]+sw*u*u*16,q[1]];};
   N_.part('shoeR',(x,y)=>[x,y]);N_.part('shoeL',(x,y)=>[x,y]);N_.part('skirt',K);N_.part('bow',K);N_.part('apron',K);
   const hd0=J([1230,590],p.head||0,W),hd=(x,y)=>hd0(((x-783)*.683+653)*2,((y-257)*.683+193)*2);N_.part('bodice',W);N_.poly([[1106,580],[1146,544],[1200,560],[1290,590],[1262,640],[1200,612]],W,'#b9a27e');NH.part('neck',hd);N_.part('collar',W);
   const A=p.arm||0,B=p.fore||0,up=J([1030,680],A,W),fo=J([830,790],B,up),ha=J([650,860],p.hand||0,fo);
-  N_.part('armN',(x,y)=>{const w0=sm(1080-x,0,90),b=W(x,y),u=up(x,y),f=fo(x,y),h=ha(x,y),w=sm(860-x,-40,60),v=sm(660-x,-30,30);const z=[mix(u[0],f[0],w),mix(u[1],f[1],w)],y2=[mix(z[0],h[0],v),mix(z[1],h[1],v)];return[mix(b[0],y2[0],w0),mix(b[1],y2[1],w0)];});
+  // p.loose: her hand hangs open (a hand from handlib.json on the end of the drawn sleeve and forearm) instead of pointing
+  const MA=(x,y)=>{const w0=sm(1080-x,0,90),b=W(x,y),u=up(x,y),f=fo(x,y),h=ha(x,y),w=sm(860-x,-40,60),v=sm(660-x,-30,30);const z=[mix(u[0],f[0],w),mix(u[1],f[1],w)],y2=[mix(z[0],h[0],v),mix(z[1],h[1],v)];return[mix(b[0],y2[0],w0),mix(b[1],y2[1],w0)];};
+  if(!p.loose)N_.part('armN',MA);else{const I=(x,y)=>[x,y],[hn,hk,hf,ht,hc]=LOOSE,wr=(hc||690),a0=MA(wr+60,898),b0=MA(wr,900),d0=Math.atan2(b0[1]-a0[1],b0[0]-a0[0]),u=[Math.cos(d0),Math.sin(d0)],Pq=(q,w)=>[b0[0]+u[0]*q-u[1]*w,b0[1]+u[1]*q+u[0]*w];
+    N_.within([Pq(-14,-400),Pq(900,-400),Pq(900,400),Pq(-14,400)],I,()=>require('./handacts').hand(N_,hn,Pq(LOOSE[5]||0,LOOSE[6]||0),d0/D_+ht,hk,['#fcc29f','#e39c78','#a8603f','#fcd9bf'],{flip:hf,fat:11*s}));N_.within([Pq(4,-400),Pq(-900,-400),Pq(-900,400),Pq(4,400)],I,()=>N_.part('armN',MA));}
   const cf=J([1420,720],p.cheek||0,W);N_.part('armF',cf);N_.part('handF',cf);nhead(NH,hd,p);}
 // ------------------------------------------------------------------ feet that walk under a skirt: dist = how far they have come (drawing px), st = one step
 const step=(dist,st,k,run=0)=>{const u=((dist/st+k)/2)%1,a=u<0?u+1:u,D=.5-.08*run,l0=dist-a*2*st+st*.5,l1=l0+2*st;if(a<D){const v=a/D;return{l0,l1,e:0,x:st*(.5-v),y:0,a:v<.18?-14*(1-v/.18):v>.72?26*((v-.72)/.28)**1.5:0,g:1};}const v=(a-D)/(1-D),e=v*v*(3-2*v);return{l0,l1,e,x:st*(-.5+e),y:-(18+26*run)*sin(Math.PI*v),a:v<.45?mix(26,38+22*run,v/.45):mix(38+22*run,-14,(v-.45)/.55),g:0};};
@@ -66,7 +69,7 @@ function bench(c,x,y,w,o={}){const k=w/430,q=(a,b)=>[x+(a-1375)*k,y+(b-1052)*k],
   P([[1212,918],[1534,918],[1590,962],[1160,962]],'#b0804f');for(const L of[[[1230,930],[1400,927],[1520,931]],[[1210,942],[1330,946],[1480,940],[1548,944]],[[1190,954],[1300,952],[1420,957]]])Ln(L,'#94683f',3);P([[1160,961],[1590,961],[1588,981],[1162,981]],'#94683f');Ln([[1180,971],[1290,973],[1380,969]],'#7a5236',2.6);Ln([[1430,972],[1560,970]],'#7a5236',2.6);}
 // Semmelweis bending: without the crumb of skin that hangs under his chin, and with a line down the front of his neck
 function neckFix(B){const Fc=B.D.parts.face,cz=r=>r.map(q=>q[1]>436&&q[1]<490&&q[0]>704?[704,q[1]]:q),P=B.D.parts.neck,w=r=>Math.min(...r.map(q=>q[0]))<592;B.D={...B.D,parts:{...B.D.parts,face:{...Fc,sil:Fc.sil.map(cz),cols:Fc.cols.map(([c,Q])=>[c,Q.map(cz)])},neck:{...P,sil:P.sil.filter(w),cols:P.cols.map(([c,Q])=>[c,Q.filter(w)])}}};const p0=B.part;B.part=function(n,f,...a){if(n==='neck')this.poly([[500,585],[588,585],[592,660],[520,670]],this.body,'#cbb592');const r=p0.call(this,n,f,...a);if(n==='neck')this.line([[566,482],[579,522],[589,552],[588,568],[571,598],[549,636]],f,7);return r;};return B;}
-module.exports={MW,PP_,neckFix,nurseStand,pair,midwife,semmBack,bench,step,nhead,ahead,setTint,CH,BK,N_,PW,M1,M2};
+module.exports={setLoose:q=>LOOSE=q,MW,PP_,neckFix,nurseStand,pair,midwife,semmBack,bench,step,nhead,ahead,setTint,CH,BK,N_,PW,M1,M2};
 if(require.main===module){const cv=S.createCanvas(2400,1500),c=cv.getContext('2d');c.fillStyle='#d8c9b0';c.fillRect(0,0,2400,1500);
   nurseStand(c,{x:300,y:700,s:.62},{face:{open:.4,wide:.5,worry:1,gaze:[.5,0],smile:-.2}});nurseStand(c,{x:760,y:700,s:.62},{arm:14,fore:-8,head:-5,lean:3,face:{worry:.4,gaze:[-.8,0],smile:-.4}});
   pair(c,{x:1200,y:700,s:.62},{dist:0,aface:{grit:.8,worry:1,gaze:[-.5,0]},nface:{worry:.8,smile:-.3,gaze:[.6,0]}});pair(c,{x:1640,y:700,s:.62},{dist:110,aface:{worry:1},nface:{smile:.3}});pair(c,{x:2060,y:700,s:.62},{dist:200,aface:{lid:1},nface:{}});

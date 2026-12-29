@@ -63,7 +63,7 @@ function world(c,t){room.draw(c);room.glass(c,c=>{c.fillStyle='#a9bac8';c.fillRe
   if(t<11.2||t>=47.7||(t>=4&&t<60)||1)backs(c,t);
   const only=(t>=19.95&&t<24.25)||(t>=42.85&&t<47.75);const [sp,sa]=semmP(t);if(!only)shadow(c,sa.x+(sa.dir>0?0:0)+(sp.x||0)*sa.s*sa.dir*.9,sa.y-4,62,170,'rgba(40,18,10,.36)');if(!only){const k=1-(sp.turn||0),fx=sa.x+(sp.x||0)*sa.s*sa.dir,q0=S.spot('semm',sa);if(k===1)put(c,semm,'semm',sp,sa);else semm.draw(c,sp,q=>{const v=q0(q);return[fx+(v[0]-fx)*k,v[1]];},sa.s);}
   kleinDraw(c,t);R.dust(c,t,900,120,1800,700,14);}
-const VIEW=[[960,540,1],[1190,654,1.55],[487,612,1.98],[1222,672,1.60],[1190,654,1.55],[1424,744,1.965],[1190,654,1.55],[1222,672,1.60],[1190,654,1.55],[890,570,2.45],[1424,744,1.965],[1190,654,1.55],[960,540,1],[482,606,2.0]];
+const VIEW=[[960,540,1],[1190,654,1.55],[487,612,1.98],[1190,654,1.55],[1190,654,1.55],[1424,744,1.965],[1190,654,1.55],[1190,654,1.55],[1190,654,1.55],[890,570,2.45],[1424,744,1.965],[1190,654,1.55],[960,540,1],[482,606,2.0]];
 function frame(c,t){let i=CUT.length-1;while(t<CUT[i])i--;cam(c,...VIEW[i]);world(c,t);OF.caption(c,'March 1849',"Professor Klein's office",cl((t-.5)/.4)*(1-cl((t-3.7)/.4)));
   const f=Math.max(1-cl(t/.5),cl((t-61.85)/.65));if(f>0){c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(13,10,9,${f})`;c.fillRect(0,0,1920,1080);}}
 module.exports={END,frame};if(require.main===module)S.run(module.exports);

@@ -1,7 +1,7 @@
 // Scene 6, part 1. Five to four. She holds his hand, and then she smells it.
 const FL=require('./floor1');const {walk,S,A,H,TI,mk,annaT,nurseT,annaShade,nurseShade,flat,SH,poly,em,looks}=FL;const X=require('./six');const {cam,put,inv,stand,dirs,trk,blink,cl,mix,sm,rot,sin,cos}=S;const {oval}=A;const {board,motes}=require('./office');
 const V=S.talk('6'),END=34.4,Y=new H.Hall(),LW=new H.Flat('longwall');LW.tint=x=>x==='#aca694'?'#a8a393':x;const S5=require('./s5');
-const anna=mk('annas'),nurse=mk('nursek'),semm=mk('semmk'),semf=mk('semmf'),ss=mk('semm'),stu=mk('student');X.neckFix(ss);S.MID.student=530;S.SOLE.student=1960;
+const anna=mk('annas'),nurse=mk('nursek'),semm=mk('semmk'),semf=mk('semmf'),ss=mk('semm'),stu=mk('student');X.neckFix(ss);const RN=require('./s6b').nurseWalk;S.MID.student=530;S.SOLE.student=1960;
 const JK=new S.Fig('jakob'),CH=X.CH;
 //        A  B    C     D     E1    E2    E3    E4    E5    F
 const C=[0,3.35,13.45,19.2,21.55,22.5,23.45,24.15,26.4,28.35];const shot=t=>{let i=0;while(i+1<C.length&&t>=C[i+1])i++;return i;};
@@ -33,11 +33,18 @@ function semP(t){const [o,w]=V.lip('semm',t),e=em(V,'semm',t),b=sin(t*1.5+2);con
   {const k=sm(t,18.80,19.32);if(k>0&&t<19.2){const w=p.armF.w;p.armF={v:'armF',w:[mix(w[0],872,k),mix(w[1],560,k)],h:mix(p.armF.h||0,-58,k)};if(t>18.84){needN();p.armN=S.dirs(semm,'N','nBackK',mix(92,98,k),mix(17,-44,k),mix(52,-50,k));}p.chest-=5*k;p.head+=3*k;}}
   p.face.gaze=looks([[3,.95,.1],[3.8,.9,.35],[4.9,1,.0],[7.9,.8,.5],[8.4,1,-.05],[8.95,.6,.75],[9.7,1,-.05],[10.4,.6,.7],[11.0,1,0],[13.5,1,-.05],[15.7,.9,.15],[18.5,.5,.9]])(t);p.face.brow+=trk(0,[[3.8,.3,.5],[7.9,.5,.2],[8.6,.35,.6],[9.7,.3,.3],[12.4,.4,.75],[15.4,.6,.3],[17.8,.5,.8]])(t);p.face.worry=trk(.5,[[3.8,.3,.8],[8.0,.5,.4],[11.9,.4,.8],[15.4,.6,1]])(t);p.face.lid=Math.max(.03,blink(t,[3.6,5.9,8.3,10.35,12.6,14.8,17.0,18.45]));return p;}
 // ------------------------------------------------------------------ the corridor behind, with the student holding Door One
-function hall(c,t,v,o={}){cam(c,...v);Y.draw(c,t,{mins:235+t/60,one:o.one??1});c.fillStyle='rgba(38,48,62,.16)';c.fillRect(1034,577,98,172);if(o.stu===false){c.setTransform(1,0,0,1,0,0);return;}
+function hall(c,t,v,o={}){cam(c,...v);Y.draw(c,t,{mins:235+t/60,one:o.one??1});if(o.one!==0){c.fillStyle='rgba(38,48,62,.16)';c.fillRect(1034,577,98,172);}if(o.stu===false){c.setTransform(1,0,0,1,0,0);return;}
   const e=t*.8,p={x:3*sin(e),y:4,chest:2,head:3+3*sin(e*.7),sh:2*sin(e*2),legs:stand(stu,{f:6,n:-4}),armN:{u:2,f:-4},armF:{v:'fPalm',w:[900,950+5*sin(e*1.3)],h:14},face:{gaze:[.7,.2],lid:blink(t,[1.3,4.4,8.8,12.2,15.7]),smile:-.4,worry:.4}};oval(c,1163,763,20,3,'rgba(30,24,24,.4)');put(c,stu,'student',p,{x:1158,y:764,s:.0835,dir:-1});c.setTransform(1,0,0,1,0,0);}
-function nurseP(t){const [o,w]=V.lip('nurse',t),e=em(V,'nurse',t),b=sin(t*1.6+1);const p={x:0,y:0,hip:0,chest:2+.5*b+e*2,sh:1.6*b+3*e,head:1.2*sin(t*.71)-e*3+trk(0,[[1.75,.35,-8],[2.5,.35,3]])(t),cap:.6*b,armN:{u:b,f:-1.5*b,h:0},armF:{u:.4*b,f:-7*Math.max(0,sin((t-2.5)*7))*sm(t,2.4,2.6)*(1-sm(t,3.2,3.35)),h:0},face:{open:o,wide:w,smile:.35,brow:.45,worry:.7,lid:.04,gaze:[.8,.05]}};p.face.gaze=looks([[0,.8,.05],[1.7,-1,-.15],[2.3,.85,0]])(t);p.face.smile=trk(.3,[[2.2,.3,.7]])(t);p.face.lid=Math.max(.04,blink(t,[1.0,2.28]));return p;}
+function nurseP(t){const [o,w]=V.lip('nurse',t),e=em(V,'nurse',t),b=sin(t*1.6+1);const p={x:0,y:0,hip:0,chest:2+.5*b+e*2,sh:1.6*b+3*e,head:1.2*sin(t*.71)-e*3+trk(0,[[1.75,.35,-8],[2.5,.35,3]])(t),cap:.6*b,armN:{u:b,f:-1.5*b,h:0},armF:{u:.4*b,f:-7*Math.max(0,sin((t-2.5)*7))*sm(t,2.4,2.6)*(1-sm(t,3.2,3.35)),h:0},face:{open:o,wide:w,smile:.35,brow:.45,worry:.7,lid:.04,gaze:[.8,.05]}};p.face.gaze=looks([[0,.8,.05],[1.7,-1,-.15],[2.3,.85,0]])(t);p.face.smile=trk(.3,[[2.2,.3,.7],[2.98,.25,-.7]])(t);p.face.worry=trk(.7,[[2.98,.25,1]])(t);p.up=95*sm(t,3.04,3.52);p.chest+=5*sm(t,3.0,3.3);p.armF.f+=9*sm(t,3.04,3.4);p.face.lid=Math.max(.04,blink(t,[1.0,2.28]));return p;}
 function sceneA(c,t){hall(c,t,[962,694,2.75]);const at={x:1960,y:1262,s:.90};annaShade(c,at);nurseShade(c,at,-14);const q=nurseP(t);nurse.draw(c,{...q,only:'low'},nurseT(at),at.s*1.26);anna.draw(c,annaP(t),annaT(at),at.s);nurse.draw(c,{...q,only:'top'},nurseT(at),at.s*1.26);}
-function two(c,t,s,ox,v){hall(c,t,v,{stu:false});const oy=1080-1068*s,at={x:ox+(1720-35)*s,y:oy+1330*s,s},T=q=>[ox+q[0]*s,oy+q[1]*s];flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);const h=t>=GR&&t<LET;
+// the pain comes: the old nurse has given the doctor her place, gets up behind Anna and hurries off to the right to fetch something. she is out of the picture at 5.4, and comes running back from there in part 2
+const OT=[3.0,3.1,4.12,4.33,4.54,4.75,4.96,5.17,5.38,5.59,5.80],OK=[[3.2,1214,820],[3.70,1214,820],[3.94,1220,821],[4.14,1246,824],[4.36,1306,834],[4.60,1404,855],[4.85,1522,886],[5.10,1650,922],[5.35,1785,960],[5.7,1980,1012]];
+const key=(t,K)=>{const n=K.length;if(t<=K[0][0])return K[0][1];if(t>=K[n-1][0])return K[n-1][1];let i=0;while(t>K[i+1][0])i++;const m=j=>j<=0||j>=n-1?0:(K[j+1][1]-K[j-1][1])/(K[j+1][0]-K[j-1][0]),h=K[i+1][0]-K[i][0],u=(t-K[i][0])/h;return(2*u**3-3*u*u+1)*K[i][1]+(u**3-2*u*u+u)*h*m(i)+(-2*u**3+3*u*u)*K[i+1][1]+(u**3-u*u)*h*m(i+1);};
+const OX=OK.map(q=>[q[0],q[1]]),OY=OK.map(q=>[q[0],q[2]]),OFFW={T:OT,path:t=>{const y=key(t,OY);return{x:key(t,OX),y,k:.21*1.39*(y-646)/382.25};},dir:1,go:t=>sm(t,3.98,4.34)};
+function nurseOff(c,t,v){if(t>5.5)return;cam(c,...v);const r=sm(t,3.30,3.92),b=sin(t*2.2);
+  RN(c,t,(x,y,k)=>({x,y,s:k*2}),{loose:1,dip:key(t,[[3.2,520],[3.36,455],[3.62,235],[3.86,18],[3.97,-6],[4.08,0]]),lean:mix(25,2,sm(t,3.42,3.98))+.4*b,sh:mix(-16,0,r)+2*b,head:mix(4,0,r)+trk(0,[[3.84,.3,-5],[4.2,.3,3]])(t),sway:0,arm:mix(-58,-34,r),fore:mix(-46,-26,r),hand:-14,cheek:mix(5,0,r),
+    face:{smile:-.75,brow:trk(.7,[[3.8,.25,1.1]])(t),worry:1,lid:Math.max(.02,blink(t,[3.80])),gaze:looks([[3.2,.85,.75],[3.84,1,-.05]])(t)}},OFFW);c.setTransform(1,0,0,1,0,0);}
+function two(c,t,s,ox,v){hall(c,t,v,{stu:false,one:0});nurseOff(c,t,v);const oy=1080-1068*s,at={x:ox+(1720-35)*s,y:oy+1330*s,s},T=q=>[ox+q[0]*s,oy+q[1]*s];flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);const h=t>=GR&&t<LET;
   // his arm goes in between her hands
   const ap=annaP(t);if(h)ap.hide=1;anna.draw(c,ap,annaT(at),s);semm.draw(c,semP(t),T,s);if(h){ap.hide=0;ap.front=1;anna.draw(c,ap,annaT(at),s);}}
 // ------------------------------------------------------------------ he lifts them to his face
@@ -62,7 +69,7 @@ function finger(c,t){const u=t-C[4];c.setTransform(1,0,0,1,0,0);c.fillStyle='#3b
 function water(c,t){c.setTransform(1,0,0,1,0,0);S5.frame(c,25.55+(t-C[5])*1.0);cold(c,.12);}
 function sheets(c,t){oc.setTransform(1,0,0,1,0,0);S5.frame(oc,11.95+(t-C[6]));c.setTransform(1,0,0,1,0,0);c.drawImage(OFF,1088,290,832,468,0,0,1920,1080);cold(c,.22);}
 // up the stairs from the morgue, morning after morning, drying his hands: the same stairs as when we first met him
-const S1=require('./s1'),MORN=[[24.15,.9,[26,36,72,.34]],[24.9,3.7,[96,58,26,.20]],[25.65,6.5,[34,38,58,.26]]];
+const S1=require('./s1');S1.riser(nurse);const MORN=[[24.15,.9,[26,36,72,.34]],[24.9,3.7,[96,58,26,.20]],[25.65,6.5,[34,38,58,.26]]];
 function trudge(c,t){let k=0;while(k+1<MORN.length&&t>=MORN[k+1][0])k++;const [t0,ph0,L]=MORN[k];S1.stairs(c,t,{v:[1200,600,1.62],ph:ph0+(t-t0)/.44,t,face:{gaze:[[.1,.9],[0,.35],[0,.9]][k],lid:Math.max([.3,.12,.34][k],blink(t,[24.6,25.3,26.05])),worry:[.4,.3,.7][k]}});c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(${L})`;c.fillRect(0,0,1920,1080);}
 const {Place}=require('./place');const BW=new Place('boardwall');
 function fifty(c,t){cam(c,1246,404,2.7);BW.layer(c,'room',0);const u=t-C[8];board(c,{upto:7+cl((u-.06)/.75)});cold(c,.16*(1)+.0);}
