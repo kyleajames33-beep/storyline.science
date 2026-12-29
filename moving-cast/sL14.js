@@ -10,7 +10,7 @@ function desGl(){const d=S.make('desl'),B=new S.Biped({...d.cfg,arms:{...d.cfg.a
   // a wrist or sleeve that folds a long way is filled in, never a hole
   B.part=function(n,W){if(n==='sleeveF'&&this.skipF)return;if(this.hatW&&(n==='hat'||n==='hatU'))W=this.hatW;if(this.slB&&n==='neck'){const f=this.slB,b=this.body;this.poly([[540,604],[636,604],[592,674],[572,674]],(x,y)=>b(f(x),y),'#f3a56e');}if(this.slB&&/^short|^shirt$/.test(n)){const w0=W,f=this.slB;W=(x,y)=>w0(f(x),y);}if(n==='sleeveN'){S.Fig.prototype.part.call(this,n,W);if(this.p.tuckN)this.poly([[366,664],[436,664],[436,724],[366,724]],this.arm.N.up,'#75818b');return;}if(!/^arm(Hs|HsM|Nf)$/.test(n))return S.Fig.prototype.part.call(this,n,W);const d=this.D.parts[n],c=this.c;c.fillStyle=this.tint(S.INK);this.trace(d.sil,W);c.fill('nonzero');for(const [k,q]of d.cols){c.fillStyle=this.tint(k);this.trace(q,W);c.fill('nonzero');}};return B;}
 const V=S.talk('L14'),A=require('./acting')(S,V,{light:[1,.955,.895],des:desGl()}),{des,jay,TI}=A,mate=K.mateG(),craig=new S.CAST_.Lump(),frog=new S.Fig('frog'),P=new Place('yard2');mate.tint=craig.tint=frog.tint=TI;K.rest(des);K.rest(jay);
-const END=29.5,C1=6.72,C2=8.17,C3=10.10,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
+const END=32.5,C1=6.72,C2=8.17,C3=10.10,C4=12.80,BL=22.49,CARD=24.49;const DS=.372,JS=.322,MS=.325;const T=trk;
 const KX=1513,KY=572,KS=.372,br=A.br;
 // ---------------------------------------------------------------- the yard
 function yard(c,t){P.sky(c,t+20);for(const l of['land','stand','tank','table'])P.layer(c,l,t);
