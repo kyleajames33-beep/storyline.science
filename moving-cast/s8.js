@@ -67,18 +67,19 @@ function atDoor(c,t){const early=t<29.2;if(t>=34.12&&!early)cam(c,690,560,2.5);e
       // he opens a hand to her, and sees it. then the other one. "Wait." and he goes to wash them
       ATD(s,t,{b:A.br(t,2,1)});if(t<29.9)toHer.dress(s,t);if(t>=34.12){off8.dress(s,t);s.head=2;s.face.gaze=[.9,.2];}
       person(c,semm,'semm',s,{x:1062,y:1000,s:SS,dir:t<34.12?-1:1});}});}
-// every finger. slowly, all of it: the soap goes back in its dish, palm over the back, fingers laced, the thumb, rinse, and then he looks at them
-const HA=require('./handacts'),AC=require('./act5'),{arc,ikd}=AC;
+// slowly, all of it: into the water, soap, rinse, soap, rinse, soap, and a last rinse. his two arms are the drawn ones (semmwash.js); the soap stays in its dish
+const HA=require('./handacts'),AC=require('./act5'),W8=require('./semmwash');
 const BC8=[1111,735],WS=[86,15.4],DISH=[1238,781];
-const deep8=T(0,[[37.16,.34,1,.93],[37.46,.42,0,.93],[38.36,.34,1,.93],[38.66,.42,0,.93],[39.46,.36,1,.93],[39.92,.55,0,.93]]),kind8=t=>t<37.41?'over':t<38.61?'lace':t<39.74?'fist':'palm';
-const rub8=T(0,[[36.38,.25,1.35],[37.12,.2,.2],[37.56,.25,1.45],[38.32,.2,.2],[38.78,.25,1.55],[39.42,.2,0]]),PH8=(()=>{const q=[0];for(let i=1;i<48*6;i++)q.push(q[i-1]+Math.max(0,rub8(35.5+i/48))/48);return t=>{const x=cl((t-35.5)*48,0,q.length-2),i=Math.floor(x);return mix(q[i],q[i+1],x-i);};})();
-const put8=T(1,[[35.52,.34,0,.95]]),back8=T(0,[[35.92,.52,1,.93]]),out8=T(0,[[40.0,.6,1,.92]]),foam8=t=>sm(t,35.0,36.9)*(1-.92*sm(t,39.52,39.72));
+const deep8=T(0,[[36.00,.30,1,.93],[36.40,.42,0,.93],[37.16,.34,1,.93],[37.46,.42,0,.93],[38.36,.34,1,.93],[38.66,.42,0,.93],[39.46,.36,1,.93],[39.92,.55,0,.93]]);
+const rub8=T(0,[[36.45,.25,1.35],[37.12,.2,.2],[37.56,.25,1.45],[38.32,.2,.2],[38.78,.25,1.55],[39.42,.2,0]]),PH8=(()=>{const q=[0];for(let i=1;i<48*6;i++)q.push(q[i-1]+Math.max(0,rub8(35.5+i/48))/48);return t=>{const x=cl((t-35.5)*48,0,q.length-2),i=Math.floor(x);return mix(q[i],q[i+1],x-i);};})();
+const come8=T(0,[[35.44,.5,1,.93]]),out8=T(0,[[40.0,.6,1,.92]]),foam8=t=>sm(t,36.35,37.0)*(1-.92*sm(t,39.52,39.72));
+// him over the bowl: the body brings the hands to the water, the arms only rub
+function over8(t){const a=PH8(t)*2*Math.PI,d=cl(deep8(t),0,1.05),m=cl(rub8(t)/1.2),k=m*(1-.55*cl(d)),r=sin(a)*k,r2=sin(a-1)*k,O=cl(out8(t)),up=1-cl(come8(t)),at={x:958,y:1012,s:.372,dir:1},s=A.semmP(t);
+  s.x=0;s.y=0;s.hip=2+3*d;s.chest+=11+8*d-5*up;W8.over(semm,s,S.inv('semm',at,BC8[0]-7,BC8[1]+mix(-20,17,d)-32*O-34*up),d);s.y+=2.5*Math.abs(cos(a))*k;s.chest+=1.6*r;s.sh+=3*r2;
+  s.head+=T(-4,[[35.95,.5,6],[37.2,.4,9],[37.7,.5,6],[39.0,.5,11],[39.9,.5,5],[40.2,.4,9]])(t)+r*.6;W8.wash(semm,s,{r,r2,d,o:O});return[s,at,{d,m,r,O}];}
 const soap=(c,x,y,a)=>{const P=[[-23,1],[-20,-6],[-9,-11],[7,-13],[20,-9],[23,-1],[21,8],[9,12],[-13,12],[-22,8]],W=(p,q)=>{const z=a*S.R;return[x+p*cos(z)-q*sin(z),y+p*sin(z)+q*cos(z)];},f=(Q,col,lw)=>{c.beginPath();const n=Q.length,m=i=>{const u=Q[(i+n)%n],v=Q[(i+1+n)%n];return W((u[0]+v[0])/2,(u[1]+v[1])/2);};c.moveTo(...m(-1));for(let i=0;i<n;i++)c.quadraticCurveTo(...W(...Q[i]),...m(i));c.closePath();if(col){c.fillStyle=TI(col);c.fill();}if(lw){c.lineWidth=lw;c.strokeStyle='#1a1512';c.stroke();}};f(P,'#f3ede0');f([[-22,3],[-10,1],[0,4],[10,0],[22,1],[21,8],[9,12],[-13,12],[-22,8]],'#cfc4ae');f(P,null,2);};
-function handsP(t,at,s){const k=kind8(t),d=cl(deep8(t),0,1.05),up=1-d,m=cl(rub8(t)/1.2),b=S.inv('semm',at,BC8[0]-14,BC8[1]-3),q=HA.scrub(k,PH8(t),m),sw=sin(t*6.5)*d,SL=HA.slip(k,d,sw),O=cl(out8(t)),A_=16+11*d-2*O,fo=k==='palm'?30:k==='lace'?44:26;
-  const n=q.n.map((w,i)=>w*up+[-6+8*sw,-6-4*sw,-5+3*sw][i]*d+[-16,10,-12][i]*O),f=q.f.map((w,i)=>w*up+SL[i]+[26,-14,-10][i]*O),sp=(g,z_)=>g&&g.map((z,i)=>z&&[z[0]*up+(z_>0?(i===4||(k==='fist'&&!i)?fo:k==='lace'?[26,12,4,0][i]:0)*sm(d,.35,.9):0)+(i<4?(1.5-i)*-3*O*z_:-7*O*z_),z[1]*up+.05*O,z[2]*up+3*O]);
-  const h=HA.hold(k,{x:b[0]-mix(k==='fist'?140:118,70,d)-6*O,y:b[1]-mix({over:134,lace:126,fist:120,palm:112}[k],{over:-92,lace:-126,fist:-106,palm:-120}[k],d)-58*O,a:A_,n,f,fn:sp(q.fn,1),ff:sp(q.ff,-1),fl:q.fl});if(d>.7)h.F.apart=1;return h;}
 const WDX=+(process.env.WDX||300);      // the washstand stands by his desk, clear of where the two of them were
-function wash(c,t){cam(c,1010+WDX,610,1.9);room(c,t,()=>{c.translate(WDX,0);const s_=.615,o=q=>[1040+(q[0]/1.5-960)*s_,330+(q[1]/1.5-80)*s_],d=cl(deep8(t)),m=cl(rub8(t)/1.2),pu=cl(put8(t)),bk=cl(back8(t)),O=cl(out8(t)),fm=foam8(t),r=sin(PH8(t)*2*Math.PI)*m*(1-d);
+function wash(c,t){cam(c,1010+WDX,610,1.9);room(c,t,()=>{c.translate(WDX,0);const s_=.615,o=q=>[1040+(q[0]/1.5-960)*s_,330+(q[1]/1.5-80)*s_],fm=foam8(t),[s,at,{d,m,r,O}]=over8(t);
     c.fillStyle='rgba(40,30,34,.30)';c.beginPath();c.ellipse(985,1010,190,16,0,0,7);c.fill();
     const E=(x,y,a_,b_,f,st)=>{const q=o([x*1.5,y*1.5]);c.beginPath();c.ellipse(q[0],q[1],a_*s_,b_*s_,-.01,0,7);if(f){c.fillStyle=TI(f);c.fill();}if(st){c.strokeStyle='#1a1512';c.lineWidth=st;c.stroke();}},PL=(Q,f,w)=>{c.beginPath();Q.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.closePath();if(f){c.fillStyle=TI(f);c.fill();}if(w){c.lineWidth=w;c.strokeStyle='#1a1512';c.stroke();}};
     // the stool, with the dish and the soap as things of their own
@@ -86,39 +87,31 @@ function wash(c,t){cam(c,1010+WDX,610,1.9);room(c,t,()=>{c.translate(WDX,0);cons
     c.save();c.beginPath();cut.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.clip();PL([[1190,763],[1300,775],[1300,800],[1190,800]],'#a87a50');c.strokeStyle='#1a1512';c.lineWidth=2.2;c.beginPath();c.moveTo(1190,763.5);c.lineTo(1300,775);c.stroke();c.restore();
     const el=(x,y,a_,b_,f,w)=>{c.beginPath();c.ellipse(x,y,a_,b_,0,0,7);if(f){c.fillStyle=TI(f);c.fill();}if(w){c.lineWidth=w;c.strokeStyle='#1a1512';c.stroke();}};
     el(DISH[0]+3,DISH[1]+7,33,7,'#64422b');el(DISH[0],DISH[1]+2,33,10,'#cfc6b4',2.2);el(DISH[0],DISH[1]-1,33,9.4,'#f1ece0',2);el(DISH[0],DISH[1]-.5,26,6,'#b9ad98',1.2);
-    // he bends a long way over for the soap dish, less for the bowl
-    const lean=(1-bk),at={x:958,y:1012,s:.372,dir:1},s=A.semmP(t);s.x=8+44*lean;s.y+=10+20*lean+84*d+3*Math.abs(r);s.hip=1+3*lean+2.5*d;s.chest+=8+13*lean+8*d+1.6*r;s.sh+=2*sin(PH8(t)*2*Math.PI-1)*m;s.head+=T(-4,[[35.95,.5,6],[37.2,.4,9],[37.7,.5,6],[39.0,.5,11],[39.9,.5,5],[40.2,.4,9]])(t)+r*.6;
     s.face.lid=Math.max(T(.26,[[36.1,.3,.34],[39.95,.3,.2]])(t),blink(t,[36.2,38.5,39.75]));s.face.gaze=AC.looks([[35.5,1,.75],[36.05,.85,1],[40.0,.9,.85]])(t);s.face.brow=T(.25,[[38.7,.4,.5],[40.0,.4,.75]])(t);s.face.worry=.6;s.face.smile=-.2;
-    const q=handsP(Math.max(t,36.3),at,s),nw=T(-26,[[36.12,.32,0,.9]])(t);s.armN={...q.N,w:[q.N.w[0]-10*(1-bk),q.N.w[1]+nw],late:0};
-    let sp=null;if(bk<.995){ // his left hand with the soap in it
-      const G=[1094,806],ha=38-6*pu,lift=S.inv('semm',at,DISH[0]-6*pu,DISH[1]-9-26*pu),o_=rot(G,[982,802],ha+20),gw=[lift[0]-(o_[0]-982),lift[1]-(o_[1]-802)],g0=[...ikd(semm,s,'F','fGrip',gw),ha],g1=[...ikd(semm,s,'F','fOver',q.F.w),q.F.h-20],z=sin(cl(bk)*Math.PI);s.armF=arc(semm,'F',bk,g0.map((v,i)=>v+[-14,-50,-34][i]*z),g1,'fGrip','fOver',.42);if(s.armF.v==='fOver'){const cu=1-sm(bk,.45,.95);s.armF.fx=[0,1,2,3].map(i=>[(16+7*i)*cu,.55*cu,46*cu]).concat([[-14*cu,.1*cu,0]]);}
-      if(t<35.9){semm.set(c,S.spot('semm',at),at.s);semm.pose(s);const w=S.spot('semm',at)(semm.arm.F.hand(...G));sp=[w[0]+1,w[1]+1,10*pu-2];}}else s.armF=q.F;
-    s.armF.over=true;
-    // the soap: in his hand, then in the dish
-    if(sp)soap(c,...sp);else soap(c,DISH[0],DISH[1]-8,-2);
-    {const A0=semm.arms;if(bk>.9)semm.arms=function(k,q){c.save();c.beginPath();c.rect(-300,-300,3000,2000);c.rect(BC8[0]-95,BC8[1]+15.5,190,130);c.clip('evenodd');A0.call(this,k,q);c.restore();};person(c,semm,'semm',s,at);delete semm.arms;}      // hands down in the water do not come out under the bowl
+    soap(c,DISH[0],DISH[1]-8,-2);
+    {const A0=semm.arms;semm.arms=function(k,q){c.save();c.beginPath();c.rect(-300,-300,3000,2000);c.rect(BC8[0]-95,BC8[1]+15.5,190,130);c.clip('evenodd');A0.call(this,k,q);c.restore();};person(c,semm,'semm',s,at);delete semm.arms;}      // hands down in the water do not come out under the bowl
     // his arms once more on a sheet of their own, to lay over whatever part of the bowl they are in front of
-    const M8=c.getTransform(),L8=wash.cv||(wash.cv=S.createCanvas(1920,1080)),l=L8.getContext('2d');l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,1920,1080);l.setTransform(M8);const T8=S.spot('semm',at);semm.set(l,T8,at.s);semm.pose(s);HA.flex(semm,s);
-    const lay=(ks,path)=>{l.save();l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,1920,1080);l.setTransform(M8);semm.set(l,T8,at.s);for(const k of ks)semm.arms(k);if(ks.includes('N'))HA.laced(semm,s);l.restore();c.save();c.beginPath();path();c.clip();c.setTransform(1,0,0,1,0,0);c.drawImage(L8,0,0);c.restore();semm.set(c,T8,at.s);};
+    const M8=c.getTransform(),L8=wash.cv||(wash.cv=S.createCanvas(1920,1080)),l=L8.getContext('2d');l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,1920,1080);l.setTransform(M8);const T8=S.spot('semm',at);semm.set(l,T8,at.s);semm.pose(s);
+    const lay=(ks,path)=>{l.save();l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,1920,1080);l.setTransform(M8);semm.set(l,T8,at.s);for(const k of ks)semm.arms(k);if(ks.includes('N'))semm.part('armFwG',semm.arm.F.fn);l.restore();c.save();c.beginPath();path();c.clip();c.setTransform(1,0,0,1,0,0);c.drawImage(L8,0,0);c.restore();semm.set(c,T8,at.s);};
     E(1076,728,171,42,'#f1ece0',3.4);E(1076,731,152,33,'#cfc6b4',2);E(1076,738,140,25,'#a9bcc0',0);
     c.strokeStyle=TI('#dfe9ea');c.lineWidth=1.8;for(let i=0;i<4;i++){const k=((t*.9+i/4)%1);c.globalAlpha=(1-k)*.9*(1-.6*O);c.beginPath();c.ellipse(BC8[0]-8+3*r,BC8[1],(30+100*k)*s_,(6+17*k)*s_,0,0,7);c.stroke();}c.globalAlpha=1;
     lay(['F','N'],()=>{c.ellipse(BC8[0],BC8[1]-6.5,108.5,29.5,0,Math.PI,2*Math.PI);c.lineTo(BC8[0]+100,BC8[1]-2);c.ellipse(BC8[0],BC8[1]-4.6,93.5,20.3,0,0,Math.PI);});
     // what is below the water line is seen through the water, with foam on it
-    const wl=BC8[1]+3,hump=[37.4,38.6,39.73].reduce((a,q)=>a+7*Math.exp(-(((t-q)/(t<q?.08:.16))**2)),0);c.save();c.beginPath();c.ellipse(BC8[0],BC8[1],WS[0],WS[1]+1,0,0,7);c.rect(BC8[0]-66,BC8[1]-8,120,12);c.clip();c.globalAlpha=.62+.25*sm(d,.4,.9);c.fillStyle=TI('#a9bcc0');c.beginPath();c.moveTo(BC8[0]-100,BC8[1]+40);for(let i=0;i<=50;i++){const x=BC8[0]-100+i*4;c.lineTo(x,wl-hump*Math.exp(-(((x-BC8[0]+6)/38)**2))+.6*sin(x*.2+t*3)+.4*sin(x*.4-t*4));}c.lineTo(BC8[0]+100,BC8[1]+40);c.fill();c.restore();
+    const wl=BC8[1]+3,hump=[36.24,37.4,38.6,39.73].reduce((a,q)=>a+7*Math.exp(-(((t-q)/(t<q?.08:.16))**2)),0);c.save();c.beginPath();c.ellipse(BC8[0],BC8[1],WS[0],WS[1]+1,0,0,7);c.rect(BC8[0]-66,BC8[1]-8,120,12);c.clip();c.globalAlpha=.62+.25*sm(d,.4,.9);c.fillStyle=TI('#a9bcc0');c.beginPath();c.moveTo(BC8[0]-100,BC8[1]+40);for(let i=0;i<=50;i++){const x=BC8[0]-100+i*4;c.lineTo(x,wl-hump*Math.exp(-(((x-BC8[0]+6)/38)**2))+.6*sin(x*.2+t*3)+.4*sin(x*.4-t*4));}c.lineTo(BC8[0]+100,BC8[1]+40);c.fill();c.restore();
     const drift=t*.7,FO=[];c.save();c.beginPath();c.ellipse(BC8[0],BC8[1]+1,WS[0]-1,WS[1]-.5,0,0,7);c.rect(BC8[0]-70,BC8[1]-32,140,33);c.clip();for(let i=0;i<13;i++){const a=i*2.4+.12*sin(drift+i),ra=(i%3===0?.55:.86)+.04*sin(t*1.3+i),g=sm(t,34.6+i*.11,35.8+i*.14);FO.push([BC8[0]+cos(a)*WS[0]*ra,BC8[1]+1+sin(a)*WS[1]*ra*.86,(3.2+2.6*((i*.618)%1))*g]);}
     // where his hands go in, the foam closes over them
-    if(d>.03)for(let i=0;i<9;i++)FO.push([BC8[0]-46+i*9.5+2*sin(t*4+i),BC8[1]+1+3*sin(i*2.1)-hump*.7,(4.5+2.4*((i*.618)%1))*sm(d,.15,.8)*fm]);{const pl=[37.41,38.61].reduce((m,q)=>Math.max(m,Math.exp(-(((t-q)/(t<q?.10:.15))**2))),0);if(pl>.08)for(const [x,y,rr]of[[-50,-5,7],[-43,-13,7.5],[-34,-17,8],[-24,-15,8],[-15,-9,7.5],[-6,-4,6.5],[-30,-7,8],[-40,-3,6]])FO.push([BC8[0]+x,BC8[1]+y*pl+2,rr*pl]);}   // the plunge heaps the foam up over his hands
+    if(d>.03)for(let i=0;i<9;i++)FO.push([BC8[0]-46+i*9.5+2*sin(t*4+i),BC8[1]+1+3*sin(i*2.1)-hump*.7,(4.5+2.4*((i*.618)%1))*sm(d,.15,.8)*fm]);
     HA.foam(c,FO.sort((a,b)=>a[1]-b[1]),t,1);c.restore();
     // foam on his skin: it sits on the hand and goes with it
-    if(fm>.05&&d<.98){const W=S.spot('semm',at),N=semm.arm.N,F=semm.arm.F,P=[];const on=(A_,x,y,rr)=>{const w=W(A_.fn(x,y));if(w[1]<wl-1)P.push([...w,rr*.72*fm*(1-sm(d,.6,.95))]);};for(const [x,y,rr]of FOAM[kind8(t)]||FOAM.over)on(N,x,y,rr);if(bk>.98)for(const [x,y,rr]of(FOAM[kind8(t)+'F']||[]))on(F,x,y,rr);HA.foam(c,P,t,1);}
+    if(fm>.05&&d<.98){const W=S.spot('semm',at),N=semm.arm.N,F=semm.arm.F,P=[];const on=(A_,x,y,rr)=>{const w=W(A_.fn(x,y));if(w[1]<wl-1)P.push([...w,rr*.72*fm*(1-sm(d,.6,.95))]);};for(const [x,y,rr]of FOAM.N)on(N,x,y,rr);for(const [x,y,rr]of FOAM.F)on(F,x,y,rr);HA.foam(c,P,t,1);}
     BOWL.set(c,o,s_/1.5);BOWL.part('front',(x,y)=>[x,y]);
     // an arm that comes over the rim lies on it, not under it
-    if(d>.05)lay(['N'],()=>c.rect(BC8[0]-150,BC8[1]-60,58,61));if(bk<.62)lay(['F'],()=>c.rect(BC8[0]+58,BC8[1]-60,200,140));
+    if(d>.05)lay(['N'],()=>c.rect(BC8[0]-150,BC8[1]-60,58,61));
     // drops off his fingertips
     for(const [k,i,t0]of DROP8){const u=(t-t0)/.30;if(u<0||u>1)continue;const q=dropAt8(k,i,t0,at);if(!q||q[1]>BC8[1]-8)continue;const y=mix(q[1]+2,BC8[1]+2,u*u);if(y<q[1])continue;c.beginPath();c.ellipse(q[0],y,1.7,1.9+1.4*u,0,0,7);c.fillStyle='#e6f0f1';c.fill();c.lineWidth=.8;c.strokeStyle='#7f9aa0';c.stroke();}});}
 // spots for the foam, in the drawing of each hand
-const FOAM={over:[[652,801,9],[678,810,12],[697,793,8],[695,826,9],[722,816,8],[747,829,6]],lace:[[655,787,9],[683,792,11],[685,767,7],[708,791,8],[675,809,8]],fist:[[645,778,8],[667,780,10],[691,781,8],[676,802,8],[688,760,6]],palm:[]};
-const DROP8=[['N',1,40.04],['F',0,40.12],['N',2,40.2],['F',1,40.28],['N',0,40.33],['F',2,40.4]],DM8={},dropAt8=(k,i,t0,at)=>{const id=k+i+t0;if(!(id in DM8)){const s=A.semmP(t0);s.x=8;s.y+=10+84*cl(deep8(t0));s.hip=1+2.5*cl(deep8(t0));s.chest+=8+8*cl(deep8(t0));const q=handsP(t0,at,s);s.armN=q.N;s.armF=q.F;semm.set(null,S.spot('semm',at),at.s);semm.pose(s);HA.flex(semm,s);DM8[id]=S.spot('semm',at)(HA.tip(semm,k,i));}return DM8[id];};
+const FOAM={N:[[752,938,9],[778,960,12],[800,938,8],[742,968,9],[822,966,10],[850,990,7],[806,990,8]],F:[[784,1034,8],[812,1040,7],[846,1040,7]]};
+const DROP8=[['N',1,40.04],['F',1,40.12],['N',2,40.2],['F',2,40.28],['N',0,40.33],['F',3,40.4]],DM8={},dropAt8=(k,i,t0)=>{const id=k+i+t0;if(!(id in DM8)){const [s,at]=over8(t0);semm.set(null,S.spot('semm',at),at.s);semm.pose(s);DM8[id]=S.spot('semm',at)(W8.tip(semm,k,i));}return DM8[id];};
 const LOWB=T(0,[[19.0,1.0,.25]]);
 const BC=[2142,752];
 // she takes it in both of hers. nobody speaks. Three small things happen, with room round each:

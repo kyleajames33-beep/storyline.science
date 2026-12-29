@@ -14,12 +14,10 @@ function yard(c,t){P.sky(c,t+20);for(const l of['land','stand','tank','table'])P
   const u=(t%1.45)/1.45,x=664,y0=664;c.fillStyle='#d9eef3';c.strokeStyle='#5f93a6';c.lineWidth=1.4;if(u<.72){const r=2+2.4*u/.72;c.beginPath();c.ellipse(x,y0+r,r*.8,r,0,0,7);c.fill();c.stroke();}else{const q=(u-.72)/.28;c.beginPath();c.ellipse(x,mix(y0+5,742,q*q),2.6,4.6,0,0,7);c.fill();c.stroke();}}
 const sh=(c,x,y,w,l)=>K.shadowL(c,x,y,w,l,'rgba(92,28,14,.42)');
 function flame(c,t,k){if(k<=0)return;for(let i=0;i<9;i++){const x=KX-44+i*11,h=(11+4*sin(t*23+i*2.1)+2*sin(t*37+i))*k;for(const [f,q]of[['#3f7fd6',1],['#9fd2f5',.5]]){c.fillStyle=f;c.beginPath();c.moveTo(x-5*q,KY+4);c.quadraticCurveTo(x-6*q,KY-h*.4*q,x+1.5*sin(t*19+i),KY+2-h*q);c.quadraticCurveTo(x+6*q,KY-h*.4*q,x+5*q,KY+4);c.fill();}}}
-// ---------------------------------------------------------------- sitting down: hips low, feet planted
-function sitJay(t,at,seat){const p=A.jayP(t);p.y=seat;p.x=-165;p.legs={F:{x:p.legs.F.x+16,y:p.legs.F.y,a:0},N:{x:p.legs.N.x+40,y:p.legs.N.y,a:0}};p.hip=3;p.chest=9+br(t,.4,.7);p.hy=0;return p;}
-// his hands lie in his lap: both arms hang as drawn, turned forward a little
-const jayArms=(p,t)=>{const b=br(t,.4,.7);p.armN={v:'armN',u:-2+.4*b,f:-38+b,h:-30+b};p.armF={v:'hang',u:-6+.3*b,f:-34+b,h:-26+b};return p;};
-const JAT={x:742,y:936,s:JS,dir:1};
-function jaySitTank(t){const p=sitJay(t,JAT,150);jayArms(p,t);return p;}
+// ---------------------------------------------------------------- Jayden
+// (30 Dec, Kyle on the sitting legs: "Legs") nobody has a drawing of Jayden, Des or Mate sitting without a chair, so nobody is bent into one: they stand
+const JAT={x:728,y:950,s:JS,dir:1};
+function jayStand(t){const p=A.jayP(t),b=br(t,.4,.7);p.legs=stand(jay,{f:8,n:-6});p.x=0;p.y=0;p.hip=0;p.armN={u:-2+.4*b,f:-6+b,h:-5+b};p.armF={v:'hang',u:2+.3*b,f:-3+b,h:-2+b};return p;}
 // ---------------------------------------------------------------- Mate and the glass
 const MAT={x:948,y:986,s:MS,dir:1};
 const ga=(a,b)=>a.map((v,i)=>v+b[i]);
@@ -35,7 +33,7 @@ const D1={x:1262,y:990,s:DS,dir:-1};
 // his arms: he shows how it falls out of the sky; later his open palm comes under the glass
 const desArms=(d,t)=>{const a=DHA(t),b=br(t,1,.8);d.armF={...a,f:a.f+b,h:a.h+b};d.armN={u:-1+.3*b,f:-2+b,h:-1+b};return d;};
 function wideA(c,t){cam(c,995,628,1.32);yard(c,t);K.lid;K.kettle(c,KX,KY,KS);
-  sh(c,JAT.x-20,JAT.y,46,150);const j=jaySitTank(t);A.add(j,t,{head:T(-2,[[1.7,.5,-5],[3.9,.45,2],[5.1,.4,-6],[6.3,.5,0]]),brow:T(.2,[[5.2,.3,.6],[6.3,.4,.2]]),smile:T(.3,[[4.6,.4,.6]]),gx:T(.9,[[5.35,.16,.7],[6.2,.16,.95]]),gy:T(-.55,[[3.7,.16,-.3],[5.35,.16,-1],[6.2,.16,-.4]])});put(c,jay,'jayden',j,JAT);
+  sh(c,JAT.x-20,JAT.y,46,150);const j=jayStand(t);A.add(j,t,{head:T(-2,[[1.7,.5,-5],[3.9,.45,2],[5.1,.4,-6],[6.3,.5,0]]),brow:T(.2,[[5.2,.3,.6],[6.3,.4,.2]]),smile:T(.3,[[4.6,.4,.6]]),gx:T(.9,[[5.35,.16,.7],[6.2,.16,.95]]),gy:T(-.55,[[3.7,.16,-.3],[5.35,.16,-1],[6.2,.16,-.4]])});put(c,jay,'jayden',j,JAT);
   const m=mateGl(t);A.add(m,t,{head:T(1,[[.4,.9,-7],[3.8,.5,-1],[5.3,.45,-9],[6.0,.45,6]]),chest:T(0,[[.3,.8,-3],[5.2,.5,-3],[6.0,.5,3]]),gx:T(.7,[[.35,.2,.85],[3.65,.16,1],[5.4,.16,.7],[6.02,.16,.85]]),gy:T(.2,[[.35,.25,-.35],[3.65,.16,-.5],[5.4,.16,-1],[6.02,.16,.8]])});m.lv.bloom=T(.2,[[.6,.8,.75],[4.0,.7,.4],[5.3,.5,1]])(t);
   const d=desArms(A.desP(t,{empty:1}),t);A.add(d,t,{chest:T(0,[[3.95,.4,4],[5.0,.45,-5],[6.6,.5,1]]),head:T(0,[[3.9,.35,4],[5.0,.45,-11],[6.5,.45,1]]),hip:T(0,[[5.0,.5,-1]]),brow:T(.2,[[3.95,.25,1.1],[4.9,.3,.6],[6.6,.4,.3]]),smile:T(.5,[[5,.4,.9]]),gx:T(.9,[[5.02,.16,.55],[6.3,.16,.9]]),gy:T(-.1,[[3.8,.16,.1],[5.02,.16,-1],[6.3,.16,.1]])});
   sh(c,MAT.x,MAT.y-2,50,250);sh(c,D1.x+6,D1.y-3,72,300);put(c,mate,'mate',m,MAT);put(c,des,'des',d,D1);wombat(c,t);P.leaves(c,t,{x:200,y:60});}
@@ -55,7 +53,7 @@ const PALM_=(()=>{const m=mateGl(10.3);A.add(m,10.3,ASKM);mate.pose(m);const g=S
 if(process.env.DBG)console.log('palm',PALM_);
 const DHA=ACT.arm(des,'F',[[0,'hang'],[4.98,'up',.5,[-8,-6,0]],[5.9,'up',.5,[2,10,8]],[7.4,'hang',.5],[9.62,'palm',.55,PALM_]]);
 function askShot(c,t){cam(c,1032,590,1.72);yard(c,t);K.kettle(c,KX,KY,KS);
-  const j=jaySitTank(t);A.add(j,t,{head:T(0,[[9.35,.4,-5],[10.0,.4,2]]),brow:T(.2,[[9.4,.25,1.2]]),smile:T(.3,[[9.4,.4,-.1]]),gx:T(.95,[[8.1,.16,.95]]),gy:T(-.4,[[9.3,.16,-.5]])});sh(c,JAT.x-20,JAT.y,46,150);put(c,jay,'jayden',j,JAT);
+  const j=jayStand(t);A.add(j,t,{head:T(0,[[9.35,.4,-5],[10.0,.4,2]]),brow:T(.2,[[9.4,.25,1.2]]),smile:T(.3,[[9.4,.4,-.1]]),gx:T(.95,[[8.1,.16,.95]]),gy:T(-.4,[[9.3,.16,-.5]])});sh(c,JAT.x-20,JAT.y,46,150);put(c,jay,'jayden',j,JAT);
   const m=mateGl(t);A.add(m,t,ASKM);
   // he goes to say yes. then he remembers London
   const d=desArms(A.desP(t,{empty:1}),t),op=T(0,[[8.98,.22,1],[9.55,.55,0]])(t);d.face.open=op*17;d.face.jaw=op*11;d.face.wide=.5*op;
@@ -95,25 +93,20 @@ function lidOn(c,t){cam(c,1318,563,1.92);yard(c,t);flame(c,t,sm(t,LIT,LIT+.12)*(
   else{const q={...d},a=toPlace(q,at,'hold',GRIP,[LK[0],LK[1]-9],4),b=toPlace(q,at,'hang',TIP,KNOB,-6);d.armF=ACT.arm(des,'F',[[0,'hold',0,a],[FALL+.02,'hang',.26,b],[12.0,'hang',.55]])(t);d.armF.h-=12*tw*(1-sm(t,12.0,12.2));}
   sh(c,at.x,D3.y-2,72,300);put(c,des,'des',d,at);P.leaves(c,t,{x:200,y:60});}
 // ---------------------------------------------------------------- shot 4: they wait
-const LOGY=848;
-function log(c){const x0=606,x1=1268,h=122,y=LOGY;c.fillStyle='rgba(92,28,14,.42)';c.beginPath();c.ellipse((x0+x1)/2-50,y+h+4,(x1-x0)/2+40,17,0,0,7);c.fill();const I='#1a1512',body=()=>{c.beginPath();c.moveTo(x0+18,y);c.bezierCurveTo(x0+190,y-7,x1-240,y+6,x1-10,y+1);c.bezierCurveTo(x1+34,y+4,x1+34,y+h-6,x1-8,y+h);c.bezierCurveTo(x1-260,y+h-5,x0+230,y+h+5,x0+16,y+h);c.closePath();};
-  body();c.fillStyle=TI('#8a6248');c.fill();c.save();body();c.clip();c.fillStyle=TI('#6c4935');c.fillRect(x0-20,y+62,x1-x0+80,60);c.fillStyle=TI('#a57a5a');c.fillRect(x0-20,y-10,x1-x0+80,26);c.strokeStyle=TI('#4a3024');c.lineWidth=4;c.lineCap='round';for(const [a,b,l]of[[70,34,120],[240,48,150],[450,30,110],[560,56,90],[150,74,130],[360,80,160],[330,20,60]]){c.beginPath();c.moveTo(x0+a,y+b);c.quadraticCurveTo(x0+a+l*.5,y+b+7,x0+a+l,y+b-2);c.stroke();}c.restore();body();c.lineWidth=5.5;c.strokeStyle=I;c.stroke();
-  c.beginPath();c.ellipse(x0+18,y+h/2,25,h/2,0,0,7);c.fillStyle=TI('#d9b48a');c.fill();c.lineWidth=5.5;c.strokeStyle=I;c.stroke();c.lineWidth=2.6;c.strokeStyle=TI('#9a6f4c');for(const k of[.68,.38]){c.beginPath();c.ellipse(x0+18,y+h/2,25*k,h/2*k,0,0,7);c.stroke();}}
-const sitY=(at,sole,foot,s)=>0;
 const C5=20.2;
-function wait(c,t){t<C5?cam(c,1080,640,1.28):cam(c,1122,506,1.84);yard(c,t);const w=sm(t,13.0,14.7),ra=w*(.55*sin(t*47)+.35*sin(t*31));flame(c,t,1);
+function wait(c,t){t<C5?cam(c,1080,640,1.28):cam(c,1140,512,1.80);yard(c,t);const w=sm(t,13.0,14.7),ra=w*(.55*sin(t*47)+.35*sin(t*31));flame(c,t,1);
   tableGlass(c);const k=K.kettle(c,KX,KY,KS,{a:ra,lid:w*(3+3*Math.abs(sin(t*19)))});K.jet(c,t,k.spout[0],k.spout[1],w,1,-52);K.steam(c,t,k.spout[0]+8,k.spout[1]-14,.12+.88*w,{vx:26,vy:-92,s:1.05});
-  log(c);const D={x:1150,y:986,s:DS,dir:1},J={x:918,y:990,s:JS,dir:1},M={x:716,y:988,s:MS,dir:1};
+  const D={x:1156,y:986,s:DS,dir:1},J={x:934,y:992,s:JS,dir:1},M={x:734,y:984,s:MS,dir:1};      // side by side, nobody in front of anybody
   // Craig, asleep in front of them. one eye opens at the end
-  sh(c,D.x+60,D.y,70,240);sh(c,J.x+40,J.y,50,190);sh(c,M.x+40,M.y,50,190);
-  const m=A.mateP(t,{shut:1});m.y=205;m.x=-150;m.legs=stand(mate);m.legs.F.x+=26;m.legs.N.x+=70;m.armF={v:'pencil',u:14,f:44,h:40};m.armN={v:'shut',u:-4,f:-12};
+  sh(c,D.x+6,D.y-3,72,300);sh(c,J.x,J.y-2,52,200);sh(c,M.x,M.y-2,50,250);
+  const m=A.mateP(t,{shut:1});m.legs=stand(mate);m.armF={v:'pencil',u:14,f:44,h:40};m.armN={v:'shut',u:-4,f:-12};
   A.add(m,t,{chest:T(4,[[17.4,.4,7],[20.3,1.1,5]]),head:T(0,[[13.9,.5,-3],[17.45,.4,-5],[20.35,1.2,3]]),gx:T(1,[[14.0,.16,1],[15.9,.16,.85],[20.4,.9,1]]),gy:T(-.4,[[14.0,.16,-.1],[15.9,.16,-.5],[20.4,.9,-.15]])});m.lv.droop=T(0,[[16.0,.8,.25],[20.3,1,.5]])(t);
-  const j=sitJay(t,J,168);jayArms(j,t);
+  const j=jayStand(t);
   A.add(j,t,{chest:T(3,[[14.2,.6,0],[18.9,.35,-4],[20.4,1.1,2]]),head:T(5,[[14.1,.5,-2],[18.6,.3,-6],[20.45,1.2,2]]),brow:T(.2,[[14.1,.4,.4],[18.6,.2,1.3],[20.5,1,.9]]),worry:T(0,[[18.7,.3,.6]]),smile:T(.3,[[14.2,.4,.55],[18.6,.3,-.4]]),lid:T(.04,[[18.6,.15,-.05]]),gx:T(.5,[[14.0,.16,.95],[15.6,.16,.6],[18.0,.16,-.9],[19.3,.16,-.9],[20.35,.85,1]]),gy:T(.5,[[14.0,.16,-.2],[15.6,.16,.35],[18.0,.16,-.1],[20.35,.85,-.2]])});
-  const d=A.desP(t,{empty:1});d.y=338;d.x=-232;d.legs=stand(des,{f:20,n:26});d.legs.F.x+=60;d.legs.N.x+=70;d.hip=3;{const b=br(t,1,.7);d.armN={u:-8+.3*b,f:-48+b,h:-40+b,late:1};d.armF={v:'hang',u:-10+.3*b,f:-46+b,h:-38+b};}
+  const d=A.desP(t,{empty:1});d.legs=stand(des,{f:12,n:-8});{const b=br(t,1,.7);d.armN={u:-1+.3*b,f:-2+b,h:-1+b};d.armF={v:'hang',u:1+.3*b,f:2+b,h:2+b};}
   // one boot taps while he waits
   const tap=t<17.4?Math.max(0,sin((t-12.6)*6.2))*sm(t,12.6,13)*(1-sm(t,17,17.4)):0;d.legs.F.a=-9*tap;
-  d.chest=5+br(t,1,.7);A.add(d,t,{chest:T(0,[[14.3,.5,-4],[18.9,.5,-1],[20.3,1.2,3]]),head:T(-5,[[14.35,.45,2],[15.2,.5,-7],[18.75,.45,-1],[20.4,1.3,4]]),brow:T(.3,[[14.3,.3,1],[15.3,.4,.4],[18.8,.25,.7],[20.4,1,.9]]),smile:T(.8,[[14.4,.3,1],[18.9,.5,0],[20.4,.8,-.5]]),worry:T(0,[[18.9,.5,.7],[20.4,.8,1]]),lid:T(.05,[[15.1,.3,1],[18.72,.18,0]]),gx:T(.4,[[14.3,.16,1],[15.0,.16,.4],[18.72,.05,-.5],[20.35,.95,1]]),gy:T(-.7,[[14.3,.16,-.1],[15.0,.16,-.6],[18.72,.05,-.05],[20.35,.95,.05]])});
+  d.chest=1+br(t,1,.7);A.add(d,t,{chest:T(0,[[14.3,.5,-4],[18.9,.5,-1],[20.3,1.2,3]]),head:T(-5,[[14.35,.45,2],[15.2,.5,-7],[18.75,.45,-1],[20.4,1.3,4]]),brow:T(.3,[[14.3,.3,1],[15.3,.4,.4],[18.8,.25,.7],[20.4,1,.9]]),smile:T(.8,[[14.4,.3,1],[18.9,.5,0],[20.4,.8,-.5]]),worry:T(0,[[18.9,.5,.7],[20.4,.8,1]]),lid:T(.05,[[15.1,.3,1],[18.72,.18,0]]),gx:T(.4,[[14.3,.16,1],[15.0,.16,.4],[18.72,.05,-.5],[20.35,.95,1]]),gy:T(-.7,[[14.3,.16,-.1],[15.0,.16,-.6],[18.72,.05,-.05],[20.35,.95,.05]])});
   if(t>18.4){j.face.lid=.03;d.face.lid=T(1,[[18.72,.18,.05]])(t);}if(t>19.6)m.face.lid=.05;
   put(c,mate,'mate',m,M);put(c,jay,'jayden',j,J);put(c,des,'des',d,D);wombat(c,t);
   P.leaves(c,t,{x:200,y:60});}

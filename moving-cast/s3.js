@@ -93,9 +93,9 @@ function scope(c,t){cam(c,948,600,1.74);const px=px0(t),SA={x:1048,y:1010,s:SS,d
     const jolt=t>47.62?1.2*Math.exp(-(t-47.62)*9)*sin((t-47.62)*40):0;s.chest+=jolt;
     s.face.gaze=[T(.55,[[47.7,.2,.85],[48.66,.2,.8],[49.52,.12,.95],[50.02,.14,.8]])(t),T(.85,[[47.75,.2,.1],[48.66,.35,.95],[49.52,.12,.38],[50.02,.14,.9],[50.62,.2,.7]])(t)];s.face.brow=T(.1,[[47.0,.2,-.2],[47.8,.3,.3],[49.5,.2,1.1],[50.05,.4,.5],[52.5,.3,.6]])(t);s.face.worry=T(.1,[[49.5,.3,.5]])(t);s.face.smile=T(-.1,[[52.4,.4,.5]])(t);s.face.lid=Math.max(.02,blink(t,[47.72,50.6,52.35]));
     // where the hand is: on the pillar, then back to his side
-    const hw=inv('semm',SA,px+95,812),ha=40,co=[Math.cos(ha*S.R),Math.sin(ha*S.R)],w=[hw[0]-118*co[0],hw[1]-118*co[1]],arr=sm(t,46.70,46.92);
-    if(on>.985)s.armN={v:'nWash',w:[mix(w[0]-70,w[0],arr),mix(w[1]-60,w[1],arr)],h:ha+8*(1-arr)+22};
-    else{semm.set(c,z=>z,1);const f0=[...ik_(semm,s,'N','nWash',w),ha];const u=1-on;if(t<48.3)s.armN=arcN(u,f0,[103,82,80]);else ACT3(s,t,{b:br(t,2,1)});}
+    // the drawn arm of semmwash.js, whole: elbow out, flat hand against the pillar
+    {const hw=inv('semm',SA,px+99,806),arr=sm(t,46.70,46.92),{reach,one}=require('./semmacts'),q=reach(semm,s,'N','washN',[mix(hw[0]-70,hw[0],arr),mix(hw[1]-60,hw[1],arr)],[800,985]);
+      if(on>.985)s.armN=q;else if(t<48.36){const k=cl((t-47.82)/.52),o=one('N','washN',undefined,k),z=o.v?cl(1-k/.42):0;s.armN={...(o.v?{v:o.v}:{}),u:o.u+q.u*z,f:o.f+q.f*z,h:o.h+q.h*z};}else ACT3(s,t,{b:br(t,2,1)});}
     semm.armLast=true;person(c,semm,'semm',s,SA);semm.armLast=false;
     // Jayden. a quick look at the right end, then he bends down, very sure of himself, to the wrong one. one drawing all the way
     const j=jayBase(t),dn=T(0,[[48.52,.62,1,.92]])(t)-T(0,[[51.62,.6,1,.92]])(t),look=T(0,[[47.98,.22,1],[48.44,.25,0]])(t),ja={x:610,y:1033,s:JS,dir:1};

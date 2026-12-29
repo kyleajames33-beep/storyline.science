@@ -1,7 +1,7 @@
 // Semmelweis's drawn arm poses and the way from one to the next. nobody is bent into a pose here: every pose is a whole drawing, and the change happens while the arm is moving.
 //   const A=acts([[0,'hang'],[3.2,'palms',.6],[5.5,'fold',.7]]);   ... A(p,t,{b:breath,tr:tremble})   sets p.armN and p.armF. times are when the change starts, the last number how long it takes
 const {cl,mix}=require('./core'),AR=JSON.parse(require('fs').readFileSync(__dirname+'/art/semm-arms.json'));
-const SN=[301,664],SF=[652,669],G={hangN:[[238,949],[274,1179]],hangF:[[666,949],[698,1164]],openN:[[261,943],[407,970]],openF:[[679,922],[725,948]],...Object.fromEntries(Object.entries(AR).map(([k,q])=>[k,[q.E,q.W]]))};
+const SN=[301,664],SF=[652,669],G={hangN:[[238,949],[274,1179]],hangF:[[682,948],[719,1186]],openN:[[261,943],[407,970]],openF:[[679,922],[725,948]],washN:[[372,888],[690,955]],washF:[[668,880],[780,940]],...Object.fromEntries(Object.entries(AR).map(([k,q])=>[k,[q.E,q.W]]))};
 const POSE={hang:[],palms:['openN','openF'],palmN:['openN'],palmF:[,'openF'],fold:['foldN','foldF'],show:['showN','showF'],point:['showN'],away:['awayN','awayF'],rub:['rubN','rubF'],chalk:['bookN','chalkF'],chalk1:[,'chalkF'],book:['bookN'],pencil:[,'pencilF'],neck:[,'neckF'],ring:[,'pinchF']};
 const out=q=>1-(1-q)**2.6;
 function one(side,from,to,k){const S=side==='N'?SN:SF,A=from||'hang'+side,B=to||'hang'+side;if(A===B||k>=1)return{v:to,u:0,f:0,h:0};if(k<=0)return{v:from,u:0,f:0,h:0};
@@ -13,7 +13,7 @@ const CAP={neckF:[12,20],awayN:[30,28],awayF:[24,30]},cap=(v,u,f)=>CAP[v]?[Math.
 function meet(side,A,B){const id=side+A+B;if(MEET[id])return MEET[id];const S=side==='N'?SN:SF;let r=null;
   // near poses change close to how they were drawn; far ones (hand up in the air, hand hanging) may use the whole of what a drawn arm can do, for the few frames of the change
   for(const [ua0,fa0,ub0,fb0]of[[9,24,10,54],[24,40,24,54],[36,48,36,60]]){const [ua,fa]=cap(A,ua0,fa0),[ub,fb]=cap(B,ub0,fb0);let m=1e9;const hF=v=>v==='hangF';      // the far arm hanging only swings forward: backwards it would slip out of its sleeve behind the coat
-    for(let u=-ua;u<=ua;u+=3)for(let f=-fa;f<=fa;f+=4){if(hF(A)&&(u>0||f>8))continue;const p=at(S,G[A],u,f);for(let u2=-ub;u2<=ub;u2+=3)for(let f2=-fb;f2<=fb;f2+=4){if(hF(B)&&(u2>0||f2>8))continue;const q=at(S,G[B],u2,f2),g=Math.hypot(p[0]-q[0],p[1]-q[1]),d=g+Math.abs(u)*1.2+Math.abs(f)*.5+Math.abs(u2)*1.2+Math.abs(f2)*.45;if(d<m){m=d;r={a:[u,f],b:[u2,f2],gap:g};}}}if(r.gap<150)break;}return MEET[id]=r;}
+    for(let u=-ua;u<=ua;u+=3)for(let f=-fa;f<=fa;f+=4){if(hF(A)&&(u>0||f>8))continue;const p=at(S,G[A],u,f);for(let u2=-ub;u2<=ub;u2+=3)for(let f2=-fb;f2<=fb;f2+=4){if(hF(B)&&(u2>0||f2>8))continue;const q=at(S,G[B],u2,f2),g=Math.hypot(p[0]-q[0],p[1]-q[1]),d=g+Math.abs(u)*1.2+Math.abs(f)*.5+Math.abs(u2)*1.2+Math.abs(f2)*.45;if(d<m){m=d;r={a:[u,f],b:[u2,f2],gap:g};}}}if(r.gap<(/^wash/.test(A+'|'+B)||/\|wash/.test(A+'|'+B)?60:150))break;}return MEET[id]=r;}
 const V={hang:undefined};
 const acts=L=>(p,t,o={})=>{let i=L.length-1;while(i>0&&t<L[i][0])i--;const a=POSE[(L[i-1]||L[0])[1]],z=POSE[L[i][1]],k=i?cl((t-L[i][0])/(L[i][2]||.55)):1,b=o.b||0,tr=o.tr||0;
   for(const [n,j]of[['N',0],['F',1]]){const q=one(n,a[j],z[j],k),s=n==='N'?1:-1,m=q.v?1.1:.5,old=p['arm'+n]||{};p['arm'+n]={...(q.v?{v:q.v}:{}),u:(q.v?0:(o.keep?old.u||0:0))+q.u+s*b*.25,f:(q.v?0:(o.keep?old.f||0:0))+q.f+s*b*m+tr,h:(q.v?0:(o.keep?old.h||0:0))+q.h+s*b*m+tr,...(!q.v&&old.behind?{behind:true}:{})};}

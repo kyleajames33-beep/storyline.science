@@ -43,6 +43,15 @@ The body checker measures angles. It can't see a torn drawing. Every one of thes
 - **Going backwards** because the next shot has him walking away. Let him stand; cut to the walk.
 So: when a scene is finished, somebody who didn't make it goes through the whole film at one picture every 0.7 seconds, big enough to see fingers, and lists what's wrong.
 
+## What Kyle found on 30 Dec, morning (check for these first)
+- **Two right hands.** Semmelweis's far arm was a copy of the near one, so both hands faced the same way. The far hand is always the other hand, traced from its own drawing (thumb towards the body). A copied or flipped-back near arm is never used.
+- **An object cutting through a hand.** The phone was drawn over the whole hand. Fingers behind it, ball of the thumb and palm in front of it, as in the drawing (`build_jaybackd.py`).
+- **Elbows folded across the chest.** Washing was two loose hands on bent arms. Both arms are now the two drawn ones from the full figure (`semmwash.js`): elbows out, chest clear. The body leans to bring the hands to the water; the arms only rub.
+- **Legs bent into sitting.** Des, Jayden and Mate have no drawing of sitting without a chair or a rug over the knees. They stand until there is one.
+- **People drawn only down to a table's edge used without the table.** They look stuck in whatever is behind them. Give them a lower body (`men()` in `sL13.js` uses the drawn frock coat, trousers and boots) and let the feet show.
+- **Somebody walking right across somebody else.** Start the shot with him already past, or move the other person out of the way.
+- **After breathing and swaying are added, put joined hands together again** (`p.arms()` in `s5.js`), or they slide apart.
+
 ## Walking
 Use `gait.js` (`walk(...)`, then `W.dress(p,t)`): heel lands, body sinks, rises over the straight leg, the other foot passes high, heel peels off, arms swing against the legs, the coat is pushed by the knees. Measured from the drawn cycle in `public/motion-ib/semmelweis/walk`. A step is at most 0.7 of a leg and at least 0.36 s; if he has to cover more ground, start him closer or cut. Never slide anyone.
 
@@ -81,3 +90,4 @@ Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses;
 - **Mate with both arms hanging, nothing in her hands (both episodes, walking).** Her near arm hanging IS drawn, in `ep2/people/mate-glass.png` (not traced yet); only the far one is missing. Give: `ep1/crew/mate.png`. Until then: she carries her pencil (`armF`) or holds the notebook to her chest (`hug`).
 - **Lizzie picking her full jug up from the basin (Ep 2, scene 2, 80.6-82).** Give: `ep2/people/lizzie-jug.png`. Until then: we are close on Doctor Snow, and on the cut she has it in her arms.
 - **Whitehead with a pencil in his hand over his list (Ep 2, scene 2, 70.7-72.5).** Give: `ep2/people/white-list.png`. Until then: no pencil; he lifts his hand a little towards the list and lets it sink.
+- **Des, Jayden and Mate sitting side by side on a log, whole bodies, knees bent, feet flat (Ep 2, scene 14).** Give: `ep2/people/des-kettle.png`, Jayden's and Mate's full figures. Until then: they stand and wait.

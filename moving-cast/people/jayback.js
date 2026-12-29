@@ -5,8 +5,16 @@ module.exports=K=>{const {Fig,rot,sm,mix,cl}=K;const F=new Fig('jayback');F.draw
   F.part('low',(x,y)=>[x,y]);const l=p.armL||0;F.part('armL',(x,y)=>{const w=sm(y,560,700),b=body(x,y),o=body(382,560),q=rot([x,y],[382,560],l,o);return[mix(b[0],q[0],w),mix(b[1],q[1],w)];});F.part('head',hd);F.part('body',body);F.part('armR',arm);
   // the phone, rigid in his hand, and his thumb over the edge of it
   const B=F.D.body,R=[];for(let i=0;i<4;i++){const a=B[(i+3)%4],b=B[i],d=B[(i+1)%4],k=14,n=(p,q)=>{const m=Math.hypot(q[0]-p[0],q[1]-p[1]);return[p[0]+(q[0]-p[0])/m*k,p[1]+(q[1]-p[1])/m*k];},p0=n(b,a),p1=n(b,d);for(let j=0;j<=6;j++){const t=j/6;R.push([mix(mix(p0[0],b[0],t),mix(b[0],p1[0],t),t),mix(mix(p0[1],b[1],t),mix(b[1],p1[1],t),t)]);}}
-  for(const [x,y]of[[847,351],[843,378],[846,404]]){const o=[];for(let i=0;i<14;i++){const u=i/14*2*Math.PI;o.push([x+13*Math.cos(u),y+10*Math.sin(u)]);}F.poly(o,hand,'#a9623f');F.line(o.concat([o[0]]),hand,5);}
+  // four fingertips come round the left edge from behind it (build_jaybackd.py)
+  const tipF=[[[853,316],[848,317],[846,323],[848,330],[854,332]],[[854,343],[847,345],[841,351],[842,358],[847,363],[853,364]],[[850,367],[843,369],[837,376],[838,383],[843,388],[850,389]],[[847,394],[841,396],[837,402],[838,409],[843,413],[850,412]]];
+  for(const o of tipF){F.poly(o.concat([[862,o[o.length-1][1]],[862,o[0][1]]]),hand,'#a9623f');F.poly(o.map(([x,y])=>[x+2.5,y+(o[2][1]>y?2.5:-3.5)]).concat([[862,o[o.length-1][1]-4],[862,o[0][1]+3]]),hand,'#cd8454');F.line(o,hand,5);}
   F.poly(R.map(([x,y])=>[x+7,y+3]),hand,'#26272b');F.line(R.map(([x,y])=>[x+7,y+3]).concat([[R[0][0]+7,R[0][1]+3]]),hand,6);F.poly(R,hand,'#45464c');F.line(R.concat([R[0]]),hand,6);
   const q=F.D.scr,o=q.map(z=>hand(...z).map(v=>v)),P=o.map(z=>T(z));F.poly(q,hand,'#e9e6dc');if(p.photo){c.save();c.beginPath();P.forEach((z,i)=>i?c.lineTo(...z):c.moveTo(...z));c.closePath();c.clip();const w=300,g=540;c.transform((P[1][0]-P[0][0])/w,(P[1][1]-P[0][1])/w,(P[3][0]-P[0][0])/g,(P[3][1]-P[0][1])/g,P[0][0],P[0][1]);p.photo(c);c.restore();}F.line(q.concat([q[0]]),hand,3.4);
-  F.line([[902,262],[922,263]],hand,4,'#1a1512');F.within(R.map(([x,y])=>[x+3,y+1]),hand,()=>F.part('thumb',hand));
-  if(p.blink>.5){F.poly([[650,292],[668,288],[680,300],[678,322],[654,322]],hd,'#cd8454');F.line([[652,310],[664,316],[678,312]],hd,5);}return F;};return F;};
+  F.line([[902,262],[922,263]],hand,4,'#1a1512');
+  // the ball of his thumb and the palm are in front of the phone's right side: the phone lies in the hand, it does not cut through it
+  F.part('heel',arm);F.line([[922,457],[916,443],[912,424],[915,404],[914,392],[909,381],[903,371],[900.5,360],[903,352],[909,349.5],[915,353.5],[921,361],[930,370],[935,381],[941,391],[947,398],[952,403]],arm,5.5);F.line([[973,376],[975,386],[973,400],[969,421],[964,443],[959,463],[953,484],[947,500]],arm,5.5);
+
+  // his eye from the side, as drawn: white behind, dark iris in front, the lid over it
+  F.poly([[646,300],[651,289],[662,283],[671,284],[671.5,296],[671.5,312],[669,323],[658,325],[648,318]],hd,'#cd8454');
+  if(p.blink>.5)F.line([[652.5,307],[656,312.5],[662,315],[669.5,313.5]],hd,4);
+  else{F.poly([[652.8,309.5],[655.5,301.5],[659,296.5],[665.4,291.6],[668.5,296],[668.5,316],[666,320.4],[660,320.2],[655,315.5]],hd,'#f6efe2');const el=(x,y,a,b,k)=>{const o=[];for(let i=0;i<18;i++){const u=i/9*Math.PI;o.push([x+a*Math.cos(u),y+b*Math.sin(u)]);}F.poly(o,hd,k);};el(666.4,307.6,3.5,12.6,'#1f1410');el(665.6,302.4,1.3,2.1,'#ffffff');F.line([[652.6,309.5],[655,301],[659.5,294],[665,289.6],[670.3,287]],hd,3.8);}return F;};return F;};

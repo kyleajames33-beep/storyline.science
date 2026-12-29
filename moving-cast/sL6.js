@@ -54,7 +54,8 @@ function whiteP(t){const p=P('white',t),n=shot(t),b=sin(t*1.6),rd=n===5?trk(.35,
 const GX=des.G,KT=[1070,728],kF=(x,y)=>[2*GX[0]-x,y];const ketTable=c=>{RM.shade(c,KT[0]+6,KT[1]-3,50);const k=.36;des.set(c,q=>[KT[0]+(q[0]-GX[0])*k,KT[1]+(q[1]-1354)*k],k);des.kettle((x,y)=>kF(x,y));};
 const dk=des.kettle;des.flip=false;des.kettle=W=>dk.call(des,des.flip?(x,y)=>W(...kF(x,y)):W);
 const desT=AT('desl',896,1006,1),TK=40.60;
-const WD=stride(des,{from:(896-600)/.372,t1:40.47,step:215,dt:.27,air:.25,first:'F',f:14,n:-10}),kW=q=>S.inv('desl',desT,KT[0],KT[1]-(1354-GX[1])*.36-q),ko=h=>rot([GX[0]-838,GX[1]-972],[0,0],h);
+// (30 Dec, Kyle: Des right over John Snow, legs twisted) he no longer walks across Snow: on the cut he is up and past him, two easy steps from the table, and Snow stands behind the empty chair
+const WD=stride(des,{from:(896-806)/.372,t1:40.02,step:140,dt:.36,air:.30,first:'F',f:14,n:-10}),kW=q=>S.inv('desl',desT,KT[0],KT[1]-(1354-GX[1])*.36-q),ko=h=>rot([GX[0]-838,GX[1]-972],[0,0],h);
 const tF=(()=>{const p=P('desl',40.7);p.chest+=5;const a=(q,h)=>{const g=kW(q),o=ko(h);return aim(des,p,'F','kettle',[g[0]-o[0]-(q?18:0),g[1]-o[1]],h);};return arm(des,'F',[[0,'hang'],[40.06,'kettle',TK-40.08,a(0,-24)],[TK+.02,'kettle',.62,a(15,-26)]]);})();
 function taking(t){const p=P('desl',t);p.armF={v:'hang'};p.armN={u:p.armN.u,f:p.armN.f};WD.dress(p,t,{F:t<40.06});if(t>=40.06)p.armF=tF(t);p.ket={a:3*sin((t-TK)*7)*Math.exp(-(t-TK)*2)*(t>TK?1:0),off:t<TK};const u=sm(t,40.02,TK-.05);
   p.face.gaze=look([[39.0,.8,.6],[40.85,.7,.35]])(t);p.face.smile=-.1;p.face.worry=.5;p.face.brow=.1;p.head+=trk(4,[[40.7,.4,8]])(t);p.chest+=5*u;return p;}
@@ -83,7 +84,7 @@ const Z=[[950,644,1.27],[640,652,2.0],[812,640,1.55],[938,644,1.24],[742,650,1.7
 function things(c,t){RM.bottle(c,1404,727,.78);RM.tubes(c,1262,716,.62);RM.jar(c,1330,716,.8);if(!(shot(t)===6&&t>=TK))ketTable(c);}
 // the name of the pump on the plan, the same slip of paper as in scene 3
 function label(c){const m=RM.M,a=-13*S.R,q=(u,v)=>m(u,v),W_=142,u0=30,v0=80,h=25;RM.poly(c,[q(u0+2,v0+3),q(u0+W_+3,v0+3),q(u0+W_+3,v0+h+3),q(u0+2,v0+h+3)],'rgba(60,40,24,.35)');RM.line(c,[q(8,9),q(u0+10,v0+2)],'#a5342a',2.6);RM.poly(c,[q(u0,v0),q(u0+W_,v0),q(u0+W_,v0+h),q(u0,v0+h)],'#efe3c4','#3a2a1e',2);const p=q(u0+W_/2,v0+h/2+.5);c.save();c.translate(...p);c.rotate(a);c.font='17.5px FELL';c.fillStyle='#3a2a1e';c.textAlign='center';c.textBaseline='middle';c.fillText('Broad Street pump',0,0);c.restore();}
-function frame(c,t){const n=shot(t);if(n>=7){forty(c,t);c.setTransform(1,0,0,1,0,0);return;}cam(c,...Z[n]);R.back(c,t,{map:200});label(c);PE(c,'mate',mateP(t),at.mate);PE(c,'jayden',jayP(t),at.jayden);R.table(c);things(c,t);PE(c,'white',whiteP(t),at.white);chairDes(c,t);
-  if(n===6){PE(c,'snow',snowP(t),{...at.snowB,x:728,dir:1});des.flip=true;PE(c,'desl',taking(t),desT);des.flip=false;}else PE(c,'snow',snowP(t),at.snowB);
+function frame(c,t){const n=shot(t);if(n>=7){forty(c,t);c.setTransform(1,0,0,1,0,0);return;}cam(c,...Z[n]);R.back(c,t,{map:200});label(c);PE(c,'mate',mateP(t),at.mate);PE(c,'jayden',jayP(t),at.jayden);R.table(c);things(c,t);PE(c,'white',whiteP(t),at.white);if(n===6)PE(c,'snow',snowP(t),{...at.snowB,x:640,y:976,dir:1});chairDes(c,t);
+  if(n===6){des.flip=true;PE(c,'desl',taking(t),desT);des.flip=false;}else PE(c,'snow',snowP(t),at.snowB);
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);
