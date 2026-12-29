@@ -1,0 +1,6 @@
+// a neighbour woman on Mrs Lewis's drawing (art/mum.json): dark hair, russet dress, ochre shawl. She has two whole arms and claps: p.clap {x,y: where her palms meet, gap: how far apart they are}
+module.exports=K=>{const ARM=require('./tubearm'),b=require('./mum')(K),MAP={'#3a3a41':'#a05a3a','#28282d':'#7a4129','#4d4d56':'#bd7850','#77737a':'#cda652','#59565d':'#a07d38','#8a868d':'#e0c27e','#b08450':'#46322b','#7d5937':'#2f211c','#cfa170':'#634a3f'},A={W:[92,70],col:['#a05a3a','#7a4129'],skin:['#fbcbaa','#d9a086','#8a5640','#fde0c8'],k:.40,hold:44};
+return{...b,draw(S,p){if(!S.dyed){S.dyed=1;for(const n in S.D.parts)for(const q of S.D.parts[n].cols)q[0]=MAP[q[0]]||q[0];}
+ const q=p.clap||{x:760,y:790,gap:0},sk=S.arms,g=q.gap;S.arms=function(k,f){if(f)return;const s=this.body(...(k==='N'?[540,664]:[812,668])),c=this.body(q.x,q.y);if(k==='F')ARM(this,{...A,s,to:[c[0]+14+g,c[1]-4],el:[s[0]+66,Math.max(s[1],c[1])+96],n:'flat',ang:-112+g*.35,flip:true});else ARM(this,{...A,s,to:[c[0]-14-g,c[1]+4],el:[s[0]-20,Math.max(s[1],c[1])+130],n:'flat',ang:-62-g*.35});};
+ // the near arm in front of the shawl, the far one behind her hands
+ const pt=S.part,an=p.armN;p.armN={...(an||{}),late:true};b.draw.call(this,S,p);S.arms=sk;p.armN=an;}};};

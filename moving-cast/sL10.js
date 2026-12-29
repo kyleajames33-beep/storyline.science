@@ -82,7 +82,7 @@ function frame(c,t){const n=shot(t);if(n===7){page(c,t);c.setTransform(1,0,0,1,0
   for(const k of['mate','jayden','desl'])if(out(k))PE(c,k,AP[k],A[k]);
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
 // ---------------------------------------------------------------- "And?": the winter's count, in his own notebook (Whitehead 1855: 80 of the 137 who drank fell ill, 20 of the 299 who didn't)
-const INS={at:10.95,d:5.8},BOOK=require('./lbook')();
+const INS={at:10.95,d:6.8},BOOK=require('./lbook')();
 // his result: 497 asked (his 1855 report). 137 drank it, 80 fell ill; 299 didn't, 20 fell ill; the other 61 he couldn't place
 const PY=226,PEN=[[.62,-440,-156],[1.02,-64,-156],[1.08,-64,-156],[1.32,64,-156],[1.36,64,-156],[1.74,440,-156],[2.02,-338,PY-34],[2.38,-172,PY+30],[2.60,186,PY-34],[2.90,322,PY+30]];
 function tally(c,t){frame(c,INS.at-.001);c.setTransform(1,0,0,1,0,0);c.fillStyle='rgba(20,16,24,.34)';c.fillRect(0,0,1920,1080);const u1=sm(t,.62,1.02),u2=sm(t,1.36,1.74),go=sm(t,3.02,3.5),w1=sm(t,2.02,2.38),w2=sm(t,2.60,2.90);

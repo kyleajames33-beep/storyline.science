@@ -37,18 +37,18 @@ function whiteC(t){const p=whiteFace(P('white',t),t),n=shot(t);const g=n===2?go(
 // with his list: number forty
 const pencil=on=>{white.onTop=on>.01?(B,p)=>{const h=B.arm.N.hand;B.line([[470,1168],[446,1196+0]],h,11);B.line([[474,1120],[468,1212]],h,13);B.line([[474,1122],[468,1208]],h,7,'#d9a441');B.poly([[464,1204],[472,1205],[466,1224]],h,'#2b2622');}:null;};
 // n 9: he is already facing Jayden, but his eyes are still on her. n 12: kind to Lizzie, then to the doctor, then he watches her in, and last he looks at the boy
-const wG8=look([[62.2,.95,.1],[63.7,.9,.35],[70.9,.6,.8],[71.7,.9,.35]]),wG9=look([[72.5,-.9,.2],[73.2,.95,.1],[74.5,.95,.2],[75.9,.3,.8],[77.3,.95,.2]]),wG10=look([[77.9,.95,.1],[80.7,.95,.0],[81.7,.95,.2],[85.3,.95,.4],[86.42,.95,-.08],[87.62,.95,.35],[88.75,.95,.0],[90.95,-.5,.65]]);
+const wG8=look([[62.2,.95,.1],[63.7,.9,.35],[70.9,.6,.8],[71.7,.9,.35]]),wG9=look([[72.5,.9,.1],[73.2,.95,.1],[74.5,.95,.2],[75.9,.3,.8],[77.3,.95,.2]]),wG10=look([[77.9,.95,.1],[80.7,.95,.0],[81.7,.95,.2],[85.3,.95,.4],[86.42,.95,-.08],[87.62,.95,.35],[88.75,.95,.0],[90.95,-.5,.65]]);
 function whiteD(t){const p=whiteFace(P('white',t),t),n=shot(t),b=sin(t*1.6);p.armF={v:'list',u:.6*b+T(0,[[64.0,.5,10],[69.6,.6,26],[73.0,.6,20],[85.3,.02,14]])(t),f:b+T(0,[[64.0,.5,16],[69.6,.6,40],[73,.6,30],[85.3,.02,88]])(t),h:b+T(0,[[64.0,.5,14],[69.6,.6,40],[73,.6,30],[85.3,.02,48]])(t)};
   const pn=T(0,[[70.75,.42,1,.9],[71.75,.7,0]])(t);if(pn>.002)p.armN={u:p.armN.u-46*pn,f:p.armN.f-96*pn,h:-84*pn};
   // a mild hand to the doctor: no need for that
   const ok=T(0,[[86.42,.42,1,.85],[87.72,.55,0]])(t);p.armN={u:(p.armN.u||0)-68*ok+7*sm(t,87.9,88.3),f:(p.armN.f||0)-92*ok,h:(p.armN.h||0)-112*ok};
   p.head+=T(0,[[63.9,.35,-4],[65.6,.4,2],[66.6,.35,4],[69.7,.6,9],[72.8,.4,2],[74.6,.4,6],[76.3,.5,9],[78,.5,3],[85.3,.02,5],[86.6,.35,-2],[88.05,.4,3],[89.1,.5,-4],[91.2,.5,6]])(t);p.chest+=T(0,[[63.9,.5,4],[66.7,.5,-3],[69.7,.6,4],[74.5,.5,-1],[85.3,.02,4],[86.45,.4,7],[87.8,.6,1]])(t);p.sh+=T(0,[[66.6,.3,7],[69.6,.9,-7],[74.4,.4,5],[76.6,.8,-6]])(t);
-  p.face.gaze=(n===8?wG8:n===9?wG9:wG10)(t);p.face.lid=Math.max(p.face.lid,T(.05,[[69.6,.6,.3],[73,.4,.1],[75.7,.5,.32],[78,.4,.05]])(t));return p;}
+  if(n===9){p.back=1;p.head=-p.head+2;p.chest=p.chest*.3-3;}p.face.gaze=(n===8?wG8:n===9?wG9:wG10)(t);p.face.lid=Math.max(p.face.lid,T(.05,[[69.6,.6,.3],[73,.4,.1],[75.7,.5,.32],[78,.4,.05]])(t));return p;}
 // ---------------------------------------------------------------- Jayden
 function jayP(t){const p=P('jayden',t);p.face.brow=T(.2,[[2.0,.4,.5],[5.4,.4,.3],[7.9,.2,1],[10.8,.4,.3],[14.4,.3,.9],[16.4,.4,.3],[23.2,.3,.9],[27.8,.3,1.1],[31.3,.2,.2],[36.7,.3,.6],[40.4,.3,.2],[42.95,.35,1.15],[44.6,.3,.4],[49.3,.3,.9],[52.3,.25,1.2],[56.2,.3,.7],[66.7,.3,.9],[72.5,.3,.6],[85,.3,.8],[87.8,.25,1.2],[90.8,.4,.3]])(t);p.face.worry=T(.1,[[24.8,.4,.6],[27.8,.3,.8],[31.4,.3,1.2],[36.7,.4,.4],[43.0,.4,1],[56.2,.3,1],[58.0,.4,.6],[66.7,.4,1.2],[85,.3,1],[90.8,.4,1.3]])(t);p.face.smile=T(.15,[[10.9,.3,.45],[14.3,.4,.05],[22.6,.3,.35],[24.7,.4,-.2],[31.3,.3,-.5],[36.6,.3,.1],[41.6,.3,.3],[43,.4,-.3],[66.7,.4,-.5]])(t);
   p.head+=T(0,[[2.1,.5,-3],[7.9,.25,-5],[10.7,.4,2],[14.4,.3,-4],[16.3,.5,2],[23.5,.4,7],[25,.5,0],[27.8,.3,-5],[30.9,.5,2],[33.3,.4,-2],[35.6,.4,5],[36.6,.3,-4],[38.6,.35,3],[40.3,.4,-2],[41.6,.3,3],[42.95,.5,6],[44.4,.4,-3],[46.6,.4,2],[49.4,.35,-4],[52.35,.25,-7],[54.2,.5,0],[56.3,.35,5],[58.2,.5,1],[66.6,.4,4],[72.55,.35,-4],[74.4,.5,1],[76.35,.5,9],[78.6,.5,0],[87.8,.25,-5],[91.4,.5,6]])(t);
   p.chest+=T(0,[[14.4,.4,4],[16.4,.5,0],[27.8,.35,5],[31.2,.4,-3],[36.6,.35,5],[40.2,.5,0],[44.5,.4,5],[47.8,.5,1],[49.4,.4,5],[51.3,.5,1],[52.3,.25,-6],[54.5,.6,1],[56.3,.4,5],[58.3,.5,0],[61.5,.45,5],[72.5,.4,5],[74.6,.5,0],[76.45,.6,-3],[78.6,.5,0],[87.6,.3,9],[91.0,.6,0]])(t);
-  const k=T(0,[[36.7,.3,1.1,.8],[38.7,.3,.5,.8],[39.6,.4,0],[44.6,.35,1.1,.8],[47.5,.5,.2],[49.4,.4,0],[72.5,.35,.8,.8],[74.3,.5,0]])(t);p.armF={u:mix(40,12,k),f:mix(94,30,k),h:mix(98,20,k)};p.armN={u:p.armN.u-6*k,f:-6-16*k,h:-4};
+  const k=T(0,[[36.7,.3,1.1,.8],[38.7,.3,.5,.8],[39.6,.4,0],[44.6,.35,1.1,.8],[47.5,.5,.2],[49.4,.4,0],[72.5,.35,.8,.8],[74.3,.5,0]])(t);p.armF=shot(t)===9?{u:mix(40,58,k),f:mix(94,28,k),h:mix(98,14,k)}:{u:mix(40,12,k),f:mix(94,30,k),h:mix(98,20,k)};p.armN={u:p.armN.u-6*k,f:-6-16*k,h:-4};
   if(t>87.8&&t<89.0)p.face.lid=.02;const r=T(0,[[87.68,.34,1,.85],[90.75,.8,0]])(t);if(r>0)p.armF={u:mix(p.armF.u,-14,r),f:mix(p.armF.f,-2,r),h:mix(p.armF.h,-12,r)};return p;}
 const jG={0:[[0,.95,-.15],[3.3,-.3,.3],[4.3,.3,.7],[4.9,.95,.4],[5.7,.95,.2]],1:[[6.1,-.9,.15],[7.2,.95,-.1]],2:[[10.5,.95,-.05],[10.8,-.9,0],[12.0,.95,-.1],[20.9,-.95,-.1],[22.4,.95,-.1],[23.4,-.9,.8],[24.5,.95,-.1]],3:[[24.7,.95,-.1],[31.7,.2,.6]],4:[[31.8,.9,-.2],[33.2,-.8,0],[35.0,.9,-.2]],5:[[36.6,.95,-.1],[41.7,.95,-.1],[42.4,.3,-.7]],6:[[42.7,-.6,-.1],[43.25,.95,-.05],[47.9,.95,-.1]],7:[[52.3,.95,-.1],[55.0,.95,.0],[61.35,.95,.35]],8:[[62.2,.95,-.05],[66.5,.95,.15],[70.8,.6,.1],[71.9,.95,.2]],9:[[72.5,.95,.35],[73.7,.95,-.1],[76.15,.35,.95]],10:[[78,.95,.05]],11:[[82.6,.95,.05]],12:[[85.3,.95,.05]],13:[[87.8,.95,.0],[89.3,.95,-.15],[91.3,.5,.7]]};
 const jGz=Object.fromEntries(Object.entries(jG).map(([k,v])=>[k,look(v)]));
@@ -69,9 +69,30 @@ function desP(t){const p=P('desl',t),s=sip(t),a=aim(t),h=held(t),q=sag(t);p.armF
   des.hatOff=false;const ha=hatA(t),hb=hatB(t);if(ha>.001){const R=[165,545],W0=[198,680];des.pose(p);const g0=des.head(...HG),hh=mix(4,14,hb),tgt=[g0[0]-8*hb,g0[1]-44*hb],o=rot([R[0]-W0[0],R[1]-W0[1]],[0,0],hh),wt=[tgt[0]-o[0],tgt[1]-o[1]],rest=[304,1118];p.hat=-8*hb;p.haty=-44*hb;p.hatx=-6*hb;p.armN={v:ha>.4?'upN':'armN',late:1,w:[mix(rest[0],wt[0],ha)-70*sin(Math.PI*ha),mix(rest[1],wt[1],ha)],h:ha>.4?hh:-40*ha,bend:1};}
   return p;}
 // ---------------------------------------------------------------- Doctor Snow
+// a head turned over the shoulder: only the head is the other way round. Hands, paper, coat and feet stay where they were across the cut
+const lookBack=(B,ax,nk)=>{const pose=B.pose,part=B.part;B.part=function(n,W){if(n==='neck'&&(this.p||{}).back){if(!nk)return;const h=this.head,b=this.body,I=(x,y)=>[x,y],e=nk.e.map(([k,x,y])=>k==='h'?h(x,y):b(x,y));const md=[(e[0][0]+e[1][0])/2-nk.in,(e[0][1]+e[1][1])/2];this.poly([e[0],md,...e.slice(1)],I,nk.col);this.line([e[0],md,e[1]],I,nk.lw);return;}part.call(this,n,W);if(n==='face'&&(this.p||{}).back&&!nk){const h=this.head;this.line([[586,436],[600,462],[618,486],[640,504]],h,9);}};
+ B.pose=function(p){pose.call(this,p);if(p.back){const h=this.head,b=this.body,[n0,n1]=this.J.neckY;this.head=(x,y)=>h(2*ax-x,y);this.neck=(x,y)=>{const w=sm(y,n0,n1),a=b(x,y),e=h(x-(this===snow?22:16),y);return[mix(a[0],e[0],w),mix(a[1],e[1],w)];};}return this;};};
+lookBack(white,694);lookBack(snow,700,{e:[['h',632,428],['b',742,574],['b',640,610],['h',745,530]],col:'#d59070',lw:9,in:8});
+// his notebook lives in his coat pocket. noBook: it is in his hand, so the pocket is flat. put: 0..1 the pencil hand takes it down and into the pocket
+const PK={x0:533,x1:641,y0:1013,y1:1096},BKP=[[545,1018],[560,1020],[630,1056],[636,1062],[624,1096],[612,1097],[538,1078],[534,1072]];
+{const arms=snow.arms;snow.arms=function(k,front){if(k==='N'&&!front){const p=this.p||{},b=this.body;if(p.noBook){this.poly([[PK.x0,PK.y0],[PK.x1,PK.y0],[PK.x1,PK.y1],[PK.x0,PK.y1]],b,'#4c5f6d');this.line([[540,1086],[575,1097],[632,1104]],b,5);}
+  if(p.stub||p.stubbed){const I=(x,y)=>[x,y],[A,B]=p.stub||STUB.map(q=>b(...q)),l=Math.hypot(B[0]-A[0],B[1]-A[1]),e=[B[0]+(B[0]-A[0])/l*4,B[1]+(B[1]-A[1])/l*4];this.line([A,e],I,22);this.line([A,B],I,13,'#ad7d52');}
+  const q=p.put;if(q&&q.book){this.within(q.clip?NOTCH:ALL,b,()=>this.within(BKP,q.book,()=>this.part('coatN',q.book)));}
+  if(q&&q.clip){this.within(NOTCH,b,()=>arms.call(this,k,front));return;}}
+  return arms.call(this,k,front);};}
+const ALL=[[-900,-900],[2500,-900],[2500,2600],[-900,2600]],NOTCH=[[-900,-900],[2500,-900],[2500,2600],[672,2600],[672,1106],[632,1104],[575,1097],[500,1080],[500,2600],[-900,2600]];
 const reach=(p,g)=>g>.02?S.gest(snow,'F',g,'palm',[70,46,34]):p.armF;
+const STUB=[[572,1024],[582,968]];const PUT={up:80.62,over:80.98,sw:81.04,in:81.28,out:81.40,end:81.92};
+function pocket(p,t){const a=sm(t,PUT.up-.06,PUT.over),d=sm(t,PUT.over,PUT.in),o=sm(t,PUT.out,PUT.out+.24),e=sm(t,PUT.out+.18,PUT.end),P0=[664,985],P1=[560,935],P2=[548,1012],P3=[516,930],P4=[446,1190];
+  const M=(A,B_,u)=>[mix(A[0],B_[0],u),mix(A[1],B_[1],u)];snow.pose({...p,armN:{}});const b=(q)=>snow.body(...q);let w=M(P0,P1,a);w=M(w,P2,d);if(t<PUT.sw){p.armN={v:'note',w:b(w),h:mix(12,84,a)+p.chest,bend:1};}else if(t<PUT.out){p.armN={w:b(w),h:4-10*d+p.chest,bend:1};}
+  else{const q=M(M(P2,P3,o),P4,e);p.armN={w:b(q),h:mix(mix(4,-10,o),0,e)+p.chest,bend:1};}
+  const clip=t>PUT.over-.02&&t<PUT.out+.26;let book=null;
+  if(t<PUT.in+.02){snow.pose(t<PUT.sw?p:{...p,armN:{v:'note',w:b(P1),h:84+p.chest,bend:1}});const H=snow.arm.N.hand,bd=snow.body,sh=mix(1.9,1,sm(t,PUT.up-.1,PUT.up+.1)),held=(x,y)=>{const u=(x-586)*1.25*sh,v=(y-1056)*1.25,g=-78*S.R;return H(800+u*cos(g)-v*sin(g),950+u*sin(g)+v*cos(g));};book=(x,y)=>{const A=held(x,y),B=bd(x,y),u=sm(t,PUT.over,PUT.in);return[mix(A[0],B[0],u),mix(A[1],B[1],u)];};}
+  // the pencil goes in beside the book: out of his fingers and down behind it
+  if(t>=PUT.sw){const u=sm(t,PUT.sw-.04,PUT.in);snow.pose({...p,armN:{v:'note',w:b(P1),h:84+p.chest,bend:1}});const H=snow.arm.N.hand,A=[H(800,915),H(705,803)],B=STUB.map(q=>snow.body(...q));p.stub=[M(A[0],B[0],u),M(A[1],B[1],u)];}
+  p.put={clip,book};}
 function snowP(t){const p=P('snow',t),n=shot(t);p.face.brow=T(.1,[[52.4,.3,.7],[54.6,.4,.2],[57.7,.3,.5],[59.7,.4,.8],[80.4,.3,.6],[81.92,.2,1],[84.5,.4,.6],[90.9,.5,.3]])(t);p.face.worry=T(.2,[[59.7,.4,.7],[78,.3,.2],[81.95,.25,1.15]])(t);p.face.smile=T(-.28,[[80.4,.2,.12],[81.88,.16,-.55]])(t);
-  if(n===6){go('snow',p,t,{t0:50.62,from:760,dt:.27,step:330,lean:8});p.face.gaze=[.95,.1];return p;}
+  if(t<70)p.noBook=1;if(n===6){go('snow',p,t,{t0:50.62,from:760,dt:.27,step:330,lean:8});p.face.gaze=[.95,.1];return p;}
   if(n===7){const near=T(0,[[54.95,.35,1,.9],[57.15,.5,0]])(t),eye=T(0,[[55.3,.28,-1,.85],[55.95,.28,1,.85],[56.7,.4,0]])(t);p.chest+=T(9,[[54.2,.5,4],[55.0,.4,12],[57.3,.5,3],[58.7,.5,1],[59.9,.4,4]])(t);p.hip+=4*near;p.head+=T(4,[[55.1,.4,3],[57.3,.5,-1],[58.6,.4,9],[59.75,.35,-3]])(t)+7*eye;p.x+=16*eye*near;
     p.face.gaze=look([[52.3,.95,.05],[53.9,.8,.3],[55.2,.75,-.05],[55.95,.98,-.05],[56.7,.8,.4],[57.6,.95,.0],[58.6,.5,.95],[59.65,.95,-.05],[61.4,.95,.0]])(t);
     if(t<57.6){if(near>.02){const m=S.inv('snow',{...SA},...wristOfDes(t)),w0=[846,1150];const u=near;p.armF={v:u>.35?'palm':'armF',w:[mix(w0[0],m[0]-104,u),mix(w0[1],m[1]+62,u)],h:mix(60,4,u)};}}
@@ -79,13 +100,17 @@ function snowP(t){const p=P('snow',t),n=shot(t);p.face.brow=T(.1,[[52.4,.3,.7],[
     return p;}
   // by the pump: he is writing down what he sees. He looks up and asks, nearly smiling. Then he knows: eyes to the jug, head, the pencil drops away, and half a step
   const dn=T(0,[[82.02,.36,1,.9]])(t),bk=T(0,[[82.12,.5,1,.9]])(t),wr=t>78.75&&t<80.15?1:0,z=wr*sin(t*31)*(.6+.4*sin(t*9)),ln=n===11?T(.35,[[82.5,.36,1,.85],[83.8,.45,.35],[84.25,.45,.04]])(t):n===10?.35*sm(t,82.12,82.6):0;
-  // the notebook goes down to his pocket, and after the cut the empty hand comes up, open, towards the jug. It sinks again before she walks on
-  p.armF=n===10?{v:'book',u:.6*sin(t*1.5)+16*bk,f:58*bk,h:40*bk}:reach(p,n===11?T(.35,[[82.56,.4,1.06,.85],[83.86,.42,0]])(t):T(0,[[85.75,.42,.72,.85],[86.72,.5,0]])(t));p.armN={v:'note',u:.8*sin(t*1.4)+5*dn+z*.7,f:sin(t*1.4)+81*dn+z*2.4,h:sin(t*1.4)+68*dn+z*4};
+  // he stops writing, shuts the notebook, and while he asks he puts it and the pencil away in his coat pocket. Both hands are empty before the cut, and stay so
+  const kF=T(1,[[80.36,.42,0,.9]])(t),open=n===10&&kF>.4;void dn;void bk;
+  p.armF=open?{v:'book',u:.6*sin(t*1.5)+14*(1-kF),f:30*(1-kF)}:n===10?{u:-10*kF/.4,f:-40*kF/.4}:reach(p,n===11?T(.35,[[82.56,.4,1.06,.85],[83.86,.42,0]])(t):0);
+  p.armN={u:.8*sin(t*1.4),f:1.4*sin(t*1.4)};
+  if(n===10&&t<81.98){p.noBook=t<PUT.in+.02;if(open)p.armN={v:'note',u:.8*sin(t*1.4)+z*.7+6*(1-kF),f:sin(t*1.4)+z*2.4+10*(1-kF),h:sin(t*1.4)+z*4+10*(1-kF)};else pocket(p,t);}else p.stubbed=1;
   p.head+=T(4,[[78.8,.4,10],[80.2,.35,0],[82.0,.35,9],[82.9,.4,3],[84.0,.5,-1],[84.9,.45,8]])(t);p.chest+=T(3,[[80.3,.4,6],[82.05,.35,4]])(t)+(n===11?19:12)*ln;p.hip+=(n===11?8:4)*ln;
   if(t>81.7&&t<83.7)p.face.lid=t>82.92&&t<83.02?.6:.02;
-  if(n<12){halfStep(snow,p,t,82.08,.34,134);p.y=Math.max(p.y,(n===11?64:40)*ln);p.face.gaze=sG10(t);return p;}
-  // he has turned to keep her in sight. The vicar's hand stops him; then he can only watch
-  p.legs.F.x+=44;const up=T(0,[[85.95,.35,1,.85],[86.72,.45,-.25],[87.75,.5,.25]])(t);p.chest=2+.5*sin(t*1.6)+8*up;p.hip=2*up;p.x=8*up;p.y=8+6*up;p.head=T(6,[[86.55,.35,-2],[88.1,.4,4],[89.25,.5,-2],[91.35,.6,9]])(t)+.5*sin(t*.7);p.sh+=T(0,[[86.0,.3,8],[86.8,.5,0],[90.75,.6,-9]])(t);p.face.lid=Math.max(p.face.lid,T(0,[[91.2,.5,.3]])(t));p.face.gaze=sG12(t);return p;}
+  halfStep(snow,p,t,82.08,.34,134);p.y=Math.max(p.y,(n===10?40:64)*ln);p.face.gaze=(n<12?sG10:sG12)(t);if(n<12)return p;
+  // he has not moved, only his head has come round after her. His near hand starts out to her; the vicar's hand stops him, and then he can only watch
+  p.back=1;const up=T(0,[[85.75,.38,1,.85],[86.72,.5,0]])(t),aw=T(0,[[86.0,.3,8],[86.8,.5,0],[90.75,.6,-9]])(t);p.armN={u:p.armN.u+15*up,f:p.armN.f+40*up,h:p.armN.f+18*up};
+  p.chest=5+.5*sin(t*1.6)-9*up;p.hip=1-2*up;p.x-=6*up;p.head=T(-6,[[86.55,.35,2],[88.1,.4,-4],[89.25,.5,2],[91.35,.6,-9]])(t)+.5*sin(t*.7);p.sh+=aw;p.face.lid=Math.max(p.face.lid,T(0,[[91.2,.5,.3]])(t));return p;}
 const sG10=look([[62,.9,.5],[78,.9,.5],[78.75,.5,.95],[80.2,.95,.2],[81.86,.75,.95],[82.7,.95,.55],[83.3,.8,.9],[83.95,.95,.65],[84.85,.5,.95],[85.2,-.3,.95]]),sG12=look([[85.3,.9,.7],[86.3,.95,-.02],[87.5,.9,.6],[88.45,.95,.3],[89.2,.95,.0],[91.1,.6,.75]]);
 // one step with planted feet: the front foot goes out and lands, the weight follows, the back foot stays where it is and only its heel comes up. dx in her or his own units
 function halfStep(B,p,t,t0,d,dx){const J=B.J,Q=J.legs,u=cl((t-t0)/d),e=u*u*(3-2*u),w=sm(t,t0+d*.2,t0+d*1.35);if(u<=0)return;const F=p.legs.F,N=p.legs.N,an=Q.N.ank,o=[an[0]-Q.F.ank[0],an[1]-Q.F.ank[1]],h=15*w,k=rot(an,[J.toe[0]+o[0],J.toe[1]+o[1]],h);
@@ -134,9 +159,9 @@ function lizRound(c,t){const p=lizFace(P('liz',t),t),got=t>=82.12,at=wk(p,t,RND,
     if(held){const T_=this.T,z=this.s;if(got)jugAt(c,...J_);else jugStands(c,t);this.set(c,T_,z);c.save();const e=[[856,560],[852,784],[884,850],[890,905],[880,1200],[1300,1200],[1300,560]].map(([x,y])=>[J_[0]-(x-743)*LS_,J_[1]+(y-1064)*LS_]);c.beginPath();e.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.clip();lizArm(this,'F',this.far,true);c.restore();}lizArm(this,'N',this.near);};PE(c,'liz',p,at);liz.arms=sk;}
 // holding it with both arms. She stops when he speaks, looks up at him, and goes home all the same
 function lizHeld(c,t){liz.tw=null;const p=lizFace(P('liz',t),t);p.hold='jug';p.jug={full:1};p.armN={v:'jug',u:sin(t*1.5),f:sin(t*1.5)};const at=wk(p,t,FUL,FUL);
-  p.head+=T(4,[[82.9,.3,-6],[84.05,.35,5],[85.7,.35,-5],[86.6,.4,3],[87.42,.35,-6]])(t);p.face.gaze=look([[82.5,.9,.7],[82.85,.95,-.45],[84.0,.8,.75],[84.9,.95,.1],[85.55,.95,-.35],[86.75,.75,.8],[87.36,.55,-.85]])(t);
+  p.head+=T(4,[[82.9,.3,-6],[84.05,.35,5],[85.7,.35,-5],[86.5,.35,3],[87.0,.35,-6]])(t);p.face.gaze=look([[82.5,.9,.7],[82.85,.95,-.45],[84.0,.8,.75],[84.9,.95,.1],[85.55,.95,-.35],[86.6,.75,.8],[86.92,.55,-.85]])(t);
   // she turns: eyes, head, then shoulders go round to the door. The near boot is planted, the other comes up on its toe for the step, and she leans back from the weight of the jug
-  const hd=sm(t,87.34,87.70),sh=sm(t,87.50,87.84),ft=sm(t,87.56,87.86);liz.tw=[27*hd,20*sh];p.hip+=3*sh;p.chest-=9*sh;p.head+=5*hd;p.x-=16*sh;p.ob=[10*sh,-8*sh];p.tilt=-5*sh;p.skirt=(p.skirt||0)-.45*sh;p.braid=(p.braid||0)+9*hd-5*sh;p.legs.F={...p.legs.F,x:p.legs.F.x+20*ft,y:p.legs.F.y-52*ft,a:26*sm(ft,0,.5)-20*sm(ft,.5,1)};
+  const hd=sm(t,86.96,87.34),sh=sm(t,87.12,87.58),ft=sm(t,87.44,87.80);liz.tw=[48*hd,40*sh];p.hip+=3*sh;p.chest-=9*sh;p.head+=5*hd;p.x-=16*sh;p.ob=[10*sh,-8*sh];p.tilt=-5*sh;p.skirt=(p.skirt||0)-.45*sh;p.braid=(p.braid||0)+9*hd-5*sh;p.legs.F={...p.legs.F,x:p.legs.F.x+20*ft,y:p.legs.F.y-52*ft,a:26*sm(ft,0,.5)-20*sm(ft,.5,1)};
   return[p,at];}
 // one drawing, but her face, collar and apron go round on her: what is drawn on the front slides towards the edge she is turning to, the outline stays where it is
 {const wr=(cx,R_,deg)=>x=>{const u=(x-cx)/R_;if(u<=-1||u>=1||!deg)return x;return x+R_*(sin(Math.min(Math.PI/2,Math.asin(u)+deg*S.R))-u)*sm(u,-1,-.35);};
@@ -171,13 +196,13 @@ const SHOT=[
  (c,t)=>{M(c,t,X.mate,1);D(c,t,X.desl,1);J(c,t,X.jayden,1);PE(c,'snow',snowP(t),SA);},
  // just the vicar and Lizzie at the door; Jayden comes up beside him when he hears
  (c,t)=>{PE(c,'white',whiteD(t),AT('white',1880,PV+10,1));if(t>=62.74){const [p,at]=lizP(t);PE(c,'liz',p,at);}if(t>67.6){const p=jayP(t);go('jayden',p,t,{t0:68.1,from:520,dt:.42});{const sw=9*sin((t-68.1)*Math.PI/.42)*(1-sm(t,69.9,70.5));p.armF={u:40-sw,f:94-sw,h:98-sw};p.armN={u:sw,f:-4+sw,h:-4+sw};}PE(c,'jayden',p,AT('jayden',1640,PV,1));}},
- (c,t)=>{const [p,at]=lizP(t);if(t<74)PE(c,'liz',p,at);D(c,t,1372,1);J(c,t,1632,1);PE(c,'white',whiteD(t),AT('white',1996,PV+10,-1));},
- (c,t)=>{D(c,t,1376,1);J(c,t,1630,1);PE(c,'white',whiteD(t),AT('white',1868,PV+10,1));PE(c,'snow',snowP(t),AT('snow',2360,PV+2,1));if(t<80.62){jugStands(c,t);lizPump(c,t);}else lizRound(c,t);},
+ (c,t)=>{const [p,at]=lizP(t);if(t<74)PE(c,'liz',p,at);D(c,t,1372,1);J(c,t,1632,1);PE(c,'white',whiteD(t),AT('white',1880,PV+10,1));},
+ (c,t)=>{D(c,t,1376,1);J(c,t,1630,1);PE(c,'white',whiteD(t),AT('white',1880,PV+10,1));PE(c,'snow',snowP(t),AT('snow',2360,PV+2,1));if(t<80.62){jugStands(c,t);lizPump(c,t);}else lizRound(c,t);},
  (c,t)=>{PE(c,'snow',snowP(t),AT('snow',2360,PV+2,1));const [p,at]=lizHeld(c,t);PE(c,'liz',p,at);},
  // Jayden stands in front of the vicar, so his hand is seen; both men have her between them and the door
  (c,t)=>{D(c,t,1376,1);last(c,t,()=>{const [p,at]=lizHeld(c,t);PE(c,'liz',p,at);});},
  (c,t)=>last(c,t,()=>{if(t<INN){const [p,at]=lizUp(t);PE(c,'lizback',p,at);}})];
-function last(c,t,lizzie){PE(c,'white',whiteD(t),AT('white',1878,PV+10,1));PE(c,'snow',snowP(t),AT('snow',2462,PV+2,-1));lizzie();
+function last(c,t,lizzie){PE(c,'white',whiteD(t),AT('white',1880,PV+10,1));PE(c,'snow',snowP(t),AT('snow',2360,PV+2,1));lizzie();
   const p=jayP(t);p.face.gaze=jGz[shot(t)](t);go('jayden',p,t,{t0:87.5,from:132,dt:.27,step:205,keepF:1,lean:5});PE(c,'jayden',p,AT('jayden',1742,1592,1));}
 const INN=90.14;
 function frame(c,t){const n=shot(t);cam(c,...CAM[n]);if(n===4){}pencil(n===8?T(0,[[70.75,.3,1],[72.3,.3,0]])(t):0);

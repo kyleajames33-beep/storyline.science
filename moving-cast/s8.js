@@ -7,10 +7,11 @@ const DS=.372,SS=.343,JS=.322,AS=.337,MS=.325,C=[6.9,12.75,17.55,26.55,35.55,40.
 const YEAR=[['Apr',57],['May',36],['June',6],['July',3],['Aug',5],['Sept',12],['Oct',11],['Nov',11],['Dec',8],['Jan',10],['Feb',2],['Mar',null]],CW=700/12,COL=i=>660+CW*(i+.5);
 // the sum he is doing on the plaster: the ones before
 const SUM=['39','38','32','16','10','6','11','57','36'],WT=[-9,1.30,3.90,8.95,10.45,11.95,17.2,18.8,20.4];      // 39 is there already, 38 and 32 while Jayden goes along the board
+const SXR=568,SY0=310,DY=32.4;      // the sum: its right-hand edge, the first line, and how far down each next one is. all nine stay on the pale plaster, clear of the bare brick
 const NW=s=>s.length*17.5,WD=.66,prog=(t,i)=>cl((t-WT[i])/WD);
-function sum(c,t){c.save();c.font='28px HW';c.fillStyle='#2a221f';c.textAlign='right';SUM.forEach((s,i)=>{const a=prog(t,i);if(a<=0)return;c.save();c.beginPath();c.rect(500,280+i*37,a>=1?120:584-NW(s)-4-500+(NW(s)+6)*a,44);c.clip();c.fillText(s,584,312+i*37);c.restore();});c.restore();}
+function sum(c,t){c.save();c.font='28px HW';c.fillStyle='#2a221f';c.textAlign='right';SUM.forEach((s,i)=>{const a=prog(t,i);if(a<=0)return;c.save();c.beginPath();c.rect(500,SY0-32+i*DY,a>=1?120:SXR-NW(s)-4-500+(NW(s)+6)*a,44);c.clip();c.fillText(s,SXR,SY0+i*DY);c.restore();});c.restore();}
 // where the point of the pencil is: on the stroke it is making, then back to the start of the next line, so that the hand is off what he has just written
-const tipT=t=>{let i=-1;for(let k=0;k<WT.length;k++)if(t>=WT[k]-.34)i=k;if(i<0)i=0;const n=i,s=SUM[n],x0=584-NW(s)-3,yb=302+n*37,a=prog(t,n),on=a>0&&a<1;const pen=[x0+(NW(s)+5)*a,yb+(on?8.5*sin(a*Math.PI*2*(s.length>1?3:1.6)):0)];const pre=[548,302+(n-1)*37+45],go=sm(t,WT[i]-.30,WT[i]-.02),off=sm(t,WT[i]+WD+.04,WT[i]+WD+.34);return[mix(mix(pre[0],pen[0],go),548,off),mix(mix(pre[1],pen[1],go),yb+45,off),on];};
+const tipT=t=>{let i=-1;for(let k=0;k<WT.length;k++)if(t>=WT[k]-.34)i=k;if(i<0)i=0;const n=i,s=SUM[n],x0=SXR-NW(s)-3,yb=SY0-10+n*DY,a=prog(t,n),on=a>0&&a<1;const pen=[x0+(NW(s)+5)*a,yb+(on?8.5*sin(a*Math.PI*2*(s.length>1?3:1.6)):0)];const pre=[(SXR-36),SY0-10+(n-1)*DY+DY+8],go=sm(t,WT[i]-.30,WT[i]-.02),off=sm(t,WT[i]+WD+.04,WT[i]+WD+.34);return[mix(mix(pre[0],pen[0],go),(SXR-36),off),mix(mix(pre[1],pen[1],go),yb+DY+8,off),on];};
 const writing=t=>WT.reduce((m,q)=>Math.max(m,sm(t,q-.12,q)*(1-sm(t,q+.62,q+.8))),0);
 function wall(c,t,people,o={}){F.B.layer(c,'room',t);F.board(c,{months:YEAR,upto:12,names:true});F.sign(c,'Door One: mothers who died');sum(c,t);people();F.motes(c,t,14,420,1580);}
 // where everybody is on this side of the room, in every shot: the doctor at the left end, at his sum; Jayden where March is; Des by the other door
