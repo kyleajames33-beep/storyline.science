@@ -26,18 +26,21 @@ class W:
     def save(s):
         z=s.x+s.w;assert np.abs(z).max()<.97,s.k;sf.write(D+f'pre{s.k}.wav',z,SR,subtype='PCM_16');a=np.nonzero(np.abs(s.w).max(1)>1e-9)[0];f=lambda q:20*np.log10(np.sqrt(np.mean(q**2))+1e-9)
         print(s.k,'touched',round(a[0]/SR,2),'to',round(a[-1]/SR,2),'peak',round(np.abs(z).max(),2),'| bed there',round(f(s.x[a[0]:a[-1]]),1),'new',round(f(s.w[a[0]:a[-1]]),1))
-# 2: Lizzie down the steps with her empty jug, then up them with it full; light boots, a long way from us
+# 2: Whitehead down off the step and along the pavement; Lizzie down the steps with her empty jug, then up them with it full; light boots, a long way from us
 w=W('L2')
+for i,t in enumerate((9.94,10.32,10.64)):w.boot(t,.034,.92,1200,-.35)
+for i in range(6):w.boot(10.94+.29*i,.026+.003*i,.92,1200,-.35+.04*i)
 for i,t in enumerate((62.96,63.34,63.76,64.14)):w.boot(t,.034,1.15,1700,-.15)
 for i,t in enumerate((87.72,88.24,88.56,89.04,89.40,89.82,90.00,90.22)):w.boot(t,.034 if t<89.9 else .020,1.12,1600,-.1)
 w.save()
-# 8: she and her father up the same steps; hers light, his heavy
+# 8: his knees go, she takes his weight, and they go up the same steps; hers light, his heavy and dragging
 w=W('L8')
-for t in(20.12,20.50,20.80,21.12):w.boot(t,.024,1.15,1600,-.08)
-for t in(19.74,20.26,20.58,20.98,21.16,21.36):w.boot(t,.044 if t<21.1 else .028,.84,1000,.06)
+for t in(17.64,18.02,18.27,18.62,18.84,19.38,19.70,20.28,20.64,20.95,21.24):w.boot(t,.026,1.15,1600,-.08)
+for t,g in((17.84,.036),(18.12,.040),(18.42,.066),(19.56,.048),(19.90,.048),(20.02,.046),(20.76,.050),(21.16,.044),(21.46,.026)):w.boot(t,g,.84,1000,.04)
+w.cloth(18.40,.30,.018);w.cloth(18.86,.34,.030,220,1500);w.boot(18.95,.030,.7,480)
 w.save()
 # 5: Mr Eley's door, three steps in
-w=W('L5');w.clip(mono(F1+'dooropen.mp3'),0,.9,42.16,.045,hi=2600,at=0,fo=.3)
+w=W('L5');w.cloth(42.27,.10,.020,300,1800);w.clip(mono(F1+'dooropen.mp3'),0,.9,42.27,.045,hi=2600,at=0,fo=.3)
 for t in(42.56,42.79,43.0):w.boot(t,.04,.88,1100)
 w.save()
 # 6: the mug on the floorboards, the rug coming off, Des across the room
@@ -45,15 +48,16 @@ w=W('L6');w.clip(MG,.08,.5,30.62,.085,hi=4200,pan=-.15);w.cloth(38.34,.62,.022,p
 for i,t in enumerate((38.95,39.39,39.66,39.93,40.20,40.47)):w.boot(t,(.03,.06,.06,.065,.055,.035)[i],.86,1100,-.12+.03*i)
 w.save()
 # 10: the notebook shut, pushed away; the other book pulled over (the page sound is already there)
-w=W('L10');w.boot(37.21,.075,.8,700);w.clip(PA,.02,.30,37.02,.035,hi=3000,at=0,fo=.15);w.cloth(37.24,.23,.026,300,1500);w.cloth(37.48,.24,.030,300,1500);w.save()
-# 12: Whitehead to the kerb and down; Snow off the basin, and down beside him
+w=W('L10');w.boot(38.01,.075,.8,700);w.clip(PA,.02,.30,37.82,.035,hi=3000,at=0,fo=.15);w.cloth(38.04,.23,.026,300,1500);w.cloth(38.28,.24,.030,300,1500)
+for a,b in((.62,1.02),(1.36,1.74),(2.02,2.20),(2.21,2.38),(2.60,2.90)):w.cloth(10.95+a,b-a,.011,1700,5200)   # his pencil on the page
+w.save()
+# 12: Whitehead goes down on to the kerb; Snow off the basin, and down beside him
 w=W('L12')
-for i,t in enumerate((33.46,33.72,33.96)):w.boot(t,.045,.85,1100,.05)
-w.cloth(33.95,.45,.022,pan=.05);w.boot(34.40,.05,.7,520,.05);w.cloth(34.42,.40,.018)
-for t in(37.32,37.62):w.boot(t,.036,.95,1300,.1)
-w.cloth(39.3,.8,.020,pan=.1);w.boot(40.12,.04,.72,520,.1);w.save()
+w.cloth(33.55,.45,.018,pan=.05);w.boot(34.02,.050,.85,1100,.05);w.cloth(34.02,.12,.014);w.boot(34.12,.050,.7,520,.05);w.boot(34.31,.040,.85,1100,.05);w.cloth(34.31,.40,.018)
+for t in(37.36,37.62):w.boot(t,.036,.95,1300,.1)
+w.cloth(39.40,.45,.016,pan=.1);w.boot(39.86,.044,.95,1200,.1);w.boot(39.94,.040,.72,520,.1);w.boot(40.10,.034,.95,1200,.1);w.cloth(40.10,.34,.016,pan=.1);w.save()
 # 14: lid off, pour, lid on. The old pour started while the lid was still going, so it moves to where the water is
-w=W('L14');m=M.Mix('L14');m.X[:]=0;a,b=m.beat('Des goes to say');m.add(F1+'pour.mp3',.2,1.4,a+1.6,-34,.06,.3);n=min(len(w.x),len(m.X));o=np.zeros_like(w.x);o[:n]=m.X[:n];i,j=int((a+1.6)*SR),int((a+2.65)*SR);f=lambda q:round(20*np.log10(np.sqrt(np.mean(q**2))+1e-9),1)
+w=W('L14');w.clip(MG,.08,.5,6.58,.028,hi=5200,pan=-.05);w.clip(MG,.08,.5,12.18,.040,hi=5600,pan=.1);m=M.Mix('L14');m.X[:]=0;a,b=m.beat('Des goes to say');m.add(F1+'pour.mp3',.2,1.4,a+1.6,-34,.06,.3);n=min(len(w.x),len(m.X));o=np.zeros_like(w.x);o[:n]=m.X[:n];i,j=int((a+1.6)*SR),int((a+2.65)*SR);f=lambda q:round(20*np.log10(np.sqrt(np.mean(q**2))+1e-9),1)
 print('L14 old pour at',round(a+1.6,2),f(w.x[i:j]),'->',f((w.x-o)[i:j]),'bed before',f(w.x[int(10*SR):int(10.5*SR)]));w.x=w.x-o
-m.X[:]=0;m.add(F1+'pour.mp3',.24,.98,10.94,-32,.05,.28);o=np.zeros_like(w.x);o[:n]=m.X[:n];w.w+=o
+m.X[:]=0;m.add(F1+'pour.mp3',.24,.80,10.94,-32,.05,.20);o=np.zeros_like(w.x);o[:n]=m.X[:n];w.w+=o
 w.clip(CL,.40,.75,10.66,.034,lo=900,hi=7000,rate=1.55,pan=.1);w.clip(CL,.40,.85,11.60,.062,lo=700,hi=6500,rate=1.45,pan=.1);w.save()

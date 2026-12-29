@@ -17,6 +17,9 @@ function carter(c,t){const x=xc(t);if(x<200||x-1000*WS>CAM[shot(t)][0]+1300)retu
   const X=x/WS,legs={};for(const k of['F','N']){const Q=J.legs[k],jj=k==='F'?{ank:Q.ank,toe:J.toe,heel:J.heel}:{ank:Q.ank,toe:B.toeN,heel:B.heelN},off=k==='F'?-90:158,z=S.foot(jj,f[k][0],f[k][1],t,{air:DT*.86});legs[k]={x:z.x-X+off,y:z.y+(k==='N'?4:0),a:z.a,air:z.air};}
   const h=t/DT*Math.PI,p={x:0,y:9-9*cos(2*h-.5),legs,chest:1.5*sin(2*h),head:2+1.6*sin(2*h+.7),armN:{},armF:{u:-16*sin(h),f:-14*sin(h-.4)-6},coat:-.5+.45*sin(2*h-.6),lid:S.blink(t,[3.6,5.2,7.1])};
   c.fillStyle=ST.shade;c.beginPath();c.ellipse(x-560*WS,1790,330*WS+60,26,0,0,7);c.fill();c.beginPath();c.ellipse(x+30,1786,150,18,0,0,7);c.fill();B.go(c,p,{x,y:1784,s:WS},x/(191*WS),{shake:.7*sin(t*23)*Math.max(0,sin(t*5.1))+.4*sin(t*31)});}
+const climb=require('./people/climb');
+// down off the doorstep, one boot at a time, and away along the street. after the cut he comes in from the side
+const OFF={start:{x:478,y:1318},steps:[['F',9.66,9.94,548,1391],['N',10.05,10.32,636,1496],['F',10.40,10.64,736,1546]]};
 // ---------------------------------------------------------------- the Reverend
 const SF=[842,640],hanky=(w,b=0)=>({late:w>.5?1:0,...dirs(white,'F',w>.5?'hanky':'low',mix(88,57,w)+b,mix(-8,-112,w)+b,mix(-20,-130,w)+b)});
 const wLip=t=>V.lip('white',t)[0];
@@ -25,7 +28,7 @@ function whiteB(t){const p=whiteFace(P('white',t),t);                           
   const kn=[6.60,7.15].reduce((m,k)=>m+Math.exp(-(((t-k)/.045)**2)),0),kk=1-sm(t,7.26,7.5);
   if(kk>0)p.armF={v:'knock',u:-4+4*kn+10*(1-kk),f:-9+13*kn+44*(1-kk),h:-9+15*kn+44*(1-kk)};else{const w=T(0,[[7.36,.3,1,.9],[7.72,.24,0,.9],[10.05,.3,1,.9]])(t);p.armF=hanky(w,-4*wLip(t));}
   p.head+=T(-2,[[7.15,.3,-6],[7.55,.3,3],[7.8,.3,-5],[9.2,.4,-1],[9.9,.4,2]])(t);p.chest+=T(3,[[7.2,.3,-1],[7.75,.35,7],[9.9,.5,2]])(t);p.armN={u:T(0,[[7.8,.35,22,.8],[9.6,.5,2]])(t),f:T(0,[[7.8,.35,-34,.8],[9.6,.5,-4]])(t)};p.face.gaze=look([[6.2,.3,-.3],[7.15,.2,-.8],[7.55,.95,.1]])(t);p.sh+=T(0,[[7.75,.25,10],[9.6,.5,0]])(t);return p;}
-function whiteC(t){const p=whiteFace(P('white',t),t),n=shot(t);const g=n===2?go('white',p,t,{t0:10.20,from:430,dt:.30,step:250,keepF:1,lean:7}):{on:0};
+function whiteC(t){const p=whiteFace(P('white',t),t),n=shot(t);const g=n===2?go('white',p,t,{t0:10.36,from:585,dt:.29,step:250,keepF:1,lean:7}):{on:0};
   // the hanky comes down when he talks and goes back up when he remembers the air
   const w=T(1,[[12.75,.3,0,.9],[14.35,.3,1,.9],[15.8,.3,0,.9],[20.8,.3,1,.9],[22.3,.3,0,.9],[29.4,.4,.42,.9],[31.1,.3,0,.9],[36.4,.3,1,.9],[40.15,.28,0,.9],[41.55,.3,1,.9]])(t);p.armF=hanky(w,1.2*sin(t*1.7)-5*wLip(t));
   const a=T(0,[[16.0,.4,1,.8],[19.2,.4,1.8,.8],[20.6,.5,0],[40.3,.3,.7],[41.6,.4,0]])(t);if(g.on<.05)p.armN={u:p.armN.u-16*a,f:p.armN.f-44*a,h:-30*a};
@@ -98,12 +101,12 @@ const sc=y=>mix(LS_,.262,cl((1500-y)/254)),wk=(p,t,K,o={})=>{const q={air:.27,li
   const hy=smoothY(hips,t,.0125);
   const a=L.path('liz',p,t,q),m=Math.min(1,a.on);p.y=Math.max(p.y,(hy-a.at.y)/a.at.s);p.skirt=.35*sin(t*6)*m;p.braid=5*sin(t*6-.7)*m;return a.at;};
 // down the steps: the leading boot goes down in front of her, lands, and takes her weight
-const climb=require('./people/climb'),DOWN={start:{x:2134,y:1246},steps:[['F',62.66,62.96,2140,1306],['N',63.02,63.34,2162,1391],['F',63.42,63.76,2192,1500],['N',63.86,64.14,2200,1506]]};
+const DOWN={start:{x:2134,y:1246},steps:[['F',62.66,62.96,2140,1306],['N',63.02,63.34,2162,1391],['F',63.42,63.76,2192,1500],['N',63.86,64.14,2200,1506]]};
 const onSteps=(n,p,t,Q,s)=>{const q=climb(t,Q),at=AT(n,q.x,q.y,-1,s(q.y));climb.legs(p,q,at,L.get(n).J);return[at,q];};
 const GO={F:[[72.2,2200,1506],[72.95,2290,1524],[73.55,2440,1545],[74.15,2590,1560]],N:[[72.3,2200,1506],[73.25,2365,1535],[73.85,2515,1552]]};
 const RND={F:[[70,3129,1566],[80.92,3035,1582],[81.4,2890,1602],[81.88,2822,1606]],N:[[70,3150,1566],[81.16,2962,1594],[81.64,2838,1606]]};
 // with the jug full: small careful steps, past the basin, a stop when he speaks, on past him, a stop for the vicar, and up the steps bringing her feet together on each one
-const FUL={F:[[82,2822,1606],[82.88,2758,1612],[83.45,2700,1620],[84.55,2510,1618],[85.11,2346,1608],[85.7,2190,1590]],N:[[82,2838,1606],[83.15,2728,1616],[83.72,2704,1620],[84.27,2598,1620],[84.83,2424,1614],[85.4,2268,1600],[86.02,2196,1590],[87.72,2180,1580]]};
+const FUL={F:[[82,2822,1606],[82.88,2758,1612],[83.45,2700,1620],[84.55,2510,1618],[85.11,2346,1608],[85.7,2190,1590]],N:[[82,2838,1606],[83.15,2728,1616],[83.72,2704,1620],[84.27,2598,1620],[84.83,2424,1614],[85.4,2268,1600],[86.02,2196,1590],[87.34,2190,1586]]};
 function lizP(t){const p=lizFace(P('liz',t),t),k=(t>69?0:1);p.hold='jug';p.jug={full:0};p.armN={v:'jug',u:sin(t*1.5),f:sin(t*1.5)};const at=shot(t)===9?wk(p,t,GO,{...GO,dir:1}):onSteps('liz',p,t,DOWN,sc)[0];if(shot(t)===8){const w=sm(t,62.6,62.8)*(1-sm(t,64.0,64.2));p.skirt=.3*sin(t*7.5)*w;p.braid=4*sin(t*7.5-.7)*w;p.chest+=3*w;}
   p.head+=T(4,[[62.8,.4,8],[63.9,.3,-5],[66.45,.4,5],[68.6,.5,8],[70.6,.4,2],[71.55,.4,-3],[72.5,.02,6]])(t);p.face.gaze=look([[62.2,.6,.6],[62.75,.7,.9],[63.7,.95,-.35],[66.6,.5,.7],[67.6,.9,-.3],[68.9,.4,.85],[70.4,.95,-.3],[71.35,-.9,.15],[72.5,.8,.5]])(t);p.face.lid=Math.max(p.face.lid,T(0,[[68.8,.4,.35],[70.4,.3,0]])(t));return[p,at];}
 function lizPump(c,t){                                                                    // hauling on a handle nearly as tall as she is
@@ -130,9 +133,15 @@ function lizRound(c,t){const p=lizFace(P('liz',t),t),got=t>=82.12,at=wk(p,t,RND,
   p.armF={over:1};p.armN={late:1};const held=t>81.62;if(!held)jugStands(c,t);const sk=liz.arms;liz.arms=function(k,f){if(f)return;if(k==='F'){lizArm(this,'F',this.far);return;}
     if(held){const T_=this.T,z=this.s;if(got)jugAt(c,...J_);else jugStands(c,t);this.set(c,T_,z);c.save();const e=[[856,560],[852,784],[884,850],[890,905],[880,1200],[1300,1200],[1300,560]].map(([x,y])=>[J_[0]-(x-743)*LS_,J_[1]+(y-1064)*LS_]);c.beginPath();e.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.clip();lizArm(this,'F',this.far,true);c.restore();}lizArm(this,'N',this.near);};PE(c,'liz',p,at);liz.arms=sk;}
 // holding it with both arms. She stops when he speaks, looks up at him, and goes home all the same
-function lizHeld(c,t){const p=lizFace(P('liz',t),t);p.hold='jug';p.jug={full:1};p.armN={v:'jug',u:sin(t*1.5),f:sin(t*1.5)};const at=wk(p,t,FUL,FUL);
+function lizHeld(c,t){liz.tw=null;const p=lizFace(P('liz',t),t);p.hold='jug';p.jug={full:1};p.armN={v:'jug',u:sin(t*1.5),f:sin(t*1.5)};const at=wk(p,t,FUL,FUL);
   p.head+=T(4,[[82.9,.3,-6],[84.05,.35,5],[85.7,.35,-5],[86.6,.4,3],[87.42,.35,-6]])(t);p.face.gaze=look([[82.5,.9,.7],[82.85,.95,-.45],[84.0,.8,.75],[84.9,.95,.1],[85.55,.95,-.35],[86.75,.75,.8],[87.36,.55,-.85]])(t);
+  // she turns: eyes, head, then shoulders go round to the door. The near boot is planted, the other comes up on its toe for the step, and she leans back from the weight of the jug
+  const hd=sm(t,87.34,87.70),sh=sm(t,87.50,87.84),ft=sm(t,87.56,87.86);liz.tw=[27*hd,20*sh];p.hip+=3*sh;p.chest-=9*sh;p.head+=5*hd;p.x-=16*sh;p.ob=[10*sh,-8*sh];p.tilt=-5*sh;p.skirt=(p.skirt||0)-.45*sh;p.braid=(p.braid||0)+9*hd-5*sh;p.legs.F={...p.legs.F,x:p.legs.F.x+20*ft,y:p.legs.F.y-52*ft,a:26*sm(ft,0,.5)-20*sm(ft,.5,1)};
   return[p,at];}
+// one drawing, but her face, collar and apron go round on her: what is drawn on the front slides towards the edge she is turning to, the outline stays where it is
+{const wr=(cx,R_,deg)=>x=>{const u=(x-cx)/R_;if(u<=-1||u>=1||!deg)return x;return x+R_*(sin(Math.min(Math.PI/2,Math.asin(u)+deg*S.R))-u)*sm(u,-1,-.35);};
+ const pose=liz.pose,part=liz.part;liz.pose=function(p){pose.call(this,p);if(this.tw&&this.tw[0]>.01){const h=this.head,f=wr(690,162,this.tw[0]);this.head=(x,y)=>h(f(x),y);}return this;};
+ liz.part=function(n,W){if(this.tw&&this.tw[1]>.01&&(n==='bodice'||n==='neck'||n==='skirt')){const f=n==='skirt'?wr(680,250,this.tw[1]*.8):wr(669,160,this.tw[1]);return part.call(this,n,(x,y)=>W(f(x),y));}return part.call(this,n,W);};}
 // away from us, up the steps and in (people/lizback.js). Each boot is put down and stays, she rises over it, the other comes up beside it. She stops when Jayden speaks. Inside, her heel sends the door shut
 Object.assign(L.CAST,{lizback:{sole:1588,mid:625,s:.311,f:0,n:0,ny:6,step:230}});const lizb=L.get('lizback');
 const UP={start:{x:2190,y:1590},steps:[['F',87.44,87.72,2186,1496],['N',87.98,88.24,2182,1496],['F',88.30,88.56,2174,1391],['N',88.80,89.04,2170,1391],['F',89.16,89.40,2160,1306],['N',89.60,89.82,2154,1306],['F',89.78,90.00,2146,1246],['N',90.02,90.22,2140,1238]],rise:.36},scB=y=>mix(.311,.283,cl((1500-y)/254));
@@ -153,7 +162,7 @@ const SLAM=90.82;                                                               
 const DR=t=>t<90?T(0,[[62.25,.62,1,.98]])(t):1-Math.pow(cl((t-KICK)/(SLAM-KICK)),1.7);
 const SHOT=[
  (c,t)=>{M(c,t,X.mate,1);D(c,t,X.desl,-1);J(c,t,X.jayden,1);carter(c,t);},
- (c,t)=>{const p=whiteB(t),dn=go('white',p,t,{t0:99,from:1,dt:.3});void dn;c.fillStyle=ST.shade;PE(c,'white',p,AT('white',478,1318,1));M(c,t,X.mate,-1);D(c,t,X.desl,-1);J(c,t,X.jayden,-1);carter(c,t);},
+ (c,t)=>{const p=whiteB(t),q=climb(t,OFF),at=AT('white',q.x,q.y,1);if(t>9.5){climb.legs(p,q,at,white.J);const w=sm(t,9.62,9.8);p.chest+=5*w;p.head+=5*w*(1-sm(t,10.3,10.5));p.coat=-.5*sin((t-9.66)*Math.PI/.4)*w;p.armN={u:(p.armN.u||0)+14*sin((t-9.66)*Math.PI/.4)*w,f:(p.armN.f||0)-8*w};}PE(c,'white',p,at);M(c,t,X.mate,-1);D(c,t,X.desl,-1);J(c,t,X.jayden,-1);carter(c,t);},
  (c,t)=>{M(c,t,X.mate,-1);D(c,t,X.desl,-1);J(c,t,X.jayden,-1);W(c,t,X.white,1);},
  (c,t)=>{M(c,t,X.mate,-1);J(c,t,X.jayden,-1);W(c,t,X.white,1);},
  (c,t)=>{M(c,t,X.mate,-1);D(c,t,X.desl,-1);J(c,t,X.jayden,-1);W(c,t,X.white,1);},

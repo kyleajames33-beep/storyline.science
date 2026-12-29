@@ -1,3 +1,5 @@
 // the Reverend Whitehead sitting, hands on his knees: masters/ep2/people/white-sit.png below the neck, the head from people/white.js (same drawing size). p.scarf as before. his feet and seat never move
 module.exports=K=>require('./sitter.js')(K,'white',{art:'whitesit',J:{hip:[620,1120],hipN:[640,1200],hipF:[900,1180],knee:[960,1200],ank:[920,1600],legs:{N:{hip:[640,1200],knee:[680,1240],ank:[680,1640],toes:0},F:{hip:[900,1180],knee:[960,1200],ank:[920,1600],toes:0}},SN:[470,640],SF:[852,640]},
-  N:{E:[412,930],W:[602,1084],ew:44},F:{E:[902,880],W:[952,1022],ew:40},fill:'#28282d'});
+  N:{E:[412,930],W:[602,1084],ew:44},F:{E:[902,880],W:[952,1022],ew:40},fill:'#28282d',cuff:[[618,1002],[634,1006],[650,1040],[668,1052],[694,1058],[716,1072],[730,1096],[722,1104],[698,1100],[664,1078],[640,1056],[620,1022]],cuffCol:'#37373d',
+  // how he looks part of the way down (sitter.js, p.go): the two bones of each leg, width and boot size when he is seated, and where the coat ends up
+  down:{N:{L:[186,390],w:1.18,s:1.2},F:{L:[250,392],w:1.16,s:1.13},bands:1,tuck:[430,357,.6,62],coat:{x0:430,x1:745,x2:880,y0:1010,y1:1395,near:(x,y)=>{const v=Math.max(0,Math.min(1,(y-1080)/315));const r=(x-400)/365;return[380+60*v+r*(150-40*v),y+30*v-45*v*(1-r)];},far:(x,y)=>[730+(x-717)*.85,1090+(y-1080)*.12]}}});

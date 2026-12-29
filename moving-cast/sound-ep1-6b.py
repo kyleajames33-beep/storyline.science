@@ -26,6 +26,8 @@ def boot(t,gn,k,p=.86,pan=0,lp=1300):
     s0=int(((.27,.59,.92,1.29,1.64)[k%5]-.035)*SR);y=j[s0:s0+int(.24*SR)].copy();y[:500]*=np.linspace(0,1,500);y[-4800:]*=np.linspace(1,0,4800)**1.5;y=resample_poly(y,100,int(100*p));y=sosfilt(butter(2,[55,lp],'bp',fs=SR,output='sos'),y);c=int(np.argmax(np.abs(y)>.35*np.abs(y).max()));y*=gn/np.abs(y).max();i=int(t*SR)-c;W[i:i+len(y)]+=y[:,None]*np.array([1-max(0,pan),1+min(0,pan)])
 for k,(t,gn) in enumerate(((2.0,.085),(2.34,.12),(2.68,.13),(3.06,.075))):boot(t,gn,k,pan=.2-.12*k)
 for k,t in enumerate((8.64,8.79,8.94,9.10,9.25,9.40)):boot(t,.030 if k%2 else .038,k+1,.95,-.25+.05*k,1200)
+# the old nurse hurries in from the right and stops by him (new footfalls, third round)
+for k,(t,gn) in enumerate(((5.18,.020),(5.39,.034),(5.60,.040),(5.81,.046),(6.02,.050),(6.23,.050),(6.45,.042),(6.70,.026))):boot(t,gn,k+2,1.02,.42-.05*k,1300)
 hit('stool-b',.07,.34,9.42,.20,5200,-.05);hit('stool-a',0,.17,9.48,.045,3800,-.05);hit('stool-b',1.73,2.0,9.70,.27,5200,.0)
 hit('boot-b',.43,.72,10.04,.21,4600);hit('boot-b',.89,1.2,10.60,.12,3600,.03)
 y=base+W[:len(x)];z=x.copy();a=np.nonzero(np.abs(y-x).max(1)>1e-9)[0];z[a[0]:a[-1]+1]=y[a[0]:a[-1]+1];assert np.abs(z).max()<.97

@@ -1,6 +1,9 @@
 // the office and its other wall: list, board, lamp, window, dust
 const S=require('./stage'),{Place}=require('./place');const {cl,mix,sm,sin,cos}=S;const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath(__dirname+'/art/homemade-apple.ttf','HW');for(const w of[400,700])GlobalFonts.registerFromPath(__dirname+`/art/kalam-latin-${w}-normal.ttf`,'KA');
-const O=new Place('office'),B=new Place('boardwall');const INK='#2a211b',RED='#8c2f26';
+const O=new Place('office'),B=new Place('boardwall');
+// the painted floor below the board has a mirror seam in the middle (a pale little post standing on the stones): lay plain stones over it
+{const F_=(q)=>{const f=new Float32Array(q.length*4);q.forEach(([x,y],i)=>{f[i*4]=x;f[i*4+1]=y;f[i*4+3]=0;});return f;},ln=(q,w)=>F_([...q.map(([x,y],i)=>[x,y-w*(i%2?.5:.42)]),...q.slice().reverse().map(([x,y],i)=>[x,y+w*(i%2?.4:.55)])]);
+B.L.room.push(['#908678',[F_([[979,922],[1041,922],[1043,1084],[977,1084]])]],['#7f766b',[F_([[983,1012],[1006,1010],[1019,1017],[983,1018]]),F_([[1024,950],[1041,949],[1040,956],[1027,955]])]],['#1f1713',[ln([[966,949.5],[984,948.6],[999,949.8],[1021,948.8],[1052,949.4]],1.7),ln([[960,1017],[985,1018.6],[1003,1017.4],[1026,1018.4],[1062,1017.2]],1.9),ln([[1013,1018],[1010,1034],[1007,1051],[1003,1084]],1.6),ln([[994,949],[990,962],[988,970]],1.3)]]);}const INK='#2a211b',RED='#8c2f26';
 const poly=(c,P,f)=>{c.fillStyle=f;c.beginPath();P.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fill();};
 const LIST=['Food','Crowding','Bad air','Lying on their backs','The bell'];
 // lines of the list with their red strokes. o: tiny 0..1 = how much of the last line is written

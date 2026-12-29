@@ -82,11 +82,11 @@ function frame(c,t){const n=shot(t);if(n===7){page(c,t);c.setTransform(1,0,0,1,0
   for(const k of['mate','jayden','desl'])if(out(k))PE(c,k,AP[k],A[k]);
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
 // ---------------------------------------------------------------- "And?": the winter's count, in his own notebook (Whitehead 1855: 80 of the 137 who drank fell ill, 20 of the 299 who didn't)
-const INS={at:10.95,d:5.0},BOOK=require('./lbook')();
+const INS={at:10.95,d:5.8},BOOK=require('./lbook')();
 // his result: 497 asked (his 1855 report). 137 drank it, 80 fell ill; 299 didn't, 20 fell ill; the other 61 he couldn't place
-const PY=226,PEN=[[.62,-440,-156],[1.02,-64,-156],[1.12,-64,-156],[1.56,64,-156],[1.62,64,-156],[2.02,440,-156],[2.36,-338,PY-34],[2.74,-172,PY+30],[3.02,186,PY-34],[3.34,322,PY+30]];
-function tally(c,t){frame(c,INS.at-.001);c.setTransform(1,0,0,1,0,0);c.fillStyle='rgba(20,16,24,.34)';c.fillRect(0,0,1920,1080);const u1=sm(t,.62,1.02),u2=sm(t,1.62,2.02),go=sm(t,3.5,4.1),w1=sm(t,2.36,2.74),w2=sm(t,3.02,3.34);
-  let p=[PEN[0][1],PEN[0][2]],up=10;for(let i=0;i<PEN.length-1;i++){const [a,x,y]=PEN[i],[b,X,Y]=PEN[i+1];if(t>=a){const u=sm(t,a,b);const on=[0,4,6,8].includes(i);p=[mix(x,X,u),mix(y,Y,u)+(i>5&&on?14*sin(u*Math.PI*5):0)];up=on?0:10+22*sin(Math.PI*u);}}if(t>3.34)up=10;
+const PY=226,PEN=[[.62,-440,-156],[1.02,-64,-156],[1.08,-64,-156],[1.32,64,-156],[1.36,64,-156],[1.74,440,-156],[2.02,-338,PY-34],[2.38,-172,PY+30],[2.60,186,PY-34],[2.90,322,PY+30]];
+function tally(c,t){frame(c,INS.at-.001);c.setTransform(1,0,0,1,0,0);c.fillStyle='rgba(20,16,24,.34)';c.fillRect(0,0,1920,1080);const u1=sm(t,.62,1.02),u2=sm(t,1.36,1.74),go=sm(t,3.02,3.5),w1=sm(t,2.02,2.38),w2=sm(t,2.60,2.90);
+  let p=[PEN[0][1],PEN[0][2]],up=10;for(let i=0;i<PEN.length-1;i++){const [a,x,y]=PEN[i],[b,X,Y]=PEN[i+1];if(t>=a){const u=sm(t,a,b);const on=[0,4,6,8].includes(i);p=[mix(x,X,u),mix(y,Y,u)+(i>5&&on?14*sin(u*Math.PI*5):0)];up=on?0:10+22*sin(Math.PI*u);}}if(t>2.90)up=10;
   BOOK.draw(c,{x:960,y:mix(690,556,sm(t,0,.26))+3*sin(t*1.7),k:1.36,a:mix(1.5,-1,sm(t,0,.26))+.3*sin(t*1.7)},{drank:[],didnt:[],extra:c=>{const G=(x0,n,ill)=>{for(let i=0;i<n;i++){const x=x0+(i%21)*21.6+((i*37)%5-2)*.6,y=-118+Math.floor(i/21)*18.6+((i*53)%5-2)*.5;c.lineCap='round';c.beginPath();if(i<ill){c.strokeStyle='#b23a2a';c.lineWidth=3.8;c.moveTo(x-6,y-6);c.lineTo(x+6,y+6);c.moveTo(x+6,y-6);c.lineTo(x-6,y+6);}else{c.strokeStyle='#a79c84';c.lineWidth=2.6;c.moveTo(x-5,y+1);c.lineTo(x-2,y+5);c.lineTo(x+6,y-5);}c.stroke();}};
     G(-468,137,80);G(36,299,20);c.fillStyle='#33302f';c.font='700 56px KA';c.textAlign='center';c.textBaseline='middle';c.fillText('80 of 137 fell ill',-252,-190);c.fillText('20 of 299 fell ill',252,-190);
     const big=(s,x,w,u,col)=>{if(u<=0)return;c.save();c.beginPath();c.rect(x-w/2,PY-70,w*u,140);c.clip();c.font='700 122px KA';c.fillStyle=col;c.fillText(s,x,PY);c.restore();};big('58%',-252,260,w1,'#b23a2a');big('7%',252,220,w2,'#33302f');

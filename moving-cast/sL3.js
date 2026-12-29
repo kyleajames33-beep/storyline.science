@@ -14,11 +14,11 @@ const ST_=[.45,1.47,2.49,3.51,4.53,5.30,5.64],LEN=i=>i<5?.32:.24;
 {const B=RM.BARS;[B[6],B[7]]=[B[7],B[6]];}      // his last stroke goes right under one that is there already: the same front door, and he can reach it
 const LATER=5.93,GROUPS=[[5.93,30],[6.08,56],[6.20,84],[6.32,112],[6.44,RM.BARS.length]];
 const drawn=t=>{let n=0;ST_.forEach((q,i)=>{n+=cl((t-q)/LEN(i));});return n;},after=t=>GROUPS.reduce((m,[a,n])=>t>=a?n:m,7);
-const TIP=[819,937];                                   // the point of the pencil in the drawing
+const TIP=[830,948];                                   // the point of the pencil in the drawing
 const nib=(()=>{const seq=ST_,pt=i=>RM.penAt(i),e=i=>{const p=pt(i);return[p[0]+15,p[1]-3.2];};return t=>{let i=-1;while(i+1<seq.length&&t>=seq[i+1])i++;const d=LEN(i);if(i<0){const q=pt(0),u=sm(t,0,.42);return{p:[q[0]+mix(16,0,u),q[1]+mix(16,0,u)],up:1-u};}const a=pt(i),b=e(i),f=cl((t-seq[i])/d);if(f<1)return{p:[mix(a[0],b[0],f),mix(a[1],b[1],f)],up:0};const n=seq[i+1];if(n===undefined){const u=sm(t,seq[i]+d,seq[i]+d+.4);return{p:[b[0]+18*u,b[1]+30*u],up:u};}const w=Math.max(.16,Math.min(.5,n-seq[i]-d)),c=pt(i+1),u=sm(t,n-w,n-.02);{const lg=n-seq[i]-d>.3,dr=lg?sm(t,seq[i]+d,seq[i]+d+.26)*(1-u):0;return{p:[mix(b[0],c[0],u)+5*sin(Math.PI*u)-34*dr,mix(b[1],c[1],u)+44*dr],up:dr};}};})();
 // the doors on the far side of the pump are a long way off: he leans across to them, so the point is always where the line is
 const lean=trk(.42,[[.86,.4,0,.95],[4.0,.48,1.32,.95],[4.92,.36,.56,.95],[5.50,.2,0,.95]]);
-function snowDraw(t){const p=P('snow',t),n=nib(t),le=lean(t);p.x=48*le;p.chest=8+8*le+.5*sin(t*1.6);p.hip=2.5+3*le;p.head+=1;const h=-30+2*sin(t*2.2),o=rot([TIP[0]-655,TIP[1]-975],[0,0],h),g=S.inv('snow',at.snow,...n.p);p.armN={v:'note',late:1,w:[g[0]-o[0],g[1]-o[1]],h};p.face.gaze=[1,.18];p.face.brow=.05;p.face.lid=Math.max(p.face.lid,.10);p.face.smile=-.12;return p;}
+function snowDraw(t){const p=P('snow',t),n=nib(t),le=lean(t);p.x=48*le-78;p.chest=8+8*le+.5*sin(t*1.6);p.hip=2.5+3*le;p.head+=1;const h=-46+2*sin(t*2.2),o=rot([TIP[0]-655,TIP[1]-975],[0,0],h),g=S.inv('snow',at.snow,...n.p);p.armN={v:'note',late:1,w:[g[0]-o[0],g[1]-o[1]],h};p.face.gaze=[1,.18];p.face.brow=.05;p.face.lid=Math.max(p.face.lid,.10);p.face.smile=-.12;return p;}
 // later: the pencil is down, he only looks
 function snowLater(t){const p=P('snow',t);p.chest=1+.5*sin(t*1.6);p.head+=2;p.sh=-5;p.armN={u:2,f:-24};p.face.gaze=[.98,.16];p.face.brow=.15;p.face.worry=.7;p.face.lid=Math.max(p.face.lid,.24);p.face.smile=-.35;return p;}
 // the name of the pump, in the map's own lettering, on a slip of paper with a line to the ring

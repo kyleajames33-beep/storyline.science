@@ -19,11 +19,12 @@ function planBase(c){c.save();c.beginPath();FRAME.forEach((p,i)=>i?c.lineTo(...p
   const tx=(s,u,v,a,sz)=>{const p=M(u,v);c.save();c.translate(...p);c.rotate(AN+a);c.font=sz+'px FELL';c.fillStyle='#3a2a1e';c.textAlign='center';c.textBaseline='middle';c.fillText(s,0,0);c.restore();};
   tx('B R O A D   S T R E E T',-196,0,0,17);tx('B R O A D   S T R E E T',182,0,0,17);tx('Poland Street',-196,-48,-Math.PI/2,11);tx('Cambridge Street',-92,46,-Math.PI/2,10);tx('Berwick Street',170,48,-Math.PI/2,11);
   // the pump
-  c.fillStyle='#efe3c4';c.beginPath();c.arc(...PUMP,11.5,0,7);c.fill();c.strokeStyle='#a5342a';c.lineWidth=2.6;c.stroke();c.fillStyle='#2f6f9a';c.beginPath();c.arc(...PUMP,5.6,0,7);c.fill();c.restore();}
-// one short black line for each person who died, stacked up from their front door. the last ones cover the pump itself
+  spot(c);c.restore();}
+function spot(c){c.fillStyle='#efe3c4';c.beginPath();c.arc(...PUMP,11.5,0,7);c.fill();c.strokeStyle='#a5342a';c.lineWidth=2.6;c.stroke();c.fillStyle='#2f6f9a';c.beginPath();c.arc(...PUMP,5.6,0,7);c.fill();}
+// one short black line for each person who died, stacked up from their front door. the last ones crowd in round the pump, which stays on top so it can still be found
 const BARS=(()=>{const o=[],H=[];for(let k=0;k<26;k++){const s=k%2?1:-1,q=Math.floor(k/2),u=(q%2?1:-1)*(20+Math.floor(q/2)*23)+(s>0?7:0);H.push([u,s]);}const near=H.map(([u])=>Math.exp(-Math.abs(u)/95));let r=1;const rnd=()=>{r=(r*16807)%2147483647;return r/2147483647;};const cnt=H.map(()=>0);for(let n=0;n<120;n++){let b=0,bv=-1;H.forEach(([u],i)=>{const v=near[i]*(.35+rnd())/(1+cnt[i]*.34);if(v>bv){bv=v;b=i;}});const [u,s]=H[b],k=cnt[b]++;o.push([u,s*(17+k*5.4)]);}
   for(let k=0;k<18;k++){const q=(k*7)%18;o.push([(q%3-1)*16.5,(Math.floor(q/3)-2.5)*5.2]);}return o;})();
-function bars(c,n){c.save();c.beginPath();FRAME.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.clip();c.strokeStyle='#15110f';c.lineCap='butt';c.lineWidth=3.7;for(let i=0;i<Math.min(BARS.length,Math.ceil(n));i++){const f=cl(n-i),[u,v]=BARS[i],j=(h1(i,3)-.5)*1.6,a=M(u-7.5,v+j),b=M(u-7.5+15*f,v-j);c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();}c.restore();}
+function bars(c,n){c.save();c.beginPath();FRAME.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.clip();c.strokeStyle='#15110f';c.lineCap='butt';c.lineWidth=3.7;for(let i=0;i<Math.min(BARS.length,Math.ceil(n));i++){const f=cl(n-i),[u,v]=BARS[i],j=(h1(i,3)-.5)*1.6,a=M(u-7.5,v+j),b=M(u-7.5+15*f,v-j);c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();}if(n>112)spot(c);c.restore();}
 // where the pencil is while bar n is being drawn
 const penAt=n=>{const i=Math.min(BARS.length-1,Math.floor(n)),f=cl((n-i)/.8),[u,v]=BARS[i];return M(u-7.5+15*f,v);};
 // ------------------------------------------------------------------ fire
