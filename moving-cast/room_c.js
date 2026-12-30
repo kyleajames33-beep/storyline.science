@@ -4,7 +4,7 @@ GlobalFonts.registerFromPath(__dirname+'/art/kalam-latin-400-normal.ttf','S12');
 const hash=(i,k=1)=>{const v=Math.sin(i*127.1*k+k*311.7)*43758.5453;return v-Math.floor(v);};
 class Room{constructor(n,tint,flip){const Y=this.Y=C.art(n);if(flip)for(const k in Y.layers)for(const [,Q]of Y.layers[k])for(const q of Q)for(const v of q)v[0]=1920-v[0];this.tint=tint||(x=>x);this.keep=new Map();}
   path(c,Q){c.beginPath();for(const q of Q){q.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();}}
-  draw(c,k='room',key){const M=c.getTransform(),K=k+[M.a,M.d,M.e,M.f].map(v=>v.toFixed(3)).join()+(key||'');let b=this.keep.get(K);if(!b){b=C.createCanvas(1920,1080);const x=b.getContext('2d');x.setTransform(M.a,0,0,M.d,M.e,M.f);for(const [col,Q]of this.Y.layers[k]){x.fillStyle=this.tint(col);this.path(x,Q);x.fill('evenodd');}if(this.keep.size>6)this.keep.delete(this.keep.keys().next().value);this.keep.set(K,b);}
+  draw(c,k='room',key){const M=c.getTransform(),K=k+[M.a,M.d,M.e,M.f].map(v=>v.toFixed(3)).join()+(key||'');let b=this.keep.get(K);if(!b){b=C.createCanvas(c.canvas.width,c.canvas.height);const x=b.getContext('2d');x.setTransform(M.a,0,0,M.d,M.e,M.f);for(const [col,Q]of this.Y.layers[k]){x.fillStyle=this.tint(col);this.path(x,Q);x.fill('evenodd');}if(this.keep.size>6)this.keep.delete(this.keep.keys().next().value);this.keep.set(K,b);}
     c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(b,0,0);c.restore();}
   glass(c,f){c.save();this.path(c,this.Y.layers.glass[0][1]);c.clip();f(c);c.restore();}}
 // snow outside a window: box in the room, amount n
