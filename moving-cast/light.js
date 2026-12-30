@@ -1,0 +1,4 @@
+// people drawn on a sheet of their own, so that light can fall across them and nothing else. lit(c,[[[x,y,colour],[x,y,colour]],...],x=>{...draw them on x, camera and all...}). after it c is back at the plain page
+const S=require('./stage');let SH=null,SX=null;
+function lit(c,L,draw){if(!SH){const o=global.TALLW?global.TALLW.make():{cv:S.createCanvas(1920,1080)};SH=o.cv;SX=o.x||SH.getContext('2d');}const x=SX;x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='source-over';x.clearRect(0,0,1920,1080);draw(x);x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='source-atop';for(const [a,b]of L){const g=x.createLinearGradient(a[0],a[1],b[0],b[1]);g.addColorStop(0,a[2]);g.addColorStop(1,b[2]);x.fillStyle=g;x.fillRect(0,0,1920,1080);}x.globalCompositeOperation='source-over';c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(SH,0,0);c.restore();}
+module.exports={lit};

@@ -9,10 +9,10 @@ POPS=[.55,1.35,2.72,6.15,7.25,9.05,9.5,11.35,13.55]
 for p in POPS:far=p<2.3;tick(p+.17,1250+90*((p*7)%1),.012,-41 if far else -36,0,.35)
 for p in(3.18,12.72):
     tick(p+.13,2650,.05,-32,0,.1)                       # off the rim of the bowl
-    for j,(d,db) in enumerate(((.52,-28),(.70,-32),(.82,-35))):tick(p+d,820-40*j,.013,db,.15)      # along the step
+    for j,(d,db) in enumerate(((.52,-27),(.70,-31),(.82,-34))):tick(p+d,820-40*j,.013,db,.15)      # along the step
     tick(p+1.08,420,.012,-38,.2,.1)                     # into his paw
-for p in(5.05,5.5,5.95,14.55,15.0):tick(p,240,.02,-42,.2,1.2)      # he chews
-for j,(p,db) in enumerate(((19.45,-33),(19.78,-32),(20.12,-31),(20.34,-37))):tick(p,900-70*j,.014,db,0)      # down the steps on its own
+for p in(5.3,5.75,6.2,14.8,15.12):tick(p,240,.02,-42,.2,1.2)      # he chews
+for j,(p,db) in enumerate(((19.45,-29),(19.78,-28),(20.12,-28),(20.34,-34))):tick(p,900-70*j,.014,db,0)      # down the steps on its own
 sf.write('/tmp/main/m9/raw.wav',x,sr)
 e=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/main/m9/raw.wav','-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(e[e.rindex('{'):]);print('loudness was',q['input_i'])
 subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/main/m9/raw.wav','-af',f"volume={min(8,-18-float(q['input_i']))}dB,alimiter=limit=.72:level=false",sys.argv[1]],check=True)

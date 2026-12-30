@@ -20,35 +20,38 @@ function heap(c,a,n){const Tm=mT(a);mary.set(c,Tm,a.s);for(let i=0;i<n;i++){cons
 // ------------------------------------------------------------- the peas. [when it leaves the pod, does it get away]
 const POPS=[[.55],[1.35],[2.72],[3.18,1],[6.15],[7.25],[9.05],[9.5],[11.35],[12.72,1],[13.55]];
 const pods=t=>{const a=t<C1?-1:t<C2?C1-.4:C2-.1,b=t<C1?C1-.4:t<C2?C2-.1:99;return 5-POPS.filter(([p])=>p>=a&&p<b&&p<=t).length;};
-const push=t=>POPS.reduce((m,[p])=>Math.max(m,sm(t,p-.22,p-.02)*(1-sm(t,p+.03,p+.34))),0);
+const push=t=>POPS.reduce((m,[p])=>Math.max(m,sm(t,p-.36,p+.02)*(1-sm(t,p+.10,p+.46))),0);      // 0 the hand at the top of the pod .. 1 her thumb has pushed one out
 // one that gets away: off the rim of the bowl, over her knee, down on the step, and it rolls along to Craig. world points of the close set, seconds after it left the pod
 const WAY=[[0,794,636],[.13,868,650],[.52,1034,806],[.70,1064,806],[.82,1080,806],[1.0,1094,797],[1.08,1131,781]],HOP=[0,96,34,12,0,9];
 function way(u){if(u<=0)return WAY[0].slice(1);for(let i=0;i+1<WAY.length;i++){const [a,x,y]=WAY[i],[b,X,Y]=WAY[i+1];if(u<b){const k=(u-a)/(b-a);return[mix(x,X,k),mix(y,Y,k)-4*HOP[i]*k*(1-k)*(i===1?1:1)];}}return null;}
 function strays(c,t){for(const [p,g]of POPS){if(!g||t<p)continue;const u=t-p,q=way(u);mary.set(c,z=>z,1);if(q)mary.pea(q[0],q[1],7,z=>z);}}
-const HAVE=(t,p)=>t>=p+1.08&&t<p+1.95;
+const HAVE=(t,p)=>t>=p+1.08&&t<p+2.2;
 mary.falling=function(W){const t=this.t;for(const [p,g]of POPS){const u=(t-p)/.17;if(g||u<0||u>1)continue;this.pea(mix(512,500+((p*97)%1)*46,u),mix(786,838,u*u),9.2,W);}};
 // ------------------------------------------------------------- Mary
 const BLM=[1.5,4.35,6.62,9.75,12.1,14.98,16.35,18.6,22.86],TALK=t=>V.on('mary',t);
-const LIFT=T(0,[[14.72,.62,1,.92],[C4-.2,.01,0],[22.82,.8,1,.92]]),HEAD=T(0,[[2.6,.4,-2,.8],[3.5,.5,1.2,.8],[5.5,.35,-2.4,.8],[6.3,.5,.6,.8],[7.0,.4,2.6,.8],[8.3,.7,.4],[10.0,.4,-2.2,.8],[10.9,.4,1.4,.8],[11.7,.5,-1.6],[12.9,.5,2.2,.8],[13.9,.6,.4],[15.3,.4,-2],[16.2,.5,2.4],[17.0,.6,.6],[21.3,.01,1.4]]),SIGH=T(0,[[4.4,.8,1],[5.3,.7,-.5],[8.2,.6,0],[8.7,.9,.8],[9.9,.7,0],[13.9,.6,.8],[15.0,.5,0],[22.7,.5,.9]]);
+const LIFT=T(0,[[14.72,.62,1,.92],[20.28,.95,0,.9],[22.78,.75,1,.92]]),HEAD=T(0,[[2.6,.4,-2,.8],[3.5,.5,1.2,.8],[5.5,.35,-2.4,.8],[6.3,.5,.6,.8],[7.0,.4,2.6,.8],[8.3,.7,.4],[10.0,.4,-2.2,.8],[10.9,.4,1.4,.8],[11.7,.5,-1.6],[12.9,.5,2.2,.8],[13.9,.6,.4],[15.3,.4,-2],[16.2,.5,2.4],[17.0,.6,.6],[21.3,.01,1.4]]),SIGH=T(0,[[4.4,.8,1],[5.3,.7,-.5],[8.2,.6,0],[8.7,.9,.8],[9.9,.7,0],[13.9,.6,.8],[15.0,.5,0],[22.7,.5,.9]]);
 const CHEST=T(0,[[5.4,.8,1.4],[8.4,1,.2],[10,.7,1],[13.8,.8,0],[14.8,.8,-1.6],[21.2,.01,.8],[22.9,.9,-1]]);
-function maryP(t){const l=V.lip('mary',t),k=push(t),up=LIFT(t),bowl=t>=C3-.01,h=HEAD(t)+.5*sin(t*.83);return{breath:.5+.5*sin(t*1.25-.6)+.6*SIGH(t),chest:CHEST(t)+.25*sin(t*.7),head:h*(up>.5?.7:1),up,arms:bowl?'bowl':'pod',pod:{n:pods(t)},
-  n:bowl?{a:.5*sin(t*.6)}:{x:-7*k+1.2*sin(t*1.9),y:13*k+1.2*sin(t*1.5),a:-2.4*k+.5*sin(t*1.1)},f:bowl?{a:-.4*sin(t*.6+1)}:{x:2*k,y:-3*k+1.1*sin(t*1.4+1),a:1.2*k+.5*sin(t*.9)},
-  face:{open:l[0]*.92,wide:l[1],smile:-.4,lid:Math.max(blink(t,BLM),up>.12&&up<.88?.9*Math.sin(Math.PI*(up-.12)/.76):0),gaze:up>.5?[.95,.30]:[.1*sin(t*.5),.05+.1*sin(t*.37)],worry:.55+.25*TALK(t),brow:.12*TALK(t)+(up>.5?.25:0)}};}
+// after the last pod her hands sink to the bowl (17.9 to 18.6, in the wide shot). her eyes go down a moment before her head does
+const DN=18.25,GZX=T(.92,[[20.12,.25,.1],[22.70,.2,.92]]),GZY=T(.62,[[20.12,.25,1],[22.70,.2,.62]]);
+function maryP(t){const l=V.lip('mary',t),k=push(t),up=LIFT(t),bowl=t>=DN,h=HEAD(t)+.5*sin(t*.83),dn=bowl?-26*(1-sm(t,DN,DN+.35)):38*sm(t,17.85,DN);return{breath:.5+.5*sin(t*1.25-.6)+.6*SIGH(t),chest:CHEST(t)+.25*sin(t*.7),head:h*(up>.5?.7:1),up,arms:bowl?'bowl':'pod',pod:{n:pods(t)},push:k,
+  n:bowl?{a:.5*sin(t*.6),y:dn}:{x:1.2*sin(t*1.9),y:dn+1.2*sin(t*1.5),a:.5*sin(t*1.1)},f:bowl?{a:-.4*sin(t*.6+1),y:dn}:{x:-1.5*k,y:dn-2.5*k+1.1*sin(t*1.4+1),a:-1.6*k+.5*sin(t*.9)},
+  face:{open:l[0]*.95,wide:cl(l[1]*1.25,-1,1),smile:-.4,lid:Math.max(blink(t,BLM),up>.12&&up<.88?.94*Math.sin(Math.PI*(up-.12)/.76):0),gaze:up>.5?[GZX(t),GZY(t)]:[.1*sin(t*.5),.05+.1*sin(t*.37)],worry:.55+.25*TALK(t),brow:.12*TALK(t)+(up>.5?.2:0)}};}
 // ------------------------------------------------------------- Craig. twice, one rolls into his paw. he looks at the first one. he doesn't need to look at the second one
-const PAW=T(0,[[4.34,.78,1,.95],[5.75,.85,0,.95],[13.86,.74,1,.95],[15.25,.85,0,.95]]),CHEW=[[5.0,7.6],[14.5,16.7]],GX=T(0,[[3.75,.22,-.95],[5.05,.5,.05],[16.75,.35,-.9],[C3,.01,0],[23.25,.35,-.95]]),GY=T(-.1,[[3.75,.22,.75],[5.05,.5,-.1],[16.75,.35,-.35],[C3,.01,-.1],[23.25,.35,-.45]]);
+const PAW=T(0,[[4.34,1.1,1,.96],[5.95,1.05,0,.96],[13.86,1.05,1,.96],[15.45,1.05,0,.96]]),CHEW=[[5.2,7.8],[14.7,16.8]],GX=T(0,[[3.75,.22,-.95],[5.05,.5,.05],[16.75,.35,-.9],[C3,.01,0],[23.25,.35,-.95]]),GY=T(-.1,[[3.75,.22,.75],[5.05,.5,-.1],[16.75,.35,-.35],[C3,.01,-.1],[23.25,.35,-.45]]);
 const BLC=[1.0,3.7,5.95,8.0,10.7,13.2,15.6,16.72,19.4,21.42,23.2];
 function craigP(t){const l=V.lip('craig',t),w=CHEW.find(([a,b])=>t>=a&&t<b),ck=w?sm(t,w[0],w[0]+.15)*(1-sm(t,w[1]-.35,w[1])):0,on=V.on('craig',t);return{breath:.5+.5*sin(t*1.02-1),chest:.35*sin(t*.51),head:.7*sin(t*.51-.8)+T(0,[[3.8,.35,-1.8],[5.0,.6,0],[21.45,.3,1.2],[22.8,.6,0]])(t),paw:cl(PAW(t)),cheek:ck,chew:ck*sin(t*11.5),
-  face:{lid:Math.max(blink(t,BLC)*1,t>4.9&&t<7.2?.18:0),gaze:[GX(t),GY(t)],brow:T(0,[[3.75,.3,.5],[5.0,.6,0],[21.4,.3,.35],[22.9,.6,0]])(t),open:l[0]*.8,wide:l[1]*.5}};}
-let KA=K1;craig.onTop=function(S_,p,bd){const t=this.t;for(const [q,g]of POPS)if(g&&HAVE(t,q)){const w=this.palm(cl(p.paw||0),bd);mary.set(this.c,this.T,this.s);if((p.paw||0)<.86)mary.pea(w[0],w[1]-6,15,z=>z.length?z:z);}};
+  face:{lid:Math.max(blink(t,BLC)*1,t>4.9&&t<7.2?.18:0),gaze:[GX(t),GY(t)],brow:T(0,[[3.75,.3,.5],[5.0,.6,0],[21.4,.3,.35],[22.9,.6,0]])(t),open:Math.max(l[0]*.85,...[[4.98,5.22],[14.46,14.7]].map(([a,b])=>.42*sm(t,a,a+.08)*(1-sm(t,b-.07,b)))),wide:l[1]*.9}};}
+let KA=K1;craig.onTop=function(S_,p,bd){const t=this.t;for(const [q,g]of POPS)if(g&&HAVE(t,q)){const w=this.palm(cl(p.paw||0),bd);mary.set(this.c,this.T,this.s);if((p.paw||0)<.67)mary.pea(w[0],w[1]-6,15,z=>z.length?z:z);}};
 // peas are drawn by Mary's hand: her own tint, the plain page
 const W0=(x,y)=>[x,y];const pea0=mary.pea.bind(mary);mary.pea=(x,y,r,W)=>pea0(x,y,r,W.length===2?W:W0);
-function close(c,t,n,mo=[22,104]){night(c,NEAR,t,mo,{x:130,y:40});glow(c,1330,120,620,.20);moth(c,1010,150,t+3,1.7,1);moth(c,1640,250,t+9,1.35,.85);
+const {lit}=require('./light');
+function close(c,t,n,mo=[22,104],cm){night(c,NEAR,t,mo,{x:130,y:40});glow(c,1330,120,620,.20);moth(c,1010,150,t+3,1.7,1);moth(c,1640,250,t+9,1.35,.85);
   heap(c,M1,n);dark(c,820,812,240,22,.40);dark(c,1395,828,205,15,.42);dark(c,1150,815,72,8,.36*(1-sm(PAW(t),.05,.4)));dark(c,770,1046,190,13,.40);
-  craig.t=mary.t=t;craig.draw(c,craigP(t),kT(K1),K1.s);mary.draw(c,maryP(t),mT(M1),M1.s);strays(c,t);}
+  craig.t=mary.t=t;lit(c,[[[150,0,'rgba(30,34,96,.15)'],[1500,0,'rgba(30,34,96,.03)']],[[0,120,'rgba(20,26,84,0)'],[0,1080,'rgba(24,24,78,.15)']],[[1500,0,'rgba(255,186,84,.20)'],[760,640,'rgba(255,186,84,0)']]],x=>{cam(x,...cm);craig.draw(x,craigP(t),kT(K1),K1.s);mary.draw(x,maryP(t),mT(M1),M1.s);strays(x,t);});}
 function wide(c,t,n,mo){night(c,FAR,t,mo,{x:150,y:50});glow(c,1186,254,330,.24);moth(c,1080,250,t+2,1.6,.62);moth(c,1330,300,t+7,1.3,.55);
   heap(c,M2,n);dark(c,915,699,104,9,.40);dark(c,1160,707,88,7,.42);dark(c,896,802,82,6,.40);
-  craig.t=mary.t=t;craig.draw(c,craigP(t),kT(K2),K2.s);mary.draw(c,maryP(t),mT(M2),M2.s);
+  craig.t=mary.t=t;lit(c,[[[700,0,'rgba(30,34,96,.17)'],[1240,0,'rgba(30,34,96,.05)']],[[0,440,'rgba(20,26,84,0)'],[0,820,'rgba(24,24,78,.14)']],[[1230,300,'rgba(255,186,84,.20)'],[960,720,'rgba(255,186,84,0)']]],x=>{x.setTransform(1,0,0,1,0,0);craig.draw(x,craigP(t),kT(K2),K2.s);mary.draw(x,maryP(t),mT(M2),M2.s);});
   // in the long silence one more gets away, and goes down all three steps by itself
   const D=[[19.15,985,700,0],[19.45,1004,799,26],[19.78,1022,905,22],[20.12,1040,1000,18],[20.34,1052,1000,8],[20.9,1072,1002,0]];if(t>=D[0][0]&&t<C4+1){let q=[1072,1002];for(let i=0;i+1<D.length;i++)if(t<D[i+1][0]){const k=(t-D[i][0])/(D[i+1][0]-D[i][0]),fall=i<3;q=[mix(D[i][1],D[i+1][1],k),mix(D[i][2],D[i+1][2],fall?k*k:k)-(fall?0:4*D[i][3]*k*(1-k))-(fall?4*D[i+1][3]*k*(1-k)*.5:0)];break;}mary.set(c,z=>z,1);mary.pea(q[0],q[1]-1,5.6,W0);}}
-function frame(c,t){if(t<C1){wide(c,t,2,[0,0]);return;}if(t<C2){cam(c,1050,622,1.2);close(c,t,3);return;}if(t<C3){cam(c,1062,528,1.52);close(c,t,4);return;}if(t<C4){wide(c,t,9,[120,96]);return;}cam(c,1080,505,1.62);close(c,t,10,[56,150]);}
+function frame(c,t){if(t<C1){wide(c,t,2,[0,0]);return;}if(t<C2){cam(c,1050,622,1.2);close(c,t,3,[22,104],[1050,622,1.2]);return;}if(t<C3){cam(c,1062,528,1.52);close(c,t,4,[22,104],[1062,528,1.52]);return;}if(t<C4){wide(c,t,t<DN?8:9,[120,96]);return;}cam(c,1080,505,1.62);close(c,t,10,[56,150],[1080,505,1.62]);}
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);
