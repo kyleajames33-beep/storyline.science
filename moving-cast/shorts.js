@@ -2,15 +2,20 @@
 const fs=require('fs'),path=require('path');const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf','Anton');
 const V='/home/claude/w/ep1d/',CARD=2.5;
 const SHORTS={
+// ChatGPT's notes of 30 Dec, 8:19 pm: no mower in the middle of the mystery, and nobody unseen speaking ("Any luck?" is cut)
 door:{name:'Short 1 - The door',hook:[0,2.45,['1 IN 10','DIED IN HERE'],300],card:['WHAT WAS','KILLING THEM?'],
-  segs:[['s1',1.02,14.58,V+'mix.wav'],['s1',20.46,34.72,V+'mix.wav'],['s1',57.584,84.05,V+'mix.wav']],
-  cam:{s1:[[0,1086,585,3.5,640,1],[3.5,1310,535,1.8,640],[11.5,1045,600,2.05,560],[20.2,870,705,2.7,190],[28.75,745,540,1.8,250],[57.2,1200,535,1.8,400],[62,1290,535,1.8,640],[65,1260,535,1.8,700],[73.92,1285,560,2,620],[79.5,1260,535,1.8,700]]}},
-priest:{name:'Short 2 - The priest',hook:[0,2.6,['MOTHERS KEPT DYING.','HE BLAMED THE PRIEST'],215],card:['NOBODY','BELIEVED HIM'],
-  segs:[['s3',11.42,30.42,V+'mix3.wav'],['s3',31.5,60.3,V+'mix3.wav']],
-  cam:{s3:[[0,1150,535,1.8,400],[19.42,855,535,1.8,400],[30.42,530,535,1.8,400],[36.5,860,535,1.8,400],[46.75,832,519,1.85,350],[54,985,505,1.9,300],[56,868,529,1.86,400]]}},
-hands:{name:'Short 3 - Downstairs',hook:[0,2.5,['THE BEST DOCTOR IN VIENNA','HAD ONE BAD HABIT'],150],card:["HE'D JUST FOUND",'THE KILLER'],cs:[V+'shorts/end-low.wav',0,2.5,1.05],
-  segs:[['s5',.9,28,V+'mix5.wav'],['s6',7.8,28.3,V+'mix6.wav']],
-  cam:{s5:[[0,620,535,1.8,430],[3.46,1270,535,1.8,640],[5.33,760,535,1.9,400],[7.33,720,480,2.6,330],[11.75,1165,535,1.8,700],[19.58,960,535,1.8,640],[21.2,725,560,2.15,480],[25.42,580,650,2.9,300]],s6:[[0,1260,535,1.8,700],[13.5,1290,560,2,620],[19.25,1040,600,2.2,300],[21.58,1255,540,1.8,300,1],[22.5,580,650,2.9,300],[23.5,1265,535,1.8,300],[24.17,1200,535,1.8,300],[26.42,1246,430,2.4,300]]}}};
+  segs:[['s1',1.02,14.58,V+'mix.wav'],['s1',20.46,28.72,V+'mix.wav'],['s1',57.584,79.46,V+'mix.wav'],['s1',80.88,84.05,V+'mix.wav']],
+  over:[[9.42,10.5,'s1',2.2,[1086,585,3.9,640,1]]],      // "in that one": the door she means
+  cam:{s1:[[0,1086,585,3.5,640,1],[3.5,1310,535,1.8,640],[11.5,1045,600,2.05,560],[20.2,870,705,2.7,190],[57.2,1200,535,1.8,400],[62,1290,535,1.8,640],[65,1260,535,1.8,700],[73.92,1285,560,2,620],[79.5,1260,535,1.8,700]]}},
+priest:{name:'Short 2 - The priest',hook:[0,2.6,['MOTHERS KEPT DYING.','HE BLAMED THE PRIEST'],215],card:['SO WHAT WAS','KILLING THEM?'],
+  segs:[['s3',11.42,30.42,V+'mix3.wav'],['s3',31.5,35.1,V+'mix3.wav']],
+  cam:{s3:[[0,1150,535,1.8,400],[19.42,855,535,1.8,400],[30.42,440,535,1.8,330]]}},
+hands:{name:'Short 3 - Downstairs',hook:[0,2.5,['THE BEST DOCTOR IN VIENNA','HAD ONE BAD HABIT'],150],card:['HE WASHED HIS HANDS.',"WHY WASN'T IT ENOUGH?"],cs:[V+'shorts/end-low.wav',0,2.5,1.05],
+  segs:[['s5',.9,26.55,V+'mix5.wav'],['s6',7.8,21.54,V+'mix6.wav'],['s6',22.54,26.38,V+'mix6.wav']],
+  cam:{s5:[[0,620,535,1.8,430],[3.46,1270,535,1.8,640],[5.33,745,535,1.9,400],[7.33,690,500,2.35,330],[11.75,1180,535,1.8,700],[19.58,960,535,1.8,640],[21.2,690,560,2.2,480],[25.42,580,650,2.9,300]],s6:[[0,1260,535,1.8,700],[13.5,1290,560,2,620],[19.25,1040,600,2.2,300],[22.5,580,650,2.9,300],[23.5,1265,535,1.8,300],[24.17,1200,535,1.8,300]]}},
+germs:{name:'Short 4 - Germs',hook:[0,2.7,['1847: MOTHERS KEEP DYING','A KID KNOWS WHY'],150],card:['DID THE DOCTOR','BELIEVE HIM?'],
+  segs:[['s3',36.55,60.3,V+'mix3.wav']],
+  cam:{s3:[[0,860,535,1.8,400],[46.75,842,519,1.85,350],[54,985,505,1.9,300],[56,868,529,1.86,400]]}}};
 for(const S of Object.values(SHORTS))for(const q of S.segs){q[1]=Math.round(q[1]*24)/24;q[2]=Math.round(q[2]*24)/24;}      // on the film's own frames, so mouths and smoothing match
 const len=S=>S.segs.reduce((a,q)=>a+q[2]-q[1],0);
 // words on the screen: two to four at a time, never across two speakers or two sentences
@@ -24,7 +29,8 @@ function chunks(S){const W=JSON.parse(fs.readFileSync(__dirname+'/lips/words.jso
 function text(c,s,x,y,z,col,o={}){if(o.k!==undefined&&o.k<=0)return;c.save();c.font=z+'px Anton';c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';const w=c.measureText(s).width,m=o.max||940;if(w>m){z=Math.floor(z*m/w);c.font=z+'px Anton';}c.translate(x,y);if(o.rot)c.rotate(o.rot*Math.PI/180);if(o.k)c.scale(o.k,o.k);c.strokeStyle='#15100e';c.lineWidth=z*(o.w||.24);c.strokeText(s,0,0);c.fillStyle=col;c.fillText(s,0,0);c.restore();}
 const pop=u=>u<=0?0:u>=1?1:1-(1-u)**3*(1-2.2*u*(1-u));
 async function draw(T,S,TL,CH){let t=T,seg=null;for(const q of S.segs){if(t<q[2]-q[1]-1e-6){seg=q;break;}t-=q[2]-q[1];}const c=TL.c;
-  if(seg){const sc=await TL.scene(seg[0]),u=Math.round((seg[1]+t)*24)/24,L=S.cam[seg[0]];let m=L[0];for(const q of L)if(u>=q[0]-1e-6)m=q;TL.frame(sc,u,{[m[5]?'f':'w']:[m[1],m[2],m[3]]});
+  const ov=(S.over||[]).find(q=>T>=q[0]-1e-6&&T<q[1]-1e-6);
+  if(seg){const sc=await TL.scene(seg[0]),u=Math.round((seg[1]+t)*24)/24,L=S.cam[seg[0]];let m=L[0];for(const q of L)if(u>=q[0]-1e-6)m=q;if(ov){const q=ov[4];TL.frame(await TL.scene(ov[2]),Math.round((ov[3]+T-ov[0])*24)/24,{[q[4]?'f':'w']:q.slice(0,3)});m=[0,...q];}else TL.frame(sc,u,{[m[5]?'f':'w']:[m[1],m[2],m[3]]});
     const h=S.hook;if(T<h[1]){const k=1*(T>h[1]-.14?Math.max(0,(h[1]-T)/.14):1);if(k>0)h[2].forEach((s,i)=>text(c,s,540,h[3]+i*150,136,i===h[2].length-1?'#ffd23a':'#ffffff',{k,rot:-1.6,max:960}));}
     for(const q of CH)if(T>=q.t0&&T<q.t1)text(c,q.s,540,T<h[1]?Math.max(m[4],h[3]+305):m[4],98,'#ffffff',{w:.22,max:900});}
   else{const sc=await TL.scene('s1'),u=T-len(S);TL.frame(sc,34.42+Math.min(.27,u*.108),{w:[745,540,1.8]});TL.raw(1,0,0,1,0,0);const g=c.createLinearGradient(0,0,0,760);g.addColorStop(0,'rgba(12,9,8,.92)');g.addColorStop(.62,'rgba(12,9,8,.80)');g.addColorStop(1,'rgba(12,9,8,0)');c.fillStyle=g;c.fillRect(0,0,1080,760);

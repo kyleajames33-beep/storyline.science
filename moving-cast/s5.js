@@ -182,7 +182,7 @@ function world(c,t){const n=shot(t);Y.layer(c,'land',t);light(c,t);lamp(c,t);K.c
   const bowl=f=>f?K.basinFront(c,BAS[0],BAS[1],1,g):K.basinBack(c,BAS[0],BAS[1],1,g,cl(rub(t))*.9+.1,t);const g=t<21.3?0:t<30.2?greyT(t):1;
   oval(c,BAS[0]-10,1040,150,20,'rgba(28,24,30,.34)');
   if(n<=2){go('mate');go('des');go('jayden');Y.layer(c,'rail',t);washstand();bowl(0);bowl(1);sh('semm');drawSheet(c,t);go('semm');}
-  else if(n===3){Y.layer(c,'rail',t);washstand();bowl(0);bowl(1);sh('mate');sh('des');sh('jayden');sh('semm');drawSheet(c,t);go('mate');go('des');go('jayden');go('semm');}
+  else if(n===3){Y.layer(c,'rail',t);washstand();bowl(0);bowl(1);const dz=!global.TALL;/* on a phone he would only be a slice at the edge: he is just out of the picture */sh('mate');if(dz)sh('des');sh('jayden');sh('semm');drawSheet(c,t);go('mate');if(dz)go('des');go('jayden');go('semm');}
   else if(n<=6){Y.layer(c,'rail',t);drawSheet(c,t);for(const k of['mate','des','jayden','semm'])sh(k);go('mate');go('des');go('jayden');washstand();if(t>20.93&&t<28.70)noHands(c,()=>go('semm'));else go('semm');bowl(0);rings(c,t);if(t>20.93&&t<28.70)hands(c,t,P.semm);under(c,t);bowl(1);if(t>21.2&&t<27.4&&deep(t)>.05)overRim(c,P.semm);water(c,t);}
   else if(n<=8){Y.layer(c,'rail',t);drawSheet(c,t);for(const k of['mate','jayden','semm'])sh(k);go('mate');go('jayden');if(t<31.2){washstand();go('semm');}else{go('semm');washstand();}bowl(0);bowl(1);sh('des');go('des');}
   else if(n<=10){Y.layer(c,'rail',t);drawSheet(c,t);for(const k of['mate','des','jayden'])sh(k);go('mate');go('des');go('jayden');washstand();bowl(0);bowl(1);sh('semm');go('semm');}

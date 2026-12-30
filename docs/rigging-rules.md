@@ -121,3 +121,5 @@ Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses;
 - Words go in the empty space above heads, never low down, where the phone app puts its own buttons and text.
 - Camera changes must land on the scene's own cuts to the frame (`snap()` in `shorts.js` does it) and scene times must be whole frames. Run `shortcheck.py` on the finished file: it lists any picture that lasts one to three frames.
 - Flashes and fades drawn as a 1920x1080 box are stretched to the tall picture by `tall.js`.
+- Cutting a Short from an episode: one question, held to the end. Take out anything that explains the show instead of the story, and any voice whose owner has not been seen. The end card asks what the viewer still does not know.
+- Look at every close-up at full size at least once: the cut beside the finger got through sixteen reviews of the wide film.
