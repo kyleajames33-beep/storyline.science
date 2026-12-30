@@ -8,7 +8,7 @@ def plan(n):
     L,B,P,e=plan3.plan(n);return L,B,e
 head=head.replace("s.add(D+f'aud/{f}.mp3',a,b,t,-19.5,.03,.05,hp=75,pan=PAN[w],B=s.V)","s.voice(w,f,a,b,t,tx)")
 exec(head)
-def even(y):
+def even(y,ds=0):
     # bring the quieter half of a line up towards the louder half (at most 5 dB), and take the edge off sharp s sounds
     n=2400;m=y.mean(1);e=np.array([np.sqrt(np.mean(m[i:i+n]**2)) for i in range(0,max(1,len(m)-n),n//2)])+1e-6;d=20*np.log10(e);on=d>d.max()-30;P=[];a=None;q=0
     for i,v in enumerate(list(on)+[False]*6):
@@ -18,14 +18,14 @@ def even(y):
             q+=1
             if q>=5:P.append((a,i-q+1));a=None
     if len(P)>1:
-        L=[10*np.log10(np.mean(e[a:b][e[a:b]>e[a:b].max()*.2]**2)) for a,b in P];g=[min(5,.65*(max(L)-l)) for l in L];x=[];v=[]
+        L=[10*np.log10(np.mean(e[a:b][e[a:b]>e[a:b].max()*.2]**2)) for a,b in P];g=[min(7,.75*(max(L)-l)) for l in L];x=[];v=[]
         for (a,b),k in zip(P,g):x+=[a*n/2,(b+1)*n/2];v+=[k,k]
         y=y*10**(np.interp(np.arange(len(y)),x,v)/20)[:,None]
     h=sosfilt(butter(4,[5200,11500],'bp',fs=SR,output='sos'),y,axis=0);k=480;E=lambda z:np.sqrt(np.convolve((z**2).mean(1),np.ones(k)/k,'same'))+1e-9
-    r=20*np.log10(E(h)/np.sqrt(np.mean(y[np.abs(y).max(1)>np.abs(y).max()*.1]**2)+1e-9));c=np.clip((r+4)*.7,0,8);return y-h*(1-10**(-c/20))[:,None]
+    r=20*np.log10(E(h)/np.sqrt(np.mean(y[np.abs(y).max(1)>np.abs(y).max()*.1]**2)+1e-9));c=np.clip((r+4+ds)*.7,0,9);return y-h*(1-10**(-c/20))[:,None]
 def voice(s,w,f,a,b,t,tx):
-    y=ld(D+f'aud/{f}.mp3')[int(a*SR):int(b*SR)].copy();y=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),y,axis=0);y=even(y);i,o=int(.03*SR),int(.05*SR);y[:i]*=np.linspace(0,1,i)[:,None];y[-o:]*=np.linspace(1,0,o)[:,None]
-    y*=10**(((-26 if tx=='That was never in!' else -19.5)-lv(y))/20);pan=PAN[w];y*=np.array([1-max(0,pan),1+min(0,pan)]);k=max(0,int(t*SR));z=min(s.N,k+len(y));s.V[k:z]+=y[:z-k]
+    y=ld(D+f'aud/{f}.mp3')[int(a*SR):int(b*SR)].copy();y=sosfilt(butter(2,75,'hp',fs=SR,output='sos'),y,axis=0);y=even(y,4 if w=='jay' else 0);i,o=int(.03*SR),int(.05*SR);y[:i]*=np.linspace(0,1,i)[:,None];y[-o:]*=np.linspace(1,0,o)[:,None]
+    y*=10**(({'That was never in!':-26,'I nursed them.':-18.5,'And you?':-18.5 if w=='jay' else -19.5}.get(tx,-19.5)-lv(y))/20);pan=PAN[w];y*=np.array([1-max(0,pan),1+min(0,pan)]);k=max(0,int(t*SR));z=min(s.N,k+len(y));s.V[k:z]+=y[:z-k]
 Mix.voice=voice
 SC=plan3.SC;D='/home/claude/w/ep3d/'
 F='/home/claude/w/ep2d/sfx/'
@@ -45,7 +45,7 @@ def S2(m):
     x,_=m.beat('A hot roast');m.music(arp(x,(55,59,62,67),.4,.3),-34,(x+2.0,x+2.8));m.music(arp(.2,(50,57,62,66,69),.4,.34),-32,(2.4,3.0));x,_=m.beat('Mary opens the copper');m.add(F1+'dooropen.mp3',0,1.4,x+.9,-33,.02,.4);x,_=m.beat('Mate presses');m.add(F1+'shipwake.mp3',0,1.7,x+.5,-34,.02,.5);m.music([('cb',38,x+.9,2.6,.32),('vc',50,x+1.1,2.2,.28)],-34)
 def S3(m):
     m.bed(F1+'yard.mp3',-48);m.music(arp(.2,(50,57,62,60),.5,.3),-33,(2.3,3));x,_=m.beat('A car pulls');m.add(F1+'slam.mp3',0,1.0,x+.8,-34,.01,.4,lp=2200)
-    a,_=m.line("I've got eleven");m.music([('cb',38,a+1.6,4.2,.34),('vc',50,a+2.2,3.8,.3)],-32,(a+6,a+7));x,_=m.beat('She breaks the seal');m.add(F1+'paper.mp3',0,.7,x+.2,-37,.02,.3);m.add(F1+'pour.mp3',.2,1.0,x+.9,-37,.05,.3)
+    _,a=m.line("I've got eleven");m.music([('cb',38,a+.05,3.4,.34),('vc',50,a+.3,3.0,.3)],-32,(a+2.6,a+3.4));x,_=m.beat('She breaks the seal');m.add(F1+'paper.mp3',0,.7,x+.2,-37,.02,.3);m.add(F1+'pour.mp3',.2,1.0,x+.9,-37,.05,.3)
 def S4(m):m.bed(F1+'yard.mp3',-45);m.add(F1+'clank.mp3',0,.7,.5,-32,.01,.3);m.add(F1+'clank.mp3',0,.7,1.5,-34,.01,.3);m.music(arp(.2,(43,50,55,59),.45,.34),-32,(2.2,3))
 def S5(m):
     m.bed(F1+'yard.mp3',-50);x,_=m.beat('Mate puts her notebook');m.thud(x+.5,.09,85,.18);m.add(F1+'paper.mp3',0,.7,m.beat('Every person')[0]+.2,-37,.02,.3)
@@ -62,7 +62,7 @@ def S9(m):
 def S10(m):
     m.bed(F1+'yard.mp3',-53);x,_=m.beat('Doctor Moala looks at the fork');m.add(F1+'creak.mp3',0,1.0,x+.9,-36,.02,.3);x,_=m.beat('She puts the fork down');m.add(F1+'clank.mp3',0,.5,x+.3,-36,.01,.2);x,_=m.beat('Mary reaches');m.add(F1+'clank.mp3',0,.7,x+2.4,-30,.01,.3);m.add(F1+'clank.mp3',0,.5,x+3.6,-34,.01,.3);m.add(F1+'clank.mp3',0,.5,x+4.6,-34,.01,.3)
     x,_=m.beat('Water. He');m.add(F1+'tap.mp3',.2,3.4,x+.1,-34,.1,.8);m.add(F1+'wash.mp3',.2,2.6,x+.7,-33,.1,.4);m.music(arp(x+.2,(55,59,62,67,64,62),.6,.3),-33,(x+4.6,x+5.6))
-    x,_=m.beat('She starts counting');m.music([('vc',57,x+.4,3.8,.28),('cb',41,x+.6,3.6,.28),('vc',55,x+4.4,3.6,.28),('cb',38,x+4.4,3.6,.28)],-33,(x+8,x+9));x,_=m.beat('The tap drips')
+    x,_=m.beat('She starts counting');_,q=m.line('I nursed them');m.music([('vc',57,x+.3,3.0,.28),('cb',41,x+.5,2.8,.28)],-34,(x+3.0,x+3.8));m.music([('vc',55,q+.3,2.6,.28),('cb',38,q+.3,2.6,.28)],-34,(q+1.6,q+2.1));x,_=m.beat('The tap drips')
     for j in range(3):m.drip(x+.3+1.7*j,.012,560)
     x,_=m.line("I've never been sick");m.music([('cb',36,x+.4,3.6,.32),('vc',48,x+.6,3.4,.3)],-32)
 def S11(m):
@@ -74,7 +74,7 @@ def S12(m):
     m.music([('vc',50,c+.3,4.4,.28),('cb',38,c+.3,4.4,.28),('vc',53,c+4.9,4.4,.28),('cb',41,c+4.9,4.4,.28),('vc',52,c+9.4,3.4,.28)],-32,(l-1,l));x,_=m.beat('They laugh');m.music([('cb',38,x+.6,3.4,.36),('vc',49,x+1.0,3.2,.32)],-31,(q-.3,q+.4))
     m.music([('vc',57,q+.6,4,.28),('cb',41,q+.6,4,.28),('vc',55,z+.4,4.2,.28),('cb',43,z+.4,4.2,.28),('vc',53,z+4.8,4.2,.28),('cb',38,z+4.8,4.2,.28),('vc',52,z+9.2,5,.28),('cb',36,z+9.2,5,.28)],-31)
 def S13(m):
-    m.bed(F2+'wind.mp3',-52);m.add(F1+'paper.mp3',0,.7,2.0,-39,.02,.3);m.music(arp(.4,(57,62,64,69,67,64,62,57,60,64,62),1.15,.34,'guitar')+[('vc',50,5.4,5.0,.28),('cb',38,5.6,4.8,.28),('vc',49,10.4,3.6,.3)],-30)
+    m.bed(F2+'wind.mp3',-52);m.music(arp(.4,(57,62,64,69,67,64,62,57,60,64,62),1.15,.34,'guitar')+[('vc',50,5.4,5.0,.28),('cb',38,5.6,4.8,.28),('vc',49,10.4,3.6,.3)],-30)
 def S14(m):
     c,_=pic(m,'card',0);m.bed(F1+'yard.mp3',-45,0,c,fo=.2);x,_=m.beat('Mate looks at the empty');m.music([('vc',57,x,3.4,.26),('cb',41,x,3.4,.26)],-34,(x+3,x+4));x,_=m.beat('The three of them stand');m.add(F+'gas3.mp3',.1,1.2,x-.3,-35,.02,.3);m.bed(F+'gas3.mp3',-46,x+.6,c,cut=(1,4),fi=.4);m.music(arp(x+.4,(55,59,62,67,64,62,59),.75,.32),-32,(x+6.2,x+7.2))
     m.music([('guitar',62,c+.3,None,.5),('guitar',64,c+.75,None,.5),('guitar',67,c+1.2,None,.55),('guitar',43,c+1.2,None,.45),('cb',31,c+1.2,3.2,.4),('vc',43,c+1.3,3.2,.32),('guitar',59,c+2.9,None,.4),('guitar',67,c+3.5,None,.42)],-27)

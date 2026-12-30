@@ -1,6 +1,6 @@
 # Episode 3: the recording (31 Dec 2026)
 
-Script v4, 166 lines, two takes of everything, then three takes of the lines that weren't clean. Sheet: `lines.py`; which take is used: `picks.py`; timing: `scenes.py` (all copied into `recording/`).
+Script v4, 168 lines as recorded, two takes of everything, then three takes of the lines that weren't clean. Sheet: `lines.py`; which take is used: `picks.py`; timing: `scenes.py` (all copied into `recording/`).
 
 The words as recorded: `script-recorded.md`. What changed from the accepted v4, all for the ear or so nobody gets lost (Proposed, Claude; most from ChatGPT's notes, `chatgpt-listen.md`):
 | Script v4 | Recorded | Why |
@@ -14,6 +14,9 @@ The words as recorded: `script-recorded.md`. What changed from the accepted v4, 
 | Maine was the worst. | The one in Maine was the worst. | "Maine" alone sounds like "man" |
 | I licked the bowl. / You had two bowls. | I licked the whole bowl. / You had two helpings. | "bowls" sounds like "balls" |
 | They lock her up. | I found her. They lock her up. | how he knows |
+| This time, twenty-three years. | This time, they kept her on the island for twenty-three years. | says what the number is |
+| It hasn't changed. / No. | They still locked her up. / Yeah. | says what hasn't changed |
+| (nothing) | 1915. A hospital in New York. | the jump was missed by ear |
 | (nothing) | The new cook called herself Mrs Brown. It was Mary. | she broke her promise |
 
 One line that isn't in the script: Kevin, over the fence in the last scene, "That was never in!"

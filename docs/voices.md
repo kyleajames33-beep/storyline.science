@@ -104,3 +104,9 @@ leaning to his own voice so the show doesn't sound like a stock ElevenLabs voice
 - Mike on the older model didn't fix it. Kyle: try **Stevo, slower and lower**. Test: "[an old Australian bloke who's seen it all, much lower and deeper than usual, very slow, gravelly, dry, deadpan, long pauses, barely bothers to speak] Should've... [pause] kept the handle." (188 credits a take).
 - Stevo slower/lower: "suck". Craig round 2 (same tag + "Should've... [pause] kept the handle.", 150 credits a take): **Laz - Husky Australian Male** (`V9nqzC5CH3k65H4HrO1D`, deep, croaky, hoarse, tired, made for dry absurd humour), **The Bushfire Baritone** (`N7NFVAFf0wbs2119L2Ai`, deep, warm, gravelly), **Australian Farmer (Scotty)** (`7QoDxbTwBuOlgOCahTNI`, 56).
 - **LOCKED (Kyle): Craig = The Bushfire Baritone** (Laz briefly picked, then changed). **All five crew voices locked 2026-12-02.**
+
+## Episode 3 guests (31 Dec 2026)
+Full table with ids: `docs/episodes/ep3/recording.md`. Mary Mallon is **Clodagh** (`9f9KY15dSvN8oi5shT8z`, north of Ireland), Doctor Moala is **Kalala** (`sxEoZ67pB0EMoWOZZ37G`, a Pacific Islander woman).
+**How to cast from now on:** measure four things on the free sample before paying for anything: hiss between words, echo after words, how much is whispered, and **how high the voice goes**. A voice with nothing above 8 kHz sounds like an old phone next to the others (that is what was wrong with the first Mary, and probably with the first Jayden).
+**How to record:** short groups, one feeling per line in the direction, never the word "whisper" or "quiet" (write "low voice" or "normal speaking voice"). Two takes, then again only for lines that fail. Listen back by machine for words that turn into other words in an accent ("bowls", "staff", "Maine").
+

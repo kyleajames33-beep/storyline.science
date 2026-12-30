@@ -44,12 +44,15 @@ def wrap(d,s,f,w):
         if d.textlength((l+' '+q).strip(),font=f)>w:o.append(l);l=q
         else:l=(l+' '+q).strip()
     return o+[l]
+STAMP={'verandah':'Long Island, 1906','girl-stairs':'New York, February 1907','club-kitchen':'Gumbowie, 2026','ambulance':'New York, 1907','sloane':'Hospital kitchen, New York, 1915','cottage-late':'The island, 1930s','locker':'1938','box':'1938','yard-end':'Gumbowie, 2026'}
 def card(p,sub,who,tx,n):
     k=hashlib.md5(json.dumps([p,sub,who,tx,n]).encode()).hexdigest()[:12];f=f'cards/{k}.png'
     if p in('title','card') :who=tx=None
     im=base(p,sub).copy();d=ImageDraw.Draw(im,'RGBA')
     if n and p not in('black','title','card'):
         s=f'{n}. {SCN[n-1]}';w=d.textlength(s,font=F(24));d.rounded_rectangle((16,12,36+w,50),9,fill=(20,14,10,170));d.text((26,31),s,font=F(24),fill='#ffe9c4',anchor='lm')
+    if p in STAMP:
+        t=STAMP[p];w=d.textlength(t,font=F(40));d.rounded_rectangle((W-w-62,14,W-18,74),10,fill=(20,14,10,190));d.text((W-40,45),t,font=F(40),fill='#ffd27a',anchor='rm')
     if tx:
         ft=F(38) if who else F(29,0);L=wrap(d,tx,ft,1160);lh=48 if who else 37;h=lh*len(L)+(44 if who else 0)+26;y=H-h;d.rectangle((0,y,W,H),fill=(16,11,8,205));y+=12
         if who:d.text((60,y+18),NAME[who],font=F(27),fill=COL.get(who,'#d9cdbb'),anchor='lm');y+=42
@@ -73,6 +76,6 @@ def main(out):
     open('cards/list.txt','w').write(''.join(f"file '{os.path.abspath(f)}'\nduration {d:.4f}\n" for f,d in J)+f"file '{os.path.abspath(J[-1][0])}'\n");open('cards/w.txt','w').write(''.join(f"file '{os.path.abspath(w)}'\n" for w in wavs))
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','cards/w.txt','-c','copy','cards/all.wav'],check=True)
     r=subprocess.run(['ffmpeg','-hide_banner','-i','cards/all.wav','-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(r[r.rindex('{'):]);g=-16.5-float(q['input_i']);print('loudness',q['input_i'],'gain',round(g,1))
-    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','cards/list.txt','-i','cards/all.wav','-map','0:v','-map','1:a','-vf','fps=25,format=yuv420p','-af',f'volume={g}dB,alimiter=limit=.84:level=false','-c:v','libx264','-preset','veryfast','-crf','21','-tune','stillimage','-g','100','-c:a','aac','-b:a','160k','-movflags','+faststart','-shortest','cards/tmp.mp4'],check=True);os.replace('cards/tmp.mp4',out)
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','cards/list.txt','-i','cards/all.wav','-map','0:v','-map','1:a','-vf','fps=25,format=yuv420p','-af',f'volume={g}dB,alimiter=limit=.72:level=false','-c:v','libx264','-preset','veryfast','-crf','21','-tune','stillimage','-g','100','-c:a','aac','-b:a','160k','-movflags','+faststart','-shortest','cards/tmp.mp4'],check=True);os.replace('cards/tmp.mp4',out)
     print(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration,size','-of','csv=p=0',out],capture_output=True,text=True).stdout)
 if __name__=='__main__':main(sys.argv[1])

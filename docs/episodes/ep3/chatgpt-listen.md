@@ -22,3 +22,17 @@ Marks: clear voices 8, acting 7.5, pace 8, gripped 8.5, story 9. Overall 8.2. "K
 
 **Leave alone:** the opening; Kevin's bowls; the handles; "One." / "Who's for ice cream?"; Des failing to tell her; the back step; "Don't cook, Mary. Please." / "I'm a cook."; "Cup of tea, probably."; "She was good."
 **New rule for casting:** measure how high a voice goes, not only its hiss and echo. Anything empty above 8 kHz sounds like a bad microphone next to the others.
+
+## Second listen, 9:14 am (fresh chat, the new Mary): 8.7 overall
+Clear voices 8.8, acting 9, pace 8.1, story 9, gripped 8.7. The scene where Mary finds out: 9 (was 7). "Lock Mary's performance. Then move into animation."
+| Note | Done |
+|---|---|
+| The paper sound at the 1938 box is the same rip as opening Jayden's tablets, so it sounds like the seal was broken | Taken out. **Never put a tearing sound near that box** |
+| The jump to 1915 missed by ear | Mate: "1915. A hospital in New York." |
+| "Twenty-three years" of what? | "they kept her on the island for twenty-three years" |
+| "It hasn't changed" is vague | "They still locked her up." / "Yeah." |
+| Music hides the "I" of "I nursed them", and "The tests say typhoid" | Music waits until after both |
+| Jayden a bit sharp, "And you?" too soft | Softened, brought up |
+| Seven trims, more air in the island history | Done |
+| Mate could say "She kept them" at the box | Not done: the box, its label and the seal should do it without words. Check this again when it is drawn |
+| How long has passed in New York while Mary was in Gumbowie? | Open: a point for the finished scene (same snow, same girl's cloth on the stairs) |

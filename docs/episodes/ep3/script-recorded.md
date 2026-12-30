@@ -267,6 +267,7 @@ MARY: I cooked.
 BOSS: Any good?
 *She looks at her hands. Red raw. They've never been so clean.*
 *ON SCREEN: Sloane Hospital for Women, New York, 1915. A corridor. Nurses hurrying. Two of the staff with a trolley.*
+MATE (voice): 1915. A hospital in New York.
 CLEANER: That's another three down with it.
 PORTER: Who's cooking? Typhoid Mary?
 *They laugh. In the kitchen behind them, a big strong woman has stopped stirring.*
@@ -275,7 +276,7 @@ MATE (voice): The new cook called herself Mrs Brown. It was Mary.
 *Two beds, side by side. Somebody has stripped them.*
 MATE (voice): Twenty-five people. Two of them died.
 *The island. She's at the cottage window. Across the water, the city gets taller, and taller. There isn't a dog any more.*
-MATE (voice): This time, twenty-three years.
+MATE (voice): This time, they kept her on the island for twenty-three years.
 *Taller again.*
 MATE (voice): By then they had found four hundred more people like her. Some of them broke the rules too. Almost none of them were locked up.
 
@@ -286,8 +287,8 @@ MATE (voice): By then they had found four hundred more people like her. Some of 
 
 ## 14. Home
 *The yard, evening. Two seconds of nothing. Jayden, no blanket, on the step with his phone. The old drawing. The skulls. He pulls the page down to load it again.*
-JAYDEN: It hasn't changed.
-DES: No.
+JAYDEN: They still locked her up.
+DES: Yeah.
 *From over the fence, the click of bowls, and Kevin, arguing about the score.*
 KEVIN: That was never in!
 *Des goes back to putting handles on taps. He turns on the cold. It's hot. Mate has her notebook open at an empty box marked RECOMMENDATION.*
