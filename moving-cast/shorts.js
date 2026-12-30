@@ -1,0 +1,44 @@
+// the Shorts: which bits of which scenes, the tall camera for each shot [from, X,Y,Z, caption height], the words at the start and the end card. Drawn by tall.js, sound by shorts-sound.py
+const fs=require('fs'),path=require('path');const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf','Anton');
+const V='/home/claude/w/ep1d/',CARD=2.5;
+const SHORTS={
+door:{name:'Short 1 - The door',hook:[0,2.45,['1 IN 10','DIED IN HERE'],300],card:['WHAT WAS','KILLING THEM?'],
+  segs:[['s1',1.02,14.58,V+'mix.wav'],['s1',20.46,34.72,V+'mix.wav'],['s1',57.584,84.05,V+'mix.wav']],
+  cam:{s1:[[0,1086,585,3.5,640,1],[3.5,1310,535,1.8,640],[11.5,1045,600,2.05,560],[20.2,870,705,2.7,190],[28.75,745,540,1.8,250],[57.2,1200,535,1.8,400],[62,1290,535,1.8,640],[65,1260,535,1.8,700],[73.92,1285,560,2,620],[79.5,1260,535,1.8,700]]}},
+priest:{name:'Short 2 - The priest',hook:[0,2.6,['MOTHERS KEPT DYING.','HE BLAMED THE PRIEST'],215],card:['NOBODY','BELIEVED HIM'],
+  segs:[['s3',11.42,30.42,V+'mix3.wav'],['s3',31.5,60.3,V+'mix3.wav']],
+  cam:{s3:[[0,1150,535,1.8,400],[19.42,855,535,1.8,400],[30.42,530,535,1.8,400],[36.5,860,535,1.8,400],[46.75,832,519,1.85,350],[54,985,505,1.9,300],[56,868,529,1.86,400]]}},
+hands:{name:'Short 3 - Downstairs',hook:[0,2.5,['THE BEST DOCTOR IN VIENNA','HAD ONE BAD HABIT'],150],card:["HE'D JUST FOUND",'THE KILLER'],cs:[V+'shorts/end-low.wav',0,2.5,1.05],
+  segs:[['s5',.9,28,V+'mix5.wav'],['s6',7.8,28.3,V+'mix6.wav']],
+  cam:{s5:[[0,620,535,1.8,430],[3.46,1270,535,1.8,640],[5.33,760,535,1.9,400],[7.33,720,480,2.6,330],[11.75,1165,535,1.8,700],[19.58,960,535,1.8,640],[21.2,725,560,2.15,480],[25.42,580,650,2.9,300]],s6:[[0,1260,535,1.8,700],[13.5,1290,560,2,620],[19.25,1040,600,2.2,300],[21.58,1255,540,1.8,300,1],[22.5,580,650,2.9,300],[23.5,1265,535,1.8,300],[24.17,1200,535,1.8,300],[26.42,1246,430,2.4,300]]}}};
+for(const S of Object.values(SHORTS))for(const q of S.segs){q[1]=Math.round(q[1]*24)/24;q[2]=Math.round(q[2]*24)/24;}      // on the film's own frames, so mouths and smoothing match
+const len=S=>S.segs.reduce((a,q)=>a+q[2]-q[1],0);
+// words on the screen: two to four at a time, never across two speakers or two sentences
+function chunks(S){const W=JSON.parse(fs.readFileSync(__dirname+'/lips/words.json')),o=[],MAX=23;let T=0;
+  for(const [k,a,b]of S.segs){const L=(W[k.slice(1)]||[]).filter(w=>w[0]>=a-.05&&w[1]<=b+.3);let sent=[];const len=q=>q.map(w=>w[2]).join(' ').length;
+    const put=q=>{if(q.length)o.push({t0:T+q[0][0]-a,t1:T+q[q.length-1][1]-a,s:q.map(w=>w[2]).join(' '),who:q[0][4]});};
+    // a sentence goes up whole if it fits; if not it is cut where the pieces come out most even, a comma being the best place
+    const cut=q=>{if(len(q)<=MAX||q.length<2)return put(q);const n=Math.ceil(len(q)/MAX);let best=null;const go=(st,left,acc,cost)=>{if(best&&cost>=best.c)return;if(left===1){const r=q.slice(st),c=cost+(len(r)>MAX?90:0)+(MAX-len(r))**2*.02+(r.length<2?14:0);if(!best||c<best.c)best={c,a:[...acc,r]};return;}for(let e=st+1;e<=q.length-left+1;e++){const r=q.slice(st,e),l=len(r);if(l>MAX&&e>st+1)break;const last=q[e-1][2],c=(MAX-l)**2*.02+(l>MAX?90:0)+(/[,]$/.test(last)?-5:/^(a|an|the|of|to|is|in|and|are|i'm|my|for|by)$/i.test(last)?5:0)+(r.length<2?10:0);go(e,left-1,[...acc,r],cost+c);}};go(0,n,[],0);if(!best)go(0,n+1,[],0);(best?best.a:[q]).forEach(put);};
+    L.forEach((w,i)=>{sent.push(w);const n=L[i+1];if(!n||n[3]!==w[3]||/[.!?]$/.test(w[2])){cut(sent);sent=[];}});T+=b-a;}
+  o.forEach((q,i)=>{const n=o[i+1];q.t0-=.04;const gap=n?n.t0-.04-q.t1:9;q.t1=gap<.45?n.t0-.04:q.t1+.3;});return o;}
+function text(c,s,x,y,z,col,o={}){if(o.k!==undefined&&o.k<=0)return;c.save();c.font=z+'px Anton';c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';const w=c.measureText(s).width,m=o.max||940;if(w>m){z=Math.floor(z*m/w);c.font=z+'px Anton';}c.translate(x,y);if(o.rot)c.rotate(o.rot*Math.PI/180);if(o.k)c.scale(o.k,o.k);c.strokeStyle='#15100e';c.lineWidth=z*(o.w||.24);c.strokeText(s,0,0);c.fillStyle=col;c.fillText(s,0,0);c.restore();}
+const pop=u=>u<=0?0:u>=1?1:1-(1-u)**3*(1-2.2*u*(1-u));
+async function draw(T,S,TL,CH){let t=T,seg=null;for(const q of S.segs){if(t<q[2]-q[1]-1e-6){seg=q;break;}t-=q[2]-q[1];}const c=TL.c;
+  if(seg){const sc=await TL.scene(seg[0]),u=Math.round((seg[1]+t)*24)/24,L=S.cam[seg[0]];let m=L[0];for(const q of L)if(u>=q[0]-1e-6)m=q;TL.frame(sc,u,{[m[5]?'f':'w']:[m[1],m[2],m[3]]});
+    const h=S.hook;if(T<h[1]){const k=1*(T>h[1]-.14?Math.max(0,(h[1]-T)/.14):1);if(k>0)h[2].forEach((s,i)=>text(c,s,540,h[3]+i*150,136,i===h[2].length-1?'#ffd23a':'#ffffff',{k,rot:-1.6,max:960}));}
+    for(const q of CH)if(T>=q.t0&&T<q.t1)text(c,q.s,540,T<h[1]?Math.max(m[4],h[3]+305):m[4],98,'#ffffff',{w:.22,max:900});}
+  else{const sc=await TL.scene('s1'),u=T-len(S);TL.frame(sc,34.42+Math.min(.27,u*.108),{w:[745,540,1.8]});TL.raw(1,0,0,1,0,0);const g=c.createLinearGradient(0,0,0,760);g.addColorStop(0,'rgba(12,9,8,.92)');g.addColorStop(.62,'rgba(12,9,8,.80)');g.addColorStop(1,'rgba(12,9,8,0)');c.fillStyle=g;c.fillRect(0,0,1080,760);
+    S.card.forEach((s,i)=>text(c,s,540,190+i*150,138,i?'#ffd23a':'#ffffff',{k:pop((u-.05-i*.12)/.2),rot:-1.6,max:960}));const k=pop((u-.5)/.22);if(k>0)text(c,'Full episode on our channel',540,478,66,'#ffffff',{k,w:.2,max:900});}}
+async function go(mode,key,a){const TL=require('./tall'),S=(snap(key),SHORTS[key]),CH=chunks(S),END=len(S)+CARD;if(mode==='info'){console.log(key,END.toFixed(2)+'s');CH.forEach(q=>console.log(q.t0.toFixed(2),q.t1.toFixed(2),q.s));process.exit(0);}
+  if(mode==='sheet'){const [out,ts,cols=8,w=300]=a,F=ts==='all'?Array.from({length:Math.ceil(END/1.6)},(_,i)=>.3+i*1.6):ts.split(',').map(Number),h=Math.round(w*16/9),o=ST2(w*cols,h*Math.ceil(F.length/cols)),x=o.getContext('2d');for(let i=0;i<F.length;i++){await draw(F[i],S,TL,CH);x.drawImage(TL.cv,(i%cols)*w,Math.floor(i/cols)*h,w,h);x.fillStyle='#fff';x.fillRect((i%cols)*w,Math.floor(i/cols)*h,44,16);x.fillStyle='#c00';x.font='13px sans-serif';x.fillText(F[i].toFixed(2),(i%cols)*w+3,Math.floor(i/cols)*h+12);}fs.writeFileSync(out,o.toBuffer('image/jpeg',88));process.exit(0);}
+  const out=a[0],F0=+(a[1]||0),{spawn}=require('child_process'),ff=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r','24','-i','-','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p',out],{stdio:['pipe','inherit','inherit']}),done=new Promise(r=>ff.on('close',r)),N=Math.round(END*24);
+  for(let i=F0;i<N;i++){await draw(i/24,S,TL,CH);if(!ff.stdin.write(Buffer.from(TL.cv.data())))await new Promise(r=>ff.stdin.once('drain',r));if(i%240===0)console.log(i,N);}ff.stdin.end();process.exit(await done);}
+function snap(key){const o=require('child_process').spawnSync(process.execPath,[__filename,key],{encoding:'utf8',maxBuffer:1<<26});if(o.status)throw new Error(o.stderr);const C=JSON.parse(o.stdout.slice(o.stdout.indexOf('@@')+2)),S=SHORTS[key];
+  for(const k in S.cam)for(const m of S.cam[k]){if(!m[0])continue;let b=null;for(const f of C[k]||[])if(Math.abs(f/24-m[0])<.3&&(b===null||Math.abs(f/24-m[0])<Math.abs(b/24-m[0])))b=f;if(b!==null)m[0]=b/24;else m.free=1;}
+  const left=[];for(const [k,a,b]of S.segs)for(const f of C[k])if(f/24>a+.01&&f/24<b-.01&&!S.cam[k].some(m=>Math.abs(m[0]*24-f)<.01))left.push(k+' '+(f/24).toFixed(2));
+  console.log(key,'| my own cuts inside a shot:',Object.entries(S.cam).flatMap(([k,L])=>L.filter(m=>m.free).map(m=>k+' '+m[0])).join(', ')||'none','| scene cuts I have no camera for:',left.join(', ')||'none');}
+if(require.main===module)(async()=>{global.TALL=1;const S=SHORTS[process.argv[2]],{createCanvas}=require('@napi-rs/canvas'),cv=createCanvas(96,54),c=cv.getContext('2d'),st=c.setTransform.bind(c);let first=null;c.setTransform=(...a)=>{const m=typeof a[0]==='number'?a:[a[0].a,a[0].b,a[0].c,a[0].d,a[0].e,a[0].f];if(!first&&!(m[0]===1&&m[4]===0&&m[5]===0))first=m;return st(...a);};const FX=require('./biped').FIX,out={};
+  for(const [k,a,b]of S.segs){const sc=require('./'+k+'.js');if(sc.init)await sc.init();let p=null;out[k]=out[k]||[];for(let f=Math.round(a*24);f<Math.round(b*24);f++){first=null;FX.frame=f;FX.cnt=new Map();c.setTransform(1,0,0,1,0,0);sc.frame(c,f/24);const m=first||[1,0,0,1,0,0];if(p&&(Math.abs(m[0]/p[0]-1)>.02||Math.abs(m[4]-p[4])>40||Math.abs(m[5]-p[5])>40))out[k].push(f);p=m;}}
+  process.stdout.write('@@'+JSON.stringify(out));process.exit(0);})();
+const ST2=(w,h)=>require('@napi-rs/canvas').createCanvas(w,h);
+module.exports={SHORTS,len,CARD,chunks,go};

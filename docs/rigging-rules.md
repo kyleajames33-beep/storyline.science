@@ -114,3 +114,10 @@ Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses;
 - Anyone drawn "until time X" must be drawn until a cut, never until a round number: use the shot's own end (`C4`), not `9`.
 - If `meet()` in `semmacts.js` says two arm poses are more than about 150 apart, go through a drawn pose between them (open hand, then `ring`, then `neck`). One change alone will jump.
 - When one thing passes in front of another, keep the same order on every frame of the hand-over.
+
+## Tall films (Shorts), 30 Dec
+- Never crop the wide film. `tall.js` draws the scene again with a new camera for every shot. At size 1.8 the whole height of a set (0 to 1067) fills the screen and about 600 units across, which holds two people talking.
+- The floor is in the picture, so everyone needs whole legs, hands and shoes. Check seated and kneeling people first.
+- Words go in the empty space above heads, never low down, where the phone app puts its own buttons and text.
+- Camera changes must land on the scene's own cuts to the frame (`snap()` in `shorts.js` does it) and scene times must be whole frames. Run `shortcheck.py` on the finished file: it lists any picture that lasts one to three frames.
+- Flashes and fades drawn as a 1920x1080 box are stretched to the tall picture by `tall.js`.
