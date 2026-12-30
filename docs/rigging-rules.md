@@ -55,6 +55,9 @@ So: when a scene is finished, somebody who didn't make it goes through the whole
 ## Walking
 Use `gait.js` (`walk(...)`, then `W.dress(p,t)`): heel lands, body sinks, rises over the straight leg, the other foot passes high, heel peels off, arms swing against the legs, the coat is pushed by the knees. Measured from the drawn cycle in `public/motion-ib/semmelweis/walk`. A step is at most 0.7 of a leg and at least 0.36 s; if he has to cover more ground, start him closer or cut. Never slide anyone.
 
+## Cuts between two pictures of the same people
+A cut has to change the picture or it looks like a mistake. **Same people in both shots: at least a third bigger or smaller, or a clearly different set of people, or don't cut.** An object changing hands is hidden by a real change of size, never by a small one. Nobody half in the edge of a close shot (a stray hand or half a face): leave them out of it. Check: `python3 weakcut.py FILE` (single big differences marked WEAK are the ones to look at; runs of small ones are only movement).
+
 ## Changing from one drawn arm to another
 Swap while the arm is moving fast, when both are within the limits and the hand is in nearly the same place. Better still: swap behind a body, or on a cut.
 
@@ -62,6 +65,7 @@ Swap while the arm is moving fast, when both are within the limits and the hand 
 Semmelweis (`people/semm.js`, `build_semm7.py`, `build_semm7b.py`, `test-semm.js`). Everyone else gets the same treatment.
 
 ## Wanted list (poses we don't have)
+**30 Dec 2026: every pose below has now been drawn** (45 pictures, Kyle's Gemini, all right first time) and is in `masters/`. `docs/pose-jobs.md` says which file is which and `docs/decision-log.md` where each one is used. The list stays as a record of what was missing; add new ones at the end.
 Ready-to-paste prompts, one line per picture: `pose-jobs.md`.
 Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses; always give it the approved drawing and ask for the same person, same line, plain white behind.
 

@@ -1,5 +1,7 @@
 # Drawing jobs: the poses we don't have (ready to run, 30 Dec 2026)
 
+> **All done, 30 Dec 2026, noon.** Every job below was drawn in Kyle's Gemini on the first try. Used in the episodes except: Des lifting his hat, Des pouring, the two men half-way to the kerb, the barrel roller, Lizzie at the pump from the front, Lizzie lifting, the waving workman. The page is kept because the opening and the one-chat-per-person way of working are what made it go right.
+
 Made from the wanted list in `rigging-rules.md`. Run in Kyle's Gemini first; ChatGPT only for the ones Gemini misses. One new chat per person, so nobody's face drifts. Upload the reference drawing(s), paste **the opening** and then the job's line. Save each picture under the file name given, in `masters/`.
 
 **Keep or redo:** the face, clothes and line thickness match the reference; five fingers, thumbs on the right side; both arms whole from shoulder to fingertips; both feet flat and complete; nothing cut off; plain white behind. Two tries in Gemini, then ChatGPT.

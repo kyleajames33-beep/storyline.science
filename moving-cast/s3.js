@@ -30,7 +30,7 @@ const arm=(K,v)=>t=>({v,u:K.u(t),f:K.f(t),h:K.h?K.h(t):undefined});
 const T=trk;
 const {crew,sand:SAND}=require('./crewacts');
 // Jayden's far arm: tiny, between finger and thumb; then his own open hand, where you get them; have you got a microscope: both hands turned out
-const JACT=crew(jay,{N:[[0,'armN'],[45.36,'spreadN',.42],[46.4,'armN',.5]],F:[[0,'hang'],[40.62,'pinch',.5,[-7,-12,-10]],[42.0,'palm',.4,[2,16,18]],[43.36,'hang',.6],[45.36,'spread',.42],[46.4,'hang',.5]]});
+const JACT=crew(jay,{N:[[0,'armN']],F:[[0,'hang'],[40.62,'pinch',.5,[1,2,0]],[42.0,'palm',.4,[2,16,18]],[43.36,'hang',.6],[45.30,'scope',.46],[46.5,'hang',.55]]});
 const {acts:ACTS}=require('./semmacts'),ACT3=ACTS([[0,'hang'],[5.5,'palmF',.55],[8.2,'palms',.55],[10.9,'hang',.7],[19.55,'palmF',.55],[21.0,'ring',.5],[23.75,'palms',.6],[26.3,'hang',.7],[28.36,'palmF',.42],[28.68,'neck',.46],[30.34,'hang',.02],[43.85,'show',.5],[45.4,'hang',.7],[48.3,'fold',.75],[52.35,'hang',.7]]);
 // ================================================================= shots
 // he starts out in the corridor, behind the door frame. the falls are the ones the sound has
@@ -83,8 +83,8 @@ const SCX=t=>{const u=cl((t-47.02)/.60);return u<.16?.55*u*u/.16:u<.80?.088+(u-.
 const semmArms=Object.getPrototypeOf(semm).arms;semm.arms=function(k,fr){if(k==='N'&&this.armLast)return;semmArms.call(this,k,fr);};
 {const e0=jay.eye;let q=0;jay.eye=function(E,W,lid,g,e){const sq=(this.p&&this.p.squint)||0,near=(q++)%2===0;return e0.call(this,E,W,near?Math.max(lid,sq):Math.max(-.1,lid-.12*sq),g,e);};}
 function table(c){F.poly(c,[[-200,846],[2200,846],[2200,1200],[-200,1200]],'#17110f');F.poly(c,[[-200,850],[2200,850],[2200,930],[-200,930]],EVE('#7a5236'));F.poly(c,[[-200,934],[2200,934],[2200,1200],[-200,1200]],EVE('#5d3c27'));c.strokeStyle=EVE('#5f3f2a');c.lineWidth=2;for(let i=0;i<9;i++){c.beginPath();c.moveTo(-60+i*230,864+(i*37)%52);c.bezierCurveTo(40+i*230,860+(i*37)%52,90+i*230,870+(i*37)%52,150+i*230,863+(i*37)%52);c.stroke();}}
-function scope(c,t){cam(c,948,600,1.74);const px=px0(t),SA={x:1048,y:1010,s:SS,dir:-1};let sP;room(c,t,()=>{
-    {const d=desBase(t);d.face.gaze=[T(.8,[[48.7,.16,.95],[51.8,.16,.8]])(t),T(.35,[[47.7,.16,.2],[48.7,.16,.6],[51.8,.16,.15]])(t)];d.head+=T(0,[[47.0,.4,3],[48.8,.5,6],[51.7,.5,0]])(t);d.face.lid=Math.max(.04,blink(t,[47.9,50.9,52.7]));person(c,des,'des',d,{x:1356,y:1012,s:DS,dir:-1});}
+function scope(c,t){cam(c,868,618,2.14);const px=px0(t),SA={x:1048,y:1010,s:SS,dir:-1};let sP;room(c,t,()=>{
+    {const d=desBase(t);d.face.gaze=[T(.8,[[48.7,.16,.95],[51.8,.16,.8]])(t),T(.35,[[47.7,.16,.2],[48.7,.16,.6],[51.8,.16,.15]])(t)];d.head+=T(0,[[47.0,.4,3],[48.8,.5,6],[51.7,.5,0]])(t);d.face.lid=Math.max(.04,blink(t,[47.9,50.9,52.7]));/* close on the two of them and the microscope: Des is just out of the picture */}
     // Semmelweis takes it by the pillar, low down, leans on it and walks it across. his shoulder goes with it
     const s=sP=semmBase(t),on=1-T(0,[[47.82,.5,1,.95]])(t),go=SCX(t),lean=trk(.55,[[46.75,.25,.75],[47.02,.5,1.12],[47.62,.16,.98],[47.85,.55,0]])(t);
     s.y=mix(150,176,go)*on+10*sin(Math.PI*go)*on;s.hip=6*lean;s.chest+=mix(14,27,go)*on;s.hx=-38*on;s.hy=-6*on;s.head+=-11*on+T(4,[[47.9,.5,-1],[48.65,.5,8],[49.55,.3,-3],[50.05,.4,5],[50.55,.35,-3],[52.5,.4,8],[53.2,.4,1]])(t);s.sh+=-16*lean;

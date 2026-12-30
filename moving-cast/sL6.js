@@ -68,11 +68,14 @@ function desD(t){const p=P('desl',t),g=S.inv('desl',dD,...holdG(t)),h=-20,o=ko(h
   p.chest+=trk(4,[[43,.5,2],[45.3,.5,0],[47.9,.5,4],[50.2,.7,0]])(t);p.head+=trk(3,[[42.9,.4,-1],[45.4,.4,2],[46.1,.4,-3],[47.9,.5,5],[50.3,.6,2]])(t);p.face.gaze=look([[41.3,.9,-.15],[42.9,.95,-.1],[44.3,.8,.25],[45.2,.95,-.1],[47.7,.7,.35],[48.6,.95,-.05],[49.3,.8,.3],[50.4,.95,-.1]])(t);p.face.brow=trk(.4,[[43,.4,.7],[46.4,.4,.2],[47.9,.4,.8]])(t);p.face.worry=trk(.4,[[43,.4,.2],[46.5,.4,.9],[50.3,.6,.5]])(t);p.face.smile=trk(.1,[[42.9,.4,.6],[46.6,.5,.0],[48.0,.6,.35],[50.4,.6,.5]])(t);
   if(t>=TL)p.armF=gone(t);else{const q=aim(des,p,'F','kettle',[g[0]-o[0],g[1]-o[1]],h);p.armF={v:'kettle',u:q[0],f:q[1],h:q[2]};}return p;}
 const lizAt=t=>{const u=sm(t,42.0,42.75);return{x:mix(2176,2170,u),y:mix(1262,1300,u),dir:-1,s:mix(.275,.285,u),u};};
+// she puts her open hand out for it (30 Dec, lizzie-reach.png), and on the cut she has it
+const RE=arm(liz,'F',[[0],[48.75,'reachF',.62,[8,20,14]],[49.42,'reachF',.50,[0,25,12]]]);
 function lizP(t,a){const p=P('liz',t);const w=(t-42.0)/.75;if(w>0&&w<1){const k=w<.5?'F':'N',v=w<.5?w*2:w*2-1;p.legs[k].y-=60*sin(Math.PI*v);p.legs[k].air=1;p.skirt=.4*sin(w*Math.PI*2);}
   p.face.gaze=look([[41,.9,-.05],[42.9,.95,-.08],[44.4,.85,.45],[45.5,.95,-.08],[47.4,.5,.6],[48.3,.85,.5],[49.9,.8,.35],[50.7,.95,-.1]])(t);p.face.worry=trk(.5,[[45.9,.4,.9],[50.6,.5,.6]])(t);p.face.brow=trk(.1,[[42.9,.3,.5],[44.6,.4,.2],[46,.3,.5],[50.7,.4,.5]])(t);p.face.smile=trk(-.2,[[46,.3,-.35],[50.9,.7,.05]])(t);p.head+=trk(0,[[43.0,.4,-3],[44.5,.4,4],[45.9,.4,-2],[47.4,.5,6],[48.3,.5,5],[50.7,.5,-4]])(t);p.braid=trk(0,[[43,.5,3],[50,.5,-4]])(t);
+  if(t<TL&&t>48.7){p.armF=RE(t,sin(t*1.6)*.5);p.chest+=3*sm(t,48.8,49.4);}
   if(t>=TL){p.hold='kettle';p.armN={v:'ket'};p.armF={};p.ks=1.32;p.tilt=2.4*sin((t-TL)*5)*Math.exp(-(t-TL)*1.8);p.chest+=4*Math.exp(-(t-TL)*3);}
   return p;}
-function forty(c,t){const n=shot(t);if(n===7)cam(c,2046,1100,1.30);else if(n===8)cam(c,2046,1086,1.95);else cam(c,2060,1086,2.08);const o=trk(0,[[41.47,.85,1,.97]])(t),a=lizAt(t),out=a.y>1270;des.flip=true;
+function forty(c,t){const n=shot(t);if(n===7)cam(c,2046,1100,1.30);else if(n===8)cam(c,2046,1086,1.95);else cam(c,2087,1004,2.90);const o=trk(0,[[41.47,.85,1,.97]])(t),a=lizAt(t),out=a.y>1270;des.flip=true;
   ST.back(c,t,{d2:o,in2:out?null:()=>S.put(c,liz,'liz',lizP(t,a),a)});const old=L.TI;for(const B of[des,liz])B.tint=TD;
   if(out){c.fillStyle='rgba(40,26,24,.40)';c.beginPath();c.ellipse(a.x+8,a.y+2,52,8,0,0,7);c.fill();}
   // his arm holds the kettle out in front of her step; once she has it, she and the kettle are in front of his hand
@@ -84,7 +87,12 @@ const Z=[[950,644,1.27],[640,652,2.0],[812,640,1.55],[938,644,1.24],[742,650,1.7
 function things(c,t){RM.bottle(c,1404,727,.78);RM.tubes(c,1262,716,.62);RM.jar(c,1330,716,.8);if(!(shot(t)===6&&t>=TK))ketTable(c);}
 // the name of the pump on the plan, the same slip of paper as in scene 3
 function label(c){const m=RM.M,a=-13*S.R,q=(u,v)=>m(u,v),W_=142,u0=30,v0=80,h=25;RM.poly(c,[q(u0+2,v0+3),q(u0+W_+3,v0+3),q(u0+W_+3,v0+h+3),q(u0+2,v0+h+3)],'rgba(60,40,24,.35)');RM.line(c,[q(8,9),q(u0+10,v0+2)],'#a5342a',2.6);RM.poly(c,[q(u0,v0),q(u0+W_,v0),q(u0+W_,v0+h),q(u0,v0+h)],'#efe3c4','#3a2a1e',2);const p=q(u0+W_/2,v0+h/2+.5);c.save();c.translate(...p);c.rotate(a);c.font='17.5px FELL';c.fillStyle='#3a2a1e';c.textAlign='center';c.textBaseline='middle';c.fillText('Broad Street pump',0,0);c.restore();}
-function frame(c,t){const n=shot(t);if(n>=7){forty(c,t);c.setTransform(1,0,0,1,0,0);return;}cam(c,...Z[n]);R.back(c,t,{map:200});label(c);PE(c,'mate',mateP(t),at.mate);PE(c,'jayden',jayP(t),at.jayden);R.table(c);things(c,t);PE(c,'white',whiteP(t),at.white);if(n===6)PE(c,'snow',snowP(t),{...at.snowB,x:640,y:976,dir:1});chairDes(c,t);
+// shot 1 (30 Dec): he feels Des's pulse. Both men are one drawing (people/pulse.js); Des keeps his mug in his other hand
+const PULSE=require('./people/pulse')(S);PULSE.des.tint=PULSE.snow.tint=snow.tint;const PS=.372,PX=342,PY=390.5,pT=q=>[PX+q[0]*PS,PY+q[1]*PS];
+function pulse(c,t){const d=base(t),s=snowP(t),lw=f=>{c.save();c.translate(0,CH.y*(1-.95));c.scale(1,.95);f();c.restore();};d.hip=s.hip=0;s.head-=7;d.chest=.5*(d.chest-1.4)+.8*sin(t*1.6);s.chest=.6*(s.chest-1.4)+.7*sin(t*1.5+1);
+  lw(()=>{Q.back(c,CH.x,CH.y);Q.front(c,CH.x,CH.y);});stool(c);c.fillStyle=R.shade;c.beginPath();c.ellipse(618,1002,104,13,0,0,7);c.fill();c.beginPath();c.ellipse(884,1000,86,12,0,0,7);c.fill();
+  PULSE.des.draw(c,{...d,skip:['pdArmN']},pT,PS);lw(()=>Q.arm(c,CH.x,CH.y));PULSE.des.draw(c,{...d,only:['pdArmN']},pT,PS);PULSE.snow.draw(c,s,q=>pT(PULSE.toDes(q[0],q[1])),PS*PULSE.k);}
+function frame(c,t){const n=shot(t);if(n>=7){forty(c,t);c.setTransform(1,0,0,1,0,0);return;}cam(c,...Z[n]);R.back(c,t,{map:200});label(c);PE(c,'mate',mateP(t),at.mate);PE(c,'jayden',jayP(t),at.jayden);R.table(c);things(c,t);PE(c,'white',whiteP(t),at.white);if(n===6)PE(c,'snow',snowP(t),{...at.snowB,x:640,y:976,dir:1});if(n===0){pulse(c,t);R.air(c,t);c.setTransform(1,0,0,1,0,0);return;}chairDes(c,t);
   if(n===6){des.flip=true;PE(c,'desl',taking(t),desT);des.flip=false;}else PE(c,'snow',snowP(t),at.snowB);
   R.air(c,t);c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

@@ -104,10 +104,10 @@ function semP(t){const [o,w]=V.lip('semm',t),e=em(V,'semm',t),b=sin(t*1.5+2);
   p.face.brow+=trk(0,[[65.4,.3,.35],[69.7,.4,.1],[70.9,.3,.5],[73.8,.5,0],[76.6,.4,.4],[79.78,.25,.8],[82.3,.4,.35]])(t);p.face.worry=trk(.4,[[69.6,.4,.8],[76.5,.5,.6],[79.8,.3,.3],[82.4,.4,.9]])(t);p.face.smile=trk(-.1,[[70.6,.5,.1],[73.6,.5,-.2],[82.9,.5,.35]])(t);p.face.lid=Math.max(trk(.05,[[73.7,.4,.2],[76.5,.3,.05],[79.75,.2,0]])(t),blink(t,[65.2,67.65,69.5,72.9,74.85,77.7,79.74,82.35]));return p;}
 // the old nurse has made room for him: she stands back by the doors, behind his shoulder, with her hands together. small, and quiet
 function standBy(c,t){const y=775,s=.42*1.39*(y-646)/382.25,b=sin(t*1.3),st=1-sm(t,64.95,65.75),j=trk(0,[[65.02,.6,1,.95]])(t),x=968+17*st;oval(c,x,y-5,34,5,SH);
-  X6.nurseStand(c,{x,y:y+3*sin(Math.PI*cl((t-64.95)/.5))*.6,s,dir:1},{loose:1,lean:1.5+.35*b-2*st+trk(0,[[74.4,.9,1.2],[79.9,.6,-.6]])(t),sh:4*b,x:4*sin(t*.6),sway:.25*sin(t*.8)-1.2*st,head:trk(5,[[65.7,.6,2],[68.1,.6,5],[72.3,.6,1],[74.6,.7,6],[79.95,.4,-5],[82.2,.8,4]])(t)+.6*sin(t*.55),arm:mix(-40,-74,j)+.6*b,fore:mix(-34,-66,j)+.8*b,hand:mix(-14,-30,j),cheek:mix(0,9,j)+.8*b,
+  X6.nurseFold(c,{x,y:y+3*sin(Math.PI*cl((t-64.95)/.5))*.6,s,dir:1},{lean:1.5+.35*b-2*st+trk(0,[[74.4,.9,1.2],[79.9,.6,-.6]])(t),sh:4*b,x:4*sin(t*.6),sway:.25*sin(t*.8)-1.2*st,head:trk(5,[[65.7,.6,2],[68.1,.6,5],[72.3,.6,1],[74.6,.7,6],[79.95,.4,-5],[82.2,.8,4]])(t)+.6*sin(t*.55),arm:mix(-40,-74,j)+.6*b,fore:mix(-34,-66,j)+.8*b,hand:mix(-14,-30,j),cheek:mix(0,9,j)+.8*b,
     face:{smile:trk(-.1,[[66,.8,.15],[76.6,.8,-.25],[82.5,.8,.2]])(t),brow:.45,worry:trk(.5,[[75.5,.8,.8],[82.5,.8,.5]])(t),lid:Math.max(.08,blink(t,[66.1,69.0,71.6,74.9,78.0,80.1,82.7])),gaze:looks([[64,.7,.5],[65.6,.9,.15],[68.1,1,.05],[69.9,.8,.3],[72.3,1,.05],[74.3,.75,.35],[79.95,.5,-.75],[81.1,.8,.25]])(t)}});}
-function floor2(c,t){const V_=t<73.9?0:t<79.45?1:2;const Z=[[.86,196],[1.0,20],[.86,196]][V_],s=Z[0],ox=[150,-90,150][V_],oy=1080-1068*s;
-  cam(c,...[[1236,668,2.05],[1262,676,2.5],[1236,668,2.05]][V_]);Y.draw(c,t,{mins:223+(t-60)/60});standBy(c,t);c.setTransform(1,0,0,1,0,0);
+function floor2(c,t){const V_=t<73.9?0:t<79.45?1:2;const s=[.86,1.2,.86][V_],ox=[150,-335,150][V_],oy=[1080-1068*.86,-48,1080-1068*.86][V_];
+  cam(c,...[[1236,668,2.05],[1290,672,3.0],[1236,668,2.05]][V_]);Y.draw(c,t,{mins:223+(t-60)/60});if(V_!==1)standBy(c,t);c.setTransform(1,0,0,1,0,0);
   const at={x:ox+(1720-35)*s,y:oy+1330*s,s};flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(q=>[ox+q[0]*s,oy+q[1]*s]),SH);annaShade(c,at);anna.draw(c,annaP(t),annaT(at),s);semm.draw(c,semP(t),q=>[ox+q[0]*s,oy+q[1]*s],s);}
 // looking out of the copper door from the inside: its rim around the picture
 const {Path2D}=require('@napi-rs/canvas');function rim(c,dx){const R=(x0,y0,x1,y1,r)=>{c.moveTo(x0+r,y0);c.lineTo(x1-r,y0);c.quadraticCurveTo(x1,y0,x1,y0+r);c.lineTo(x1,y1);c.lineTo(x0,y1);c.lineTo(x0,y0+r);c.quadraticCurveTo(x0,y0,x0+r,y0);c.closePath();};c.save();c.translate(dx,0);
@@ -121,7 +121,7 @@ const CLK=t=>220+t/60;
 function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);
   if(n===0){cam(c,960,540,1);Y.draw(c,t,{mins:CLK(t)});pair(c,t,{x:1812,y:1016,s:.262});motes(c,t,22,300,1500,250,900);const k=1-sm(t,.25,1.25);if(k>0){c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(8,6,6,${k})`;c.fillRect(0,0,1920,1080);}return;}
   if(n===1||n===10||n===12){const L=n!==1;cam(c,L?1100:1068,L?668:672,L?1.75:1.62);Y.draw(c,t,{mins:CLK(t)});c.setTransform(1,0,0,1,0,0);pair(c,t,{x:1846,y:1118,s:.75});return;}
-  if(n===2){const u=sm(t,11.5,12.6);cam(c,mix(1010,962,u),mix(690,694,u),mix(2.2,2.75,u));Y.draw(c,t,{mins:CLK(t)});c.setTransform(1,0,0,1,0,0);pair(c,t,{x:mix(1880,1960,u),y:mix(1200,1262,u),s:mix(.80,.90,u)});return;}
+  if(n===2){const u=1;cam(c,mix(1010,962,u),mix(690,694,u),mix(2.2,2.75,u));Y.draw(c,t,{mins:CLK(t)});c.setTransform(1,0,0,1,0,0);pair(c,t,{x:1945,y:1370,s:1.04});return;}
   if(n===3){const u=sm(t,16.9,18.1);cam(c,mix(760,725,u),mix(560,520,u),mix(1.35,1.62,u));wallScene(c,t,n);return;}
   if(n===4){const u=sm(t,24.15,24.95);cam(c,mix(1012,1052,u),668,2.3);Y.draw(c,t,{mins:CLK(t)});c.setTransform(1,0,0,1,0,0);rim(c,mix(0,-46,u));put(c,mate,'mate',mateP(t),{x:mix(488,424,u),y:1690,s:.78,dir:1});return;}
   if(n===5){cam(c,708,478,2.2);wallScene(c,t,n);return;}

@@ -140,7 +140,7 @@ const hM=y=>ps(y)/930*.97,hP=y=>ps(y)/950;
 // the same, but how far along is up to us: w.at(d), w.dOf(x) how far somebody is who has got to x
 function way(P,h){const r=route(P,h,0,1,1),W=r(0),tot=r.tot,n=400,X=[];for(let i=0;i<=n;i++)X.push(W.yAt?r(i/n).x:0);const sg=Math.sign(X[n]-X[0]);return{tot,at:d=>{const q=r(d/tot);return{x:q.x,y:q.y,s:q.s};},yAt:W.yAt,dOf:x=>{if((x-X[0])*sg<=0)return 0;let i=0;while(i<n&&(X[i+1]-x)*sg<0)i++;return i>=n?tot:tot*(i+(x-X[i])/((X[i+1]-X[i])||1))/n;}};}
 // out they come, one, then the other, and they are gone past the edge of the picture before it changes
-const V8=[1246,702,2.62],V9=[1200,650,2.3];      // V9 is the empty corridor's picture too: he is left standing in the same frame they walked out of
+const V8=[1200,650,2.3],V9=[1200,650,2.3];      // V9 is the empty corridor's picture too: he is left standing in the same frame they walked out of
 const R1=route([[1283,746],[1306,772],[1420,846],[1560,905],[1790,985]],hM,16.80,18.52,.249),R2=route([[1282,746],[1296,766],[1392,826],[1530,884],[1790,968]],hM,17.08,18.64,.236);
 // before that they are inside the room: they come from behind the left-hand door post, and from deeper in, so smaller. the big one is pulling the doors open as she comes
 const inside=(R,t0,K)=>{const rate=(R(t0+1).dist-R(t0).dist),at=(t,a)=>trk2(t,[...K.map(q=>[q[0],q[a]]),[t0,a===1?R(t0).x:R(t0).y],[t0+.07,a===1?R(t0+.07).x:R(t0+.07).y]]);return t=>{const r=R(t);if(t>=t0)return r;const y=at(t,2);return{...r,x:at(t,1),y,s:hM(y),yAt:q=>q<0?at(t0+q/rate,2):r.yAt(q)};};};

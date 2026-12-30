@@ -42,7 +42,7 @@ const OX=OK.map(q=>[q[0],q[1]]),OY=OK.map(q=>[q[0],q[2]]),OFFW={T:OT,path:t=>{co
 function nurseOff(c,t,v){if(t>5.5)return;cam(c,...v);const r=sm(t,3.30,3.92),b=sin(t*2.2);
   RN(c,t,(x,y,k)=>({x,y,s:k*2}),{loose:1,dip:key(t,[[3.2,520],[3.36,455],[3.62,235],[3.86,18],[3.97,-6],[4.08,0]]),lean:mix(25,2,sm(t,3.42,3.98))+.4*b,sh:mix(-16,0,r)+2*b,head:mix(4,0,r)+trk(0,[[3.84,.3,-5],[4.2,.3,3]])(t),sway:0,arm:mix(-58,-34,r),fore:mix(-46,-26,r),hand:-14,cheek:mix(5,0,r),
     face:{smile:-.75,brow:trk(.7,[[3.8,.25,1.1]])(t),worry:1,lid:Math.max(.02,blink(t,[3.80])),gaze:looks([[3.2,.85,.75],[3.84,1,-.05]])(t)}},OFFW);c.setTransform(1,0,0,1,0,0);}
-function two(c,t,s,ox,v){hall(c,t,v,{stu:false,one:0});nurseOff(c,t,v);const oy=1080-1068*s,at={x:ox+(1720-35)*s,y:oy+1330*s,s},T=q=>[ox+q[0]*s,oy+q[1]*s];flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);const h=t>=GR&&t<LET;
+function two(c,t,s,ox,v,oy=1080-1068*s){hall(c,t,v,{stu:false,one:0});nurseOff(c,t,v);const at={x:ox+(1720-35)*s,y:oy+1330*s,s},T=q=>[ox+q[0]*s,oy+q[1]*s];flat(c,[[200,1010],[500,960],[1080,985],[1120,1050],[900,1090],[300,1090]].map(T),SH);annaShade(c,at);const h=t>=GR&&t<LET;
   // his arm goes in between her hands
   const ap=annaP(t);if(h)ap.hide=1;anna.draw(c,ap,annaT(at),s);semm.draw(c,semP(t),T,s);if(h){ap.hide=0;ap.front=1;anna.draw(c,ap,annaT(at),s);}}
 // ------------------------------------------------------------------ he lifts them to his face
@@ -76,5 +76,5 @@ const S1=require('./s1');S1.riser(nurse);const MORN=[[24.15,.9,[26,36,72,.34]],[
 function trudge(c,t){let k=0;while(k+1<MORN.length&&t>=MORN[k+1][0])k++;const [t0,ph0,L]=MORN[k];S1.stairs(c,t,{v:[1200,600,1.62],ph:ph0+(t-t0)/.44,t,face:{gaze:[[.1,.9],[0,.35],[0,.9]][k],lid:Math.max([.3,.12,.34][k],blink(t,[24.6,25.3,26.05])),worry:[.4,.3,.7][k]}});c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(${L})`;c.fillRect(0,0,1920,1080);}
 const {Place}=require('./place');const BW=new Place('boardwall');
 function fifty(c,t){cam(c,1246,404,2.7);BW.layer(c,'room',0);const u=t-C[8];board(c,{upto:7+cl((u-.06)/.75)});cold(c,.16*(1)+.0);}
-function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);if(n===0)return sceneA(c,t);if(n===1)return two(c,t,.86,150,[1200,668,2.05]);if(n===2)return two(c,t,1.0,-90,[1236,676,2.5]);if(n===3||n===9)return front(c,t);[finger,water,sheets,trudge,fifty][n-4](c,t);}
+function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);if(n===0)return sceneA(c,t);if(n===1)return two(c,t,.86,150,[1200,668,2.05]);if(n===2)return two(c,t,1.2,-335,[1266,672,3.0],-48);if(n===3||n===9)return front(c,t);[finger,water,sheets,trudge,fifty][n-4](c,t);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

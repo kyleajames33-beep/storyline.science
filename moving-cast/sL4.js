@@ -1,9 +1,9 @@
 // Episode 2 scene 4, The brewery. Right beside the pump. Steam, barrels, enormous pink healthy men
-const S=require('./stage'),B=require('./brewery'),{arm,stride}=require('./lonacts');const {cam,put,inv,stand,trk,blink,cl,mix,sm,rot,sin,cos}=S;
+const S=require('./stage'),B=require('./brewery'),{arm,stride,aim}=require('./lonacts');const {cam,put,inv,stand,trk,blink,cl,mix,sm,rot,sin,cos}=S;
 const V=S.talk('L4'),END=25.8;V.END=END;Object.assign(S.SOLE,{snow:1965,white:1745,brewer:1692,brewer2:1692,brewer3:1692,brewer4:1692});Object.assign(S.MID,{snow:650,white:650,brewer:640,brewer2:640,brewer3:640,brewer4:640});
 const A=require('./acting')(S,V,{light:[.97,.915,.85],shade:'rgba(26,18,20,.36)'});const {des,br}=A;
 const snow=S.make('snow'),white=S.make('white'),boss=S.make('brewer'),gin=S.make('brewer2'),old=S.make('brewer3'),stir=S.make('brewer4');for(const f of[snow,white,boss,old])f.tint=A.TI;const FAR=S.tinter([.90,.83,.77]);for(const f of[gin,stir])f.tint=FAR;
-const CUT=[2.3,5.1,9.35,14.8,20.3],GY={des:1004,jay:992,snow:994,white:984,boss:1002},SZ={des:.30,jay:.262,snow:.285,white:.325,boss:.41};
+const CUT=[2.3,5.1,5.1,14.8,20.3],GY={des:1004,jay:992,snow:994,white:984,boss:1002},SZ={des:.30,jay:.262,snow:.285,white:.325,boss:.41};
 const BL=k=>{const a=[];let x=.7+k*.77;while(x<END){a.push(x);x+=2.2+1.7*Math.abs(sin(x*3.1+k));}return a;},bl={snow:BL(1),white:BL(2.2),boss:BL(3.1),gin:BL(4.3),old:BL(5.2),stir:BL(6.4)};
 // eyes go to whoever is talking (map: speaker -> [x,y]); extra = [t, x, y] for looks between lines
 const eyes=(map,first,extra=[])=>{const E=V.lines.filter(q=>map[q.who]).map(q=>[q.t-.08,...map[q.who]]).concat(extra).sort((a,b)=>a[0]-b[0]);const X=trk(first[0],E.map(e=>[e[0],.13,e[1]])),Y=trk(first[1],E.map(e=>[e[0],.13,e[2]]));return t=>[X(t),Y(t)];};
@@ -14,15 +14,21 @@ const hd=t=>Math.max(0,sin(t));
 // he strolls past with his own pint
 let RW=null;function rollMan(c,t,o){const s=o.s||.33,y=o.y||898,d=o.x1>o.x0?1:-1,L=Math.abs(o.x1-o.x0);RW=RW||stride(gin,{from:L/s,t1:o.t1,step:270,dt:(o.t1-o.t0)/(Math.ceil(L/s/270)+1),air:.40});const r=94,at={x:o.x1,y,s,dir:d},p={x:0,y:0,hip:0,chest:3,sh:0,head:2+2*sin(t*1.3),legs:null,belly:3*sin(t*5),coat:0,armN:{},armF:{u:1.5*sin(t*2),f:2*sin(t*2.6),h:2*sin(t*2.6)}};
   RW.dress(p,t,{F:false});const bx=at.x+d*p.x*s+d*236,turn=bx/r;p.face={open:0,smile:.8,lid:blink(t,bl.gin),gaze:[.9,.3],brow:.2};A.person(c,gin,'brewer2',p,at);}   // the barrel that rolled along by itself is out: rolling one needs a drawing of him bending to it
-stir.onGrip=(F)=>{for(const [w,k]of[[27,'#1a1512'],[17,'#9a6a3e']])F.line([[1083,430],[1083,1560]],F.arm.F.hand,w,k==='#1a1512'?k:FAR(k));};
-function stirMan(c,t,x=1062,y=815){const s=.262,at={x,y,s,dir:-1},q=t*2.35,p={x:6*sin(q),y:3,hip:1,chest:9+3*sin(q),sh:0,head:4+2*sin(q+.6),legs:stand(stir),belly:3*sin(q),coat:.12*sin(q)};p.armF={v:'grip',w:[1012+46*cos(q),716+12*sin(q)],h:5*cos(q)};p.armN={u:2*sin(q),f:3*sin(q),h:3*sin(q)};p.face={smile:.8,lid:blink(t,bl.stir),gaze:[.6,.8],brow:.1};
-  const tx=x-132,ty=y+13;B.tub(c,tx,ty,.80,t,'back');A.person(c,stir,'brewer4',p,at);B.tub(c,tx,ty,.80,t,'front');B.steam(c,t,tx,ty-100,{h:190,w:15,n:7,sp:.17,lean:24,a:.17,seed:41,col:'240,222,196'});}
+// both his hands on one long pole (30 Dec, brewer-stir.png): the pole turns about a point in the mash, the two fists are put on it, wherever it is
+const PG={F:[994,545],N:[868,937],a:17.7,b:[1015,1270]};      // where the pole goes through each fist, and its lean, in the drawing; b: the point it turns about
+stir.onGrip=(F,p)=>{const a=p.pole*S.R,u=k=>[PG.b[0]+p.px+sin(a)*k,PG.b[1]-cos(a)*k];for(const [w,k]of[[27,'#1a1512'],[17,'#9a6a3e']])F.line([u(930),u(-250)],(x,y)=>[x,y],w,k==='#1a1512'?k:FAR(k));};
+function stirMan(c,t,x=1062,y=815){const s=.262,at={x,y,s,dir:-1},q=t*2.35,p={x:8*sin(q),y:3,hip:1,chest:8+3*sin(q),sh:0,head:5+2*sin(q+.6),legs:stand(stir),belly:3*sin(q),coat:.12*sin(q),pole:-5+7*cos(q),px:10*cos(q)};p.armN={};p.armF={};
+  const a=p.pole*S.R,g=k=>[PG.b[0]+p.px+sin(a)*k,PG.b[1]-cos(a)*k],h=p.pole-PG.a;for(const [k,v,W,d]of[['F','stirF',[1024,640],715+10*sin(q)],['N','stirN',[800,945],318+10*sin(q)]]){const o=rot([W[0]-PG[k][0],W[1]-PG[k][1]],[0,0],h),G=g(d),z=aim(stir,{...p,armN:{},armF:{}},k,v,[G[0]+o[0],G[1]+o[1]],h);p['arm'+k]={v,u:z[0],f:z[1],h:z[2]};}
+  p.face={smile:.8,lid:blink(t,bl.stir),gaze:[.6,.8],brow:.1};
+  const tx=x-104,ty=y+13;B.tub(c,tx,ty,.80,t,'back');A.person(c,stir,'brewer4',p,at);B.tub(c,tx,ty,.80,t,'front');B.steam(c,t,tx,ty-100,{h:190,w:15,n:7,sp:.17,lean:24,a:.17,seed:41,col:'240,222,196'});}
 function oldMan(c,t,at,o={}){const l=.5+.5*sin(t*.9),ha=o.laugh?o.laugh(t):0,j=ha*sin(t*15);const p={x:0,y:ha*2,hip:0,chest:-1+br(t,1,.7)-ha*4+j*.7,sh:br(t,1,2)+ha*(4+4*sin(t*15)),head:2-ha*7+2*sin(t*.7),legs:stand(old,{f:4,n:-4}),belly:br(t,1,1.5)+j*4};const up=o.up?o.up(t):0;p.armF={w:[1050+8*sin(t*.8)-30*up,700-96*up+6*sin(t*1.1)],h:-4*up+2*sin(t*1.1)};p.armN={u:-3*ha+j,f:-6*ha+2*j,h:-6*ha+2*j};p.face={open:ha*.55*(.7+.3*sin(t*15)),wide:.6,smile:.9,lid:Math.max(ha*.75,blink(t,bl.old)),gaze:o.gaze||[.6,.2],brow:.2+ha*.4};A.person(c,old,'brewer3',p,at);}
 // ------------------------------------------------ the boss
 const bH=trk(0,[[5.6,.6,3],[7.55,.4,-6],[8.15,.25,4],[8.9,.5,1],[9.6,.4,4],[11.5,.5,2],[12.2,.3,-5],[12.95,.4,4],[14.2,.5,-3],[17.3,.35,6],[17.9,.4,3]]),bC=trk(0,[[7.55,.5,-2],[8.2,.4,2],[12.2,.35,-3],[13.1,.5,2],[14.1,.4,-3],[17.3,.5,4]]),bUp=trk(0,[[12.75,.5,.62,.72],[14.6,.7,.2],[17.6,.5,.4]]),bLa=trk(0,[[14.0,.35,1],[14.9,.6,0],[18.0,.2,.6]]);
 const bE=eyes({snow:[.8,.45],white:[1,.4],jay:[.9,.5],des:[1,.45]},[.7,.4],[[7.4,-.3,-.7],[8.05,.8,.45],[12.6,.2,.6],[13.2,.85,.45],[15.6,.95,.5]]);
+// his hand goes to his belly when he laughs, and stays there a while
+const bN=arm(boss,'N',[[0],[7.75,'bellyN',.5],[10.2,,.6],[13.85,'bellyN',.45],[16.6,,.6],[17.85,'bellyN',.45]]);
 function bossP(t){const [op,wd]=V.lip('brew',t),ha=bLa(t),j=ha*sin(t*15.5),up=bUp(t),p={x:0,y:0,hip:0,chest:bC(t)+br(t,3,.7)+j*.6,sh:br(t,3,2)+ha*(3+4*sin(t*15.5))+trk(0,[[8.1,.2,14],[8.8,.4,0]])(t),head:bH(t)-op*3,legs:stand(boss),belly:br(t,3,1.6)+j*4.5,coat:.05*sin(t)};p.armF={w:[1050-34*up+4*sin(t*.9),700-104*up+5*sin(t*1.2)+j*3],h:-6*up+1.6*sin(t*1.2)+j};
-  p.armN={u:br(t,2,1)-4*ha,f:br(t,2,1.5)-9*ha+2*j,h:-9*ha+3*j};
+  p.armN=bN(t,br(t,2,1));if(p.armN.v){p.armN.u+=j;p.armN.f+=1.5*j;p.armN.h+=2*j;}
   p.face={open:Math.max(op,ha*.5*(.6+.4*sin(t*15.5))),wide:Math.max(wd,ha*.6),smile:.75,lid:Math.max(ha*.7,blink(t,bl.boss),trk(0,[[8.1,.2,.3],[8.8,.3,0]])(t)),gaze:bE(t),brow:trk(.1,[[7.5,.3,.7],[8.2,.3,.4],[9.5,.3,.6],[10.6,.4,.2],[12.15,.25,.9],[13.3,.5,.3],[17.25,.25,1],[18,.4,.5]])(t)};return p;}
 // ------------------------------------------------ Snow, with his notebook
 const sE=eyes({snow:[.9,-.35],brew:[.9,-.35],white:[-.9,.05],des:[-1,.1],jay:[-1,.1]},[.9,-.1],[[5.55,.9,.95],[6.15,.9,-.35],[8.75,.8,.95],[10.3,.9,-.35],[14.95,.8,.9],[15.5,-.6,.1],[16.6,.9,-.3]]);
@@ -31,7 +37,9 @@ function snowP(t){const [op,wd]=V.lip('snow',t),wr=Math.max(trk(0,[[8.75,.2,1],[
 // ------------------------------------------------ the Reverend
 const wE=eyes({snow:[.9,0],brew:[1,-.4],white:[1,-.4],des:[-.9,.1],jay:[-.9,.1]},[.9,0],[[14.9,.8,0],[15.7,1,-.1],[16.4,1,-.4],[18.02,.85,.75],...[18.34,18.7,19.18,19.66,20.9,21.5,22.1,22.7,23.5,24.1,24.7].flatMap(q=>[[q-.06,1,-.12],[q+.26,.85,.75]])]);
 const CNT=[18.34,18.7,19.18,19.66,20.9,21.5,22.1,22.7,23.5,24.1,24.7];
-function whiteP(t){const [op,wd]=V.lip('white',t);let nod=0,mum=0;for(const q of CNT){const u=(t-q)/.34;if(u>0&&u<1){nod=sin(Math.PI*u);mum=nod;}}const p={x:0,y:0,hip:0,chest:2+br(t,2.6,.5)+trk(0,[[9.3,.3,6],[10.3,.5,1],[18.0,.4,4]])(t),sh:br(t,2.6,2),head:trk(0,[[8.3,.25,-4],[9.35,.25,5],[10.2,.4,0],[13,.3,-4],[14,.5,0],[15.4,.6,-3]])(t)-op*3+nod*5,legs:stand(white,{f:4,n:-4}),armN:{u:br(t,2.6,.8),f:br(t,2.6,1)},armF:t>14.8?{v:'list',u:br(t,2,.6)-3*nod,f:6+br(t,2,1)-6*nod,h:8+br(t,2,1)-8*nod}:{u:br(t,2,.8),f:0},hair:0};
+// (30 Dec) he counts the dead on his fingers. (no list here any more)
+const WFA_=arm(white,'F',[[0,'armF'],[18.0,'cntF',.42]]),WNA_=arm(white,'N',[[0,'armN'],[17.9,'cntN',.44]]),WFA=(t,b)=>WFA_(t,b),WNA=(t,b,nod)=>{const a=WNA_(t,b);if(a.v==='cntN'){const u=t-18.34;a.u=(a.u||0)-1*(1-nod);a.f=(a.f||0)-7*(1-nod)*sm(t,18.2,18.3);a.h=(a.h||0)-9*(1-nod)*sm(t,18.2,18.3);void u;}return a;};
+function whiteP(t){const [op,wd]=V.lip('white',t);let nod=0,mum=0;for(const q of CNT){const u=(t-q)/.34;if(u>0&&u<1){nod=sin(Math.PI*u);mum=nod;}}const p={x:0,y:0,hip:0,chest:2+br(t,2.6,.5)+trk(0,[[9.3,.3,6],[10.3,.5,1],[18.0,.4,4]])(t),sh:br(t,2.6,2),head:trk(0,[[8.3,.25,-4],[9.35,.25,5],[10.2,.4,0],[13,.3,-4],[14,.5,0],[15.4,.6,-3]])(t)-op*3+nod*5,legs:stand(white,{f:4,n:-4}),armN:t>17.95?WNA(t,br(t,2.6,.5),nod):{u:br(t,2.6,.8),f:br(t,2.6,1)},armF:t>17.95?WFA(t,br(t,2.6,.5)):{u:br(t,2,.8),f:0},hair:0};
   p.face={open:Math.max(op,mum*.20),wide:Math.max(wd,.2),smile:trk(.05,[[17.95,.5,-.25]])(t),lid:blink(t,bl.white),gaze:wE(t),brow:trk(.2,[[8.3,.2,1],[10.4,.5,.4],[12.9,.25,1],[14.2,.5,.5],[17.95,.5,.15]])(t),worry:trk(.3,[[8.4,.3,.6],[17.95,.5,.5]])(t)};return p;}
 // ------------------------------------------------ Jayden
 const jE=eyes({jay:[.9,-.1],snow:[1,0],brew:[1,-.4],white:[.9,0]},[.9,0],[[2.35,.9,-.5],[3.35,-.95,.1],[4.5,.7,.1],[15.3,.9,.2],[16.0,-1,.05],[18.0,.9,-.15],[22.6,.95,-.2]]);

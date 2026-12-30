@@ -23,10 +23,11 @@ function desD(t){const p=L.p('desl',t),b=sin(t*1.6);
 // she comes out over the sill, one foot and then the other
 const LST={start:{x:2182,y:1262},steps:[['F',.60,.88,2168,1300],['N',.90,1.18,2168,1300]]};
 const lizAt=t=>{const q=climb(t,LST,liz.J);return{x:q.x,y:q.y,dir:-1,s:.285,q};};
+const BK=require('./lonacts').arm(liz,'F',[[0,'reachF',0,[4,12,8]],[2.12,,.62]]);      // her hand is still out where his took it, and goes back
 function lizD(t,a){const p=L.p('liz',t);if(t>.5&&t<1.3)climb.legs(p,a.q,a,liz.J);
   add(p,t,{g:[[0,.9,-.1],[1.15,.8,.35],[1.55,.95,-.15],[1.9,.85,.25],[2.35,.95,-.15]],worry:T(.7,[[2.3,.4,.45]]),brow:T(.1,[[1.4,.3,.5]]),smile:T(-.25,[[1.5,.4,.05],[2.4,.4,.2]]),head:T(3,[[1.3,.4,-3],[2.4,.4,-4]])});
   const out=sm(t,1.18,1.66);if(t<GIVE){p.hold='kettle';p.ks=ZK;p.chest+=3*out;p.ob=[10*out,-6*out];p.tilt=1.6*sin((t-.6)*7)*sm(t,.6,.75)*Math.exp(-Math.max(0,t-1.18)*2);}
-  else{const u=1-sm(t,2.0,2.7);p.chest+=3*u;p.armF={u:-9*u,f:-15*u,h:-17*u};p.armN={u:1.5*sin(t*1.7)*.4,f:sin(t*1.7-.4),h:sin(t*1.7-.4)};}
+  else{const u=1-sm(t,2.0,2.7);p.chest+=3*u;p.armF=BK(t);p.armN={u:1.5*sin(t*1.7)*.4,f:sin(t*1.7-.4),h:sin(t*1.7-.4)};}
   return p;}
 function lizOut(c,t,a){S.put(c,liz,'liz',lizD(t,a),a);if(t<GIVE&&liz.ketAt)liz.kw=S.spot('liz',a)(liz.ketAt(1010,880));}
 const glint=(c,x,y,k,s)=>{if(k<=0||k>=1)return;const r=s*sin(Math.PI*k);c.fillStyle='#fffdf0';c.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+.2*k,q=i&1?r*.16:r;c.lineTo(x+cos(a)*q,y+sin(a)*q);}c.closePath();c.fill();};

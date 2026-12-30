@@ -3,7 +3,7 @@
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[452,640],SF=[884,640];
 const B=new K.Biped({art:'eley',J:{hip:[670,1060],top:620,neck:[690,525],neckY:[565,490],hipN:[575,1080],hipF:[772,1080],ny:30,knee:[766,1330],ank:[766,1584],toe:[935,1662],heel:[708,1646],
   legs:{N:{hip:[575,1080],knee:[560,1350],ank:[546,1614],toes:0},F:{hip:[772,1080],knee:[766,1330],ank:[766,1584],toes:0}},SN,SF},
-  arms:{armN:{E:[410,868],W:[424,1084],hand:85,ew:44,sew:[-40,110],parts:[['armN']]},armF:{E:[911,849],W:[930,1054],hand:80,ew:40,sew:[-20,120],parts:[['armFd']]},bot:{E:[918,870],W:[1006,888],hand:-10,ew:36,sew:[-40,90],parts:[['armFs']]}},
+  arms:{armN:{E:[410,868],W:[424,1084],hand:85,ew:44,sew:[-40,110],parts:[['armN']]},armF:{E:[911,849],W:[930,1054],hand:80,ew:40,sew:[-20,120],parts:[['armFd']]},hang:{E:[928,850],W:[945,1068],hand:86,ew:34,sew:[-20,120],parts:[['hangF']]},bot:{E:[918,870],W:[1006,888],hand:-10,ew:36,sew:[-40,90],parts:[['armFs']]}},
   draw(S,p){require('../soft')(S);const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
     const push=require('./cloth')(S,960,1330),skirt=(k,q,x0,x1)=>(x,y)=>{const b=S.body(x,y),u=sm(y,940,1330),h0=push(x,y,q,x0,x1),hk=q==='F'?push(x,1330,q,x0,x1):0,h=q==='B'?h0*.12:hk>0?mix(h0,hk*1.35*sm(y,930,1150),sm(hk,50,120)):h0;return[b[0]+u*u*(cs*k*24)+h,b[1]-u*u*(Math.abs(cs*k)*6+cy*10)-Math.abs(h)*.10];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1070,1200);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};

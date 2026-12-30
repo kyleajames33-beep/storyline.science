@@ -28,10 +28,11 @@ const BX=541;
 function bricks(c,t){cam(c,610,668,2.32);U.layer(c,'room',0);
   const at=LU.at('navvy',BX,884,1,.178),p=LU.p('navvy',t),B=LU.get('navvy'),home=[GAP[0]+26,GAP[1]+22],psh=sm(t,.10,1.26),off=sm(t,2.42,2.95),tap=t>1.62&&t<2.42?Math.max(0,sin((t-1.62)/.40*2*Math.PI)):0,in_=t>1.27;
   p.chest=mix(4,13,psh)*(1-off)+2.0*off+1.2*tap;p.hip=mix(1,4,psh)*(1-off);p.x=mix(-26,26,psh)*(1-off)+3*tap;p.y=18*psh*(1-off);p.head=-4*(1-off)+T(0,[[2.5,.4,-5]])(t);p.face={gaze:[.9,mix(.25,.1,psh)],smile:t>2.5?.8:.1,brow:t>2.5?.6:.1,lid:Math.max(.06,p.face.lid||0),open:0};
-  p.armF=t<2.42?{v:'waveF',u:-14-4*psh,f:12+3*psh-4*tap,h:16-2*tap}:one(B,'F','waveF',undefined,(t-2.42)/.56,[-18,15,14],[0,0,0]);p.armN={u:4-3*off+4*psh*(1-off),f:8-6*off,h:6-6*off};
+  p.armF=t<2.42?{v:'brickF',u:-2-3*psh,f:2+2*psh-4*tap,h:1-2*tap}:one(B,'F','brickF',undefined,(t-2.42)/.56,[-5,4,2],[0,0,0]);p.armN={v:'trowN',u:3-3*off+3*psh*(1-off),f:4-4*off,h:3-3*off};      // brick hand flat against the end of it, trowel in the other (30 Dec)
+ 
   S.SOLE.navvy=NAV.sole;S.MID.navvy=NAV.mid;S.put(c,B,'navvy',p,at);U.layer(c,'front',0);newWall(c,in_);
   // the brick goes where his palm goes, until it is in
-  const palm=S.spot('navvy',at)(B.arm.F.hand(1150,640));if(!in_)brick(c,Math.min(home[0],palm[0]+19),home[1],0,1-sm(t,1.05,1.27));
+  const palm=S.spot('navvy',at)(B.arm.F.hand(1172,770));if(!in_)brick(c,Math.min(home[0],palm[0]+19),home[1],0,1-sm(t,1.05,1.27));
   // his hand comes over the edge of the wall
   B.set(c,S.spot('navvy',at),at.s);B.arms('F');const gx=c.createRadialGradient(560,640,80,560,640,430);gx.addColorStop(0,'rgba(12,8,14,0)');gx.addColorStop(1,'rgba(12,8,14,.52)');c.fillStyle=gx;c.fillRect(150,410,900,560);title(c,t,.12,3.0,'1855',960,190,130);}
 // ================================================================ 2: the vote
@@ -71,7 +72,7 @@ const stepIn=(p,t,t0,d,dx)=>{const e=a=>{const u=cl((t-a)/d);return[u*u*(3-2*u),
 const HUG=[9.42,.24,56],sway=t=>env(t,9.95,11.7,.3,.7)*sin((t-9.95)*2*Math.PI/.86);
 const crowdB=(c,t)=>{const X=XW;
   // on the top step, clapping
-  {const p=P('neighbour',t),k=env(t,9.05,11.95,.2,.5),q=Math.abs(sin((t-9.05)*Math.PI*3.4));p.clap={x:T(720,[[8.98,.25,880],[12.1,.5,720]])(t),y:T(800,[[8.98,.25,560],[12.1,.5,800]])(t),gap:64*k*q};p.y=9*k*q;add(p,t,{gx:()=>.9,gy:T(.0,[[8.74,.14,.45],[9.5,.2,.2],[12.95,.2,.1]]),head:T(0,[[8.74,.3,7],[9.05,.25,-3],[9.9,.3,3],[10.7,.3,-3],[12.0,.4,1]]),chest:T(1,[[8.74,.35,6],[9.1,.3,1]]),brow:T(.2,[[8.72,.15,1],[12.2,.4,.4]]),worry:()=>-.1,smile:T(.2,[[8.9,.2,1.6],[12.3,.4,.8]])});p.face.open=k*(.35+.35*Math.abs(sin(t*4.7)));PE(c,'neighbour',p,AT('neighbour',X.neighbour[0],X.neighbour[1],1));}
+  {const p=P('neighbour',t),k=env(t,9.05,11.95,.2,.5),q=Math.abs(sin((t-9.05)*Math.PI*3.4));const B=G('neighbour'),z=.5-.5*Math.cos((t-9.05)*2*Math.PI*3.4);p.armN=arm(B,'N',[[0],[8.94,'clapN',.40],[12.0,,.6]])(t);p.armF=arm(B,'F',[[0],[8.90,'clapF',.40],[12.05,,.55]])(t);if(p.armN.v==='clapN')p.armN.u-=8*z*k;if(p.armF.v==='clapF')p.armF.u+=8.5*z*k;p.y=9*k*q;add(p,t,{gx:()=>.9,gy:T(.0,[[8.74,.14,.45],[9.5,.2,.2],[12.95,.2,.1]]),head:T(0,[[8.74,.3,7],[9.05,.25,-3],[9.9,.3,3],[10.7,.3,-3],[12.0,.4,1]]),chest:T(1,[[8.74,.35,6],[9.1,.3,1]]),brow:T(.2,[[8.72,.15,1],[12.2,.4,.4]]),worry:()=>-.1,smile:T(.2,[[8.9,.2,1.6],[12.3,.4,.8]])});p.face.open=k*(.35+.35*Math.abs(sin(t*4.7)));PE(c,'neighbour',p,AT('neighbour',X.neighbour[0],X.neighbour[1],1));}
   // on the step below, shouting
   {const p=P('lad',t),k=env(t,8.92,11.35,.26,.5),b=sin((t-8.92)*2*Math.PI*1.25),hop=k*Math.abs(b);p.armN={u:2-3*k*b,f:4-4*k*b,h:4-4*k*b};p.armF={u:-2+3*k*b,f:-4+4*k*b,h:-4+4*k*b};p.y=26*hop;p.chest=T(2,[[8.56,.3,9],[8.92,.25,-3],[11.5,.4,2]])(t)+3*k*b;p.hip=-2*k*b;add(p,t,{gx:()=>.95,gy:T(-.05,[[8.52,.14,.5],[9.1,.2,.0]]),brow:T(.2,[[8.52,.15,1],[12,.4,.3],[13.0,.2,.9]]),smile:T(.4,[[8.7,.2,1],[13.0,.3,.2]]),head:T(0,[[8.56,.3,7],[8.92,.25,-6],[11.5,.4,1]])});p.face.open=k*(.5+.4*Math.abs(sin(t*4.3+1)));PE(c,'lad',p,AT('lad',X.lad[0],X.lad[1],1));}
   // Mr Eley has nothing to cheer about: he looks at the water, and then he can't
@@ -156,19 +157,19 @@ function sheet(c,x0,y0,w,t,H=SHH){const sag=(x)=>5*sin((x-x0)/Math.max(60,w)*Mat
 const OS=.353*QS,SX=1216,SY=gy(1216)-216;
 // two men from the Board of Works with a rolled-up plan along the wall. They stand where they are. At 22.95 they let it go, and it drops open
 const DROP=22.95,openH=t=>{const u=t-DROP;if(u<=0)return 0;const f=cl(u/.30);return u<.30?SHH*f*f:SHH*(1-.10*Math.abs(sin((u-.30)*Math.PI/.24))*Math.exp(-(u-.30)*7));};
-const LOWB=S.make('snow'),LEGA={'#4c5f6d':'#6d4c33','#374756':'#4d3126','#5d7282':'#7f5b3f','#2f3b46':'#3b2419','#7a7874':'#67824c','#605e5b':'#4c6338','#f3edd8':'#67824c','#c5b9a3':'#4c6338','#2b2a2c':'#4c6338','#46444a':'#67824c'},LEGB={'#4c5f6d':'#42454b','#374756':'#2f3136','#5d7282':'#565a61','#2f3b46':'#232529','#7a7874':'#6b6962','#605e5b':'#53514b','#f3edd8':'#6b6962','#c5b9a3':'#53514b'};
+// fN, fF: only the fingers, which come over the edge to the front; the palm stays behind the paper
+const FG=(n,h,Q,cut,dy=0)=>({n,f:(S,p,M)=>{const W=(x,y)=>M.body(x,y+dy);S.within(Q,W,()=>S.part(h,W));S.line(cut,W,8);}});
+const PSD=require('./people/posed'),MA=PSD(S.make,{who:'offa',art:'offa2',turn:0,hip:[480,1200],top:740,order:[{n:'obody',m:'body'},FG('fN','ohN',[[384,800],[490,800],[490,960],[404,960],[392,900]],[[386,838],[394,900],[402,934]],-42),FG('fF','ohF',[[892,700],[1010,700],[1010,880],[900,850]],[[894,752],[892,800],[900,852]],0),'HEAD']}),MB_=PSD(S.make,{who:'offb',art:'offb2',turn:0,hip:[1300,1200],top:700,order:[{n:'obody',m:'body'},FG('fN','ohN',[[1260,830],[1372,830],[1366,900],[1352,980],[1260,980]],[[1370,866],[1366,900],[1356,962]],0),FG('fF','ohF',[[850,760],[966,760],[958,896],[850,930]],[[964,802],[964,850],[958,896]],0),'HEAD']});MA.tint=MB_.tint=LR.TI;
 function men(c,t){const H=openH(t),jolt=t>DROP+.28?Math.exp(-(t-DROP-.28)*6)*sin((t-DROP-.28)*26):0,nod=T(0,[[22.72,.16,1],[22.92,.2,0]])(t);
   const pa={chest:1+2*nod,sh:2*sin(t*1.5)-5*jolt,head:T(4,[[17.3,.5,1],[19.4,.5,4],[24.6,.5,0],[27.8,.5,5]])(t)+6*nod,armN:{u:0,f:sin(t*1.5),h:0},face:{lid:S.blink(t,[15.2,17.8,20.4,23.6,26.2,29.3,31.4]),gaze:[T(.9,[[24.7,.2,.3],[28,.2,.8]])(t),T(.2,[[22.9,.12,.8],[24.7,.2,0],[28,.2,.7]])(t)],brow:.2,worry:.3},legs:{N:{x:380,y:1500,a:0},F:{x:580,y:1500,a:0}}};
   const pb={chest:-1-2*nod,sh:2*sin(t*1.5+1)-5*jolt,head:T(-3,[[18.1,.5,0],[20.2,.5,-3],[24.7,.5,2],[29,.5,-4]])(t)-5*nod,armN:{u:0,f:0,h:0},face:{lid:S.blink(t,[16.1,18.9,21.7,24.2,27.0,30.1]),gaze:[T(-.8,[[25,.2,.2],[29,.2,-.8]])(t),T(.2,[[22.9,.12,.8],[25,.2,.1],[29,.2,.6]])(t)],brow:.2,worry:0},legs:{N:{x:1400,y:1500,a:0},F:{x:1200,y:1500,a:0}}};
   const on=d=>[SX+d*cos(WS),SY+d*sin(WS)],a0=on(62),b0=on(SHW-54);
-  // (30 Dec, Kyle: "people in the slab") they were only drawn down to a table's edge, and that looked like men stuck in the wall. below the plan they are whole now: coat, trousers and boots of the drawn frock coat (snow.png) in their own colours, on the pavement in front of the wall
-  c.save();c.beginPath();c.moveTo(SX-200,SY-200*Math.tan(WS)-1);c.lineTo(SX+900,SY+900*Math.tan(WS)-1);c.lineTo(SX+900,1300);c.lineTo(SX-200,1300);c.closePath();c.clip();
-  for(const [x,m,sx]of[[a0[0]-2,LEGA,1.34],[b0[0]+3,LEGB,-1.12]]){const s=.183,y=gy(x)+14;c.fillStyle='rgba(58,44,40,.36)';c.beginPath();c.ellipse(x+5,y+1,46*Math.abs(sx),7,.1,0,7);c.fill();LOWB.tint=h=>LR.TI(m[h]||h);LOWB.set(c,q=>[x+(q[0]-655)*s*sx,y+(q[1]-1950)*s],s);const id=(u,v)=>[u,v];for(const n of['coatB','bootF','legF','bootN','legN','vest','coatF','coatN'])LOWB.part(n,id);}
-  c.restore();
-  const aA={x:a0[0],y:a0[1]+15,s:OS,dir:1},aB={x:b0[0],y:b0[1]+13,s:OS,dir:1};for(const [B,n,p,a,hx,hy,sx]of[[offa,'offa',pa,aA,474,402,.96],[offb,'offb',pb,aB,1296,262,-.92]]){S.put(c,B,n,p,a);hanky(B,n,t,0);topHat(B,hx,hy,sx,.92,c);}
+  // (30 Dec, officials-stand.png) both of them whole, on their own feet on the pavement, in front of the wall, holding the top edge between them. The near hand has the edge of the sheet, the other one the roll
+  const put=(B,n,p,a,hx,hy,sx)=>{const MS=a[4];p.legs=null;const w=70*Math.abs(sx);c.fillStyle='rgba(58,44,40,.36)';c.beginPath();c.ellipse(a[0]+4,a[1]-2,w,9,.1,0,7);c.fill();const T=q=>[a[0]+(q[0]-a[2])*MS,a[1]+(q[1]-a[3])*MS];B.draw(c,p,T,MS);B.pose({...p,armN:{},armF:{},legs:{N:{x:0,y:0},F:{x:0,y:0}}});hanky(B,n,t,0);topHat(B,hx,hy,sx,.92,c);return T;};
+  const Ta=put(MA,'offa',pa,[a0[0]-24,gy(a0[0])+20,470,1800,.236],474,402,.96),Tb=put(MB_,'offb',pb,[b0[0]+20,gy(b0[0])+22,1330,1860,.245],1296,262,-.92);
   c.save();c.translate(SX,SY);c.rotate(WS);c.translate(-SX,-SY);sheet(c,SX,SY+6,SHW,t,H);c.restore();
   // hands over the top edge
-  for(const [B,n,p,a]of[[offa,'offa',pa,aA],[offb,'offb',pb,aB]]){B.set(c,S.spot(n,a),a.s);B.pose(p);if(B.over)B.over();else B.arms('N');}}
+  for(const [B,p,T,s]of[[MA,pa,Ta,.236],[MB_,pb,Tb,.245]])B.draw(c,{...p,only:['fN','fF']},T,s);}
 const crewR=t=>{const lipm=w=>V.lip(w,t)[0];const m=LR.p('mate',t),d=LR.p('desl',t),j=LR.p('jayden',t),w=LR.p('white',t);for(const n of['mate','desl','jayden','oldman','widow']){const B=LR.get(n);B.wear=true;B.now=t;}m.armN={v:'shut',u:-4,f:-14};m.lv.droop=.75;d.armF={v:'kettle',u:sin(t*1.5),f:sin(t*1.5-.4)};d.ket={a:1.3*sin(t*1.9)};j.mop=lipm('jay');d.mop=0;d.face.jaw=0;d.face.open=0;d.face.smile=0;w.face.worry=.5;w.face.smile=-.2-1.1*w.face.open;return{m,d,j,w};};
 function river1(c,t){const n=shot(t);cam(c,...(n===6?[904,776,2.9]:[1100,665,1.3]));river(c,t);haze(c,t);const {m,d,j,w}=crewR(t),pe=LR.person;
   if(n!==6)men(c,t);
@@ -223,13 +224,13 @@ function holding(c,t){const u=t-C[10];cam(c,856,622,1.86);room(c,t);ell(c,...NAI
   LQ.person(c,'white',p,at);old.hold=null;}
 function quiet(c,t){const u=t-C[10],v=t-C[11];cam(c,880,604,1.34);room(c,t);
   // on its nail, a little swing, crooked; then straight
-  const kn=[[3.10,'knock',.55,[-6,-4,-4]],[4.55,,.7]],str=T(0,[[3.72,.62,1,.9]])(u),tilt=(mix(-6.5-2.4*Math.exp(-v*3)*Math.cos(v*11),0,str)+.35*Math.exp(-Math.max(0,u-4.34)*5)*(u>4.34?sin((u-4.34)*20):0))*R,X=FHH*PK+26,px=NAIL[0]-X*sin(tilt),py=NAIL[1]+X*cos(tilt),F=(x,y)=>[px+x*cos(tilt)-y*sin(tilt),py+x*sin(tilt)+y*cos(tilt)];
+  const kn=[[3.05,'fix',.6,[4,6,4]],[4.62,,.75]],str=T(0,[[3.72,.62,1,.9]])(u),tilt=(mix(-6.5-2.4*Math.exp(-v*3)*Math.cos(v*11),0,str)+.35*Math.exp(-Math.max(0,u-4.34)*5)*(u>4.34?sin((u-4.34)*20):0))*R,X=FHH*PK+26,px=NAIL[0]-X*sin(tilt),py=NAIL[1]+X*cos(tilt),F=(x,y)=>[px+x*cos(tilt)-y*sin(tilt),py+x*sin(tilt)+y*cos(tilt)];
   line(c,[F(-46*PK,-FHH*PK),NAIL,F(46*PK,-FHH*PK)],3,'#4a3a2a');ell(c,...NAIL,4,4,'#2b221c');portrait(c,px,py,tilt,t);
   const at=OLA,p=LQ.p('white',t),g=sm(u,3.1,3.6)*(1-sm(u,4.55,5.2));p.legs=S.stand(old,{f:4,n:0,ny:34});p.chest=T(3,[[2.5,.6,0],[3.1,.6,5],[4.7,.7,-1]])(u);p.x=T(8,[[2.4,.6,-10],[3.1,.5,10],[4.7,.7,-10]])(u);p.head=T(-3,[[2.7,.4,-9],[3.3,.4,-3],[4.8,.5,-2],[5.6,.6,-6]])(u);
   p.face={gaze:[.95,T(-.35,[[2.9,.2,-.2],[3.6,.2,-.35]])(u)],lid:Math.max(.12,S.blink(u,[3.0,5.5])),brow:T(.3,[[2.7,.3,.8],[3.6,.4,.3],[5.0,.6,.5]])(u),worry:T(.5,[[5.0,.8,.8]])(u),smile:T(0,[[4.7,.9,.55]])(u),open:0};
   p.armN={u:2,f:3+sin(t*1.6),h:3};p.armF=arm(old,'F',[[0],...kn])(u);
-  if(g>.02&&p.armF.v==='knock'){const a=sm(u,3.55,3.74)*(1-sm(u,4.36,4.62));if(a>0){old.pose(p);const o=old.arm.F.hand(...KNU),c0=S.inv('white',at,...F(-FW*PK+14,FHH*PK+3)),w=old.arm.F.W,r=aim(old,p,'F','knock',[w[0]+c0[0]-o[0],w[1]+c0[1]-o[1]],p.armF.h);p.armF={v:'knock',u:mix(p.armF.u,r[0],a),f:mix(p.armF.f,r[1],a),h:p.armF.h};}}
+  if(g>.02&&p.armF.v==='fix'){const a=sm(u,3.55,3.74)*(1-sm(u,4.36,4.62));if(a>0){old.pose(p);const o=old.arm.F.hand(...KNU),c0=S.inv('white',at,...F(-FW*PK+6,FHH*PK-8)),w=old.arm.F.W,r=aim(old,p,'F','fix',[w[0]+c0[0]-o[0],w[1]+c0[1]-o[1]],p.armF.h);p.armF={v:'fix',u:mix(p.armF.u,r[0],a),f:mix(p.armF.f,r[1],a),h:p.armF.h};}}
   LQ.person(c,'white',p,at);c.setTransform(1,0,0,1,0,0);const e=sm(t,45.9,46.45);if(e>0){c.fillStyle='rgba(13,10,9,'+e+')';c.fillRect(0,0,1920,1080);}}
-const KNU=[1085,512];                    // the top of his closed hand, as drawn
+const KNU=[1104,374];                    // between his thumb and finger, as drawn (white-portrait.png)
 function frame(c,t){const n=shot(t);c.setTransform(1,0,0,1,0,0);[bricks,vote,(c,t)=>street(c,t,0),(c,t)=>street(c,t,1),(c,t)=>street(c,t,2),river1,river1,river1,sewer,tap,holding,quiet][n](c,t);c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

@@ -1,10 +1,10 @@
 // Anna standing with her baby on her hip (vienna/anna-baby.png), facing right
 module.exports=K=>{const {cl,mix,sm,rot,mouth,sin}=K,ONE=require('./babyone')(K);return{      // p.baby.one: the child a year on (babyone.js) instead of the wrapped one
  art:'annab',J:{ny:20,hip:[480,1070],top:590,neck:[530,600],neckY:[620,560],hipN:[360,1400],hipF:[620,1400],knee:[620,1620],ank:[620,1740],toe:[800,1880],heel:[550,1860],legs:{N:{hip:[360,1400],knee:[352,1560],ank:[345,1700]},F:{hip:[620,1400],knee:[614,1540],ank:[610,1680]}},SN:[230,820],SF:[690,770]},
- arms:{armN:{E:[230,1000],W:[400,1040],parts:[]},armF:{E:[830,960],W:[975,770],hand:-12,ew:44,sew:[-30,70],parts:[['armF']]}},
+ arms:{holdF:{E:[748,945],W:[755,690],hand:-90,ew:40,sew:[-30,90],parts:[['holdF']]},armN:{E:[230,1000],W:[400,1040],parts:[]},armF:{E:[830,960],W:[975,770],hand:-12,ew:44,sew:[-30,70],parts:[['armF']]}},
  draw(S,p){const hd=S.head,f=p.face||{},J=S.J,sw=p.skirt||0,b=p.baby||{};
   for(const k of['F','N'])S.part('boot'+k,S.leg[k].boot2);S.part('skirt',(x,y)=>{const q=S.body(x,y),u=sm(y,1050,1650);return[q[0]+u*sw*30,q[1]-u*Math.abs(sw)*4];});
-  const hr=p.hair||0;if(!(p.armF||{}).over)S.arms('F');S.part('body',S.body);if((p.armF||{}).over)S.arms('F');
+  S.poly([[430,500],[540,510],[566,600],[530,650],[430,630]],(x,y)=>{const a=hd(x,y),b=S.body(x,y),w=sm(y,520,630);return[mix(a[0],b[0],w),mix(a[1],b[1],w)];},'#e2946f');const hr=p.hair||0;if(!(p.armF||{}).over)S.arms('F');S.part('body',S.body);if((p.armF||{}).over)S.arms('F');
   const op=f.open||0,jw=op*16;S.part('head',(x,y)=>{const w=sm(y,480,560)*sm(x,480,540);const h=sm(Math.hypot(x-560,y-420),200,330);const q=rot([x,y],[540,330],hr*h);return hd(q[0],q[1]+w*jw);});
   for(const [k,e]of[['N',{pc:[540,408],pr:[14,18],pk:[14,10],lw:7,flick:[-9,4,5,2],hi:1,rim:3.4}],['F',{pc:[646,406],pr:[12,17],pk:[10,10],lw:6.4,flick:[-2,2,10,-2],hi:1,rim:3.4}]])S.eye(S.D.eyes[k],hd,cl(f.lid||0),f.gaze||[0,0],e);
   mouth(S,(x,y)=>hd(x,y+jw*.2),[552,496],[634,504],{open:op,wide:f.wide,smile:f.smile},{h:38,lw:5.4,sag:12});

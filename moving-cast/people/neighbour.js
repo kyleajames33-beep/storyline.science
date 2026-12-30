@@ -1,3 +1,3 @@
-// a neighbour woman on Mrs Lewis's drawing (art/mum.json): dark hair, russet dress, ochre shawl. Her arms are the drawn ones: near one down, far hand holding her shawl shut. (She used to clap with two tubes: nobody has drawn her clapping.)
+// a neighbour woman on Mrs Lewis's drawing (art/mum.json): dark hair, russet dress, ochre shawl. Her arms are the drawn ones: near one down, far hand holding her shawl shut, and clapN / clapF (30 Dec, mum-clap.png).
 module.exports=K=>{const b=require('./mum')(K),MAP={'#3a3a41':'#a05a3a','#28282d':'#7a4129','#4d4d56':'#bd7850','#77737a':'#cda652','#59565d':'#a07d38','#8a868d':'#e0c27e','#b08450':'#46322b','#7d5937':'#2f211c','#cfa170':'#634a3f'};
 return{...b,draw(S,p){if(!S.dyed){S.dyed=1;for(const n in S.D.parts)for(const q of S.D.parts[n].cols)q[0]=MAP[q[0]]||q[0];}b.draw.call(this,S,p);}};};

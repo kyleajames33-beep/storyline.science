@@ -1,0 +1,2 @@
+// node rigpic.js person out.png ["pose"] : the person in their own coordinates (moved right by 300 and down by 200) on white, to lay a new drawing over (align.py)
+const S=require('./stage'),[,,n,o,ps]=process.argv,B=S.make(n),p={legs:S.stand(B),armN:{},armF:{},face:{}};new Function('p','S','B','require',ps||'')(p,S,B,require);const cv=S.createCanvas(1800,2300),c=cv.getContext('2d');c.fillStyle='#fff';c.fillRect(0,0,1800,2300);B.draw(c,p,q=>[q[0]+300,q[1]+200],1);S.fs.writeFileSync(o,cv.toBuffer('image/png'));

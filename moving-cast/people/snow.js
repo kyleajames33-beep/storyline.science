@@ -5,7 +5,7 @@ module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[490,690],SF=[806,690]
 return {art:'snow',J:{ny:30,hip:[650,1180],top:640,neck:[680,560],neckY:[600,505],hipN:[572,1190],hipF:[734,1190],knee:[716,1530],ank:[712,1830],toe:[880,1905],heel:[672,1890],
   legs:{N:{hip:[572,1190],knee:[556,1550],ank:[534,1868],toes:0},F:{hip:[734,1190],knee:[720,1530],ank:[712,1838],toes:0}},SN,SF},
   arms:{armN:{E:[440,930],W:[446,1190],hand:85,ew:46,sew:[-40,110],parts:[['armN']]},note:{E:[430,985],W:[655,975],ew:50,sew:[-40,110],parts:[['armNw']]},
-    armF:{E:[822,930],W:[856,1170],hand:80,ew:40,sew:[-40,90],parts:[['armF']]},palm:{E:[846,960],W:[1010,880],hand:-8,ew:46,sew:[-40,90],parts:[['armFp']]},book:{E:[868,930],W:[900,1050],ew:40,sew:[-40,90],parts:[['armFw']]}},
+    armF:{E:[822,930],W:[856,1170],hand:80,ew:40,sew:[-40,90],parts:[['armF']]},palm:{E:[846,960],W:[1010,880],hand:-8,ew:46,sew:[-40,90],parts:[['armFp']]},map:{E:[1010,790],W:[1105,560],hand:-60,ew:50,sew:[-50,100],parts:[['armFm']]},book:{E:[868,930],W:[900,1050],ew:40,sew:[-40,90],parts:[['armFw']]}},
   draw(S,p){const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
     // the skirts swing after him, and a knee that comes forward or goes back takes the cloth in front of it along
     const LG=S.J.legs,kn=k=>S.leg[k].kn[0]-S.body(...LG[k].hip)[0]-(LG[k].knee[0]-LG[k].hip[0]),kN=p.noLegs?0:kn('N'),kF=p.noLegs?0:kn('F');

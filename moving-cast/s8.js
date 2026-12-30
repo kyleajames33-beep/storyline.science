@@ -38,7 +38,7 @@ function semmWrites(c,t){const tip=tipT(t),at={x:SX,y:1000,s:SS,dir:1},h=S.inv('
   // the arm is the drawn one with the pencil in it (pencilF); only shoulder and elbow turn, a little. when he has done, it sinks, pencil still in the hand
   const rest=T(0,[[22.6,.9,1]])(t),g=reach(semm,s,'F','pencilF',[h[0],h[1]]);s.armF={v:'pencilF',u:mix(g.u,16,rest),f:mix(g.f,44,rest),h:mix(g.h,40,rest)};
   person(c,semm,'semm',s,at);}
-function both(c,t){cam(c,760,610,1.5);wall(c,t,()=>{semmWrites(c,t);
+function both(c,t){cam(c,800,588,1.24);wall(c,t,()=>{semmWrites(c,t);
     const j=A.add(A.jayP(t),t,{head:T(-2,[[7.4,.4,2],[9.5,.35,-5],[11.3,.4,1],[12.3,.35,-3]]),chest:T(1,[[9.5,.4,4],[11.6,.5,-1]]),gx:()=>.95,gy:()=>-.15,brow:T(.4,[[8.4,.3,.9],[9.5,.3,1.2],[12.0,.2,1.5]]),smile:T(.1,[[9.4,.3,.3],[12.0,.35,1]])});// he comes forward to hear it said, and on "Nobody" he goes up on his toes
     j.x+=T(0,[[9.45,.5,30],[11.0,.6,16],[11.95,.35,34]])(t);j.y+=5;j.hip+=T(0,[[9.45,.5,2]])(t);const up=T(0,[[11.98,.26,1,.7],[12.5,.35,.35]])(t);j.sh+=10*up;j.y-=9*up;j.chest+=T(0,[[9.45,.45,4],[11.2,.6,1]])(t)-3*up;j.armN={u:j.armN.u-5*up,f:j.armN.f-14*up,h:j.armN.h-16*up};j.armF={u:mix(40,34,up),f:mix(94,78,up),h:mix(98,80,up)};person(c,jay,'jayden',j,{x:JX,y:1004,s:JS,dir:-1});});}
 function grin(c,t){if(t<15.2)cam(c,1286,588,1.86);else cam(c,930,600,1.42);wall(c,t,()=>{if(t>=15.2)semmWrites(c,t);
@@ -130,13 +130,16 @@ const HA8={x:752,y:1003,s:.337,dir:1},HS8={x:1074,y:1000,s:.345,dir:-1};
 function hand(c,t){cam(c,912,512,2.72);room(c,t,()=>{const br_=BREATH(t),so=SOFT(t),op=OPENS(t),lg=LETGO(t),up=T(0,[[41.55,1.25,1,.95]])(t),nod=T(0,[[46.98,.34,5,.95],[47.32,.42,0,.95]])(t),lf=cl(T(0,[[47.95,1.1,1,.95]])(t),0,1),come=T(0,[[40.60,.62,1,.92]])(t),low=op*.55;
     // him: he holds it out to her and hardly dares to. everything he has been holding up since April goes down at the end: shoulders first, then the head, then the face
     const s=A.semmP(t);s.x=6*sin(t*.7);s.chest=2+1.5*up+A.br(t,1,.5)+3.5*Math.max(0,lg);s.sh=10+6*Math.max(0,br_)+A.br(t,2,2)-30*lg;s.head=T(5,[[41.7,.8,8],[43.0,.6,9],[46.9,.6,7]])(t)+3*lg;s.armN={u:A.br(t,.6),f:A.br(t,.8,.4),h:0};
-    s.armF={v:'showF',u:mix(5,-13,up)-1.2*br_+1.5*so,f:mix(9,-19,up)-1.6*br_+2*so,h:mix(8,-12,up)-1*br_+2*so};
     s.face.gaze=[mix(.8,.92,op),T(.75,[[43.2,.3,.45],[46.45,.2,.08]])(t)];s.face.lid=Math.max(.06+.12*lf,blink(t,[41.7,45.35,47.62]));s.face.brow=T(.3,[[40.8,.4,.8],[43.0,.6,.6],[46.5,.3,.9],[47.9,.9,.25]])(t);s.face.worry=mix(.95,.35,lf);s.face.smile=mix(-.25,.75,lf);
     // her: down to his hand, a little closer as she breathes in, then up and back to look at him
     const a=annaP(t);a.chest=mix(3,16,up)-2.5*Math.max(0,br_)-5*low+A.br(t,.6);a.sh=11*br_+A.br(t,2,1)-4*so;a.head=mix(5,19,up)+2.2*Math.max(0,br_)+2.4*so-19*low+nod;a.x=10*up;a.face.lid=Math.max(cl(T(.12,[[41.95,.45,1,.95]])(t))*(1-op),op*blink(t,[48.85]));a.face.gaze=[.92,mix(.7,-.42,op)];a.face.smile=.35+.25*so+.35*op;a.face.brow=T(.1,[[41.9,.6,.3],[42.95,1.0,.55],[45.8,.7,.15]])(t);a.face.worry=T(.35,[[42.95,1.0,.5],[45.8,.7,.05]])(t);
     a.baby={...a.baby,head:2.2*sin(t*1.2)+T(3,[[43.0,.6,-1],[46.6,.5,-6]])(t),gaze:AC.looks([[40,.95,.15],[43.1,.95,-.15],[45.2,.8,-.75],[46.5,.95,-.4]])(t),lid:blink(t,[42.4,44.9,48.1])};
-    // her hand goes where his wrist is and stays under it
-    semm.set(null,q=>q,1);semm.pose({...s,legs:s.legs||stand(semm)});const W=S.spot('semm',HS8)(semm.arm.F.W),tg=S.inv('annab',HA8,W[0]-mix(38,19,come),W[1]+mix(92,35,come));a.armF={bend:1,w:tg,h:mix(34,mix(2,-16,up),come)+3*so};
-    person(c,anna,'annab',a,HA8);person(c,semm,'semm',s,HS8);if(process.env.DBG){const A_=anna.arm.F;console.log(t.toFixed(2),'her u',A_.u.toFixed(0),'el',(A_.f-A_.u).toFixed(0),'wr',(A_.h-A_.f).toFixed(0),'miss',Math.hypot(tg[0]-A_.W[0],tg[1]-A_.W[1]).toFixed(0));}});}
+    // (30 Dec, annahand.png) his hand lies in hers, as they are drawn: she has both on her arm (up to his wrist), he has the arm that goes to it. She lifts it to her nose, and lets it sink a little when she looks up
+    anna.set(null,q=>q,1);anna.pose({...a,armF:{}});const sA=S.spot('annab',HA8),G=anna.cfg.arms.holdF,QN=[700,535],nose=anna.head(684,470),h=mix(6,2,up)+5*op+2.4*so-1.2*br_,tgt=[nose[0]-78+mix(50,0,up)+30*op,nose[1]+14+mix(90,0,up)+52*op],o=rot([QN[0]-G.W[0],QN[1]-G.W[1]],[0,0],h);
+    a.armF={v:'holdF',bend:1,w:[tgt[0]-o[0],tgt[1]-o[1]],h};anna.pose(a);const wz=sA(anna.arm.F.hand(853,544)),q=S.inv('semm',HS8,wz[0],wz[1]);
+    s.armF={v:'heldF',w:q,h:null,bend:1};semm.set(null,q=>q,1);{const L=semm.cfg.arms.heldF;let hh=0;for(let i=0;i<4;i++){s.armF.h=hh;semm.pose({...s,legs:s.legs||stand(semm)});hh=semm.arm.F.f;}s.armF.h=hh;void L;}
+    // both hands are in front of her face
+    anna.onTop=B=>B.within([[640,400],[900,400],[900,640],[800,700],[720,700],[640,600]],B.arm.F.hand,()=>B.arms('F'));
+    person(c,semm,'semm',s,HS8);person(c,anna,'annab',a,HA8);anna.onTop=null;if(process.env.DBG){const A_=anna.arm.F,B_=semm.arm.F;console.log(t.toFixed(2),'her u',A_.u.toFixed(0),'el',(A_.f-A_.u).toFixed(0),'wr',(A_.h-A_.f).toFixed(0),'his u',B_.u.toFixed(0),'el',(B_.f-B_.u).toFixed(0));}});}
 function frame(c,t){if(t<C[0])year(c,t);else if(t<C[1])both(c,t);else if(t<C[2])grin(c,t);else if(t<C[3])before(c,t);else if(t<C[4])atDoor(c,t);else if(t<C[5])wash(c,t);else hand(c,t);const k=Math.max(sm(t,END-.75,END-.06),1-sm(t,0,.35));if(k>0){c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(12,9,8,${k})`;c.fillRect(0,0,1920,1080);}}
 module.exports={END,frame,init(){}};if(require.main===module)S.run(module.exports);

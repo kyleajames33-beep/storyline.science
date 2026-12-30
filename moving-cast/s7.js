@@ -25,6 +25,7 @@ function jayP(t){const n=shot(t),[o,w]=V.lip('jay',t),e=em(V,'jay',t),m=n<=3;con
     p.chest+=trk(1,[[26.95,.5,5],[29.3,.5,-1],[31.6,.5,4],[33.8,.6,0]])(t);p.head+=trk(-4,[[26.95,.4,-7],[29.2,.4,-2],[31.6,.4,-8],[33.9,.5,-1]])(t);p.face.gaze=looks([[26.6,1,-.35],[29.3,1,-.3],[30.4,.9,.45],[31.5,1,-.35],[34.0,1,-.2],[34.6,.7,.4]])(t);p.face.brow=trk(.5,[[29.3,.4,.8],[31.6,.4,.5],[33.9,.35,1]])(t)+e*.3;p.face.worry=trk(.7,[[33.9,.4,.9]])(t);p.face.smile=trk(-.65,[[29.4,.5,-.05],[31.4,.3,-.6],[33.95,.5,-.9]])(t);p.face.lid=wet(t,[28.8,30.3,32.9,34.5],.1);return[p,at];}
   p.head+=trk(0,[[35.5,.3,-9],[36.6,.5,-2],[38.6,.4,1],[41.0,.5,-3]])(t);p.chest+=trk(1,[[35.5,.3,-7],[36.4,.6,2]])(t);p.sh+=trk(0,[[35.5,.25,16],[36.5,.7,-6]])(t);p.hair=trk(0,[[35.5,.2,-6],[35.8,.5,0]])(t);JARM(p,t,breath(t)*.6);p.face.gaze=looks([[35.3,1,-.1],[35.6,1,-.35],[36.6,1,-.25],[38.55,.8,-.2],[40.9,1,-.2]])(t);p.face.brow=trk(.4,[[35.5,.2,1.4],[36.8,.5,.6],[38.7,.4,.8]])(t);p.face.worry=trk(.3,[[38.7,.4,.6]])(t);p.face.smile=trk(-.7,[[36.7,.5,.4],[38.8,.5,-.1],[41.0,.5,.3]])(t);p.face.lid=blink(t,[36.4,38.45,40.6]);return[p,at];}
 // ------------------------------------------------------------------ Des
+const desN=acts(des,'N',[[0,'armN',0,[3,-4,-4]],[36.02,'thumbN',.42],[38.1,'armN',.6,[3,-4,-4]]]);
 function desP(t){const n=shot(t),[o,w]=V.lip('des',t),e=em(V,'des',t);const at={x:n>=8?1010:n===1||n===7?300:420,y:1000,s:.30,dir:1};
   const p={...weight([[4.6,.9,-9],[10,.9,8],[15.2,.8,-8],[37.6,.9,9]])(t),legs:legs(des,10,-8),chest:1+e*2.5,sh:breath(t)*1.5,head:e*-3,armN:{u:3+breath(t,1)*.6,f:-4,h:-4},armF:SAND(des,0,.35,t),face:{open:o*34,wide:w,jaw:o*16,smile:.3,brow:.3+e*.4,worry:.6,lid:.3}};
   if(n<=3){const c=chew(t,trk(0,[[3.6,.4,.9],[12.6,.5,0]])(t));Object.assign(p.face,{jaw:p.face.jaw+c.jaw,chew:c.chew,bulge:c.bulge*cl((t-3.4)*3)*cl((13-t)*3),tash:c.tash});
@@ -32,7 +33,8 @@ function desP(t){const n=shot(t),[o,w]=V.lip('des',t),e=em(V,'des',t);const at={
     const g=trk(0,[[14.0,.4,1,.85],[15.6,.7,0]])(t);p.armF=SAND(des,0,.35-.35*g,t);p.armF.u-=4*g;p.armF.f-=12*g;p.armF.h-=8*g;
     p.face.gaze=looks([[0,1,.2],[1.2,1,.35],[2.6,1,-.1],[5.5,1,.1],[7.6,1,-.1],[12.6,1,0],[15.2,1,.05]])(t);p.face.lid=wet(t,[.6,2.5,4.1,6.2,8.1,10.8,12.9,14.0,15.8,16.7],trk(.42,[[1.2,.3,.3],[2.8,.4,.42],[14.0,.3,.22],[15.6,.4,.36]])(t));p.face.smile=trk(.1,[[1.2,.3,.5],[2.9,.5,.1],[14.0,.3,.5]])(t);return[p,at];}
   const c=chew(t,n===7?.9:trk(0,[[39.0,.4,0]])(t));Object.assign(p.face,n===7?c:{});p.face.worry=.25;p.face.lid=wet(t,[27.7,30.9,33.4,36.9,39.3,41.4],.08);p.face.gaze=[1,0];if(n===7)return[p,at];
-  // no thumb over the shoulder (nobody has drawn it): both arms stay down, and his head and eyes point at the pod
+  // (30 Dec, des-thumb.png) his thumb goes over his shoulder at the pod
+  p.armN=desN(t,breath(t,1)*.6);if(p.armN.v==='thumbN'){const w=4*Math.exp(-Math.max(0,t-36.45)*3)*sin((t-36.45)*16)*(t>36.45?1:0);p.armN.f+=w;p.armN.h=(p.armN.h||0)+1.4*w;}
   p.chest+=trk(0,[[35.52,.35,-7],[36.1,.5,-1],[37.9,.7,1],[40.2,.8,3]])(t);p.head+=trk(3,[[35.5,.35,-3],[36.32,.22,-9],[36.6,.2,-1],[36.86,.22,-7],[37.7,.5,2],[38.7,.45,5],[40.3,.6,8],[41.5,.5,3]])(t);p.sh+=trk(0,[[36.0,.4,8],[37.9,.6,2],[40.3,.6,-3]])(t);
   p.face.gaze=looks([[35.3,1,0],[35.55,-1,-.1],[36.05,1,.1],[36.34,-1,-.05],[37.75,1,.05],[38.6,1,-.05],[40.4,.6,.5],[41.35,-.9,.05],[42.1,1,.05]])(t);p.face.smile=trk(.5,[[36.2,.3,1],[38.9,.5,.35],[41.4,.5,.6]])(t);p.face.brow=trk(.5,[[36.2,.3,1],[38.8,.4,.45],[40.4,.4,.75]])(t)+e*.3;p.face.worry=trk(.1,[[38.8,.5,.5]])(t);return[p,at];}
 // ------------------------------------------------------------------ Mate
@@ -55,7 +57,7 @@ const ACT7=require('./semmacts').acts([[0,'fold'],[2.7,'point',.55],[5.6,'fold',
 const GO=15.85,STEP=112,SS=sz(965),stX=t=>t<17.2?1203:1203-STEP,GOTO=walk(stu,0,[['F',GO+.36,STEP/SS],['N',GO+.68,STEP/SS]],.36);
 const washing=t=>t>=16.5;
 // his arms are whole drawings (build_student7.py). clean hands up, then both hands together over the bowl, later both hands together in the cloth
-const stuN=acts(stu,'N',[[0,'armN'],[11.6,'up',.55],[16.08,'soapN',.56]]),stuF=acts(stu,'F',[[0,'armF'],[11.64,'upF',.55],[16.08,'soapF',.56]]);
+const stuN=acts(stu,'N',[[0,'armN'],[11.6,'up',.55],[14.30,'snN',.46],[15.42,'up',.40],[16.08,'soapN',.56]]),stuF=acts(stu,'F',[[0,'armF'],[11.64,'upF',.55],[14.34,'snF',.46],[15.40,'upF',.42],[16.08,'soapF',.56]]);
 // two drawn hands that hold on to each other: they go to c together, turned by a, and only slide a little along each other (d). pv is the point between them in the drawing
 const PAIR={soap:{pv:[800,950],N:[684,925],F:[826,887]},wipe:{pv:[680,960],N:[455,1000],F:[668,920]}};
 const pair=(k,c,a,d=[0,0])=>{const q=PAIR[k],w=(z,s_)=>{const r=rot(z,q.pv,a,c);return[r[0]+d[0]*s_,r[1]+d[1]*s_];};return{N:{v:k+'N',w:w(q.N,1),h:a},F:{v:k+'F',w:w(q.F,-1),h:a,bend:k==='wipe'?-1:1}};};
@@ -65,9 +67,9 @@ function stuP(t){const n=shot(t),[o,w]=V.lip('stu',t),e=em(V,'stu',t);const at={
   if(n<=1){p.face.gaze=looks([[0,1,.1],[3.2,1,.25],[6.0,1,0],[7.7,.9,-.1],[10.8,.8,.5]])(t);p.face.lid=blink(t,[2.1,5.2,7.9,11.0]);p.head+=trk(0,[[3.2,.5,4],[7.7,.4,-3],[10.9,.5,4]])(t);return[p,at];}
   if(n<=3){ // "They're clean." ... "Smell 'em." ... oh
     const sm_=trk(0,[[14.62,.42,1,.85],[15.38,.24,0,.85]])(t),sh_=3*sin((t-12.6)*7)*cl((t-12.6)*4)*cl((13.75-t)*3),inh=sin(cl((t-14.95)/.4)*2*Math.PI)*sm_;
-    p.armN=stuN(t);p.armF=stuF(t);if(p.armN.v==='up'){p.armN.u+=-9*sm_;p.armN.f+=sh_-24*sm_;p.armN.h+=sh_*1.4-4*sm_;}if(p.armF.v==='upF'){p.armF.u+=-12*sm_;p.armF.f+=-sh_-20*sm_;p.armF.h+=-sh_*1.4-30*sm_;}
+    p.armN=stuN(t);p.armF=stuF(t);if(p.armN.v==='snN')p.armN.late=1;if(p.armN.v==='up'){p.armN.f+=sh_;p.armN.h+=sh_*1.4;}if(p.armF.v==='upF'){p.armF.f+=-sh_;p.armF.h+=-sh_*1.4;}
     // he bends his face down to his own two palms, breathes in, and is back up very fast
-    p.head+=trk(0,[[12.3,.4,-5],[14.35,.35,-1],[14.6,.4,17],[15.38,.2,-14],[15.9,.35,-8],[16.35,.4,0]])(t)+2*inh;p.chest+=trk(0,[[12.2,.45,-3],[14.6,.4,10],[15.38,.22,-7],[15.95,.4,0]])(t);p.sh+=trk(0,[[12.1,.4,10],[13.8,.5,2],[15.38,.18,16],[15.9,.4,6]])(t)+5*inh;p.hair=trk(0,[[15.4,.18,9],[15.65,.4,0]])(t);
+    p.head+=trk(0,[[12.3,.4,-5],[14.35,.35,-1],[14.6,.4,5],[15.38,.2,-14],[15.9,.35,-8],[16.35,.4,0]])(t)+2*inh;p.chest+=trk(0,[[12.2,.45,-3],[14.6,.4,3],[15.38,.22,-7],[15.95,.4,0]])(t);p.sh+=trk(0,[[12.1,.4,10],[13.8,.5,2],[15.38,.18,16],[15.9,.4,6]])(t)+5*inh;p.hair=trk(0,[[15.4,.18,9],[15.65,.4,0]])(t);
     p.face.gaze=looks([[11.9,1,0],[13.9,1,0],[14.3,1,-.05],[14.62,.5,.95],[15.4,.9,.5],[15.72,1,.1],[16.2,.8,.9]])(t);p.face.lid=wet(t,[12.2,13.6,15.7],trk(.03,[[14.8,.2,.62],[15.36,.12,-.05],[16.15,.35,.42]])(t));p.face.brow=trk(.35,[[14.3,.3,.7],[14.7,.3,.2],[15.38,.15,1.2],[16.0,.4,.5]])(t)+e*.4;p.face.worry=trk(0,[[15.36,.2,1.1]])(t);p.face.smile=trk(.8,[[14.4,.4,.35],[15.36,.18,-.9]])(t);if(t>15.36&&t<16.1)p.face.open=Math.max(p.face.open,.42*sin(cl((t-15.36)/.7)*Math.PI));
     if(t>GO-.5)GOTO.dress(p,t,{N:false,F:false});wash(p,t,STEP/SS*sm(t,GO,GO+.6));return[p,at];}
   if(n===4){wash(p,t,0);p.face.gaze=[.8,.9];return[p,at];}

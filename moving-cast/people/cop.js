@@ -2,7 +2,7 @@
 module.exports=K=>{const {cl,mix,sm,rot,mouth}=K;const SN=[470,690],SF=[868,700];
 return {art:'cop',J:{hip:[690,1050],top:640,neck:[690,590],neckY:[640,560],ny:30,hipN:[585,1080],hipF:[790,1080],knee:[766,1430],ank:[762,1770],toe:[925,1850],heel:[704,1838],
   legs:{N:{hip:[585,1080],knee:[558,1450],ank:[548,1800],toes:0},F:{hip:[790,1080],knee:[766,1430],ank:[762,1770],toes:0}},SN,SF},
-  arms:{/* both arms: cop.png, whole, hanging (build_cop9.py). He is never drawn with an arm up: to hold people back use copback */armN:{E:[428,952],W:[434,1196],hand:85,ew:46,sew:[-40,110],parts:[['armN']]},armF:{E:[908,950],W:[942,1168],hand:82,ew:42,sew:[-30,110],parts:[['armF']]}},
+  arms:{/* both arms: cop.png, whole, hanging (build_cop9.py). He is never drawn with an arm up: to hold people back use copback */armN:{E:[428,952],W:[434,1196],hand:85,ew:46,sew:[-40,110],parts:[['armN']]},bellyN:{E:[395,985],W:[650,985],hand:5,ew:46,sew:[-40,120],parts:[['bellyN']]},wallF:{E:[1020,660],W:[1180,560],hand:-80,ew:46,sew:[-50,110],parts:[['wallF']]},overF:{E:[900,770],W:[1040,890],hand:40,ew:40,sew:[-50,90],parts:[['overF']]},stop:{E:[1010,765],W:[1180,740],hand:-60,ew:50,sew:[-50,110],parts:[['stopF']]},armF:{E:[908,950],W:[942,1168],hand:82,ew:42,sew:[-30,110],parts:[['armF']]}},
   draw(S,p){require('../soft')(S);const hd=S.head,f=p.face||{},cs=p.coat||0,cy=p.coaty||0;
     const push=require('./cloth')(S,1040,1480),tail=(k,q,x0,x1)=>(x,y)=>{const b=S.body(x,y),u=sm(y,1060,1480),h=push(x,y,q,x0,x1);return[b[0]+u*u*(cs*k*30)+h,b[1]-u*u*(Math.abs(cs*k)*7+cy*10)-Math.abs(h)*.10];};
     const leg=k=>(x,y)=>{const b=S.body(x,y),l=S.leg[k].fn(x,y),w=sm(y,1080,1230);return[mix(b[0],l[0],w),mix(b[1],l[1],w)];};
