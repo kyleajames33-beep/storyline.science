@@ -2,22 +2,29 @@
 
 Script v4, 166 lines, two takes of everything, then three takes of the lines that weren't clean. Sheet: `lines.py`; which take is used: `picks.py`; timing: `scenes.py` (all copied into `recording/`).
 
-**Three lines changed while recording, because of how they sounded** (Proposed, Claude):
+The words as recorded: `script-recorded.md`. What changed from the accepted v4, all for the ear or so nobody gets lost (Proposed, Claude; most from ChatGPT's notes, `chatgpt-listen.md`):
 | Script v4 | Recorded | Why |
 |---|---|---|
-| You had two bowls. | You had two helpings. | In Mary's accent "bowls" sounds like "balls", at the saddest moment of the scene |
-| I licked the bowl. | I licked the whole bowl. | Same problem in Jayden's voice |
-| Maine was the worst. | The one in Maine was the worst. | "Maine" on its own sounds like "man" |
+| And that is Desmond. | It is 1907. And that is Desmond. | says when we are |
+| Are you staff? | Do you work here? | in her accent "staff" sounds like "stuff" |
+| a girl there with a headache / The girl. | a wee girl / The wee girl. | so she's remembered six minutes later |
+| She's gone, Mary. | She... she died in the night, Mary. | no doubt what happened |
+| One in ten, once. | It used to be one in ten. | easy to mishear |
+| Three weeks, usually. | A fever's three weeks, usually. | sounded like the pie |
+| Maine was the worst. | The one in Maine was the worst. | "Maine" alone sounds like "man" |
+| I licked the bowl. / You had two bowls. | I licked the whole bowl. / You had two helpings. | "bowls" sounds like "balls" |
+| They lock her up. | I found her. They lock her up. | how he knows |
+| (nothing) | The new cook called herself Mrs Brown. It was Mary. | she broke her promise |
 
 One line that isn't in the script: Kevin, over the fence in the last scene, "That was never in!"
 
 | Part | Voice (ElevenLabs library) | id |
 |---|---|---|
-| Mary Mallon | Michelle, from Tyrone, Northern Ireland (the real Mary grew up in Cookstown, Tyrone) | C92s6vssSLlabgIln1iY |
+| Mary Mallon | Clodagh, north of Ireland (the real Mary came from Cookstown, Tyrone). First recorded with Michelle, dropped: nothing above 7.5 kHz, so she sounded like a bad microphone | 9f9KY15dSvN8oi5shT8z |
 | Doctor Moala | Kalala, a Pacific Islander woman | sxEoZ67pB0EMoWOZZ37G |
 | Bev | helenrzz | U0ryXq06j9IEookC0qwV |
 | Kevin | Jason Hood | SWresH2PfQg4m4UlAgKp |
-| Boy | Teddy Twinkle | XjGYkUkzth8BPs29fmcV |
+| Boy | VALF (Teddy Twinkle sounded like an adult) | loY1uopAz31XyhAEhNSa |
 | Maid | Emily | suMMgpGbVcnihP1CcgFS |
 | George Soper | Mitch | K3qyh1gNj6Du1xkps2Z5 |
 | Laundry boss | David | Ez8ZxboSmoHXiRw1msLa |
