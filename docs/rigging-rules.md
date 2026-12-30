@@ -58,6 +58,19 @@ Use `gait.js` (`walk(...)`, then `W.dress(p,t)`): heel lands, body sinks, rises 
 ## Cuts between two pictures of the same people
 A cut has to change the picture or it looks like a mistake. **Same people in both shots: at least a third bigger or smaller, or a clearly different set of people, or don't cut.** An object changing hands is hidden by a real change of size, never by a small one. Nobody half in the edge of a close shot (a stray hand or half a face): leave them out of it. Check: `python3 weakcut.py FILE` (single big differences marked WEAK are the ones to look at; runs of small ones are only movement).
 
+## The final render is not the test picture (30 Dec)
+Before a render, `smooth.js` softens every sudden hand change over three frames each side. The test pictures didn't have it, so its faults were only in the film: the chairman's glass torn in two at the table edge, Semmelweis's elbow flipping up, the nurse sinking for five frames after a cut. Now:
+- `node sN.js sheet` shows exactly what the render shows (`FIX=0` turns it off). `node fixlog.js KEY` lists every place it touches.
+- It never turns an upper arm more than 16 degrees or a forearm more than 24. A change of size over 3 per cent counts as a cut.
+- Somebody drawn in two passes (above and below a table edge, a hand in front of a basin) gets the same smoothed pose in both.
+- A hand that is ON something says so (`on:1` in the arm, or a target `w`), and is left alone.
+## Taking hold of something
+- The thing keeps its place and angle until the hand has it. The hand arrives open, under or behind it; the fingers close; then it moves. No hop between "on the table" and "in the hand" (`gripAt`, `breadAt` in `s12.js`; `chair.hold` in `sL7.js`).
+- While a hand closes round a glass the glass is drawn between palm and fingers already, not in front of the whole hand.
+- A new drawing under an old arm name breaks every reach aimed at the old fingertips (Jayden's paper, 2:50). Give a new drawing a new name, or measure its fingertips again.
+- Something that falls or changes hands is drawn on every frame in between.
+- Going from sitting to standing across a cut: start the new shot without him and let him walk in.
+
 ## Changing from one drawn arm to another
 Swap while the arm is moving fast, when both are within the limits and the hand is in nearly the same place. Better still: swap behind a body, or on a cut.
 

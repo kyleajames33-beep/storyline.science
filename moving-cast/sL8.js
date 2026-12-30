@@ -151,7 +151,7 @@ function upHome(t){const p=P('copback',t),q=P('lizback',t),z=climb(t,CU),y=climb
   const k=sm(t,20.90,21.08)*(1-sm(t,21.44,21.56));copb.pose(p);const n0=S.spot('copback',a)(copb.arm.N.hand(350,1128)),e=[EDGE(t)-2,DY];p.hold=k;if(k>0){const D=annul(copb,'copback',p,a,'N',[350,1128]),m=[mix(n0[0],e[0],k),mix(n0[1],e[1],k)],v=[m[0]-D.c[0],m[1]-D.c[1]],l=Math.hypot(...v),z=cl(l,D.lo,D.hi)/l;hand(copb,'copback',p,a,'N',[D.c[0]+v[0]*z,D.c[1]+v[1]*z],[350,1128],{rel:0});}return{p,q,a,b,k};}
 function drawUp(c,t,low){const {p,q,a,b}=upHome(t);PE(c,'lizback',q,b);PE(c,'copback',p,a);lizb.set(c,S.spot('lizback',b),b.s);lizb.pose(q);lizb.arms('F');copb.set(c,S.spot('copback',a),a.s);copb.pose(p);copb.arms('F');}
 // that arm comes back round the edge of the door: it is on this side of it until the door comes round and takes it in
-function doorHand(c,t){const {p,a}=upHome(t);if(t>=21.50)return;copb.set(c,S.spot('copback',a),a.s);copb.pose(p);const x=EDGE(t),q=sm(t,21.27,21.46),y=a.y-mix(1140,690,q)*a.s;c.save();c.beginPath();c.rect(x-200,y,200+4,900);c.clip();copb.arms('N');c.restore();}
+function doorHand(c,t){const {p,a}=upHome(t);if(t>=21.34)return;      /* once the door has gone past his hand, the hand is behind it */copb.set(c,S.spot('copback',a),a.s);copb.pose(p);const x=EDGE(t),q=sm(t,21.27,21.46),y=a.y-mix(1140,690,q)*a.s;c.save();c.beginPath();c.rect(x-200,y,200+4,900);c.clip();copb.arms('N');c.restore();}
 // ---------------------------------------------------------------- pictures
 const V_=[[2461,1110,.88],[2116,1150,1.62],[2984,1134,1.7],[2880,1186,1.36],[2400,1176,1.2],[2874,1162,1.42],[2650,1112,2.08]];
 const VUP=[2044,1004,1.8],VTW=[2612,1060,2.86];
@@ -162,7 +162,7 @@ function frame(c,t){const n=shot(t),up_=n===4&&t>=ITC,tw_=n===4&&t>=UPC&&!up_;ca
   const pump=()=>ST.pump(c,t,{handle:t<CL});
   if(n===0){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX+34,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();PE(c,'jayden',jayP(t),AT('jayden',3440,PV,-1));desAll(c,t);}
   else if(n===1){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX+34,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();}
-  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?pairC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+(n===3?56:0)+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO+.09){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
+  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?pairC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+(n===3?56:0)+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
   else if(n===4){PE(c,'white',aside(whiteSees(whiteP(t),t),t,16.72,.30,(WX2-WX)/.39),AT('white',WX2,PV+2,-1));PE(c,'snow',aside(snowSees(snowP(t),t),t,16.98,.26,(SX2-SX)/.365),AT('snow',SX2,PV-4,-1));pump();
     // the falter happens clear of the two men, in front of their own step, so nobody's face is behind his hat
     if(tw_)return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));if(!up_)drawPair(c,t);if(up_){doorHand(c,t);return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));}}

@@ -1,14 +1,16 @@
 // anyone on two legs, standing in the three-quarter view. cfg.J holds the joints measured off the drawing
 const C=require('./core');const {cl,mix,sm,rot,R,sin,cos}=C;
 // see smooth.js: rec = we are only noting where everybody is; tab = what to add, frame by frame, to take the snaps out
-const FIX={rec:null,tab:null,frame:0,cnt:new Map(),made:0,
+const FIX={rec:null,tab:null,frame:0,cnt:new Map(),made:0,done:new WeakMap(),      // done: the smoothed pose for a pose that has been drawn, so a second pass over the same person (an arm over a table, a hand in front of a basin) gets the same one
   step(S,c,p,T){const k=FIX.cnt.get(S)||0;FIX.cnt.set(S,k+1);const id=S.no+'.'+k;
-    if(FIX.rec){const m=c.getTransform(),A=S.arm,J=S.J,o=T([0,0]),x=T([100,0]);FIX.rec[id]={m:[m.a,0,0,0,m.e,m.f],dir:Math.sign(x[0]-o[0]),hip:[J.hip[0]+(p.x||0),(T([J.hip[0],J.hip[1]+(p.y||0)])[1])/(S.s||1)],wN:A.N.W,wF:A.F.W,sN:A.N.S,sF:A.F.S,onN:!!(p.armN||{}).w,onF:!!(p.armF||{}).w,chest:p.chest||0,head:p.head||0,hipa:p.hip||0};return null;}
-    const q=FIX.tab.get(FIX.frame+'|'+id);if(!q)return p;p={...p};if(q.y)p.y=(p.y||0)+q.y[0];if(q.chest)p.chest=(p.chest||0)+q.chest[0];if(q.head)p.head=(p.head||0)+q.head[0];if(q.hipa)p.hip=(p.hip||0)+q.hipa[0];S.pose(p);
-    let again=0;for(const n of['N','F']){const d=q['w'+n];if(!d)continue;const a=S.arm[n],cr=(a.W[0]-a.S[0])*(a.E[1]-a.S[1])-(a.W[1]-a.S[1])*(a.E[0]-a.S[0]);p['arm'+n]={...(p['arm'+n]||{}),w:[a.W[0]+d[0],a.W[1]+d[1]],h:a.h,bend:cr<0?-1:1,sx:0,sy:0,...((p['arm'+n]||{}).sx||(p['arm'+n]||{}).sy?{sx:p['arm'+n].sx,sy:p['arm'+n].sy}:{})};again=1;}
-    if(again)S.pose(p);return p;}};
+    if(FIX.rec){const m=c.getTransform(),A=S.arm,J=S.J,o=T([0,0]),x=T([100,0]);FIX.rec[id]={sc:(S.s||1)*m.a,m:[m.a,0,0,0,m.e,m.f],dir:Math.sign(x[0]-o[0]),hip:[J.hip[0]+(p.x||0),(T([J.hip[0],J.hip[1]+(p.y||0)])[1])/(S.s||1)],wN:A.N.W,wF:A.F.W,sN:A.N.S,sF:A.F.S,onN:!!((p.armN||{}).w||(p.armN||{}).on),onF:!!((p.armF||{}).w||(p.armF||{}).on),chest:p.chest||0,head:p.head||0,hipa:p.hip||0};return null;}
+    const q=FIX.tab.get(FIX.frame+'|'+id);if(!q)return p;const p0=p;p={...p};if(q.y)p.y=(p.y||0)+q.y[0];if(q.chest)p.chest=(p.chest||0)+q.chest[0];if(q.head)p.head=(p.head||0)+q.head[0];if(q.hipa)p.hip=(p.hip||0)+q.hipa[0];S.pose(p);
+    let again=0;const base=p,keep={};for(const n of['N','F'])if(q['w'+n]){const a=S.arm[n];keep[n]={W:a.W,h:a.h,u:a.u,f:a.f,bend:(a.W[0]-a.S[0])*(a.E[1]-a.S[1])-(a.W[1]-a.S[1])*(a.E[0]-a.S[0])<0?-1:1};}
+    // it may move a hand, never take an elbow out of joint: as much of the push as leaves the upper arm within 16 degrees and the forearm within 24 of how the scene had them
+    for(const n in keep){const k=keep[n],d=q['w'+n],a0=base['arm'+n]||{};for(const g of[1,.75,.5,.3,.15]){const t={...a0,w:[k.W[0]+d[0]*g,k.W[1]+d[1]*g],h:k.h,bend:k.bend,sx:a0.sx||0,sy:a0.sy||0};S.pose({...p,['arm'+n]:t});const b=S.arm[n],an=x=>Math.abs(((x+540)%360+360)%360-180);if(an(b.u-k.u)<16&&an(b.f-k.f)<24){p={...p,['arm'+n]:t};again=1;if(FIX.gs&&g<1)FIX.gs.push([FIX.frame,id+n,g]);break;}else if(FIX.gs&&g===.15)FIX.gs.push([FIX.frame,id+n,0]);}}
+    S.pose(p);FIX.done.set(p0,p);if(FIX.log&&FIX.cap)FIX.cap.push([FIX.frame,id,Object.keys(keep).join(''),again]);if(FIX.log&&again){const m=c.getTransform();for(const n of['N','F'])if(q['w'+n]){const w=T(S.arm[n].W);FIX.log.push([FIX.frame,id,n,Math.hypot(...q['w'+n])*(S.s||1)*m.a,m.a*w[0]+m.c*w[1]+m.e,m.b*w[0]+m.d*w[1]+m.f,S.name||S.no]);}}return p;}};
 class Biped extends C.Fig{constructor(cfg){super(cfg.art);this.cfg=cfg;this.no='p'+(FIX.made++);const J=this.J=cfg.J;this.L1=J.knee[1]-J.hipF[1];this.L2=J.ank[1]-J.knee[1];}
-  pose(p){const S=this,J=S.J,g=S.cfg,H=[J.hip[0]+(p.x||0),J.hip[1]+(p.y||0)],hipA=p.hip||0,chA=p.chest||0,len=J.hip[1]-J.top;S.p=p;
+  pose(p){if(FIX.tab)p=FIX.done.get(p)||p;const S=this,J=S.J,g=S.cfg,H=[J.hip[0]+(p.x||0),J.hip[1]+(p.y||0)],hipA=p.hip||0,chA=p.chest||0,len=J.hip[1]-J.top;S.p=p;
     const N=24,cv=[H],A=[hipA];for(let i=1;i<=N;i++){const s=i/N,a=mix(hipA,chA,sm(s,0,.85)),q=cv[i-1],l=len/N;cv.push([q[0]+sin(a*R)*l,q[1]-cos(a*R)*l]);A.push(a);}
     S.body=(x,y)=>{const s=(J.hip[1]-y)/len*N;if(s<=0)return rot([x,y],J.hip,hipA,H);let c,a;if(s>=N){a=A[N];const e=(s-N)/N*len;c=[cv[N][0]+sin(a*R)*e,cv[N][1]-cos(a*R)*e];}else{const i=Math.floor(s),u=s-i;c=[mix(cv[i][0],cv[i+1][0],u),mix(cv[i][1],cv[i+1][1],u)];a=mix(A[i],A[i+1],u);}
       const up=(p.sh||0)*sm(y,J.hip[1]-len*.38,J.hip[1]-len*.88);return[c[0]+(x-J.hip[0])*cos(a*R),c[1]+(x-J.hip[0])*sin(a*R)-up];};

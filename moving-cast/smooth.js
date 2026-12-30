@@ -13,7 +13,7 @@ async function prepare(S,quiet){const n=Math.round(S.END*24),cv=createCanvas(96,
   let prev=null,pd=null;for(let i=0;i<=n;i++){const R={};F.rec=R;F.cnt=new Map();c.setTransform(1,0,0,1,0,0);try{S.frame(c,i/24);}catch(e){if(!i)throw e;}all.push(R);}
   F.rec=null;const ids=[...new Set(all.flatMap(r=>Object.keys(r)))],tab=new Map();let ha=0,bo=0,an=0;const flips=[];const put=(i,id,k,v)=>{const key=i+'|'+id;let o=tab.get(key);if(!o)tab.set(key,o={});o[k]=o[k]?o[k].map((x,j)=>x+v[j]):v;};
   for(const id of ids){const rows=all.map(r=>r[id]||null);
-    for(let i=1;i<rows.length;i++){const a=rows[i-1],b=rows[i],z=rows[i-2];if(!a||!b)continue;const m=(k)=>b.m[k]-a.m[k]-((z&&!a.cut)?a.m[k]-z.m[k]:0);const cc=Math.abs(m(0))>.02||Math.abs(m(4))>30||Math.abs(m(5))>30;b.cut=cc||a.dir!==b.dir;if(!cc&&a.dir!==b.dir)flips.push(id+' '+(i/24).toFixed(2));}
+    for(let i=1;i<rows.length;i++){const a=rows[i-1],b=rows[i],z=rows[i-2];if(!a||!b)continue;const m=(k)=>b.m[k]-a.m[k]-((z&&!a.cut)?a.m[k]-z.m[k]:0);const cc=Math.abs(b.sc/a.sc-1)>.03||/* the person is suddenly another size: that is a cut, whoever moved the camera */Math.abs(m(0))>.02||Math.abs(m(4))>30||Math.abs(m(5))>30;b.cut=cc||a.dir!==b.dir;if(!cc&&a.dir!==b.dir)flips.push(id+' '+(i/24).toFixed(2));}
     for(const k of['N','F'])for(const [i,dev]of events(rows,r=>[r['w'+k][0]-r['s'+k][0],r['w'+k][1]-r['s'+k][1]],38,520)){
       const A=rows[i-1]['on'+k],Z=rows[i]['on'+k];if(A&&Z)continue;ha++;const f0=A?0:Z?1:.5,f1=Z?0:A?1:.5;
       for(let j=0;j<N;j++){const w=1-(j+.5)/N;const a=i-1-j,b=i+j;if(f0&&rows[a]&&!rows[a]['on'+k]&&!cutBetween(rows,a,i-1))put(a,id,'w'+k,dev.map(v=>v*f0*w));if(f1&&rows[b]&&!rows[b]['on'+k]&&!cutBetween(rows,i,b))put(b,id,'w'+k,dev.map(v=>-v*f1*w));}}

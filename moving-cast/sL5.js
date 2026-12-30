@@ -73,5 +73,5 @@ function step(c,t){const d=DOORT(t),p=P('eley',t);p.head=12;p.chest+=5;p.armN={u
   ST.back(c,t,{d1:d,in1:t>42.5?him:null,haze:0});if(t<=42.92){c.save();if(t>42.5){const D=ST_.DOORS[0];c.beginPath();c.rect(D.x-260,D.y1-2,900,300);c.rect(D.x-260,900,260+16,400);c.clip();}him();c.restore();}stood(c,t);}
 eley.cfg={...eley.cfg,arms:{...eley.cfg.arms,none:{E:[911,849],W:[930,1054],hand:80,ew:40,sew:[-20,120],parts:[]}}};
 const V_=[[1885,1180,1.16],[1660,1090,1.74],[1845,1180,1.16],[1130,1130,1.08],[845,1052,1.70],[985,1106,1.36],[600,1236,3.0]];
-function frame(c,t){const n=shot(t);cam(c,...V_[n]);if(n===6){step(c,t);c.setTransform(1,0,0,1,0,0);return;}ST.back(c,t,{});if(n>=3)board(c);if(n>=3)factory(c,t);ST.pump(c,t,{});if(n<3)group(c,t,X1);ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
+function frame(c,t){const n=shot(t);cam(c,...(n===5&&t>=BD.a?[600,1134,2.02]:V_[n]));if(n===6){step(c,t);c.setTransform(1,0,0,1,0,0);return;}ST.back(c,t,{});if(n>=3)board(c);if(n>=3)factory(c,t);ST.pump(c,t,{});if(n<3)group(c,t,X1);ST.air(c,t,{});c.setTransform(1,0,0,1,0,0);}
 module.exports={END,frame,C};if(require.main===module)S.run(module.exports);

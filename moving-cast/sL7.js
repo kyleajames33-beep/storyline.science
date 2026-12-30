@@ -9,7 +9,7 @@ const eyes=(map,first,extra=[])=>{const E=V.lines.filter(q=>map[q.who]).map(q=>[
 // ------------------------------------------------ the chairman and his glass
 const CS=.285,CX=1207,CY=697,cAt={x:CX,y:CY,s:CS,dir:-1};const toD=(x,y)=>[640-(x-CX)/CS,957+(y-CY)/CS];
 // the glass stands on the table where his drawn hand can close round it (people/chair.js grip: one whole arm). he picks it up with that one; on the way to his mouth it becomes the arm he drinks with (drink: at 0,0,0 the rim is at his lips, as drawn)
-const GX=1093,GY=727,GK=.92,HG=[1040,1054],SL=17;
+const GX=1093,GY=727,GK=.92,HG=[1049,993],SL=17;
 const lift=trk(0,[[13.45,1.12,1,.75],[15.62,.50,.78,.75],[18.42,.72,0,.7],[46.02,.80,1,.75],[47.22,.80,0,.7]]),slide=trk(0,[[48.15,.55,1,.86]]),STOP=14.62;
 const held=t=>(t>=12.92&&t<19.75)||t>=45.62;
 const cH=trk(3,[[1.9,.4,0],[4.6,.5,4],[6.0,.4,-2],[7.4,.5,3],[8.45,.45,-6],[9.5,.4,0],[11.2,.4,4],[12.6,.5,1],[13.7,.7,5],[14.76,.22,-3],[15.50,.20,4],[15.88,.2,-2],[16.05,.35,1],[18.3,.6,5],[19.3,.4,2],[21.2,.6,4],[23.5,.4,0],[25.3,.6,-2],[28.0,.7,2],[28.85,.45,-5],[29.6,.4,0],[32.3,.5,-3],[34.2,.6,2],[36.2,.35,-3],[36.9,.4,3],[38.8,.6,-2],[42.6,.6,1],[44.2,.4,3],[45.2,.4,-1],[46.1,.8,7],[47.0,.45,9],[47.7,.45,6],[48.2,.5,2],[49.0,.5,-3]]),cC=trk(6,[[1.86,.01,5],[8.42,.6,-3],[10.0,.6,1],[13.6,.8,4],[14.76,.25,1],[16.0,.4,3],[19.4,.5,4],[23.4,.6,1],[28.8,.5,3],[31.6,.6,0],[36.2,.5,3],[38.6,.8,-1],[44.1,.6,4],[46.1,.8,6],[47.7,.5,4],[48.15,.55,9],[49.1,.7,4]]);
@@ -17,22 +17,22 @@ const cE=eyes({snow:[.85,-.1],chair:[.85,-.1],jay:[.95,.15],white:[.95,.05]},[.7
 // the jug has one place on the table for the whole scene
 const JUG=[1003,717];let NOW=0,NOWV='grip';
 // with his fingers round the glass where it stands: how far the arm is off its drawing
-const onGlass=(p,x)=>{const f=toD(x,GY);return aim(chair,p,'F','grip',[f[0]-(HG[0]-936),f[1]-(HG[1]-925)],0);};
+const onGlass=(p,x)=>{const f=toD(x,GY);return aim(chair,p,'F','grip',[f[0]-(HG[0]-974),f[1]-(HG[1]-908)],0);};
 // from his lapel to the glass and back: k 0 = the lapel, 1 = round the glass. the hand travels: it starts where the hand on the lapel was, and closes on the glass when it gets there
-const FR=[27,2,-12],LF=[-13,-15,-12],outq=q=>1-(1-q)**2;
+const FR=[20,-6,-6],LF=[-13,-15,-12],outq=q=>1-(1-q)**2;
 // the glass on its way: k 0 = on the table, 1 = at his lips. it goes up straight, then over to his mouth, and only tips when it is nearly there. KS: where one drawing takes over from the other, in the middle of the move
-const KS=.16,TIP=31,carry=(p,k,t)=>{const b=chair.pose({...p,legs:{N:{x:540,y:1400,a:0},F:{x:740,y:1400,a:0}},armF:{v:'drink',u:0,f:0,h:0}}).arm.F.hand(...chair.DG[0]),a=toD(GX-SL*slide(t),GY),w=.6*sin(t*2)*Math.min(1,k*8);
+const KS=.10,TIP=31,carry=(p,k,t)=>{const b=chair.pose({...p,legs:{N:{x:540,y:1400,a:0},F:{x:740,y:1400,a:0}},armF:{v:'drink',u:0,f:0,h:0}}).arm.F.hand(...chair.DG[0]),a=toD(GX-SL*slide(t),GY),w=.6*sin(t*2)*Math.min(1,k*8);
   const m=[a[0]+46,mix(a[1],b[1],.66)],q=1-k,x=q*q*a[0]+2*q*k*m[0]+k*k*b[0],y=q*q*a[1]+2*q*k*m[1]+k*k*b[1]+w*2;
-  if(k<KS){const z=aim(chair,p,'F','grip',[x-(HG[0]-936),y-(HG[1]-925)],0);return{v:'grip',u:z[0],f:z[1],h:z[2]};}
-  const h=TIP*(1-sm(k,.62,1)),W=[902,590],o=rot([chair.DG[0][0]-W[0],chair.DG[0][1]-W[1]],[0,0],h),z=aim(chair,p,'F','drink',[x-o[0],y-o[1]],h);return{v:'drink',u:z[0],f:z[1],h:z[2]};};
-let cF=null;const chairF=(p,t)=>{if(!cF){const q=T=>({chest:cC(T),sh:0,armN:{},armF:{}}),g1=onGlass(q(12.92),GX),g2=onGlass(q(45.62),GX),A=[[12.46,12.92,g1,1],[19.75,20.27,g1,-1],[45.14,45.62,g2,1]];
+  if(k<KS){const z=aim(chair,p,'F','grip',[x-(HG[0]-974),y-(HG[1]-908)],0);return{v:'grip',on:1,u:z[0],f:z[1],h:z[2]};}
+  const h=TIP*(1-sm(k,.62,1)),W=[902,590],o=rot([chair.DG[0][0]-W[0],chair.DG[0][1]-W[1]],[0,0],h),z=aim(chair,p,'F','drink',[x-o[0],y-o[1]],h);return{v:'drink',on:1,u:z[0],f:z[1],h:z[2]};};      // on: his hand is on the glass, so the smoothing leaves it alone
+let cF=null;const chairF=(p,t)=>{if(!cF){const q=T=>({chest:cC(T),sh:0,armN:{},armF:{}}),g1=onGlass(q(12.92),GX),g2=onGlass(q(45.62),GX),A=[[12.28,12.92,g1,1],[19.75,20.27,g1,-1],[44.96,45.62,g2,1]];
     cF=(t,b)=>{let k=0,g=g1;for(const [a,z,G,d]of A)if(t>=a){k=d>0?cl((t-a)/(z-a)):1-cl((t-a)/(z-a));g=G;}const c=.45;if(k<c){const r=(k/c)**1.6;return{v:'lapel',u:LF[0]*r-.2*b,f:LF[1]*r-.6*b,h:LF[2]*r-.6*b};}const r=outq((k-c)/(1-c));return{v:'grip',u:mix(FR[0],g[0],r),f:mix(FR[1],g[1],r),h:mix(FR[2],g[2],r)};};}
   if(!held(t))return cF(t,br(t,2,1));return carry(p,lift(t)-(t>STOP&&t<17?.02*Math.exp(-(t-STOP)*5)*sin((t-STOP)*26):0),t);};
 function chairP(t){const [op,wd]=V.lip('chair',t),p={x:0,y:0,hip:0,chest:cC(t)+br(t,2,.5),sh:br(t,2,2)+trk(0,[[8.45,.5,20],[10.5,.7,4],[36.3,.25,12],[37.4,.5,2]])(t),head:cH(t)-op*2.6,armN:{u:br(t,2,.4),f:br(t,2.4,.5),h:1.2*sin(t*.9)}};
   p.armF=chairF(p,t);if(process.env.DK){const q=process.env.DK.split(',').map(Number);p.armF={v:'drink',u:q[0],f:q[1],h:q[2]};}NOWV=p.armF.v;
   p.face={open:op,wide:wd,smile:trk(-.05,[[4.4,.4,.35],[6.8,.5,.5],[7.9,.3,-.3],[9.4,.4,0],[16,.3,-.3],[18.4,.5,.2],[29.6,.3,-.1],[36.2,.4,.15],[38.4,.6,-.1],[44.2,.4,.35],[46.3,.5,.2],[47.0,.3,-.7],[48.8,.5,.2]])(t),lid:Math.max(blink(t,bl.chair),0),wide_:trk(0,[[7.95,.25,1],[9.6,.5,.3],[12.9,.3,.7],[14.6,.2,1],[16.6,.5,.2],[25.6,.4,.4],[32.2,.2,.9],[34.5,.5,.3],[38.9,.4,.5],[47.0,.25,1],[48.3,.4,.4]])(t),gaze:cE(t),brow:trk(0,[[4.3,.3,.6],[5.9,.3,.2],[6.1,.3,.7],[7.9,.25,1.1],[9.8,.5,.3],[13,.3,.7],[13.7,.4,.1],[14.74,.10,1.25],[15.9,.3,-.2],[17.6,.4,.6],[19.4,.3,.4],[23.6,.3,.7],[25.2,.4,.2],[29.6,.3,.6],[32.3,.25,1],[34.4,.6,.3],[36.3,.3,.7],[38,.5,.2],[42.8,.5,.5],[44.3,.4,.8],[46.2,.5,.2],[47.0,.25,.9],[48.8,.4,.5]])(t),worry:trk(.1,[[32.3,.4,.4],[34.4,.6,.6],[36.2,.5,.2],[42.6,.5,.5],[47.0,.3,.9],[48.9,.5,.4]])(t)};return p;}
 // the glass in his hand, between his palm and his fingers
-chair.hold=(F,hand)=>{const t=NOW;if(!held(t))return;const D=NOWV==='drink'?chair.DG:[HG,[HG[0],HG[1]-100]],f=F.T(hand(...D[0])),u=F.T(hand(...D[1])),a=Math.atan2(u[0]-f[0],-(u[1]-f[1]))/S.R;B.glass(F.c,f[0],f[1],GK,.72,a,{shade:lift(t)<.03,wob:1.0*sin(t*17)*Math.exp(-Math.abs(t-48.75)*4)*(t>48.1?1:0)+.8*sin(t*8)*(lift(t)>.02?1:0)+(t>STOP&&t<17?3.4*sin((t-STOP)*19)*Math.exp(-(t-STOP)*2.6):0)});};
+chair.hold=(F,hand)=>{const t=NOW;if(!held(t)){if(NOWV==='grip'&&t>=POUR)B.glass(F.c,GX,GY,GK,.72,0,{shade:true});return;}const D=NOWV==='drink'?chair.DG:[HG,[HG[0],HG[1]-100]],f=F.T(hand(...D[0])),u=F.T(hand(...D[1])),a=Math.atan2(u[0]-f[0],-(u[1]-f[1]))/S.R;B.glass(F.c,f[0],f[1],GK,.72,a,{shade:lift(t)<.03,wob:1.0*sin(t*17)*Math.exp(-Math.abs(t-48.75)*4)*(t>48.1?1:0)+.8*sin(t*8)*(lift(t)>.02?1:0)+(t>STOP&&t<17?3.4*sin((t-STOP)*19)*Math.exp(-(t-STOP)*2.6):0)});};
 // ------------------------------------------------ the two beside him
 const aE=eyes({snow:[.8,.1],chair:[.6,.1],jay:[1,.1],white:[1,.1]},[.8,.3],[[14.80,1,.12],[15.54,-.85,.0],[15.90,1,.12],[16.1,1,.1],[21.55,1,.55],[23.30,1,.05],[24.05,1,.55],[24.75,1,.05],[28.9,1,.1],[45.9,.7,.5]]),bE=eyes({snow:[-.8,.1],chair:[-.9,.2],jay:[-1,.1],white:[-1,.1]},[-.8,.2],[[7.95,-1,0],[14.84,-1,.1],[15.60,-.35,.15],[15.80,-.2,.85],[16.02,-1,.1],[22.30,-1,.55],[23.05,-.9,-.05],[24.30,-1,.55],[24.95,-1,.1],[45.9,-.9,.4]]);
 const doze=trk(0,[[2.8,2.2,.35],[7.9,.12,0],[20.2,3.4,.95],[25.1,.8,1],[36.1,.10,0],[39.5,2.6,.5],[44.2,.12,0]]);
@@ -65,9 +65,9 @@ const jugAt=c=>B.jug(c,(x,y)=>[JUG[0]-(x-250)*.168,JUG[1]+(y-428)*.168],.168);
 function men(c,t,o={}){const L=[];if(o.b!==false)L.push([offb,'offb',offbP(t),{x:o.bx||1660,y:CY,s:.285,dir:1}]);if(o.a!==false)L.push([offa,'offa',offaP(t),{x:o.ax||1435,y:CY,s:.285,dir:-1}]);L.push([chair,'chair',chairP(t),cAt]);
   for(const [f,n,p,at]of L){c.fillStyle='rgba(30,16,12,.30)';c.beginPath();c.ellipse(at.x+16,at.y-70,78,150,0,0,7);c.save();c.clip();c.fillRect(at.x-60,at.y-230,200,232);c.restore();f.phase='body';S.put(c,f,n,p,at);}
   B.table(c,t);
-  jugAt(c);if(!held(t))B.glass(c,GX,GY,GK,.72,0,{shade:true});
+  jugAt(c);if(!held(t)&&NOWV!=='grip')B.glass(c,GX,GY,GK,.72,0,{shade:true});      // while his hand is round it (or closing on it) it is drawn between his palm and his fingers instead, see chair.hold
   for(const [f,n,p,at]of L){c.fillStyle='rgba(18,26,14,.30)';c.beginPath();if(n==='offb')c.ellipse(at.x-10,at.y+9,74,5,0,0,7);else c.ellipse(at.x+(n==='chair'?34:14),at.y+9,n==='chair'?66:74,5,0,0,7);c.fill();f.phase='over';f.set(c,spot(n,at),at.s);f.pose(p);
-    if(n==='chair'){const bx=f.T(f.body(862,950))[0];c.save();c.beginPath();c.rect(bx-500,CY-9,500,200);c.rect(bx-1,CY-2,300,200);c.clip();f.farArm(p);c.restore();c.save();c.beginPath();c.rect(at.x-420,CY-9,840,200);c.clip();f.arms('N');c.restore();}else{c.save();c.beginPath();c.rect(at.x-420,CY-9,840,200);c.clip();f.over(p);c.restore();}}}
+    if(n==='chair'){const bx=f.T(f.body(862,950))[0];c.save();c.beginPath();c.rect(bx-500,CY-9,500,200);if(lift(t)<.02)c.rect(bx-1,CY-2,300,200);c.clip();f.farArm(p);c.restore();c.save();c.beginPath();c.rect(at.x-420,CY-9,840,200);c.clip();f.arms('N');c.restore();}else{c.save();c.beginPath();c.rect(at.x-420,CY-9,840,200);c.clip();f.over(p);c.restore();}}}
 // he pours himself a glass of water: his own drawn hand on the jug (people/chair.js pour). the glass stands under the lip here, a little to the left of where it is later
 function filling(c,t){const gx=1062,k=sm(t,.22,1.56),out=sm(t,1.50,1.78),in_=1-sm(t,-.2,.16),tip=16*in_+15*out,a=u=>u,up=-5*in_-6*out,wob=.7*sin(t*4.2);cam(c,1142,624,2.95);B.back(c,t,{lamp:false});
   const p=chairP(t);p.armF={v:'pour',u:-3+up*.4+wob*.3,f:-6+up+wob*.4,h:-6-tip+wob*.8};p.face.gaze=[1,.95];p.face.lid=Math.max(p.face.lid,.30);p.face.smile=.15;p.face.brow=.35;p.face.worry=0;p.head=9+.6*sin(t*2);NOWV='pour';

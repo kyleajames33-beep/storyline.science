@@ -27,14 +27,20 @@ function washing(t){const a=PH(t)*2*Math.PI,k=between(t),e=cl(sp(t)/1.6),r=sin(a
 const uL=trk(-86,[[12.22,.56,0,.70],[14.05,.35,-20]]),wipe=trk(0,[[13.98,.52,1,.95]]),grab=trk(0,[[15.22,.42,1,.92]]),lift=trk(0,[[15.80,.7,1,.86]]),GOT=15.74,strk=t=>t<14.42?0:t<15.14?(1-cos((t-14.42)/.36*2*Math.PI))/2:0;
 const SW=[1345,712];
 const SHOW=crew(des,{N:[[0,'upN',0,[10,20,16]],[12.22,'upN',.5],[13.8,'armN',.52,[-10,-20,-16]],[15.15,'armN',.4]],F:[[0,'up',0,[8,18,20]],[12.22,'up',.5],[13.8,'hang',.52,[4,10,8]],[14.95,'hang',.25,[1,3,3]]]});
+// where his gripping hand has to be for the bread in it to be the bread on the bench, tipped back by TIPB
+const TIPB=20,BASE=[800,806],bench=q=>[SW[0]-(q[0]-800)*DS,SW[1]+(q[1]-806)*DS],tipped=q=>{const r=rot([q[0],q[1]],[838,806],TIPB);return bench(r);};
+function gripAt(p){const L=des.cfg.arms.sand,o=rot([838-L.W[0],806-L.W[1]],[0,0],TIPB),b=inv('des',AT2,...bench([838,806]));return{W:[b[0]-o[0],b[1]-o[1]]};}
+const breadAt=t=>{const k=sm(t,GOT-.20,GOT-.02);return q=>{const a=bench(rot([q[0],q[1]],[838,806],TIPB*k));return a;};};
 function showing(t){const g=grab(t),l=lift(t),w=wipe(t),s=strk(t),n=sin((t-12.5)*5)*Math.exp(-Math.max(0,t-12.5)*1.6)*3;
   const cr=1-trk(0,[[12.12,.62,1,.86]])(t);   // the end of the turn: weight still travelling, hat and hair late
   const p={x:-6*w+18*g*(1-l)+230*cr,y:4+10*w+s*8+26*g*(1-l)+34*cr,hip:-1+2*w+3*g*(1-l)-5*cr,chest:-3+6*w+13*cr+s*2+11*g*(1-l)-3*l,sh:10*(1-w)+breath(t,1.5),head:-3+9*cr+trk(0,[[12.75,.35,6],[13.25,.35,-3],[14.2,.4,9],[15.0,.3,-2],[15.2,.35,9],[15.85,.5,2]])(t),hat:-n*.6-7*cr,haty:n*.4,hair:n+16*cr,legs:stand(des,{f:10,n:-8+190*sm(cr,.05,.5)})};
   // both hands up (des-day-handup, and the same turned over), down onto his shorts and wiped, then the far one goes for the sandwich on the bench
   p.x+=34*g*(1-l);SHOW(p,t);if(p.armN.v==='upN'){p.armN.f+=n;p.armN.h+=n*1.6;}if(p.armF.v==='up'){p.armF.f-=n;p.armF.h-=n*1.6;}
   if(t>14.36&&t<15.2){p.armN.u+=5*s;p.armN.f+=13*s;p.armN.h+=11*s;p.armF.u-=2*s;p.armF.f-=9*s;p.armF.h-=7*s;}
-  if(g>.004){const h=inv('des',AT2,SW[0]-19,SW[1]+3),v=t<GOT?'palm':'sand',to=t<GOT?h:[mix(h[0],872,l),mix(h[1],812,l)-40*sin(Math.PI*cl(l))],ph=fit(des,{...p,armF:{v,w:to,h:t<GOT?18:mix(18,0,l)}},'F',26,47).armF;
-    if(t>=GOT)p.armF=ph;else p.armF=ARM(des,'F',[[0,'hang',0,[1,3,3]],[15.22,'palm',GOT-15.24,[ph.u,ph.f,ph.h]]],{u:24,e:46})(t);}
+  // the bread stays where it is until it is really in his hand: his palm goes in under and behind it, it tips back into the palm, the fingers close (one place, one angle, no hop), and only then does it go up
+  if(g>.004){const G=gripAt(p),v=t<GOT?'palm':'sand';
+    if(t>=GOT){const to=[mix(G.W[0],872,l),mix(G.W[1],812,l)-40*sin(Math.PI*cl(l))];p.armF=l<=0?{v,on:1,w:G.W,h:TIPB}:{...fit(des,{...p,armF:{v,w:to,h:mix(TIPB,0,l)}},'F',30,64).armF,on:1};}
+    else{const z=ARM.to?0:0,PW=des.cfg.arms.palm.W,ph=(()=>{des.set(null,q=>q,1);des.pose({...p,armN:{},armF:{v:'palm',w:[G.W[0]+6,G.W[1]+10],h:26}});const a=des.arm.F;return{u:a.u,f:a.f,h:26};})();p.armF=ARM(des,'F',[[0,'hang',0,[1,3,3]],[15.22,'palm',GOT-15.30,[ph.u,ph.f,ph.h]]],{u:30,e:64})(t);}}
   const lk=trk(-.5,[[12.42,.14,1],[12.78,.14,.2],[13.22,.14,1.05],[14.15,.14,.3],[15.0,.14,1],[15.2,.14,.7],[15.9,.2,.6]])(t),ly=trk(-.1,[[12.78,.14,-.35],[13.22,.14,-.1],[14.15,.14,1],[15.0,.14,-.05],[15.2,.14,1],[15.9,.2,.6]])(t);
   p.face={lid:Math.max(trk(.05,[[14.15,.2,.25],[15.0,.2,0],[15.25,.2,.25]])(t),blink(t,[13.2,14.9,15.86])),gaze:[lk,ly],brow:trk(.8,[[14.2,.3,.3],[15.0,.3,.7]])(t),smile:1,open:0};return p;}
 function eating(t){const q=old.P(t-OFF),F=old.P(20).x-old.P(20).legs.F.x+626;const base=2170;q.legs=stand(des,{f:10,n:-8});return q;}
@@ -89,10 +95,10 @@ function ground(c,t){Y.sky(c,t);Y.layer(c,'land',t);c.fillStyle='rgba(96,26,12,.
 function world(c,t){NOW=t;ground(c,t);Y.layer(c,'tank',t);Y.layer(c,'tap',t);if(t<C5+20)wet(c,t);Y.layer(c,'table',t);
   const [jp,ja]=jayP(t),[mp,ma]=mateP(t),dp=desP(t),da=t<C4?AT1:AT2;
   shadow(c,ma.x+12,ma.y-2,48,230);shadow(c,ja.x,ja.y-2,44,220);shadow(c,da.x+(t<C4?(dp.wx||0)*da.s:8),da.y-3,54,250);
-  if(t<GOT){c.fillStyle='rgba(40,18,10,.45)';c.beginPath();c.ellipse(SW[0]+8,SW[1]+1,26,4,0.12,0,7);c.fill();}if(t<GOT)sandwich(c,q=>[SW[0]-(q[0]-800)*DS,SW[1]+(q[1]-806)*DS],DS);
+  if(t<GOT){c.fillStyle='rgba(40,18,10,.45)';c.beginPath();c.ellipse(SW[0]+8,SW[1]+1,26,4,0.12,0,7);c.fill();}const BR=()=>{if(t<GOT)sandwich(c,breadAt(t),DS);};if(t<15.24)BR();
   put(c,mate,'mate',mp,ma);put(c,jay,'jayden',jp,ja);
   if(t<C4){waterBack(c,t);drips(c,t);}
-  const past=t>WATER+.3&&t<C4;if(past)tapDrops(c,t);des.after=null;put(c,des,'des',dp,da);
+  const past=t>WATER+.3&&t<C4;if(past)tapDrops(c,t);des.after=null;put(c,des,'des',dp,da);if(t>=15.24)BR();
   splash(c,t);if(!past)tapDrops(c,t);
   if(t<9){shadow(c,340,1034,250,560);craig.draw(c,craigP(t),S.spot('craig',{x:330,y:1040,s:.34}),.34);}
   Y.leaves(c,t);}

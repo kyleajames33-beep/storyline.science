@@ -139,7 +139,8 @@ function hand(c,t){cam(c,912,512,2.72);room(c,t,()=>{const br_=BREATH(t),so=SOFT
     a.armF={v:'holdF',bend:1,w:[tgt[0]-o[0],tgt[1]-o[1]],h};anna.pose(a);const wz=sA(anna.arm.F.hand(853,544)),q=S.inv('semm',HS8,wz[0],wz[1]);
     s.armF={v:'heldF',w:q,h:null,bend:1};semm.set(null,q=>q,1);{const L=semm.cfg.arms.heldF;let hh=0;for(let i=0;i<4;i++){s.armF.h=hh;semm.pose({...s,legs:s.legs||stand(semm)});hh=semm.arm.F.f;}s.armF.h=hh;void L;}
     // both hands are in front of her face
-    anna.onTop=B=>B.within([[640,400],[900,400],[900,640],[800,700],[720,700],[640,600]],B.arm.F.hand,()=>B.arms('F'));
+    // ... and her forearm is in front of the end of her shawl, all the way down to where it is clear of it: one arm, no seam at the wrist
+    anna.onTop=B=>{const W=(x,y)=>y>600?B.arm.F.fn(x,y):B.arm.F.hand(x,y);B.within([[640,400],[900,400],[900,640],[840,700],[840,780],[832,850],[823,890],[816,935],[796,974],[765,985],[737,972],[717,946],[707,900],[703,848],[708,790],[715,730],[718,694],[700,650],[660,600]],W,()=>B.arms('F'));B.line([[718,626],[712,648],[715,670],[722,694]],W,7);};
     person(c,semm,'semm',s,HS8);person(c,anna,'annab',a,HA8);anna.onTop=null;if(process.env.DBG){const A_=anna.arm.F,B_=semm.arm.F;console.log(t.toFixed(2),'her u',A_.u.toFixed(0),'el',(A_.f-A_.u).toFixed(0),'wr',(A_.h-A_.f).toFixed(0),'his u',B_.u.toFixed(0),'el',(B_.f-B_.u).toFixed(0));}});}
 function frame(c,t){if(t<C[0])year(c,t);else if(t<C[1])both(c,t);else if(t<C[2])grin(c,t);else if(t<C[3])before(c,t);else if(t<C[4])atDoor(c,t);else if(t<C[5])wash(c,t);else hand(c,t);const k=Math.max(sm(t,END-.75,END-.06),1-sm(t,0,.35));if(k>0){c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(12,9,8,${k})`;c.fillRect(0,0,1920,1080);}}
 module.exports={END,frame,init(){}};if(require.main===module)S.run(module.exports);
