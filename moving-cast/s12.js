@@ -100,7 +100,7 @@ function world(c,t){NOW=t;ground(c,t);Y.layer(c,'tank',t);Y.layer(c,'tap',t);if(
   if(t<C4){waterBack(c,t);drips(c,t);}
   const past=t>WATER+.3&&t<C4;if(past)tapDrops(c,t);des.after=null;put(c,des,'des',dp,da);if(t>=15.24)BR();
   splash(c,t);if(!past)tapDrops(c,t);
-  if(t<9){shadow(c,340,1034,250,560);craig.draw(c,craigP(t),S.spot('craig',{x:330,y:1040,s:.34}),.34);}
+  if(t<C4){shadow(c,340,1034,250,560);craig.draw(c,craigP(t),S.spot('craig',{x:330,y:1040,s:.34}),.34);}
   Y.leaves(c,t);}
 // the page
 const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath(__dirname+'/art/kalam-latin-400-normal.ttf','S12');GlobalFonts.registerFromPath(__dirname+'/art/kalam-latin-700-normal.ttf','S12');

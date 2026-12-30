@@ -31,7 +31,7 @@ const T=trk;
 const {crew,sand:SAND}=require('./crewacts');
 // Jayden's far arm: tiny, between finger and thumb; then his own open hand, where you get them; have you got a microscope: both hands turned out
 const JACT=crew(jay,{N:[[0,'armN']],F:[[0,'hang'],[40.62,'pinch',.5,[1,2,0]],[42.0,'palm',.4,[2,16,18]],[43.36,'hang',.6],[45.30,'scope',.46],[46.5,'hang',.55]]});
-const {acts:ACTS}=require('./semmacts'),ACT3=ACTS([[0,'hang'],[5.5,'palmF',.55],[8.2,'palms',.55],[10.9,'hang',.7],[19.55,'palmF',.55],[21.0,'ring',.5],[23.75,'palms',.6],[26.3,'hang',.7],[28.36,'palmF',.42],[28.68,'neck',.46],[30.34,'hang',.02],[43.85,'show',.5],[45.4,'hang',.7],[48.3,'fold',.75],[52.35,'hang',.7]]);
+const {acts:ACTS}=require('./semmacts'),ACT3=ACTS([[0,'hang'],[5.5,'palmF',.55],[8.2,'palms',.55],[10.9,'hang',.7],[19.55,'palmF',.55],[21.0,'ring',.5],[23.75,'palms',.6],[26.3,'hang',.7],[28.30,"palmF",.34],[28.62,"ring",.26],[28.84,"neck",.36],[30.34,'hang',.02],[43.85,'show',.5],[45.4,'hang',.7],[48.3,'fold',.75],[52.35,'hang',.7]]);
 // ================================================================= shots
 // he starts out in the corridor, behind the door frame. the falls are the ones the sound has
 const GW3=require('./gait').walk(semm,-1560,[['F',.15,-1390],['N',.55,-1010],['F',.95,-620],['N',1.35,-230],['F',1.75,0],['N',2.13,0]],.34),GS=gait(.15,-1560,0,330,.40),GJ=require('./gait').walk(jay,-1600,[['F',1.11,-1280],['N',1.47,-960],['F',1.83,-640],['N',2.19,-320],['F',2.55,0],['N',2.91,0]],.31);

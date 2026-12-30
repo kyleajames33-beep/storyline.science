@@ -51,7 +51,7 @@ function desP(t,raw){const p=P('desl',t),n=shot(t),h0=t<CL,E=h0?heave(t):0,late=
   return p;}
 function desAll(c,t){const p=desP(t),sp=spanAt(t),at=p.at;if(shot(t)===3)at.x+=62;      // on the cut he has a bit more room
   // what he is holding is drawn just before his far arm, so his fingers close over it
-  des.mid=()=>{const TT=des.T,s=des.s;if(t<LETGO)spanner(c,sp.x,sp.y,sp.a);if(t>=CL){const g=TT(des.arm.F.hand(...PLM)),k=sm(t,CL,CL+.20),f=mix(AX,LIES(des.arm.F.h),k),o=off(SF,f);iron(c,[mix(BOLT[0],g[0]-o[0],k),mix(BOLT[1],g[1]-o[1],k)],f);}des.set(c,TT,s);};
+  des.mid=()=>{const TT=des.T,s=des.s;if(t<CL)spanner(c,sp.x,sp.y,sp.a);if(t>=CL){const g=TT(des.arm.F.hand(...PLM)),k=sm(t,CL,CL+.20),f=mix(AX,LIES(des.arm.F.h),k),o=off(SF,f);iron(c,[mix(BOLT[0],g[0]-o[0],k),mix(BOLT[1],g[1]-o[1],k)],f);if(t<LETGO)spanner(c,sp.x,sp.y,sp.a);}des.set(c,TT,s);};
   PE(c,'desl',p,at);des.mid=null;}
 {const arms=des.arms;des.arms=function(k,front){if(k==='F'&&!front&&des.mid){const m=des.mid;des.mid=null;m();}return arms.call(this,k,front);};}
 // ---------------------------------------------------------------- the crowd, and the policeman

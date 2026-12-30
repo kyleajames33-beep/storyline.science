@@ -109,3 +109,8 @@ Kept up to date by whoever hits the gap. Gemini first, ChatGPT if Gemini misses;
 - **Lizzie picking her full jug up from the basin (Ep 2, scene 2, 80.6-82).** Give: `ep2/people/lizzie-jug.png`. Until then: we are close on Doctor Snow, and on the cut she has it in her arms.
 - **Whitehead with a pencil in his hand over his list (Ep 2, scene 2, 70.7-72.5).** Give: `ep2/people/white-list.png`. Until then: no pencil; he lifts his hand a little towards the list and lets it sink.
 - **Des, Jayden and Mate sitting side by side on a log, whole bodies, knees bent, feet flat (Ep 2, scene 14).** Jayden: use `ep1/crew/jayden-sit.png`. Des and Mate: still to draw (give `des-day-crouch.png` and `mate.png`). Until then: they stand and wait.
+
+## Leaving a shot, and far-apart poses (30 Dec)
+- Anyone drawn "until time X" must be drawn until a cut, never until a round number: use the shot's own end (`C4`), not `9`.
+- If `meet()` in `semmacts.js` says two arm poses are more than about 150 apart, go through a drawn pose between them (open hand, then `ring`, then `neck`). One change alone will jump.
+- When one thing passes in front of another, keep the same order on every frame of the hand-over.
