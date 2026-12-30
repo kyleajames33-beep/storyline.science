@@ -10,7 +10,7 @@ class MarySit extends C.Fig{constructor(){super('marysit');}
   const k=up?1-e:e,dx=up?k*18:-k*18,dy=up?k*52:-k*52,ha=(p.head||0)+(up?k*17:-k*17),pv=up?[470,398]:[482,430],o=bd(...pv),hd=S.head=(x,y)=>{const q=rot([x,y],pv,ha);return[q[0]+o[0]-pv[0]+dx,q[1]+o[1]-pv[1]+dy];};
   S.part('low',(x,y)=>{const w=1-sm(y,840,1000);const b=bd(x,y);return[mix(x,b[0],w),mix(y,b[1],w)];});
   const nk=(x,y)=>{const a=bd(x,y),b=hd(x,y),w=sm(y,500,400)*.6;return[mix(a[0],b[0],w),mix(a[1],b[1],w)];};
-  S.poly([[470,430],[520,410],[546,424],[560,446],[540,486],[516,520],[504,536]],bd,'#dac6ae');S.poly([[398,398],[440,380],[496,392],[516,430],[514,484],[504,536],[440,482],[404,436]],nk,'#e39c74');S.part(up?'neckU':'neck',nk);S.part(p.arms==='bowl'?'torsoU':up?'torso2':'torso',bd);if(up&&p.arms!=='bowl'){S.part('collarU',bd);S.line(sp([[540,424],[556,434],[578,443],[602,450],[624,460]]),bd,8.6);}
+  S.poly([[470,430],[520,410],[546,424],[560,446],[540,486],[516,520],[504,536]],bd,'#dac6ae');S.poly([[398,398],[440,380],[496,392],[516,430],[514,484],[504,536],[440,482],[404,436]],nk,'#e39c74');S.part(up?'neckU':'neck',nk);S.part(p.arms==='bowl'?'torsoU':up?'torso2':'torso',bd);if(up&&p.arms!=='bowl'){S.part('collarU',bd);S.line(sp([[540,424],[554,433],[572,442],[586,448]]),bd,8.6);}
   S.part(up?'headU':'head',hd);S.eyes_(hd,up,f);S.mouth_(hd,up,f);
   const lap=(x,y)=>{const b=bd(x,y);return[mix(x,b[0],.25),mix(y,b[1],.25)];},A=(k,E)=>{const q=p[k]||{},z=bd(...E);return(x,y)=>{const r=rot([x,y],E,q.a||0);return[r[0]+z[0]-E[0]+(q.x||0),r[1]+z[1]-E[1]+(q.y||0)];};};
   // a sleeve goes with the body at the shoulder and with the forearm at the cuff
