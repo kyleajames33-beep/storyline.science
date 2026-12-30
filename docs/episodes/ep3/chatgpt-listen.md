@@ -36,3 +36,13 @@ Clear voices 8.8, acting 9, pace 8.1, story 9, gripped 8.7. The scene where Mary
 | Seven trims, more air in the island history | Done |
 | Mate could say "She kept them" at the box | Not done: the box, its label and the seal should do it without words. Check this again when it is drawn |
 | How long has passed in New York while Mary was in Gumbowie? | Open: a point for the finished scene (same snow, same girl's cloth on the stairs) |
+
+## Third listen, 9:38 am (fresh chat, final cut): 8.9, "LOCK"
+Clear voices 9.3, acting 8.9, pace 8.3, story 9.4, gripped 8.8. No lines to re-record. It now follows 1915 and the tablets. "The line 'I'm a cook' explains her entire character in three words."
+**Shots to plan differently from the storyboard (all go into the animation):**
+1. **Dinner, "One."** Close on Mary's spoon stopped in the air. Then the huge dessert lands, then the faces. Jayden keeps the same seat all through (he changes sides between two storyboard pictures).
+2. **How it gets out.** Leave the gallbladder sooner. Follow ONE little germ we can recognise: unwashed hand, peach, ice cream, Jayden's spoon.
+3. **"And you?"** Close on the box in his hand. She takes it, pockets it, tucks in his blanket.
+4. **Soper.** Same camera as when Doctor Moala sits down to talk to Mary (about 6:32). An empty chair between them. He stays standing. Her hand closes round the fork. Then "He did not sit down" has a picture to call back to.
+5. **The box, 1938. The most important shot in the episode.** Faded GUMBOWIE PHARMACY label, worn corners, the seal plainly unbroken, and the same seal seen close when Moala breaks Jayden's.
+Also: Mate's notebook must be open and in view for "What's mine say?"; a loud clack of bowls just before Kevin's "That was never in!".

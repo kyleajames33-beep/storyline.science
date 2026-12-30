@@ -26,9 +26,9 @@ land=(yy>hill[None])|((d>22)&~cm)
 land|=solid;land&=~(leaf&~core);land&=~((yy<366)&(d<24)&~solid&~((xx>198)&(xx<648)&(yy>238)));land&=~((yy<hill[None])&(yy<268)&(xx>655));n,l,s,_=cv2.connectedComponentsWithStats(land.astype(np.uint8));land=(s[:,4]>500)[l]&land;h=(~land).astype(np.uint8);n,l,s,_=cv2.connectedComponentsWithStats(h,connectivity=4);land|=((s[:,4]<60)[l]&(h>0)&(yy>270))
 G=g.copy();G=cv2.inpaint(G,((leaf&core)*255).astype(np.uint8),5,cv2.INPAINT_TELEA)
 dbg=G.copy();dbg[~land]=(255,0,255);dbg[leaf]=(0,255,0);cv2.imwrite('/tmp/main/dG/m.jpg',cv2.resize(dbg,None,fx=.7,fy=.7,interpolation=cv2.INTER_AREA))
-def fine(g,mask,k,mn=110,ink=84):
+def fine(g,mask,k,mn=110,ink=84,merge=0):
     Z=cv2.resize(g,None,fx=2,fy=2,interpolation=cv2.INTER_CUBIC);M=cv2.resize(mask.astype(np.uint8),None,fx=2,fy=2,interpolation=cv2.INTER_LINEAR)>0
-    return [[c,[[[round(x/2,2),round(y/2,2)] for x,y in q] for q in Q]] for c,Q in shapes(Z,M,k,mn,.8,2,ink=ink)]
+    return [[c,[[[round(x/2,2),round(y/2,2)] for x,y in q] for q in Q]] for c,Q in shapes(Z,M,k,mn,.8,2,ink=ink,merge=merge)]
 if __name__=='__main__':
     tk=pm((H,W),[(198,262),(260,246),(330,238),(420,235),(520,239),(600,250),(643,264),(645,280),(640,300),(640,586),(662,592),(660,602),(646,606),(650,616),(676,646),(672,664),(652,662),(644,656),(640,690),(560,706),(420,711),(280,703),(200,686),(203,280)])
     tb=pm((H,W),[(1276,640),(1340,602),(1434,602),(1448,570),(1470,560),(1556,560),(1584,574),(1592,602),(1790,602),(1856,640),(1852,664),(1828,668),(1828,700),(1818,704),(1818,934),(1772,934),(1770,872),(1720,872),(1718,900),(1700,918),(1630,918),(1610,896),(1612,870),(1360,870),(1358,934),(1312,934),(1312,704),(1302,700),(1302,664),(1276,662)])

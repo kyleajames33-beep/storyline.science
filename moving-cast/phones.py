@@ -6,10 +6,10 @@ from scipy.signal import resample_poly
 from pocketsphinx import Decoder,get_model_path
 P='/home/claude/w/kit/lips/talk.json';T=json.load(open(P));MP=get_model_path('en-us')
 D=Decoder(hmm=MP+'/en-us',lm=None,dict=MP+'/cmudict-en-us.dict',loglevel='FATAL',beam=1e-200,wbeam=1e-200,pbeam=1e-200,fwdflat=False,bestpath=False)
-EX=dict(semmelweis='Z EH M AH L V AY S',cesspit='S EH S P IH T',cesspits='S EH S P IH T S',cesspool='S EH S P UW L',nappies='N AE P IY Z',hampstead='HH AE M S T EH D',peckish='P EH K IH SH',eley='IY L IY',childbed='CH AY L D B EH D',kolletschka='K OW L EH CH K AH',klein='K L AY N',feral='F EH R AH L',fella='F EH L AH',alright='AO L R AY T',chlorine='K L AO R IY N',midwives='M IH D W AY V Z',jayden='JH EY D AH N',desmond='D EH Z M AH N D',vienna='V IY EH N AH',pasteur='P AE S T ER',lizzie='L IH Z IY',ba='B AE',year='Y IH R',gumbowie='G AH M B AW IY',morgue='M AO R G',whitehead='W AY T HH EH D')
+EX=dict(kev='K EH V',gilseys='G IH L S IY Z',faeces='F IY S IY Z',semmelweis='Z EH M AH L V AY S',cesspit='S EH S P IH T',cesspits='S EH S P IH T S',cesspool='S EH S P UW L',nappies='N AE P IY Z',hampstead='HH AE M S T EH D',peckish='P EH K IH SH',eley='IY L IY',childbed='CH AY L D B EH D',kolletschka='K OW L EH CH K AH',klein='K L AY N',feral='F EH R AH L',fella='F EH L AH',alright='AO L R AY T',chlorine='K L AO R IY N',midwives='M IH D W AY V Z',jayden='JH EY D AH N',desmond='D EH Z M AH N D',vienna='V IY EH N AH',pasteur='P AE S T ER',lizzie='L IH Z IY',ba='B AE',year='Y IH R',gumbowie='G AH M B AW IY',morgue='M AO R G',whitehead='W AY T HH EH D')
 for w,p in EX.items():
     if D.lookup_word(w) is None:D.add_word(w,p,False)
-D.reinit_feat() if hasattr(D,'reinit_feat') else None
+D.add_word("kev's",'K EH V Z',False) if D.lookup_word("kev's") is None else None;D.reinit_feat() if hasattr(D,'reinit_feat') else None
 bad=set();miss=[]
 def toks(s):
     s=s.lower().replace('2026','twenty twenty six').replace('’',"'").replace('-',' ').replace('…',' ');s=re.sub(r"[^a-z' ]",' ',s);o=[]
@@ -48,7 +48,9 @@ def shape(l,ph):
     ker=np.array([.25,.5,.25]);W=np.convolve(np.pad(W,3,'edge'),np.ones(7)/7,'valid');o=np.minimum(o,cap)*g;w=np.where(K>0,np.clip(.35*w+.75*W,-1,1),w);return[[round(float(max(0,a)),3),round(float(b),3)] for a,b in zip(o,w)],int(sum(p in SHUT for p,_,_ in ph))
 if __name__=='__main__':
     C={};nl=ns=0;R={}
+    only=sys.argv[2] if len(sys.argv)>2 else ''      # python3 phones.py lips/talk.json M  -> only the scenes whose name starts with M
     for k,v in T.items():
+        if not k.startswith(only):continue
         for l in v['lines']:
             if not l.get('lip') or not l.get('d'):continue
             l.setdefault('lip0',l['lip'])
