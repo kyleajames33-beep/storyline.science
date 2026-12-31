@@ -18,6 +18,9 @@ How to plant a clue (Proposed):
 | 1 | She sees Des water the garden and a leaf on her branch reaches toward the hose | One eye opens | Decided (opens the shed scene) |
 | 2 | In Snow's room, unasked: "I am a tourist. On a hired pod. I do not know how it works." | Opens one eye | In script v2 |
 | 2 | At the Thames: "At home we would…" then "The brochure had a lot of rivers." (her planet is drying out) | Blinks, without looking at her | In script v2 |
+| 4 | Knows the door has gone to "1796. In May." before anyone has looked. "I am a tourist." | (not in the scene) | Proposed, script v5 |
+| 4 | Asks about the cuckoo chick that pushes the others out: "Does it mean to?" She doesn't write the answer down | (not in the scene) | Proposed, script v5 |
+| 4 | Wants a needle too; "What happens to somebody who has not had any?" Takes one small step back from everybody; puts a question mark after THEN YOU'RE FINE (Ep 3) | One eye open | Proposed, script v5 |
 | 3+ | (Ideas) knows a pod word the "tour company" wouldn't use; a sketch of a dry forest in the back of her notebook; asks a too-careful question about how humans treat newcomers | | Proposed |
 
 Reveal: late in Season 1 (episode to decide), a quick montage of these moments from Craig's point of view.
