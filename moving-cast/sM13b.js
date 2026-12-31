@@ -14,8 +14,9 @@ function hand(c,sd,q,part){const {x,y,k,open,rock}=q;c.save();const TT=p=>{const
  else{// the sleeve goes on out of the picture
   const P=[[6,812],[-420,1168],[-420,1500],[0,1500],[196,936],[120,860]].map(TT);c.beginPath();P.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fillStyle=H.tint('#fef5ea');c.fill();const L=[[196,930],[0,1430],[-120,1500],[120,1000]].map(TT);c.beginPath();L.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fillStyle=H.tint('#e6d5c5');c.fill();c.strokeStyle=H.tint('#17110e');c.lineWidth=9.4*k;c.lineCap='round';for(const l of[[[4,813],[-420,1168]],[[193,934],[-10,1460]]]){c.beginPath();c.moveTo(...TT(l[0]));c.lineTo(...TT(l[1]));c.stroke();}
   H.part('hand',(a,b)=>[a,b]);}c.restore();}
-function frame(c,t){wall(c,t);motes(c,t,.34);
- const up=T(620,[[A+.02,.62,0,.86]])(t),br=3.2*sin(t*1.25),flip=cl(T(0,[[TURN,1.05,1,.97]])(t)),mid=sin(flip*Math.PI),open=26*mid,rock=3.2*mid,y=520+up+br-16*mid,x=960+2*sin(t*.7),a=-1.2+.5*sin(t*.6);
+// she turns it over: the picture cuts to the back, closer, to the seal
+function frame(c,t){wall(c,t);motes(c,t,.34);if(t>=TURN)c.setTransform(1.26,0,0,1.26,960-1.26*1060,540-1.26*520);
+ const up=T(620,[[A+.02,.62,0,.86]])(t),br=3.2*sin(t*1.25),flip=t<TURN?0:1,mid=sin(flip*Math.PI),open=26*mid,rock=3.2*mid,y=520+up+br-16*mid,x=960+2*sin(t*.7),a=-1.2+.5*sin(t*.6);
  const k=1.05,q={x,y,k,open,rock};hand(c,-1,q,'back');hand(c,1,q,'back');
  pbox(c,{x,y:y+4,w:1090,a,flip,axis:'x',old:1},tint);
  dust(c,t,x,y+4,a,flip);

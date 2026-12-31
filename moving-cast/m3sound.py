@@ -11,7 +11,7 @@ def S3(m):
     m.bed(F1+'yard.mp3',-49);m.music(arp(.2,(50,57,62,60),.5,.3),-33,(2.3,3))
     # a car pulls up hard outside, its door, the kitchen door
     noise(m,8.30,.72,.050,260,2400,lambda u:np.minimum(1,u*3)*(1-np.clip((u-.86)/.14,0,1)),.3,3,170);noise(m,8.30,.60,.045,45,150,lambda u:np.minimum(1,u*5)*(1-u)**.6,.3,4)
-    m.add(F1+'slam.mp3',0,.8,9.0,-34,.005,.4,lp=1900,pan=.3);m.add(F1+'dooropen.mp3',0,1.0,9.28,-32,.01,.4,pan=.25)
+    m.add(F1+'slam.mp3',0,.8,9.0,-34,.005,.4,lp=1900,pan=.3);m.add(F1+'dooropen.mp3',0,.62,9.28,-32,.01,.3,pan=.25)
     m.add(F1+'creak.mp3',.1,.6,14.62,-41,.02,.3)                                    # she sits down on the couch
     _,a=m.line("I've got eleven");m.music([('cb',38,a+.05,3.4,.34),('vc',50,a+.3,3.0,.3)],-32,(a+2.6,a+3.4))
     m.music([('vc',57,36.9,2.6,.22),('cb',41,37.1,2.6,.22)],-35,(39.6,40.2))

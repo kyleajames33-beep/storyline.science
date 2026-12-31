@@ -24,4 +24,4 @@ const mary=()=>{const S=require('./people/marystand').mary(),{sp}=require('./peo
  const o=C.art('marylaundry').parts.armF;S.D.parts.foreF={sil:o.sil.map(q=>q.map(M)),cols:o.cols.filter(([c])=>c==='#feae90'||c==='#1a1512').map(([c,Q])=>[C2[c]||c,Q.map(q=>q.map(M))])};trim(S,'foreF',[700,500],[676,700]);trim(S,'foreF',[790,572],[690,606]);
  S.g={...g,poses:{...g.poses,wave:{sw:.38,back:[{k:'F',part:[],S:[662,440],E:[778,636],W:[806,468]},{k:'F',part:'slvF',with:true,w:0,S:[662,440],E:[722,664],W:[784,830]},{k:'F',part:'foreF',with:true,w:1,S:[662,440],E:[712,632],W:[882,620]}],front:g.poses.hang.front}}};
  const d=S.armDraw.bind(S);S.armDraw=(a,...r)=>{d(a,...r);if(a.part==='foreF')S.line(sp([[770,587],[738,582],[706,595],[686,620],[679,645],[687,664]]),S.held.F,8.4,'#1a1512');};return S;};
-module.exports={des,moala,mary,jay:jay2,mate:mate2,lend,move};
+module.exports={des,moala,mary,jay:jay2,mate:mate2,lend,move,trim};

@@ -1,4 +1,4 @@
-// Mary standing (Episode 3). parts: build_marystand.py. poses: hang, folded, hips, peel (knife and peach), smell (peach at her nose), serve (big spoon, two fingers up). looks: front, down, smell, hat (straw hat; goes with every pose)
+// Mary standing (Episode 3). parts: build_marystand.py. poses: hang, folded, hips, peel (knife and peach), smell (peach at her nose), serve (big spoon, two fingers up), wipe and wipe2 (hands down her apron). looks: front, down, smell, hat (straw hat; goes with every pose)
 const {Person,sp,eyes:EY,fold}=require('../rgtwin');
 const N={S:[330,440],E:[296,660],W:[300,845]},F={S:[662,440],E:[730,640],W:[784,830]};
 const F_='marystand',EF=EY(F_,{N:'N',F:'F'},{pr:[9,11.4]}),ED=EY(F_,{N:'ND',F:'FD'},{pr:[9.4,11.4],rest:.45}),EH=EY(F_,{N:'NH',F:'FH'},{pr:[8.6,11.2]}),U=[[[452,350],[500,372],[560,372],[558,410],[553,452],[520,418],[480,392]],'#e8a37c'];
@@ -17,6 +17,9 @@ const mary=()=>new Person({art:'marystand',mid:500,sole:1500,hip:[520,690],top:4
  poses:{hang:{front:[{k:'N',part:'armN',...N}],back:[{k:'F',part:'armF',...F}]},
   folded:{front:[{k:'N',bothBack:'foldSh',part:'folded',both:{N:{S:[340,440],E:[400,610],W:[640,510]},F:{S:[655,440],E:[730,600],W:[450,530]}}}]},
   hips:{body:'torsoH',low:['lowH'],front:[{k:'N',part:'hipN',S:[340,440],E:[205,560],W:[345,700]},{k:'F',part:'hipF',S:[655,440],E:[775,560],W:[690,690]}]},
+  // both hands down her apron: wipe (high) and wipe2 (low). wipe her hands: pose:'wipe', to:'wipe2', u going 0 1 0 1
+  wipe:{front:[{k:'N',part:'wipeN',S:[340,440],E:[272,600],W:[446,830]},{k:'F',part:'wipeF',S:[655,440],E:[790,592],W:[704,800]}]},
+  wipe2:{front:[{k:'N',part:'wip2N',S:[340,440],E:[320,690],W:[432,930]},{k:'F',part:'wip2F',S:[655,440],E:[718,690],W:[690,925]}]},
   peel:{back:[{k:'F',part:'sleeveF',with:true,S:[662,440],E:[730,640],W:[784,830],w:0},{k:'F',part:'peelFh',S:[658,440],E:[700,668],W:[720,620],w:1}],front:[{k:'N',part:['peelN','knife','knifeH'],S:[345,450],E:[320,620],W:[540,565]}]},
   smell:{back:[{k:'F',part:'armF',...F}],front:[{k:'N',part:'smellN',S:[345,450],E:[420,600],W:[620,460]}],headFirst:true},
   serve:{back:[{k:'F',part:'serveF',S:[645,460],E:[715,590],W:[755,440]}],front:[{k:'N',part:'serveN',S:[345,450],E:[270,600],W:[420,645]}]}}});

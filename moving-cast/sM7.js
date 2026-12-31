@@ -20,7 +20,7 @@ const JB=mv([24.95,.3,-2],[26.9,.4,1],[28.7,.7,5],[29.45,.3,-2],[31.2,.4,3]);
 function sC(c,t){four(c,t,{des:D(t,{eyes:[[0,[-.95,.1]],[27.5,[-.9,.05]],[28.8,[-1,.12]]],face:{worry:.6}}),
   mo:M(t,{eyes:[[0,'jay'],[26.6,[.2,.35]],[27.15,'jay'],[30.9,[.5,.4]],[31.3,'jay']],arm:{F:{u:3-6*pl(t,27.1,28.9),f:36-34*pl(t,27.1,28.9)}},head:mv([27.05,.3,3],[28.9,.5,0])(t),face:{worry:.7,smile:-.15,brow:.25*pl(t,27.0,28.9)}}),
   jay:J(t,{eyes:[[0,'moala'],[27.0,'moala'],[28.95,[.1,.55]],[29.5,'moala'],[31.1,[.3,-.6]]],head:JB(t),face:{worry:.1+.7*sm(t,28.6,29.3),brow:.3*sm(t,28.4,28.7),smile:-.25*sm(t,28.6,29.3)}}),
-  mate:A(t,{eyes:[[0,'jay'],[27.4,'moala'],[29.6,'jay']],lv:{droop:.25+.35*sm(t,28.8,29.8)},face:{lidN:.12,lidF:.12}})},{over:c=>{c.fillStyle='#b54939';c.fillRect(430,518.4,130,10);},cam:[943,800,1.93],at:{mo:turned}});}
+  mate:A(t,{eyes:[[0,'jay'],[27.4,'moala'],[29.6,'jay']],lv:{droop:.25+.35*sm(t,28.8,29.8)},face:{lidN:.12,lidF:.12}})},{cam:[943,757,1.93],at:{mo:turned}});}
 // ---------------------------------------------------------------- cooking kills it. they think about that
 const REL=t=>sm(t,35.95,36.5);
 function sD(c,t){const r=REL(t),oh=sm(t,37.0,37.3);four(c,t,{

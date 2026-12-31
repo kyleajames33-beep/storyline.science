@@ -5,7 +5,7 @@ def S14(m):
     m.bed(F1+'yard.mp3',-45,0,24.9,fo=.25);m.bed(F1+'yard.mp3',-55,24.9,42.95,fo=.2)
     for t,d in((.5,.4),(1.9,.4),(4.1,.4),(5.6,.4)):A(F1+'creak.mp3',.1,.1+d,t,-43,.03,.15,pan=-.5)       # he winds a handle onto the tap
     A(F1+'clank.mp3',0,.3,6.22,-36,.005,.15,pan=.6)                                                       # the click of bowls over the fence
-    A(F1+'creak.mp3',.1,.6,9.35,-39,.03,.2,pan=.2);A(F1+'tap.mp3',.3,4.2,10.38,-33,.06,.4,pan=.2);A(F1+'tap.mp3',.8,4.6,14.0,-35,.4,.5,pan=.2);A(F1+'tap.mp3',.8,2.6,17.5,-36,.4,.2,pan=.2)
+    A(F1+'creak.mp3',.1,.6,9.35,-39,.03,.2,pan=.2);A(F1+'tap.mp3',1.35,5.2,10.38,-32,.06,.4,pan=.2);A(F1+'tap.mp3',.8,4.6,14.0,-35,.4,.5,pan=.2);A(F1+'tap.mp3',.8,2.6,17.5,-36,.4,.2,pan=.2)
     A(F1+'creak.mp3',.1,.6,18.85,-39,.03,.2,pan=.2);m.drip(19.7,.010,560)
     A(F1+'pencil.mp3',0,.25,22.62,-44,.02,.1)                                                             # nearly
     m.music([('vc',57,21.96,3.4,.26),('cb',41,21.96,3.4,.26)],-34,(24.6,25.3))
@@ -16,3 +16,4 @@ def S14(m):
     A(F1+'clank.mp3',0,.2,39.42,-40,.005,.08);A(F1+'wash.mp3',.3,.55,39.4,-38,.05,.1)                     # the spoon in the pan
     c=42.95;m.music([('guitar',62,c+.3,None,.5),('guitar',64,c+.75,None,.5),('guitar',67,c+1.2,None,.55),('guitar',43,c+1.2,None,.45),('cb',31,c+1.2,3.2,.4),('vc',43,c+1.3,3.2,.32),('guitar',59,c+2.9,None,.4),('guitar',67,c+3.5,None,.42)],-27)
 finish(S14,'S14',sys.argv[1])
+subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[1],'-af','apad=whole_dur=49.3333',sys.argv[1]+'.pad.wav'],check=True);shutil.move(sys.argv[1]+'.pad.wav',sys.argv[1])
