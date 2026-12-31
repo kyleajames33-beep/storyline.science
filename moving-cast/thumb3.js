@@ -1,0 +1,8 @@
+// thumb3.js OUT.png SCENE TIME cx,cy,k "WORDS/MORE" [opts json]: a thumbnail (1280 x 720) out of an Episode 3 scene, people and light drawn fresh at that size. cx,cy = the point of the wide picture in the middle, k = size
+process.env.TW=1280;process.env.TH=720;const TL=require('./tall'),fs=require('fs');const {GlobalFonts}=require('@napi-rs/canvas');GlobalFonts.registerFromPath('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf','Anton');
+const [,,out,key,t,box,words='',oj='{}']=process.argv,o=JSON.parse(oj);global.HIDE=o.hide||[];   // hide: people to leave out, by the name of their drawing
+(async()=>{const S=await TL.scene(key),c=TL.c;TL.frame(S,+t,{f:box.split(',').map(Number),fill:TL.FILL[key]});TL.raw(1,0,0,1,0,0);
+ const IN=require('./germ');for(const q of o.germs||[])IN.germ(c,{t:1,seed:q[5]||4,x:q[0],y:q[1],L:q[2],a:q[3]||0,ours:!!q[4],wake:q[6]||0});      // germs: [x,y,length,angle,purple one?,seed,awake 0..1] on the finished picture
+ const g=c.createRadialGradient(o.gx||640,o.gy||340,240,640,360,860);g.addColorStop(0,'rgba(10,8,14,0)');g.addColorStop(1,`rgba(10,8,14,${o.dark??.5})`);c.fillStyle=g;c.fillRect(0,0,1280,720);
+ const sz=o.size||150;c.textAlign=o.align||'left';c.textBaseline='alphabetic';c.lineJoin='round';words.split('/').forEach((s,i)=>{c.font=`${sz}px Anton`;const X=o.tx??44,Y=(o.ty??170)+i*sz*1.1;c.save();c.translate(X,Y);c.rotate((o.rot??-3)*Math.PI/180);c.lineWidth=sz*.22;c.strokeStyle='#120d10';c.strokeText(s,0,0);c.fillStyle=(o.cols||['#ffffff','#ffd23a'])[i%2];c.fillText(s,0,0);c.restore();});
+ fs.writeFileSync(out,TL.cv.toBuffer('image/png'));process.exit(0);})();

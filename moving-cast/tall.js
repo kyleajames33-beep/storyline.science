@@ -3,7 +3,7 @@
 //   node tall.js sheet KEY out.jpg t,t,.. cols w               a Short from shorts.js, times on its own clock
 //   node tall.js render KEY out.mp4
 global.TALL=1;const ST=require('./stage'),FX=require('./biped').FIX,fs=require('fs'),path=require('path');const {createCanvas}=ST;
-const W=1080,H=1920;let tick=0;
+const W=+(process.env.TW||1080),H=+(process.env.TH||1920);let tick=0;
 const cv=createCanvas(W,H),c=cv.getContext('2d'),raw=c.setTransform.bind(c);
 let MAP=null;   // (first camera of this frame) -> [k,ox,oy]
 let cur=[1,0,0];
@@ -20,11 +20,13 @@ global.TALLW={make(){const cv=createCanvas(W,H),x=cv.getContext('2d'),rw=x.setTr
 function frame(S,t,where){c.beginPath();raw(1,0,0,1,0,0);c.fillStyle='#0d0a09';c.fillRect(0,0,W,H);tick++;
   if(where.f){const [cx,cy,k]=where.f;cur=[k,W/2-cx*k,H/2-cy*k];MAP=null;}
   else{const [X,Y,Z]=where.w;cur=[Z/1.5,W/2-960*Z/1.5,H/2-540*Z/1.5];MAP=m=>{const k=Z/m[0];return[k,W/2-(X*m[0]+m[4])*k,H/2-(Y*m[0]+m[5])*k];};}
+  if(where.fill){c.fillStyle=where.fill[0];c.fillRect(0,0,W,H/2);c.fillStyle=where.fill[1];c.fillRect(0,H/2,W,H/2);}      // sky above, ground below, where the wide picture ends
   FX.frame=Math.round(t*24);FX.cnt=new Map();c.save();c.setTransform(1,0,0,1,0,0);S.frame(c,t);c.restore();raw(1,0,0,1,0,0);c.globalAlpha=1;c.setLineDash([]);c.filter='none';c.globalCompositeOperation='source-over';c.textAlign='left';}
-const SC={};async function scene(k){if(!SC[k]){const S=require('./'+k+'.js');if(S.init)await S.init();let tab=null;const o=require('child_process').spawnSync(process.execPath,[__dirname+'/smooth.js',__dirname+'/'+k+'.js'],{encoding:'utf8',maxBuffer:1<<28,env:{...process.env,FIX:''}});if(o.status===0)tab=new Map(JSON.parse(o.stdout.slice(o.stdout.indexOf('\n@@')+3)));SC[k]={S,tab};}FX.tab=SC[k].tab;return SC[k].S;}
-module.exports={cv,c,raw,frame,scene,W,H};if(require.main===module)require.cache[require.resolve('./tall')]=module;
+const SC={};async function scene(k){if(!SC[k]){const S=require('./'+k+'.js');if(S.init)await S.init();let tab=null;/* Episode 3 (sM..) is drawn without the smoothing table */const o=k.startsWith('sM')?{status:1}:require('child_process').spawnSync(process.execPath,[__dirname+'/smooth.js',__dirname+'/'+k+'.js'],{encoding:'utf8',maxBuffer:1<<28,env:{...process.env,FIX:''}});if(o.status===0)tab=new Map(JSON.parse(o.stdout.slice(o.stdout.indexOf('\n@@')+3)));SC[k]={S,tab};}FX.tab=SC[k].tab;return SC[k].S;}
+const FILL={sM12:['#93a3c7','#ecf0ff'],sM7:['#012a61','#9e3e38']};
+module.exports={cv,c,raw,frame,scene,W,H,FILL};if(require.main===module)require.cache[require.resolve('./tall')]=module;
 if(require.main===module)(async()=>{const [,,mode,key,...a]=process.argv;
   if(mode==='look'){const [out,list,cols=6,w=300]=a,S=await scene(key),L=list.split(';').map(q=>q.split(',').map(Number)),h=Math.round(w*H/W),o=createCanvas(w*cols,h*Math.ceil(L.length/cols)),x=o.getContext('2d');
-    L.forEach(([t,X,Y,Z,f],i)=>{frame(S,t,f?{f:[X,Y,Z]}:{w:[X,Y,Z]});x.drawImage(cv,(i%cols)*w,Math.floor(i/cols)*h,w,h);x.fillStyle='#fff';x.fillRect((i%cols)*w,Math.floor(i/cols)*h,150,20);x.fillStyle='#c00';x.font='16px sans-serif';x.fillText(t+' '+X+','+Y+' '+Z,(i%cols)*w+4,Math.floor(i/cols)*h+15);});fs.writeFileSync(out,o.toBuffer('image/jpeg',88));process.exit(0);}
+    L.forEach(([t,X,Y,Z,f],i)=>{frame(S,t,{...(f?{f:[X,Y,Z]}:{w:[X,Y,Z]}),fill:FILL[key]});x.drawImage(cv,(i%cols)*w,Math.floor(i/cols)*h,w,h);x.fillStyle='#fff';x.fillRect((i%cols)*w,Math.floor(i/cols)*h,150,20);x.fillStyle='#c00';x.font='16px sans-serif';x.fillText(t+' '+X+','+Y+' '+Z,(i%cols)*w+4,Math.floor(i/cols)*h+15);});fs.writeFileSync(out,o.toBuffer('image/jpeg',88));process.exit(0);}
   require('./shorts').go(mode,key,a);
 })();

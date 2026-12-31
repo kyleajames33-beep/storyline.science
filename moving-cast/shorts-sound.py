@@ -10,6 +10,6 @@ for i,(k,a,b,p) in enumerate(S['segs']):
     y=x[i0-pre:i0+n].copy();y=np.vstack([y,np.zeros((max(0,n+pre-len(y)),2))]);w=pre or int(.01*SR);y[:w]*=np.sin(np.linspace(0,np.pi/2,w))[:,None];y[-f:]*=np.cos(np.linspace(0,np.pi/2,f))[:,None];s=int(round(t*SR))-pre;X[s:s+len(y)]+=y;t+=b-a
 CS=S['cs'] or ['/home/claude/w/ep1d/mix.wav',35.74,38.24,1.5];g=rd(CS[0])[int(CS[1]*SR):int(CS[2]*SR)].copy()
 o=int(.35*SR);g[-o:]*=np.linspace(1,0,o)[:,None];g[:480]*=np.linspace(0,1,480)[:,None];s=int(round(t*SR));e=min(len(X),s+len(g));X[s:e]+=g[:e-s]*CS[3]
-sf.write('/tmp/main/sh.wav',X,SR)
-m=subprocess.run(['ffmpeg','-hide_banner','-i','/tmp/main/sh.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;j=json.loads(m[m.rindex('{'):])
-subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/main/sh.wav','-af',f"loudnorm=I=-14:TP=-1.2:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true",'-ar','48000',out],check=True);print(K,round(tot,2),'s in',j['input_i'],'peak',j['input_tp'])
+sf.write(out+'.raw.wav',X,SR)
+m=subprocess.run(['ffmpeg','-hide_banner','-i',out+'.raw.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;j=json.loads(m[m.rindex('{'):])
+subprocess.run(['ffmpeg','-y','-v','error','-i',out+'.raw.wav','-af',f"loudnorm=I=-14:TP=-1.2:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true",'-ar','48000',out],check=True);print(K,round(tot,2),'s in',j['input_i'],'peak',j['input_tp'])

@@ -43,5 +43,5 @@ function chair(c,x,y,m,t=v=>v){const k=m/470;c.save();c.translate(x,y);c.scale(k
  // front legs and rungs
  poly(c,[[-116,-188],[-92,-188],[-92,0],[-114,0]],A,w);poly(c,[[104,-188],[130,-188],[138,0],[114,0]],A,w);poly(c,[[-92,-66],[108,-66],[109,-48],[-92,-48]],B,w);c.restore();}
 // words as in the other episodes (captions.js): white, dark edge, lower left
-function words(c,t,a,b,s,o={}){const e=v=>v<0?0:v>1?1:v,k=e((t-a)/.35)*e((b-t)/.35);if(k<=0)return;const z=o.size||74;c.save();c.setTransform(1,0,0,1,0,0);c.globalAlpha=k;c.font=z+'px CAPF';c.textBaseline='alphabetic';c.textAlign=o.side==='r'?'right':'left';c.lineJoin='round';const x=o.side==='r'?1845:75,y=o.y||1005;c.strokeStyle='rgba(16,12,10,.88)';c.lineWidth=z*.2;c.strokeText(s,x,y);c.fillStyle='#f6ecd6';c.fillText(s,x,y);c.restore();}
+function words(c,t,a,b,s,o={}){if(global.TALL)return;const e=v=>v<0?0:v>1?1:v,k=e((t-a)/.35)*e((b-t)/.35);if(k<=0)return;const z=o.size||74;c.save();c.setTransform(1,0,0,1,0,0);c.globalAlpha=k;c.font=z+'px CAPF';c.textBaseline='alphabetic';c.textAlign=o.side==='r'?'right':'left';c.lineJoin='round';const x=o.side==='r'?1845:75,y=o.y||1005;c.strokeStyle='rgba(16,12,10,.88)';c.lineWidth=z*.2;c.strokeText(s,x,y);c.fillStyle='#f6ecd6';c.fillText(s,x,y);c.restore();}
 module.exports={maryBag,desBag,jayBox,maryTake,table,chair,words,TB,dbag};
