@@ -12,10 +12,9 @@ Kyle, 8:03 am: "Yep go" (start on the Episode 4 script). Written fresh, not from
   shape; the Royal Society room is gone; James "said no once"; Jayden takes his form out on the ship.
 - Read by another fresh reader: hook 9, clarity 7, story 8, humour 8.5, heart 9, ending 8.5, overall 8 (Episode 3: 9), "line-level only, then LOCK".
 - **v5**: all of that reader's must-fixes. 1,022 spoken words, 185 lines (Episode 3: 985, 168).
-- **ChatGPT 6.3 Astra has NOT read it.** Chrome was disconnected and the built-in browser is signed out of ChatGPT.
+- **v6, v7**: two reads by ChatGPT 6.3 Astra, 8.4 then 8.7 (`chatgpt-script.md`). v7 has every must-fix from both, 982 spoken words, 185 lines. Not scored again.
 
-Kept against advice: Craig's "You screamed." (it spends a little of the late prank payoff: Kyle's call), "He's only just got the hang of it",
-the cuckoo talk (it is Mate's clue), Jesty on the card.
+Kept against advice: "He's only just got the hang of it", the cuckoo talk (it is Mate's clue), Jesty on the card, "They are the fridge."
 
 New to draw: Jenner (1796, 1797, and asleep in 1818), James (8 and 30), Sarah, Tilly, Blossom, one woman in London, a ship's boy, a woman on the
 ship. Places: hut inside and out, garden and field, school hall, London window, ship, cottage, the body tunnel.

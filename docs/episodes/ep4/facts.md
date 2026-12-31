@@ -1,4 +1,4 @@
-# Episode 4: what is true, what is squeezed, what is made up (1 Jan 2027, for script-v6)
+# Episode 4: what is true, what is squeezed, what is made up (1 Jan 2027, for script-v7)
 
 ## True, with sources
 - 14 May 1796: Jenner cuts James Phipps, 8, twice on the arm with cowpox from Sarah Nelmes's hand. 1 July 1796: fresh smallpox matter, no illness.

@@ -22,3 +22,10 @@ Not taken: Craig's paw (it also spends the payoff); "They do not have a fridge" 
 stays, because 1818 pays it off (old accounts only speak of his childhood); "It's what we do" stays, because it is the fair point.
 
 Best Shorts, in its view: scene 2 (the needle line) and scene 11 ("Would it be the same cow?").
+
+## Read 2, script v6 (1 Jan 2027, about 9:15 am, GPT-6.3 Astra Pro, another fresh chat): 8.7, FIX, "very close to recording, no structural rewrite" (Episode 3: 9.0)
+Hook 9.5, clarity 8.3, story 8.8, humour 8.6, heart 9.6, accuracy 8.4, ending 9.2. Best line "Went home.", best moment "Anywhere.": give both room.
+
+All of its must-fixes are in v7: the ship card no longer sounds as if the boys died; a card says Jenner tried more children and wrote a book; "You get it milder
+that way"; Jenner no longer makes it sound as if a cut protects at once ("Either way, you'll have to wait out here."); "That's the smallpox vaccine."; "I don't sleep
+well."; "He lets us live here."; "Then the rest of us make sure we've had ours."; the last card says the no is ours too. v7 has not been scored.
