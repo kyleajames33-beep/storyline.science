@@ -4,7 +4,7 @@ const mary=require('./m7crew').mary(),{maryWash,rub}=require('./people/marywash'
 const END=41.1,GZ={des:{moala:[-.95,.05],jay:[-1,.05],win:[.95,-.15],rest:[.95,-.12]},moala:{des:[.9,.05],jay:[.85,.12],win:[.95,-.25],rest:[.95,-.2]},jay:{moala:[.85,-.05],des:[.9,-.05],mate:[-.95,0],win:[.9,-.15],rest:[.9,-.12]},mate:{moala:[.9,-.1],des:[.9,-.05],jay:[.75,.25],win:[.9,-.2],rest:[.9,-.15]}};
 const X=cast('M8',{moala:Y.mo,des:Y.des,jay:Y.jay,mate:Y.mate,mary},{gz:GZ}),V=X.V,mv=(...L)=>T(0,L),pl=(t,a,b,o=.3)=>sm(t,a,a+o)*(1-sm(t,b,b+o));
 const CUT=[0,3.1,5.1,11.0,16.3,19.92,27.38,34.74,37.64],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
-const D=(t,x={})=>X.p('des',t,{pose:'crouch',towel:1,...x}),M=(t,x={})=>X.p('moala',t,{pose:'open',...x,arm:{F:{u:3,f:36},...(x.arm||{})}}),J=(t,x={})=>X.p('jay',t,{pose:'crouch',sway:.3*sin(t*.8),...x}),A=(t,x={})=>X.p('mate',t,{pose:'crouch',t,...x});
+const D=(t,x={})=>X.p('des',t,{pose:'crouch',towel:1,...x}),M=(t,x={})=>X.p('moala',t,{pose:t>19.9&&t<27.37?'open':'rest',...x,arm:{F:{u:3,f:36},...(x.arm||{})}}),J=(t,x={})=>X.p('jay',t,{pose:'crouch',sway:.3*sin(t*.8),...x}),A=(t,x={})=>X.p('mate',t,{pose:'crouch',t,...x});
 // the tea towel over his shoulder: goes with his body
 {const dr=Y.des.draw.bind(Y.des);Y.des.draw=(c,p,F,s)=>{const r=dr(c,p,F,s);if(p.towel){const S_=Y.des,a=F(S_.body(322,508)),b=F(S_.body(422,498)),d=Math.sign(b[0]-a[0])||1;c.save();c.translate((a[0]+b[0])/2,(a[1]+b[1])/2);c.scale(d,1);c.rotate(-.10);drape(c,0,6*s,128*s,268*s,{dome:20*s,lw:7.6*s,tint:S_.tint,sway:.5*sin((p.breath||0)*2)});c.restore();}return r;};}
 // ---------------------------------------------------------------- the window. we can't hear a word
@@ -85,7 +85,7 @@ function qA(c,t){const ny=sm(t,30.8,31.0),o7=sm(t,33.3,33.6);four(c,t,{
   des:D(t,{eyes:[[0,[.55,.6]],[27.75,'moala'],[29.6,[.9,-.1]],[30.55,[.5,.75]],[31.55,'moala'],[32.45,[.85,-.25]],[33.3,[.45,.8]],[34.35,'moala']],head:mv([27.7,.3,-4],[29.5,.4,1],[30.6,.3,4],[31.6,.4,0],[32.5,.35,-3],[33.3,.4,6])(t),chest:1.2*o7,face:{worry:1,smile:-.3-.2*o7,brow:.35*pl(t,27.6,28.6)+.25*pl(t,32.35,33.2)}}),
   mo:M(t,{eyes:[[0,'des']],head:mv([27.45,.3,-3],[28.4,.4,1],[30.3,.35,-1],[31.9,.25,3],[33.0,.4,0],[34.0,.4,-3])(t),arm:{F:{u:3-3*pl(t,28.3,30.4),f:36-12*pl(t,28.3,30.4)}},face:{worry:.35,brow:.2*pl(t,28.3,30.6)+.3*pl(t,31.0,33.0)+.35*sm(t,33.9,34.2),smile:-.15}}),
   mate:A(t,{eyes:[[0,'des'],[28.1,'moala'],[30.95,'des'],[32.3,'moala'],[33.5,'des']],lv:{droop:.8}})},
-  {over:c=>{sh(c,JX+64,1030,170,17);},cam:[868,757,1.9],before:{des:x=>put(x,jp,lowP(t,{eyes:[[0,[.35,.9]],[27.9,[.9,-.1]],[30.95,[1,-.1]],[32.35,[.85,-.1]],[33.6,[1,-.1]]],head:mv([27.9,.35,-3],[33.6,.4,-1])(t),face:{worry:.8,smile:-.3,brow:.2*sm(t,33.7,34)}}),sitAt(JX+52))}});}
+  {over:c=>{sh(c,JX+64,1030,170,17);},cam:[692,716,2.62],before:{des:x=>put(x,jp,lowP(t,{eyes:[[0,[.35,.9]],[27.9,[.9,-.1]],[30.95,[1,-.1]],[32.35,[.85,-.1]],[33.6,[1,-.1]]],head:mv([27.9,.35,-3],[33.6,.4,-1])(t),face:{worry:.8,smile:-.3,brow:.2*sm(t,33.7,34)}}),sitAt(JX+52))}});}
 // a long look at him, at the window
 function qB(c,t){const w=sm(t,35.75,36.1);four(c,t,{
   des:D(t,{eyes:[[0,'moala'],[35.35,[.4,.8]],[36.0,'win'],[37.2,'moala']],head:mv([35.35,.4,4],[36.05,.4,-1])(t),face:{worry:1,smile:-.45}}),

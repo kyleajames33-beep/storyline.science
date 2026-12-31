@@ -4,7 +4,7 @@ const mary=require('./m7crew').mary(),{moala:moalaP_}=require('./people/moala'),
 const END=52.76,GZ={des:{moala:[-.95,.05],jay:[-1,.05],win:[.95,-.15],rest:[.95,-.12]},moala:{des:[.9,.05],jay:[.85,.12],win:[.95,-.25],rest:[.95,-.2]},jay:{moala:[.85,-.05],des:[.9,-.05],mate:[-.95,0],win:[.9,-.15],rest:[.9,-.12]},mate:{moala:[.9,-.1],des:[.9,-.05],jay:[.75,.05],win:[.9,-.2],rest:[.9,-.15]}};
 const X=cast('M7',{moala:Y.mo,des:Y.des,jay:Y.jay,mate:Y.mate,mary},{gz:GZ}),V=X.V,mv=(...L)=>T(0,L),pl=(t,a,b,o=.3)=>sm(t,a,a+o)*(1-sm(t,b,b+o));
 const CUT=[0,5.02,9.27,24.79,31.72,39.34,41.2,48.32],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
-const D=(t,x={})=>X.p('des',t,{pose:'crouch',...x}),M=(t,x={})=>X.p('moala',t,{pose:'open',...x,arm:{F:{u:3,f:36},...(x.arm||{})}}),J=(t,x={})=>X.p('jay',t,{pose:'crouch',sway:.3*sin(t*.8),...x}),A=(t,x={})=>X.p('mate',t,{pose:'crouch',t,...x});
+const D=(t,x={})=>X.p('des',t,{pose:'crouch',...x}),M=(t,x={})=>X.p('moala',t,{pose:(t>5&&t<9.3)||(t>24.7&&t<31.74)?'open':'rest',...x,arm:{F:{u:3,f:36},...(x.arm||{})}}),J=(t,x={})=>X.p('jay',t,{pose:'crouch',sway:.3*sin(t*.8),...x}),A=(t,x={})=>X.p('mate',t,{pose:'crouch',t,...x});
 // ---------------------------------------------------------------- they watch the window
 const JA=mv([2.2,.4,-3],[4.7,.4,0]);
 function sA(c,t){four(c,t,{des:D(t,{eyes:[[0,'win'],[2.9,'jay'],[4.5,'win']],head:1.5*sin(t*.9)}),mo:M(t,{eyes:[[0,'win'],[2.55,[-.9,.1]]],head:-2*sm(t,2.6,3),face:{worry:.5}}),jay:J(t,{eyes:[[0,'win'],[2.2,'moala'],[3.55,'win'],[4.4,'moala']],head:JA(t),face:{worry:.2}}),mate:A(t,{eyes:[[0,'win'],[2.7,'jay'],[4.2,'win']],lv:{bloom:.25*sm(t,.6,1.4)}})},{wide:true,inside:Y.small(t)});}
@@ -51,8 +51,8 @@ function sF(c,t){const d=wv(t,41.26,43.15,0),m=wv(t,41.60,43.35,1),j=wv(t,41.88,
 const mS=moalaP_(),dS=desP_();mS.tint=dS.tint=Y.TINT;
 const UPM=mv([48.2,.5,1]),UPD=mv([48.86,.52,1,.93]),PALM=t=>pl(t,48.98,50.45,.45);
 function sG(c,t){const um=.35+.65*cl(UPM(t)),ud=UPD(t),pu=PALM(t),q=x=>{const mz={x:968-12*sm(t,48.3,48.9)+9*sm(t,49.0,49.4),y:1006+300*(1-um),dir:-1,m:nz(1006)};
-  put(x,mS,X.p('moala',t,{pose:'hang',eyes:[[0,[.95,.05]],[49.02,[.85,-.05]],[51.6,[.95,.1]],[52.1,[.85,-.02]]],chest:7*(1-um)+2.2*sm(t,48.4,48.8)*(1-sm(t,49.0,49.3))-1.6*sm(t,49.05,49.35),head:-1.5+3.5*sm(t,51.9,52.2)*(1-sm(t,52.3,52.6)),face:{worry:.5+.25*sm(t,49.1,49.5),brow:.35*sm(t,49.0,49.2)*(1-sm(t,49.9,50.4)),smile:-.1+.15*sm(t,51.8,52.3)}}),mz);
-  put(x,dS,X.p('des',t,{pose:'hang',to:'up',u:pu,look:'hat',eyes:[[0,[.9,-.1]],[50.35,[.35,.8]],[50.95,[.9,-.05]]],chest:8*(1-cl(ud))-1*cl(ud),head:3*(1-cl(ud))+3*sm(t,50.3,50.6)*(1-sm(t,50.9,51.2)),arm:{F:{f:3*sin(t*5)*pu}},face:{worry:.85,smile:-.1}}),{x:677,y:1032+226*(1-ud),m:nz(1032),dir:1,mu:833});};
+  put(x,mS,X.p('moala',t,{pose:'hang',eyes:[[0,[.95,.05]],[49.02,[.85,-.05]],[51.6,[.95,.1]],[52.1,[.85,-.02]]],chest:13*(1-sm(cl(UPM(t)),.30,1.0))+2.2*sm(t,48.55,48.8)*(1-sm(t,49.0,49.3))-1.6*sm(t,49.05,49.35)-2*pl(t,48.62,48.72,.14),head:-1.5-6*(1-sm(cl(UPM(t)),.35,1.0))+3.5*sm(t,51.9,52.2)*(1-sm(t,52.3,52.6)),face:{worry:.5+.25*sm(t,49.1,49.5),brow:.35*sm(t,49.0,49.2)*(1-sm(t,49.9,50.4)),smile:-.1+.15*sm(t,51.8,52.3)}}),mz);
+  put(x,dS,X.p('des',t,{pose:'hang',to:'up',u:pu,look:'hat',eyes:[[0,[.9,-.1]],[50.35,[.35,.8]],[50.95,[.9,-.05]]],chest:27*(1-sm(cl(ud),.30,1))-1*cl(ud)-2*pl(t,49.28,49.36,.14),head:-14*(1-sm(cl(ud),.35,1))+3*sm(t,50.3,50.6)*(1-sm(t,50.9,51.2)),arm:{F:{f:3*sin(t*5)*pu}},face:{worry:.85,smile:-.1}}),{x:677,y:1032+226*(1-ud),m:nz(1032),dir:1,mu:833});};
  four(c,t,{jay:J(t,{eyes:[[0,[.7,-.75]],[49.1,[.95,-.6]]],head:-5}),mate:A(t,{eyes:[[0,[.7,-.7]],[49.2,[.95,-.6]]],head:-3})},{cam:[752,553,1.6],inside:Y.small(t,false),extra:q,at:{jay:{x:1218},mate:{x:1462}}});}
 const SH=[sA,sB,(c,t)=>IN.frame(c,t),sC,sD,sE,sF,sG];
 function frame(c,t){SH[shot(t)](c,t);}

@@ -44,3 +44,56 @@ Open, nice to have: the notebook looks thick at 10 to 13; Jayden's body clears t
 | Des tastes twice without the spoon reaching his mouth | the spoon goes in; a look into the pan between |
 
 Also: Craig breathes, blink on the change of head, Jayden's hand off the pan handle, the card stays 1.5 s longer.
+
+## Scene 6, first version (commit dbbfa5e9): 7.5, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 4.75 Doctor Moala and Mary are somewhere else after the cut | she pulls back before the cut and sits down after it; Mary's hand comes up after the cut |
+| 29.9 spoon and two fingers are gone in one frame | she lowers both and starts to think before the cut |
+| 46 to 47.5 Mary doesn't look at Des | she faces him (mirrored) |
+| 48.3 to 49.4 the spoon changes hands like a trick | a cut on the moment: Jayden's fist is closed round it (`hand-jay-spoon`), Des's fist is empty |
+
+Also: the camera no longer jumps when the dessert lands, and the potatoes stay on the table.
+
+## Scene 12, first version: 8.5, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| the pan hangs in front of the stove | the top of the stove comes towards us, the pan stands on it |
+| the porter's left fist holds nothing | the bar goes through both fists |
+
+"The strongest visual storytelling": the island and the window at the end. Not to be touched.
+
+## Scene 11, first version: 6.5, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 20.96 Doctor Moala stands between Mary and Jayden out of nowhere | she steps in front of him, he takes his arm in |
+| 25.6 to 30.4 Mary hangs in a walking pose | closer picture; the bag comes up clearly on "Get my bag" (Des already has it: that is the joke) |
+| 35.75 Doctor Moala's leg ends at the door | she is through with both feet |
+| 51.4 to 54.1 nobody can tell what the fork does | new wide shot: fork up, Mary leans in, Soper goes back, Doctor Moala goes backwards through the door |
+
+Also: everybody jumps when the door slams, Soper looks at Mary. "30.42 to 35.75 is the best section. Protect it."
+
+## Scene 13, first version: 8, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| the nurse's open palm never takes the box | new hand: fingers behind it, thumb over it, it comes along |
+| 10.6 the box turns over in one frame | half a second of turning between her hands, coming closer; it lands on the same last picture |
+
+Also: the box can be seen in the wide shot, the hat lies lower, softer sounds, her thumb goes to the seal and stops.
+
+## Scene 7, first version (commit 6b925507): 8.2, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 31.75 to 39.38 Doctor Moala's far hand looks as if it holds Des's backside | in the crouch seen from this side the far arm stays out of sight (pose `rest`) |
+| 48.33 to 49.33 the two rise like drawings that are pushed up | they lean forward first, then the back straightens |
+
+Also: the peach arrives with a cut to a closer picture, Mary's waving sleeve has its full width. "The bacterium journey works." Not to be touched.
+
+## Scene 8, first version (commit 6b925507): 7.8, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 0.75 to 2.90 Mary's upper arm is a thin strip | the sleeve of the pointing drawing, cut at the elbow, with a proper shoulder |
+| the same hand of Doctor Moala | pose `rest` |
+| 27.42 jump cut | much closer on the two who talk |
+
+Open, nice to have: Des hesitates a little longer at the start; soft phone taps; Jayden's chin up at the end.

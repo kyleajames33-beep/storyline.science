@@ -11,7 +11,7 @@ const H=(neck,under)=>({hat:{part:'head',neck,neckTo:100,neckPart:'neck',under,f
 const N={S:[290,530],E:[270,740],W:[420,815]},FS={S:[535,500],E:[645,625],W:[800,562]},FT={S:[535,500],E:[645,615],W:[706,480]};
 const kev=()=>new Twin3({art:'kev',mid:440,sole:1290,hip:[420,810],top:470,breath:7,low:[],body:'torso',jaw:JAW,borrow:[{from:'destable',M:[[.91,0,-34],[0,.91,4]],parts:{chair:'chair'}}],
  legs(S,p){const I=(x,y)=>[x+(p.x||0),y+(p.y||0)];if(!p.noChair)S.part('chair',I);S.part('low',I);},heads:H([420,420],UN),
- poses:{spoon:{plant:{N:1},back:[{k:'F',part:['spoon','armSpoon'],stiff:['spoon'],hide:(n,p)=>n==='spoon'&&p.spoon===false,...FS},{k:'F',part:'slSpoon',with:true,...FS,w:0}],front:[{k:'N',part:['kneeN','sleeveN'],...N}]},
+ poses:{spoon:{plant:{N:1},back:[{k:'F',part:['spoon','armSpoon'],stiff:['spoon'],hide:(n,p)=>n==='spoon'&&p.spoon===false,after:(S,W,p)=>{if(p.spoon===false)S.poly([[820,519],[836,513],[858,516],[866,526],[858,540],[836,540],[822,532]],W,'#febb89');},...FS},{k:'F',part:'slSpoon',with:true,...FS,w:0}],front:[{k:'N',part:['kneeN','sleeveN'],...N}]},
   two:{plant:{N:1},back:[{k:'F',part:'armTwo',...FT},{k:'F',part:'slTwo',with:true,...FT,w:0}],front:[{k:'N',part:['kneeN','sleeveN'],...N}]}}});
 const M=[[.9656,-.0023,14.02],[.0023,.9656,11.78]],m=(x,y)=>[M[0][0]*x+M[0][1]*y+M[0][2],M[1][0]*x+M[1][1]*y+M[1][2]];
 const n={S:[280,550],E:[236,770],W:[238,930]},f={S:[545,520],E:[608,770],W:[626,920]};

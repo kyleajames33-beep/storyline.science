@@ -11,9 +11,9 @@ def S11(m):
     m.music([('vc',57,41.75,3.2,.32),('cb',41,41.95,2.9,.3)],-31,(44.3,44.8))
     m.thud(43.30,.022,105,.12);A(F1+'creak.mp3',.1,.35,43.34,-42,.02,.15)                                 # the bag on the boards
     m.knock(44.85,3,-30,.2);A(F1+'dooropen.mp3',0,1.4,45.85,-34,.02,.4)
-    A(F1+'clank.mp3',0,.35,52.18,-35,.006,.2);A(F1+'wipe.mp3',.05,.4,52.45,-41,.04,.2)                    # the fork
+    A(F1+'clank.mp3',0,.35,52.05,-35,.006,.2);A(F1+'wipe.mp3',.05,.4,52.40,-40,.04,.2);A(F1+'wipe.mp3',.05,.35,52.99,-37,.03,.2);m.thud(53.2,.03,100,.1);m.thud(53.42,.03,95,.1)                    # the fork
     m.music([('cb',38,51.55,2.6,.36),('vc',49,51.85,2.3,.34)],-31,(53.85,53.95))
-    A(F1+'slam.mp3',0,1.2,54.10,-28,.005,.5)
+    A(F1+'slam.mp3',0,1.2,54.02,-28,.005,.5)
 m=Mix('S11');S11(m);keep='/home/claude/w/ep3d/preS11.wav';D_='/tmp/s1112/';shutil.copy(keep,D_+'old11.wav');m.save();shutil.move(keep,D_+'raw11.wav');shutil.copy(D_+'old11.wav',keep)
 e=subprocess.run(['ffmpeg','-hide_banner','-i',D_+'raw11.wav','-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(e[e.rindex('{'):]);print('loudness was',q['input_i'])
 subprocess.run(['ffmpeg','-v','error','-y','-i',D_+'raw11.wav','-af',f"volume={min(8,-18-float(q['input_i']))}dB,alimiter=limit=.72:level=false",sys.argv[1]],check=True)

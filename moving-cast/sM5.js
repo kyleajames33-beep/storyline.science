@@ -66,10 +66,13 @@ function page(c,t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#fbf7f4';c.fillRect(
  w('PEOPLE',-740,-240,66,'#8a5a2c');w('ROAST',-370,-240,66,'#8a5a2c');w('PEAS',20,-240,66,'#8a5a2c');w('ICE CREAM',360,-240,66,'#8a5a2c');ROWS.forEach((r,i)=>{const y=-104+i*112;w(r[0],-740,y,78);w(r[1],-370,y,74);w(r[2],20,y,74);w(r[3],360,y,74);});c.restore();}
 // the fat book open on the table
 function openBook(c,x,y,w){const k=w/400;c.save();c.translate(x,y);c.scale(k,k);c.lineJoin='round';c.strokeStyle=INK;c.lineWidth=5.4/k*.95;const P=(f,q)=>{c.beginPath();q.forEach((p,i)=>i?(p.length===4?c.quadraticCurveTo(...p):c.lineTo(...p)):c.moveTo(...p));c.closePath();c.fillStyle=f;c.fill();c.stroke();};
- c.fillStyle='rgba(90,80,130,.20)';c.beginPath();c.ellipse(6,20,232,36,0,0,7);c.fill();P('#9a4c22',[[-212,22],[-170,-62],[170,-62],[212,22]]);P('#f3dfae',[[-200,16],[-200,-2],[-100,-14,-4,8],[4,8],[100,-14,200,-2],[200,16],[100,8,2,24],[-2,24],[-100,8,-200,16]]);P('#fffdf1',[[-200,-2],[-160,-76],[-80,-88,0,-64],[0,10],[-100,-14,-200,-2]]);P('#fffdf1',[[200,-2],[160,-76],[80,-88,0,-64],[0,10],[100,-14,200,-2]]);
- c.strokeStyle='#7d8a96';c.lineWidth=3.6;for(let i=0;i<6;i++){const v=i/6,a=-66+v*62;for(const s of[-1,1]){const e=s*(154+v*32),b=s*16;c.beginPath();c.moveTo(b,a+10-v*4);c.quadraticCurveTo((b+e)/2,a-6,b+(e-b)*(.72+.2*sin(i*3+s)),a+1);c.stroke();}}c.restore();}
+ const D=58;c.fillStyle='rgba(90,80,130,.20)';c.beginPath();c.ellipse(6,20,236,38,0,0,7);c.fill();P('#9a4c22',[[-214,26],[-176,-62-D*.5],[176,-62-D*.5],[214,26]]);
+ // two fat halves: she has written down everything
+ for(const s of[-1,1]){P('#f3dfae',[[s*200,14],[s*200,-2-D],[s*100,-14-D,0,10-D*.55],[0,22],[s*100,4,s*200,14]]);c.save();c.strokeStyle='#cfae6e';c.lineWidth=3;for(let i=1;i<6;i++){const v=i/6;c.beginPath();c.moveTo(s*197,mix(-2-D,14,v));c.quadraticCurveTo(s*100,mix(-14-D,4,v)+2,s*6,mix(10-D*.55,22,v));c.stroke();}c.restore();}
+ P('#fffdf1',[[-200,-2-D],[-160,-76-D],[-80,-88-D,0,-64-D*.7],[0,10-D*.55],[-100,-14-D,-200,-2-D]]);P('#fffdf1',[[200,-2-D],[160,-76-D],[80,-88-D,0,-64-D*.7],[0,10-D*.55],[100,-14-D,200,-2-D]]);
+ c.strokeStyle='#7d8a96';c.lineWidth=3.6;for(let i=0;i<6;i++){const v=i/6,a=-66-D+v*62;for(const s of[-1,1]){const e=s*(154+v*32),b=s*16;c.beginPath();c.moveTo(b,a+10+D*.32-v*4);c.quadraticCurveTo((b+e)/2,a-6,b+(e-b)*(.72+.2*sin(i*3+s)),a+1);c.stroke();}}c.restore();}
 function peas(c,t){const m={eyes:[[0,'page'],[12.9,'mate'],[16.0,'page']],head:3*(1-sm(t,12.75,12.95)),face:{worry:.1,brow:.45*sm(t,12.8,13.1)*(1-sm(t,16,16.3)),smile:.1*sm(t,15,15.4)}},L=LEAN(t,m);
- scene(c,t,[1020,520,1.52],{people:x=>{ALL(t,{des:false,jay:false,bev:false,mate:{eyes:[[0,'moala'],[15.9,[.3,-.2]]],lv:{bloom:.5*sm(t,12.4,13)}}})(x);L.body(x);},on:x=>openBook(x,1108,862,268),over:L.hands});}
+ scene(c,t,[1020,520,1.52],{people:x=>{ALL(t,{des:false,jay:false,bev:false,mate:{eyes:[[0,'moala'],[15.9,[.3,-.2]]],lv:{bloom:.5*sm(t,12.4,13)}}})(x);L.body(x);},on:x=>openBook(x,1108,852,268),over:L.hands});}
 // ---------------------------------------------------------------- Jayden at the board, Mate reads out
 const A1=acts(SM,16,29.1),RS1=t=>[mix(1806,1486,sm(t,24,25)),mix(330,352,sm(t,24,25))],R1=atBoard(A1,RS1,368,752),RUN=T(0,[[24.45,1.25,1,.96]]);
 function boardTalk(c,t){const q=R1(t),u=RUN(t),blank=sm(t,27.05,27.3);cam(c,1341,452,1.66);
