@@ -132,3 +132,8 @@ Worked out on "The back step" (`moving-cast/sM9.js`, `people/marysit.js`, `peopl
 - **Changing from one drawing to the other:** both are moved towards each other first (the going one turns half the way, the coming one starts there), the change falls in the middle of the movement, on a blink for a head, at full speed for an arm. An arm's in-between angles that look wrong are skipped, never shown (`mp()` in `craigsit.js`). Slow is better than fast: 0.7 to 0.85 s for a paw to the mouth.
 - **A place is drawn twice**, wide and close, in the same chat, "outlines the same thickness". Never blow the wide one up: its lines get fat. Close people then sit at 0.45 to 0.6 of their drawing's size, with the camera at 1.2 to 1.6.
 - **Check** at full size round every place where two parts meet: collar, shoulder, waist beside an arm, wrist, elbow while it is bent. Then every second frame of every movement.
+
+- **A hand that carries something stays level.** When a drawing with an open hand is bent far from how it was drawn, turn the hand back at the wrist (`h` in `limb`) so its angle goes smoothly from one drawing to the next (Craig's paw, 31 Dec).
+- **Anything stiff in a hand (fork, peach, spoon) belongs to one stiff piece with the hand** (`w:1`), and the sleeve is its own piece over it (`w:0`). Otherwise the bend at the elbow stretches it.
+- **Eating:** mouth opens while the hand comes across, stays open until the hand covers it, shuts under the hand, chewing starts as the hand leaves.
+- **A change no movement explains goes on a cut**, never in the middle of a shot.
