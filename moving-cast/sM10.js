@@ -98,9 +98,14 @@ const bust=(x,t,p,o)=>put(x,mb,X.p('mary',t,p),{mid:490,sole:1384,...o});
 function years(c,t){two(c,t,{fork:true,mary:x=>bust(x,t,{pose:'box',eyes:[[0,[.95,-.45]]],face:{smile:-.4,worry:.4}},{x:712,y:662,m:px(872)*1.02}),moala:X.p('moala',t,{pose:'listen',face:{worry:.8,smile:-.2},eyes:[[0,'mary']],head:2*sm(t,50.3,50.6)})});}
 // ---------------------------------------------------------------- she counts on the same fingers
 const CI=T(0,[[53.05,.38,1],[53.95,.45,2],[57.55,.6,3]]),TO=T(0,[[61.25,1.1,1,.95]]);
+// the box lies in front of her while she counts, seal up, so it doesn't vanish between the two shots where she holds it
+function boxLies(c){const x=812,y=884,w=168,sq=.36,h=w*230/400*sq,d=15;c.save();c.translate(x,y);
+ c.fillStyle='rgba(120,60,10,.28)';c.beginPath();c.ellipse(6,h/2+d+1,w*.56,9,0,0,7);c.fill();
+ c.beginPath();c.moveTo(-w/2-7,h/2-5);c.lineTo(-w/2-7,h/2+d-3);c.quadraticCurveTo(-w/2-7,h/2+d,-w/2-3,h/2+d);c.lineTo(w/2-11,h/2+d);c.quadraticCurveTo(w/2-7,h/2+d,w/2-7,h/2+d-3);c.lineTo(w/2-7,h/2-5);c.closePath();c.fillStyle=TINT('#d3d1c8');c.fill();c.strokeStyle=TINT('#1a1512');c.lineWidth=3;c.lineJoin='round';c.stroke();
+ c.transform(1,0,-.2,sq,0,0);pbox(c,{x:0,y:0,w,a:0,flip:1},TINT);c.restore();}
 function fingers(c,t){const n=CI(t),u=TO(t),up=T(0,[[55.45,.25,1],[57.15,.3,0],[63.0,.0001,0]])(t),tight=t>64.6;
   closeUp(c,t,[930,600,1.5],x=>{put(x,jay,X.p('jay',t,{pose:'wrap',face:{worry:.7},eyes:[[0,[.75,.25]]]}),{x:1420,y:1150,m:cz(1150),dir:-1,k:.95});
-   bust(x,t,{pose:'count',arm:(q=>({N:{...q.N,y:q.N.y+34*u,x:q.N.x-20*u},F:{...q.F,y:q.F.y+44*u}}))(count(n)),eyes:[[0,[.1,.68]],[55.45,[.55,.1]],[57.2,[.1,.68]],[58.75,[.35,.25]],[61.2,[0,.7]],[64.7,[-.15,.35]]],head:-3*up+1.5,face:{worry:.5,smile:-.45,brow:.15}},{x:660,y:872,m:cz(1240)*1.02});});}
+   bust(x,t,{pose:'count',arm:(q=>({N:{...q.N,y:q.N.y+34*u,x:q.N.x-20*u},F:{...q.F,y:q.F.y+44*u}}))(count(n)),eyes:[[0,[.1,.68]],[55.45,[.55,.1]],[57.2,[.1,.68]],[58.75,[.35,.25]],[61.2,[0,.7]],[64.7,[-.15,.35]]],head:-3*up+1.5,face:{worry:.5,smile:-.45,brow:.15}},{x:660,y:872,m:cz(1240)*1.02});},{on:boxLies});}
 const EDG=T(5.5,[[66.75,.9,0,.95]]);
 function edge(c,t){top(c,t);const a=EDG(t),q={x:960,y:606+2*sin(t*1.2),k:.80,open:0,rock:.4*sin(t*.9),a};shade(c,968,632,842,490,a,.32);BH.behind(c,q);pbox(c,{x:q.x,y:q.y,w:836,a,flip:1},TINT);BH.front(c,q);}
 const noP=(t,o={})=>({fork:true,box:[-40,-66],mary:mStand(t,{pose:'hang',eyes:[[0,'moala'],[70.9,[.1,.5]]],chest:-1.2*sm(t,68.8,69.2),head:2*sm(t,70.9,71.2),face:{worry:-.2,brow:-.1,smile:-.35}}),des:X.p('des',t,{pose:'hang',look:'hat',face:{worry:.9,smile:-.3}}),moala:X.p('moala',t,{pose:'listen',face:{worry:1,smile:-.35},eyes:[[0,'mary'],[75.2,[-.35,.5]]]}),...o});

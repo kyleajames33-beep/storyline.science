@@ -44,8 +44,10 @@ function C(c,t){const dx=DX(t),go=1-sm(t,14.6,14.95),bob=Math.abs(sin((t-13.55)*
   // the bucket hangs from his hands, swings up and comes down on the bench
   const up=LIFT(t),hy=-LH*up,bx=759.5,by=979;
   const dz=x=>put(x,ds,X.p('des',t,{pose:'bucket',...(let_?{to:'hang',u:sm(t,15.03,15.55)}:{}),look:'hat',y:-bob/k,hold:{x:0,y:hy,a:3*sin((t-13.5)*8)*go*(t<14.8?1:0)},eyes:[[0,[.75,.1]],[14.4,[.6,.8]],[15.3,'mary'],[17.8,[.6,.75]],[18.3,'mary']],chest:3*up*(1-sm(t,14.62,14.84))+2.6*sin((t-13.55)*Math.PI*2.6)*go*sm(t,13.5,13.7),head:-2.2*sin((t-13.55)*Math.PI*2.6-.5)*go*sm(t,13.5,13.7),face:{smile:.35,worry:.3,brow:.4*sm(t,18.0,18.2)*(1-sm(t,19,19.3))}}),{x:dx,y:FB,m:MB});
-  const tk=TAKE(t),up2=sm(t,16.72,17.25),P=t<16.72?{pose:'hang'}:t<18.72?{pose:'hang',to:'take',u:up2}:{pose:'take',to:'smell',u:sm(t,18.72,19.3)};
-  const mary_=x=>put(x,ma,X.p('mary',t,{...P,eyes:[[0,[.9,0]],[14.7,[.75,.75]],[16.75,[.55,.9]],[17.9,'des'],[18.75,[.6,.8]]],arm:{F:{u:-15*tk*(1-up2),f:-30*tk*(1-up2)}},chest:4.5*tk*(1-up2),head:4*tk*(1-.5*up2)-3*sm(t,17.8,18)*(1-sm(t,18.7,19)),face:{brow:.7*sm(t,14.95,15.1)*(1-sm(t,16.2,16.8)),smile:-.1+.3*sm(t,17.0,17.6)}}),{x:1180,y:FB,m:MB,dir:-1});
+  const tk=TAKE(t),up2=sm(t,16.72,17.25),P=t<16.72?{pose:'hang'}:t<18.72?{pose:'hang',to:'take',u:up2}:{pose:'take',to:'smell',u:sm(t,18.6,19.36)};
+  // the peach goes from one hand to the other: both hands come together for it
+  const HO=sm(t,18.6,18.94)*(1-sm(t,19.02,19.34)),HF=+(process.env.HF||110),HY=+(process.env.HY||50);
+  const mary_=x=>put(x,ma,X.p('mary',t,{...P,eyes:[[0,[.9,0]],[14.7,[.75,.75]],[16.75,[.55,.9]],[17.9,'des'],[18.75,[.6,.8]]],arm:{F:{u:-15*tk*(1-up2),f:-30*tk*(1-up2),x:-HF*HO,y:HY*HO},N:{x:HF*HO,y:-HY*HO}},chest:4.5*tk*(1-up2),head:4*tk*(1-.5*up2)-3*sm(t,17.8,18)*(1-sm(t,18.7,19)),face:{brow:.7*sm(t,14.95,15.1)*(1-sm(t,16.2,16.8)),smile:-.1+.3*sm(t,17.0,17.6)}}),{x:1180,y:FB,m:MB,dir:-1});
   over(c,t,[960,540,1],x=>{mateB(x,t,MX(t),{y:-14*Math.abs(sin((t-13.5)*Math.PI*2.4))*mgo,head:-2*mgo});
     mary_(x);
     dz(x);},

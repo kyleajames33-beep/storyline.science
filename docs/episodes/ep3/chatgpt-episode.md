@@ -22,4 +22,16 @@ For the video description: Soper thought the peach ice cream did it, that was ne
 
 Left alone: Jayden still travels along the blackboard a bit smoothly (3:14), the washing without a sink in the picture, the two or three seconds of catching up at 5:43.
 
-The cut with these fixes (10 min 55) has not been scored again yet.
+## Second cut (commit ec547562, 10 min 55), 31 December 2026, 3:43 pm: 8.3, FIX (only the last card)
+
+Story 9, clarity 8.6, humour 8, animation 7.5, sound 8.6, accuracy 8.2. Seven of the eight fixes pass. "Correct the closing card, extend it four seconds and tidy Jayden's wrist and the peach transfer while rendering it again. Leave the script, performances, story structure and emotional ending alone."
+
+| When | Fault | What was done (31 Dec, 4 pm) |
+|---|---|---|
+| last card | "Curing healthy carriers like Mary took even longer" is too absolute, some cures were reported before 1948; 35 words in 8 seconds is too fast | its wording: "The first effective typhoid antibiotic came in 1948." and "Carriers like Mary were harder to treat."; the card stays four seconds longer, with a few more guitar notes |
+| 0:50 | the peach jumps from one hand to the other | both hands come together, then the other one lifts it |
+| 4:10 | two fingers up while she says "six" | no fingers; a small beat of the spoon on "four" and on "six" |
+| 7:21 to 7:36 | the box is in her hands, gone while she counts, and back | it lies on the table in front of her while she counts |
+| 10:33 to 10:46 | Jayden's wrist stays bent after "stop" | new pose `rest` in `people/jaystand.js`: both arms hang |
+
+This third cut is 10 min 59 and hasn't been back to ChatGPT; every changed moment was looked at frame by frame. Kevin outside the club is too small to know by his face; the review calls the moment fixed.

@@ -137,3 +137,9 @@ Worked out on "The back step" (`moving-cast/sM9.js`, `people/marysit.js`, `peopl
 - **Anything stiff in a hand (fork, peach, spoon) belongs to one stiff piece with the hand** (`w:1`), and the sleeve is its own piece over it (`w:0`). Otherwise the bend at the elbow stretches it.
 - **Eating:** mouth opens while the hand comes across, stays open until the hand covers it, shuts under the hand, chewing starts as the hand leaves.
 - **A change no movement explains goes on a cut**, never in the middle of a shot.
+
+## Added 31 Dec 2026 (from Episode 3's last check)
+- A thing that changes hands: both hands are at the same spot in the frame where it changes (`arm:{F:{x,y},N:{x,y}}`, see Mary's peach in `sM2.js`).
+- A thing somebody holds before a cut is in their hands or in sight after it.
+- A hand that signs a number shows the number that is said.
+- When a gesture ends, go to a pose with a relaxed hand; lowering the arm alone leaves the wrist bent.

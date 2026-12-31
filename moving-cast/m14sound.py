@@ -14,6 +14,6 @@ def S14(m):
     m.music(arp(32.0,(55,59,62,67,64,62,59),.75,.32),-32,(37.6,38.4))
     for t in(34.9,35.5):A(F1+'wipe.mp3',.1,.45,t,-43,.12,.2)                                              # he blows on it
     A(F1+'clank.mp3',0,.2,39.42,-40,.005,.08);A(F1+'wash.mp3',.3,.55,39.4,-38,.05,.1)                     # the spoon in the pan
-    c=42.95;m.music([('guitar',62,c+.3,None,.5),('guitar',64,c+.75,None,.5),('guitar',67,c+1.2,None,.55),('guitar',43,c+1.2,None,.45),('cb',31,c+1.2,3.2,.4),('vc',43,c+1.3,3.2,.32),('guitar',59,c+2.9,None,.4),('guitar',67,c+3.5,None,.42),('guitar',62,c+4.6,None,.34),('guitar',59,c+5.2,None,.32),('guitar',55,c+5.8,None,.34)],-27)
+    c=42.95;m.music([('guitar',62,c+.3,None,.5),('guitar',64,c+.75,None,.5),('guitar',67,c+1.2,None,.55),('guitar',43,c+1.2,None,.45),('cb',31,c+1.2,3.2,.4),('vc',43,c+1.3,3.2,.32),('guitar',59,c+2.9,None,.4),('guitar',67,c+3.5,None,.42),('guitar',62,c+4.6,None,.34),('guitar',59,c+5.2,None,.32),('guitar',55,c+5.8,None,.34),('guitar',62,c+7.3,None,.3),('guitar',64,c+7.75,None,.3),('guitar',67,c+8.2,None,.33),('guitar',59,c+9.7,None,.27),('guitar',55,c+10.3,None,.3),('guitar',43,c+10.3,None,.3)],-27)
 finish(S14,'S14',sys.argv[1])
-subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[1],'-af','apad=whole_dur=51.75',sys.argv[1]+'.pad.wav'],check=True);shutil.move(sys.argv[1]+'.pad.wav',sys.argv[1])
+subprocess.run(['ffmpeg','-v','error','-y','-i',sys.argv[1],'-af','apad=whole_dur=55.75',sys.argv[1]+'.pad.wav'],check=True);shutil.move(sys.argv[1]+'.pad.wav',sys.argv[1])

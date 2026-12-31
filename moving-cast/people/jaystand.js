@@ -15,7 +15,10 @@ class JayStand extends Plus{constructor(){super({art:'jaystand',mid:440,sole:165
  heads:face,
  poses:{wrap:{look:'tired',headLate:true,body:['torso',{cloth:'wrapR'},{cloth:'wrapL'},{cloth:'wrapM'}],front:[{k:'N',part:'armW',...W},{cloth:'wrapT'},{fixed:'fist'}]},
   box:{look:'tired',headLate:true,body:['torso',{cloth:'boxR'},{cloth:'boxL'}],front:[{cloth:'boxT'},{fixed:'fistB'},{k:'N',part:'armB',...B,level:true},{k:'N',part:'box',with:true,w:1,...B},{k:'N',part:'thumbB',with:true,w:1,...B}]},
-  stop:{look:'awake',body:'torso',back:[{k:'F',part:'armP',...F}],front:[{k:'N',part:'armS',...N}]}}});}
+  stop:{look:'awake',body:'torso',back:[{k:'F',part:'armP',...F}],front:[{k:'N',part:'armS',...N}]},
+  // rest: both arms hang. the far one is the near arm's drawing, moved to the far shoulder, behind the body
+  rest:{look:'awake',body:'torso',back:[{k:'F',part:'armS',...N}],front:[{k:'N',part:'armS',...N}]}}});}
+ joints(pose,k){const j=super.joints(pose,k);if(!j||pose!=='rest'||k!=='F')return j;const m=q=>[q[0]+232,q[1]-10];return{...j,S:m(j.S),E:m(j.E),W:m(j.W)};}
  // p.tin: he still has the box while he holds the blanket shut: in the hanging hand, behind the fingers
  armDraw(a,cur,p,...r){if(a.part==='box'&&p.box===false)return;if(a.part==='armW'&&p.tin){super.armDraw({...a,part:[]},cur,p,...r);const W=this.held.N,A=82*Math.PI/180,co=Math.cos(A),si=Math.sin(A),f=(x,y)=>{const dx=x-953,dy=y-512;return W(312+dx*co-dy*si,1080+dx*si+dy*co);};this.part('box',f);this.poly([[868,486],[1040,486],[1040,502],[868,502]],f,'#3f8f6a');}super.armDraw(a,cur,p,...r);}
 }
