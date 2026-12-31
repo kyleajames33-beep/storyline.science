@@ -1,4 +1,4 @@
-# Episode 4: what is true, what is squeezed, what is made up (1 Jan 2027, for script-v5)
+# Episode 4: what is true, what is squeezed, what is made up (1 Jan 2027, for script-v6)
 
 ## True, with sources
 - 14 May 1796: Jenner cuts James Phipps, 8, twice on the arm with cowpox from Sarah Nelmes's hand. 1 July 1796: fresh smallpox matter, no illness.
@@ -14,9 +14,10 @@
 - No cowpox again until spring 1798; he did more children and published at his own cost in September 1798.
 - Benjamin Jesty, Dorset, 1774: his wife and two sons, with a stocking needle. He was pelted at markets.
 - James Gillray's print, 1802: people sprouting cows.
-- 30 Nov 1803: the Maria Pita leaves Spain with 22 orphan boys, the youngest 3, vaccinated two at a time, arm to arm. Isabel Zendal looked after
+- 30 Nov 1803: the Maria Pita leaves Spain with 22 boys, most from a hospital and foundling homes, the youngest 3, vaccinated two at a time, arm to arm. Isabel Zendal looked after
   them. They never went back to Spain. (Gaceta Medica de Mexico 2015; Medicina Historica 2022; Gaceta Sanitaria 2023)
-- James was given smallpox about twenty more times and never got it. Jenner gave him a cottage in 1818 and stocked the garden with roses from his own bushes.
+- James was given smallpox about twenty more times (not only by Jenner) and never got it. Jenner gave him, his wife and two children a cottage rent-free: in
+  October 1818 it was still a plan on his table, so the card says "years later". The garden was stocked with roses from Jenner's own bushes.
 - Blossom's hide hangs at St George's, University of London, in the library.
 - Last natural case October 1977 (before Jayden's mum was born). Declared gone 8 May 1980. The only human disease ever wiped out.
 - NSW gives needles at school in Year 7, with a parent's signature. Missed ones are caught up later.
@@ -41,5 +42,10 @@
 - After the smallpox cut: fever would start about days 7 to 9 and the rash a few days later, so we wait fourteen nights, not nine.
 - Two laboratories (Atlanta, and Koltsovo in Russia) still hold the virus, so Jayden says "Nobody's got it", not "There isn't any".
 
-## Before recording: open these once more and read the exact words
-Jenner's Inquiry (case 17), NSW Health's Year 7 page, one good source on the Maria Pita boys, Jenner's House on James Phipps.
+## Opened and read on 1 Jan 2027
+- Jenner's Inquiry, case 17 (sourcebooks.fordham.edu): the words "I selected a healthy boy, about eight years old"; day 7 armpit, day 9 chill, headache, off his
+  food, day 10 perfectly well; 1 July matter "immediately taken from a pustule", so no bottle; tried again some months later; nothing about asking anybody.
+- NSW Health, Year 7 page: whooping cough booster and HPV; a parent signs, online or on paper; missed ones later at school, a GP or a pharmacy.
+- Gaceta Medica de Mexico 2015: the boys' names and ages (about 3 to 9), Benito was the matron's adopted son, 8 to 10 days a round, poorhouse in Mexico City,
+  none came back; two are marked as having died.
+- Still open: Jenner's House on the cottage and the roses (we only have it from James Phipps's biographers).
