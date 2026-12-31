@@ -11,12 +11,12 @@ W.A=new Art3('deskitnT');C.A.Y.layers.table.forEach(q=>{if(q[0]==='#ffc15a')q[0]
 const pt=ms.part.bind(ms);ms.part=(n,F)=>{pt(n,F);if(n==='box'){ms.poly([[-150,693],[15,697],[15,706],[-150,702]],F,'#2f7d5b');ms.line([[-96,712],[-30,713.5]],F,5,'#23483a');ms.line([[-96,721],[-52,722]],F,3,'#a9b3ae');ms.line([[-128,711],[-128,723]],F,4.4,'#2f7d5b');ms.line([[-135,717],[-121,717.4]],F,4.4,'#2f7d5b');}};
 const px=y=>W.size(y)/1.7,dark=(c,x,y,rx,ry,a=.34)=>{c.fillStyle=`rgba(74,22,14,${a})`;c.beginPath();c.ellipse(x,y,rx,ry,0,0,7);c.fill();};
 //         A door B1 fork B2 two C boots D had two E slides E2 box E3 two  F tap  G wash  H seal  H2 two I fingers J edge  K no
-const CUT=[0,4.77,6.55,18.22,22.34,27.83,29.55,32.0,38.79,40.2,41.28,43.39,47.09,50.18,51.49,66.25,68.79],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
+const CUT=[0,4.77,6.55,18.22,22.34,27.83,29.55,32.0,38.79,41.28,43.39,47.09,50.18,51.49,66.25,68.79],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 // ---------------------------------------------------------------- how everybody is
 const FORK=T(0,[[1.2,.3,1],[4.0,.5,0],[9.3,.3,1.4],[11.2,.6,.4],[16.7,.3,1.2],[18.2,.01,.2],[22.6,1.2,-1]]);
 function maryP(t,x={}){return X.p('mary',t,{pose:'up',face:{smile:-.8,worry:t<24?-2.4:.2,brow:t<24?-.7:0},arm:{N:{u:2.2*FORK(t),f:-3*FORK(t)}},...x});}
 const NOD=T(0,[[12.1,.25,3],[12.5,.3,0],[14.3,.25,3.5],[14.8,.4,0],[19.5,.3,2],[20.2,.4,0]]);
-function moalaP(t,x={}){return X.p('moala',t,{pose:t<12.9?'listen':'open',face:{worry:.55,smile:-.1},head:NOD(t),...x});}
+function moalaP(t,x={}){return X.p('moala',t,{pose:'listen',to:'open',u:sm(t,12.62,13.17),face:{worry:.55,smile:-.1},head:NOD(t),...x});}
 // ---------------------------------------------------------------- the light of the lamp on people in the wide room
 const LAMP=[[[960,140,'rgba(255,220,130,.10)'],[960,900,'rgba(60,20,40,.13)']]];
 const wideP=(c,CM,f)=>lit(c,LAMP,x=>{cam(x,...CM);f(x);});
@@ -39,7 +39,7 @@ function two(c,t,o={}){const CM=o.cam||[1046,566,1.84];cam(c,...CM);W.back(c,t,{
 // ---------------------------------------------------------------- close: behind the table, the window, the door
 const CL_=[[[960,40,'rgba(255,220,130,.12)'],[960,1000,'rgba(60,20,40,.13)']]],cz=y=>C.size(y)/1.7;
 function closeUp(c,t,CM,f,o={}){cam(c,...CM);C.back(c,t,{drip:true,...o});lit(c,CL_,x=>{cam(x,...CM);f(x);});cam(c,...CM);C.table(c);if(o.on)o.on(c);C.front(c,t,{table:false});}
-function B1(c,t){const u=sm(t,5.05,5.95);closeUp(c,t,[660,622,1.62],x=>put(x,mf,maryP(t,{eyes:[[0,[.85,.02]],[5.1,[.8,.3]],[5.75,[.72,.72]]],head:2.6*u}),{x:600,y:1240,m:cz(1240)}),{door:1});}
+function B1(c,t){const u=sm(t,5.05,5.95);closeUp(c,t,[660,622,1.62],x=>put(x,mf,maryP(t,{eyes:[[0,[.85,.02]],[5.1,[.8,.45]],[5.6,[.7,1]]],head:6*u,hy:6*u,face:{lid:.12*u,worry:-2.4,brow:-.7,smile:-.8}}),{x:600,y:1240,m:cz(1240)}),{door:1});}
 const DSC=T(0,[[18.45,.35,1,.9],[19.62,.4,0]]);
 function boots(c,t){const d=DSC(t),dn=d>.5;two(c,t,{cam:[1362,560,1.74],des:X.p('des',t,{pose:'hang',look:'hat',eyes:[[0,'mary'],[18.42,[.35,1]],[19.7,'moala'],[21.3,'jay']],head:9*d,hy:8*d,face:{worry:.9,smile:-.2,lid:.25*d}}),mary:x=>put(x,mf,maryP(t),{x:712,y:872,m:px(872)}),
   moala:X.p('moala',t,{pose:'listen',face:{worry:.9,smile:-.25},head:NOD(t),eyes:[[0,'mary'],[21.05,'jay'],[21.95,'mary']]})});}
@@ -72,15 +72,18 @@ function washing(c,t){wallBack(c,t);const f=.25+.75*sm(t,43.4,44.0),L=[[[960,-80
   // the back of the sink
   c.setTransform(1,0,0,1,0,0);c.fillStyle=TINT('#f8dcb0');c.fillRect(0,1016,1920,70);c.fillStyle=TINT('#fdf0d4');c.fillRect(0,1016,1920,16);c.fillStyle='#1a1512';c.fillRect(0,1010,1920,7);}
 // ---------------------------------------------------------------- the tap has no handle. he is gone, and back with his arms full of them
-const pf=df.part.bind(df);df.part=(n,F)=>{if(n!=='tap')pf(n,F);};
-const STEM=[971,431],KN={s:cz(1000)/833};
+df.gold=true;const pf=df.part.bind(df);df.part=(n,F)=>{if(n!=='tap')pf(n,F);};
+// she reaches for the tap: the far arm is the held-out hand of the laundry drawing (marylaundry), in this dress's sleeve
+(()=>{const A=E.at&&JSON.parse(require('fs').readFileSync(__dirname+'/art/marylaundry.json')).parts.armF,m=([x,y])=>[x+142,y+10],C2={'#707a8b':'#fff0da','#aeadae':'#fff0da','#858587':'#dccab1','#feae90':'#ffc59e'};mary.D={...mary.D,parts:{...mary.D.parts,palmF:{sil:A.sil.map(q=>q.map(m)),cols:A.cols.map(([c,Q])=>[C2[c]||c,Q.map(q=>q.map(m))])}}};
+ mary.g.poses.palm={back:[{k:'F',part:'palmF',S:[662,440],E:[712,630],W:[882,620],ew:30}],front:[{k:'N',part:'armN',S:[330,440],E:[296,660],W:[300,845]}]};})();
+const REACH=T(0,[[38.86,.5,1,.94]]),STEM=[971,431],KN={s:cz(1000)/833};
 function heapOn(c,x,y,k,n=99){c.save();c.translate(x,y);c.scale(k,k);des.set(c,q=>q,1);c.restore();}
-function brings(c,t){const u=sm(t,40.35,40.8),st=t<41.3?Math.abs(sin((t-40.35)*8))*(1-sm(t,41.0,41.3)):0;closeUp(c,t,[1190,478,1.31],x=>{put(x,mary,X.p('mary',t,{pose:'hang',look:'front',eyes:[[0,[.2,.4]],[40.45,[.95,.1]]],face:{worry:.2,brow:.25*u,smile:-.3}}),{x:760,y:1010,m:cz(1010)});},{door:.02+.98*sm(t,40.28,40.62),out:x=>{put(x,des,X.p('des',t,{pose:'handles',look:'hat',eyes:[[0,[.7,.35]]],y:-10*st,head:1.6*st,face:{smile:.5,worry:.4,brow:.4}}),{x:mix(1980,1745,sm(t,40.3,41.05)),y:792,m:cz(840),dir:-1});}});}
+function brings(c,t){const u=sm(t,40.35,40.8),st=t<41.3?Math.abs(sin((t-40.35)*8))*(1-sm(t,41.0,41.3)):0;closeUp(c,t,[1190,478,1.31],x=>{const r=REACH(t),dn=sm(t,40.75,41.2);put(x,jay,X.p('jay',t,{pose:'wrap',eyes:[[0,[.75,.2]],[40.5,[-.9,0]]]}),{x:1392,y:1004,m:cz(1004),dir:-1,k:.95});put(x,mary,X.p('mary',t,{pose:'hang',to:'palm',u:r,look:'front',arm:{F:{u:-14*r+3*r*sin((t-39.3)*7)*sm(t,39.35,39.5)*(1-sm(t,39.8,40)),f:-10*r}},eyes:[[0,[.6,.75]],[40.0,[.95,-.05]]],head:3*r*(1-sm(t,40,40.2)),face:{worry:.25+.3*sm(t,39.4,39.7),brow:.35*sm(t,39.4,39.6),smile:-.35}}),{x:716,y:1010,m:cz(1010)});},{door:.02+.98*sm(t,40.28,40.62),out:x=>{put(x,des,X.p('des',t,{pose:'handles',look:'hat',eyes:[[0,[.7,.35]]],y:-10*st,head:1.6*st,face:{smile:.5,worry:.4,brow:.4}}),{x:mix(1980,1745,sm(t,40.3,41.05)),y:792,m:cz(840),dir:-1});}});}
 const CROSS=T(0,[[42.02,.30,1,.0]]),TW=t=>t<42.0?twist(t-41.3,2.6):t<42.62?{turn:0,ik:{N:{x:-60*sm(t,42.0,42.2),y:-34*sm(t,42.0,42.25)*(1-sm(t,42.4,42.62)),a:-10*sm(t,42.0,42.2)*(1-sm(t,42.4,42.6))}}}:twist(t-42.62,1.7);
 function fits(c,t){const drop=t>42.0&&t<42.62,at={x:STEM[0]-(862-480)*KN.s,y:STEM[1]+(1272-497)*KN.s,m:cz(1000),mu:833,mid:480,sole:1272};
   closeUp(c,t,[975,520,1.62],x=>{const q=TW(t);if(drop)q.ik.N.x=-60*sm(t,42.0,42.2)*(1-sm(t,42.38,42.62));
    put(x,df,X.p('des',t,{pose:'fit',look:'hat',eyes:[[0,[.6,.7]],[42.15,[.5,1]],[42.5,[.6,.6]]],...q,noHandle:drop,face:{worry:.3,smile:.2}}),at);
-   put(x,mary,X.p('mary',t,{pose:'folded',look:'front',eyes:[[0,[.75,.35]],[42.1,[.6,.75]],[42.6,[.75,.35]]],face:{worry:.1,smile:-.5}}),{x:1300,y:1010,m:cz(1010),dir:-1});},{drip:false});
+   put(x,mary,X.p('mary',t,{pose:'folded',look:'front',eyes:[[0,[.75,.35]],[42.1,[.6,.75]],[42.6,[.75,.35]]],face:{worry:.1,smile:-.5}}),{x:1300,y:1010,m:cz(1010),dir:-1});},{drip:false,on:x=>{const k=sm(t,43.02,43.2);if(k>0)S3.water(x,t,1066,503,556,15,k);}});
   // the first one is no good: it comes off and goes into the sink
   if(drop){const v=t-42.0,fy=Math.min(110,900*v*v*.5+6*v),k=KN.s;c.save();cam(c,975,520,1.62);if(fy<110){df.set(c,p=>[STEM[0]+26*v*4+(p[0]-862)*k,STEM[1]+fy+(p[1]-497)*k],k);df.cross((a,b)=>[a,b],v*220);}c.restore();}}
 // ---------------------------------------------------------------- she turns it over
@@ -89,14 +92,14 @@ function seal(c,t){top(c,t);const f=cl(FL(t)),mid=sin(f*Math.PI),br=3*sin(t*1.2)
 const bust=(x,t,p,o)=>put(x,mb,X.p('mary',t,p),{mid:490,sole:1384,...o});
 function years(c,t){two(c,t,{fork:true,mary:x=>bust(x,t,{pose:'box',eyes:[[0,[.95,-.45]]],face:{smile:-.4,worry:.4}},{x:712,y:662,m:px(872)*1.02}),moala:X.p('moala',t,{pose:'listen',face:{worry:.8,smile:-.2},eyes:[[0,'mary']],head:2*sm(t,50.3,50.6)})});}
 // ---------------------------------------------------------------- she counts on the same fingers
-const CI=T(0,[[53.05,.38,1],[53.95,.45,2],[57.55,.6,3]]),TO=T(0,[[51.95,.6,1,.92],[61.25,.9,0,.92]]);
+const CI=T(0,[[53.05,.38,1],[53.95,.45,2],[57.55,.6,3]]),TO=T(0,[[61.25,1.1,1,.95]]);
 function fingers(c,t){const n=CI(t),u=TO(t),up=T(0,[[55.45,.25,1],[57.15,.3,0],[63.0,.0001,0]])(t),tight=t>64.6;
-  closeUp(c,t,[890,600,1.5],x=>{put(x,jay,X.p('jay',t,{pose:'wrap',face:{worry:.7},eyes:[[0,[.75,.25]]]}),{x:1420,y:1150,m:cz(1150),dir:-1,k:.95});
-   bust(x,t,{pose:'hands',to:'count',u,arm:u>.02?count(n):{},eyes:[[0,[.1,.9]],[55.45,[.55,.1]],[57.2,[.1,.9]],[58.75,[.35,.25]],[61.2,[0,.95]],[64.7,[-.15,.35]]],head:-3*up+1.5,face:{worry:.5,smile:-.45,brow:.15}},{x:660,y:872,m:cz(1240)*1.02});});}
+  closeUp(c,t,[930,600,1.5],x=>{put(x,jay,X.p('jay',t,{pose:'wrap',face:{worry:.7},eyes:[[0,[.75,.25]]]}),{x:1420,y:1150,m:cz(1150),dir:-1,k:.95});
+   bust(x,t,{pose:'count',arm:(q=>({N:{...q.N,y:q.N.y+34*u,x:q.N.x-20*u},F:{...q.F,y:q.F.y+44*u}}))(count(n)),eyes:[[0,[.1,.9]],[55.45,[.55,.1]],[57.2,[.1,.9]],[58.75,[.35,.25]],[61.2,[0,.95]],[64.7,[-.15,.35]]],head:-3*up+1.5,face:{worry:.5,smile:-.45,brow:.15}},{x:660,y:872,m:cz(1240)*1.02});});}
 const EDG=T(5.5,[[66.75,.9,0,.95]]);
 function edge(c,t){top(c,t);const a=EDG(t),q={x:960,y:606+2*sin(t*1.2),k:.80,open:0,rock:.4*sin(t*.9),a};shade(c,968,632,842,490,a,.32);BH.behind(c,q);pbox(c,{x:q.x,y:q.y,w:836,a,flip:0},TINT);BH.front(c,q);}
 const HIP=T(0,[[72.5,.6,1,.94]]);
 function no(c,t){two(c,t,{cam:[1243,566,1.42],fork:true,box:[-40,-66],mary:mStand(t,{pose:'hang',to:'hips',u:HIP(t),eyes:[[0,'moala'],[75.3,[.2,.1]]],chest:-1.2*sm(t,68.8,69.2),face:{worry:-.2,brow:-.1,smile:-.35}}),des:X.p('des',t,{pose:'hang',look:'hat',face:{worry:.9,smile:-.3}}),moala:X.p('moala',t,{pose:'listen',face:{worry:1,smile:-.35}})});}
-const SH=[A,B1,two,boots,had,slide,theBox,clear,todo,brings,fits,washing,seal,years,fingers,edge,no];
+const SH=[A,B1,two,boots,had,slide,theBox,clear,brings,fits,washing,seal,years,fingers,edge,no];
 function frame(c,t){SH[shot(t)](c,t);}
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);

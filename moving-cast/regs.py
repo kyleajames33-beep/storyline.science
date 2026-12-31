@@ -2,10 +2,11 @@
 r=Reg(file,th=56,gaps=[points of paper that the figure encloses]);  r.paint/ink/wipe as in ft.Art;  r.piece(pal, ids=[...], cut={id:polygon or [polygons]}, add=[polygons painted before], noink=[...], less=[polygons], th=)"""
 import ft,cv2,numpy as np,sys
 from ft import *
-_pm=ft.pm
+_pm0=ft.pm
+def _pm(sh,P):return P if isinstance(P,np.ndarray) and P.dtype==bool else _pm0(sh,P)
 def pm2(sh,P):
     if isinstance(P,np.ndarray) and P.dtype==bool:return P
-    return _pm(sh,P)
+    return _pm0(sh,P)
 ft.pm=pm2
 D_='/home/claude/w/masters/ep3/people/'
 def fields(g,ext,th=56,ridge=26,rv=150):
@@ -30,19 +31,21 @@ class Reg(Art):
         super().wipe(P);m=_pm(s.g.shape,P)
         if hasattr(s,'own'):s.own&=~m
         s.gone=getattr(s,'gone',np.zeros(m.shape,bool))|m;return s
+    def keep(s,ids,r=5):      # what was drawn of these fields stays as drawn, its thin lines too: paint only fills what somebody hid
+        I=[s.at(*q) for q in ids];m=np.isin(s.l0,I).astype(np.uint8);o=((s.l0>0)&(m==0)&~np.isin(s.l0,[i for i in range(1,s.n0) if s.st0[i][4]<200])).astype(np.uint8);return s.undo((cv2.morphologyEx(m,cv2.MORPH_CLOSE,el(r))>0)&~(cv2.dilate(o,el(12))>0))
     def undo(s,P):      # inside P the drawing is as it was before paint and ink
-        m=_pm(s.g.shape,P);s.g[m]=s.lift(s.raw)[m];s.ext[m]=s.ext0[m];s.pad&=~m;s.X&=~m
+        m=P if isinstance(P,np.ndarray) else _pm(s.g.shape,P);s.g[m]=s.lift(s.raw)[m];s.ext[m]=s.ext0[m];s.pad&=~m;s.X&=~m
         if hasattr(s,'own'):s.own&=~m
         return s
     def core(s,P,c,r=3):      # a dark tail with no field of its own (a curl's end): its heart gets the colour, its rim stays line
         T=_pm(s.g.shape,P)&~s.ext&(s.g.max(2)<110);n=cv2.erode(cv2.morphologyEx(T.astype(np.uint8),cv2.MORPH_CLOSE,el(1)),el(r))>0;s.g[n]=s.L(c);s.pad|=n;s.own=getattr(s,'own',np.zeros(n.shape,bool))|n;return s
     def mask(s,ids=(),cut={},tiny=260):
         ids=[i if np.isscalar(i) else s.at(*i) for i in ids];M=np.isin(s.l0,[i for i in ids if i>0])
-        C={}
-        for i,P in cut.items():C.setdefault(i if np.isscalar(i) else s.at(*i),[]).extend(P if isinstance(P[0][0],(tuple,list)) else [P])
+        C={}      # field -> list of outlines (or masks)
+        for i,P in cut.items():C.setdefault(i if np.isscalar(i) else s.at(*i),[]).extend([P] if isinstance(P,np.ndarray) or np.isscalar(P[0][0]) else list(P))
         for i,P in C.items():
             m=s.l0==i;q=np.zeros_like(m);M&=~m
-            for p in (P if isinstance(P[0][0],(tuple,list)) else [P]):q|=_pm(s.g.shape,p)
+            for p in P:q|=_pm(s.g.shape,p)
             M|=m&q;ids.append(i)
         # crumbs that lie among the chosen fields come along
         if tiny:

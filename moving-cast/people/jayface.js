@@ -2,7 +2,7 @@
 // looks: tired (lids hang by themselves, worried brows: he is ill) and awake. p.face.lid goes on top of the tired lids, so a blink is 0..1 for both
 const LID='#be754b',LID2='#c77c4e',LN='#8a4a2c';
 // E:{N,F:{k,pc,pr,pk}}  X: this drawing's points
-const looks=(o)=>{const base={part:'head',neck:o.neck,neckTo:o.neckTo||110,neckPart:o.neckPart,under:o.under,neckFrom:o.neckFrom,back:o.back,top:o.top},eye=e=>({hi:0,...e,lw:e.lw||6.4,rim:e.rim||4.4}),mouth={h:30,lw:5,bow:o.bow||14,sag:9,lip:'#ac603e',...o.mouth},E={N:o.eyes.N&&eye(o.eyes.N),F:o.eyes.F&&eye(o.eyes.F)};for(const k in E)if(!E[k])delete E[k];
+const looks=(o)=>{const base={part:'head',neck:o.neck,neckTo:o.neckTo||110,neckPart:o.neckPart,under:o.under,neckFrom:o.neckFrom,back:o.back,top:o.top},eye=e=>({hi:0,...e,lw:e.lw||6.4,rim:e.rim||4.4}),mouth=o.mouth===null?null:{h:30,lw:5,bow:o.bow||14,sag:9,lip:'#ac603e',...o.mouth},E={N:o.eyes.N&&eye(o.eyes.N),F:o.eyes.F&&eye(o.eyes.F)};for(const k in E)if(!E[k])delete E[k];
  const mk=(brows,lines,more)=>({...base,eyes:E,mouth,brows,lines,...more});return{tired:mk(o.browsT,o.linesT,{lid0:o.lid0??.42,lidCol:LID}),awake:mk(o.browsA||o.browsT,o.linesA||o.linesT,{lidCol:LID2,eyes:Object.fromEntries(Object.entries(E).map(([k,e])=>[k,{...e,flick:[0,3,0,3]}]))})};};
 // the same face on another drawing's page: M = [[a,b,c],[d,e,f]] as in that build_*.py (headfrom)
 const FACE={neck:[425,398],eyes:{N:{k:'N',pc:[478,306],pr:[11,13.4],pk:[12,8]},F:{k:'F',pc:[557,304],pr:[8.4,12],pk:[6,7],lw:6}},mouth:{L:[500,393],R:[546,389]},

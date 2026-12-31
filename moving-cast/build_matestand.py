@@ -1,4 +1,4 @@
-# Mate standing, new arms (Episode 3): mate-door, -drop, -shock, -point laid on her earlier drawing (ep1/crew/mate.png; al/*-m.png made by /tmp mateal: scale 1.2 to 1.36). her head, leaves, eyes, trunk and legs stay the ones of art/mate.json. python3 build_matestand.py
+# Mate standing, new arms (Episode 3): mate-door, -drop, -shock, -point laid on her earlier drawing (ep1/crew/mate.png; al/*-m.png made by align_ep3b.py). her head, leaves, eyes, trunk and legs stay the ones of art/mate.json. python3 build_matestand.py
 from ft3 import *
 HI,SK,SKS='#f0954f','#dd7b3f','#bd6130';P={}
 A=lambda n,**k:A3('mate-'+n+'-m',**k);O=[('#f68f46',HI),('#cc5f28',SKS)];OK=['#f68f46','#f19044','#cc5f28','#ea7d32','#e27a36']
