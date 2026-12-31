@@ -6,7 +6,7 @@ const ma=mary(),mp=maryPoint(),mh=maryHat(),bv=bev(),bs=bevScone(),mate=mateStan
 const END=63.69,X=E.cast('M2',{mary:ma,bev:bv,mate,des:ds,kev:kv,jay:jl},{seed:4,gz:{mary:{bev:[.85,.1],mate:[.9,0],des:[.9,-.1],rest:[.6,.5]},bev:{mary:[-.8,-.35],kev:[-.9,.1],rest:[-.7,-.2]},mate:{mary:[.8,.35],kev:[.6,.9],rest:[.55,1]},des:{mary:[.8,.2],jay:[-.8,.4],rest:[.6,.4]},kev:{bev:[.85,0],mate:[.6,-.6],rest:[.4,.7]},jay:{des:[.85,-.3],rest:[.2,.9]}}}),V=X.V;
 for(const q of mate.D.parts.note.cols)if(q[0]!=='#1a1512'&&parseInt(q[0].slice(1,3),16)<140&&parseInt(q[0].slice(1,3),16)>parseInt(q[0].slice(5,7),16)+18)q[0]='#a8542a';
 //         A wide  A2 two  A3 wide B over the bench C the bucket C2 the smell D washing E the apron F hall G hers? H four bowls I licking J the door K shed L her hand
-const CUT=[0,2.30,6.36,7.21,13.42,19.42,21.37,27.42,29.52,31.96,36.60,42.14,47.40,53.18,61.02],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
+const CUT=[0,2.30,6.36,7.21,13.42,19.42,21.37,27.42,29.00,29.98,31.96,36.60,42.14,47.40,53.18,61.02],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 const DAY=[[[600,0,'rgba(255,252,236,.10)'],[1500,1080,'rgba(70,60,120,.09)']]],INK='#1a1512',PO=(c,f,w,fn)=>{c.beginPath();fn();if(f){c.fillStyle=f;c.fill();}c.strokeStyle=INK;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke();};
 const dark=(c,x,y,rx,ry,a=.22)=>{c.fillStyle=`rgba(80,60,60,${a})`;c.beginPath();c.ellipse(x,y,rx,ry,0,0,7);c.fill();};
 const kz=y=>KW.size(y)/1.72,MB=553,FB=1230;
@@ -35,24 +35,31 @@ const mateB=(x,t,X0,p={})=>put(x,mate,X.p('mate',t,{pose:'point',lines:0,...writ
 function B(c,t){over(c,t,[905,545,1.24],x=>{mateB(x,t,470);
    put(x,mp,X.p('mary',t,{pose:'point',eyes:[[0,'mate'],[8.35,[.8,.4]],[8.9,'mate'],[12.1,[.85,.5]],[12.5,'mate']],arm:{F:{f:PT(t),u:.4*PT(t)}},face:{worry:-.3,smile:-.35,brow:.3*sm(t,8.6,8.9)*(1-sm(t,10.2,10.6))}}),{x:1290,y:FB,m:MB,dir:-1});},{on:x=>{plates(x,1560,972,1.05,7);}});}
 // ---------------------------------------------------------------- C: Mate makes room, and Des lands the bucket on the bench
-const DX=T(-330,[[13.55,1.35,700,.72]]),MX=T(470,[[13.5,.7,292,.8]]),LAND=.187,LIFT=T(0,[[14.40,.38,1,.9],[14.84,.17,LAND,.55]]),TAKE=T(0,[[15.75,.55,1,.9]]);
+const DX=T(-330,[[13.55,1.35,700,.72]]),MX=T(470,[[13.5,.7,292,.8]]),LH=122,LAND=38.3/LH,LIFT=T(0,[[14.40,.38,1,.9],[14.84,.17,LAND,.55]]),TAKE=T(0,[[15.70,.60,1,.9]]);
+// she takes a peach out of the bucket (hand in it to 16.72), looks at it, and gives it to her other hand to smell it
+{const P=ma.g.poses,pf=P.peel.back;P.take={sw:.12,back:pf,front:P.hang.front};P.pass={sw:.5,back:P.hang.back,front:P.smell.front,headFirst:true};}
+// her hand goes in among the peaches: over the back rim, behind the ones in front
+const inPail=(x,f)=>{x.save();x.beginPath();x.rect(640,560,260,212);x.clip();f();x.restore();};
 function C(c,t){const dx=DX(t),go=1-sm(t,14.6,14.95),bob=Math.abs(sin((t-13.55)*Math.PI*2.6))*10*go*sm(t,13.5,13.7),mgo=sm(t,13.5,13.6)*(1-sm(t,14.0,14.25)),let_=t>15.0,k=MB/833;
   // the bucket hangs from his hands, swings up and comes down on the bench
-  const up=LIFT(t),hy=-205*up,bx=759.5,by=979;
+  const up=LIFT(t),hy=-LH*up,bx=759.5,by=979;
   const dz=x=>put(x,ds,X.p('des',t,{pose:'bucket',...(let_?{to:'hang',u:sm(t,15.03,15.55)}:{}),look:'hat',y:-bob/k,hold:{x:0,y:hy,a:3*sin((t-13.5)*8)*go*(t<14.8?1:0)},eyes:[[0,[.75,.1]],[14.4,[.6,.8]],[15.3,'mary'],[17.8,[.6,.75]],[18.3,'mary']],chest:3*up*(1-sm(t,14.62,14.84)),face:{smile:.35,worry:.3,brow:.4*sm(t,18.0,18.2)*(1-sm(t,19,19.3))}}),{x:dx,y:FB,m:MB});
+  const tk=TAKE(t),up2=sm(t,16.72,17.25),P=t<16.72?{pose:'hang'}:t<18.72?{pose:'hang',to:'take',u:up2}:{pose:'take',to:'smell',u:sm(t,18.72,19.3)};
+  const mary_=x=>put(x,ma,X.p('mary',t,{...P,eyes:[[0,[.9,0]],[14.7,[.75,.75]],[16.75,[.55,.9]],[17.9,'des'],[18.75,[.6,.8]]],arm:{F:{u:-15*tk*(1-up2),f:-30*tk*(1-up2)}},chest:4.5*tk*(1-up2),head:4*tk*(1-.5*up2)-3*sm(t,17.8,18)*(1-sm(t,18.7,19)),face:{brow:.7*sm(t,14.95,15.1)*(1-sm(t,16.2,16.8)),smile:-.1+.3*sm(t,17.0,17.6)}}),{x:1180,y:FB,m:MB,dir:-1});
   over(c,t,[960,540,1],x=>{mateB(x,t,MX(t),{y:-14*Math.abs(sin((t-13.5)*Math.PI*2.4))*mgo,head:-2*mgo});
-    put(x,ma,X.p('mary',t,{pose:'hang',eyes:[[0,[.9,0]],[14.7,[.75,.75]],[17.9,'des'],[19.0,[.75,.75]]],arm:{F:{u:-9*TAKE(t),f:-26*TAKE(t)}},chest:2.5*TAKE(t),head:3*TAKE(t),face:{brow:.7*sm(t,14.95,15.1)*(1-sm(t,16.2,16.8)),smile:-.1+.2*sm(t,17.2,17.8)}}),{x:1180,y:FB,m:MB,dir:-1});
+    mary_(x);
     dz(x);},
    {on:x=>{plates(x,1560,972,1.05,7);
-     if(let_){const sq=.045*Math.exp(-(t-15)*7)*sin((t-15)*34);x.save();x.translate(bx,by);x.scale(1+sq,1-sq);x.translate(-bx,-by);bucketAt(x,bx,by,k);x.restore();}
-     else if(t>14.86){x.save();x.beginPath();x.rect(bx-200,895,400,150);x.clip();bucketAt(x,bx,by+k*(hy+205*LAND),k);x.restore();}}});}
+     if(let_){const sq=.045*Math.exp(-(t-15)*7)*sin((t-15)*34);x.save();x.translate(bx,by);x.scale(1+sq,1-sq);x.translate(-bx,-by);bucketAt(x,bx,by,k);x.restore();if(t>15.7&&t<17.4)inPail(x,()=>mary_(x));}
+     else if(t>14.86){x.save();x.beginPath();x.rect(bx-200,895,400,150);x.clip();bucketAt(x,bx,by+k*(hy+LH*LAND),k);x.restore();}}});}
 function C2(c,t){over(c,t,[1080,520,1.62],x=>{put(x,ds,X.p('des',t,{pose:'hang',look:'hat',eyes:[[0,'mary']],face:{smile:.5,worry:.35}}),{x:700,y:FB,m:MB});
    put(x,ma,X.p('mary',t,{pose:'smell',eyes:[[0,[.4,.6]]],head:-2.5*sm(t,19.6,20.4)+1.5*sin(t*1.6),chest:-1.5*sm(t,19.6,20.5),face:{smile:.1+.75*sm(t,20.2,20.7)}}),{x:1290,y:FB,m:MB,dir:-1});},{on:x=>bucketAt(x,900,972,MB/833)});}
 // ---------------------------------------------------------------- D: from the sink. he washes, she watches the whole thing
-function clubWall(c,t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#fdeedb';c.fillRect(0,0,1920,1080);c.fillStyle='#c9e2b2';c.fillRect(0,640,1920,440);c.strokeStyle=INK;c.lineWidth=3;c.beginPath();c.moveTo(0,640);c.lineTo(1920,640);c.stroke();
+function clubWall(c,t,all=true){c.setTransform(1,0,0,1,0,0);c.fillStyle='#fdeedb';c.fillRect(0,0,1920,1080);c.fillStyle='#c9e2b2';c.fillRect(0,640,1920,440);c.strokeStyle=INK;c.lineWidth=3;c.beginPath();c.moveTo(0,640);c.lineTo(1920,640);c.stroke();
  // sun from the window we stand at
  c.fillStyle='rgba(255,255,238,.55)';for(const x of[180,520,1250,1590]){c.beginPath();c.moveTo(x,-10);c.lineTo(x+270,-10);c.lineTo(x+150,560);c.lineTo(x-120,560);c.closePath();c.fill();}
  S3.shade(c,960,420,1200,240,.05,'120,90,60');
+ if(!all)return;
  // a shelf with the club's cups
  PO(c,'#c98644',5,()=>c.rect(700,452,520,24));PO(c,'#a8692f',4,()=>{c.moveTo(752,476);c.lineTo(784,476);c.lineTo(752,532);c.closePath();});PO(c,'#a8692f',4,()=>{c.moveTo(1168,476);c.lineTo(1136,476);c.lineTo(1168,532);c.closePath();});
  plates(c,800,440,.72,8);for(let i=0;i<4;i++){const x=905+i*72;PO(c,i%2?'#ffffff':'#e9f0f5',4,()=>{c.moveTo(x-25,396);c.lineTo(x-20,446);c.quadraticCurveTo(x,454,x+20,446);c.lineTo(x+25,396);c.closePath();});PO(c,null,6,()=>{c.moveTo(x+24,406);c.quadraticCurveTo(x+44,410,x+22,432);});}
@@ -67,7 +74,18 @@ function D(c,t){clubWall(c,t);const f=.35+.65*sm(t,21.5,22.3);lit(c,DAY,x=>{x.se
 // ---------------------------------------------------------------- E: she wipes her hands down her apron. the tap is right beside her
 const WP=T(0,[[27.80,.42,1,.9],[28.22,.34,0,.9],[28.56,.40,1,.9]]);
 function apron(c,t){const u=sm(t,27.42,27.78),dn=WP(t),o={x:930,y:958,m:kz(958)*1.02};cam(c,830,598,1.72);KW.back(c,t,{drip:true});dark(c,935,956,92,11);
-  lit(c,DAY,x=>{cam(x,830,598,1.72);const P=u<1?{pose:'hang',to:'wipe',u}:t<29.02?{pose:'wipe',to:'wipe2',u:dn}:{pose:'wipe2',to:'hang',u:sm(t,29.02,29.4)};put(x,ma,X.p('mary',t,{...P,eyes:[[0,[.35,1]],[28.95,[.8,.2]]],head:3*(1-sm(t,28.9,29.2)),chest:1.4*dn*(1-sm(t,29,29.3)),y:5*dn,face:{smile:.2}}),o);});cam(c,830,598,1.72);KW.front(c,t,{bench:false});}
+  lit(c,DAY,x=>{cam(x,830,598,1.72);const P=u<1?{pose:'hang',to:'wipe',u}:{pose:'wipe',to:'wipe2',u:dn};put(x,ma,X.p('mary',t,{...P,eyes:[[0,[.35,1]],[28.95,[.8,.2]]],head:3*(1-sm(t,28.9,29.2)),chest:1.4*dn*(1-sm(t,29,29.3)),y:5*dn,face:{smile:.2}}),o);});cam(c,830,598,1.72);KW.front(c,t,{bench:false});}
+// ---------------------------------------------------------------- E2: and the same bare fingers put the last peach on somebody's ice cream
+const {dessert,slice}=require('./dessert'),HTK=S.art('handtake').layers.all,HDN=T(0,[[29.00,.30,1,.9]]),AWAY=T(0,[[29.50,.42,1,.9]]);
+const wedge=(c,x,y,k,a)=>slice(c,x,y,0,a,k,v=>v,INK,7);
+function place(c,t){clubWall(c,t,false);
+ const X0=800,Y0=1200,DW=700,TOPY=478,h=HDN(t),aw=AWAY(t),got=t<29.42,sq=.03*Math.exp(-(t-29.34)*9)*sin(Math.max(0,t-29.34)*40)*(t>29.34?1:0);
+ dessert(c,{x:X0,y:Y0,w:DW,lw:7,spoon:false,wob:sq,shadow:'rgba(90,80,130,.22)'});
+ const wx=got?mix(X0+340,X0+8,h):X0+8,wy=got?mix(TOPY-430,TOPY,h):TOPY,a=-24-6*(1-h)-7*aw,k=.70,hx=mix(wx,X0+560,aw),hy=mix(wy,TOPY-420,aw),r=a*Math.PI/180,op=sm(t,29.40,29.50);
+ const W=(u,v)=>{const th=v<500&&u<560?-34*op*sm(u,620,380):26*op*sm(u,620,380),p=(u-250)*k,q=(v+th-520)*k;return[hx+p*Math.cos(r)-q*Math.sin(r),hy+p*Math.sin(r)+q*Math.cos(r)];};
+ const paint=()=>{for(const [col,Q]of HTK){c.fillStyle=col;c.beginPath();for(const q of Q){q.forEach((p,i)=>{const z=W(p[0],p[1]);i?c.lineTo(...z):c.moveTo(...z);});c.closePath();}c.fill('evenodd');}};
+ const cuff=()=>{const P=(L,f,w)=>{c.beginPath();L.forEach((p,i)=>{const z=W(...p);i?c.lineTo(...z):c.moveTo(...z);});if(f){c.closePath();c.fillStyle=f;c.fill();}else{c.strokeStyle=INK;c.lineWidth=w;c.lineJoin='round';c.stroke();}};P([[1532,292],[3200,250],[3200,830],[1500,784]],'#fbeedb');P([[1524,640],[3200,640],[3200,830],[1500,784]],'#e6d5b8');P([[1500,286],[1540,278],[3200,250]],null,7);P([[1486,776],[1530,792],[3200,830]],null,7);};
+ if(!got)wedge(c,wx,wy,1.85,-8);paint();cuff();if(got){wedge(c,wx,wy,1.85,-8);c.save();c.beginPath();[[150,330],[520,300],[560,330],[600,470],[470,478],[440,474],[330,492],[180,470]].forEach((p,i)=>{const z=W(...p);i?c.lineTo(...z):c.moveTo(...z);});c.closePath();c.clip();paint();c.restore();}}
 // ---------------------------------------------------------------- at the long table
 const TM=588;
 function table(c,t,CM,f,o={}){cam(c,...CM);HT.back(c,t,o);lit(c,DAY,x=>{cam(x,...CM);f(x);});cam(c,...CM);HT.table(c);if(o.on)lit(c,DAY,x=>{cam(x,...CM);o.on(x);});cam(c,...CM);HT.front(c,t,{table:false});}
@@ -108,14 +126,22 @@ function door(c,t){const CM=[850,560,1.15];cam(c,...CM);HD.back(c,t,{});dark(c,9
    chair(x,492,1000,md/833);const u=DO(t);
    put(x,ds,X.p('des',t,{pose:'hang',to:'palm',u,look:'hat',eyes:[[0,'mary'],[48.05,[.55,.95]],[48.5,'mary']],chest:2*u,face:{smile:.25*(1-sm(t,50.2,50.6)),worry:.4,brow:.3*u}}),{x:292,y:1006,m:md});});cam(c,...CM);HD.front(c,t);}
 // ---------------------------------------------------------------- K: the copper door. behind it there is a rake
-const OPEN=T(0,[[53.5,.95,1,.93]]);
+const OPEN=T(.80,[[53.28,.66,1,.93]]);
+// her arm on the door: she pulls it all the way open, then lets go
+const mw=require('./m7crew').mary();mw.g.poses.pull={...mw.g.poses.wave,back:mw.g.poses.wave.back.map(a=>a.part.length===0?{...a,S:[662,440],E:[792,588],W:[918,498]}:a)};
+// where a point of the open leaf is when the leaf stands at d (places/shed.js), and her hand flat on it, pushing it back to the wall
+const leafAt=(d,x,y)=>{const a_=d*130.9,r=a_*Math.PI/180,hx=mix(814.8,771.7,sm(a_,45,112)),v=(771.7-x)/189.5,q=1+.13*Math.max(0,v)*(sin(r)-sin(130.9*Math.PI/180)*(a_-90)/40.9);return[hx+v*288.7*Math.cos(r)*q,545+(y-545)*q];};
+const PL=t=>{const k=SH.size(962)/1.72/1000*(1/1),q0=leafAt(OPEN(t),716,566),h=[q0[0]-46,q0[1]+24],S_=[566+(662-500)*k,962-(1500-440)*k],dx=h[0]-S_[0],dy=h[1]-S_[1],l1=197*k,l2=155*k,d=Math.min(Math.hypot(dx,dy),(l1+l2)*.995),g=Math.atan2(dy,dx),b=Math.acos(cl((l1*l1+d*d-l2*l2)/(2*l1*d),-1,1)),t1=g+b,E_=[S_[0]+Math.cos(t1)*l1,S_[1]+Math.sin(t1)*l1],t2=Math.atan2(h[1]-E_[1],h[0]-E_[0]),D=180/Math.PI,u=t1*D-48.7;return{u,f:t2*D+35.5-u};};
 function shed(c,t){const CM=[905,590,1.22];cam(c,...CM);SH.back(c,t,{door:OPEN(t),behind:'rake',light:0});const sz=y=>SH.size(y)/1.72;dark(c,560,964,110,12);dark(c,1330,960,60,8);lit(c,[[[120,380,'rgba(255,170,84,.20)'],[1700,900,'rgba(50,24,70,.20)']]],x=>{cam(x,...CM);
-   put(x,mh,X.p('mary',t,{pose:t<58.6?'hang':'hang',eyes:[[0,[.9,.05]],[55.0,[.85,.1]],[56.6,'mate'],[57.4,[.85,.1]],[59.25,'mate']],head:-2*sm(t,54.6,54.9)*(1-sm(t,55.4,55.8)),face:{brow:.7*sm(t,54.45,54.65)*(1-sm(t,55.6,56.2)),worry:.3+.5*sm(t,57,57.5),smile:-.35}}),{x:566,y:962,m:sz(962)});
+   put(x,t<54.5?mw:mh,X.p('mary',t,{...(t<54.02?{pose:'pull',arm:{F:PL(t)}}:t<54.5?{pose:'pull',to:'hang',u:sm(t,54.02,54.48),arm:{F:(q=>{const w=1-sm(t,54.02,54.40);return{u:q.u*w,f:q.f*w};})(PL(t))}}:{pose:'hang'}),look:'hat',eyes:[[0,[.9,.05]],[55.0,[.85,.1]],[56.6,'mate'],[57.4,[.85,.1]],[59.25,'mate']],head:-2*sm(t,54.6,54.9)*(1-sm(t,55.4,55.8)),face:{brow:.7*sm(t,54.45,54.65)*(1-sm(t,55.6,56.2)),worry:.3+.5*sm(t,57,57.5),smile:-.35}}),{x:566,y:962,m:sz(962)});
    put(x,mate,X.p('mate',t,{pose:'hang',eyes:[[0,'mary'],[54.6,[.9,.1]],[56.0,'mary'],[60.4,[.95,.1]]],lv:{droop:.25*sm(t,55.5,56)},head:1.5*sm(t,59,59.4)}),{x:1330,y:958,m:sz(958)*1.0,dir:-1});});cam(c,...CM);SH.front(c,t,{bench:true});}
 // ---------------------------------------------------------------- L: her hand finds the right spot
-const PR=T(1,[[61.12,.35,0,.95],[62.42,.32,1,.9]]);
-function spot(c,t){const CM=[1150,500,2.05];cam(c,...CM);const on=sm(t,61.55,61.66)*(1-sm(t,62.28,62.42));SH.back(c,t,{door:0,light:on});lit(c,[[[900,480,'rgba(255,170,84,.14)'],[1700,900,'rgba(50,24,70,.22)']]],x=>{cam(x,...CM);const m=SH.size(958)/1.72,u=PR(t);
-   put(x,mate,X.p('mate',t,{pose:'door',ik:{F:press(u)},eyes:[[0,[.8,.5]],[61.7,[.9,.15]],[62.5,[-.95,.1]]],lv:{bloom:.5*on,droop:.35*sm(t,62.5,62.9)},head:-2*sm(t,62.5,62.8)}),{x:1290,y:958,m,dir:-1});});}
-const SHOTS=[A,A2,A,B,C,C2,D,apron,quiet,hers,four,lick,door,shed,spot];
+// she shuts the door, presses once: there it is, the kitchen of 1907. presses again: gone
+const PR=T(1,[[61.04,.32,.30,.95],[61.44,.14,0,.95],[61.70,.18,.34,.9],[62.16,.13,0,.95],[62.46,.34,1,.9]]),SHUT=T(.32,[[61.02,.36,0,.95]]),OLD=require('./places/old').hall();
+function spot(c,t){const CM=[1150,500,2.05],d=Math.max(0,SHUT(t));cam(c,...CM);const on=sm(t,61.56,61.62)*(1-sm(t,62.27,62.33));SH.back(c,t,{door:d,behind:'rake',rake:false,light:on});
+ if(on>0){c.save();c.beginPath();c.arc(959,378,49,0,7);c.clip();c.globalAlpha=on;c.translate(959,378);c.scale(.155,.155);c.translate(-600,-520);OLD.back(c,t,{steam:0});c.restore();c.save();c.beginPath();c.arc(959,378,49,0,7);c.clip();c.fillStyle=`rgba(255,226,150,${.26*on})`;c.fillRect(900,320,120,120);c.strokeStyle=`rgba(255,255,255,${.42*on})`;c.lineWidth=9;for(const u of[-14,8]){c.beginPath();c.moveTo(930+u,420);c.lineTo(985+u,330);c.stroke();}c.restore();c.strokeStyle=INK;c.lineWidth=3.4;c.globalAlpha=on;c.beginPath();c.arc(959,378,49,0,7);c.stroke();c.globalAlpha=1;}
+ lit(c,[[[900,480,'rgba(255,170,84,.14)'],[1700,900,'rgba(50,24,70,.22)']]],x=>{cam(x,...CM);const m=SH.size(958)/1.72,u=PR(t);
+   put(x,mate,X.p('mate',t,{pose:'door',ik:{F:press(u)},eyes:[[0,[.8,.5]],[61.62,[.95,-.35]],[62.12,[.8,.3]],[62.52,[-.95,.1]]],lv:{bloom:.6*on,droop:.40*sm(t,62.30,62.7)},head:-2.5*on-2*sm(t,62.5,62.8)}),{x:1290,y:958,m,dir:-1});});}
+const SHOTS=[A,A2,A,B,C,C2,D,apron,place,quiet,hers,four,lick,door,shed,spot];
 function frame(c,t){const f=SHOTS[shot(t)];if(f)f(c,t);else{c.setTransform(1,0,0,1,0,0);c.fillStyle='#333';c.fillRect(0,0,1920,1080);}}
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);

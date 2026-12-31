@@ -97,3 +97,45 @@ Also: the peach arrives with a cut to a closer picture, Mary's waving sleeve has
 | 27.42 jump cut | much closer on the two who talk |
 
 Open, nice to have: Des hesitates a little longer at the start; soft phone taps; Jayden's chin up at the end.
+
+## Scene 2, first version (commit 6b925507): 7.5, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 14.54 Des's forearms fold into triangles when he lifts the bucket | he lifts it only as high as the bench needs |
+| 16.2 to 19.5 Mary's hand waits empty beside the bucket, then a peach is in the other one | she takes one out, looks at it, gives it to her other hand and smells it |
+| 40.4 Kevin's spoon disappears | he lays it in the bowl before he holds up two fingers, and it stays there |
+| 53.6 the copper door opens by itself | Mary pushes it open, then lets her arm down |
+| 61.0 open door is shut; is Mate switching it on or off? | she shuts it, presses: the kitchen of 1907 shines in the porthole; presses again: gone |
+
+Also: after the apron a close-up of 1 second, her bare fingers put a peach slice on the ice cream (29.0). The apron alone could be read as tidying up.
+
+## Scene 5, second version (commit 6b925507): 7, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 9.25 the closed notebook squashes and grows | lies still after the bounce; the open one is just as fat |
+| 16.7 to 27.5 Jayden sinks and slides along the board, legs vanish | feet stay where they are, he bends at the hips and reaches down with the arm (`bend` in sM5.js) |
+| 29.1 to 31.7 too quick, he hides the note | one second more, he steps back and the whole result stands there |
+
+Also: half a second more after "And you." (he lets his head and the chalk sink). The scene is 1.6 s longer now: 56.8 s.
+
+## Scene 1, first version (commit 4cf48dd9): 8.1, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 17.25 Mary seems to scold the sick girl with the spoon | the spoon goes up, to where the stairs go: back to bed |
+
+Also: Mary no longer stands in the bottom stair.
+
+## Scene 11, second version (commit 4cf48dd9): 7.2, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 20.96 the medicine is gone, 25.63 it is back | Jayden keeps it in his lowered hand and holds it out again at 29.9 |
+| 20.96 he and his mother slide past each other | she is already on her way at the cut, a short step with weight |
+| 35.75 the maid is lowered down the stairs like a drawing | tread by tread: a foot ahead (with stocking), the weight, the other foot |
+| 52.33 Soper only slides back | he leans back hard, book up like a shield, mouth open, four hasty steps |
+
+## Scene 13, second version (commit 4cf48dd9): 8.4, FIX
+| Must-fix | What was done (31 Dec) |
+|---|---|
+| 2.63 the nurse's arm is a pole across the picture | an elbow, and the upper arm comes from above |
+
+It understood the scene without help: "If the intended revelation is that Mary never took Jayden's medicine, that comes through beautifully."

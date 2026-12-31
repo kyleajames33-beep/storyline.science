@@ -68,14 +68,17 @@ function clothShot(c,t){stair(c,t);const u=TURN(t),r=REACH(t),lift=AWAY(t),G={x:
 // ---------------------------------------------------------------- E: up to bed. the cupboard behind them is only a cupboard
 const HM=[1152,628,1.25],hz=y=>HK.size(y)/1.72,WINTER=[[[80,200,'rgba(150,190,240,.13)'],[1700,900,'rgba(60,30,50,.15)']]];
 const WAG=T(4,[[17.3,.3,-8],[17.62,.22,-1],[17.85,.25,-9],[18.6,.3,-4]]);
-function upstairs(c,t){const CM=HM;cam(c,...CM);HK.back(c,t,{});dark(c,1330,1048,140,14);
+// back to bed: the spoon goes up, over her head, to where the stairs go
+const UPST=T(0,[[17.36,.40,1,.93],[18.72,.45,.8,.95]]);
+mp.g.poses.point.back[0].lim={u:[-34,8],f:[-26,16]};
+function upstairs(c,t){const CM=HM;cam(c,...CM);HK.back(c,t,{});dark(c,1304,1048,140,14);
  lit(c,WINTER,x=>{cam(x,...CM);dark(x,1722,786,96,10,.3);const k=430/1440*1.02;gi.draw(x,X.p('girl',t,{pose:'sit',look:'down',cloth:{turn:1},eyes:[[0,'mary'],[17.75,'up'],[18.7,'mary']],head:-5*sm(t,17.75,17.95)*(1-sm(t,18.7,18.9)),face:{worry:.4,smile:-.15,lid:.12}}),q=>[1740+(q[0]-530)*k,800+(q[1]-1505)*k],k);
-  put(x,mp,X.p('mary',t,{pose:'point',eyes:[[0,'girl'],[17.6,'up'],[18.1,'girl']],arm:{F:{f:WAG(t),u:-6}},head:-2*sm(t,17.55,17.7)*(1-sm(t,18.1,18.3)),face:{smile:.35,brow:.4,worry:.55}}),{x:1298,y:1046,m:hz(1040)*.93});});
+  put(x,mp,X.p('mary',t,{pose:'point',eyes:[[0,'girl'],[17.42,'up'],[18.25,'girl']],arm:{F:{f:.8*WAG(t)-4*UPST(t),u:-6-24*UPST(t)}},head:-2*sm(t,17.55,17.7)*(1-sm(t,18.1,18.3)),face:{smile:.35,brow:.4,worry:.55}}),{x:1272,y:1046,m:hz(1040)*.93});});
  cam(c,...CM);HK.front(c,t,{table:true});}
 // ---------------------------------------------------------------- F, G: where the cupboard was
 const desIn=(x,t,o={})=>{const d=t<21?0:0;put(x,ds,X.p('des',t,{pose:'hathold',look:'bare',hold:{a:2.5*sin(t*1.3),x:3*sin(t*2.1),y:0},eyes:[[0,'mary'],[20.9,[-.8,-.1]],[21.8,[.2,-.8]],[22.7,'mary'],[25.0,[.55,.95]],[25.9,'mary'],[26.9,[.55,.95]],[27.6,'mary']],face:{worry:.5,smile:.35,brow:.3*sm(t,27.7,27.9)*(1-sm(t,29,29.2))},...o}),{x:1026,y:838,m:hz(842)*.9});void d;};
-const maryAt=(x,t,p={})=>put(x,ma,X.p('mary',t,{pose:'hips',eyes:[[0,'des'],[22.0,[.9,.6]],[22.8,'des'],[25.1,[.9,.5]],[26.0,'des']],face:{smile:-.25+.2*sm(t,28.4,28.8),brow:.35+.45*sm(t,28.55,28.8),worry:-.15},...p}),{x:1372,y:1000,m:hz(1000)*.97,dir:-1});
-function doorShot(CM){return(c,t)=>{cam(c,...CM);HK.back(c,t,{door:true,out:x=>desIn(x,t)});dark(c,1378,1002,120,13);lit(c,WINTER,x=>{cam(x,...CM);maryAt(x,t);});cam(c,...CM);HK.front(c,t,{table:true});};}
+const maryAt=(x,t,p={})=>put(x,ma,X.p('mary',t,{pose:'hips',eyes:[[0,'des'],[22.0,[.9,.6]],[22.8,'des'],[25.1,[.9,.5]],[26.0,'des']],face:{smile:-.25+.2*sm(t,28.4,28.8),brow:.35+.45*sm(t,28.55,28.8),worry:-.15},...p}),{x:1346,y:1000,m:hz(1000)*.97,dir:-1});
+function doorShot(CM){return(c,t)=>{cam(c,...CM);HK.back(c,t,{door:true,out:x=>desIn(x,t)});dark(c,1352,1002,120,13);lit(c,WINTER,x=>{cam(x,...CM);maryAt(x,t);});cam(c,...CM);HK.front(c,t,{table:true});};}
 const doorA=doorShot([960,540,1]),doorB=doorShot([1200,560,1.86]);
 // ---------------------------------------------------------------- H: the title, over the bowl
 require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/im-fell-double-pica.ttf','Fell');

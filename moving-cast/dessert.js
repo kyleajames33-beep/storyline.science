@@ -38,5 +38,5 @@ function dessert(c,o,tint=v=>v){const k=o.w/380,L=(o.lw||4.6)/k,I=tint(INK),wb=o
  const rim=()=>{c.beginPath();c.ellipse(0,-250,190,34,0,.02,PI-.02);};
  wall();c.strokeStyle=I;c.lineWidth=L;c.stroke();rim();c.strokeStyle='rgba(255,255,255,.92)';c.lineWidth=L*2.1;c.stroke();for(const [d,w]of[[-L*1.05,.55],[L*1.05,.8]]){c.save();c.translate(0,d);rim();c.strokeStyle=I;c.lineWidth=L*w;c.stroke();c.restore();}
  c.restore();}
-module.exports={dessert,spoon,spoonAt};
+module.exports={dessert,spoon,spoonAt,slice};
 if(require.main===module){const K=require('./core'),cv=K.createCanvas(1700,900),c=cv.getContext('2d');c.fillStyle='#e8a94e';c.fillRect(0,0,1700,900);c.fillStyle='#fdc650';c.fillRect(0,560,1700,340);dessert(c,{x:470,y:800,w:520,lw:6.5});dessert(c,{x:1050,y:760,w:300,lw:4.6,wob:1});dessert(c,{x:1400,y:760,w:150,lw:3.4,spoon:false});spoon(c,{x:1560,y:560,k:1,a:-60,food:true,lw:4.6});K.fs.writeFileSync(process.argv[2]||'/tmp/scene3/dessert.jpg',cv.toBuffer('image/jpeg',92));}

@@ -55,8 +55,8 @@ function mum(c,t){const u=sm(t,18.05,18.6)-sm(t,19.7,20.3);shed(c,t,[1036,520,1.
 // she does
 const PL=T(0,[[21.18,.7,1,.95]]);
 function please(c,t){const u=PL(t);shed(c,t,[902,500,1.92],x=>{
-  const go=sm(t,20.98,21.5),bob=9*Math.abs(sin(go*Math.PI*2));put(x,jay,X.p('jay',t,{pose:'wrap',face:{worry:.95,smile:-.3},eyes:[[0,'moala'],[21.7,'mary']]}),pl(mix(1052,1236,sm(t,20.94,21.44)),mix(938,924,go),-1,{k:.95}));
-  put(x,mo,X.p('moala',t,{pose:'hang',to:'plead',u,eyes:[[0,'mary']],face:{worry:1.15,smile:-.35,brow:.15},chest:1.6*u,head:1.5*u,y:-bob,arm:{F:{f:2.5*sin(t*1.7)*u}}}),pl(mix(1254,1068,go),mix(930,946,go),-1));
+  const go=.55+.45*sm(t,20.98,21.36),bob=9*Math.abs(sin(go*Math.PI*2));put(x,jay,X.p('jay',t,{pose:'wrap',tin:true,face:{worry:.95,smile:-.3},eyes:[[0,'moala'],[21.7,'mary']]}),pl(mix(1052,1236,.62+.38*sm(t,20.98,21.24)),mix(938,924,go),-1,{k:.95}));
+  put(x,mo,X.p('moala',t,{pose:'hang',to:'plead',u,eyes:[[0,'mary']],face:{worry:1.15,smile:-.35,brow:.15},chest:1.6*u+4.5*(1-sm(t,21.08,21.42)),head:1.5*u,y:-bob,arm:{F:{f:2.5*sin(t*1.7)*u}}}),pl(mix(1254,1068,go),mix(930,946,go),-1));
   put(x,mb,X.p('mary',t,{pose:'bag',eyes:[[0,'moala'],[23.75,[.55,.6]],[24.45,'moala']],face:{worry:.8-1.0*sm(t,24.2,24.6),brow:-.12*sm(t,24.2,24.6),smile:-.45+.15*sm(t,24.2,24.6)},head:2.2*sm(t,23.6,24.1)-3.6*sm(t,24.3,24.65),chest:-1*sm(t,24.3,24.8)}),MB);},{sh:[[690,943,80],[1074,943,80]]});}
 // ---------------------------------------------------------------- halfway through the door. she stops
 const TC=[1300,520,1.72],GO=T(0,[[25.3,1.35,1,.98]]);
@@ -67,7 +67,7 @@ function through(c,t){const go=GO(t),q={x:996,y:893,m:m(893),dir:-1},st=(1-go)*4
    put(x,mate,mateP(t,{eyes:[[0,'mary'],[29.35,'moala']]}),pl(1800,922,-1));
    put(x,des,X.p('des',t,{pose:'dbag',look:'hat',eyes:[[0,'mary'],[29.3,'moala'],[30.05,'mary']],hold:{x:0,y:-96*bag,a:4*sin(bag*Math.PI)},face:{worry:.8,smile:-.1,brow:.5*sm(t,29.35,29.55)*(1-sm(t,30,30.3))},hy:0}),pl(1630,936,-1));
    put(x,mo,X.p('moala',t,{pose:'hang',eyes:[[0,'mary'],[29.62,'des']],face:{worry:.85,smile:-.25,lid:.2*(sm(t,28.95,29.05)-sm(t,29.15,29.25))},head:3*sm(t,28.9,29.1)-3*sm(t,29.2,29.45)}),pl(1454,930,-1));
-   put(x,jay,X.p('jay',t,{pose:'box',arm:{N:{x:-20+20*sm(t,30,30.4),y:40-40*sm(t,30,30.4)}},eyes:[[0,'mary'],[29.35,'moala'],[30.1,'mary']],face:{worry:.9,smile:-.3}}),pl(1288,940,-1,{k:.95}));},
+   put(x,jay,X.p('jay',t,{...(t<29.92?{pose:'wrap',tin:true}:{pose:'wrap',to:'box',tin:true,u:sm(t,29.92,30.34)}),eyes:[[0,'mary'],[29.35,'moala'],[29.95,'mary']],face:{worry:.9,smile:-.3}}),pl(1288,940,-1,{k:.95}));},
   {sh:[[1294,937,62],[1460,927,78],[1636,933,82],[1806,919,52]],out:x=>lit(x,LS,y=>{cam(y,...TC);put(y,ml,P,q);})});
   // what is still on our side of the copper ring: the arm with the bag, the foot she leaves behind
   lit(c,LS,x=>{x.save();cam(x,...TC);x.beginPath();x.rect(q.x+36,150,400,900);x.clip();put(x,ml,P,q);x.restore();});}
@@ -84,16 +84,17 @@ function tuck(c,t){shed(c,t,[1100,480,2.02],x=>{put(x,des,X.p('des',t,{pose:'dba
   put(x,tk,X.p('mary',t,{pose:'tuck',tug:{x:7*a,y:-7*a},eyes:[[0,[.5,.85]],[34.0,[.75,.35]]],face:{worry:.4,smile:.25},jay:{head:-2*sm(t,34.1,34.4),face:{gaze:[-.55,-.35],worry:.9,smile:-.15,lid:X.p('jay',t).face.lid}}}),pl(900,948,1,{mu:738}));});}
 // ---------------------------------------------------------------- 1907. the kitchen on the other side
 const MK=(y=962)=>({x:632,y,m:408}),CHR=[902,1046,432];
-function hall(c,t,CM,P,o={}){cam(c,...CM);HK.back(c,t,{door:true,steam:.6,...o});if(o.fork!==false)forkStove(c);if(o.patch){c.fillStyle=HK.A.tint('#f3ddbe');c.fillRect(1206,132,36,352);}if(o.behind){lit(c,LH,x=>{cam(x,...CM);o.behind(x);});if(o.rail)HK.rail(c);}cam(c,...CM);
+function hall(c,t,CM,P,o={}){cam(c,...CM);HK.back(c,t,{door:true,steam:.6,...o});if(o.fork!==false)forkStove(c);if(o.patch){c.fillStyle=HK.A.tint('#f3ddbe');c.fillRect(1206,132,45,352);}if(o.behind){lit(c,LH,x=>{cam(x,...CM);o.behind(x);});if(o.rail)HK.rail(c);}cam(c,...CM);
   shade(c,CHR[0]+12,CHR[1]-4,88,12,.2);for(const s of o.sh||[])shade(c,...s);const mid=o.mid;if(mid)lit(c,LH,x=>{cam(x,...CM);mid(x);});cam(c,...CM);X11.chair(c,...CHR,HK.A.tint);
   lit(c,LH,x=>{cam(x,...CM);P(x);});cam(c,...CM);X11.table(c,HK.A.tint);HK.front(c,t,{table:false});}
 // the carving fork lies on the stove, its handle over the edge
 function forkStove(c){const t=HK.A.tint;c.save();c.translate(420,624);c.rotate(-4*Math.PI/180);const g=(P,f)=>{c.beginPath();P.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fillStyle=t(f);c.fill();c.strokeStyle='#1a1512';c.lineWidth=2.4;c.lineJoin='round';c.stroke();};
   g([[24,-3],[62,-4],[72,-9],[122,-6],[122,-4],[76,-3],[76,1],[122,2],[122,4],[72,6],[62,2],[24,2]],'#c4c4c6');g([[-30,-7],[-24,-9],[26,-5],[26,4],[-24,8],[-30,6]],'#6b3f1f');c.restore();}
 const STEP=T(0,[[35.55,1.0,1,.97],[36.95,1.05,2,.97]]),TR=[[1742,704,338],[1722,794,350],[1704,890,362]];
-function maidOn(x,t){const u=STEP(t),i=Math.min(1,Math.floor(u)),f=cl(u-i),a=TR[i],b=TR[i+1],e=q=>q,X0=mix(a[0],b[0],e(f)),Y0=mix(a[1],b[1],e(f)),M0=mix(a[2],b[2],e(f)),k=M0/832,mv=f>.001&&f<.999&&u<1.999;
-  // the foot in front goes down with her, the other one stays on its step and comes after, under the skirt
-  const late=cl((f-.45)/.55),yB=mix(a[1],b[1],late*late*(3-2*late)),up=mv?Math.min(0,(yB-Y0)/k):0,p=X.p('maid',t,{pose:'carry',cloth:{},t,tears:.9*sm(t,37.4,38.6),step:{bootN:[0,mv?-22*sin(f*Math.PI):0,0],bootF:[0,up,0]},eyes:[[0,[.5,.9]],[37.75,'mary'],[41.6,[.55,.75]]],face:{worry:.7,smile:-.5},head:2*(1-sm(t,37.7,38.1)),arm:{N:{y:3*sin(f*Math.PI)}},chest:-1*sin(f*Math.PI)});
+// one tread after the other: a foot goes ahead, she lets herself down onto it, the other one follows
+function maidOn(x,t){const i=t<36.98?0:1,f=cl((t-[35.80,36.98][i])/.90),a=TR[i],b=TR[i+1],L=sm(f,0,.46),B=sm(f,.14,.62),R=sm(f,.56,1),dip=7*sin(cl((f-.46)/.44)*Math.PI),side=(i?-1:1)*5*sin(f*Math.PI);
+  const X0=mix(a[0],b[0],B)+side,Y0=mix(a[1],b[1],B)+dip,M0=mix(a[2],b[2],B),k=M0/832,ft=(u,h)=>[(mix(a[0],b[0],u)-X0)/k,(mix(a[1],b[1],u)-Y0)/k-h*sin(u*Math.PI),0],n=ft(L,20),r=ft(R,16),one=i?'bootF':'bootN',two=i?'bootN':'bootF';
+  const p=X.p('maid',t,{pose:'carry',cloth:{},t,tears:.9*sm(t,37.4,38.6),step:{[one]:n,[two]:r},eyes:[[0,[.5,.9]],[38.0,'mary'],[41.6,[.55,.75]]],face:{worry:.7,smile:-.5},head:2*(1-sm(t,37.9,38.3))+1.6*sin(cl((f-.5)/.4)*Math.PI),arm:{N:{y:7*sin(cl((f-.52)/.42)*Math.PI)}},chest:(i?1:-1)*1.6*sin(f*Math.PI)});
   put(x,md,p,{x:X0,y:Y0,m:M0,mu:832});}
 // she is through; one foot is still in Gumbowie. legs behind and in front of the copper ring
 const MOA={x:1090,y:893,m:352};
@@ -125,10 +126,13 @@ function fork(c,t){in07(()=>{const a=R1(t),o=OUT(t),v=R3(t),k=1-sm(v,0,.62),w=.6
   {patch:true,fork:t<CLOSE,mid:x=>put(x,mo,X.p('moala',t,{pose:'hang',eyes:[[0,'mary'],[51.8,[.75,.7]],[53.0,'mary']],face:{worry:1.2,smile:-.5,brow:.5*sm(t,52.4,52.7)}}),{x:1040,y:893,m:352,dir:-1})});});}
 // the fork comes up. he goes back, Doctor Moala goes back through the door
 const UPF=T(0,[[52.34,.62,1,.95]]),LUNGE=T(0,[[52.98,.34,1,.9]]);
+const SHIELD=T(0,[[53.0,.26,1,.9]]),LEANB=T(0,[[53.0,.24,11,.72],[53.5,.4,6,.95]]);
 function threat(c,t){in07(()=>{const v=UPF(t),k=1-sm(v,0,.62),g=LUNGE(t),bk=T(0,[[53.02,.42,1,.95]])(t),CM=[905,520,1.52],r=sm(t,53.12,53.62),bob=10*Math.abs(sin(r*Math.PI*2));
   const pm=X.p('moala',t,{pose:'hang',eyes:[[0,'soper'],[52.6,'mary']],y:-bob,chest:-3*sm(t,52.95,53.15),face:{worry:1.3,smile:-.5,brow:.8*sm(t,52.7,52.85),open:.22*sm(t,52.98,53.1)}}),MO={x:mix(1092,1052,r),y:mix(908,868,r),m:mix(356,338,r)},inn=r>.35;
   hall(c,t,CM,x=>{put(x,mf,X.p('mary',t,{pose:'down',to:'fork',u:cl(v),arm:{N:{u:29*k-20*g,f:3*k+22*g,h:30*k+10*g}},eyes:[[0,'soper']],face:{worry:-.3,brow:-.2,smile:-.45},chest:2-3*v+7*g,x:62*g}),{x:632,y:962,m:408,mu:862,mid:600});
-   put(x,so,X.p('soper',t,{pose:'read',eyes:[[0,'mary']],chest:7*bk,head:3*bk,x:88*bk,y:-10*Math.abs(sin(bk*Math.PI)),face:{brow:.1+1.1*sm(t,52.72,52.9),worry:.1+1.1*sm(t,52.72,52.95),smile:-.5*bk,open:.5*sm(t,53.0,53.12)}}),SO);},
+   const sh=SHIELD(t),ln=LEANB(t),ks=SO.m/828,s1=sm(t,53.14,53.34),s2=sm(t,53.32,53.52),s3=sm(t,53.52,53.70),s4=sm(t,53.68,53.86),bx=105*(s1+s2)/2+95*(s3+s4)/2,fB=105*s1+95*s3,fA=105*s2+95*s4,up=(a,b)=>-34*sin(cl((t-a)/(b-a))*Math.PI);
+   x.save();x.translate(SO.x+bx*ks,SO.y);x.rotate(ln*Math.PI/180);x.translate(-SO.x-bx*ks,-SO.y);
+   put(x,so,X.p('soper',t,{pose:'read',eyes:[[0,'mary']],chest:2*sh,head:-ln*.45,x:bx,y:-7*Math.abs(sin((t-53.14)*Math.PI*5.2))*sm(t,53.14,53.2)*(1-sm(t,53.82,53.9)),step:{A:[fA-bx,up(53.32,53.52)+up(53.68,53.86),0],B:[fB-bx,up(53.14,53.34)+up(53.52,53.70),0]},arm:{N:{x:10*sh,y:-190*sh},F:{x:10*sh,y:-190*sh,h:-22*sh}},face:{brow:.1+1.3*sm(t,52.72,52.9),worry:.1+1.3*sm(t,52.72,52.95),smile:-.5*sh,open:.62*sm(t,52.98,53.08)}}),SO);x.restore();},
   {patch:true,fork:false,out:x=>{if(inn)lit(x,LH,y=>{cam(y,...CM);put(y,mo,pm,MO);});},mid:x=>{if(!inn)put(x,mo,pm,MO);},sh:[[1296,1008,104,14]]});});}
 // ---------------------------------------------------------------- the copper door swings shut
 const SHUT=T(.62,[[53.93,.34,0,.98]]),FT=t=>.5+.5*sin(t);void FT;

@@ -22,9 +22,18 @@ function close(c,t){const u=IN_(t),TOP=[[142,355],[612,355],[612,897],[142,897]]
  const pull=PULL(t),got=t>=4.42,bx=296+92*pull+(got?2:0),by=752-34*pull,ba=-5+4*pull,E_=[bx+94,by-10];      // E_: the edge of the box she takes hold of
  const k=.36,wob=8*sin(t*2.2)*(1-u),X=mix(1060,E_[0]-6,u),Y=mix(600,E_[1]+8,u)+wob,a=mix(-12,-7,u)+2*pull,sq=sm(t,4.24,4.42);
  const W0=at(X,Y,k,330,505,a),W=(u_,v)=>{const th=v<500&&u_<560?1:0,f=sm(u_,620,380);return W0(u_,v+(th?26*sq*f:-10*sq*f));},TN=S.tinter([.99,.965,.92]);
- draw(c,HTK,W,TN);
+ c.save();c.beginPath();[[-300,-200],[1030,-200],[1030,1300],[-300,1300]].map(p=>W0(...p)).forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.clip();draw(c,HTK,W,TN);c.restore();
  // her white sleeve goes on out of the picture
- {const Q=(P,f)=>{c.beginPath();P.map(p=>W0(...p)).forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));if(f){c.closePath();c.fillStyle=f;c.fill();}else{c.strokeStyle=INK;c.lineWidth=11*k;c.lineCap='round';c.lineJoin='round';c.stroke();}},top=[[1010,330],[1500,300],[5200,150]],bot=[[1010,800],[1500,850],[5200,1010]];Q([...top,...bot.slice().reverse()],'#f6ecdc');Q([[1010,800],[1500,880],[5200,1010],[5200,760],[1500,680],[1010,660]],'#dccdb9');Q(top);Q(bot);Q([[1010,330],[985,560],[1010,800]]);}
+ // her white sleeve: forearm to the elbow, then up to a shoulder above the picture. nearer = bigger
+ {const E0=W0(2060,560),AN=(a-61)*Math.PI/180,dx=Math.cos(AN),dy=Math.sin(AN),nx=-dy,ny=dx,Qs=(P,f,w)=>{c.beginPath();P.forEach((p,i)=>i?(p.length===4?c.quadraticCurveTo(...p):c.lineTo(...p)):c.moveTo(...p));if(f){c.closePath();c.fillStyle=f;c.fill();}else{c.strokeStyle=INK;c.lineWidth=w||11*k;c.lineCap='round';c.lineJoin='round';c.stroke();}},
+  at_=(l,s)=>[E0[0]+dx*l+nx*s,E0[1]+dy*l+ny*s],w1=104,w2=128,T1=W0(1010,330),T2=W0(1500,308),B1=W0(1010,800),B2=W0(1500,858),B3=W0(2010,884),up=[at_(1040,-w2),at_(1040,w2)],inn=at_(118,-w1),out_=at_(-86,w1*.62),
+  L=[T1,T2,inn,up[0]],R_=[B1,B2,B3,[...at_(-118,w1*.30),...at_(10,w1*1.02)],up[1]];
+  // the shoulder goes up behind the forearm's end
+  Qs([T1,T2,inn,up[0],up[1],[...at_(360,w2*1.02),...at_(10,w1*1.02)],[...at_(-118,w1*.30),...B3],B2,B1],'#f6ecdc');
+  Qs([B1,B2,B3,[...at_(-118,w1*.30),...at_(10,w1*1.02)],up[1],at_(1040,w2*.45),at_(60,w1*.42),W0(1960,740),W0(1500,700),W0(1010,660)],'#dccdb9');
+  Qs(L,null);Qs(R_,null);Qs([W0(1010,330),W0(985,560),W0(1010,800)],null);
+  // folds in the bend of the arm
+  Qs([inn,[...at_(66,-w1*.45),...at_(40,-w1*.05)]],null,8*k);Qs([at_(150,-w1*.98),[...at_(96,-w1*.30),...at_(92,w1*.22)]],null,7*k);void out_;}
  const dk=1-.0*pull,lt=mix(0,1,pull);pbox(c,{x:bx,y:by,w:200,a:ba,flip:0,old:1},S.tinter([mix(.36,.66,lt),mix(.36,.65,lt),mix(.40,.66,lt)]));void dk;
  if(u>.8){c.save();c.beginPath();[[150,330],[520,300],[560,330],[600,470],[470,478],[440,474],[330,492],[180,470]].map(p=>W(...p)).forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.clip();draw(c,HTK,W,TN);c.restore();}
  // inside it is dark: the further in, the darker

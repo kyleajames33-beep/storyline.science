@@ -82,7 +82,7 @@ function pA(c,t){const u=t<26?0:cl(LOW(t)),li=1-sm(u,.25,.8),loc=sm(t,21.0,21.4)
 // ---------------------------------------------------------------- where, and when
 const low=(t,x={})=>sit(Math.max(t,27.4),x),lowP=(t,x={})=>{const p=X.p('jay',t,{pose:'phone',look:'tired',sway:.2*sin(t*.8),phone:{x:-10,y:132},arm:{F:{x:-14,y:96}},...x});return p;};void low;
 function qA(c,t){const ny=sm(t,30.8,31.0),o7=sm(t,33.3,33.6);four(c,t,{
-  des:D(t,{eyes:[[0,[.55,.6]],[27.75,'moala'],[29.6,[.9,-.1]],[30.55,[.5,.75]],[31.55,'moala'],[32.45,[.85,-.25]],[33.3,[.45,.8]],[34.35,'moala']],head:mv([27.7,.3,-4],[29.5,.4,1],[30.6,.3,4],[31.6,.4,0],[32.5,.35,-3],[33.3,.4,6])(t),chest:1.2*o7,face:{worry:1,smile:-.3-.2*o7,brow:.35*pl(t,27.6,28.6)+.25*pl(t,32.35,33.2)}}),
+  des:D(t,{eyes:[[0,[.55,.6]],[27.75,'moala'],[29.6,[.9,-.1]],[30.55,[.5,.75]],[31.55,'moala'],[32.45,[.85,-.25]],[33.3,[.45,.8]],[34.35,'moala']],head:mv([27.7,.3,-4],[29.5,.4,1],[30.6,.3,4],[31.6,.4,0],[32.5,.35,-3],[33.3,.4,6])(t),chest:1.2*o7+2.6*pl(t,29.5,31.3,.35),y:5*pl(t,29.5,31.3,.35),face:{worry:1,smile:-.3-.2*o7,brow:.35*pl(t,27.6,28.6)+.25*pl(t,32.35,33.2)}}),
   mo:M(t,{eyes:[[0,'des']],head:mv([27.45,.3,-3],[28.4,.4,1],[30.3,.35,-1],[31.9,.25,3],[33.0,.4,0],[34.0,.4,-3])(t),arm:{F:{u:3-3*pl(t,28.3,30.4),f:36-12*pl(t,28.3,30.4)}},face:{worry:.35,brow:.2*pl(t,28.3,30.6)+.3*pl(t,31.0,33.0)+.35*sm(t,33.9,34.2),smile:-.15}}),
   mate:A(t,{eyes:[[0,'des'],[28.1,'moala'],[30.95,'des'],[32.3,'moala'],[33.5,'des']],lv:{droop:.8}})},
   {over:c=>{sh(c,JX+64,1030,170,17);},cam:[692,716,2.62],before:{des:x=>put(x,jp,lowP(t,{eyes:[[0,[.35,.9]],[27.9,[.9,-.1]],[30.95,[1,-.1]],[32.35,[.85,-.1]],[33.6,[1,-.1]]],head:mv([27.9,.35,-3],[33.6,.4,-1])(t),face:{worry:.8,smile:-.3,brow:.2*sm(t,33.7,34)}}),sitAt(JX+52))}});}
@@ -98,7 +98,7 @@ function qC(c,t){const ask=sm(t,38.7,39.1);four(c,t,{
   mo:M(t,{eyes:[[0,'jay'],[40.15,[.55,.35]],[40.55,'jay']],arm:{F:{u:3,f:40}},head:mv([38.0,.35,2.5],[39.2,.4,0],[40.2,.4,3])(t),face:{worry:.6+.3*ask,smile:-.1+.3*sm(t,40.1,40.6),brow:.25*ask*(1-sm(t,40.2,40.6))}}),
   mate:A(t,{eyes:[[0,'jay'],[39.6,'moala']],lv:{droop:.7-.6*sm(t,39.3,40.2),bloom:.35*sm(t,39.6,40.4)}})},
   {over:c=>{sh(c,JX+8,1030,170,17);},cam:[946,757,1.86],at:{mo:{dir:1,x:812},des:{x:640},mate:{x:1428}},
-   before:{des:x=>put(x,jp,lowP(t,{look:'awake',eyes:[[0,[.4,.85]],[37.75,[.85,-.1]]],head:mv([37.7,.35,-4],[38.9,.35,-1],[39.6,.35,-3.5])(t),chest:-1.5*ask,face:{worry:.9,smile:-.15,brow:.3*ask}}),sitAt(JX))}});}
+   before:{des:x=>put(x,jp,lowP(t,{look:'awake',eyes:[[0,[.4,.85]],[37.75,[.85,-.1]]],head:mv([37.7,.40,-7],[38.9,.35,-5],[39.6,.35,-8])(t),hy:-7*sm(t,37.7,38.1),chest:-2*ask,face:{worry:.9,smile:-.15,brow:.3*ask}}),sitAt(JX))}});}
 const SH=[wA,wB,tA,tB,screen,pA,qA,qB,qC];
 function frame(c,t){SH[shot(t)](c,t);}
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);
