@@ -13,11 +13,11 @@ const S=require('../set3'),{Art3,sm,cl,mix,sin,cos,poly,line}=S,{GlobalFonts}=re
 const WHITE='#f7f6f0',chalk=(c,P,w)=>{line(c,P,'rgba(247,246,240,.95)',w);};
 // two trees in one layer: the one the point is nearer to moves it
 class Two extends Art3{constructor(n,tr){super(n);this.tr=tr;const L=this.Y.layers,a=[],b=[];for(const [col,Q]of L.crown){const m=(tr[0].x+tr[1].x)/2,l=Q.filter(q=>q[0][0]<m),r=Q.filter(q=>q[0][0]>=m);if(l.length)a.push([col,l]);if(r.length)b.push([col,r]);}L.crownA=a;L.crownB=b;}
-  view(c,t,H,sky,clouds){S.inside(c,H,x=>{const Y=this.Y.sky;x.fillStyle=Y[Y.length-1][1];x.fillRect(sky[0],sky[1]-20,sky[2]-sky[0],sky[3]-sky[1]+190);S.sky(x,this.Y.sky,sky);S.clouds(x,t,clouds,sky[0],sky[2],'#f4fbff');this.still(x,'view');if(this.Y.layers.crownA.length)this.leaves(x,'crownA',t,this.tr[0]);if(this.Y.layers.crownB.length)this.leaves(x,'crownB',t+2.2,this.tr[1]);this.still(x,'wood');});}}
+  view(c,t,H,sky,clouds){S.inside(c,H,x=>{const Y=this.Y.sky;x.fillStyle=Y[Y.length-1][1];x.fillRect(sky[0],sky[1]-20,sky[2]-sky[0],sky[3]-sky[1]+190);S.sky(x,this.Y.sky,sky);S.clouds(x,t,clouds,sky[0],sky[2],'#f4fbff');this.still(x,'view');if(this.Y.layers.crownA.length)this.leaves(x,'crownA',t,this.tr[0]);if(this.Y.layers.crownB.length)this.leaves(x,'crownB',t+2.2,this.tr[1]);this.still(x,'wood');},3);}}
 const FAN=(c,t,x,y,r,sq,w,k,top,ph=0)=>{S.fan(c,t+ph,{x,y,r,sq,w,v:1.05,col:'#c07c44',dk:'#a5672f',lw:4});S.hub(c,x,y-2*k,k,top);};
 class Hall{constructor(){this.A=new Two('clubhall',[{x:190,y:400,r:300,k:.42},{x:950,y:400,r:300,k:.42}]);}
   size(y){return 333+(y-690)*.78;}
-  back(c,t,o={}){const A=this.A,Y=A.Y;A.view(c,t,Y.holes,[100,220,1020,352],[[260,262,120,2.2],[470,300,86,1.6],[760,286,120,2.0]]);if(o.inside!==false)S.inside(c,Y.doorhole,x=>{A.still(x,'inside');if(o.out)o.out(x);});else S.inside(c,Y.doorhole,x=>A.still(x,'inside'));A.still(c,'room');if(o.line!==false)chalk(c,[[1343.5,292],[1343.5,500]],4.5);
+  back(c,t,o={}){const A=this.A,Y=A.Y;A.view(c,t,Y.holes,[100,220,1020,352],[[260,262,120,2.2],[470,300,86,1.6],[760,286,120,2.0]]);S.inside(c,Y.doorhole,x=>{A.still(x,'inside');if(o.out)o.out(x);},3);A.still(c,'room');if(o.line!==false)chalk(c,[[1343.5,292],[1343.5,500]],4.5);
     FAN(c,t,461,46,160,.24,26,.93,0);FAN(c,t,1463,181,109,.22,17,.62,132,1.7);A.flags(c,'flags',Y.flags,t);}
   tabL(c){this.A.put(c,'tabL');}tabR(c){this.A.put(c,'tabR');}tabF(c){this.A.put(c,'tabF');}
   front(c,t,o={}){for(const k of['tabL','tabR','tabF'])if(o[k]!==false)this.A.put(c,k);S.motes(c,t,{n:14,x0:120,x1:1500,y0:230,y1:800,a:.32});}}
@@ -28,19 +28,19 @@ class Table{constructor(){this.A=new Two('clubhallc',[{x:250,y:330,r:330,k:.62},
   front(c,t,o={}){if(o.table!==false)this.A.put(c,'table');S.motes(c,t,{n:16,x0:150,x1:1700,y0:140,y1:860,a:.34});}}
 class Door{constructor(){this.A=new Art3('clubdoor');}
   size(y){return 690+(y-960)*1.1;}
-  back(c,t,o={}){const A=this.A,Y=A.Y;S.inside(c,Y.doorhole,x=>{A.still(x,'inside');if(o.steam!==0)S.steam(x,1120,494,t,.9,o.steam??.6,{w:20,lean:8});if(o.out)o.out(x);});A.still(c,'room');A.flags(c,'flags',Y.flags,t);}
+  back(c,t,o={}){const A=this.A,Y=A.Y;S.inside(c,Y.doorhole,x=>{A.still(x,'inside');if(o.steam!==0)S.steam(x,1120,494,t,.9,o.steam??.6,{w:20,lean:8});if(o.out)o.out(x);},3);A.still(c,'room');A.flags(c,'flags',Y.flags,t);}
   front(c,t){S.motes(c,t,{n:12,x0:200,x1:1750,y0:120,y1:880,a:.3});}}
 class Board{constructor(){this.A=new Art3('clubboard');}
   back(c,t,o={}){const A=this.A;A.still(c,'room');if(o.lines!==false){chalk(c,[[960.5,80],[960.5,961]],8);chalk(c,[[99,215],[1823,215]],8);}for(const k of['chalk1','chalk2','chalk3','duster'])if(o[k]!==false)A.put(c,k);}
   write(c,s,x,y,z=92,k=1,al='center'){if(k<=0)return;c.save();c.font=z+'px Chalk';c.textAlign=al;c.textBaseline='alphabetic';const w=c.measureText(s).width,x0=al==='center'?x-w/2:al==='right'?x-w:x;if(k<1){c.beginPath();c.rect(x0-8,y-z*1.1,(w+16)*k,z*1.6);c.clip();}c.fillStyle='rgba(247,246,240,.94)';c.fillText(s,x,y);c.lineWidth=z*.022;c.strokeStyle='rgba(247,246,240,.94)';c.lineJoin='round';c.strokeText(s,x,y);c.restore();return[x0,x0+w];}
   // where the duster has been: the writing is gone, a grey cloud stays. call it after write()
-  rub(c,b,k=1){if(k<=0)return;const [x0,y0,x1,y1]=b,X=mix(x0,x1,cl(k)),col=this.A.tint('#111111');c.fillStyle=this.black||(this.black=this.bg());c.fillRect(x0,y0,X-x0,y1-y0);void col;c.save();c.beginPath();c.rect(x0-20,y0,X-x0+20,y1-y0);c.clip();for(let i=0;i<9;i++){const u=(i*.618)%1,yy=mix(y0+14,y1-14,((i*.377)%1)),w=(x1-x0)*(.3+.3*u);c.strokeStyle='rgba(214,214,208,'+(.05+.035*((i*.77)%1))+')';c.lineWidth=(y1-y0)*.26;c.lineCap='round';c.beginPath();const xx=mix(x0,x1-w,u);c.moveTo(xx,yy);c.quadraticCurveTo(xx+w/2,yy-16+32*((i*.29)%1),xx+w,yy);c.stroke();}c.restore();}
+  rub(c,b,k=1){if(k<=0)return;const [x0,y0,x1,y1]=b,X=mix(x0,x1,cl(k)),col=this.A.tint('#111111');c.fillStyle=this.black||(this.black=this.bg());c.fillRect(x0,y0,X-x0,y1-y0);void col;c.save();c.beginPath();c.rect(x0-20,y0,X-x0+20,y1-y0);c.clip();for(let i=0;i<9;i++){const u=(i*.618)%1,yy=mix(y0+14,y1-14,((i*.7549)%1)),w=(x1-x0)*(.3+.3*u);c.strokeStyle='rgba(214,214,208,'+(.05+.035*((i*.77)%1))+')';c.lineWidth=(y1-y0)*.26;c.lineCap='round';c.beginPath();const xx=mix(x0,x1-w,u);c.moveTo(xx,yy);c.quadraticCurveTo(xx+w/2,yy-16+32*((i*.29)%1),xx+w,yy);c.stroke();}c.restore();}
   bg(){for(const [col,Q]of this.A.Y.layers.room){const v=parseInt(col.slice(1),16),m=Math.max(v>>16,(v>>8)&255,v&255);if(m<48&&m>10&&col!==S.INK)return col;}return'#111011';}
   dust(c,t,x,y,k=1){for(let i=0;i<12;i++){const u=(t*.8+i*.23)%1;c.fillStyle='rgba(240,240,232,'+(.5*k*(1-u)).toFixed(3)+')';c.beginPath();c.arc(x+(((i*.618)%1)-.5)*70+8*sin(t*3+i),y+90*u*u+10*u,1.4+((i*.37)%1)*1.8,0,7);c.fill();}}
   front(c,t){S.motes(c,t,{n:10,x0:120,x1:1800,y0:90,y1:900,a:.26});}}
 class Kitchen{constructor(){this.A=new Two('clubkit',[{x:455,y:345,r:300,k:.42},{x:925,y:345,r:300,k:.42}]);}
   size(y){return 483+(y-775)*.95;}
-  back(c,t,o={}){const A=this.A,Y=A.Y;A.view(c,t,[Y.hole],[396,150,985,345],[[690,262,120,2.2],[610,214,90,1.7]]);S.inside(c,Y.doorhole,x=>{A.still(x,'corr');if(o.out)o.out(x);});S.inside(c,Y.hatchhole,x=>{A.still(x,'hatch');if(o.hatch)o.hatch(x);});A.still(c,'room');if(o.drip)S.drip(c,t,709,506,541,{s:.5});if(o.tap!==false)A.put(c,'tap');if(o.urn!==false){S.steam(c,1126,340,t,.75,o.steam??.9,{w:22});A.put(c,'urn');}FAN(c,t,1214,94,207,.22,34,1.16,0);}
+  back(c,t,o={}){const A=this.A,Y=A.Y;A.view(c,t,[Y.hole],[396,150,985,345],[[690,262,120,2.2],[610,214,90,1.7]]);S.inside(c,Y.doorhole,x=>{A.still(x,'corr');if(o.out)o.out(x);},3);S.inside(c,Y.hatchhole,x=>{A.still(x,'hatch');if(o.hatch)o.hatch(x);},3);A.still(c,'room');if(o.drip)S.drip(c,t,709,506,541,{s:.5});if(o.tap!==false)A.put(c,'tap');if(o.urn!==false){S.steam(c,1126,340,t,.75,o.steam??.9,{w:22});A.put(c,'urn');}FAN(c,t,1214,94,207,.22,34,1.16,0);}
   bench(c){this.A.put(c,'bench');}
   front(c,t,o={}){if(o.bench!==false)this.A.put(c,'bench');S.motes(c,t,{n:14,x0:300,x1:1500,y0:200,y1:780,a:.3});}}
 class Bench{constructor(){this.A=new Two('clubkitc',[{x:475,y:240,r:330,k:.62},{x:1235,y:240,r:330,k:.62}]);}

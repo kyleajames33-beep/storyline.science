@@ -13,7 +13,7 @@ function bigcloud(c,x,y,w){const k=w/360,A=[[-112,-14,30],[-76,-26,40],[-28,-52,
 // thin red dust that runs along the road when the wind comes
 function dust(c,t,y0,y1,n=7){for(let i=0;i<n;i++){const T=9+i*1.3,u=((t+i*4.7)%T)/T,x=mix(-300,2200,u),y=mix(y0,y1,(i*.618)%1)+8*sin(u*20+i),a=.22*sin(u*Math.PI)*(.5+.5*S.gust(t+i));c.fillStyle=`rgba(250,206,160,${Math.max(0,a).toFixed(3)})`;c.beginPath();c.ellipse(x,y,120+40*sin(i),7+3*sin(i*2),0,0,7);c.fill();c.beginPath();c.ellipse(x-70,y-8,60,5,0,0,7);c.fill();}}
 // shadows of leaves on the ground
-function dapple(c,t,L,col){c.fillStyle=col;for(const [x,y,n,w]of L)for(let i=0;i<n;i++){const X=x+((i*73)%w)-w/2+10*sin(t*1.05+i*1.3)+4*sin(t*2.2+i),Y=y+((i*37)%46)-23+3*sin(t*1.4+i);c.beginPath();c.ellipse(X,Y,26,7,-.2+.12*sin(t*1.2+i),0,7);c.fill();}}
+function dapple(c,t,L,col){c.fillStyle=col;for(const [x,y,n,w]of L)for(let i=0;i<n;i++){const X=x+(S.rnd(i,73)*w)-w/2+10*sin(t*1.05+i*1.3)+4*sin(t*2.2+i),Y=y+(S.rnd(i,37)*46)-23+3*sin(t*1.4+i);c.beginPath();c.ellipse(X,Y,26,7,-.2+.12*sin(t*1.2+i),0,7);c.fill();}}
 function fly(c,t,x,y,s=1){const a=t*2.1,X=x+90*sin(a*.7)+40*sin(a*1.9),Y=y+36*sin(a*1.3)+14*sin(a*3.1);c.fillStyle='#241c18';c.beginPath();c.ellipse(X,Y,3*s,2.2*s,0,0,7);c.fill();c.fillStyle='rgba(255,255,255,.5)';c.beginPath();c.ellipse(X,Y-3*s,3.4*s,1.4*s,.4*sin(t*60),0,7);c.fill();}
 class Street{constructor(){this.A=new Art3('street3');}
   size(y){return 300+(y-672)*.92;}
@@ -37,6 +37,6 @@ class TankClose{constructor(){this.A=new Art3('tank3c');}
   front(c,t,o={}){if(o.tank!==false)this.A.put(c,'tank');}}
 class Win{constructor(){this.A=new Art3('winnight');}
   size(){return 1000;}
-  back(c,t,o={}){const A=this.A;A.still(c,'in');const a=.6*sin(t*.92)+(o.lampA||0);S.inside(c,A.Y.hole,x=>{S.glow(x,960,250,520,.26+.012*sin(t*7),'255,240,170');A.turn(x,'lamp',[960,-60],a);});}
+  back(c,t,o={}){const A=this.A;A.still(c,'in');const a=.6*sin(t*.92)+(o.lampA||0);S.inside(c,A.Y.hole,x=>{S.glow(x,960,250,520,.26+.012*sin(t*7),'255,240,170');A.turn(x,'lamp',[960,-60],a);},3);}
   front(c,t,o={}){const A=this.A;S.inside(c,A.Y.hole,x=>{if(o.steam){const [X,Y]=o.steamAt||[1000,900];S.steam(x,X,Y,t,2.2,o.steam,{w:40,n:6});}if(o.sink!==false)A.put(x,'sink');for(const [k,s,e]of[['curL',1,191],['curR',-1,1729]])A.warp(x,k,([X,Y])=>{const u=cl(Math.abs(X-e)/110,0,1.2),v=cl((Y-94)/300),w=Y>537?cl((Y-537)/300):0,g=S.gust(t*.8+(s<0?2:0));return[X+s*u*(v*3*sin(t*1.1+Y*.006)+w*(7*g+5*sin(t*1.35-Y*.01))),Y];});});A.still(c,'frame');S.moth(c,1480,240,t+1,1.5,1.5);S.moth(c,620,180,t+6,1.25,1.2);}}
 module.exports={street:()=>new Street(),kerb:()=>new Kerb(),tank:()=>new Tank(),tankClose:()=>new TankClose(),window:()=>new Win()};

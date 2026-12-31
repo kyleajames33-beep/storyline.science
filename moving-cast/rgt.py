@@ -72,3 +72,26 @@ def head(a,HP,face,eyes,brows,mouth=(),paints=(),hair=None,pal=None,hairpal=None
 def shape(P,col,w=2.6,curve=True):
     """a small piece from an outline written by hand (a brow the tracer can't catch): colour inside, ink line w wide round it"""
     P=np.array(spline(P,True,6) if curve else P,float);x0,y0=np.floor(P.min(0)-10);m=np.zeros((int((P[:,1].max()-y0+12)*U),int((P[:,0].max()-x0+12)*U)),np.uint8);cv2.fillPoly(m,[np.round((P-[x0,y0])*U*16).astype(np.int32)],1,cv2.LINE_8,4);o=cv2.dilate(m,el(int(w*U/2)))>0;i=cv2.erode(m,el(int(w*U/2)))>0;return dict(sil=poly(o,x0,y0,mn=2),cols=[[col,poly(o,x0,y0,mn=2)],[INK,poly(o&~i,x0,y0,mn=2)]])
+def trim(p,r=8,keep=()):
+    """take the little stubs of other people's lines off the outline of a finished piece: whatever is thinner than 2r goes (not for hair, forks, spoons). keep: outlines where nothing is taken off"""
+    A=[q for a in [p['sil']]+[c for _,c in p['cols']] for q in a];Z=np.concatenate([np.array(q,float) for q in A]);x0,y0=np.floor(Z.min(0)-14);w,h=(np.ceil(Z.max(0)-[x0,y0]+14)*U).astype(int)
+    def ras(Q):m=np.zeros((h,w),np.uint8);cv2.fillPoly(m,[np.round((np.array(q,float)-[x0,y0])*U*16-8).astype(np.int32) for q in Q],1,cv2.LINE_8,4) if Q else None;return m
+    al=np.zeros((h,w),np.uint8)
+    for q in [p['sil']]+[c for _,c in p['cols']]:al|=ras(q)
+    f=cv2.morphologyEx(al,cv2.MORPH_CLOSE,el(3));o=cv2.morphologyEx(f,cv2.MORPH_OPEN,el(int(r*U)));o=(cv2.dilate(o,el(2))&al)
+    for k in keep:o|=ras([k])&al
+    n,l,st,_=cv2.connectedComponentsWithStats(o)
+    if n>2:o=(np.isin(l,[i for i in range(1,n) if st[i][4]>.02*st[1:,4].max()])).astype(np.uint8)
+    pl=lambda m:poly(m,x0,y0,eps=.3,mn=3);cols=[]
+    for c,q in p['cols']:
+        k=pl(ras(q)&o)
+        if k:cols.append([c,k])
+    return dict(sil=pl(cv2.erode(ras(p['sil'])&o,el(3))),cols=cols)
+def solid(p,r=6,col=None,w=5):
+    """close gaps and notches (up to 2r wide) in a finished piece, a boot whose sole came out in bits: filled with col, inked where the filling reaches the outside"""
+    A=[q for a in [p['sil']]+[c for _,c in p['cols']] for q in a];Z=np.concatenate([np.array(q,float) for q in A]);x0,y0=np.floor(Z.min(0)-20);w_,h=(np.ceil(Z.max(0)-[x0,y0]+20)*U).astype(int)
+    al=np.zeros((h,w_),np.uint8)
+    for q in [p['sil']]+[c for _,c in p['cols']]:
+        m=np.zeros((h,w_),np.uint8);cv2.fillPoly(m,[np.round((np.array(k,float)-[x0,y0])*U*16-8).astype(np.int32) for k in q],1,cv2.LINE_8,4);al|=m
+    f=cv2.morphologyEx(al,cv2.MORPH_CLOSE,el(r*U));new=(f>0)&(al==0);nw=cv2.dilate(new.astype(np.uint8),el(3))&f;rim=((f>0)&~(cv2.erode(f,el(w*U))>0)&(cv2.dilate(new.astype(np.uint8),el(4))>0)).astype(np.uint8)
+    pl=lambda m:poly(m,x0,y0,eps=.3,mn=2);return dict(sil=pl(f),cols=[[col or p['cols'][0][0],pl(nw)]]+p['cols']+[[INK,pl(rim)]])

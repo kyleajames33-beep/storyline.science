@@ -13,7 +13,7 @@ const maryLeave=()=>new Person({art:L,also:{rot2},mid:480,sole:1490,hip:[510,640
 const Q='marypocket',EQ=eyes(Q,{N:'N',F:'F'},{pr:[10.4,11.4],rest:.45});
 class Pocket extends Person{box(W,dy=0){const S=this,w=[[592,727],[668,725],[671,838],[595,840]].map(([x,y])=>[x,y+dy]);const cut=y=>dy?Math.min(y,880):y;w.forEach(q=>q[1]=cut(q[1]));S.poly(w,W,'#fdfbf4');S.poly([w[0],[601,727+dy],[604,840+dy],w[3]],W,'#d9d6cf');S.line(w.concat([w[0]]),W,7);S.line([[602,729+dy],[604,cut(838+dy)]],W,3.4);S.line([[659,727+dy],[662,cut(836+dy)]],W,3.4);}
  armDraw(a,cur,p,bd,e,sw){const S=this;if(a.k!=='F')return super.armDraw(a,cur,p,bd,e,sw);const J=S.now('F',p,bd,e),fn=limb(a,J,bd,a),b=p.box||'hand';if(b==='pocket')S.box(S.low,8+62*(p.deep||0));if(b==='hand')S.box(fn);super.armDraw(a,cur,p,bd,e,sw);S.part('pocket',S.low);}}
-const put=u=>{const k=(a,b)=>sm(u,a,b),o=1-k(0,.62);return{u:-10*o,f:-46*o,x:12*(1-k(.62,1)),y:-104*k(.1,.6)*(1-k(.62,1)),h:0};};
+const put=u=>{const k=(a,b)=>sm(u,a,b),o=1-k(0,.62);return{u:-4*o,f:-54*o,x:12*(1-k(.62,1)),y:-104*k(.1,.6)*(1-k(.62,1)),h:0};};
 const maryPocket=()=>new Pocket({art:Q,also:{rot2},mid:480,sole:1500,hip:[500,650],top:410,body:'torso',low:['low'],legs:boots({bootN:['bootN',[340,1350]],bootF:['bootF',[600,1350]]}),
  heads:{down:{part:'head',neck:[500,380],neckTo:80,neckPart:'neck',under:[[[444,300],[540,372],[528,400],[536,434],[526,448],[508,420],[480,398],[440,364]],'#e8a37c'],eyes:EQ,brows:[['browN',[548,218],-1],['browF',[622,234],1]],mouth:{L:[526,326],R:[570,346],h:30,bow:12,lw:5,lip:'#d98f6c'},
   before(S,W,f){fold(S,W,'N');fold(S,W,'F',{w:.3,tilt:-3});crease(S,W,[[590,262],[582,276],[581,292],[588,304],[594,312]]);}}},
