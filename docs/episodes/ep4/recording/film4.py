@@ -31,6 +31,12 @@ def paper(k):
         d.line((260,430,980,422),fill='#4a4a4a',width=6);cow(d,520,300,210)
         if k=='two':d.line((270,620,970,628),fill='#4a4a4a',width=6)
     return im
+PAPER={'hall-late':[(642,428),(872,430),(908,528),(578,528)],'hand-tilly':[(490,612),(778,614),(834,720),(408,720)]}
+def laypaper(im,q):
+    import numpy as np
+    q=[(a*W/1296,b*H/729) for a,b in q];src=[(190,40),(1100,30),(1110,690),(180,700)];A=[];b=[]
+    for (x,y),(u,v) in zip(q,src):A+=[[x,y,1,0,0,0,-u*x,-u*y],[0,0,0,x,y,1,-v*x,-v*y]];b+=[u,v]
+    c=np.linalg.solve(np.array(A,float),np.array(b,float));p=paper('two').resize((W,H));w=p.transform((W,H),Image.PERSPECTIVE,list(c),Image.BICUBIC);m=Image.new('L',(W*2,H*2),0);ImageDraw.Draw(m).polygon([(a*2,b*2) for a,b in q],fill=255);m=m.resize((W,H));im=im.copy();im.paste(w,(0,0),m);ImageDraw.Draw(im).line(q+[q[0]],fill='#3a2a1a',width=3);return im
 def note():
     im=Image.new('RGB',(W,H),'#6b4a2a');d=ImageDraw.Draw(im);d.rounded_rectangle((170,30,1110,700),16,fill='#f7efd8',outline='#1b1510',width=6)
     for q in range(9):d.line((210,110+62*q,1070,110+62*q),fill='#d9cfb4',width=2)
@@ -49,6 +55,7 @@ def base(p,sub):
     elif p=='cow-line2':im=paper('two')
     elif p=='notebook':im=note()
     elif p=='lane':im=crop(Image.open('art/lane.png').convert('RGB'),.27,.1,.55)
+    elif p=='cut2':im=crop(base('cut',0),.33,.0,.62)
     elif p=='feet':im=crop(base('lick',0),*FEET)
     else:
         f=f'art/{q}.png'
@@ -56,6 +63,7 @@ def base(p,sub):
             im=Image.open(f).convert('RGB').resize((W,H),Image.LANCZOS)
         else:
             im=Image.new('RGB',(W,H),'#e8dcc4');d=ImageDraw.Draw(im);d.text((640,300),q.replace('-',' '),font=F(40),fill='#9b8a68',anchor='mm')
+    if p in PAPER:im=laypaper(im,PAPER[p])
     BC[p,sub]=im;return im
 def wrap(d,s,f,w):
     o=[];l=''

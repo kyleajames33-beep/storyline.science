@@ -56,32 +56,32 @@ def S2(m):
 def S3(m):
     m.bed(F1+'yard.mp3',-48);m.add(F1+'slam.mp3',0,1.0,m.beat('The door shuts')[0]+.2,-34,.01,.4,lp=2200);m.knock(m.beat('Doctor Moala knocks')[0]+.3,3,-31,.1);m.add(F1+'dooropen.mp3',0,1.4,m.beat('Nothing. She')[0]+.3,-34,.02,.4)
 def S4(m):
-    m.bed(F1+'yard.mp3',-51);cuckoo(m,.1,1,-41);paper(m,m.beat('Jayden unfolds')[0]+.2,-36,2.0);pencil(m,m.beat('He writes')[0]+.2,-38,.9)
+    m.bed(Q+'garden.mp3',-51);cuckoo(m,.1,1,-41);paper(m,m.beat('Jayden unfolds')[0]+.2,-36,2.0);pencil(m,m.beat('He writes')[0]+.2,-38,.9)
 def S5(m):
-    a,_=pic(m,'field');m.bed(F1+'yard.mp3',-51,0,a);m.bed(F1+'yard.mp3',-45,a,None,fi=.4);paper(m,m.beat('One line, and')[0]+.1,-39,.8);pencil(m,m.beat('One line, and')[0]+1.9,-37,.8,4);moo(m,a+.5,-33);l,_=pic(m,'lane');m.music([('vc',57,l+.2,4,.28),('cb',41,l+.4,4,.28)],-33);x,_=m.line('In seven weeks');m.music(low(x+1.2,4.4,.34),-31)
+    a,_=pic(m,'field');m.bed(Q+'garden.mp3',-51,0,a);m.bed(Q+'garden.mp3',-45,a,None,fi=.4);paper(m,m.beat('One line, and')[0]+.1,-39,.8);pencil(m,m.beat('One line, and')[0]+1.9,-37,.8,4);moo(m,a+.5,-33);l,_=pic(m,'lane');m.music([('vc',57,l+.2,4,.28),('cb',41,l+.4,4,.28)],-33);x,_=m.line('In seven weeks');m.music([('cb',38,x+1.4,4.2,.36),('vc',45,x+2.0,3.4,.28)],-32)
 def S6(m):
-    m.bed(F1+'yard.mp3',-48);m.add(F1+'dooropen.mp3',0,1.4,1.3,-35,.02,.4);a,b=pic(m,'stable');m.bed(F2+'wind.mp3',-49,a,b);m.music([('cb',38,a+.1,b-a,.3),('vc',50,a+.4,b-a,.28)],-31,(b-.5,b+.2));x,_=m.line('If this works');m.music([('vc',57,x+.4,4,.26),('cb',41,x+.6,4,.26)],-34)
+    m.bed(Q+'garden.mp3',-48);m.add(F1+'dooropen.mp3',0,1.4,1.3,-35,.02,.4);a,b=pic(m,'stable');m.bed(F2+'wind.mp3',-49,a,b);m.music([('cb',38,a+.1,b-a,.3),('vc',50,a+.4,b-a,.28)],-31,(b-.5,b+.2));x,_=m.line('If this works');m.music([('vc',57,x+.4,4,.26),('cb',41,x+.6,4,.26)],-34)
 def S7(m):
-    m.bed(F1+'yard.mp3',-48);x,_=m.beat('He spits');m.add(F1+'dip.mp3',0,.5,x+2.9,-34,.01,.3);c,_=pic(m,'cow-line');pencil(m,c+.2,-36,1.7,2);m.music(arp(c+.1,(55,59,62,67,64,62),.5,.3),-33,(c+2.0,c+2.5));x,_=m.beat('Jenner wipes');m.add(F1+'wash.mp3',.2,1.4,x+.9,-34,.1,.4);x,_=m.beat('Two small cuts');m.add(F1+'clank.mp3',0,.3,x+1.7,-38,.01,.2);m.music(low(x,2.2,.3),-34);m.add(D+'aud/J5a.mp3',7.12,7.66,x+.75,-30,.01,.1)
+    m.bed(Q+'garden.mp3',-48);x,_=m.beat('He spits');m.add(F1+'dip.mp3',0,.5,x+2.9,-34,.01,.3);c,_=pic(m,'cow-line');pencil(m,c+.2,-36,1.7,2);m.music(arp(c+.1,(55,59,62,67,64,62),.5,.3),-33,(c+2.0,c+2.5));x,_=m.beat('Jenner wipes');m.add(F1+'wash.mp3',.2,1.4,x+.9,-34,.1,.4);x,_=m.beat('Two small cuts');m.add(Q+'ah.mp3',0,.55,x+1.05,-25,.01,.1)
 def S8(m):
-    a,_=pic(m,'body1');b,c=pic(m,'bench');m.bed(F1+'yard.mp3',-50,0,a);frogs(m,0,a,-46);m.bed(F1+'germs.mp3',-48,a,c,lp=2600);m.bed(F1+'yard.mp3',-50,c,None);x,_=m.beat('The quick ones');[m.add(F2+'bolt2.mp3',0,.22,x+.55+.62*j,-37-j,.005,.1,pan=(-.3,.25,-.1)[j]) for j in range(3)];m.add(F2+'bolt.mp3',0,.5,x+2.5,-32,.005,.2);m.music([('cb',36,a+.2,5,.28),('vc',48,a+.6,4.6,.26)]+arp(m.beat('ANTIBODIES')[0]-1.6,(48,55,60,64,67),.4,.32),-31);m.music(arp(b+1.2,(67,64,62,60),.7,.28),-34)
+    a,_=pic(m,'body1');b,c=pic(m,'bench');m.bed(Q+'night.mp3',-47,0,a);m.bed(F1+'germs.mp3',-48,a,c,lp=2600);m.bed(Q+'night.mp3',-47,c,None);x,_=m.beat('The quick ones');[m.thud(x+.55+.62*j,.045,(118,104,111)[j],.09) for j in range(3)];m.thud(x+2.5,.06,196,.12);m.music([('guitar',72,x+2.52,None,.4)],-34);m.music([('cb',36,a+.2,5,.28),('vc',48,a+.6,4.6,.26)]+arp(m.beat('ANTIBODIES')[0]-1.6,(48,55,60,64,67),.4,.32),-31);m.music(arp(b+1.2,(67,64,62,60),.7,.28),-34)
 def S9(m):
-    m.bed(F1+'yard.mp3',-46);m.add(F1+'dooropen.mp3',0,1.4,m.beat('They look at the copper')[0]+.1,-35,.02,.4);x,_=m.beat('On the other side');
+    m.bed(Q+'garden.mp3',-46);m.add(F1+'dooropen.mp3',0,1.4,m.beat('They look at the copper')[0]+.1,-35,.02,.4);x,_=m.beat('On the other side');
     for j in range(3):m.add(F1+'clank.mp3',0,.15,x-3.4+.8*j,-44,.005,.1)
-    pencil(m,m.beat('Mate writes')[0]+.1,-38,.9,6);x,_=m.beat('James climbs');m.music([('vc',55,x,4,.28),('cb',43,x+.2,4,.28)],-33);x,_=m.beat('More small');m.add(F1+'clank.mp3',0,.3,x+1.5,-38,.01,.2);m.music(low(x,2.0,.3),-33)
+    pencil(m,m.beat('Mate writes')[0]+.1,-38,.9,6);x,_=m.beat('James climbs');m.music([('vc',55,x,4,.28),('cb',43,x+.2,4,.28)],-33);x,_=m.beat('More small');pass
 def S10(m):
-    a,b=pic(m,'smallpox');s,q=pic(m,'step');l,_=pic(m,'lick');m.bed(F1+'yard.mp3',-48,0,a);m.add(F1+'slam.mp3',0,.9,m.beat('He shuts the door')[0]+.3,-37,.01,.4,lp=1500);m.bed(F1+'germs.mp3',-46,a,b,lp=1600);m.music([('cb',36,a+.1,5.8,.4),('cb',37,a+2.4,3.4,.34),('vc',48,a+1.2,4.6,.34),('vc',49,a+3.4,2.4,.3)],-29,(b-.6,b));m.bed(F1+'yard.mp3',-49,b,q);frogs(m,b,q,-45)
-    for j,(u,v,w,g) in enumerate(((.2,.75,.1,-34),(2.45,3.0,.68,-36),(.22,.7,1.18,-37),(2.5,2.95,1.68,-35))):m.add(Q+'chalk.mp3',u,v,s+w,g,.01,.12)
-    m.bed(F1+'yard.mp3',-45,q,None);f,_=pic(m,'feet');m.music(low(f,2.6,.36),-31,(l-.4,l));x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(m.beat('He goes to sit')[0]+.9,.10,90,.18)
+    a,b=pic(m,'smallpox');s,q=pic(m,'step');l,_=pic(m,'lick');m.bed(Q+'night.mp3',-46,0,a);m.add(F1+'slam.mp3',0,.9,m.beat('He shuts the door')[0]+.3,-37,.01,.4,lp=1500);m.bed(F1+'germs.mp3',-46,a,b,lp=1600);m.music([('cb',36,a+.1,5.8,.4),('cb',37,a+2.4,3.4,.34),('vc',48,a+1.2,4.6,.34),('vc',49,a+3.4,2.4,.3)],-29,(b-.6,b));m.bed(Q+'night.mp3',-45,b,q)
+    for u,v,w,g,hp in((.12,.52,.1,-37,900),(.9,1.2,.62,-39,1300),(.55,1.0,1.02,-38,1000),(1.0,1.36,1.66,-40,1500)):m.add(F1+'chalk.mp3',u,v,s+w,g,.03,.12,hp=hp)
+    m.bed(Q+'garden.mp3',-45,q,None);f,_=pic(m,'feet');m.music([('cb',36,f+.1,2.2,.4)],-32,(l-.4,l));x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(m.beat('He goes to sit')[0]+.9,.10,90,.18)
 def S11(m):
-    a,_=pic(m,'letter');b,_=pic(m,'london');m.bed(F1+'yard.mp3',-51,0,a);m.bed(F2+'wind.mp3',-50,a,b);m.bed(F2+'street.mp3',-45,b,None);m.add(F1+'dooropen.mp3',0,1.4,a+.1,-35,.02,.4);paper(m,m.beat('He turns it over')[0]+.1,-38,.8);m.add(F1+'dooropen.mp3',0,1.4,b+.2,-35,.02,.4);moo(m,m.beat('Des takes his hat')[0]+1.0,-27,.4)
+    a,_=pic(m,'letter');b,_=pic(m,'london');m.bed(Q+'garden.mp3',-51,0,a);m.bed(F2+'wind.mp3',-50,a,b);m.bed(F2+'street.mp3',-45,b,None);m.add(F1+'dooropen.mp3',0,1.4,a+.1,-35,.02,.4);paper(m,m.beat('He turns it over')[0]+.1,-38,.8);m.add(F1+'dooropen.mp3',0,1.4,b+.2,-35,.02,.4);moo(m,m.beat('Des takes his hat')[0]+1.0,-27,.4)
 def S12(m):
     m.bed(Q+'hold.mp3',-38,cut=(9,28));m.music([('vc',50,.4,4.6,.28),('cb',38,.6,4.4,.28),('vc',53,5.4,4.4,.26)],-32);h,_=pic(m,'hands');m.music(arp(h+.2,(57,62,64,69,67,64),.9,.32)+[('vc',50,h+.4,4.8,.26)],-31)
 def S13(m):
-    m.bed(F1+'yard.mp3',-46);cuckoo(m,.5,0,-41,-.5);x,_=m.beat('James looks at the little girl');m.music([('vc',55,x,4.4,.3),('cb',43,x+.2,4.2,.28),('vc',59,x+1.8,2.6,.26)],-31);c,_=pic(m,'cow-line2');pencil(m,c+.7,-37,1.3,3);m.music(arp(c+.1,(62,67,64,62),.7,.28),-34)
+    m.bed(Q+'garden.mp3',-46);cuckoo(m,.5,0,-41,-.5);x,_=m.beat('James looks at the little girl');m.music([('vc',55,x,4.4,.3),('cb',43,x+.2,4.2,.28),('vc',59,x+1.8,2.6,.26)],-31);c,_=pic(m,'cow-line2');pencil(m,c+.7,-37,1.3,3);m.music(arp(c+.1,(62,67,64,62),.7,.28),-34)
 def S14(m):
     g,_=pic(m,'galahs');m.bed(E1+'hall.mp3',-54,0,g);paper(m,m.beat("She opens the esky")[0]+1.0,-38,.8);paper(m,m.beat('She turns it over')[0]+.1,-39,.7,2.4);m.add(Q+'chair.mp3',2.35,3.6,m.beat('She puts the needle')[0]+.9,-34,.02,.3);pencil(m,m.beat('He signs')[0]+.1,-37,1.1,7);h,_=pic(m,'hand-tilly');m.music(arp(h+.1,(55,59,62,67),.5,.3),-33,(g-.3,g-.05))
-    m.bed(F1+'yard.mp3',-46,g,None,fi=.05);m.add(D+'aud/J5a.mp3',1.34,2.8,g+.35,-23,.01,.25,lp=2600);m.add(Q+'galahs.mp3',4.3,9.6,g+.9,-27,.15,1.4)
+    m.bed(F1+'yard.mp3',-46,g,None,fi=.05);m.add(Q+'yell.mp3',0,1.27,g+.3,-20,.01,.25,lp=3200);m.add(Q+'galahs.mp3',4.6,9.6,g+1.45,-29,.3,1.4)
 def S15(m):
     c,_=pic(m,'card1');m.bed(F1+'yard.mp3',-45,0,c,fo=.2);frogs(m,0,c,-46);x,_=m.beat('Mate thinks');m.music([('vc',57,x,3.4,.26),('cb',41,x,3.4,.26)],-34);n,_=pic(m,'notebook');pencil(m,n+1.6,-36,.7,5);m.music(low(n+.3,5,.3),-32);m.music([('guitar',62,c+.3,None,.5),('guitar',64,c+.75,None,.5),('guitar',67,c+1.2,None,.55),('guitar',43,c+1.2,None,.45),('cb',31,c+1.2,3.2,.4),('vc',43,c+1.3,3.2,.32),('guitar',59,c+2.9,None,.4),('guitar',67,c+3.5,None,.42)]+arp(c+5.2,(55,62,59,67,64,62,59,62,55),.85,.3),-28)
 def S16(m):

@@ -11,3 +11,7 @@
 
 Also done: nine lines recorded again or swapped, five pauses trimmed by about a second, a second more after "Anywhere", real sounds instead of made-up ones (cuckoo, cow, ship's hold, school hall, paper, pencil, chalk, chair, chewing), no guitar restarting at the title and at the roses.
 Left: Des sounds a little close to the microphone in two short lines.
+
+**Listen-through 1** (with the rough pictures, 10 min 15): story 9.0, voices 8.5, comedy timing 8.1, emotion 9.0, effects 6.5, music 7.2, overall 8.3. "FIX FIRST ... Then proceed to animation. No script rewrite needed." It would have kept watching all the way; attention dipped at the cuckoo talk (6:29 to 6:42).
+Fixed: "What for?" and both of Jenner's "Yes." recorded again; Jayden's yells sound younger; England has its own birds and its own night (it was Des's yard everywhere); no knife clink at the cuts; new chalk, new yelps, softer "wrong, wrong, wrong, click"; the scream comes before the wings; the dark chord is used less and differs each time; the cuckoo talk is two seconds shorter; a quiet picture for the second cuts; James's own five-legged cow on the form in every picture.
+Known and left: James at eight now and then sounds like a young woman.
