@@ -3,7 +3,7 @@
 const {Person,sp,eyes,cl,rot,dots}=require('../rgtwin');
 const A='girl',EE=eyes(A,{N:'N',F:'F'},{rest:.4,lw:9.6,rim:4.6,N:{flick:[-9,-6,6,-6],shutBow:.1},F:{flick:[-14,-4,2,-3],shutBow:.1}});
 const COLD={'#7cabd0':'#a3cbe6','#5283ae':'#7ba9cd','#40698a':'#5c89ab'};
-class Girl extends Person{cloth(){const S=this,q=S.p.cloth||{},H=S.head;if(q.off)return;const u=cl(q.turn||0),k=Math.max(.06,Math.abs(Math.cos(Math.PI*u))),up=Math.sin(Math.PI*u),ax=[372,250],W=(x,y)=>{const r=rot([x,y],ax,-18),s=rot([ax[0]+(r[0]-ax[0])*k,r[1]],ax,18);return H(s[0]+(q.x||0)-6*up,s[1]+(q.y||0)-26*up);},t=S.tint;if(u>.5)S.tint=c=>t(COLD[c]||c);S.part('cloth',W);S.tint=t;S.clothAt=W;}
+class Girl extends Person{cloth(){const S=this,q=S.p.cloth||{},H=S.head;if(q.off)return;const u=cl(q.turn||0),k=Math.max(.24,Math.abs(Math.cos(Math.PI*u))),up=Math.sin(Math.PI*u),ax=[372,250],W=(x,y)=>{const r=rot([x,y],ax,-18),s=rot([ax[0]+(r[0]-ax[0])*k,r[1]],ax,18);return H(s[0]+(q.x||0)-6*up,s[1]+(q.y||0)-26*up);},t=S.tint;if(u>.5)S.tint=c=>t(COLD[c]||c);S.part('cloth',W);S.tint=t;S.clothAt=W;}
  armDraw(a,cur,p,bd,e,sw){if(a.part==='armFh')this.cloth();super.armDraw(a,cur,p,bd,e,sw);}}
 const SF=[430,590],EF=[215,650],WF=[262,450];
 const girl=()=>new Girl({art:A,mid:530,sole:1505,hip:[640,1000],top:560,breath:7,body:['gown'],low:['feet','feet2'],
