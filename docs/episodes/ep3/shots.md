@@ -59,9 +59,9 @@ Times are seconds inside each scene, from the locked recording (`plan3.py`). Sce
 |---|---|
 | 0–7.7 | Hall, long table in front. Moala (leaning, list), Bev, Des, Jayden in his blanket, Mate. |
 | 7.7–16.6 | The notebook falls on the table: everything on the table jumps, dust. Moala opens it. Moala and Mate in shot. |
-| 16.6–24.4 | Scoreboard. Jayden rubs out HOME and VISITORS, writes SICK, NOT SICK. ROAST gets rubbed out. The writing grows with the chalk. |
+| 16.6–24.4 | Scoreboard. Jayden rubs out HOME and VISITORS and writes ATE IT and DIDN'T (clearer than SICK / NOT SICK: each food is asked one question). ROAST: 10 sick, 1 sick: KEV. So it isn't the roast: rubbed out. ICE CREAM. The writing grows with the chalk (`chalk.js`). |
 | 24.4–29.1 | Mate's pencil runs down the page; "All eleven." She looks at his blanket. "And you." Jayden and Mate both in shot. |
-| 29.1–33.3 | Scoreboard straight on: HAD ICE CREAM, SICK 12. NO ICE CREAM, SICK 0. Under the nought two small names: BEV (a scone), DES (a tooth). |
+| 29.1–33.3 | Scoreboard straight on: ICE CREAM, ATE IT: 11 becomes 12 sick. DIDN'T: 0 sick. Under the nought two small names: BEV: scone, DES: tooth. |
 | 33.3–42.9 | Table again. Mate asks; writes; underlines. |
 | 42.9–55.2 | Moala and Des. She turns round very slowly on "never been sick a day in her life". Nobody else moves. |
 

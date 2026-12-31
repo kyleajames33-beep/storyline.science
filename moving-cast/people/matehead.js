@@ -1,0 +1,17 @@
+// Mate's head for Episode 3: her own leaves, flowers, bulbs and eyes of the earlier episodes (art/mate.json), drawn the same way. no mouth: she acts with eyes and leaves
+// p.lv: {t the breeze, droop -1..1, bloom 0..1, wind (1), kick, up 0..1 (leaves stand up in shock; best in 3 to 5 frames)}. p.face: {gaze [x,y], lid, low, big (pupil), small 0..1 (tiny pupils: shock), worry, lidN, lidF}
+// rest: how far each leaf sits from where it was first drawn (degrees)
+const C=require('../core'),{cl,mix,sm,rot,sin}=C,CR=[507,407],CU=[540,420];
+function ball(S,E,W,g,lid,low,e){const c=[0,0];for(const q of E){c[0]+=q[0]/E.length;c[1]+=q[1]/E.length;}const big=e.big||1,El=(ox,oy,rx,ry,a=-22,n=30)=>{const o=[];for(let i=0;i<n;i++){const u=i/n*2*Math.PI;o.push(rot([c[0]+ox+rx*Math.cos(u),c[1]+oy+ry*Math.sin(u)],[c[0]+ox,c[1]+oy],a));}return o;};
+  S.poly(E,W,'#fbeed6');S.within(E,W,()=>{const x=g[0]*e.k[0],y=g[1]*e.k[1],r=e.r;S.poly(El(x,y,r[0]+5,r[1]+5),W,'#1a1512');S.poly(El(x,y,r[0],r[1]),W,'#5b2c14');S.within(El(x,y,r[0],r[1]),W,()=>{S.poly(El(x+r[0]*.07,y+r[1]*.52,r[0]*.8,r[1]*.55),W,'#8d4a1f');});S.poly(El(x+r[0]*.05,y+1,r[0]*.52*big,r[1]*.57*big),W,'#0d0a09');S.poly(El(x-1,y-r[1]*.62,r[0]*.34,r[1]*.3),W,'#ffffff');
+    let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const q of E){x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);y0=Math.min(y0,q[1]);y1=Math.max(y1,q[1]);}
+    const lidc=(v,up)=>{if(v<.02)return;const L=[],m=up?mix(y0-4,y1-6,v):mix(y1+4,y0+6,v);for(let i=0;i<=16;i++){const u=i/16,k=4*u*(1-u);L.push([mix(x0-6,x1+6,u),m+(up?1:-1)*k*(up?mix(-20,13,v):16*(1-v*.4))+(u-.5)*(e.tilt||0)]);}S.poly(L.concat(up?[[x1+30,y0-30],[x0-30,y0-30]]:[[x1+30,y1+30],[x0-30,y1+30]]),W,'#f0954f');S.line(L,W,8);};lidc(low,false);lidc(lid,true);});if(lid>.95){const a=[];for(let i=0;i<=14;i++){const u=i/14;a.push([c[0]-46+u*92,c[1]+14+22*4*u*(1-u)+(u-.5)*-16]);}S.line(a,W,8);}else S.line(E.concat([E[0]]),W,8);}
+const PARTS=['leafA','leafA2','leafB','leafC','leafD','leafE','flowerA','flowerB','bulbs'];
+module.exports=(rest={})=>(S,H,hd,f)=>{const p=S.p,lv=p.lv||{},dr=lv.droop||0,bl=lv.bloom||0,t=lv.t??p.t??0,wd=lv.wind??1,U=cl(lv.up||0),e=U*U*(3-2*U);
+  const br=(ph,am)=>wd*(am*sin(t*1.7+ph)+am*.45*sin(t*3.1+ph*2.3))+(lv.kick||0)*(ph%2?-1:1);
+  if(e<.5){const k=e*2,lf=(n,a,ph,am,to=0)=>{const w=a+(rest[n]||0)+br(ph,am);S.part(n,(x,y)=>{const d=Math.hypot(x-CR[0],y-CR[1]),q=rot([x,y],CR,w*(.3+.9*sm(d,30,420))+to*k*.5);return hd(...q);});};
+    lf('leafA2',-dr*8,.6,1.1,20);lf('leafE',-dr*8,2.2,1,60);lf('leafC',-dr*17+bl*7,1.4,1.7,80);lf('leafD',-dr*9+bl*12,3.1,1.5,104);lf('flowerA',-dr*16+bl*4,4.1,2.2,20);lf('flowerB',-dr*18-bl*3,5.3,2.6,40);lf('leafA',dr*30-bl*7,.2,1.6,-46);lf('leafB',dr*9-bl*9,2.7,1.4,-64);}
+  else{const k=(1-e)*2,lf=(n,ph,am,to)=>{const w=br(ph,am);S.part(n,(x,y)=>{const d=Math.hypot(x-CU[0],y-CU[1]),z=1-k*.12,q=rot([CU[0]+(x-CU[0])*z,CU[1]+(y-CU[1])*z],CU,w*(.3+.9*sm(d,30,320))+to*k*.5);return hd(...q);});};
+    lf('upBack',1.4,.9,-50);lf('upR',2.7,1.1,50);lf('upM',.2,.9,40);lf('upFR',3.9,1.2,50);lf('upL',3.1,1.2,-70);}
+  S.part('bulbs',hd);const g=f.gaze||[.7,-.6],ld=f.lid||0,lo=f.low||0,s=cl(f.small||0),z=1-.6*s,kk=1+.8*s;ball(S,S.D.eyes.F,hd,g,cl(ld+(f.lidF||0)),lo,{k:[24*kk,22*kk],r:[35*z,44*z],big:f.big,tilt:(f.worry||0)*26});ball(S,S.D.eyes.N,hd,g,cl(ld+(f.lidN||0)),lo,{k:[25*kk,22*kk],r:[41*z,46*z],big:f.big,tilt:-(f.worry||0)*26});};
+module.exports.PARTS=PARTS;module.exports.UP=['upBack','upR','upM','upFR','upL'];

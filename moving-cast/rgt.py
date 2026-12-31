@@ -8,12 +8,13 @@ HAIR=[HA,HAS,HAH,HAD];C2=[CL,CLS];S2=[SK,SKS,BL]
 def hexof(b):return '#%02x%02x%02x'%(int(b[2]),int(b[1]),int(b[0]))
 class A2(Art):
     def __init__(s,f,**k):super().__init__(f if '/' in f and f[0]=='/' else D_+f+'.png',**k)
-    def flat(s,P,pal,small=60,drop=(),frm=None):
-        """frm: the colours as they are in the drawing, when pal is what they should become"""
+    def flat(s,P,pal,small=60,drop=(),frm=None,tol=None,th=70):
+        """frm: the colours as they are in the drawing, when pal is what they should become. tol: leave alone what is further than this from all of them"""
         m=pm(s.g.shape,P)
         for q in drop:m&=~pm(s.g.shape,q)
-        g=cv2.bilateralFilter(s.g,7,26,4);v=s.g.max(2);C=cv2.cvtColor(np.array([[hx(c) for c in (frm or pal)]],np.uint8),cv2.COLOR_BGR2LAB)[0].astype(np.float32);L=cv2.cvtColor(g,cv2.COLOR_BGR2LAB).astype(np.float32);q=np.argmin(((L[:,:,None]-C[None,None])**2).sum(3),2).astype(np.uint8)
-        bh=cv2.morphologyEx(cv2.GaussianBlur(v.astype(np.float32),(0,0),.7),cv2.MORPH_BLACKHAT,el(5));ink=(v<70)|((bh>22)&(v<150));ink=cv2.dilate(ink.astype(np.uint8),el(1))>0;m&=~ink&~s.ext;q=cv2.medianBlur(q,5)
+        g=cv2.bilateralFilter(s.g,7,26,4);v=s.g.max(2);C=cv2.cvtColor(np.array([[hx(c) for c in (frm or pal)]],np.uint8),cv2.COLOR_BGR2LAB)[0].astype(np.float32);L=cv2.cvtColor(g,cv2.COLOR_BGR2LAB).astype(np.float32);dd=((L[:,:,None]-C[None,None])**2).sum(3);q=np.argmin(dd,2).astype(np.uint8)
+        if tol:m&=dd.min(2)<tol*tol
+        bh=cv2.morphologyEx(cv2.GaussianBlur(v.astype(np.float32),(0,0),.7),cv2.MORPH_BLACKHAT,el(5));ink=(v<th)|((bh>(22 if th>50 else 9))&(v<150));ink=cv2.dilate(ink.astype(np.uint8),el(1))>0;m&=~ink&~s.ext;q=cv2.medianBlur(q,5)
         for j in range(len(pal)):
             n,l,st,_=cv2.connectedComponentsWithStats(((q==j)&m).astype(np.uint8))
             for i in range(1,n):
@@ -21,6 +22,10 @@ class A2(Art):
                     z=l==i;d=(cv2.dilate(z.astype(np.uint8),el(3))>0)&m&~z
                     if d.any():q[z]=np.bincount(q[d]).argmax()
         for j,c in enumerate(pal):s.g[m&(q==j)]=hx(c)
+        return s
+    def join(s,o,P):
+        w=min(s.g.shape[1],o.g.shape[1]);m=pm(s.g.shape,P)[:,:w]
+        for k in('g','ext','pad'):getattr(s,k)[:,:w][m]=getattr(o,k)[:,:w][m]
         return s
     def stroke(s,P,c,w=16):
         P=[np.array(p,float) for p in P];L=[];R=[]
@@ -41,7 +46,7 @@ class A2(Art):
         m=np.zeros(s.g.shape[:2],np.uint8);cv2.fillPoly(m,[np.round(np.array(spline(E,True))).astype(np.int32)],1);m=cv2.dilate(m,el(r))>0
         for q in keep:m&=~pm(s.g.shape,q)
         s.g[m]=s.L(c);s.pad|=m;s.ext&=~m;s.X&=~m;return s
-def head(a,HP,face,eyes,brows,mouth=(),paints=(),hair=None,pal=None,hairpal=None,skin=SK,names=('N','F'),tag='',r=10,grow=13,browpal=None,browp=None,keep=(),facepal=None,drop=(),small=16,th=56,noink=None,wh=226,walls=(),ear=()):
+def head(a,HP,face,eyes,brows,mouth=(),paints=(),hair=None,pal=None,hairpal=None,skin=SK,names=('N','F'),tag='',r=10,grow=13,browpal=None,browp=None,keep=(),facepal=None,drop=(),small=16,th=56,noink=None,wh=226,walls=(),ear=(),hfrm=None):
     """a whole head from a drawing: brows and eyes come off as things of their own, the mouth is painted away. face: the inside of the face (nothing is painted beyond it). eyes: a point in each white, or None, or a finished outline. returns parts, outlines, and what was measured"""
     P={};E={};I={};F=pm(a.g.shape,face);hairpal=hairpal or HAIR;browpal=browpal or [BR1,BR2]
     raw=a.g.copy()
@@ -61,5 +66,9 @@ def head(a,HP,face,eyes,brows,mouth=(),paints=(),hair=None,pal=None,hairpal=None
     for q in keep:m&=~pm(F.shape,q)
     a.g[m]=a.L(skin);a.pad|=m;a.ext&=~m;a.X&=~m
     for q,c in paints:a.paint(q,c)
-    if hair is not None:a.flat(hair,hairpal,drop=ear)
+    sk0=next((q[0] for q in (pal or []) if not isinstance(q,str) and q[-1]==skin),skin)
+    if hair is not None:a.flat(hair,list(hairpal)+[skin],drop=ear,frm=list(hfrm or hairpal)+[sk0])
     P['head'+tag]=a.part(HP,(pal or HAIR+S2),most=.55,small=small,grow=grow,drop=drop,th=th,noink=noink,walls=walls);return P,E,I
+def shape(P,col,w=2.6,curve=True):
+    """a small piece from an outline written by hand (a brow the tracer can't catch): colour inside, ink line w wide round it"""
+    P=np.array(spline(P,True,6) if curve else P,float);x0,y0=np.floor(P.min(0)-10);m=np.zeros((int((P[:,1].max()-y0+12)*U),int((P[:,0].max()-x0+12)*U)),np.uint8);cv2.fillPoly(m,[np.round((P-[x0,y0])*U*16).astype(np.int32)],1,cv2.LINE_8,4);o=cv2.dilate(m,el(int(w*U/2)))>0;i=cv2.erode(m,el(int(w*U/2)))>0;return dict(sil=poly(o,x0,y0,mn=2),cols=[[col,poly(o,x0,y0,mn=2)],[INK,poly(o&~i,x0,y0,mn=2)]])

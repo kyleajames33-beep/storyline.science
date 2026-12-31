@@ -1,0 +1,41 @@
+// Des standing (Episode 3). parts: build_desstand.py. sole y 1640 (near), 1622 (far), middle x 440.
+// poses: hang | palm (far hand held out) | up (far palm raised: wave with p.arm={F:{f:8*sin(t*9)}}) | hathold (hat in both hands) | hatoff (his far hand lifts the hat off) | bucket | handles | plate (p.noPie) | spoon (p.food: 0 none, 'brown' as drawn, else peach; p.steam 0..1; p.ik={F:pan(u)}) | tub | dry (p.ik={N:{x,y}}: the towel goes round)
+// both hands on something (hathold, bucket, handles, tub; dry: the far one): p.hold={x,y,a} moves it with the hands
+// looks: hat, bare, blow (cheeks full, for the hot spoon), down (half shut eyes, looking into the tub; also over other things in his hands)
+const {Twin3,sp,rot,mix,sm,taper,sin}=require('./ep3twin'),desface=require('./desface');
+const F0={eyes:{N:{k:'N',pc:[515,280],pr:[8.4,10.4],pk:[10,8],flick:[-3,2,3,2]},F:{k:'F',pc:[571,281],pr:[6.8,10],pk:[6,8],lw:5.8,flick:[-2,0,4,4],under:10}},
+ thin:[[[490,262],[497,252],[512,247],[524,251],[529,261]],[[563,258],[569,252],[577,252],[583,261]],[[475,294],[480,302],[489,306]],[[497,309],[508,310.5],[519,306],[526,299]],[[461,279],[468,279],[475,282]],[[461,290],[466,288],[473,286]],[[456,346],[460,333],[470,326],[481,325]],[[393,322],[391,312],[394,303],[402,299],[411,304],[417,312],[410,316],[410,324],[417,332]]],
+ bridge:[[562,249],[557,262],[556,278],[561,293],[573,306],[591,319]],m:{L:[497,390],R:[557,397],h:40,line:[[520,405],[530,408.5],[540,408.5],[549,405]]},tash:{n:'tash',c:[540,370],w:90},nose:'nose',brows:[['browN',[505,228],-1],['browF',[586,232],1]]};
+const nl=(S,W)=>S.line(sp([[516,337],[517,329],[524,324],[534,325]]),W,3.2,'#b3643f');
+const face=o=>{const f=desface(o);return(S,H,W,q)=>{f(S,H,W,q);nl(S,W);};};
+// blowing on a hot spoon: cheeks full (face.puff 0..1), lips round. it can't speak
+const FW={eyes:{N:{k:'NW',pc:[508,306],pr:[10,11],pk:[9,13],flick:[-2,1,4,2],uc:'#1a1512',under:18},F:{k:'FW',pc:[572,310],pr:[8,10],pk:[6,11],lw:5.8,flick:[0,0,3,3],uc:'#1a1512',under:14}},thin:[[[490,288],[498,274],[512,270],[526,276],[531,290]],[[566,290],[572,283],[580,283],[586,295]],[[475,320],[480,328],[488,333]],[[496,338],[510,340],[524,331]],[[462,302],[469,303],[476,307]],[[462,313],[468,310],[475,311]],[[393,328],[391,316],[394,307],[402,303],[411,309],[417,318],[410,321],[410,328],[415,338]]],bridge:[[569,271],[560,290],[557,308],[561,326],[571,339],[581,347]],brows:[['browNW',[512,244],-1],['browFW',[594,250],1]]};
+// looking down at what is in his hands
+const u=q=>q.map(([x,y])=>[x+34,y+20]);
+const FD={eyes:{N:{k:'ND',pc:u([[505,321]])[0],pr:[9.6,9.6],pk:[13,6],flick:[-4,0,4,0],uc:'#1a1512',under:24,lw:6.6},F:{k:'FD',pc:u([[568,338]])[0],pr:[8,9],pk:[7,6],lw:6,flick:[-2,-3,3,5],uc:'#1a1512',under:20}},thin:[[[472,300],[478,290],[486,283]],[[526,284],[530,294],[531,303]],[[464,324],[472,334],[486,341],[500,342],[514,336]],[[541,238],[556,234],[572,235],[584,241]],[[561,307],[567,297],[576,293],[586,298],[590,311]],[[454,298],[462,300],[466,304]],[[452,308],[460,307],[466,309]],[[418,376],[422,362],[432,350],[446,344]],[[498,364],[500,354],[510,351],[520,356]],[[384,294],[388,284],[394,281],[402,286],[408,298],[398,302],[397,308],[402,314]]].map(u),
+ bridge:u([[566,301],[557,315],[555,332],[559,350],[569,367],[577,379]]),m:{L:u([[470,414]])[0],R:u([[522,416]])[0],h:30,w:5,col:'#1a1512',jaw:12,line:u([[479,431],[491,427],[504,427],[517,433]])},brows:[['browND',u([[508,270]])[0],-1],['browFD',u([[590,276]])[0],1]]};
+const fd=desface({...FD,brows:[]}),faceD=(S,H,W,f)=>{fd(S,H,W,f);S.part('tashD',W);const w=f.worry||0,b=f.brow||0;for(const [n,c,d]of FD.brows)S.part(n,(x,y)=>{const q=rot([x,y],c,d*w*8);return W(q[0],q[1]-b*10);});};
+const HAIR=[[[457,156],[459,140],[469,122],[486,108]],[[470,154],[484,136],[504,119],[528,109]],[[486,150],[504,135],[522,125],[541,127]]],WR=[[[516,180],[530,177],[545,181],[560,180]],[[489,200],[506,193],[522,192],[545,197],[575,196]]];
+const UNDER=[[[404,440],[412,404],[424,360],[500,440],[498,466],[482,468],[478,530],[472,552],[448,512]],'#fbad79'];
+const N={k:'N',part:'armN',S:[300,560],E:[258,765],W:[262,905]},HF={k:'F',part:'hangF',S:[552,560],E:[582,765],W:[606,915]};
+// the steam of the drawing, always rising: p.steam 0..1, p.t the time
+const steam=(S,W,p)=>{const a=p.steam||0;if(!a)return;const o=W(610,455),t=p.t||0;S.c.save();for(let i=0;i<4;i++){const u=((t*.45+i*.25)%1),n=i%2?'steamA':'steamB',c=i%2?[634,362]:[652,398],z=(.45+.6*u),x=(i-1.5)*13+Math.sin(t*2+i*2)*5*u;S.c.globalAlpha=a*Math.sin(Math.PI*u)*.9;S.part(n,(X,Y)=>[o[0]+x+(X-c[0])*z,o[1]-26-u*78+(Y-c[1])*z]);}S.c.restore();};
+const des=()=>new Twin3({art:'desstand',mid:440,sole:1640,hip:[440,825],top:500,breath:7,low:['shorts'],body:'torso',jaw:{headB:{y0:396,y1:446,x0:452,x1:502},headH:{y0:396,y1:446,x0:452,x1:502},headD:{y0:436,y1:478,x0:440,x1:490,h:12}},puff:{headW:{c:[436,408],r:60,k:.16,to:[20,-10]}},turn:{'hat>blow':[-12,10.6,6.5],'hat>down':[-10,17.5,18],'blow>down':[2,7,11.5]},
+ legs(S,p,W){for(const n of['legF','bootF','legN','bootN'])S.part(n,W);},
+ heads:{hat:{part:'headH',neck:[440,440],neckTo:120,neckPart:'neck',under:UNDER,face:face(F0)},bare:{part:'headB',neck:[440,440],neckTo:120,neckPart:'neck',under:UNDER,face:face({...F0,hair:HAIR,thin:[...F0.thin,...WR]})},
+  blow:{part:'headW',neck:[440,440],neckTo:120,neckPart:'neck',under:UNDER,face:desface(FW)},down:{part:'headD',neck:[440,440],neckTo:120,neckPart:'neck',under:UNDER,face:faceD}},
+ poses:{hang:{back:[HF],front:[N]},palm:{back:[{k:'F',part:'palmF',S:[552,560],E:[600,765],W:[690,697]}],front:[N]},
+  up:{back:[{k:'F',part:'upF',S:[552,560],E:[632,745],W:[698,625]}],front:[N]},
+  hathold:{hold:{c:[462,770],k:['N','F']},back:[{k:'F',part:'hatFs',S:[560,560],E:[735,705],W:[742,790]}],mid:[{obj:1,part:'hatW'}],front:[{k:'N',part:'hatN',S:[300,560],E:[140,745],W:[178,800]},{k:'F',part:'hatFh',with:true,S:[560,560],E:[735,705],W:[742,790]}]},
+  bucket:{hold:{c:[480,905],k:['N','F']},back:[{k:'F',part:'bukFs',S:[560,564],E:[618,724],W:[580,830]}],mid:[{obj:1,part:'bucket'}],front:[{k:'F',part:'bukF',with:true,S:[560,564],E:[618,724],W:[580,830]},{k:'N',part:'bukN',S:[295,564],E:[270,734],W:[362,832]}]},
+  handles:{hold:{c:[480,650],k:['N','F']},back:[{k:'F',part:'hanFs',S:[575,560],E:[668,770],W:[600,790]}],mid:[{k:'N',part:'hanNs',S:[305,560],E:[230,770],W:[330,790]},{obj:1,part:'taps'}],front:[{k:'F',part:'hanF',with:true,S:[575,560],E:[668,770],W:[600,790]},{k:'N',part:'hanN',with:true,S:[305,560],E:[230,770],W:[330,790]}]},
+  plate:{back:[{k:'F',part:['plaF','plaP','pie','plaT'],stiff:['plaP','pie'],hide:(n,p)=>n==='pie'&&p.noPie,S:[552,560],E:[682,690],W:[815,638]}],front:[N]},
+  hatoff:{back:[],front:[N,{k:'F',part:['offHat','offF'],stiff:['offHat'],S:[556,552],E:[752,548],W:[746,378]}]},
+  spoon:{back:[{k:'F',part:['spoon','food','foodP','spoF'],stiff:['spoon','food','foodP'],hide:(n,p)=>n==='food'?p.food!=='brown':n==='foodP'?p.food==='brown'||p.food===0:false,after:steam,S:[552,560],E:[665,712],W:[726,582]}],front:[N]},
+  tub:{hold:{c:[552,725],k:['N','F']},back:[{k:'F',part:'tubFs',S:[552,560],E:[650,760],W:[672,740]}],mid:[{obj:1,part:'tub'}],front:[{k:'N',part:'tubN',S:[300,560],E:[230,765],W:[345,765]},{obj:1,part:'tubFh'}]},
+  dry:{hold:{c:[627,634],k:['F']},mid:[{k:'F',part:'dryFb',S:[552,560],E:[590,800],W:[700,790]},{obj:1,part:'plate',draw:(S,W)=>{S.part('plate',(x,y)=>W([x,y]));const o=[];for(let i=0;i<=48;i++){const a=i/48*2*Math.PI;o.push([627+100*Math.cos(a),634+110*Math.sin(a)]);}S.line(o,(x,y)=>W([x,y]),2.6,'#4a4340');}},{obj:1,part:'dryFh'}],front:[{k:'N',part:['towel','dryN'],stiff:['towel'],S:[300,560],E:[265,765],W:[445,702]}]}}});
+// his four heads for the other drawings of him: heads(neck in that drawing, {neckPart, under, neckTo}), g.borrow with HEADP, g.jaw and g.puff from here
+const HEADP=['headB','headH','headW','headD','tash','tashD','nose','browN','browF','browNW','browFW','browND','browFD'],G=des().g,heads=(neck,o={})=>{const r={};for(const k in G.heads)r[k]={...G.heads[k],neck,neckTo:o.neckTo||120,neckPart:o.neckPart,under:o.under};return r;};
+// the spoon's way between his mouth (u 0) and the pan (u 1): p.ik={F:pan(u)}
+const pan=u=>({x:34*u-8*Math.sin(u*Math.PI),y:128*u,a:24*u});
+module.exports={des,pan,F0,HAIR,WR,HEADP,heads,G};
