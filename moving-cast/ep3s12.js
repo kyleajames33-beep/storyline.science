@@ -105,6 +105,9 @@ function trolley(c,T,s,tint){const q=pen(c,s,tint,T),M='#b08b52',H='#d8b878',SH=
  for(let i=0;i<3;i++){const y=842-i*24;q.P(sp([[984,y-34],[992,y-10],[1014,y+4],[1040,y+7],[1066,y+4],[1088,y-10],[1096,y-34]]),'#f7f3ea',6);}q.E(1040,760,56,13,'#e3dccd',5);
  const J=ring([[1150,700],[1210,696],[1206,730],[1228,780],[1226,834],[1196,850],[1158,850],[1132,832],[1132,780],[1152,732]]);q.L(sp([[1216,730],[1258,736],[1256,796],[1222,808]]),20).L(sp([[1216,730],[1258,736],[1256,796],[1222,808]]),10,'#f7f3ea');q.P(J,'#f7f3ea',7);q.F(ring([[1206,740],[1222,784],[1220,832],[1196,844],[1204,800]]),'#ddd5c4');
  bar(A,B,17);bar(A,[520,1420]);bar(D,[990,1446]);bar([520,840],[990,866],4);cast(fl[0]);cast(fl[3]);}
+// the push bar where it lies in front of his jacket: drawn after him, it stops at his fists
+function trolleyBar(c,T,s,tint){const q=pen(c,s,tint,T),M='#b08b52',H='#d8b878',y=x=>744-(x-520)*10/302,bar=(a,b)=>q.L([[a,y(a)],[b,y(b)]],26).L([[a,y(a)],[b,y(b)]],16,M).L([[a,y(a)-2],[b,y(b)-2]],3,H);bar(TB[0],TB[1]);bar(TB[2],TB[3]);}
+const TB=[424,462,582,768];
 // a big pot, x,y the middle of its foot, w its width. front(): the wall in front of the spoon
 function pot(c,x,y,w,h,tint,part,sw=3){const q=pen(c,1,tint);const r=w/2,e=r*.24;if(part==='back'){q.E(x,y-h,r,e,'#3d4046',sw);q.E(x,y-h+3,r-7,e-3,'#d8a066',0);return;}const O=[];for(let i=0;i<=20;i++){const u=PI-i/20*PI;O.push([x+r*cos(u),y-h+e*sin(u)]);}for(let i=0;i<=20;i++){const u=i/20*PI;O.push([x+r*.95*cos(u),y-e*.6+e*.8*sin(u)]);}
  for(const d of[-1,1]){q.L(sp([[x+d*(r-2),y-h*.72],[x+d*(r+13),y-h*.74],[x+d*(r+13),y-h*.56],[x+d*(r-2),y-h*.55]]),8).L(sp([[x+d*(r-2),y-h*.72],[x+d*(r+13),y-h*.74],[x+d*(r+13),y-h*.56],[x+d*(r-2),y-h*.55]]),3.4,'#8d8f96');}
@@ -167,4 +170,4 @@ const coin=(q,x,y,a=0)=>q.E(x,y,24,10,'#d9ab45',4,a).E(x-2,y-2,15,5.4,'#f0cf74',
 // foam round something that goes into the water at x,y
 const FO=[[-46,4,17],[-26,8,21],[2,10,23],[28,8,20],[48,3,16],[-34,-7,13],[-12,-3,15],[16,-4,16],[38,-7,12]];
 const foam=(c,x,y,k,t,tint)=>{const q=pen(c,k,tint),B=FO.map(([a,b,r],i)=>[x+(a+1.6*sin(t*1.3+i*1.7))*k,y+(b+1.4*sin(t*1.1+i*2.3))*k,r*k*(1+.05*sin(t*1.9+i*2.9))]);for(const [a,b,r]of B)q.E(a,b,r+2.6,r+2.6,'#1a1512',0);for(const b of B)q.E(b[0],b[1],b[2],b[2],'#dbe1ec',0);for(const b of B)q.E(b[0]-b[2]*.12,b[1]-b[2]*.18,b[2]*.8,b[2]*.78,'#f8f9fc',0);};
-module.exports={foam,pen,ring,horse,wagon,ambulance,dog,trolley,pot,hook,handsMary,driver,inside,kitchenWall,curtains,room35,cottageWall,glass,cityLights,coin,WIN};
+module.exports={foam,pen,ring,horse,wagon,ambulance,dog,trolley,trolleyBar,TB,pot,hook,handsMary,driver,inside,kitchenWall,curtains,room35,cottageWall,glass,cityLights,coin,WIN};

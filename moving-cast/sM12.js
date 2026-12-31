@@ -61,12 +61,15 @@ function hands(c,t){const CM=[560,430,1.7];cam(c,...CM);LA.back(c,t,{tub:false,c
 const LH=[[[1920,200,'rgba(255,250,226,.12)'],[300,1000,'rgba(70,40,52,.14)']]],mhp=y=>HO.size(y)/1.7,CLN={x:868,y:984,mu:872},POR={x:1240,y:1000,mu:852},CK={x:520,y:752,m:306,mu:862,dir:-1};
 const stop=t=>1-sm(t,34.72,34.98);
 let PH=0;const cookP=(t,x={})=>{const k=stop(t);void PH;return X.p('mary',t,{pose:'stir',arm:stir(Math.min(t,34.98),k),face:{open:0,wide:0,worry:.5+.6*(1-k),smile:-.35,lid:0,brow:.35*(1-k)},eyes:[[0,[.4,.5]],[27.9,[.2,.55]],[34.78,[-.8,.0]]],head:3.5*k-1*(1-k),...x});};
-function cook(x,t,CM){cam(x,...CM);const q=CK,f=CM[2];void f;X12.pot(x,404,497,104,50,TK,'back',2.4);lit(x,[[[300,300,'rgba(255,214,140,.14)'],[900,900,'rgba(80,30,20,.12)']]],y=>{cam(y,...CM);put(y,mc,cookP(t),q);});cam(x,...CM);X12.pot(x,404,497,104,50,TK,'front',2.4);S3.steam(x,404,444,t,1.0,.8,{w:46,n:4});}
+// the top of the stove comes towards us, so that the pan stands on it
+function hob(x){const I='#1a1512',P=(f,w,Q)=>{x.beginPath();Q.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath();x.fillStyle=TK(f);x.fill();if(w){x.strokeStyle=I;x.lineWidth=w;x.lineJoin='round';x.stroke();}};
+ P('#4d474a',2.4,[[84,478],[448,478],[470,514],[60,514]]);P('#332e32',2.4,[[60,514],[470,514],[470,526],[60,526]]);x.fillStyle='rgba(255,220,190,.16)';x.fillRect(64,511,402,2.6);for(const X_ of[200,404]){x.beginPath();x.ellipse(X_,497,64,13,0,0,7);x.fillStyle=TK('#2a2629');x.fill();x.strokeStyle=I;x.lineWidth=2;x.stroke();}}
+function cook(x,t,CM){cam(x,...CM);const q=CK,f=CM[2];void f;hob(x);X12.pot(x,404,497,104,50,TK,'back',2.4);lit(x,[[[300,300,'rgba(255,214,140,.14)'],[900,900,'rgba(80,30,20,.12)']]],y=>{cam(y,...CM);put(y,mc,cookP(t),q);});cam(x,...CM);X12.pot(x,404,497,104,50,TK,'front',2.4);S3.steam(x,404,444,t,1.0,.8,{w:46,n:4});}
 const laughK=(t,a)=>sm(t,a,a+.25);
 function corridor(c,t,CM,o={}){cam(c,...CM);HO.back(c,t,{steam:0,out:x=>{X12.hook(x,634,384,.56,TK,{sway:.5*sin(t*.7)});cook(x,t,CM);cam(x,...CM);}});cam(c,...CM);shade(c,CLN.x+10,CLN.y-4,96,12,.2,'90,56,50');shade(c,POR.x+150,POR.y-2,300,17,.18,'90,56,50');
   const k1=laughK(t,34.62)*.9,k2=laughK(t,35.05),l1=laugh(t,k1),l2=laugh(t+.13,k2);
   lit(c,LH,x=>{cam(x,...CM);const m1=mhp(CLN.y),m2=mhp(POR.y),pp=X.p('porter',t,{pose:'push',eyes:[[0,'cleaner'],[27.9,[-.4,.5]],[30.7,'cleaner']],chest:l2.chest,head:l2.head-2*sm(t,33,33.3)*(1-k2),breath:l2.breath,face:{open:l2.open*k2,smile:.35+.2*k2,laugh:k2>.6?1:0,worry:-.1,brow:.35*(sm(t,33.0,33.2)-sm(t,34.4,34.7))}}),A=E.at(po,{...POR,m:m2});
-   X12.trolley(x,A.T,A.s,TH);po.draw(x,pp,A.T,A.s);
+   X12.trolley(x,A.T,A.s,TH);po.draw(x,pp,A.T,A.s);X12.trolleyBar(x,A.T,A.s,TH);
    put(x,cl_,X.p('cleaner',t,{pose:'lean',mop:.5*sin(t*.8),eyes:[[0,'porter'],[29.2,[.4,.6]],[30.5,'porter'],[31.9,[.75,.35]],[32.9,'porter']],chest:l1.chest,head:l1.head+2*sm(t,30.6,30.9)*(1-k1),breath:l1.breath,face:{lid:.36*(1-.4*sm(t,33.2,33.5)),open:l1.open*k1,smile:.3+.3*k1,brow:-.1}}),{...CLN,m:m1});});
   cam(c,...CM);HO.front(c,t);if(o.words){words(c,t,26.0,30.1,'Sloane Hospital for Women',{size:58,y:950});words(c,t,26.0,30.1,'New York, 1915',{size:58,y:1018});}}
 // ---------------------------------------------------------------- a name on a hook
