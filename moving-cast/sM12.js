@@ -33,7 +33,7 @@ const LOOK=pl=>pl;void LOOK;
 const ISL={x:640,y:886};
 function island(c,t){const CM=[806,606,1.24],y=ISL.y,m=mi(y);cam(c,...CM);IS.back(c,t,{city:0});cam(c,...CM);shade(c,ISL.x+6,y-2,54,7,.24);shade(c,ISL.x+110,y+4,34,5,.22);
   const up=sm(t,9.0,9.3)-sm(t,10.6,10.9);lit(c,LI,x=>{cam(x,...CM);put(x,md,X.p('mary',t,{pose:'fold',eyes:[[0,[.9,-.05]],[8.95,[.75,.9]],[10.55,[.95,-.05]]],face:{open:0,wide:0,worry:.7,smile:-.3},head:4*up-1.5*sm(t,11,11.3),hy:0}),{...ISL,m,mu:855});
-   X12.dog(X12.pen(x,.78,TI,p=>[ISL.x+112+p[0]*.78,y+6+p[1]*.78]),{head:-9+7*(1-sm(t,8.2,8.5))-5*up,ear:3*sin(t*1.3)+16*Math.pow(Math.max(0,sin(t*.9+1)),14),wag:10*sin(t*9)*up,lid:X.p('boss',t+3).face.lid});});IS.front(c,t);}
+   X12.dog(X12.pen(x,.78,TI,p=>[ISL.x+112+p[0]*.78,y+6+p[1]*.78]),{head:-9+7*(1-sm(t,8.2,8.5))-5*up,ear:3*sin(t*1.3)+16*Math.pow(Math.max(0,sin(t*.9+1)),14),wag:10*sin(t*9)*up,lid:X.p('boss',t+3).face.lid});});IS.front(c,t);words(c,t,6.95,11.6,'North Brother Island, New York');}
 function letgo(c,t){const CM=[872,684,1.98],y=920,m=mi(y);cam(c,...CM);IS.back(c,t,{city:0});cam(c,...CM);shade(c,680,y-2,64,9,.24);shade(c,832,y+8,40,6,.22);const dn=sm(t,14.35,14.75)-sm(t,15.5,15.75);
   lit(c,LI,x=>{cam(x,...CM);put(x,mh,X.p('mary',t,{pose:'bag',swing:1.1*sin(t*.9),eyes:[[0,[.95,-.12]],[14.3,[.7,.95]],[15.45,[-.75,-.05]],[16.1,[.9,-.1]]],face:{open:0,wide:0,worry:.55,brow:.15*sm(t,15.4,15.6),smile:-.15+.3*dn},head:3.5*dn-1.5*sm(t,15.45,15.7)}),{x:676,y,m,mu:855});
    X12.dog(X12.pen(x,.86,TI,p=>[832+p[0]*-.86,y+10+p[1]*.86]),{head:-10-6*dn,ear:2.5*sin(t*1.3)+12*dn,wag:14*sin(t*11)*(.25+.75*dn),lid:X.p('boss',t+5).face.lid});});}

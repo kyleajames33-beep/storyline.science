@@ -108,5 +108,6 @@ const LIFT=T(0,[[43.0,.55,6.5,.95],[45.25,.9,.6,.97]]),GL=T(0,[[43.05,.6,1,.95],
 const left=x=>pbox(x,{x:1536,y:668,w:92,a:-9,flip:0},TINT);
 function glass(c,t){const l=LIFT(t),g=GL(t),sw=sm(t,44.55,44.75)*(1-sm(t,44.8,45.0));all(c,t,[1440,490,2.0],{noDes:true,onSeat:left,sit:{x:1300,y:930,m:452},jay:{chest:l,head:-3*sm(t,43.2,43.6)*(1-sm(t,45,45.3)),eyes:[[0,[-.7,.6]],[44.9,'moala']],face:{lid:.35*sm(t,43.5,43.7)*(1-sm(t,44.9,45.1)),worry:.3,smile:-.3+.5*sm(t,45.6,46.1),open:.18*sm(t,43.35,43.55)*(1-sm(t,44.45,44.6))},hy:-4*sw,arm:{N:{x:70,y:6}}},moala:{arm:{F:{x:10*g,y:-118*g,h:27*sm(t,43.45,43.9)*(1-sm(t,44.75,45.15))},N:{x:-70,y:-74}},chest:3*g,eyes:[[0,[.8,.35]],[45.1,'jay']],face:{worry:.35,smile:-.1+.45*sm(t,45.3,45.9)}},mate:{eyes:[[0,'jay']],lv:{droop:.3-.4*sm(t,45.5,46.2),t}}});}
 const SH=[A,B,door,mum,sits,typhoid,sits,where,kev,die,boxFront,boxBack,glass];
-function frame(c,t){SH[shot(t)](c,t);}
+function frame(c,t){SH[shot(t)](c,t);if(t<3.6)words(c,t,.35,3.4,'Two weeks later');}
+const {words}=require('./ep3s11');
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);

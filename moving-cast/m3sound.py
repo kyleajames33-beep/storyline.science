@@ -8,7 +8,7 @@ def noise(m,t,d,g,lo,hi,env,pan=0,seed=1,grain=0):
     if grain:k=max(8,int(SR/grain));y*=np.interp(np.arange(n),np.arange(0,n+k,k),r.random(len(np.arange(0,n+k,k)))**2.2)
     y*=env(u);y*=g/np.abs(y).max();a=int(t*SR);z=m.X[a:a+n];z+=y[:len(z),None]*np.array([1-max(0,pan),1+min(0,pan)])
 def S3(m):
-    m.bed(F1+'yard.mp3',-49);m.music(arp(.2,(50,57,62,60),.5,.3),-33,(2.3,3))
+    m.bed(F1+'yard.mp3',-49,0,8.3,fo=.4);m.bed(F1+'yard.mp3',-57,8.2,None,fi=.4);m.music(arp(.2,(50,57,62,60),.5,.3),-33,(2.3,3))
     # a car pulls up hard outside, its door, the kitchen door
     noise(m,8.30,.72,.050,260,2400,lambda u:np.minimum(1,u*3)*(1-np.clip((u-.86)/.14,0,1)),.3,3,170);noise(m,8.30,.60,.045,45,150,lambda u:np.minimum(1,u*5)*(1-u)**.6,.3,4)
     m.add(F1+'slam.mp3',0,.8,9.0,-34,.005,.4,lp=1900,pan=.3);m.add(F1+'dooropen.mp3',0,.62,9.28,-32,.01,.3,pan=.25)

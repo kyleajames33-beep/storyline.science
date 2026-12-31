@@ -88,5 +88,6 @@ function title(c,t){const CM=[520,560,1.9];cam(c,...CM);HK.back(c,t,{steam:0});H
  const w=(s,y,z,col,a)=>{if(a<=0)return;c.globalAlpha=a;c.font=`${z}px Fell`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='rgba(12,9,10,.6)';c.fillText(s,1244,y+5);c.fillStyle=col;c.fillText(s,1240,y);c.globalAlpha=1;c.textAlign='left';};
  w('Des & Mate',390,60,'#f0be6e',sm(t,29.3,29.6));w('THE COOK WHO',540,128,'#f3ead6',sm(t,29.6,29.9));w('NEVER GOT SICK',690,128,'#f3ead6',sm(t,30.1,30.4));}
 const SHOTS=[black,verandah,faces,staff,win,clothShot,upstairs,doorA,doorB,title];
-function frame(c,t){const f=SHOTS[shot(t)];if(f)f(c,t);else{c.setTransform(1,0,0,1,0,0);c.fillStyle='#333';c.fillRect(0,0,1920,1080);}}
+const {words}=require('./ep3s11');
+function frame(c,t){const f=SHOTS[shot(t)];if(f)f(c,t);if(t>1.1&&t<5.1)words(c,t,1.35,4.9,'Oyster Bay, New York, 1906');if(t>15.02&&t<19.62)words(c,t,15.2,19.4,'Six months later. Another house.');if(f){}else{c.setTransform(1,0,0,1,0,0);c.fillStyle='#333';c.fillRect(0,0,1920,1080);}}
 module.exports={frame,END,wav:V.wav};if(require.main===module)S.run(module.exports);

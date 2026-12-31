@@ -125,11 +125,11 @@ function fork(c,t){in07(()=>{const a=R1(t),o=OUT(t),v=R3(t),k=1-sm(v,0,.62),w=.6
   hall(c,t,[628,497,1.86],x=>{put(x,mf,X.p('mary',t,{...p,eyes:[[0,'soper']],face:{worry:-.2,brow:-.15,smile:-.4},chest:-1.2*a+1.2*o-1.5*v}),{x:465,y:962,m:408,mu:862,mid:600});},
   {patch:true,fork:t<CLOSE,mid:x=>put(x,mo,X.p('moala',t,{pose:'hang',eyes:[[0,'mary'],[51.8,[.75,.7]],[53.0,'mary']],face:{worry:1.2,smile:-.5,brow:.5*sm(t,52.4,52.7)}}),{x:1040,y:893,m:352,dir:-1})});});}
 // the fork comes up. he goes back, Doctor Moala goes back through the door
-const UPF=T(0,[[52.34,.62,1,.95]]),LUNGE=T(0,[[52.98,.34,1,.9]]);
+const UPF=T(0,[[52.34,.62,1,.95]]),LUNGE=T(0,[[52.98,.26,1,.86]]),WIND=t=>sm(t,52.80,52.95)*(1-sm(t,52.98,53.08));
 const SHIELD=T(0,[[53.0,.26,1,.9]]),LEANB=T(0,[[53.0,.24,11,.72],[53.5,.4,6,.95]]);
 function threat(c,t){in07(()=>{const v=UPF(t),k=1-sm(v,0,.62),g=LUNGE(t),bk=T(0,[[53.02,.42,1,.95]])(t),CM=[905,520,1.52],r=sm(t,53.12,53.62),bob=10*Math.abs(sin(r*Math.PI*2));
   const pm=X.p('moala',t,{pose:'hang',eyes:[[0,'soper'],[52.6,'mary']],y:-bob,chest:-3*sm(t,52.95,53.15),face:{worry:1.3,smile:-.5,brow:.8*sm(t,52.7,52.85),open:.22*sm(t,52.98,53.1)}}),MO={x:mix(1092,1052,r),y:mix(908,868,r),m:mix(356,338,r)},inn=r>.35;
-  hall(c,t,CM,x=>{put(x,mf,X.p('mary',t,{pose:'down',to:'fork',u:cl(v),arm:{N:{u:29*k-20*g,f:3*k+22*g,h:30*k+10*g}},eyes:[[0,'soper']],face:{worry:-.3,brow:-.2,smile:-.45},chest:2-3*v+7*g,x:62*g}),{x:632,y:962,m:408,mu:862,mid:600});
+  hall(c,t,CM,x=>{put(x,mf,X.p('mary',t,{pose:'down',to:'fork',u:cl(v),arm:{N:{u:29*k-26*g,f:3*k+30*g,h:30*k+10*g}},eyes:[[0,'soper']],face:{worry:-.3,brow:-.2-.15*g,smile:-.45},chest:2-3*v-5*WIND(t)+13*g,x:-46*WIND(t)+178*g,y:-16*sin(cl((t-52.98)/.24)*Math.PI)}),{x:632,y:962,m:408,mu:862,mid:600});
    const sh=SHIELD(t),ln=LEANB(t),ks=SO.m/828,s1=sm(t,53.14,53.34),s2=sm(t,53.32,53.52),s3=sm(t,53.52,53.70),s4=sm(t,53.68,53.86),bx=105*(s1+s2)/2+95*(s3+s4)/2,fB=105*s1+95*s3,fA=105*s2+95*s4,up=(a,b)=>-34*sin(cl((t-a)/(b-a))*Math.PI);
    x.save();x.translate(SO.x+bx*ks,SO.y);x.rotate(ln*Math.PI/180);x.translate(-SO.x-bx*ks,-SO.y);
    put(x,so,X.p('soper',t,{pose:'read',eyes:[[0,'mary']],chest:2*sh,head:-ln*.45,x:bx,y:-7*Math.abs(sin((t-53.14)*Math.PI*5.2))*sm(t,53.14,53.2)*(1-sm(t,53.82,53.9)),step:{A:[fA-bx,up(53.32,53.52)+up(53.68,53.86),0],B:[fB-bx,up(53.14,53.34)+up(53.52,53.70),0]},arm:{N:{x:10*sh,y:-190*sh},F:{x:10*sh,y:-190*sh,h:-22*sh}},face:{brow:.1+1.3*sm(t,52.72,52.9),worry:.1+1.3*sm(t,52.72,52.95),smile:-.5*sh,open:.62*sm(t,52.98,53.08)}}),SO);x.restore();},

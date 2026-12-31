@@ -33,12 +33,14 @@ function forkOn(c,x,y,L,a,sq=.42){c.save();c.translate(x,y);c.scale(1,sq);c.rota
 const edgeLine=c=>{c.strokeStyle='#1a1512';c.lineWidth=2.6;c.lineCap='round';c.beginPath();c.moveTo(490,708.4);c.lineTo(1377,708.4);c.stroke();};
 const JX={x:1118,y:800,dir:-1,k:.95},SIT={x:1410,y:980};
 // the two of them and the table between them. o: mary(x) draws her, moala her pose, box how far the box is from its place, fork true: it lies there
-function two(c,t,o={}){const CM=o.cam||[1046,566,1.84];cam(c,...CM);W.back(c,t,{door:0,hat:false,chairR:false,drip:true});dark(c,1400,978,120,16);
+function two(c,t,o={}){const CM=o.cam||[1046,566,1.84];cam(c,...CM);W.back(c,t,{door:0,hat:false,chairR:false,drip:t<43.4});if(t>43.4)knob(c,864,440,.52);dark(c,1400,978,120,16);
   let G;wideP(c,CM,x=>{if(o.des){put(x,mate,mateP(t,o.mate),{x:1842,y:916,m:px(916),dir:-1});put(x,des,o.des,{x:1690,y:918,m:px(918),dir:-1});}put(x,jay,X.p('jay',t,{pose:'wrap',...(o.jay||{})}),{...JX,m:px(800)});if(o.mary)o.mary(x);else put(x,mf,maryP(t),{x:712,y:872,m:px(872)});const q={...SIT,m:px(980)};G=[o.moala||moalaP(t),E.at(ms,q)];ms.draw(x,G[0],G[1].T,G[1].s);});
   cam(c,...CM);W.table(c);edgeLine(c);if(o.fork)forkOn(c,880,680,142,-160);lit(c,LAMP,x=>{cam(x,...CM);if(o.box&&G[0].pose!=='slide')ms.boxAt(x,G[1].T,G[1].s,o.box[0],o.box[1]);if(G[0].pose!=='listen'||G[0].u>.55)ms.over(x,G[0],G[1].T,G[1].s);});cam(c,...CM);W.front(c,t,{table:false});}
 // ---------------------------------------------------------------- close: behind the table, the window, the door
 const CL_=[[[960,40,'rgba(255,220,130,.12)'],[960,1000,'rgba(60,20,40,.13)']]],cz=y=>C.size(y)/1.7;
-function closeUp(c,t,CM,f,o={}){cam(c,...CM);C.back(c,t,{drip:true,...o});lit(c,CL_,x=>{cam(x,...CM);f(x);});cam(c,...CM);C.table(c);if(o.on)o.on(c);C.front(c,t,{table:false});}
+// once Des has put the handle on, it is there in every picture
+function knob(c,x,y,k){c.save();c.translate(x,y);c.scale(k,k);c.translate(-862,-497);df.set(c,q=>q,1);cr((u,v)=>[u,v],20);c.restore();}
+function closeUp(c,t,CM,f,o={}){cam(c,...CM);C.back(c,t,{drip:t<43.4,...o});if(t>43.4)knob(c,971,425,.86);lit(c,CL_,x=>{cam(x,...CM);f(x);});cam(c,...CM);C.table(c);if(o.on)o.on(c);C.front(c,t,{table:false});}
 function B1(c,t){const u=sm(t,5.05,5.95);closeUp(c,t,[660,622,1.62],x=>put(x,mf,maryP(t,{eyes:[[0,[.85,.02]],[5.1,[.8,.45]],[5.6,[.7,1]]],head:6*u,hy:6*u,face:{lid:.12*u,worry:-2.4,brow:-.7,smile:-.8}}),{x:600,y:1240,m:cz(1240)}),{door:1});}
 const DSC=T(0,[[18.45,.35,1,.9],[19.62,.4,0]]);
 function boots(c,t){const d=DSC(t),dn=d>.5;two(c,t,{cam:[1362,560,1.74],des:X.p('des',t,{pose:'hang',look:'hat',eyes:[[0,'mary'],[18.42,[.35,1]],[19.7,'moala'],[21.3,'jay']],head:9*d,hy:8*d,face:{worry:.9,smile:-.2,lid:.25*d}}),mary:x=>put(x,mf,maryP(t),{x:712,y:872,m:px(872)}),

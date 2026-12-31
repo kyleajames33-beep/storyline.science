@@ -76,7 +76,7 @@ function openBook(c,x,y,w){const k=w/400;c.save();c.translate(x,y);c.scale(k,k);
 function peas(c,t){const m={eyes:[[0,'page'],[12.9,'mate'],[16.0,'page']],head:3*(1-sm(t,12.75,12.95)),face:{worry:.1,brow:.45*sm(t,12.8,13.1)*(1-sm(t,16,16.3)),smile:.1*sm(t,15,15.4)}},L=LEAN(t,m);
  scene(c,t,[1020,520,1.52],{people:x=>{ALL(t,{des:false,jay:false,bev:false,mate:{eyes:[[0,'moala'],[15.9,[.3,-.2]]],lv:{bloom:.5*sm(t,12.4,13)}}})(x);L.body(x);},on:x=>openBook(x,1108,852,268),over:L.hands});}
 // ---------------------------------------------------------------- Jayden at the board, Mate reads out
-const A1=acts(SM,16,29.1),RS1=t=>[mix(mix(1806,1486,sm(t,24,25)),1300,sm(t,26.5,27.2)),mix(330,352,sm(t,24,25))+148*sm(t,26.5,27.2)+46*sm(t,28.75,29.3)],R1=atBoard(A1,RS1,368,752),RUN=T(0,[[24.45,1.25,1,.96]]);
+const A1=acts(SM,16,29.1),RS1=t=>[mix(mix(1806,1486,sm(t,24,25)),1258,sm(t,26.5,27.2)),mix(330,352,sm(t,24,25))+148*sm(t,26.5,27.2)+46*sm(t,28.75,29.3)],R1=atBoard(A1,RS1,368,752),RUN=T(0,[[24.45,1.25,1,.96]]);
 function boardTalk(c,t){const q=R1(t),u=RUN(t),blank=sm(t,27.05,27.3);cam(c,1341,452,1.66);
  scene(c,t,[1341,452,1.66],{things:false,wall:x=>jayBack(x,t,{...q,F:R1},{face:{},eyes:[[0,[.5,-.4]],[27.3,[-.2,1]]],head:-6*sm(t,28.35,28.6)*(1-sm(t,28.95,29.35))+7*sm(t,28.95,29.35),hy:4*sm(t,28.35,28.6)+9*sm(t,28.95,29.35),chest:-1.5*sm(t,28.35,28.7)+4*sm(t,28.95,29.4)}),
   people:x=>put(x,mate,X.p('mate',t,{pose:'point',...require('./people/matestand').run(u),lines:8,eyes:[[0,'page'],[19.3,'jay'],[20.1,'page'],[20.6,[.8,-.2]],[23.4,'page'],[26.0,[.8,-.2]],[27.05,[.95,.25]]],head:-3*blank,lv:{droop:.45*sm(t,27.5,28.2)}}),{x:900,y:1140,m:M,dir:1})});if(q.on&&!q.rub){cam(c,1341,452,1.66);const p=tipAt(A1,t,RS1(t));B.dust(c,t,p[0],p[1]+6,.7);}}
