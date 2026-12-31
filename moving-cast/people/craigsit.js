@@ -2,7 +2,7 @@
 // p: breath, chest, head, hx, hy, paw: 0 open on the step .. 1 at his mouth, chew: -1..1, cheek 0..1, face:{lid,gaze,brow,open,wide}
 const C=require('../core'),{sp,limb,between}=require('../twin');const {cl,mix,sm,rot,mouth,sin,cos,R}=C;
 // his near arm on its way from the step to his mouth: five drawings, one after the other. at: how far along each one was drawn (0..1). S shoulder, E elbow, W wrist, as drawn
-const ARM=[{at:0,hand:185,part:['armP'],S:[392,650],E:[292,870],W:[262,1030],palm:[182,1044],swap:.5},{at:.36,hand:200,part:['armC'],swap:.35,S:[392,650],E:[345,848],W:[222,818],palm:[170,790]},{at:.60,part:['armA'],S:[392,650],E:[300,780],W:[200,640],palm:[214,572]},{at:.84,part:['armBu','armBf'],split:1,swap:.3,S:[390,640],E:[400,790],W:[468,580],palm:[534,520]},{at:1,part:['armMu','armMf'],split:1,S:[392,650],E:[400,770],W:[660,560],to:{S:[392,650],E:[462,752],W:[774,558]},palm:[716,545]}];
+const ARM=[{at:0,hand:185,part:['armP'],S:[392,650],E:[292,870],W:[262,1030],palm:[182,1044],swap:.5},{at:.36,hand:200,part:['armC'],swap:.35,S:[392,650],E:[345,848],W:[222,818],palm:[170,790]},{at:.60,part:['armA'],S:[392,650],E:[300,780],W:[200,640],palm:[214,572]},{at:.84,pad:[397,803,45],part:['armBu','armBf'],split:1,swap:.3,S:[390,640],E:[400,790],W:[468,580],palm:[534,520]},{at:1,part:['armMu','armMf'],split:1,S:[392,650],E:[400,770],W:[660,560],to:{S:[392,650],E:[462,752],W:[774,558]},palm:[716,545]}];
 class CraigSit extends C.Fig{constructor(){super('craigsit');}
  // which drawing, and where its joints are now. each one is only ever bent the short way to its neighbour
  armAt(u){u=cl(u);let i=0;while(i+2<ARM.length&&u>ARM[i+1].at)i++;const A=ARM[i],B=ARM[i+1],k=cl((u-A.at)/(B.at-A.at));const D=k<(i?(B.swap??.5):.5)?A:B,J=between(A.to||A,B.to||B,k);if(!i){const g=(a,b)=>Math.atan2(b[1]-a[1],b[0]-a[0])/R,z=((g(J.E,J.W)-g(D.E,D.W))%360+540)%360-180;J.h=mix(A.hand,B.hand,k)-D.hand-z;}return{D,J};}      // the wrist gives while the forearm comes up, so the open paw stays level and the pea stays on it
@@ -18,6 +18,6 @@ class CraigSit extends C.Fig{constructor(){super('craigsit');}
   if(op>.05){S.line([[843,466],[841,500]],hd,5);mouth(S,hd,[768,512],[902,512],{open:op,wide:f.wide,smile:-.5},{h:46,lw:6.4,sag:10,tick:0});}
   else{const m=[[745,533],[765,521],[795,511],[838,506],[872,511],[893,520],[908,532]],n=[[752,520],[775,516],[800,512],[838,515],[868,519],[888,517],[905,510]];S.line([[843,466],[841,mix(506,514,k)]],hd,5);S.line(sp(m.map((q,i)=>[mix(q[0],n[i][0],k),mix(q[1],n[i][1],k)])),mv,6.4);
    if(k>.15){S.line(sp([[750,498],[741,510],[744,526],[752,534]].map(([x,y])=>[x,mix(515,y,k)])),mv,5.4);S.line(sp([[902,492],[911,506],[909,520],[899,530]].map(([x,y])=>[x,mix(512,y,k)])),mv,5.4);}}
-  if(S.under)S.under(S,p,bd);{const q=S.armAt(u);q.D.part.forEach((n,i)=>S.part(n,S.armFn(u,bd,q,i)));}if(S.onTop)S.onTop(S,p,bd);return S;}
+  if(S.under)S.under(S,p,bd);{const q=S.armAt(u);if(q.D.pad){const [x,y,r]=q.D.pad,F=S.armFn(u,bd,q),o=S.T(F(x,y));c.beginPath();c.arc(o[0],o[1],r*s,0,7);c.fillStyle=S.tint('#ce6420');c.fill();c.strokeStyle=S.tint('#1a1210');c.lineWidth=7*s;c.stroke();}q.D.part.forEach((n,i)=>S.part(n,S.armFn(u,bd,q,i)));}if(S.onTop)S.onTop(S,p,bd);return S;}
 }
 module.exports={CraigSit};

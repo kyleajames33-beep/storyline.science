@@ -18,3 +18,7 @@ Still wrong, and what was done about it (31 Dec, 11:10 am):
 3. **Her hands at 18.2.** The pod went from her hands to the pile in one frame in the wide shot. Now she lowers it before the cut, and the wide shot starts with both hands on the bowl.
 Small things also done: the third pea lands on the red dirt, not against the bottom step; the clip no longer ends on the first note of the next scene.
 Leave alone, it said: the long silence, "It's you", Craig's stillness, Mary's look.
+
+## Third check (31 Dec, 11:20 am, GPT-6.3 Astra Pro, version at commit 8bbd59e6): 9, LOCK, nothing must be fixed
+"This scene is strong enough to establish the animation standard for Episode 3. Move on to the next scene."
+Bite, paw and Mary's hands: fixed. Two small wishes: a tiny gap in the elbow line at 4.79, 6.29, 14.29 and 15.75 (closed at 11:25 am), and a little more variety in how Mary shells (left as it is).
