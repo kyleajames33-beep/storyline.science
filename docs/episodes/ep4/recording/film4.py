@@ -11,7 +11,7 @@ BC={}
 def crop(im,x,y,w):  # part of a picture, 16:9
     s=im.width;return im.crop((int(x*s),int(y*im.height),int((x+w)*s),int((y+w)*im.height))).resize((W,H),Image.LANCZOS)
 CARD=dict(card1=['Vaccination wiped out smallpox.','It was declared gone in 1980.','','A farmer called Benjamin Jesty tried cowpox','22 years before Jenner, on his wife and two','of his sons, with a stocking needle.'],card2=['Jenner wrote, "I selected a healthy boy,','about eight years old."','He never said whether he asked him.','','All the asking is ours,','and so is James saying no.'])
-FEET=(.5,.45,.5)
+FEET=(.565,.69,.24)
 def cow(d,x,y,s,c='#3a3a3a',w=5):
     # James's cow: five legs, one of them's the tail
     P=lambda q:[(x+s*a,y+s*b) for a,b in q]
@@ -48,6 +48,7 @@ def base(p,sub):
     elif p=='cow-line':im=paper('one')
     elif p=='cow-line2':im=paper('two')
     elif p=='notebook':im=note()
+    elif p=='lane':im=crop(Image.open('art/lane.png').convert('RGB'),.27,.1,.55)
     elif p=='feet':im=crop(base('lick',0),*FEET)
     else:
         f=f'art/{q}.png'

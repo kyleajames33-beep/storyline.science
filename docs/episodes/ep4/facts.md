@@ -48,4 +48,4 @@
 - NSW Health, Year 7 page: whooping cough booster and HPV; a parent signs, online or on paper; missed ones later at school, a GP or a pharmacy.
 - Gaceta Medica de Mexico 2015: the boys' names and ages (about 3 to 9), Benito was the matron's adopted son, 8 to 10 days a round, poorhouse in Mexico City,
   none came back; two are marked as having died.
-- Still open: Jenner's House on the cottage and the roses (we only have it from James Phipps's biographers).
+- Jenner's House, the museum's own trail page, opened 1 Jan 2027: the cottage was made available to the Phipps family for the family's lifetime. That fits "He lets us live here." It says nothing about roses; those are only in James Phipps's biographies.
