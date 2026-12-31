@@ -155,7 +155,7 @@ DOCTOR MOALA: Cooking kills it.
 DES: You don't cook ice cream.
 *At the window, Mary has started on tomorrow's pastry. She sees them, and waves. They all wave back.*
 DES: Can you fix it?
-DOCTOR MOALA: Usually. A month of tablets. But no cooking till she's clear.
+DOCTOR MOALA: We can try. A month of tablets. But no cooking till she's clear.
 *She starts for the back door. Des gets in front of her.*
 DES: Let me. I asked her here.
 
