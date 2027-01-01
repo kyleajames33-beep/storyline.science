@@ -206,6 +206,17 @@
   "sure": "chat"
  },
  {
+  "g": "People who move",
+  "t": "Holding a thing like a shelf",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The jumper, hands and forearms are one locked shape.",
+  "why": "Nothing was planned for the one who only listens.",
+  "do": "Who listens has something to do: lift it, shift it, look at it, change feet.",
+  "by": "ChatGPT, in the look check",
+  "sure": "chat"
+ },
+ {
   "g": "Places",
   "t": "People like cut-outs on a picture",
   "p": [
@@ -290,7 +301,7 @@
    "mower"
   ],
   "who": "Kyle, 26 Dec, Episode 1",
-  "said": "The mower is not on the ground and the sandwich rises to Des's hand.",
+  "said": "The lawnmower is sitting weird. The sandwich rises to Des's hand.",
   "why": "A thing was moved by itself instead of by a hand.",
   "do": "Nothing moves unless a hand, the wind or a foot moves it. Everything heavy has a shadow under it.",
   "by": "ChatGPT on both sides of every cut. Weak: no program sees it",
@@ -319,6 +330,19 @@
   "do": "Before a second camera position is built, list everything in the first one and tick it off.",
   "by": "ChatGPT, both pictures of a place side by side",
   "sure": "chat"
+ },
+ {
+  "g": "Places",
+  "t": "The room turns round and the people don't",
+  "p": [
+   "turn"
+  ],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The biggest visual mistake: the room turns around a collection of flat drawings.",
+  "why": "The hut had a picture from a second side, but nobody in it had been drawn from that side.",
+  "do": "No new side of a room before the people in the shot are drawn from that side too. Until then the camera only goes closer or further.",
+  "by": "Claude, in the list of drawings for every scene",
+  "sure": "eye"
  },
  {
   "g": "Places",

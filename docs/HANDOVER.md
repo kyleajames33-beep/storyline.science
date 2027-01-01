@@ -3,6 +3,7 @@
 > ## 2 Jan 2027: read `docs/SYSTEM.md` first, then `docs/mistakes/library.py`
 > Kyle's yes to the system (7:09 am), to the story of Episode 4 in five sentences (8:05 am), and his new rule (8:22 am): **small batches first; nothing new gets made before he has seen the last batch.**
 > Episode 4, script `episodes/ep4/script-v12.md` (passed), 16 new places (passed), results in `episodes/ep4/gates.md`. First batch: `episodes/ep4/batches/batch-1.mp4` = `moving-cast/sP1.js`. Places are pictures cut into layers now (`lay12.py`, `build_v12hut.py`, `places/v12hut.js`), people get the light of the place in `light12.js`.
+> Batch 1, version 3, uses one side of the hut only; the second side (`H.door()`) needs list S of `poses-v12.md` first. Blind check films need neutral names and no episode number in the link.
 > Waiting: his answer on batch 1; then the drawings in `episodes/ep4/poses-v12.md` (brief beside it), a few at a time; voices from 5 January (ElevenLabs credits). Pictures could not be saved out of Chrome any more after 8:25 am: `/tmp/claude-tool-results` is at its limit of about 500 MB.
 > Episode 3 still has to go through the same gates; Kyle has not seen it and should not yet.
 

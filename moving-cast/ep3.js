@@ -9,9 +9,10 @@ const M={marystand:855,maryfork:862,marysit:1085,marybust:1508,marywash:1326,mar
 const at=(P,o)=>{const mu=o.mu||P.mu||M[P.g?P.g.art:P.art]||M[P.name]||900,s=o.m/mu*(o.k||1),mid=o.mid??P.g.mid,sole=o.sole??P.g.sole,d=o.dir||1,f=q=>[o.x+(q[0]-mid)*s*d,o.y+(q[1]-sole)*s];return{T:f,s,inv:([x,y])=>[(x-o.x)/s/d+mid,(y-o.y)/s+sole]};};
 function put(c,P,p,o){const a=at(P,o);if(global.HIDE&&global.HIDE.includes((P.g||P.cfg||{}).art))return a;P.draw(c,p,a.T,a.s);return a;}
 const add=(a,b)=>{for(const k in b){const v=b[k],w=a[k];if(typeof v==='number'&&typeof w==='number')a[k]=w+v;else if(v&&w&&typeof v==='object'&&!Array.isArray(v)&&!Array.isArray(w))add(w,v);else if(v!==undefined)a[k]=v;}return a;};
+// o.cuts: the moments the picture cuts; nobody blinks there (ChatGPT, 2 Jan: Mate came back as two blank orange balls)
 // a row of blinks that never looks counted: n is a number for the person
 const blinks=n=>{const L=[];let t=.9+(n*1.37)%2.1;for(let i=0;i<60;i++){L.push(+t.toFixed(2));t+=2.1+((i*7919+n*104729)%1000)/1000*2.7;if((i*31+n*17)%7===0)L.push(+(t-1.9).toFixed(2));}return L.sort((a,b)=>a-b);};
-function cast(key,who,o={}){const V=S.talk(key),names=Object.keys(who),B={},N={};names.forEach((n,i)=>{N[n]=i+1+(o.seed||0);B[n]=blinks(N[n]);});const LN=V.lines;
+function cast(key,who,o={}){const V=S.talk(key),names=Object.keys(who),B={},N={};names.forEach((n,i)=>{N[n]=i+1+(o.seed||0);B[n]=blinks(N[n]).filter(b=>!(o.cuts||[]).some(c=>b>c-.4&&b<c+.3));});const LN=V.lines;
  // where the eyes go by themselves: to whoever talks, .22 s after the first word
  const speaker=(t,me)=>{let w=null,t0=-9;for(const q of LN)if(q.who!==me&&t>=q.t+.22&&q.t>t0&&(t<q.t+q.d+1.6)){w=q.who;t0=q.t;}return[w,t0];};
  const X={V,lines:LN,on:(n,t)=>V.on(n,t),end:o.end,place:o.places||{},

@@ -28,3 +28,7 @@ Doctor Moala (chat 6: crew3.png, /home/claude/w/masters/ep3/people/moala.png): 2
 3. `littlegirl`: drawn like a doll from another show: same style as the others, four years old, James's curly brown hair.
 4. `mother`, `mother-shift`: the marks are red dots, as if she were ill now. They are OLD scars: small round dents in the skin's own colour, a little darker at one edge. Dress less red.
 5. `james30-arm`: the hand is turned over, thumb down. Arm out with the thumb on top.
+
+## LIST S: the crew from the second side of the hut (found 2 Jan, batch 1, 9.55 s). Needed before `door()` of `places/v12hut.js` is used with these people in it
+1. `james-stoolfront`: on the same stool, turned three-quarters to the LEFT of the picture, biscuit in his own RIGHT hand, patch on his own right knee, right sleeve rolled up. 2. `jay-backform`: seen three-quarters from BEHIND, turned to the left and away from us, face in profile, the form hanging from his own LEFT hand, thumb on our side. 3. `des-jumperfront`: turned three-quarters to the LEFT, both hands under the folded maroon jumper, shirt pocket on his own left. 4. `mate-hugfront`: turned three-quarters to the LEFT, notebook under her own right arm.
+Better pinch: `jay-pinch` again: thumb and first finger a fingernail apart, the other three fingers clearly curled, palm side to us.

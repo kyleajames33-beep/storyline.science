@@ -15,7 +15,12 @@ class JamesStool extends Plus{constructor(){super({art:'jamesstool',mid:470,sole
  // the near thigh lies over the hem of the shirt
  overBody(S,p){const q=p.leg||{};S.part('legN',(x,y)=>{const r=rot([x,y],[472,1085],(q.N||0)*sm(y,1055,1145));return S.still(r[0],r[1]);});S.part('brN',S.still);},
  poses:{lap:{sw:.84,back:[F],front:near('biscN','armN',NL)},eat:{sw:.16,back:[F],front:near('biscE','armE',NE)},point:{sw:.5,way:{F:-1},back:[{k:'F',part:'armP',S:[560,515],E:[725,505],W:[945,490]}],front:near('biscN','armN',NL)},knee:{sw:.5,back:[F],front:near('biscT','armT',NK)}}});}
- armDraw(a,cur,p,...r){if(a.bis&&p.biscuit===false)return;
+ // p.bit: he has bitten a piece off (the same piece in both drawings of the biscuit)
+ armDraw(a,cur,p,...r){const B={biscE:[552,338,29],biscN:[406,776,29]}[a.part];if(!a.bis||!p.bit||!B)return this.armDraw1(a,cur,p,...r);
+  const ring=[...Array(25)].map((_,i)=>{const q=i/24*2*Math.PI,k=B[2]+3*Math.sin(i*2.1);return[B[0]+k*Math.cos(q),B[1]+k*Math.sin(q)];}),f0=this.part;
+  this.part=function(n,W){if(n!==a.part)return f0.call(this,n,W);const c=this.c,T=ring.map(q=>this.T(W(...q)));c.save();c.beginPath();c.rect(-9999,-9999,29999,29999);T.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.closePath();c.clip('evenodd');f0.call(this,n,W);c.restore();this.within(this.D.parts[n].sil[0],W,()=>this.line(ring,W,7,'#1a1512'));};
+  try{this.armDraw1(a,cur,p,...r);}finally{this.part=f0;}}
+ armDraw1(a,cur,p,...r){if(a.bis&&p.biscuit===false)return;
   // on the way between lap and mouth the biscuit turns in his fingers a little at a time (it used to flip in one frame: ChatGPT, 2 Jan)
   const b={biscN:[[392,872],24,0],biscE:[[528,452],-44,1]}[a.part],L=p.to==='eat'?(p.pose==='lap'||!p.pose?p.u||0:1):p.pose==='eat'?(p.to==='lap'?1-(p.u||0):1):0;
   const w=b?(b[2]?1-sm(L,.16,.8):sm(L,0,.16)):0;if(!b||w<.002)return super.armDraw(a,cur,p,...r);const f0=this.part,A=b[1]*w;this.part=function(n,W){return f0.call(this,n,n===a.part?(x,y)=>W(...rot([x,y],b[0],A)):W);};try{super.armDraw(a,cur,p,...r);}finally{this.part=f0;}}
