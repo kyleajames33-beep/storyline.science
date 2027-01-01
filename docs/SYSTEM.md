@@ -22,6 +22,8 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 | 7 | **The whole film** | `check.py film` | `film`, cold, whole → **Kyle 3** |
 
 ## Do
+- **Somebody does something in every twenty seconds** (2 Jan, batch 1): walks in, steps back, sits, hands over, bites, writes. Planned in the scene before the voices. Whoever only listens leans, looks, shifts. Steps: `pace.js`.
+- **The look check is always asked twice, in both orders, in two fresh chats,** with neutral file names (`docs/look/`). ChatGPT called the first film cheaper three times out of three, whichever it was.
 - **Story:** one question, asked in the first minute. Told in order. One main place. Ten places at most, four new ones at most after the answer.
 - **Every scene ends by sending us to the next one:** "You won't find either." Next scene: they look for it. This is what Episode 2 does best.
 - **Say every turn out loud:** every yes, every deal, every "we're going there", every "seven weeks later". A line that needs explaining gets more words, not fewer.

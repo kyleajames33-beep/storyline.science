@@ -90,6 +90,17 @@
  },
  {
   "g": "Hands and things",
+  "t": "A bite that leaves no mark",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The biscuit comes away with the same notch.",
+  "why": "Only the arm moved. The food stayed the same drawing.",
+  "do": "Mouth opens, bites, a piece is gone and stays gone. The same for drinking and cutting.",
+  "by": "ChatGPT, in the look check",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
   "t": "Writing that turns backwards",
   "p": [],
   "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
@@ -203,6 +214,28 @@
   "why": "Both legs moved the same amount, all the time.",
   "do": "People kick, stop, and do something else. Nothing on a person repeats like a machine.",
   "by": "ChatGPT, in the look check",
+  "sure": "chat"
+ },
+ {
+  "g": "People who move",
+  "t": "Everybody stays where they are",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "Almost everyone remains in their original position. It looks like a group photograph.",
+  "why": "The scene was planned as talking only.",
+  "do": "In every twenty seconds somebody walks, sits, steps back, hands something over or writes. It is in the plan before the voices.",
+  "by": "ChatGPT, in the look check",
+  "sure": "chat"
+ },
+ {
+  "g": "People who move",
+  "t": "His feet jump when the camera comes closer",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "His stance suddenly widens at the cut.",
+  "why": "The close shot used another drawing of him with the feet further apart.",
+  "do": "He keeps the legs he stands on. Only the upper body changes to the other drawing.",
+  "by": "ChatGPT, both sides of every cut",
   "sure": "chat"
  },
  {
@@ -411,6 +444,28 @@
   "do": "The camera stands still unless it follows somebody.",
   "by": "Claude, in the camera list of every shot",
   "sure": "eye"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Eyes shut exactly at the cut",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "Her eyes come back as blank orange circles.",
+  "why": "A blink happened to fall on the cut.",
+  "do": "Nobody blinks just before or after a cut.",
+  "by": "Built into the program that makes people blink",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "A thing becomes another thing while we look away",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "Her small spiral pad has become a bound book.",
+  "why": "Two drawings of her had two different notebooks.",
+  "do": "One thing, one drawing, for the whole scene.",
+  "by": "ChatGPT, both sides of every cut",
+  "sure": "chat"
  },
  {
   "g": "Camera and cuts",

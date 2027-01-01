@@ -2,7 +2,7 @@
 const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),H=require('./places/v12hut'),{crowd}=require('./light12');
 const P=n=>require('./people/'+n),js=P('jamesstool').jamesStool(),jr=P('jayrest').jayRest(),jp=P('jaypinch').jayPinch(),ms=P('matestand').mateStand(),dz=P('desjumper').desJumper?P('desjumper').desJumper():new (Object.values(P('desjumper')).find(v=>/^class/.test(String(v))))(),F=require('./form4');
 const W=H.wide(),D=H.door(),END=19.6,CUT=[0,5.72,9.55,15.75];
-const X=E.cast('P1',{james:js,jay:jr,mate:ms,des:dz},{lipk:1.45,seed:4,cuts:CUT,gz:{james:{jay:[.9,-.55],mate:[.95,-.35],rest:[.9,-.3]},jay:{james:[.85,.62],mate:[.9,-.1],rest:[.8,.4]},mate:{jay:[.9,.05],james:[-.3,.8],rest:[.9,.1]},des:{jay:[.92,.15],james:[.9,.35],rest:[.9,.2]}}});
+const X=E.cast('P1',{james:js,jay:jr,mate:ms,des:dz},{lipk:1.45,seed:4,cuts:CUT,gz:{james:{jay:[.9,-.55],mate:[.95,-.35],rest:[.9,-.3]},jay:{james:[.85,.62],mate:[.9,-.1],rest:[.8,.4]},mate:{jay:[.9,.05],james:[-.3,.8],rest:[.9,.1]},des:{jay:[.9,.55],james:[.8,.9],rest:[.9,.5]}}});
 const shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 // the form hangs from his near hand in both drawings
 // the form he holds: between the fingers (in front of it) and the thumb (behind it). q: where the paper sits, turned how far; th: where it lies over the thumb; m: this drawing is shown mirrored, so the writing is mirrored back
@@ -28,7 +28,7 @@ const JL=Object.create(jr);JL.draw=function(c,p,T_,s){const S=jr,X=p.x||0,Y=p.y|
 const L0=jp.g.legs;jp.g.legs=(S,p,lo)=>p.noLegs?0:L0(S,p,lo);const PK=1056/1180/1.05,PX=-30,PY=-20;
 const pin=(t,o={},at=JY,m=mW(JY.y)*1.05)=>[at.x,at.y,1.59*m,x=>{const b=body(t,1),xx=sw(t,1)+1.5*(o.x||0);put(x,JL,{x:xx,y:b.y},{...at,m:mW(JY.y),dir:-1});SHEET=t+.01;put(x,jp,X_(t,{...o,y:b.y*PK,chest:-b.chest+(o.chest||0),x:-xx*PK}),{x:at.x+PX,y:at.y+PY,m});SHEET=0;}];
 const X_=(t,o)=>X.p('jay',t,{pose:'pinch',noLegs:true,energy:1.9,...o});
-const mate=(t,o={},at=MA,m=mW(MA.y),dir=1)=>[at.x,at.y,1.6*m,x=>put(x,ms,X.p('mate',t,{pose:'hug',...o}),{...at,m,dir})];
+const mate=(t,o={},at=MA,m=mW(MA.y),dir=1)=>[at.x,at.y,1.6*m,x=>put(x,ms,X.p('mate',t,{pose:'point',...WR(t),...o}),{...at,m,dir})];
 const des=(t,o={},at=DE,m=mW(DE.y),dir=-1)=>{const q=PD(t,m,800,dir,500,-1),b=body(t,4);return[q.x,at.y,1.75*m,x=>put(x,dz,X.p('des',t,{pose:'jumper',foot:q.foot,energy:1.5,y:b.y+q.y,chest:b.chest-2*q.go,hold:{x:2*sin(t*.8)+6*hump(t,2.25,2.55,2.7,3.2),y:-3+5*sin(t*.55+1)-20*hump(t,2.25,2.55,2.62,3.0),a:1.5*sin(t*.7)-3*hump(t,2.25,2.55,2.7,3.2)},...o,x:sw(t,4)+1.6*(o.x||0)}),{x:q.x,y:at.y,m,dir})];};
 // his legs: a few kicks, then they hang, then one foot by itself. never a clock
 const LG=[[.2,1,5],[1.35,0,8],[2.7,1,5],[3.0,0,12],[4.9,1,5],[6.4,0,10],[6.7,1,5],[7.1,0,9],[9.9,1,8],[11.9,0,12],[12.3,1,5],[13.5,0,6],[15.1,1,5],[15.5,0,13],[15.9,1,5],[18.6,0,11],[18.9,1,5]];
@@ -43,7 +43,7 @@ function s1(c,t){const up=sm(t,5.35,5.9),lk=hump(t,1.7,2.15,3.9,4.35);place(c,t,
  jam(t,{to:'point',u:PT(t)*.999,leg:legs(t),eyes:[[0,'jay'],[.6,[.95,.1]],[1.7,'jay']],chest:5*hump(t,.55,1.0,2.45,2.95)+2.5*hump(t,1.25,1.42,1.5,1.75)-2*hump(t,1.75,1.95,2.1,2.4)+4*sm(t,4.45,5.0),head:-1+2*sm(t,4.7,4.9),face:{smile:.15,brow:.3*sm(t,.5,.8)+.2*sm(t,4.6,4.9)}}),
  jay(t,{to:'open',u:.55*up,x:shift(t,[[1.6,-14],[4.2,12]]),eyes:[[0,[-.35,.85]],[.95,'james'],[1.75,[-.35,.85]],[2.95,'james'],[3.5,[-.35,.85]],[4.3,'james']],arm:{N:{u:-9*lk,f:-36*lk+5*sin(t*6)*lk,h:14*lk}},head:-1+5*hump(t,-1,-.9,.8,1.05)+5*hump(t,1.75,2.0,2.85,3.05)+4*hump(t,3.45,3.7,4.2,4.5),face:{worry:.3+.3*sm(t,3.0,3.3),smile:-.05,brow:.2*sm(t,3,3.2)}})]);}
 // 2. he shows how big. it is smaller than that
-const GAP=T(1,[[5.95,.4,.35],[6.9,.3,.95],[7.6,.35,.8],[8.55,.3,-.45]]);
+const GAP=T(1,[[5.95,.4,.55],[6.9,.3,1],[7.5,.3,.8],[8.75,.3,-.95]]);
 function s2(c,t){const ar=sm(t,5.45,6.15)*(1-sm(t,8.95,9.7));place(c,t,W,[880,604,1.86,0],[
  mate(t,{eyes:[[0,'jay'],[6.2,[.9,-.05]],[7.45,[.92,-.02]],[9.1,'jay']],chest:4+8*hump(t,6.2,7.0,8.5,9.0),head:5*hump(t,6.3,7.0,8.5,9.0)-3*hump(t,7.65,7.85,8.3,8.6),lv:{up:.2*hump(t,7.7,7.9,8.9,9.3)}}),
  jam(t,{leg:legs(t),eyes:[[0,'jay'],[6.15,[.95,-.3]],[7.95,'mate'],[9.05,[.95,-.3]]],chest:4+5*hump(t,6.1,6.8,8.2,8.55)-5*hump(t,8.25,8.6,9.2,9.9),head:-1+4*hump(t,6.1,6.7,8.2,8.5)-4*hump(t,8.25,8.55,9.2,9.9),face:{smile:.05,brow:.3+.35*sm(t,6.2,6.5),open:.12*hump(t,6.4,6.7,7.6,7.9)}}),
@@ -55,7 +55,7 @@ function s3(c,t){const ea=sm(t,13.5,13.98)-.45*sm(t,14.2,14.7),bite=hump(t,13.72
 const WR=t=>{const f=q=>write(cl(q-17.95,0,1.0),2.2,2.2),o=f(t),k={x:0,y:0,a:0};for(let i=-3;i<=3;i++)for(const n in k)k[n]+=f(t+i*.035).ik.N[n]/7;o.ik={N:k};return o;}; // the pencil travels to the next line, it used to jump there
 // 4. a bit. she writes it down
 function s4(c,t){const dn=sm(t,18.0,18.5);place(c,t,W,[872,636,1.72,0],[
- mate(t,{pose:'point',...WR(t),eyes:[[0,'jay'],[17.75,[.55,.9]],[19.0,'jay']],chest:3*hump(t,17.5,18,18.9,19.3),head:6*hump(t,17.6,17.95,18.9,19.15),lv:{up:-.1-.2*sm(t,17.4,18)}}),
+ mate(t,{eyes:[[0,'jay'],[17.75,[.55,.9]],[19.0,'jay']],chest:3*hump(t,17.5,18,18.9,19.3),head:6*hump(t,17.6,17.95,18.9,19.15),lv:{up:-.1-.2*sm(t,17.4,18)}}),
  jam(t,{pose:'eat',to:'lap',u:.42+.579*dn,chew:(1-sm(t,16.9,17.2))*(.5+.5*sin((t-14.5)*9.5-1.5)),leg:legs(t),eyes:[[0,'jay']],chest:2*sm(t,17.6,18.2),head:-1+3*Math.sin(cl((t-17.85)/.7)*Math.PI),face:{smile:.1+.4*sm(t,17.5,18),brow:.3}}),
  jay(t,{eyes:[[0,'james'],[15.95,[.4,.9]],[17.0,'james'],[18.5,[.4,.7]]],arm:{N:{u:-5*sm(t,16,16.6)+5*sm(t,17.6,18.2),f:-16*sm(t,16,16.6)+16*sm(t,17.6,18.2)}},head:-1+5*sm(t,15.95,16.25)-5*sm(t,16.9,17.15)+3*sm(t,18.5,18.8),chest:2.5*sm(t,15.9,16.6)*(1-sm(t,17.7,18.3)),x:shift(t,[[-9,6],[15.9,-16],[17.8,8]]),face:{worry:.9-.5*sm(t,17.8,18.4),brow:.1+.2*sm(t,17.8,18.2),smile:-.2+.4*sm(t,17.9,18.6)}})]);}
 const SH=[s1,s2,s3,s4];
