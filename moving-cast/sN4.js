@@ -6,7 +6,7 @@ const END=38.17,X=E.cast('J4',{james:js,jay:jay,jenner:je},{lipk:1.45,gz:{james:
 const px=y=>H.size(y)/1.75;
 // Kyle, 1 Jan: "Bit jumpy, also arm problem". So: one drawing of Jayden from behind the door to the flowerpot, no cut to nearly the same picture, and the pot stands there from the start
 //            1 hut  2 door, both   3 knife 4 garden 5 asked 6 paper 7 form 8 knees 9 what he writes 10 questions, will it hurt
-const CUT=[0,3.04,11.38,13.72,16.34,19.56,21.72,23.5,27.62,29.34],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
+const CUT=[0,3.04,11.38,13.72,16.34,19.70,21.78,23.5,27.62,29.34],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 // sun from the garden on the right, and the dark corner on the left
 const SUN=[[[1920,300,'rgba(255,236,170,.16)'],[300,700,'rgba(70,24,40,.13)']]];
 const ppl=(c,CM,f)=>lit(c,SUN,x=>{cam(x,...CM);f(x);});
@@ -27,8 +27,8 @@ const ST={x:776,y:932,dir:-1};
 // weight: he sways from the hips, his feet stay where they are
 const stand=(c,t,x={},at=ST)=>{put(c,jay,X.p('jay',t,{pose:'rest',x:3*sin(t*.9),foot:{},...x}),{...at,m:px(at.y)});};
 const POT={x:786,y:952};
-// the flowerpot, upside down beside the copper door, before he sits on it
-const potC=c=>{sh(c,846,952,62,11,.42);const a=E.at(jp,{...POT,m:px(POT.y)});jp.potAlone(c,a.T,a.s);};
+// the flowerpot stands upside down against the wall, right of the copper door, out of his way. he pulls it over while we look at the form
+const PW={x:1172,y:928},potC=c=>{const m=px(906),k=m/1130;S3.shade(c,PW.x+106*k,PW.y-72*k-1,92*m/364,9,.42,'92,40,22');const a=E.at(jp,{...PW,m});jp.potAlone(c,a.T,a.s);};
 function potP(t,x={}){return X.p('jay',t,{pose:'write',look:'down',...x});}
 // ------------------------------------------------ the knife on the table
 function knife(c,x,y,L,a=0,sq=1){c.save();c.translate(x,y);c.scale(1,sq);c.rotate(a*Math.PI/180);const k=L/1500;c.scale(k,k);c.lineJoin=c.lineCap='round';const w=13/Math.max(.55,sq);
@@ -36,7 +36,7 @@ function knife(c,x,y,L,a=0,sq=1){c.save();c.translate(x,y);c.scale(1,sq);c.rotat
  P(()=>{c.moveTo(-750,4);c.quadraticCurveTo(-420,-34,-40,-26);c.lineTo(-40,26);c.quadraticCurveTo(-420,36,-750,4);c.closePath();},'#c9cdd2');P(()=>{c.moveTo(-700,4);c.lineTo(-44,-2);c.lineTo(-44,9);c.closePath();},'#f2f4f5',0);
  P(()=>{c.roundRect(-46,-32,796,64,30);},'#40291f');P(()=>{c.roundRect(-10,8,730,16,8);},'#2f1e17',0);P(()=>{c.arc(-12,0,12,0,7);},'#e0a84d',5);c.restore();}
 const onTable=c=>{S3.shade(c,128,676,62,5,.3,'80,36,16');knife(c,126,672,112,-4,.5);};
-function room(c,t,CM,o,draw,after){cam(c,...CM);H.back(c,t,o);sunny(c);jmS(c);if(o.floor)o.floor(c);ppl(c,CM,draw);if(o.pot!==false)ppl(c,CM,potC);cam(c,...CM);H.table(c);onTable(c);if(after)after(c);H.front(c,t);}
+function room(c,t,CM,o,draw,after){cam(c,...CM);H.back(c,t,o);sunny(c);jmS(c);if(o.floor)o.floor(c);if(o.pot!==false)ppl(c,CM,potC);ppl(c,CM,draw);cam(c,...CM);H.table(c);onTable(c);if(after)after(c);H.front(c,t);}
 // ------------------------------------------------ 1. the hut. he is outside and calls
 const CALL=T(0,[[.75,.4,1]]);
 function wide(c,t){const CM=[mix(1010,1006,t/3),560,1.12];room(c,t,CM,{door:0,garden:x=>{S3.shade(x,1562,779,52,8,.3,'40,70,30');const u=CALL(t);put(x,je,X.p('jenner',t,{pose:'hang',to:'call',u,chest:-2*u,head:-2*u+2*sin(t*6)*X.on('jenner',t),face:{open:0,brow:.2,worry:.2},eyes:[[0,'rest']]}),{x:1562,y:778,m:214,dir:-1});}},
@@ -68,24 +68,26 @@ function knives(c,t){const CM=[900,596,2.02],ln=sm(t,11.5,11.95)*(1-sm(t,12.2,12
  S3.shade(c,800,930,560,22,.34,'90,40,16');knife(c,780,898,1180,-3,.9);const g=sm(t,11.45,11.75)*(1-sm(t,11.75,12.1));if(g>0){const x=mix(300,690,sm(t,11.45,12.0));S3.glow(c,x,906,70,.9*g,'255,255,255');}S3.motes(c,t,{n:8,x0:100,x1:1800,y0:100,y1:760,a:.3,col:'255,240,200'});}
 // ------------------------------------------------ 5. who said he could? my dad. he does the garden
 const PT=T(0,[[14.35,.45,1],[16.0,.35,0]]);
-function dad(c,t){const lk=sm(t,14.56,14.9)*(1-sm(t,15.62,15.95));two(c,t,[958,574,1.28],{to:'point',u:PT(t),eyes:[[0,'jay'],[14.26,[.95,-.05]],[15.3,'jay']],head:-2,chest:1.5*PT(t),arm:{F:{u:-9*PT(t),f:-3*PT(t)+2*sin(t*5)*PT(t)*talk('james',t)}},face:{smile:.5,brow:.15}},{eyes:[[0,'james'],[14.6,[-.95,.0]],[15.66,'james']],head:2-7*lk,chest:-5*lk,x:-14*lk,arm:{N:{u:4*lk,f:-5*lk}},face:{worry:.55,brow:.05+.1*lk,smile:-.35}});}
+function dad(c,t){const lk=sm(t,14.56,14.9)*(1-sm(t,15.62,15.95));two(c,t,[958,574,1.28],{to:'point',u:PT(t),eyes:[[0,'jay'],[14.26,[.95,-.05]],[15.3,'jay']],head:-2,chest:1.5*PT(t),arm:{F:{u:-9*PT(t)*1.5,f:-3*PT(t)+2*sin(t*5)*PT(t)*talk('james',t)}},face:{smile:.5,brow:.15}},{eyes:[[0,'james'],[14.6,[-.95,.0]],[15.66,'james']],head:2-7*lk,chest:-5*lk,x:-14*lk,arm:{N:{u:4*lk,f:-5*lk}},face:{worry:.55,brow:.05+.1*lk,smile:-.35}});}
 // he leans down to him. then his hand goes to the pocket
-const PK=t=>sm(t,19.0,19.42);
-function asked(c,t){const l=sm(t,16.42,16.9);two(c,t,[648,558,2.3],{eyes:[[0,'jay'],[17.9,[.6,.1]],[18.45,'jay'],[19.2,[.9,.1]]],head:-2+5*sm(t,18.35,18.6),face:{smile:.05,worry:.25*sm(t,18.2,18.6),brow:.4*sm(t,18.2,18.6)}},{eyes:[[0,'james'],[19.02,[-.25,.95]]],head:2+5*l+3*PK(t),chest:6*l-3*PK(t),x:18*l-10*PK(t),hy:4*l,arm:{N:{u:5*l+13*PK(t),f:-4*l-27*PK(t),h:-10*PK(t)},F:{u:-8*l,f:-9*l}},face:{worry:.9,brow:.1+.15*l,smile:-.2}});}
+const PI_=t=>sm(t,18.44,18.84),PO=t=>sm(t,19.18,19.86);
+function asked(c,t){const l=sm(t,16.42,16.9),i=PI_(t),o=PO(t),l1=l*(1-i),dig=i*(1-o)*Math.sin((t-18.84)*19)*sm(t,18.84,18.9)*(1-sm(t,19.1,19.18));two(c,t,[648,558,2.3],{eyes:[[0,'jay'],[17.9,[.6,.1]],[18.45,'jay'],[19.0,[.85,.45]],[19.5,[.9,.1]]],head:-2+5*sm(t,18.35,18.6),face:{smile:.05,worry:.25*sm(t,18.2,18.6),brow:.4*sm(t,18.2,18.6)}},
+ {eyes:[[0,'james'],[18.38,[-.3,1]],[19.5,[.35,.9]]],head:2+5*l+2*i+2*o,chest:6*l-4*i+2*o,x:18*l-16*i+6*o,hy:4*l+1.2*dig,pocket:t>18.6&&t<19.46?1:0,slip:t>19.12,
+  arm:{N:{u:5*l1+mix(10*i,-22,o)+.8*dig,f:-4*l1+mix(-48*i,-60,o)+2.4*dig,h:mix(14*i,0,o)},F:{u:-8*l1-18*o,f:-9*l1-54*o}},face:{worry:.9,brow:.1+.15*l,smile:-.2}});}
 // ------------------------------------------------ 7. a very small piece of paper that turns out to be a large one, close
 const {jayFold,unfold}=require('./people/jayfold'),jf=jayFold();
-const UT=[[19.86,.30],[20.32,.34],[20.80,.34],[21.26,.42]],UF=t=>{let k=0;for(const [a,d]of UT)k+=cl((t-a)/d);return k;};
-function form(c,t){const k=UF(t),kick=i=>{const [a]=UT[i];return sm(t,a-.10,a-.01)*(1-sm(t,a+.02,a+.16));},up=-13*(kick(1)+kick(3)),tug=kick(0)+kick(2),rise=1-sm(t,19.5,19.84);room(c,t,[778,514,3.7],{door:1,behind:'shed',floor:x=>{sh(x,ST.x,ST.y+2,78,12);}},x=>{jm(x,t,{eyes:[[0,[.9,-.2]]],head:-2});
-  put(x,jf,X.p('jay',t,{pose:'fold',look:'front',paper:unfold(k),lift:up+70*rise,x:-3*tug,head:2-2*tug+3*sm(t,21.3,21.6)+4*rise,hy:3*sm(t,20.4,20.6)+4*sm(t,21.35,21.6),chest:1.2*tug,eyes:[[0,[-.1,.55]],[20.5,[-.1,.7]],[21.4,[-.1,.85]]],face:{worry:.35,brow:-.05+.25*sm(t,21.3,21.5),smile:-.25}}),{x:772,y:932,m:px(932)});});}
+const UT=[[20.02,.28],[20.42,.32],[20.86,.32],[21.28,.42]],UF=t=>{let k=0;for(const [a,d]of UT)k+=cl((t-a)/d);return k;};
+function form(c,t){const k=UF(t),kick=i=>{const [a]=UT[i];return sm(t,a-.10,a-.01)*(1-sm(t,a+.02,a+.16));},up=-13*(kick(1)+kick(3)),tug=kick(0)+kick(2),rise=1-sm(t,19.5,20.0);room(c,t,[778,514,3.7],{door:1,behind:'shed',floor:x=>{sh(x,ST.x,ST.y+2,78,12);}},x=>{jm(x,t,{eyes:[[0,[.9,-.2]]],head:-2});
+  put(x,jf,X.p('jay',t,{pose:'fold',look:'front',paper:unfold(k),lift:up+150*rise,x:-3*tug,head:2-2*tug+3*sm(t,21.3,21.6)+4*rise,hy:3*sm(t,20.4,20.6)+4*sm(t,21.35,21.6),chest:1.2*tug,eyes:[[0,[-.1,.55]],[20.5,[-.1,.7]],[21.4,[-.1,.85]]],face:{worry:.35,brow:-.05+.25*sm(t,21.3,21.5),smile:-.25}}),{x:772,y:932,m:px(932)});});}
 // ------------------------------------------------ 8, 9. knee to knee
 const LK=(...L)=>t=>{let v=L[0][1],p=v,t0=-9;for(const [a,b]of L){if(t<a)break;p=v;v=b;t0=a;}return[p,v,sm(t,t0,t0+.24)];};
 const UPD=LK([0,0],[23.62,1],[27.05,0],[27.7,0],[29.0,1],[31.95,0],[32.55,1]);      // 1 = he looks at James, 0 = at the form
 const WR=t=>{const on=Math.max(sm(t,27.3,27.42)*(1-sm(t,28.3,28.4)),sm(t,32.05,32.1)*(1-sm(t,32.28,32.36)));return{on,x:on*(7*sin(t*23)+14*(cl((t-27.9)/.75)-.5)),y:on*(-6+5*cos(t*31))};};
 function sit(t,x={}){const [a,b,u]=UPD(t),n=['down','up'],w=WR(t);return potP(t,{look:n[a],lookTo:n[b],lu:a===b?0:u,arm:{F:{x:w.x,y:w.y-16*(b&&!w.on?sm(t,0,1):0)*.5}},eyes:[[0,b?[-.75,.0]:[-.35,.55]]],...x});}
-const knee=(c,t,CM,ja,jy,o={})=>room(c,t,CM,{pot:false,door:1,behind:'shed',floor:x=>{sh(x,776,953,92,13,.34);sh(x,846,953,66,13,.44);}},x=>{jm(x,t,ja);put(x,jp,sit(t,jy),{...POT,m:px(POT.y)});},o.after);
+const knee=(c,t,CM,ja,jy,o={})=>room(c,t,CM,{pot:false,door:1,behind:'shed',floor:x=>{sh(x,820,930,100,10,.46);sh(x,778,952,46,8,.40);sh(x,682,929,52,7,.36);}},x=>{jm(x,t,ja);put(x,jp,sit(t,jy),{...POT,m:px(POT.y)});},o.after);
 const SEE=[[0,[.9,.02]]];
 function allergies(c,t){const tk=sm(t,26.1,26.4)*(1-sm(t,26.85,27.0));knee(c,t,[652,668,1.98],{eyes:[[0,[.9,.02]],[22.9,[.5,-.5]],[23.6,[.9,.02]],[26.05,[.35,-.85]],[26.85,[.9,.02]]],head:3*sm(t,23.5,23.8)*(1-sm(t,24.6,24.9))-3*tk,face:{smile:.1,brow:.3*sm(t,23.5,23.8)*(1-sm(t,24.8,25))+.35*tk}},
-  {face:{worry:.6+.3*X.on('jay',t),brow:.12,smile:0}});}
+  {chest:-5*(1-sm(t,23.5,23.86)),breath:.9*(1-sm(t,23.5,23.8)),hy:5*Math.sin(Math.PI*sm(t,23.6,24.0)),face:{worry:.6+.3*X.on('jay',t),brow:.12,smile:0}});}
 // what he writes. the sheet on his knee, his own hand with the pencil
 const LT={T:[[[0,0],[1,0]],[[.5,0],[.5,1]]],U:[[[0,0],[.02,.7],[.25,1],[.6,1],[.85,.72],[.88,0]]],R:[[[0,1],[0,0],[.6,.02],[.8,.25],[.6,.48],[0,.52]],[[.3,.52],[.85,1]]],N:[[[0,1],[0,0],[.85,1],[.85,0]]],I:[[[.2,0],[.2,1]]],P:[[[0,1],[0,0],[.6,.02],[.82,.27],[.6,.54],[0,.56]]],S:[[[.8,.1],[.5,0],[.12,.1],[.08,.34],[.45,.5],[.8,.66],[.74,.92],[.4,1],[0,.9]]]};
 const WORD=[['T',0],['U',1.28],['R',2.5],['N',3.66],['I',4.86],['P',5.5],['S',6.68]],INK2='#3a3a40';

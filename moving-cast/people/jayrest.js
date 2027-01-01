@@ -1,5 +1,5 @@
 // Jayden standing, facing right, both arms as drawn (Episode 4). parts: build_jayrest.py. Use this one whenever he stands with empty hands, never the old "rest" of jaystand (its far arm was the near one again)
-// poses: rest (both arms hang) | open (far hand held out, palm up) | stop (far palm up against something). looks: front. soles y 1965 (near), 1915 (far), middle x 520. U = 1180 units per metre. p.foot:{N,F} lifts a foot, knees give
+// poses: rest (both arms hang) | open (far hand held out, palm up) | stop (far palm up against something). looks: front. soles y 1965 (near), 1915 (far), middle x 520. U = 1180 units per metre. p.foot:{N,F} lifts a foot, knees give. p.pocket, p.slip: see below
 const {Plus,sp,rot,sm,cl,mix,limb,ang,len,cos,sin,R}=require('../twinplus');const LID='#c77c4e',LN='#8a4a2c';
 const N={k:'N',part:'armN',S:[388,690],E:[312,930],W:[312,1135]},F={k:'F',part:'armF',S:[712,690],E:[760,930],W:[775,1130]},O={k:'F',part:'openF',S:[712,690],E:[775,895],W:[905,785]};
 const ST={k:'F',part:'stopF',S:[705,660],E:[850,655],W:[1040,650]};
@@ -17,5 +17,11 @@ class JayRest extends Plus{constructor(){super({art:'jayrest',mid:520,sole:1965,
   // each leg of the shorts goes with its thigh
   S.part('shorts',(x,y)=>{const b=lo(x,y),w=sm(y,1150,1330);if(!w||(!th.N&&!th.F))return b;const u=sm(x,568,700),rN=rot([x,y],LEG.N.S,th.N),rF=rot([x,y],LEG.F.S,th.F),r=[mix(rN[0],rF[0],u)+X,mix(rN[1],rF[1],u)+Y];return[mix(b[0],r[0],w),mix(b[1],r[1],w)];});},
  heads:{front},poses:{rest:{headLate:true,back:[F],front:[N]},open:{sw:.45,way:{F:-1},headLate:true,back:[O],front:[N]},stop:{sw:.4,way:{F:-1},headLate:true,back:[ST],front:[N]}}});}}
+// his near hand in the pocket of his shorts and out again with the folded form. p.pocket: 0..1 how far the cloth of the pocket covers the hand. p.slip: the small folded paper between thumb and fingers
+const PKO=[[486,1152],[452,1166],[414,1190],[380,1214]],PKT=PKO.concat([[352,1224],[330,1360],[560,1400],[580,1168]]),SLIP=[[368,1246],[412,1238],[420,1292],[378,1302]];
+const Base=JayRest.prototype.armDraw;
+JayRest.prototype.armDraw=function(a,cur,p,bd,e,sw){const S=this;if(a.k!=='N'||(!p.slip&&!p.pocket))return Base.call(S,a,cur,p,bd,e,sw);
+ if(p.slip){const fn=limb(a,S.now('N',p,bd,e),bd,a);S.poly(SLIP,fn,'#f3ebdc');S.line([[372,1290],[416,1281]],fn,3,'#1a1512');S.line([[370,1278],[415,1269]],fn,3,'#1a1512');S.line(SLIP.concat([SLIP[0]]),fn,8,'#1a1512');}
+ Base.call(S,a,cur,p,bd,e,sw);if(p.pocket)S.within(PKT,S.low,()=>S.part('shorts',S.low));if(p.pocket)S.line(sp(PKO),S.low,7,'#1a1512');};
 const jayRest=()=>new JayRest();
 module.exports={jayRest,JayRest};
