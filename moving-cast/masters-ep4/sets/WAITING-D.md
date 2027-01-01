@@ -1,3 +1,5 @@
+# LIST D: nothing is waiting any more: all 13 rows below were saved 1 Jan, 2:36 pm. galah2 sits 30 units further left than galah1 (put it at -30, 0).
+
 # LIST D: drawn and looked at, but not saved to disk yet
 Since 11:46, 1 Jan, full-size captures come back without a file (same "browser picture space full" as Lists A and C). Deleting my own pieces did not help.
 To save: open the chat, show the picture alone at naturalWidth/1.5, cut 1672x941 into 4 pieces, join: `python3 /home/claude/w/up/D-join.py sets|props <name> 1672 941 code@x,y ...`
