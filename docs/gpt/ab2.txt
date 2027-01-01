@@ -1,0 +1,393 @@
+=== SCRIPT A ===
+
+[new scene]
+1. NURSE: It's Door One till four, love. Then it's Door Two.
+2. ANNA: Then I'll wait.
+3. NURSE: You're having a baby. You can't wait.
+4. ANNA: My sister went in that one.
+5. ANNA: One in ten don't come out.
+6. DES: Sorry. Is this the shed?
+7. MATE (voice): Behind Door One are the best doctors in Vienna.
+8. MATE (voice): Behind Door Two are the midwives. It is much safer.
+9. MATE (voice): And that is Desmond. He is from 2026. He was looking for his mower.
+[on screen: THE BEST DOCTOR IN VIENNA]
+
+[new scene]
+10. JAYDEN: Des. This isn't the shed.
+11. DES: Jayden. The door's gone.
+12. JAYDEN: Mate, your door's gone.
+13. MATE: It is not my door. I am a tourist. It is a hired pod. I do not know how it works.
+14. ANNA: Is that a plant?
+15. NURSE: Don't look at it, love. Breathe.
+[on screen: Doctor Ignaz Semmelweis.]
+16. NURSE: Doctor Semmelweis. You're in luck, love. He's the good one. First in, last out.
+17. SEMMELWEIS: How far apart are the pains?
+18. ANNA: I'm not going in there.
+19. SEMMELWEIS: No. I wouldn't either.
+20. ANNA: You work in there.
+21. SEMMELWEIS: It's called childbed fever. I'm trying to find out what causes it.
+22. DES (off screen): Any luck?
+23. SEMMELWEIS: I've got a list of everything it isn't.
+
+[new scene]
+24. JAYDEN: So what's different about Door Two?
+25. SEMMELWEIS: They've got midwives. We've got doctors. We're supposed to be the safe one.
+26. DES: The bell?
+27. SEMMELWEIS: The priest's.
+28. DES: You thought the priest was killing them?
+29. SEMMELWEIS: Not on purpose.
+30. SEMMELWEIS: When a mother's dying, he walks through ringing a little bell. I thought he might be frightening the others to death.
+31. JAYDEN: What'd you do?
+32. SEMMELWEIS: I took his bell.
+33. PRIEST: Ding.
+34. JAYDEN: It's germs.
+35. SEMMELWEIS: It's what?
+36. JAYDEN: Germs. Tiny living things. You get them on your hands.
+37. SEMMELWEIS: Show me one.
+38. JAYDEN: Have you got a microscope?
+39. JAYDEN: ...Ours plugs in.
+40. SEMMELWEIS: Ah.
+
+[new scene]
+41. DES: Does it do it all the time?
+42. SEMMELWEIS: Sorry?
+43. DES: The fault. Is it always there, or does it come and go?
+44. SEMMELWEIS: It comes and goes.
+45. DES: Thirty-nine. Thirty-eight. Then it drops right off. Ten. Six. What'd you do there?
+46. SEMMELWEIS: Nothing. They gave my job to somebody else for the winter.
+47. JAYDEN: What's under here?
+48. SEMMELWEIS: Fifty-seven.
+49. DES: What'd you change?
+50. SEMMELWEIS: Nothing. I got my job back.
+51. DES: This other bloke. Was he any good?
+52. SEMMELWEIS: Not really. He hardly ever went downstairs.
+53. JAYDEN: What's downstairs?
+
+[new scene]
+54. JAYDEN: What's that smell?
+55. SEMMELWEIS: Dead people.
+56. JAYDEN: Oh.
+57. JAYDEN: You brought the sandwich?
+58. DES: It's a good sandwich.
+59. SEMMELWEIS: Every mother we lose, I open her up and try to see why. Nearly every morning, before anyone's awake.
+60. MATE: And then?
+61. SEMMELWEIS: Then I wash, and I go up and look after the living ones.
+62. DES: Whose is this?
+63. SEMMELWEIS: Jakob's. My friend. A student was cutting open a body. The knife slipped, and it caught Jakob's finger.
+64. DES: How bad?
+65. SEMMELWEIS: Barely a scratch. I went on holiday. When I got back he was dead.
+66. SEMMELWEIS: I read what they found inside him. Pus, everywhere. It's what I find in the mothers.
+67. JAYDEN: But he wasn't having a baby.
+68. SEMMELWEIS: No.
+69. NURSE (from the stairs): Doctor! She can't wait!
+
+[new scene]
+70. ANNA: Is it four?
+71. NURSE: Nearly, love.
+72. ANNA: Your hands.
+73. SEMMELWEIS: They're clean.
+74. ANNA: They smell like her.
+75. ANNA: My sister. When they let me see her. She smelled like that.
+76. SEMMELWEIS: I got my job back.
+77. SEMMELWEIS: It's me.
+78. ANNA: Doctor, please!
+79. SEMMELWEIS: I can't examine her! Not with these! Get the midwives!
+80. NURSE: Door Two's not open! It's five to!
+81. SEMMELWEIS: It's four o'clock.
+82. SEMMELWEIS: I've been carrying it up the stairs.
+
+[new scene]
+83. DES: Swimming pool.
+84. SEMMELWEIS: It's chlorine. Nothing else gets rid of the smell.
+85. JAYDEN: We just use soap.
+86. SEMMELWEIS: Do you cut up dead people?
+87. JAYDEN: No.
+88. SEMMELWEIS: Then soap's fine.
+89. STUDENT: They're clean.
+90. DES: Smell 'em.
+91. JAYDEN: What if you're wrong?
+92. SEMMELWEIS: Then we'll have very clean hands.
+93. JAYDEN: How long till you know?
+94. SEMMELWEIS: Months.
+95. DES: We've got a thing for that.
+96. MATE: It does not always go where you ask.
+
+[new scene]
+[on screen: April 1848.]
+97. JAYDEN: You forgot to fill in March.
+98. SEMMELWEIS: No. I didn't.
+99. JAYDEN: Nobody died?
+100. SEMMELWEIS: Nobody.
+101. JAYDEN: What are you doing?
+102. SEMMELWEIS: The ones before.
+103. DES: You weren't to know.
+104. SEMMELWEIS: I never missed a morning.
+105. SEMMELWEIS: Wait.
+
+[new scene]
+[on screen: March 1849. A warm office. PROFESSOR KLEIN, who runs Door One, sixty, polite, tired.]
+106. KLEIN: What was on your hands?
+107. SEMMELWEIS: I don't know.
+108. KLEIN: Can you show me?
+109. SEMMELWEIS: No.
+110. KLEIN: Last March there was a revolution. My students were out in the street. Of course your numbers were good.
+111. SEMMELWEIS: And the other eleven months?
+112. KLEIN: Do you know who first sent the students downstairs?
+113. SEMMELWEIS: You did.
+114. KLEIN: Twenty-five years ago. I thought it would make them better doctors.
+115. SEMMELWEIS: So did I.
+116. KLEIN: Then what are you telling me?
+117. SEMMELWEIS: That it was us.
+118. KLEIN: Your post ends on the twentieth. We've chosen Doctor Braun.
+119. KLEIN: And Doctor. The corridor clock's been five minutes fast for two years.
+
+[new scene]
+[on screen: Pest, Hungary, 1861.]
+120. MATE: "Dear Professor. You are a murderer."
+121. DES: Bit strong.
+122. SEMMELWEIS: Is he washing his hands?
+123. DES: Doesn't sound like it.
+124. MATE: "Dear Professor. You are also a murderer."
+125. JAYDEN: Did you ever write to them before? Like, nicely?
+126. SEMMELWEIS: I thought the numbers were enough. I waited thirteen years.
+127. JAYDEN: Come with us. We know people who'd believe you.
+128. SEMMELWEIS: And who'd write to these ones?
+129. MATE (voice): Four years later he fell ill. They took him to an asylum in Vienna. In two weeks he was dead. Blood poisoning.
+
+[new scene]
+[on screen: Paris, 1879.]
+130. HERVIEUX: ...and I'll be dead, gentlemen, before anybody finds this germ of yours.
+[on screen: Louis Pasteur.]
+131. PASTEUR: I think it looks like this.
+132. JAYDEN: He asked me to show him one.
+
+[new scene]
+133. JAYDEN: Des.
+134. DES: Mm?
+135. JAYDEN: Is that the same sandwich?
+[on screen: Behind Door One. 1846: one mother in nine died. 1848: one in eighty.]
+
+
+=== SCRIPT B ===
+
+[new scene]
+[caption: Berkeley, England. May 1796]
+1. JENNER: You're a healthy boy, James. That's a lovely arm.
+2. MATE (voice): In seven weeks, this man will put smallpox in his arm.
+3. MATE (voice): On purpose.
+4. MATE (voice): And that is Jayden. He is from 2026. He came here to get away from a needle.
+5. JAYDEN: Nah.
+
+[new scene]
+[caption: One hour earlier]
+6. TILLY: Are you lost?
+7. JAYDEN: Nah.
+8. TILLY: This is Year Seven.
+9. JAYDEN: I missed mine.
+10. TILLY: Were you sick?
+11. JAYDEN: Yeah.
+12. TILLY: What about last year?
+13. JAYDEN: Sick again.
+14. TILLY: My brother fainted. He hit his head on the table.
+15. TILLY: Is that your mum?
+16. TILLY: You can hold my hand if you want.
+17. JAYDEN: I'm right, thanks.
+18. DOCTOR MOALA: Next!
+
+[new scene]
+19. JAYDEN: You haven't seen me.
+20. DES: Righto.
+21. DOCTOR MOALA: Have you seen Jayden?
+22. DES: No.
+23. MATE: We have not seen him. He is in there.
+24. DOCTOR MOALA: Jayden. It takes one second.
+25. DOCTOR MOALA: Where's he gone?
+26. DES: Could be anywhere.
+27. MATE: 1796. In May.
+28. MATE: I am a tourist.
+29. DOCTOR MOALA: 1796? That's Jenner. That's the smallpox vaccine.
+30. DOCTOR MOALA: Go and get him. I've got forty Year Sevens.
+31. DES: Will he want a jumper?
+
+[new scene]
+32. JENNER: Sarah! Bring your hand!
+33. JAMES: Are you from the cupboard?
+34. JAYDEN: What's he doing to you?
+35. JAMES: Cutting my arm.
+36. JAYDEN: What for?
+37. JAMES: A biscuit.
+38. JAYDEN: Who said he could?
+39. JAMES: My dad. He does the garden.
+40. JAYDEN: But did anyone ask you?
+41. JAMES: Ask me what?
+42. JAYDEN: "Do you have any allergies?"
+43. JAMES: What's that?
+44. JAYDEN: Stuff that makes you sick.
+45. JAMES: Turnips.
+46. JAYDEN: "Has somebody told you what's going to happen?"
+47. JAMES: No.
+48. JAYDEN: "Do you have any questions?"
+49. JAMES: Will it hurt?
+
+[new scene]
+50. JENNER: Ah. Are you a friend of James's?
+51. JAYDEN: You can't do it. He hasn't signed.
+52. JENNER: Signed what?
+53. JAMES: That tree's got a pencil.
+54. DES: That's Mate. She's visiting.
+55. JENNER: Sarah. Show them your hand.
+56. SARAH: Cowpox. I had it off Blossom.
+57. SARAH: You'll catch it off her.
+58. DES: She doesn't mean it.
+59. SARAH: You're sore for a week. Then they reckon you can't get the smallpox.
+60. JAYDEN: What happened to them?
+61. SARAH: They lived.
+62. MATE: One person in three does not.
+63. SARAH: My aunt had cowpox. She nurses people with the smallpox. She's never caught it.
+64. JENNER: Every farm round here knows it. I tell the other doctors, at dinner. They've asked me to stop.
+65. JAYDEN: How do you know it works?
+66. JENNER: I don't. Today I give him the cowpox.
+67. JENNER: In seven weeks, I try him with the smallpox.
+
+[new scene]
+68. JAYDEN: Where's the shed?
+69. MATE: It comes back.
+70. JAYDEN: When?
+71. JAYDEN: He's eight.
+72. JENNER: So was I.
+73. JENNER: It's what we do. A little smallpox, from somebody who has it, in a small cut. You get it milder that way, and then never again. Nearly all of them get better.
+74. JAYDEN: Nearly?
+75. JENNER: They starved me for six weeks. Then they gave it to me, and shut me in a stable with the others.
+76. JAMES: Like horses?
+77. JENNER: Yes.
+78. JAYDEN: Did anyone ask you?
+79. JENNER: I don't sleep well.
+80. DES: Have you tried warm milk?
+81. JENNER: If this works, nobody has to go in that stable again.
+82. JAYDEN: What if it doesn't?
+
+[new scene]
+83. JAMES: That's yours, isn't it?
+84. JAYDEN: Mine's a needle.
+85. JAMES: Is it big?
+86. MATE: It is smaller than that.
+87. JAMES: What's it for?
+88. JAYDEN: Whooping cough and stuff.
+89. JAMES: Next door's baby had that.
+90. JAMES: So it's the same.
+91. JAYDEN: Nobody gives me the whooping cough after.
+92. JAMES: Are you scared?
+93. JAYDEN: Nah.
+94. JAYDEN: A bit.
+95. JAMES: I'll do mine if you do yours.
+96. JAMES: You can hold my hand if you want.
+
+[new scene]
+[caption: Day nine]
+97. JAMES: I've got a headache.
+98. JAYDEN: That's the cow.
+99. JAMES: What's it doing?
+100. JAYDEN: Say you're playing the biggest blokes in town.
+101. JAYDEN (voice): But you get their little brothers first. Same tricks.
+102. JAYDEN (voice): Your body makes these things that stick to them. Takes a while, the first time.
+103. JAMES (voice): Then what?
+104. JAYDEN (voice): Then you win. And you remember how.
+105. JAMES: Will it work on the big ones?
+
+[new scene]
+[caption: Day forty-eight]
+106. JAYDEN: Des. Did Mum say if James'll be all right?
+107. DES: I didn't ask. I can pop back.
+108. JAYDEN: He's fine. Just leave it there.
+109. JENNER: And if it hasn't worked? He thinks he's safe, and he isn't.
+110. JAYDEN: He only shook on the cow.
+111. JENNER: James. May I?
+112. JAMES: Will it hurt?
+113. JENNER: Yes.
+114. JAMES: Will I get sick?
+115. JENNER: I don't know.
+116. JAYDEN: You don't have to.
+117. JAMES: If I don't get sick, nobody else goes in the stable?
+118. JENNER: That's what it's for.
+
+[new scene]
+119. JENNER: You've had the smallpox, of course.
+120. JAYDEN: Nah.
+121. JENNER: I could give you the cowpox. It takes one second.
+122. JAYDEN: I'm right, thanks.
+123. JENNER: Either way, you'll have to wait out here.
+124. JENNER: He should have a fever by now.
+125. JENNER: I'm quite well known, you know. For cuckoos.
+126. JAYDEN: ...Cool.
+127. JENNER: The day the chick hatches, it pushes all the others out of the nest.
+128. MATE: Does it mean to?
+129. JENNER: It's one day old.
+130. JAYDEN: James?
+131. JAYDEN: James!
+132. JAMES: Am I sick yet?
+133. JENNER: No.
+134. JAMES: Your turn.
+
+[new scene]
+135. DES: Home. After you.
+136. JAYDEN: We could stay here a bit.
+137. JENNER: They say I've a good name, for cuckoos. And I shouldn't spoil it.
+138. JENNER: They say one boy isn't enough.
+139. WOMAN: They put the cow in you. And it grows.
+140. DES: How long does it take?
+141. WOMAN: Could be years.
+142. DES: Would it be the same cow?
+143. WOMAN: Have you had it done, love?
+144. JAYDEN: Nah.
+145. WOMAN: Good boy.
+146. JAYDEN: I just don't like needles.
+
+[new scene]
+147. JAYDEN: Why are all these boys on a ship?
+148. MATE: The cowpox goes off. They are the fridge.
+149. MATE: Every ten days they pass it on. From one boy's arm to the next.
+150. JAYDEN: You can hold my hand if you want.
+
+[new scene]
+[caption: Berkeley, years later]
+151. JAMES (30): You haven't grown.
+152. JAYDEN: ...James?
+153. JAMES (30): He's asleep. He's only just got the hang of it.
+154. JAYDEN: Is this your house?
+155. JAMES (30): He lets us live here. The roses are off his.
+156. JAMES (30): They've tried the smallpox on me twenty times. I never got it.
+157. JAYDEN: Did he ask you?
+158. JAMES (30): Every time. I said no once.
+159. JAYDEN: What'd he do?
+160. JAMES (30): Went home.
+161. JAMES (30): Do you still get the smallpox? Where you're from?
+162. JAYDEN: Nah. Nobody's got it.
+163. JAMES (30): In your town?
+164. JAYDEN: Anywhere.
+165. JAMES (30): Did you do yours?
+166. JAYDEN: We shook on it.
+167. JAMES (30): You don't have to.
+
+[new scene]
+168. DOCTOR MOALA: You've been gone an hour.
+169. JAYDEN: Nine weeks.
+170. DOCTOR MOALA: You smell like a cow.
+171. DOCTOR MOALA: Since when are you allergic to turnips?
+172. DOCTOR MOALA: Do you want it?
+173. JAYDEN: You already signed it.
+174. JAYDEN: Will it hurt?
+175. DOCTOR MOALA: A bit.
+
+[new scene]
+176. JAYDEN: Didn't even hurt.
+177. MATE: You screamed for eleven seconds. I wrote it down.
+178. MATE: May I have one?
+179. DOCTOR MOALA: I wouldn't know where to put it, love.
+180. MATE: What happens to somebody who has not had any? Not one?
+181. DOCTOR MOALA: I'd have them in first thing tomorrow.
+182. MATE: And if you could not?
+183. DOCTOR MOALA: Then the rest of us make sure we've had ours.
+
+[new scene]
+184. DES: She followed me.
+185. MATE: Her skin is on the wall of a library in London.
