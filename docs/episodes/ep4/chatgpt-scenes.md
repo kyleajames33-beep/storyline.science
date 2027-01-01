@@ -13,3 +13,7 @@ Drawing 8, movement 5.5, acting 7.5, staging 7, sound 8.5. Same two faults Kyle 
 Drawing 8.5, movement 8, acting 9, staging 8, sound 9. Fixed: climb, far sleeve, six fingers, stiffness, James's head, creak. Must fix: the form still jumps from pocket to hands (19.54); the pot hides his feet and its shadow is too low. "Leave the final four seconds exactly as they are."
 **Version 3 (1 Jan 12:55 pm):** hand into the pocket, the folded form comes out between thumb and fingers, the cut comes while the hands go up; the pot stands against the wall right of the door and he pulls it over during the picture of the empty form; shadows right under the pot and shoes; James points higher; a small settle when he sits; paper sounds 2 dB softer.
 
+## Scene 4, version 3: ChatGPT (6.3 Astra Pro), 1 Jan 12:57 pm. 9/10, LOCK
+Drawing 9, movement 8.5, acting 9.5, staging 9, sound 9. Both faults fixed. "I'd use this as the production standard for the remaining fifteen scenes."
+**Small things it named, done at once (version 3b, 1:05 pm, not sent to Kyle separately):** his free hand comes towards the paper before the cut; each shoe has its own shadow; he leans towards the arm during "What's he doing to you?"; the pot is heard being pulled over. Left alone: James's finger is at the height of Jayden's chest (14.5 to 16.1), the long stride.
+

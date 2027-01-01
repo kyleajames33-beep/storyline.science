@@ -52,16 +52,16 @@ const SHOW=T(0,[[7.3,.35,1],[8.9,.4,0]]),PROUD=T(0,[[10.2,.35,1],[11.0,.5,.35]])
 const RC=t=>sm(t,8.02,8.26)*(1-sm(t,9.0,9.5)),LN_=t=>sm(t,10.5,10.9);
 function jayIn(t){const gx=GX(t),gy=GY(t),o={x:mix(IN.x,ST.x,gx),y:mix(IN.y,ST.y,gy),dir:-1,m:mix(m0,px(ST.y),cl(gy))},A=E.at(jay,o),foot={};for(const k of['F','N']){const s=step(k,t),q=A.inv(s.p);foot[k]=[q[0]-LEG_[k][0],q[1]-LEG_[k][1],s.turn];}
  const d=DOOR(t),go=sm(t,4.3,4.6)*(1-sm(t,5.3,5.6)),w=Math.sin(Math.PI*cl((t-4.4)/1.2));
- return[X.p('jay',t,{pose:'stop',to:'rest',u:sm(t,3.44,3.98),foot,chest:7*go-5*RC(t)+3*LN_(t),x:t>5.6?-34*RC(t)+16*LN_(t)+3*sin(t*.9)*sm(t,5.6,6.2):0,head:7*go+2*sm(t,5.55,5.8)-4*RC(t)+3*LN_(t),hy:5*go,
+ return[X.p('jay',t,{pose:'stop',to:'rest',u:sm(t,3.44,3.98),foot,chest:7*go+4*sm(t,5.9,6.4)*(1-sm(t,7.9,8.1))-5*RC(t)+3*LN_(t),x:t>5.6?-34*RC(t)+16*LN_(t)+14*sm(t,5.9,6.4)*(1-sm(t,7.9,8.1))+3*sin(t*.9)*sm(t,5.6,6.2):0,head:7*go+2*sm(t,5.55,5.8)-4*RC(t)+3*LN_(t),hy:5*go,
    arm:{N:{u:-9*w+7*RC(t),f:-7*w-10*RC(t)},F:{u:(t<3.5?9-10*d:0)+12*w-9*RC(t),f:-12*w-12*RC(t)}},
    eyes:[[0,[.75,.2]],[3.62,[.72,.5]],[4.24,[.55,1]],[5.06,[.72,.72]],[8.1,[.72,.85]],[8.7,'james'],[10.5,[.7,.85]],[11.1,'james']],
    face:{worry:.45+.3*sm(t,5.6,5.9)+.2*RC(t),brow:.15+.3*RC(t),smile:-.25}}),o];}
 function door(c,t){const CM=[734,628,1.66],d=DOOR(t),sF=step('F',t),front=t>=4.56,nIn=t<5.24,[p,o]=jayIn(t),on=sm(t,4.95,5.1);
- room(c,t,CM,{door:d,behind:'shed',out:x=>{if(!front||nIn)S3.shade(x,958,842,70,9,.3);if(!front)put(x,jay,p,o);},floor:x=>{if(front)sh(x,mix(sF.p[0],ST.x,sm(t,5.2,5.6)),ST.y+2,mix(40,78,sm(t,5.0,5.6))*on,12*on,.34);}},
+ room(c,t,CM,{door:d,behind:'shed',out:x=>{if(!front||nIn)S3.shade(x,958,842,70,9,.3);if(!front)put(x,jay,p,o);},floor:x=>{if(front){sh(x,712,919,56*on,7*on,.36);const n=sm(t,5.4,5.58);sh(x,ST.x+42,ST.y+1,44*n,8*n,.36);}}},
   x=>{jm(x,t,{eyes:[[0,[.9,-.1]],[3.36,[.95,-.35]],[4.4,[.95,-.1]],[5.0,[.95,-.35]],[7.35,[-.55,.6]],[8.1,'jay'],[10.25,[.2,.9]],[10.75,'jay']],arm:{N:{u:2*SHOW(t)-7*PROUD(t),f:-26*PROUD(t)-5*SHOW(t)}},
     chest:-3.2*sm(t,3.3,3.5)*(1-sm(t,4.5,5.1)),head:-5*sm(t,3.28,3.5)*(1-sm(t,3.9,4.2))-2*sm(t,4.9,5.3)+3*SHOW(t),face:{smile:.2+.2*sm(t,5.6,6)+.4*PROUD(t),brow:.6*sm(t,3.28,3.46)*(1-.6*sm(t,4.4,5))+.2*PROUD(t),wide:0}});
    if(front)put(x,jay,{...p,legClip:nIn?upto800:null},o);});}
-const two=(c,t,CM,ja,jy,o={})=>room(c,t,CM,{door:1,behind:'shed',floor:x=>{sh(x,ST.x,ST.y+2,78,12,.34);}},x=>{jm(x,t,ja);stand(x,t,jy);},o.after);
+const two=(c,t,CM,ja,jy,o={})=>room(c,t,CM,{door:1,behind:'shed',floor:x=>{sh(x,712,919,56,7,.36);sh(x,ST.x+42,ST.y+1,44,8,.36);}},x=>{jm(x,t,ja);stand(x,t,jy);},o.after);
 // ------------------------------------------------ 4. the knife, close, and Jayden behind it. he'd like to leave. he doesn't
 function knives(c,t){const CM=[900,596,2.02],ln=sm(t,11.5,11.95)*(1-sm(t,12.2,12.6));cam(c,...CM);H.back(c,t,{door:1,behind:'shed'});ppl(c,CM,x=>put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:20*ln-10*sm(t,12.3,12.8),eyes:[[0,[.62,.95]],[12.2,[.95,.3]],[13.2,[.6,.95]]],head:5+5*ln-3*sm(t,12.2,12.5)+3*sm(t,13.15,13.4),chest:4*ln,hy:4*ln+4*sm(t,11.72,11.82)*(1-sm(t,11.86,12.02)),face:{worry:.9,smile:-.5,brow:.2+.15*ln}}),{x:940,y:940,m:px(940),dir:-1}));
  c.setTransform(1,0,0,1,0,0);S3.poly(c,[[-10,800],[1930,770],[1930,1090],[-10,1090]],'#d6935a','#1a1512',8);S3.poly(c,[[-10,1010],[1930,985],[1930,1090],[-10,1090]],'#b87440','#1a1512',7);c.strokeStyle='rgba(120,66,30,.5)';c.lineWidth=4;c.beginPath();c.moveTo(0,872);c.lineTo(1920,846);c.moveTo(0,944);c.lineTo(1920,920);c.stroke();
@@ -73,11 +73,11 @@ function dad(c,t){const lk=sm(t,14.56,14.9)*(1-sm(t,15.62,15.95));two(c,t,[958,5
 const PI_=t=>sm(t,18.44,18.84),PO=t=>sm(t,19.18,19.86);
 function asked(c,t){const l=sm(t,16.42,16.9),i=PI_(t),o=PO(t),l1=l*(1-i),dig=i*(1-o)*Math.sin((t-18.84)*19)*sm(t,18.84,18.9)*(1-sm(t,19.1,19.18));two(c,t,[648,558,2.3],{eyes:[[0,'jay'],[17.9,[.6,.1]],[18.45,'jay'],[19.0,[.85,.45]],[19.5,[.9,.1]]],head:-2+5*sm(t,18.35,18.6),face:{smile:.05,worry:.25*sm(t,18.2,18.6),brow:.4*sm(t,18.2,18.6)}},
  {eyes:[[0,'james'],[18.38,[-.3,1]],[19.5,[.35,.9]]],head:2+5*l+2*i+2*o,chest:6*l-4*i+2*o,x:18*l-16*i+6*o,hy:4*l+1.2*dig,pocket:t>18.6&&t<19.46?1:0,slip:t>19.12,
-  arm:{N:{u:5*l1+mix(10*i,-22,o)+.8*dig,f:-4*l1+mix(-48*i,-60,o)+2.4*dig,h:mix(14*i,0,o)},F:{u:-8*l1-18*o,f:-9*l1-54*o}},face:{worry:.9,brow:.1+.15*l,smile:-.2}});}
+  arm:{N:{u:5*l1+mix(10*i,-22,o)+.8*dig,f:-4*l1+mix(-48*i,-60,o)+2.4*dig,h:mix(14*i,0,o)},F:{u:-8*l1+16*o,f:-9*l1-92*o}},face:{worry:.9,brow:.1+.15*l,smile:-.2}});}
 // ------------------------------------------------ 7. a very small piece of paper that turns out to be a large one, close
 const {jayFold,unfold}=require('./people/jayfold'),jf=jayFold();
 const UT=[[20.02,.28],[20.42,.32],[20.86,.32],[21.28,.42]],UF=t=>{let k=0;for(const [a,d]of UT)k+=cl((t-a)/d);return k;};
-function form(c,t){const k=UF(t),kick=i=>{const [a]=UT[i];return sm(t,a-.10,a-.01)*(1-sm(t,a+.02,a+.16));},up=-13*(kick(1)+kick(3)),tug=kick(0)+kick(2),rise=1-sm(t,19.5,20.0);room(c,t,[778,514,3.7],{door:1,behind:'shed',floor:x=>{sh(x,ST.x,ST.y+2,78,12);}},x=>{jm(x,t,{eyes:[[0,[.9,-.2]]],head:-2});
+function form(c,t){const k=UF(t),kick=i=>{const [a]=UT[i];return sm(t,a-.10,a-.01)*(1-sm(t,a+.02,a+.16));},up=-13*(kick(1)+kick(3)),tug=kick(0)+kick(2),rise=1-sm(t,19.5,20.0);room(c,t,[778,514,3.7],{door:1,behind:'shed',floor:x=>{sh(x,712,919,56,7,.36);sh(x,ST.x+42,ST.y+1,44,8,.36);}},x=>{jm(x,t,{eyes:[[0,[.9,-.2]]],head:-2});
   put(x,jf,X.p('jay',t,{pose:'fold',look:'front',paper:unfold(k),lift:up+150*rise,x:-3*tug,head:2-2*tug+3*sm(t,21.3,21.6)+4*rise,hy:3*sm(t,20.4,20.6)+4*sm(t,21.35,21.6),chest:1.2*tug,eyes:[[0,[-.1,.55]],[20.5,[-.1,.7]],[21.4,[-.1,.85]]],face:{worry:.35,brow:-.05+.25*sm(t,21.3,21.5),smile:-.25}}),{x:772,y:932,m:px(932)});});}
 // ------------------------------------------------ 8, 9. knee to knee
 const LK=(...L)=>t=>{let v=L[0][1],p=v,t0=-9;for(const [a,b]of L){if(t<a)break;p=v;v=b;t0=a;}return[p,v,sm(t,t0,t0+.24)];};
