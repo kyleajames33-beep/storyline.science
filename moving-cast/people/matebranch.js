@@ -1,5 +1,5 @@
 // Mate standing with her far arm, a branch, held out, palm up, facing RIGHT (Episode 4, scene 15: "May I have one?"). parts: build_matebranch.py
-// poses: out (the arm straight out; the hand stays where it is when she breathes, p.arm={F:{x,y}} moves it, x -70..0, y -60..60, so that it lies in Doctor Moala's hands) | hang (both arms hang; yesterday's far arm). hang <-> out good at every u, 0.5 s
+// poses: out (the arm straight out; the hand stays where it is when she breathes, p.arm={F:{x,y}} moves it, x -70..0, y -60..130, so that it lies in Doctor Moala's hands) | hang (both arms hang; yesterday's far arm). hang <-> out good at every u, 0.5 s
 // into the hands of moalaHold(): draw Moala, then Mate, then M.over(...) of Moala. M.hand() after draw: the middle of her palm on the screen
 // soles y 1490 (near), 1480 (far), middle x 440. hips, knees: p.x, p.y up to 22, p.foot:{N:[dx,dy,turn],F:[..]}
 const {MateHang,late,legs2,at}=require('./matehang');

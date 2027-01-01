@@ -14,7 +14,7 @@ const HEAD={
   mouth:[[1208,383],[1236,380],[1262,380],[1289,383]],jaw:(x,y,k)=>sm(y,335,395)*k,side:1,sq:1262},
  lick:{part:'headK',pv:[1120,640],ears:[['earKF',[1340,710],'F',1],['earKN',[1192,616],'N']],eyes:[{k:'KN',pc:[1226,742],pr:[11,13],pk:[10,8],lw:7.4,rim:5,hi:1,lid0:.44,lash:[[[1196,702],[1188,700],[1180,692]],[[1194,710],[1186,709],[1178,703]],[[1257,722],[1266,723],[1271,716]]]},{k:'KF',pc:[1302,770],pr:[9,11],pk:[7,8],lw:6.4,rim:4.6,hi:1,lid0:.42,lash:[[[1326,748],[1336,752],[1344,752]]]}],brows:[['browKN',[1246,640]],['browKF',[1320,680]]],tongue:1}};
 class Cow extends C.Fig{constructor(g){super(g.art);this.g=g;this.mu=g.mu;this.held={};}
- eyes(H,W,f){const S=this,lid=cl(f.lid||0),z=f.gaze||[0,0];for(const e of H.eyes){const E=S.D.eyes[e.k],l=(e.lid0||0)+(1-(e.lid0||0))*lid;if(l>.03)S.poly(E,W,LID);S.eye(E,W,l,z,{white:'#fdf3e2',iris:BR,flick:[0,1,0,1],...e});if(l>.03&&l<.97)S.line(E.concat([E[0]]),W,e.rim);for(const q of e.lash||[])S.line(sp(q),W,(e.lw||7)*.72);}
+ eyes(H,W,f){const S=this,lid=cl(f.lid||0),z=f.gaze||[0,0];for(const e of H.eyes){const E=S.D.eyes[e.k],l=(e.lid0||0)+(1-(e.lid0||0))*lid;if(l>.03)S.poly(E,W,LID);S.eye(E,W,l,z,{white:'#fdf3e2',iris:BR,flick:[0,1,0,1],...e});if(l<.97)S.line(E.concat([E[0]]),W,e.rim);for(const q of e.lash||[])S.line(sp(q),W,(e.lw||7)*.72);}
   for(const q of H.lines||[])S.line(sp(q),W,3.6,'#6a260c');for(const [n]of H.brows)S.part(n,(x,y)=>W(x,y-(f.brow||0)*9));}
  headDraw(L,W0,p,k){const S=this,H=HEAD_(S,L),f=p.face||{},ch=p.chew||[0,0],op=ch[0],sd=ch[1];
   // squeeze: a turning head gets narrower

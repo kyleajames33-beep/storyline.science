@@ -14,4 +14,9 @@ function walker(P,start,steps,air=.36,back=false){const W=gait.walk({J:P.J},star
  W.dress2=(p,t,o={})=>{const q={};W.dress(q,t,{N:true,F:true});const f=W.feet(t);p.x=(p.x||0)+f.x;p.y=(p.y||0)+f.y;p.foot=f.foot;p.chest=(p.chest||0)+(q.chest||0)*(o.lean??1);p.head=(p.head||0)+(q.head||0)*(o.lean??1);p.sway=(p.sway||0)+(q.coat||0)*.8;p.arm=p.arm||{};for(const k of['N','F'])if(o[k]){const a=q['arm'+k],b=p.arm[k]||{},z=o.k??.8;p.arm[k]={...b,u:(b.u||0)+a.u*z,f:(b.f||0)+a.f*z};}return p;};return W;}
 // a row of steps at an even pace: paces(first foot, from, to, length of a step, time the first foot lands, time between steps) -> [[foot,t,x],...], the last one closes up
 function paces(k,from,to,len_,t,dt){const o=[],d=Math.sign(to-from)||1;let x=from;while((to-x)*d>1){x=d>0?Math.min(to,x+len_):Math.max(to,x-len_);o.push([k,+t.toFixed(3),x]);k=k==='N'?'F':'N';t+=dt;}o.push([k,+t.toFixed(3),to]);return o;}
-module.exports={legs,joints,walker,paces};
+// small steps under a long hem: hemwalk(t,{t0,n,len,dt}) -> {at, foot:{N,F}, y, sway, busy}. at = how far she has gone (units of the drawing, to the right as drawn): add at*scale*dir to her x in the scene. foot goes into p.foot (arrays [dx,dy]). n steps of len units, one every dt seconds, the last one closes up
+function hemwalk(t,o={}){const {t0=0,n=4,len=110,dt=.46,first='N'}=o,T_=n*dt,pos=(k,i)=>{let x=0;for(let j=0;j<=i;j++){const me=(j%2===0)===(k===first);if(me)x=j===n-1?(n-1)*len:(j+1)*len-(j===0?len*.0:0);}return x;};const u=(t-t0)/dt,i=Math.floor(u),end=(n-1)*len;
+ if(t<=t0)return{at:0,foot:{N:[0,0],F:[0,0]},y:0,sway:0,busy:0};if(t>=t0+T_)return{at:end,foot:{N:[0,0],F:[0,0]},y:0,sway:0,busy:0};
+ const foot={},at=end*(cl((t-t0)/T_)-Math.sin(2*Math.PI*cl((t-t0)/T_))/(2*Math.PI)*.35);for(const k of['N','F']){const a=i>0?pos(k,i-1):0,b=pos(k,i),v=u-i,e=v*v*(3-2*v);foot[k]=[mix(a,b,e)-at,a===b?0:-20*Math.sin(Math.PI*v)];}
+ const g=sm(t,t0,t0+.25)*(1-sm(t,t0+T_-.25,t0+T_));return{at,foot,y:-5*Math.abs(Math.sin(Math.PI*u))*g,sway:-.45*g+.25*g*Math.sin(Math.PI*u),busy:g};}
+module.exports={legs,joints,walker,paces,hemwalk};

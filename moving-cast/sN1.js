@@ -45,9 +45,9 @@ function all(c,t){knifeBoy(c,t,[690,562,1.42],{door:.27,behind:'dark',out:x=>{pu
 // ------------------------------------------------ 9. the title
 require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/im-fell-double-pica.ttf','Fell');
 let TH=null;const things=()=>{if(!TH)try{TH=require('./things4');}catch(e){TH={};}return TH;};
-function title(c,t){cam(c,150,560,3.0);H.back(c,t,{rack:true});H.table(c);c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(24,14,20,${(.34+.34*sm(t,26.38,26.8)).toFixed(3)})`;c.fillRect(0,0,1920,1080);
+function title(c,t){cam(c,640,620,2.6);H.back(c,t,{rack:true});H.table(c);c.setTransform(1,0,0,1,0,0);c.fillStyle=`rgba(24,14,20,${(.34+.34*sm(t,26.38,26.8)).toFixed(3)})`;c.fillRect(0,0,1920,1080);
  const wd=c.createLinearGradient(0,880,0,1080);wd.addColorStop(0,'#a9673a');wd.addColorStop(1,'#7d4526');c.fillStyle=wd;c.fillRect(0,872,1920,210);c.strokeStyle='#1a1512';c.lineWidth=7;c.beginPath();c.moveTo(0,872);c.lineTo(1920,872);c.stroke();c.lineWidth=3.4;c.strokeStyle='rgba(40,18,10,.55)';for(const y of[944,1016]){c.beginPath();c.moveTo(0,y);c.lineTo(1920,y+4);c.stroke();}
- S3.shade(c,452,944,210,26,.5,'40,14,8');const q=things();if(q.biscuit)q.biscuit(c,452,720,430,{kind:'whole',stand:true});
+ S3.shade(c,344,946,210,26,.5,'40,14,8');const q=things();if(q.biscuit)q.biscuit(c,336,722,5600,{});
  const w=(s,y,z,col,a)=>{if(a<=0)return;c.globalAlpha=a;c.font=`${z}px Fell`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle='rgba(12,9,10,.6)';c.fillText(s,1254,y+5);c.fillStyle=col;c.fillText(s,1250,y);c.globalAlpha=1;c.textAlign='left';};
  w('Des & Mate',352,62,'#f0be6e',sm(t,26.5,26.8));w('THE BOY',520,150,'#f3ead6',sm(t,26.8,27.1));w('NOBODY ASKED',684,150,'#f3ead6',sm(t,27.3,27.6));}
 const black=c=>{c.setTransform(1,0,0,1,0,0);c.fillStyle='#000';c.fillRect(0,0,1920,1080);};

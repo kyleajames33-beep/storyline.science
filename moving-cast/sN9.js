@@ -3,73 +3,97 @@ const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),
 const GP=require('./places/garden'),GW=GP.wide(),GT=GP.tree(),GH=GP.hutDoor(),HU=require('./places/hut').hut();
 const {jennerCarry}=require('./people/jennercarry'),{jennerAsk}=require('./people/jennerask'),{walker,paces}=require('./people/r2kit'),{jamesTree}=require('./people/jamestree'),{shake}=require('./people/shake'),{cut3}=require('./people/cut3'),{jayRest}=require('./people/jayrest'),{jayBlock}=require('./people/jayblock'),{des:desStand}=require('./people/desstand'),{desDoor}=require('./people/desdoor'),{mateStand,write}=require('./people/matestand');
 const jc=jennerCarry(),ja=jennerAsk(),jt=jamesTree(),hs=shake(),c3=cut3(),jay=jayRest(),jb=jayBlock(),ds=desStand(),dd=desDoor(),mate=mateStand();
-const END=44.57,X=E.cast('J9',{jenner:jc,james:jt,jay:jay,des:ds,mate:mate},{lipk:1.45,gz:{jenner:{jay:[.85,-.15],james:[.6,-.55],rest:[.2,.9]},james:{jenner:[-.65,.85],jay:[-.95,.45],rest:[-.6,.8]},jay:{des:[.95,-.05],jenner:[.95,-.05],james:[.95,-.5],rest:[.7,0]},des:{jay:[.9,.2],rest:[.6,.1]},mate:{jenner:[.9,-.1],james:[.9,-.6],rest:[.8,0]}}}),V=X.V;
+const END=44.57,X=E.cast('J9',{jenner:jc,james:jt,jay:jay,des:ds,mate:mate},{lipk:1.45,gz:{jenner:{jay:[.85,-.15],james:[.6,-.55],rest:[.2,.9]},james:{jenner:[-.65,.85],jay:[-.95,.45],rest:[-.6,.8]},jay:{des:[.95,-.05],jenner:[.95,-.05],james:[.95,-.5],rest:[.7,0]},des:{jay:[.9,.2],rest:[.6,.1]},mate:{jenner:[.9,-.1],james:[.9,-.6],rest:[.8,0],page:[.45,.85]}}}),V=X.V;
 //          1 wide 2 did Mum say 3 a rake 4 the doorway 5 and if it hasn't worked 6 may I 7 will it hurt 8 you don't have to 9 nobody else 10 shake 11 the knife
 const CUT=[0,2.98,8.42,10.06,13.95,21.15,25.3,31.95,34.52,39.72,42.52],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 const pm=(A,y)=>A.size(y)/1.75,gs=(c,x,y,rx,ry=rx*.17,a=.30)=>S3.shade(c,x,y,rx,ry,a,'30,74,20'),hsd=(c,x,y,rx,ry=rx*.16,a=.34)=>S3.shade(c,x,y,rx,ry,a,'92,40,22');
 // people on their own sheet, so the light of the place falls on them
 const ppl=(c,A,CM,f)=>{lit(c,A.light,x=>{cam(x,...CM);f(x);});cam(c,...CM);};
 // ------------------------------------------------ Jenner and the knife, like a full cup: small careful steps, all through shots 1 and 2
-const WK=walker(jc,0,paces('N',0,3400,185,-.35,.64),.5),JX0=1700,JY=748,JM=pm(GW,JY),jx=t=>JX0-WK.root(t)*JM/865;
+const WK=walker(jc,0,paces('N',0,3200,160,-.35,.68),.5),JX0=1672,JY=748,JM=pm(GW,JY),jx=t=>JX0-WK.root(t)*JM/865;
 const creep=(x,t,o={})=>{const p=X.p('jenner',t,{pose:'carry',eyes:[[0,[.1,.9]]],head:0,nod:0,...o});WK.dress2(p,t);put(x,jc,p,{x:JX0,y:JY,m:JM,dir:-1});};
 // ------------------------------------------------ 1. day forty-eight
 const swing=(t,k=1)=>({N:k*5*sin(t*2.3),F:k*-4.4*sin(t*2.3+.6)});
 const inTree=(x,t,at,o={})=>put(x,jt,X.p('james',t,{pose:'sit',branch:false,...o}),at);
-const DX=905,JAX=700,MX=540;
+const DX=905,JAX=700,MX=512;
 function crew(x,t,o={}){put(x,mate,X.p('mate',t,{pose:'point',lines:0,...require('./people/matestand').run(.35+.06*sin(t*.7)),eyes:[[0,[.95,-.2]]],...o.mate}),{x:MX,y:958,m:pm(GW,958)*.98,dir:1});
  put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:3*sin(t*.9),...o.jay}),{x:JAX,y:944,m:pm(GW,944),dir:1});
  put(x,ds,X.p('des',t,{pose:'hathold',look:'bare',...o.des}),{x:DX+(o.ddx||0),y:950,m:pm(GW,950),dir:o.ddir||1});}
-function gardenW(c,t,CM,draw,js){cam(c,...CM);GW.back(c,t,{tree:false,far:x=>clipper(x,t,1560,548,.95)});gs(c,jx(t)-4,JY+1,40,6);ppl(c,GW,CM,x=>creep(x,t));GW.tree(c,t);ppl(c,GW,CM,x=>inTree(x,t,{x:1060,y:243,m:pm(GW,940)},js));gs(c,MX,958,46,7);gs(c,JAX,944,50,8);gs(c,DX,950,52,8);ppl(c,GW,CM,draw);GW.front(c,t);}
+function gardenW(c,t,CM,draw,js){cam(c,...CM);GW.back(c,t,{tree:false});gs(c,jx(t)-4,JY+1,40,6);ppl(c,GW,CM,x=>creep(x,t));GW.tree(c,t);ppl(c,GW,CM,x=>inTree(x,t,{x:1012,y:245,m:pm(GW,940)},js));gs(c,MX,958,46,7);gs(c,JAX,944,50,8);gs(c,DX,950,52,8);ppl(c,GW,CM,draw);GW.front(c,t);}
 function s1(c,t){gardenW(c,t,[960,540,1],x=>crew(x,t,{jay:{eyes:[[0,[.95,-.1]],[2.05,'des']],face:{worry:.5,smile:-.1}},des:{eyes:[[0,[.9,-.1]],[2.3,[-.5,.2]]],hold:{a:1.2*sin(t*1.3),x:0,y:0}}}),{leg:swing(t),eyes:[[0,[.5,.5]],[.9,[.9,.35]],[1.9,[-.7,.8]]],face:{smile:.8}});}
 // ------------------------------------------------ 2. did Mum say. he turns his hat round
 const HAT=t=>{const u=cl((t-5.0)/1.15),n=Math.floor(u*3),f=u*3-n;return u<=0||u>=1?0:[1,-1,1][n]*Math.sin(Math.PI*f);};
 function s2(c,t){const h=HAT(t);gardenW(c,t,[850,624,1.55],x=>crew(x,t,{ddir:-1,ddx:20,
-  jay:{eyes:[[0,'des'],[3.3,[.98,-.25]],[3.9,'des'],[6.6,'des'],[7.9,[-.2,.3]]],head:2*sm(t,3.3,3.6)*(1-sm(t,3.9,4.2)),face:{worry:.9,smile:-.2,brow:.15}},
+  jay:{eyes:[[0,'des'],[3.45,[.95,-.75]],[4.3,'des'],[6.6,'des'],[7.9,[-.2,.3]]],head:-5*sm(t,3.45,3.75)*(1-sm(t,4.3,4.6)),face:{worry:.9,smile:-.2,brow:.15}},
   des:{eyes:[[0,'jay'],[4.95,[.35,1]],[6.05,'jay'],[7.6,[.4,-.5]],[8.0,'jay']],head:1+4*sm(t,4.95,5.3)*(1-sm(t,5.95,6.2)),hold:{x:4*h,y:-5*Math.abs(h),a:9*h},arm:{},face:{worry:.5*sm(t,5,5.4),smile:.1+.25*sm(t,7,7.4),brow:.2*sm(t,6.1,6.4)}},
   mate:{eyes:[[0,[.95,-.2]],[2.9,[.9,.1]],[6.3,[.98,-.05]]]}}),{leg:swing(t)});}
 // ------------------------------------------------ 3. a rake
 const SUN=[[[1920,300,'rgba(255,236,170,.16)'],[300,700,'rgba(70,24,40,.13)']]],hut=(c,t,CM,o,sha,draw)=>{cam(c,...CM);HU.back(c,t,o);S3.poly(c,[[1424,866],[1700,866],[1330,1080],[860,1080]],'rgba(255,226,150,.28)');sha(c);lit(c,SUN,x=>{cam(x,...CM);draw(x);});cam(c,...CM);HU.table(c);HU.front(c,t);};
 const pxH=y=>HU.size(y)/1.75;
-function s3(c,t){hut(c,t,[850,575,1.36],{door:1,behind:'rake'},x=>{hsd(x,352,931,58,9);hsd(x,1215,941,56,9);hsd(x,1420,962,52,8);},x=>{
+function s3(c,t){hut(c,t,[850,575,1.36],{door:1,behind:'rake'},x=>{hsd(x,352,931,58,9);hsd(x,1215,941,56,9);hsd(x,1462,962,52,8);},x=>{
  put(x,dd,X.p('des',t,{pose:'door',eyes:[[0,[.95,.2]],[9.35,[.95,-.15]]],head:3-2*sm(t,9.3,9.6),chest:2*sm(t,8.5,8.9),face:{brow:.3,smile:-.2}}),{x:377,y:930,m:pxH(930),dir:1});
- put(x,mate,X.p('mate',t,{pose:'hang',eyes:[[0,[.9,.15]]],lv:{droop:.25},head:3*sm(t,8.6,9)}),{x:1420,y:962,m:pxH(962)*.98,dir:-1});
+ put(x,mate,X.p('mate',t,{pose:'hang',eyes:[[0,[.9,.15]]],lv:{droop:.25},head:3*sm(t,8.6,9)}),{x:1462,y:962,m:pxH(962)*.98,dir:-1});
  put(x,jay,X.p('jay',t,{pose:'rest',foot:{},eyes:[[0,[.95,.15]],[9.2,[.98,-.3]],[9.75,[-.6,.1]]],x:14*sm(t,8.5,8.9),head:3-4*sm(t,9.2,9.5),face:{worry:.9,smile:-.4,brow:.1}}),{x:1215,y:940,m:pxH(940),dir:-1});});}
 // ------------------------------------------------ 4, 5. the doorway
-const BX=964,BY=966,BM=pm(GH,966),JH=1330,JHY=1048,JHM=pm(GH,1048);
-const IN2=t=>sm(t,10.3,10.95);
-const WH=walker(jc,0,[['N',10.5,170],['F',11.05,300],['N',11.6,300]],.5);
-function doorway(c,t,CM,jo,bo,late){cam(c,...CM);const go=IN2(t);
- GH.back(c,t,{});if(go>.5)hsd(c,BX,BY+2,110*go,10,.30);hsd(c,JH+10,JHY,92,12,.26);
- ppl(c,GH,CM,x=>{put(x,jb,X.p('jay',t,{pose:'wide',foot:{},...bo}),{x:BX,y:BY,m:BM,k:1.07});const p=X.p('jenner',t,{pose:'carry',...jo});if(!late)WH.dress2(p,t);put(x,jc,p,{x:JH+(late?0:300*JHM/865),y:JHY,m:JHM,dir:-1});});GH.front(c,t);}
-function s4(c,t){doorway(c,t,[990,557,1.04],{eyes:[[0,[.1,.9]],[11.25,[.5,.7]],[11.55,'jay']],head:-10*sm(t,11.5,11.85),face:{brow:.3*sm(t,11.5,11.8)}},{eyes:[[0,[.95,-.05]]],fold:{y:-8*sm(t,10.6,10.9)+8*sm(t,11,11.3)},face:{worry:0,smile:-.3}});}
-function s5(c,t){doorway(c,t,[1135,452,1.78],{eyes:[[0,'jay'],[14.9,[.1,.9]],[15.6,'jay'],[19.5,'jay'],[20.9,[-.9,-.3]]],head:-10+8*sm(t,14.9,15.2)*(1-sm(t,15.6,15.9)),face:{worry:.5}},{eyes:[[0,[.95,-.05]],[15.0,[.7,.8]],[15.9,[.95,-.05]]],face:{worry:.2,smile:-.3}},true);}
+const BX=964,BY=966,BM=pm(GH,966)*1.06,JH=1330,JHY=1048,JHM=pm(GH,1048);
+// Jayden comes out of the dark, one foot, the other foot, and there he stands. both feet stay where they land
+const FW={N:[392,1092],F:[832,1092]},B0={x:BX+6,y:928,m:BM*.90,dir:1},B1={x:BX,y:BY,m:BM,dir:1},a0=E.at(jb,B0),a1=E.at(jb,B1),FTM={N:[10.16,10.56],F:[10.50,10.92]};
+const GO=T(0,[[10.12,.74,1,.95]]),foot=(k,t)=>{const [a,b]=FTM[k],u=cl((t-a)/(b-a)),e=u*u*(3-2*u),p=a0.T(FW[k]),q=a1.T(FW[k]);return[mix(p[0],q[0],e),mix(p[1],q[1],e)-26*Math.pow(Math.sin(Math.PI*u),.9)];};
+function jayOut(x,t,o){const u=GO(t),at={x:mix(B0.x,B1.x,u),y:mix(B0.y,B1.y,u),m:mix(B0.m,B1.m,u),dir:1};if(t>11.2){put(x,jb,X.p('jay',t,{pose:'wide',foot:{},...o}),B1);return;}const A=E.at(jb,at),f={};for(const k of['N','F']){const q=A.inv(foot(k,t));f[k]=[q[0]-FW[k][0],q[1]-FW[k][1],0];}
+ const land=Math.exp(-Math.pow((t-10.60)/.07,2))+Math.exp(-Math.pow((t-10.97)/.08,2)),w=-16*sm(t,10.14,10.3)*(1-sm(t,10.5,10.62))+14*sm(t,10.5,10.64)*(1-sm(t,10.9,11.1));put(x,jb,X.p('jay',t,{pose:'wide',foot:f,...o,x:-w,y:9*land}),at);}
+const WH=walker(jc,0,[['N',10.38,170],['F',10.98,300],['N',11.5,300]],.5),HATO=[[462,585],[480,570],[515,553],[535,538],[560,518],[590,506],[630,500],[670,503],[705,516],[732,536],[760,550],[779,572],[790,595],[784,613],[768,643],[738,671],[702,687],[650,695],[560,690],[524,681],[500,664],[486,640],[480,612],[474,594]],HATP=[[722,560],[752,566],[772,594],[768,622],[742,656],[700,676],[652,680],[652,652],[684,640],[700,600]],HAT3=(c,T_,s)=>{ja.set(c,T_,s);ja.p={};ja.cloth=null;const W=(x,y)=>[x,y];ja.within(HATO,W,()=>{ja.part('hat',W);ja.poly(HATP,W,'#2e2926');ja.poly([[640,664],[700,664],[752,640],[772,612],[790,620],[740,680],[640,700]],W,'#221d1a');
+ ja.line([[700,566],[724,556],[748,561],[766,576],[779,599]],W,16,'#1a1512');ja.line([[696,566],[724,556],[748,561],[766,576],[778,598]],W,9,'#e0a84d');});ja.line([[728,538],[758,551],[777,573],[787,595],[781,613],[765,641],[736,667],[700,683],[650,690],[590,690],[556,688],[524,680],[500,664],[486,640],[480,612],[476,592]],W,7,'#1a1512');};
+const hatAt=(c,x,y,m,a=0)=>{const k=m/865,r=a*Math.PI/180;HAT3(c,([u,v])=>{const X_=(u-627)*k,Y_=(v-703)*k;return[x+X_*cos(r)-Y_*sin(r),y+X_*sin(r)+Y_*cos(r)];},k);};
+function doorway(c,t,CM,jo,bo,late){cam(c,...CM);const sh=sm(t,10.5,10.95),L=late?GH.light:[...GH.light,[[BX-10,0,`rgba(12,6,5,${(.72*(1-GO(t))).toFixed(3)})`],[BX+10,0,`rgba(12,6,5,${(.72*(1-GO(t))).toFixed(3)})`]]];
+ GH.back(c,t,{});S3.shade(c,136,436,74,7,.34,'60,26,12');hatAt(c,136,434,pm(GH,933));
+ if(sh>0)for(const k of['N','F']){const q=a1.T(FW[k]);hsd(c,q[0]+(k==='F'?16:-10),BY+(k==='N'?3:0),50*sh,8*sh,.36);}const X0=late?JH:JH+300*JHM/865;hsd(c,(late?JH:X0-WH.root(t)*JHM/865)-22,JHY+1,86,11,.26);
+ lit(c,L,x=>{cam(x,...CM);jayOut(x,t,bo);});cam(c,...CM);
+ ppl(c,GH,CM,x=>{const p=X.p('jenner',t,{pose:'carry',...jo});if(!late)WH.dress2(p,t);put(x,jc,p,{x:X0,y:JHY,m:JHM,dir:-1});});GH.front(c,t);}
+// he hears him before he sees him: the eyes come off the knife, over the shoes, up to the face
+function s4(c,t){const up=sm(t,11.72,12.05);doorway(c,t,[965,557,1.04],{eyes:[[0,[.1,.9]],[11.5,[.75,.75]],[11.72,'jay'],[12.75,[.15,.9]],[13.2,'jay']],head:-11*up+6*sm(t,12.75,13)*(1-sm(t,13.2,13.45)),face:{brow:.35*up,worry:.3*up}},
+ {eyes:[[0,[.85,-.1]],[12.7,[.7,.7]],[13.3,[.95,-.05]]],fold:{y:-9*sm(t,11.0,11.2)*(1-sm(t,11.3,11.6))},chest:-1.5*sm(t,10.9,11.2),head:-2*sm(t,11.1,11.4),x:5*sin((t-11.2)*1.1)*sm(t,11.2,12),face:{worry:0,smile:-.35}});}
+const ASIDE=t=>sm(t,20.5,20.72);
+function s5(c,t){const dn=sm(t,15.0,15.3)*(1-sm(t,16.15,16.4)),as=ASIDE(t);doorway(c,t,[1135,452,1.78],{eyes:[[0,'jay'],[14.95,[.1,.9]],[16.1,'jay'],[19.95,[.1,.9]],[20.5,[-.95,-.35]]],head:-11+9*dn+6*sm(t,19.95,20.2)*(1-as)+1*as,chest:1.4*sm(t,16.4,16.8)*(1-sm(t,18.9,19.4)),hx:4*sin((t-17.95)*11)*sm(t,17.95,18.05)*(1-sm(t,18.5,18.7)),x:4*sin(t*.7)+10*sm(t,16.4,16.9)*(1-sm(t,18.9,19.4)),arm:{N:{x:0,y:-5*dn+16*sm(t,20.3,21)}},face:{worry:.5+.4*sm(t,16.3,16.7),brow:.15*sm(t,14,14.2)}},
+ {eyes:[[0,[.85,-.15]],[15.15,[.75,.75]],[16.2,[.85,-.15]],[17.6,[.55,.5]],[18.3,[.85,-.15]],[20.75,[.9,-.5]]],fold:{y:-9*sm(t,18.95,19.1)*(1-sm(t,19.25,19.6)),turn:1.2*sin(t*.8)},x:5*sin((t-11.2)*1.1),chest:-1.5+1.4*sm(t,17.5,17.9)-2*sm(t,18.95,19.25),head:-2+2.5*sm(t,17.5,17.8)-3*sm(t,18.95,19.2),face:{worry:.15+.35*sm(t,17.5,17.9)*(1-sm(t,18.9,19.2)),smile:-.35}},true);}
 // ------------------------------------------------ somebody clips the hedge next door, and listens
-const CLIP=[.5,1.3,3.1,4.0,6.9,21.5,22.3,24.9,29.84,30.64,31.44,32.3,32.95],STOP=33.3;
-function clipper(c,t,x,y,k){const a=CLIP.reduce((m,q)=>m+Math.exp(-Math.pow((t-q)/.09,2)),0),op=t>STOP?1:1-cl(a),up=10*sm(t,33.7,34.2),X=x+(t<STOP?4*sin(t*1.1):4*sin(STOP*1.1)),w=(p,f,l)=>S3.poly(c,p.map(([a,b])=>[X+a*k,y+b*k]),f,S3.INK,l);c.lineCap='round';
- // the hat
- w([[30,26],[34,-4-up],[44,-20-up],[66,-24-up],[86,-16-up],[94,2-up],[98,26]],'#e9c46c',3.4);w([[8,10-up],[60,2-up],[122,8-up],[120,16-up],[60,12-up],[10,18-up]],'#dcb257',3.4);
- for(const s of[-1,1]){c.save();c.translate(X-34*k,y+8*k);c.rotate((-.12+s*(.06+.24*op)));w.call;const L=78*k;S3.poly(c,[[-5*k,16*k],[-7*k,-L*.5],[0,-L],[7*k,-L*.5],[5*k,16*k]],s<0?'#aeb6bd':'#cfd5da',S3.INK,3);c.restore();}}
+const CLIP=[.55,1.35,2.15,5.2,5.95,21.5,22.3,29.84,30.64,31.44,32.25,33.0],STOP=33.3;
+function clipper(c,t,x,y,k,edge=y+30){const a=CLIP.reduce((m,q)=>m+Math.exp(-Math.pow((t-q)/.09,2)),0),op=t>STOP?1:1-cl(a),up=16*sm(t,33.75,34.25),X=x+4*sin(Math.min(t,STOP)*1.1);c.save();c.beginPath();c.rect(x-300,0,700,edge);c.clip();c.lineCap=c.lineJoin='round';c.strokeStyle=S3.INK;c.lineWidth=3.2;
+ // the top of a straw hat, and the shears
+ c.save();c.translate(X+62*k,y-2*k-up);c.rotate(.10*sm(t,33.75,34.25)-.03);c.scale(k,k);c.fillStyle='#e9c46c';c.beginPath();c.moveTo(-32,8);c.bezierCurveTo(-32,-20,-24,-31,0,-31);c.bezierCurveTo(24,-31,32,-20,32,8);c.closePath();c.fill();c.stroke();c.fillStyle='#9a4f32';c.beginPath();c.moveTo(-32,-1);c.quadraticCurveTo(0,7,32,-1);c.lineTo(32,9);c.quadraticCurveTo(0,17,-32,9);c.closePath();c.fill();c.stroke();c.fillStyle='#dcb257';c.beginPath();c.ellipse(0,15,62,10,0,0,7);c.fill();c.stroke();c.fillStyle='#e9c46c';c.beginPath();c.ellipse(0,10,33,6,0,0,Math.PI);c.fill();c.restore();
+ for(const s of[-1,1]){c.save();c.translate(X-34*k,y+10*k);c.rotate(-.12+s*(.05+.25*op));const L=84*k;S3.poly(c,[[-5*k,20*k],[-7*k,-L*.5],[0,-L],[7*k,-L*.5],[5*k,20*k]],s<0?'#aeb6bd':'#cfd5da',S3.INK,3);c.restore();}c.restore();}
 // ------------------------------------------------ 6 to 9. under the tree
-const TY=1040,TM=pm(GT,TY),JTX=760,JAT={x:1000,y:327,m:TM};
-const WT=walker(ja,0,[['N',21.45,190],['F',21.95,390],['N',22.45,390]],.46);
-const PL={des:[150,872],jay:[285,905],mate:[430,960]};
-function tree(c,t,CM,o){cam(c,...CM);GT.back(c,t,{far:x=>clipper(x,t,1480,566,1)});gs(c,JTX-4+(t<22.6?-(390-WT.root(t))*TM/865:0),TY,62,9);for(const k in PL)gs(c,PL[k][0],PL[k][1],44,7);
+const TY=1040,TM=pm(GT,TY),JTX=830,JAT={x:1000,y:327,m:TM};
+const WT=walker(ja,0,[['N',21.45,190],['F',21.95,390],['N',22.38,228]],.46);
+const PL={des:[120,876],jay:[446,902],mate:[266,944]};
+function tree(c,t,CM,o){cam(c,...CM);GT.back(c,t,{far:x=>clipper(x,t,1580,558,1)});gs(c,JTX+6+(shot(t)===5?-(390-WT.root(t))*TM/865:0),TY,66,9);for(const k in PL)if(!o.alone&&(k!=='des'||!o.noDes))gs(c,PL[k][0],PL[k][1],44,7);
  ppl(c,GT,CM,x=>{const q=(k)=>({x:PL[k][0],y:PL[k][1],m:pm(GT,PL[k][1]),dir:1});
-  put(x,ds,X.p('des',t,{pose:'hathold',look:'bare',eyes:[[0,[.9,-.3]]],hold:{a:1.2*sin(t*1.1),x:0,y:0},...o.des}),q('des'));put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:3*sin(t*.8),eyes:[[0,[.95,-.4]]],face:{worry:.9,smile:-.3},...o.jay}),q('jay'));
-  put(x,mate,X.p('mate',t,{pose:'point',lines:0,eyes:[[0,[.9,-.5]]],...o.mate}),q('mate'));
-  inTree(x,t,JAT,o.james);const p=X.p('jenner',t,{pose:'ask',...o.jenner});if(t<22.6&&shot(t)===5){WT.dress2(p,t);put(x,ja,p,{x:JTX-390*TM/865,y:TY,m:TM,dir:1});}else put(x,ja,p,{x:JTX,y:TY,m:TM,dir:1});});GT.front(c,t);}
-const WRT=t=>sm(t,24.2,24.45)*(1-sm(t,25.5,25.8));
-function s6(c,t){tree(c,t,[960,540,1],{jenner:{eyes:[[0,[.6,-.5]]],face:{worry:.3}},james:{leg:swing(t,1-sm(t,23.6,24.4)),eyes:[[0,[-.9,.6]],[22.3,'jenner']],face:{smile:.5-.4*sm(t,23.5,24)}},mate:{...(t>24.4?write(t-24.4,0,1.6):require('./people/matestand').run(.1)),eyes:[[0,[.9,-.5]],[24.3,'page']]}});}
-const NO=t=>sm(t,29.75,30.05)*(1-sm(t,30.45,30.7));
-function s7(c,t){tree(c,t,[905,327,2.2],{jenner:{eyes:[[0,'james'],[29.7,[.3,.95]],[30.5,'james']],head:11*NO(t),face:{worry:.4+.5*NO(t),open:.18*sm(t,29.6,29.7)*(1-sm(t,29.8,29.95))}},james:{pose:'lean',eyes:[[0,'jenner']],face:{worry:1}}});}
-function s8(c,t){tree(c,t,[800,540,1.2],{jenner:{eyes:[[0,'james'],[32.5,[-.6,.3]],[33.6,'james']]},james:{pose:'sit',eyes:[[0,'jenner'],[32.35,'jay'],[34.0,'jenner']],face:{smile:0,worry:.5}},jay:{eyes:[[0,'james']]}});}
-function s9(c,t){const u=cl((t-36.0)/.8);tree(c,t,[960,395,1.7],{jenner:{eyes:[[0,'james']]},james:{pose:'sit',to:'lean',u,eyes:[[0,[.3,.5]],[35.6,'jenner']],face:{smile:0,worry:.6}}});}
+  if(!o.alone){if(!o.noDes)put(x,ds,X.p('des',t,{pose:'hathold',look:'bare',eyes:[[0,[.9,-.35]]],hold:{a:1.2*sin(t*1.1),x:0,y:0},...o.des}),q('des'));put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:3*sin(t*.8),eyes:[[0,[.95,-.4]]],face:{worry:.9,smile:-.3},...o.jay}),q('jay'));
+  put(x,mate,X.p('mate',t,{pose:'point',lines:0,eyes:[[0,[.9,-.5]]],...o.mate}),q('mate'));}
+  inTree(x,t,JAT,o.james);const p=X.p('jenner',t,{pose:'ask',...o.jenner});if(shot(t)===5){WT.dress2(p,t);put(x,ja,p,{x:JTX-390*TM/865,y:TY,m:TM,dir:1});}else put(x,ja,p,{x:JTX,y:TY,m:TM,dir:1});});GT.front(c,t);}
+const MS=require('./people/matestand');
+function s6(c,t){const st=sm(t,23.55,24.5),q=sm(t,23.9,24.2);tree(c,t,[884,572,1.1],{jenner:{eyes:[[0,[.35,.1]],[21.6,[.6,-.5]],[24.5,[.45,-.2]],[24.95,[.6,-.5]]],head:5*(1-sm(t,21.9,22.5)),face:{worry:.55,brow:.15*q,smile:-.1},arm:{N:{y:-6*sm(t,23.4,23.8)+4*sin(t*.9)}}},james:{leg:swing(t,1-st),eyes:[[0,[-.95,.45]],[22.0,'jenner']],head:-2*st,face:{smile:.6-.6*st,brow:.35*sm(t,23.95,24.2)}},
+ jay:{eyes:[[0,[.95,.0]],[22.3,[.95,-.35]],[23.95,[.95,-.05]],[24.7,[.95,-.4]]],chest:-1.5*q,face:{worry:.8-.3*q,brow:.45*q,smile:-.3+.15*q}},des:{eyes:[[0,[.9,0]],[22.9,[.9,-.35]],[24.0,[.8,.05]]],hold:{a:1.2*sin(t*1.1),x:0,y:0},face:{brow:.3*q}},
+ mate:{...(t>24.38?MS.write(t-24.38,0,2.2):MS.run(.1-.1*sm(t,23.9,24.38))),lines:t>24.38?MS.write(t-24.38,0,2.2).lines:0,eyes:[[0,[.9,-.4]],[24.25,'page']],head:3*sm(t,24.25,24.45)}});}
+// he'd love to say no: he takes a breath for it, and looks at his hat
+const NO=t=>sm(t,29.78,30.1)*(1-sm(t,30.38,30.68));
+function s7(c,t){const n=NO(t),sw=sm(t,27.1,27.5);tree(c,t,[1000,352,1.9],{alone:1,jenner:{eyes:[[0,'james'],[26.7,[.3,.6]],[26.92,'james'],[29.72,[.3,.95]],[30.42,'james']],head:14*n+2.5*Math.exp(-Math.pow((t-27.15)/.13,2)),hy:3*Math.exp(-Math.pow((t-29.3)/.2,2)),face:{worry:.55+.45*n,smile:-.25,brow:.1+.15*sm(t,30.6,30.8),open:.2*sm(t,29.58,29.68)*(1-sm(t,29.78,29.92)),lid:.22*n}},
+ james:{pose:'lean',eyes:[[0,'jenner'],[27.35,[-.05,.95]],[28.15,'jenner'],[31.3,[-.2,.9]],[31.7,'jenner']],head:3*sw*(1-sm(t,28.1,28.4))-1.5*sm(t,30.9,31.3),hy:2.5*sw,chest:-.8*sw,leg:{N:1.5*sin(t*1.3),F:-1.2*sin(t*1.3+.4)},face:{worry:1.1,smile:-.15*sw,lid:.25*sm(t,27.35,27.5)*(1-sm(t,28.05,28.2))}}});}
+// you don't have to. and the shears next door have stopped
+function s8(c,t){const k=sm(t,32.0,32.35);tree(c,t,[950,519,1.25],{noDes:1,jenner:{eyes:[[0,'james'],[32.45,[-.5,.35]],[33.0,[.45,.3]],[33.7,'james']],head:5*sm(t,32.45,32.8)*(1-sm(t,33.6,33.9)),face:{worry:.7,smile:-.2}},james:{pose:'sit',eyes:[[0,'jenner'],[32.35,'jay'],[33.6,[.8,.5]],[34.15,'jenner']],head:-2+2*sm(t,33.6,33.9)*(1-sm(t,34.1,34.3)),leg:{N:1.5*sin(t*1.3),F:-1.2*sin(t*1.3+.4)},face:{smile:0,worry:.5,brow:.1}},
+ jay:{eyes:[[0,'james'],[33.55,[.9,-.1]],[34.0,'james']],chest:3*k,x:16*k,head:-4*k,arm:{F:{u:-7*k,f:-9*k}},face:{worry:1,smile:-.2,brow:.15}},des:{eyes:[[0,[.9,-.35]],[32.3,[.8,.05]],[33.55,[.95,-.15]]],hold:{a:1.2*sin(t*1.1),x:0,y:0},face:{brow:.3*sm(t,33.5,33.7)}},mate:{...MS.run(.45),lines:3,eyes:[[0,[.9,-.4]],[33.5,[.98,-.1]]]}});}
+// if I don't get sick, nobody else goes in the stable
+const LN9=t=>cl((t-36.28)/.75);
+function s9(c,t){const u=LN9(t),nod=Math.exp(-Math.pow((t-38.95)/.16,2));tree(c,t,[1142,398,1.7],{alone:1,jenner:{eyes:[[0,'james'],[37.7,[.35,.5]],[38.25,'james']],head:4*sm(t,37.7,37.95)*(1-sm(t,38.2,38.45))+3*nod,face:{worry:.6,smile:-.1+.2*sm(t,38.6,39),brow:.15*sm(t,36.6,37)},arm:{N:{y:3*sin(t*.9)}}},
+ james:{pose:'sit',to:'lean',u,eyes:[[0,'jenner'],[35.05,[.75,.15]],[36.2,'jenner'],[39.2,[-.1,.95]]],head:3*sm(t,35.05,35.35)*(1-sm(t,36.1,36.4))+2*sm(t,39.2,39.5),leg:{N:1.5*sin(t*1.3),F:-1.2*sin(t*1.3+.4)},face:{lid:Math.exp(-Math.pow((t-36.655)/.07,2)),smile:.5*sm(t,39.15,39.45),worry:mix(.75,1.1,sm(t,36.5,36.8)),brow:.1+.15*sm(t,39.15,39.45)}}});}
 // ------------------------------------------------ 10. they shake on it
 const PUMP=t=>Math.sin((t-40.35)*2*Math.PI/.62)*sm(t,40.35,40.5)*(1-sm(t,41.45,41.7));
-function s10(c,t){const CM=[900,742,1.62],q=PUMP(t);cam(c,...CM);GT.back(c,t,{far:x=>clipper(x,40,1480,566,1)});gs(c,760,TY,120,12);gs(c,1040,TY,50,8);gs(c,1230,912,44,7);ppl(c,GT,CM,x=>{put(x,jay,X.p('jay',t,{pose:'rest',foot:{},eyes:[[0,[.9,.3]]],face:{worry:1,smile:-.3}}),{x:1230,y:910,m:pm(GT,910),dir:-1});
- put(x,hs,{james:X.p('james',t,{eyes:[[0,[.9,-.35]]],face:{smile:-.2}}),jenner:X.p('jenner',t,{eyes:[[0,[-.6,.8]],[40.9,[-.9,.2]]],face:{smile:-.1}}),grip:{x:0,y:13*q,turn:2*q}},{x:900,y:TY,m:TM,dir:-1});});GT.front(c,t);}
+// leaves that came down with him
+const fall=(c,t)=>{const L=[[1128,430,38.1,0],[1352,400,38.5,2]];for(const [x0,y0,a,ph]of L){const u=t-a;if(u<0)continue;const y=Math.min(1012+ph*9,y0+150*u),on=y<1012+ph*9,X_=x0+(on?24*sin(u*2.6+ph):24*sin((1012+ph*9-y0)/150*2.6+ph)),r=on?.7*cos(u*2.6+ph):.15;c.save();c.translate(X_,y);c.rotate(r);c.beginPath();c.scale(1.35,1.5);c.moveTo(-15,0);c.quadraticCurveTo(-2,-11,15,0);c.quadraticCurveTo(-2,10,-15,0);c.fillStyle='#a5cf22';c.fill();c.strokeStyle=S3.INK;c.lineWidth=1.9;c.lineJoin='round';c.stroke();c.beginPath();c.moveTo(-15,0);c.lineTo(9,0);c.lineWidth=1.1;c.stroke();c.restore();}};
+function s10(c,t){const CM=[925,757,1.68],q=PUMP(t),sm1=sm(t,41.2,41.6);cam(c,...CM);GT.back(c,t,{});gs(c,772,TY+1,104,11);gs(c,1040,TY-1,46,7);gs(c,1266,913,42,7);gs(c,598,1046,62,8);hatAt(c,598,1046,TM,-4);fall(c,t);ppl(c,GT,CM,x=>{put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:3*sin(t*.8),eyes:[[0,[.9,.45]],[40.75,[.95,.05]],[41.5,[.9,.4]]],head:3-3*sm(t,40.75,41),hy:5*sm(t,41.0,41.1)*(1-sm(t,41.14,41.3)),face:{worry:1,smile:-.35}}),{x:1266,y:912,m:pm(GT,912),dir:-1});
+ put(x,hs,{james:X.p('james',t,{eyes:[[0,[.9,.45]],[40.3,[.9,-.35]]],head:-2*sm(t,40.3,40.6)+1.2*q,x:1.5*q,face:{smile:.1+.45*sm1,worry:-.9}}),jenner:X.p('jenner',t,{eyes:[[0,[-.55,.85]],[40.7,[-.95,.15]]],head:-3*sm(t,40.7,41)+1*q,chest:.8*q,face:{smile:-.15+.3*sm1,worry:.5}}),grip:{x:0,y:14*q,turn:2.8*q}},{x:900,y:TY,m:TM,dir:-1});});GT.front(c,t);}
 // ------------------------------------------------ 11. more small cuts. nobody makes a sound
-function s11(c,t){hut(c,t,[900,690,2.15],{door:0},x=>{hsd(x,900,958,330,16,.3);},x=>{const kn=1-sm(t,42.9,43.5);put(x,c3,{jay:X.p('jay',t,{yell:0}),james:X.p('james',t,{eyes:[[0,[.9,.4]]]}),jenner:X.p('jenner',t,{knife:kn}),hold:{x:0,y:0},grip:{x:0,y:0}},{x:900,y:955,m:pxH(955)});});}
+const KNF=T(1,[[42.85,.5,0,.95],[43.78,.4,.45,.95]]);
+function s11(c,t){const sq=sm(t,43.3,43.42)*(1-sm(t,43.9,44.3));const jm=X.p('james',t,{eyes:[[0,[.85,.55]],[43.8,[-1,.1]]],head:1.5-4.5*sm(t,43.78,44.1),face:{smile:.12*sm(t,44.0,44.25),worry:.25*sq}});jm.face.lid=.9*Math.exp(-Math.pow((t-43.86)/.045,2));hut(c,t,[602,692,2.58],{door:0},x=>{for(const u of[170,695,1340])hsd(x,600+(u-768)*pxH(955)/755,955,52,8,.34);},x=>{put(x,c3,{jay:X.p('jay',t,{yell:0,head:2.5*sq,chest:1.2*sq}),james:jm,jenner:X.p('jenner',t,{knife:KNF(t),eyes:[[0,[-.1,.95]]],face:{worry:.5,smile:-.05}}),hold:{x:1.5*sq,y:-5*sq,turn:2*sq},grip:{x:0,y:1.5*sin(t*1.1)}},{x:600,y:955,m:pxH(955)});});}
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,s10,s11];
 function frame(c,t){SH[shot(t)](c,t);if(t<5)words(c,t,.3,3.6,'Day forty-eight');}
 module.exports={frame,END,wav:V.wav,CUT};if(require.main===module)S.run(module.exports);

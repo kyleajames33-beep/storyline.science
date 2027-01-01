@@ -31,7 +31,7 @@ class Lane{constructor(){this.A=new Art3('e4lane');this.light=[[[400,0,'rgba(255
     // dust that the wind takes along the road
     for(let i=0;i<5;i++){const T=10+i*1.7,u=((t+i*4.1)%T)/T,x=mix(500,2200,u),y=700+((i*.618)%1)*260,a=.20*sin(u*Math.PI);c.fillStyle=`rgba(255,240,214,${Math.max(0,a).toFixed(3)})`;c.beginPath();c.ellipse(x,y,110,7,0,0,7);c.ellipse(x-60,y-8,56,5,0,0,7);c.fill();}}
   front(c,t,o={}){const A=this.A;if(o.gate!==false)A.still(c,'gate');A.warp(c,'grassF',([x,y])=>{const u=cl((1040-y)/46,0,1);return[x+u*2.6*(S.gust(t)*.8+sin(t*1.7+x*.03)),y];});S.motes(c,t,{n:8,x0:400,x1:1800,y0:420,y1:1000,a:.5,col:'255,255,235'});}}
-class Stable{constructor(){this.A=new Art3('e4stable');this.light=[[[1250,260,'rgba(150,196,255,.16)'],[500,1000,'rgba(14,28,84,.52)']]];}
+class Stable{constructor(){this.A=new Art3('e4stable');this.A.tint=x=>x==='#1a1512'?'#070a12':x;this.light=[[[1250,260,'rgba(150,196,255,.16)'],[500,1000,'rgba(14,28,84,.52)']]];}
   size(y){return 560+(y-775)*1.15;}
   // a thin cloud before the moon now and then: the light on the wall grows less and comes back
   veil(t){return .5+.5*sin(t*.32-1.2);}
