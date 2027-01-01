@@ -1,5 +1,5 @@
 # The system: how a Des and Mate video gets made (1 Jan 2027, night)
-Kyle, 1 Jan, 9:32 pm: "we need to create a formula or systems, I don't want to have to catch out every little mistake, I want you and chat to do that, we need to have guidelines guardrails tips dos donts etc so that we make a system that can make these without requiring me to edit and watch 3 hours per video". **This page replaces every other rule file. Older files are reference only. Proposed by Claude until Kyle says yes.**
+Kyle, 1 Jan, 9:32 pm: "we need to create a formula or systems, I don't want to have to catch out every little mistake, I want you and chat to do that, we need to have guidelines guardrails tips dos donts etc so that we make a system that can make these without requiring me to edit and watch 3 hours per video". **This page replaces every other rule file. Older files are reference only. Agreed by Kyle, 2 Jan 2027, 7:09 am ("Yep").**
 
 ## Kyle's part: about 15 minutes for each episode
 1. **The story, in five sentences.** Yes or no.

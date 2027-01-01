@@ -380,3 +380,6 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Proposed:** work this way from now on; Episode 4 is the first one made with it, from script v11; Episode 3 goes through it before Kyle sees it; the policeman in Episode 2 (5:45) is repaired.
 - Episode 4 stays paused until Kyle says yes.
 
+## 2 Jan 2027, 7:09 am: Kyle's yes to the system
+- **Decided (Kyle: "Yep"):** work this way (`docs/SYSTEM.md`) from now on, and remake Episode 4 with it, starting with the script and the new backgrounds.
+

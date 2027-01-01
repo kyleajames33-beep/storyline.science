@@ -1,0 +1,495 @@
+=== SCRIPT A ===
+[new scene]
+[on screen: Berkeley, England. 1796]
+1. JENNER: You're a healthy boy, James. That's a lovely arm.
+2. JAMES: Thank you, Doctor Jenner.
+3. MATE (voice): In seven weeks, Doctor Jenner is going to give that boy smallpox.
+4. MATE (voice): It kills one in three.
+5. MATE (voice): He is doing it on purpose.
+6. MATE (voice): That eye belongs to Jayden. He is from 2026, and he is hiding from a needle.
+7. JAYDEN: I'm not hiding.
+[on screen: THE BOY NOBODY ASKED]
+
+[new scene]
+[on screen: Gumbowie, Australia. 2026]
+8. MATE (voice): One hour ago, Jayden was at school.
+9. TILLY: Are you lost? This line's for the Year Seven needles.
+10. JAYDEN: Nah. I missed mine. I was sick.
+11. TILLY: My brother fainted when he had his. He hit his head on the table.
+12. TILLY: Is that your mum? Doing the needles?
+13. JAYDEN: Yeah.
+14. TILLY: So she knows you weren't sick.
+15. TILLY: You can hold my hand if you want.
+16. JAYDEN: I'm right, thanks.
+17. DOCTOR MOALA: Next!
+18. DOCTOR MOALA: Tilly? Where'd he go?
+19. TILLY: He said he was right.
+20. MATE (voice): He ran across the road, to Desmond's shed.
+
+[new scene]
+21. JAYDEN: Des, can I hide in there? If Mum comes, you haven't seen me.
+22. DES: Righto.
+23. MATE: Desmond. Did you tell him it is not a cupboard?
+24. DES: He didn't ask.
+25. DOCTOR MOALA: Have you seen Jayden?
+26. DES: No.
+27. MATE: We have not seen him. He is in there.
+28. DOCTOR MOALA: Jayden. It's one needle.
+29. DOCTOR MOALA: Where's he gone?
+30. DES: It goes back in time, that door. I've been fixing it.
+31. MATE: It was set to Berkeley, England, 1796. I had booked a holiday.
+32. DOCTOR MOALA: 1796? That's Doctor Jenner.
+33. DOCTOR MOALA: He's run away from a needle, to the very first vaccine.
+34. DES: Will he want a jumper? It's England.
+35. DOCTOR MOALA: Is it safe, that door?
+36. DES: We go most weekends.
+37. DOCTOR MOALA: Go and get him, would you, Des? I've got a queue.
+
+[new scene]
+38. JENNER: Sarah! Bring that sore hand in here, would you?
+39. JAMES: Do you live in that cupboard?
+40. JAYDEN: Nah. I'm Jayden. What's the knife for?
+41. JAMES: My arm. Doctor Jenner's going to cut it.
+42. JAYDEN: What for?
+43. JAMES: A biscuit.
+44. JAYDEN: Who told him he could?
+45. JAMES: My dad. He's the doctor's gardener.
+46. JAYDEN: But did anyone ask you?
+47. JAMES: Ask me what?
+48. JAYDEN: If you want to. Hang on. At school we get a form for this.
+49. JAYDEN: Right. Age?
+50. JAMES: Eight.
+51. JAYDEN: Any allergies?
+52. JAMES: What's allergies?
+53. JAYDEN: Stuff that makes you sick.
+54. JAMES: Turnips.
+55. JAYDEN: Any questions?
+56. JAMES: Will it hurt?
+57. JAYDEN: I don't know. I always leave before that bit.
+
+[new scene]
+58. JENNER: Ah. Is this a friend of yours, James?
+59. JAMES: He lives in the cupboard.
+60. JAYDEN: You can't cut his arm. He hasn't signed the form.
+61. JENNER: What form?
+62. JAYDEN: This one. Mum signs here, and then I sign...
+63. JAYDEN: There's only a line for Mum.
+64. JAYDEN: There. That's for James.
+65. DES: There you are. Your mum wants you home for your needle.
+66. JAMES: That tree's got a pencil.
+67. DES: That's Mate. She's visiting.
+68. JAYDEN: I can't go yet, Des. He's going to cut this kid's arm.
+69. DES: What for?
+70. JAMES: A biscuit.
+71. JENNER: It is not for a biscuit. Show them your hand, Sarah.
+72. SARAH: That's cowpox. I got it off Blossom.
+73. DES: Who's Blossom?
+74. SARAH: Come and meet her. She wants milking, and I can't, with this.
+
+[new scene]
+75. SARAH: Careful. You'll catch the cowpox off her too.
+76. DES: She wouldn't do that to me.
+77. SARAH: It's only a sore hand, for a week. And then you can't ever catch the smallpox. My nan says.
+78. JAYDEN: Is that true?
+79. JENNER: Every farmer in Berkeley says so. I keep telling the other doctors, at dinner. They've asked me to stop coming.
+80. JAYDEN: What happened to that lady's face?
+81. SARAH: Smallpox. She's one of the lucky ones.
+82. JAYDEN: That's lucky?
+83. SARAH: She's alive.
+84. JAYDEN: So does the cowpox stop it, or not?
+85. JENNER: Nobody has ever tested it. So today I take a little cowpox off Sarah's hand, and put it in James's arm.
+86. JAYDEN: And then what?
+87. JENNER: Then in seven weeks I give him the smallpox, and we see if he catches it.
+88. JAMES: What, me?
+89. JAYDEN: Right. We're going.
+
+[new scene]
+90. JAMES: You didn't ask me.
+91. JAYDEN: Sorry. Do you want to come to my place?
+92. JAMES: Is there dinner?
+93. JAYDEN: Yeah.
+94. JAMES: All right.
+95. JAYDEN: Where's the shed gone?
+96. MATE: It stops, sometimes. It always starts again.
+97. JAYDEN: When?
+98. MATE: It does not say.
+99. JAYDEN: You're not giving him smallpox. He's eight.
+100. JENNER: I was eight, when they gave it to me.
+101. JENNER: Every doctor does it. You put a little smallpox in a small cut. You get it mildly, and then never again.
+102. JAYDEN: What if it isn't mild?
+103. MATE: Then you die. I have read about it.
+104. JENNER: They starved me for six weeks, and shut me in a stable with the other children.
+105. JAMES: Like horses?
+106. JENNER: Yes.
+107. JAYDEN: Did anyone ask you?
+108. JENNER: No. I still don't sleep well.
+109. DES: Have you tried warm milk?
+110. JENNER: If the cowpox works, nobody ever goes in that stable again.
+111. JAYDEN: And if it doesn't work?
+112. JENNER: Then James could die.
+
+[new scene]
+113. JAMES: Is that form for you?
+114. JAYDEN: Yeah. I'm meant to get a needle today.
+115. JAMES: Is it big?
+116. MATE: It is smaller than that.
+117. JAMES: What's it for?
+118. JAYDEN: So you don't catch whooping cough and stuff.
+119. JAMES: Next door's baby died of that.
+120. JAYDEN: What, of a cough?
+121. JAMES: Are you scared of the needle?
+122. JAYDEN: Nah.
+123. JAYDEN: A bit.
+124. JAMES: I'll have the cowpox, if you have your needle.
+125. JAMES: Shake on it.
+126. JAYDEN: All right. But only the cowpox. Not the smallpox.
+127. JENNER: Only the cowpox. Today.
+128. JAYDEN: Now you sign it. Just for the cowpox.
+129. JAMES: I can't write.
+130. JAYDEN: Draw something, then.
+131. JENNER: Ready, James?
+132. JAMES: You can hold my hand if you want.
+133. JENNER: That's the cowpox in. Now we wait.
+
+[new scene]
+[on screen: Day nine]
+134. JAMES: I've got a headache.
+135. JAYDEN: That'd be the cowpox.
+136. JAMES: What's it doing in there?
+137. JAYDEN: Do you play footy?
+138. JAMES: With the pig's bladder?
+139. JAYDEN: ...Yeah. All right. So your team has to play the biggest blokes in town. That's the smallpox. You'd get smashed.
+140. JAYDEN (voice): So first you get a practice game, against their little brothers. That's the cowpox. Same family. Same tricks.
+[on screen: Antibodies]
+141. JAYDEN (voice): Your body has to work out how to stop them. That takes a while.
+142. JAMES (voice): Then what?
+143. JAYDEN (voice): Then you win. And your body remembers how it did it. So when the big blokes turn up, it's ready.
+144. JAMES: So I'm ready for the smallpox?
+145. JAYDEN: I hope so.
+
+[new scene]
+[on screen: Day fourteen]
+146. MATE (voice): On day fourteen James was better, and the door was working again.
+147. DES: Righto. Home?
+148. JAYDEN: You can still come to my place, if you want.
+149. JAMES: Who'd help my dad?
+150. JAYDEN: Then I'm staying too. When Doctor Jenner comes back with the smallpox, he's asking you first.
+151. DES: That's five weeks. I'll tell Blossom.
+152. MATE: At home it is still this afternoon.
+
+[new scene]
+[on screen: Day forty-eight]
+153. MATE (voice): On day forty-eight, Doctor Jenner came back with the smallpox.
+154. JAYDEN: He's fine. Can't you just leave it there?
+155. JENNER: And if the cowpox hasn't worked? He'll think he's safe, and he isn't.
+156. JAYDEN: He only shook on the cowpox. You have to ask him.
+157. JENNER: Ask him.
+158. JAYDEN: Yeah.
+159. JENNER: James. I'd like to try the smallpox now, to see if the cowpox worked. May I?
+160. JAMES: Will it hurt?
+161. JENNER: Yes.
+162. JAMES: Will I get sick?
+163. JENNER: I don't know.
+164. JAYDEN: You can say no, James.
+165. JAMES: If it works, does nobody have to go in the stable?
+166. JENNER: Nobody. Not ever.
+167. JAMES: All right, then. You can do it.
+168. JENNER: That's the smallpox in.
+
+[new scene]
+169. JENNER: Have you had the smallpox yourself?
+170. JAYDEN: Nah. Never.
+171. JENNER: Then you can't go in. You'd catch it off him.
+172. DES: I'll sit with him. I've had the cowpox. Off Blossom.
+173. MATE: She did do that to you.
+174. DES: She didn't mean it.
+175. MATE (voice): Inside James, the big blokes had arrived. Now his body had to remember.
+176. DES: Nothing yet.
+177. DES: Nothing yet.
+178. MATE (voice): We waited fourteen nights.
+179. JAYDEN: Des is late.
+180. JENNER: Yes.
+181. JAYDEN: Go and look, then.
+182. JENNER: Do you know much about cuckoos?
+183. JAYDEN: Are you scared to go in?
+184. JENNER: I'm quite well known for cuckoos.
+185. JAYDEN: Go on, then.
+186. JENNER: The day a cuckoo hatches, it pushes all the other chicks out of the nest.
+187. MATE: Does it mean to?
+188. JENNER: No. It's one day old. It doesn't know what it's doing.
+189. JENNER: I'm forty-seven.
+190. JAYDEN: Des. Where's James?
+191. DES: He was in the bed.
+192. JAYDEN: James!
+
+[new scene]
+193. JAMES: Am I sick yet?
+194. JENNER: No fever. No spots. You're well, James.
+195. JAYDEN: What are you doing out here?
+196. JAMES: Des snores.
+197. JAYDEN: So it worked?
+198. JENNER: It worked.
+199. JAMES: Your turn, then.
+200. JAYDEN: For what?
+201. JAMES: Your needle. You shook on it.
+
+[new scene]
+202. DES: Righto. Home.
+203. JAYDEN: We could stay a bit.
+204. JAMES: You shook on it!
+205. JAYDEN: I know, I know. See you, James.
+[on screen: Berkeley, years later]
+206. JAYDEN: This isn't the shed.
+207. DES: No. That'll be the hinge.
+208. JAMES (30): Jayden? You haven't grown at all.
+209. JAYDEN: ...James?
+210. JAMES (30): Shh. You'll wake Doctor Jenner. He's only just got the hang of it.
+211. DES: Warm milk?
+212. JAMES (30): Every night.
+213. JAYDEN: What happened to your arm?
+214. JAMES (30): That's smallpox. He's tried it on me twenty times since you left, to make sure. I never caught it.
+215. JAYDEN: Did he ask you first?
+216. JAMES (30): Every time. I said no once.
+217. JAYDEN: What'd he do?
+218. JAMES (30): Went home.
+219. JAMES (30): Do people still get the smallpox, where you're from?
+220. JAYDEN: Nah. It's gone. Nobody anywhere's got it.
+221. JAMES (30): Gone where?
+222. JAYDEN: Enough people got vaccinated. It had nowhere left to go.
+223. JAMES (30): And how was your needle?
+224. JAYDEN: I haven't had it yet. I know. We shook on it.
+225. JAMES (30): Well. It's your arm.
+226. DES: There she is. That's the shed.
+
+[new scene]
+227. DOCTOR MOALA: There you are. You've been gone an hour.
+228. JAYDEN: I've been gone nine weeks.
+229. DOCTOR MOALA: You smell like a cow.
+230. JAYDEN: Have you still got my needle?
+231. DOCTOR MOALA: I kept you one. Where's your form?
+232. DOCTOR MOALA: Since when are you allergic to turnips?
+233. JAYDEN: That's not me. That's James.
+234. DOCTOR MOALA: And the cow?
+235. JAYDEN: That's how he signed it.
+236. DOCTOR MOALA: So who's this line for?
+237. JAYDEN: Me. You signed it, Mum. Nobody asked me.
+238. DOCTOR MOALA: Fair enough. Do you want your needle, Jayden?
+239. JAYDEN: Will it hurt?
+240. DOCTOR MOALA: A bit.
+241. JAYDEN: Yeah. All right.
+242. JAYDEN: Tilly? Can I hold your hand?
+
+[new scene]
+243. JAYDEN: That didn't even hurt.
+244. MATE: You screamed for eleven seconds. I wrote it down.
+245. MATE: Doctor Moala. May I have one too?
+246. DOCTOR MOALA: I wouldn't know where to put it, love.
+247. DOCTOR MOALA: Stay close to him. He's had his. You can't catch it off him.
+[card on screen: Jenner wrote, "I selected a healthy boy, about eight years old." Nobody knows if anyone asked James. We made that part up.]
+[card on screen: Vaccination wiped out smallpox. It was declared gone in 1980. Jenner wasn't quite the first: a farmer called Benjamin Jesty tried cowpox 22 years earlier, on his wife and two of his sons, with a stocking needle.]
+248. MATE: Desmond. That is Blossom.
+249. DES: She followed me home.
+250. MATE: She has to go back. She is famous. Her hide is on the wall of a library in London.
+251. DES: She didn't mean it, love.
+
+=== SCRIPT B ===
+[new scene]
+1. MAN: All yours.
+2. DES: Ta.
+3. MATE (voice): It is Thursday. That man has had a drink of water.
+4. MATE (voice): On Saturday he will be dead.
+5. MATE (voice): And that is Desmond. He is from 2026. He came for the water.
+[on screen: THE BEST WATER IN LONDON]
+
+[new scene]
+6. DES: Quiet, isn't it.
+7. DES: Morning.
+8. WHITEHEAD: Cover your noses! It's in the air!
+9. MATE: I do not have a nose.
+10. WHITEHEAD: ...Lucky you.
+11. JAYDEN: What's in the air?
+12. WHITEHEAD: Cholera. It's the cesspits. There's a pit of it under every house.
+13. DES: A pit of what?
+14. WHITEHEAD: What do you think?
+15. WHITEHEAD: A hundred and twenty-seven people, yesterday.
+16. JAYDEN: A hundred and twenty-seven people got sick?
+17. WHITEHEAD: No.
+18. WHITEHEAD: They're well at breakfast. By bedtime they're dead.
+19. JAYDEN: But you don't get cholera from air. You get it from water.
+20. WHITEHEAD: Are you a doctor?
+21. JAYDEN: I'm in Year Nine.
+22. JAYDEN: Des. Where'd you get the water for that?
+23. DES: Beautiful.
+24. JAYDEN: How many have you had?
+25. DES: Today?
+26. SNOW: When was the first one?
+27. DES: Thursday.
+28. JAYDEN: Is he alright?
+29. SNOW: So far.
+30. SNOW: It can take days. Don't go home.
+31. WHITEHEAD: Lizzie. How's the baby?
+32. LIZZIE: She died, Reverend. Yesterday.
+33. WHITEHEAD: Oh, Lizzie.
+34. JAYDEN: Aren't you going to write her down?
+35. WHITEHEAD: She was five months old. Babies die of everything.
+36. SNOW: Who's that for?
+37. LIZZIE: My mum.
+38. SNOW: Don't give her that.
+39. WHITEHEAD: It's all right, Lizzie. It's only water.
+40. JAYDEN: Lizzie, don't...
+
+[new scene]
+41. WHITEHEAD: Broad Street. Broad Street. Broad Street.
+42. JAYDEN: What's this do?
+43. SNOW: Puts people to sleep.
+44. JAYDEN: What people?
+45. SNOW: Me, mostly.
+46. MATE: They are all beside the pump.
+47. WHITEHEAD: They're all beside the smell. And I've drunk from that pump. With brandy. I'm perfectly well.
+48. SNOW: So far.
+49. SNOW: I need somebody who breathed that air, and never drank the water.
+50. WHITEHEAD: And I need the opposite.
+51. SNOW: Yes. That would do it.
+52. WHITEHEAD: You won't find either.
+
+[new scene]
+53. JAYDEN: Oh, that is feral.
+54. SNOW: Seventy men. How many have you lost?
+55. BREWER: None.
+56. WHITEHEAD: None?
+57. SNOW: Do they drink from the pump?
+58. BREWER: What for? They get free beer.
+59. DES: Are you hiring?
+60. JAYDEN: Des. You're sweating.
+61. DES: It's a brewery.
+
+[new scene]
+62. WHITEHEAD: Here! An old lady, in Hampstead. Same sickness. Died Saturday.
+63. SNOW: Hampstead.
+64. WHITEHEAD: Miles from your pump, Doctor Snow. Up on a hill. Trees. Lovely fresh...
+65. WHITEHEAD: ...air.
+66. JAYDEN: So how'd she get it?
+67. SNOW: Did she have family?
+68. WHITEHEAD: Sons. That's their factory.
+69. SNOW: Mr Eley. Where did your mother get her water?
+70. ELEY: Here.
+71. ELEY: She used to live on this street. She missed the taste of it.
+72. ELEY: I sent her one every day.
+73. DES: That was good of you.
+74. ELEY: Yes.
+
+[new scene]
+75. JAYDEN: That's three days.
+76. SNOW: How do you feel?
+77. DES: Bit peckish.
+78. SNOW: How do you make this?
+79. DES: ...Tea?
+80. SNOW: From the beginning.
+81. DES: Well. You boil the kettle.
+82. SNOW: I've been telling people to boil it for five years.
+83. DES: Do they?
+84. SNOW: No.
+85. JAYDEN: So he's not going to die?
+86. SNOW: It could be the boiling. It could be luck. Plenty of people drink it and never get sick.
+87. DES: I won a ham once.
+88. DES: There was a fella in front of me, Thursday. He didn't boil his.
+89. DES: For your mum, love. It's been boiled.
+90. LIZZIE: She's already had hers.
+
+[new scene]
+91. CHAIRMAN: You put people to sleep, Doctor Snow.
+92. SNOW: I do.
+93. CHAIRMAN: Anyone we'd know?
+94. SNOW: The Queen.
+95. CHAIRMAN: And you say it's the water. What's in it?
+96. SNOW: I don't know.
+97. JAYDEN: Poo, probably.
+98. CHAIRMAN: Who is that?
+99. WHITEHEAD: He's in Year Nine.
+100. CHAIRMAN: Can you show us, Doctor?
+101. SNOW: No. I've looked. It looks clean.
+102. CHAIRMAN: Then how do you know?
+103. SNOW: A lady in Hampstead drank it. She never came near your air.
+104. CHAIRMAN: Reverend? Do you believe this?
+105. WHITEHEAD: No.
+106. WHITEHEAD: But I can't explain her.
+107. CHAIRMAN: Well, I don't believe it either.
+108. SNOW: You don't have to. Take the handle off. If I'm wrong, put it back.
+109. CHAIRMAN: ...It's only a handle.
+
+[new scene]
+110. WOMAN: What are we meant to drink?
+111. SNOW: Use the one in the next street.
+112. WOMAN: That one stinks!
+113. DES: Yeah. That's the good one.
+114. DES: You right, mate?
+115. POLICEMAN: Long week.
+116. LIZZIE: Come on, Dad.
+117. JAYDEN: So that's it? It's over?
+118. SNOW: Until they put it back.
+119. WHITEHEAD: They will. It was already slowing down. You haven't proved a thing.
+120. SNOW: No. They won't talk to me. They'd talk to you.
+121. WHITEHEAD: I'd be doing it to prove you wrong.
+122. SNOW: Good.
+
+[new scene]
+123. WHITEHEAD: Did he drink from the pump?
+124. WIDOW: Every day.
+125. OLD MAN: That stuff? Can't stand it. It's got bubbles.
+126. WOMAN: She drank it, Reverend. Same as last time you asked.
+127. WHITEHEAD: They say the lad who carried it was lazy. That he filled it at some other pump.
+128. ELEY: I asked him. It was this one.
+129. WHITEHEAD: I'm sorry. I had to be sure.
+130. ELEY: I wish he'd been lazy.
+
+[new scene]
+131. DES: Did we miss much?
+132. WHITEHEAD: It's April.
+133. WHITEHEAD: All winter. Four hundred and ninety-seven people.
+134. SNOW: And?
+135. WHITEHEAD: It's the pump.
+136. SNOW: So how did it get in there?
+137. MATE: Who was first?
+138. WHITEHEAD: Sorry?
+139. MATE: On your list. Somebody has to be first.
+140. WHITEHEAD: Thursday. They all start on the Thursday.
+141. JAYDEN: What about Lizzie's sister?
+142. WHITEHEAD: She's not on it. She was only a ba...
+143. WHITEHEAD: She fell ill on the Monday.
+
+[new scene]
+144. WHITEHEAD: Mrs Lewis. When the baby was ill. Her nappies.
+145. MRS LEWIS: I washed them in a bucket.
+146. WHITEHEAD: And where did you empty the bucket?
+147. MRS LEWIS: In the cesspit. Same as everybody. It's just there, at the front.
+148. MRS LEWIS: Why?
+149. WHITEHEAD: No reason, Mrs Lewis.
+
+[new scene]
+150. JAYDEN: Oh, no. They were drinking the nappies.
+151. WHITEHEAD: Her husband fell ill on the Friday. She emptied his in there too.
+152. JAYDEN: Friday. That's the day Des took the handle off.
+153. WHITEHEAD: If that handle had been on, it could have started all over again.
+154. WHITEHEAD: I told Lizzie it was only water.
+155. SNOW: You drank it too.
+156. SNOW: They'll stop all this one day. You and I may not live to see it. My name may be forgotten when it comes.
+157. MATE: How do you spell it?
+
+[new scene]
+158. MATE (voice): They fixed the leak. Then they voted on the handle. Ten to two, put it back.
+159. WOMAN: Best water in London!
+160. JAYDEN: Are you serious?
+161. JAYDEN: Where's Doctor Snow?
+162. WHITEHEAD: He died. In June.
+163. JAYDEN: Did they believe him?
+164. WHITEHEAD: They're going to build sewers. Take all of it out of the river.
+165. JAYDEN: So they did believe him.
+166. WHITEHEAD: No. It stinks.
+[on screen: 1866.]
+
+[new scene]
+167. MATE: You have so much of it.
+168. DES: What, water? Falls out of the sky.
+169. MATE: Is it clean?
+170. MATE: Desmond. There was a frog in that.
+[on screen: One in four people still can't get safe water at home.]
