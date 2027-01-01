@@ -244,7 +244,7 @@ JENNER: That's what it's for.
 ## 10. Counting
 *Dusk. James is in bed inside. Jayden's going in to sit with him. Jenner stops him at the door.*
 + JENNER: You've had the smallpox yourself, of course?
-+ JAYDEN: Nah. Nobody gets it, where I'm from.
++ JAYDEN: The smallpox? Nah. Never.
 + JENNER: Then you can't go in. If James has it, you'd catch it from him.
 + JENNER: I could give you the cowpox first. It takes one second.
 JAYDEN: I'm right, thanks.
@@ -259,7 +259,7 @@ JAYDEN: I'm right, thanks.
 *Jayden, Jenner and Mate, on the bench in the dark.*
 + JENNER: If the smallpox was going to take him, he'd have a fever by now.
 + JAYDEN: So that's good. Isn't it?
-+ JENNER: I don't know. Nobody's ever done this before.
++ JENNER: I don't know. I've never done this before.
 *Nobody says anything.*
 + JENNER: Shall I tell you about cuckoos?
 + JAYDEN: What, now?

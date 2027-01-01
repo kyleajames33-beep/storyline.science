@@ -175,7 +175,7 @@
 
 [new scene]
 154. JENNER: You've had the smallpox yourself, of course?
-155. JAYDEN: Nah. Nobody gets it, where I'm from.
+155. JAYDEN: The smallpox? Nah. Never.
 156. JENNER: Then you can't go in. If James has it, you'd catch it from him.
 157. JENNER: I could give you the cowpox first. It takes one second.
 158. JAYDEN: I'm right, thanks.
@@ -185,7 +185,7 @@
 162. MATE (voice): We waited fourteen nights.
 163. JENNER: If the smallpox was going to take him, he'd have a fever by now.
 164. JAYDEN: So that's good. Isn't it?
-165. JENNER: I don't know. Nobody's ever done this before.
+165. JENNER: I don't know. I've never done this before.
 166. JENNER: Shall I tell you about cuckoos?
 167. JAYDEN: What, now?
 168. JENNER: It helps. I'm quite well known for cuckoos.
