@@ -1,0 +1,166 @@
+[new scene]
+1. NURSE: It's Door One till four, love. Then it's Door Two.
+2. ANNA: Then I'll wait.
+3. NURSE: You're having a baby. You can't wait.
+4. ANNA: My sister went in that one.
+5. ANNA: One in ten don't come out.
+6. DES: Sorry. Is this the shed?
+7. MATE (voice): Behind Door One are the best doctors in Vienna.
+8. MATE (voice): Behind Door Two are the midwives. It is much safer.
+9. MATE (voice): And that is Desmond. He is from 2026. He was looking for his mower.
+[on screen: THE BEST DOCTOR IN VIENNA]
+
+[new scene]
+10. JAYDEN: Des. This isn't the shed.
+11. DES: Jayden. The door's gone.
+12. JAYDEN: Mate, your door's gone.
+13. MATE: It is not my door. I am a tourist. It is a hired pod. I do not know how it works.
+14. ANNA: Is that a plant?
+15. NURSE: Don't look at it, love. Breathe.
+[on screen: Doctor Ignaz Semmelweis.]
+16. NURSE: Doctor Semmelweis. You're in luck, love. He's the good one. First in, last out.
+17. SEMMELWEIS: How far apart are the pains?
+18. ANNA: I'm not going in there.
+19. SEMMELWEIS: No. I wouldn't either.
+20. ANNA: You work in there.
+21. SEMMELWEIS: It's called childbed fever. I'm trying to find out what causes it.
+22. DES (off screen): Any luck?
+23. SEMMELWEIS: I've got a list of everything it isn't.
+
+[new scene]
+24. JAYDEN: So what's different about Door Two?
+25. SEMMELWEIS: They've got midwives. We've got doctors. We're supposed to be the safe one.
+26. DES: The bell?
+27. SEMMELWEIS: The priest's.
+28. DES: You thought the priest was killing them?
+29. SEMMELWEIS: Not on purpose.
+30. SEMMELWEIS: When a mother's dying, he walks through ringing a little bell. I thought he might be frightening the others to death.
+31. JAYDEN: What'd you do?
+32. SEMMELWEIS: I took his bell.
+33. PRIEST: Ding.
+34. JAYDEN: It's germs.
+35. SEMMELWEIS: It's what?
+36. JAYDEN: Germs. Tiny living things. You get them on your hands.
+37. SEMMELWEIS: Show me one.
+38. JAYDEN: Have you got a microscope?
+39. JAYDEN: ...Ours plugs in.
+40. SEMMELWEIS: Ah.
+
+[new scene]
+41. DES: Does it do it all the time?
+42. SEMMELWEIS: Sorry?
+43. DES: The fault. Is it always there, or does it come and go?
+44. SEMMELWEIS: It comes and goes.
+45. DES: Thirty-nine. Thirty-eight. Then it drops right off. Ten. Six. What'd you do there?
+46. SEMMELWEIS: Nothing. They gave my job to somebody else for the winter.
+47. JAYDEN: What's under here?
+48. SEMMELWEIS: Fifty-seven.
+49. DES: What'd you change?
+50. SEMMELWEIS: Nothing. I got my job back.
+51. DES: This other bloke. Was he any good?
+52. SEMMELWEIS: Not really. He hardly ever went downstairs.
+53. JAYDEN: What's downstairs?
+
+[new scene]
+54. JAYDEN: What's that smell?
+55. SEMMELWEIS: Dead people.
+56. JAYDEN: Oh.
+57. JAYDEN: You brought the sandwich?
+58. DES: It's a good sandwich.
+59. SEMMELWEIS: Every mother we lose, I open her up and try to see why. Nearly every morning, before anyone's awake.
+60. MATE: And then?
+61. SEMMELWEIS: Then I wash, and I go up and look after the living ones.
+62. DES: Whose is this?
+63. SEMMELWEIS: Jakob's. My friend. A student was cutting open a body. The knife slipped, and it caught Jakob's finger.
+64. DES: How bad?
+65. SEMMELWEIS: Barely a scratch. I went on holiday. When I got back he was dead.
+66. SEMMELWEIS: I read what they found inside him. Pus, everywhere. It's what I find in the mothers.
+67. JAYDEN: But he wasn't having a baby.
+68. SEMMELWEIS: No.
+69. NURSE (from the stairs): Doctor! She can't wait!
+
+[new scene]
+70. ANNA: Is it four?
+71. NURSE: Nearly, love.
+72. ANNA: Your hands.
+73. SEMMELWEIS: They're clean.
+74. ANNA: They smell like her.
+75. ANNA: My sister. When they let me see her. She smelled like that.
+76. SEMMELWEIS: I got my job back.
+77. SEMMELWEIS: It's me.
+78. ANNA: Doctor, please!
+79. SEMMELWEIS: I can't examine her! Not with these! Get the midwives!
+80. NURSE: Door Two's not open! It's five to!
+81. SEMMELWEIS: It's four o'clock.
+82. SEMMELWEIS: I've been carrying it up the stairs.
+
+[new scene]
+83. DES: Swimming pool.
+84. SEMMELWEIS: It's chlorine. Nothing else gets rid of the smell.
+85. JAYDEN: We just use soap.
+86. SEMMELWEIS: Do you cut up dead people?
+87. JAYDEN: No.
+88. SEMMELWEIS: Then soap's fine.
+89. STUDENT: They're clean.
+90. DES: Smell 'em.
+91. JAYDEN: What if you're wrong?
+92. SEMMELWEIS: Then we'll have very clean hands.
+93. JAYDEN: How long till you know?
+94. SEMMELWEIS: Months.
+95. DES: We've got a thing for that.
+96. MATE: It does not always go where you ask.
+
+[new scene]
+[on screen: April 1848.]
+97. JAYDEN: You forgot to fill in March.
+98. SEMMELWEIS: No. I didn't.
+99. JAYDEN: Nobody died?
+100. SEMMELWEIS: Nobody.
+101. JAYDEN: What are you doing?
+102. SEMMELWEIS: The ones before.
+103. DES: You weren't to know.
+104. SEMMELWEIS: I never missed a morning.
+105. SEMMELWEIS: Wait.
+
+[new scene]
+[on screen: March 1849. A warm office. PROFESSOR KLEIN, who runs Door One, sixty, polite, tired.]
+106. KLEIN: What was on your hands?
+107. SEMMELWEIS: I don't know.
+108. KLEIN: Can you show me?
+109. SEMMELWEIS: No.
+110. KLEIN: Last March there was a revolution. My students were out in the street. Of course your numbers were good.
+111. SEMMELWEIS: And the other eleven months?
+112. KLEIN: Do you know who first sent the students downstairs?
+113. SEMMELWEIS: You did.
+114. KLEIN: Twenty-five years ago. I thought it would make them better doctors.
+115. SEMMELWEIS: So did I.
+116. KLEIN: Then what are you telling me?
+117. SEMMELWEIS: That it was us.
+118. KLEIN: Your post ends on the twentieth. We've chosen Doctor Braun.
+119. KLEIN: And Doctor. The corridor clock's been five minutes fast for two years.
+
+[new scene]
+[on screen: Pest, Hungary, 1861.]
+120. MATE: "Dear Professor. You are a murderer."
+121. DES: Bit strong.
+122. SEMMELWEIS: Is he washing his hands?
+123. DES: Doesn't sound like it.
+124. MATE: "Dear Professor. You are also a murderer."
+125. JAYDEN: Did you ever write to them before? Like, nicely?
+126. SEMMELWEIS: I thought the numbers were enough. I waited thirteen years.
+127. JAYDEN: Come with us. We know people who'd believe you.
+128. SEMMELWEIS: And who'd write to these ones?
+129. MATE (voice): Four years later he fell ill. They took him to an asylum in Vienna. In two weeks he was dead. Blood poisoning.
+
+[new scene]
+[on screen: Paris, 1879.]
+130. HERVIEUX: ...and I'll be dead, gentlemen, before anybody finds this germ of yours.
+[on screen: Louis Pasteur.]
+131. PASTEUR: I think it looks like this.
+132. JAYDEN: He asked me to show him one.
+
+[new scene]
+133. JAYDEN: Des.
+134. DES: Mm?
+135. JAYDEN: Is that the same sandwich?
+[on screen: Behind Door One. 1846: one mother in nine died. 1848: one in eighty.]

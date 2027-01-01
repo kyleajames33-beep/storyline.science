@@ -1,0 +1,200 @@
+[new scene]
+1. MAN: All yours.
+2. DES: Ta.
+3. MATE (voice): It is Thursday. That man has had a drink of water.
+4. MATE (voice): On Saturday he will be dead.
+5. MATE (voice): And that is Desmond. He is from 2026. He came for the water.
+[on screen: THE BEST WATER IN LONDON]
+
+[new scene]
+6. DES: Quiet, isn't it.
+7. DES: Morning.
+8. WHITEHEAD: Cover your noses! It's in the air!
+9. MATE: I do not have a nose.
+10. WHITEHEAD: ...Lucky you.
+11. JAYDEN: What's in the air?
+12. WHITEHEAD: Cholera. It's the cesspits. There's a pit of it under every house.
+13. DES: A pit of what?
+14. WHITEHEAD: What do you think?
+15. WHITEHEAD: A hundred and twenty-seven people, yesterday.
+16. JAYDEN: A hundred and twenty-seven people got sick?
+17. WHITEHEAD: No.
+18. WHITEHEAD: They're well at breakfast. By bedtime they're dead.
+19. JAYDEN: But you don't get cholera from air. You get it from water.
+20. WHITEHEAD: Are you a doctor?
+21. JAYDEN: I'm in Year Nine.
+22. JAYDEN: Des. Where'd you get the water for that?
+23. DES: Beautiful.
+24. JAYDEN: How many have you had?
+25. DES: Today?
+26. SNOW: When was the first one?
+27. DES: Thursday.
+28. JAYDEN: Is he alright?
+29. SNOW: So far.
+30. SNOW: It can take days. Don't go home.
+31. WHITEHEAD: Lizzie. How's the baby?
+32. LIZZIE: She died, Reverend. Yesterday.
+33. WHITEHEAD: Oh, Lizzie.
+34. JAYDEN: Aren't you going to write her down?
+35. WHITEHEAD: She was five months old. Babies die of everything.
+36. SNOW: Who's that for?
+37. LIZZIE: My mum.
+38. SNOW: Don't give her that.
+39. WHITEHEAD: It's all right, Lizzie. It's only water.
+40. JAYDEN: Lizzie, don't...
+
+[new scene]
+41. WHITEHEAD: Broad Street. Broad Street. Broad Street.
+42. JAYDEN: What's this do?
+43. SNOW: Puts people to sleep.
+44. JAYDEN: What people?
+45. SNOW: Me, mostly.
+46. MATE: They are all beside the pump.
+47. WHITEHEAD: They're all beside the smell. And I've drunk from that pump. With brandy. I'm perfectly well.
+48. SNOW: So far.
+49. SNOW: I need somebody who breathed that air, and never drank the water.
+50. WHITEHEAD: And I need the opposite.
+51. SNOW: Yes. That would do it.
+52. WHITEHEAD: You won't find either.
+
+[new scene]
+53. JAYDEN: Oh, that is feral.
+54. SNOW: Seventy men. How many have you lost?
+55. BREWER: None.
+56. WHITEHEAD: None?
+57. SNOW: Do they drink from the pump?
+58. BREWER: What for? They get free beer.
+59. DES: Are you hiring?
+60. JAYDEN: Des. You're sweating.
+61. DES: It's a brewery.
+
+[new scene]
+62. WHITEHEAD: Here! An old lady, in Hampstead. Same sickness. Died Saturday.
+63. SNOW: Hampstead.
+64. WHITEHEAD: Miles from your pump, Doctor Snow. Up on a hill. Trees. Lovely fresh...
+65. WHITEHEAD: ...air.
+66. JAYDEN: So how'd she get it?
+67. SNOW: Did she have family?
+68. WHITEHEAD: Sons. That's their factory.
+69. SNOW: Mr Eley. Where did your mother get her water?
+70. ELEY: Here.
+71. ELEY: She used to live on this street. She missed the taste of it.
+72. ELEY: I sent her one every day.
+73. DES: That was good of you.
+74. ELEY: Yes.
+
+[new scene]
+75. JAYDEN: That's three days.
+76. SNOW: How do you feel?
+77. DES: Bit peckish.
+78. SNOW: How do you make this?
+79. DES: ...Tea?
+80. SNOW: From the beginning.
+81. DES: Well. You boil the kettle.
+82. SNOW: I've been telling people to boil it for five years.
+83. DES: Do they?
+84. SNOW: No.
+85. JAYDEN: So he's not going to die?
+86. SNOW: It could be the boiling. It could be luck. Plenty of people drink it and never get sick.
+87. DES: I won a ham once.
+88. DES: There was a fella in front of me, Thursday. He didn't boil his.
+89. DES: For your mum, love. It's been boiled.
+90. LIZZIE: She's already had hers.
+
+[new scene]
+91. CHAIRMAN: You put people to sleep, Doctor Snow.
+92. SNOW: I do.
+93. CHAIRMAN: Anyone we'd know?
+94. SNOW: The Queen.
+95. CHAIRMAN: And you say it's the water. What's in it?
+96. SNOW: I don't know.
+97. JAYDEN: Poo, probably.
+98. CHAIRMAN: Who is that?
+99. WHITEHEAD: He's in Year Nine.
+100. CHAIRMAN: Can you show us, Doctor?
+101. SNOW: No. I've looked. It looks clean.
+102. CHAIRMAN: Then how do you know?
+103. SNOW: A lady in Hampstead drank it. She never came near your air.
+104. CHAIRMAN: Reverend? Do you believe this?
+105. WHITEHEAD: No.
+106. WHITEHEAD: But I can't explain her.
+107. CHAIRMAN: Well, I don't believe it either.
+108. SNOW: You don't have to. Take the handle off. If I'm wrong, put it back.
+109. CHAIRMAN: ...It's only a handle.
+
+[new scene]
+110. WOMAN: What are we meant to drink?
+111. SNOW: Use the one in the next street.
+112. WOMAN: That one stinks!
+113. DES: Yeah. That's the good one.
+114. DES: You right, mate?
+115. POLICEMAN: Long week.
+116. LIZZIE: Come on, Dad.
+117. JAYDEN: So that's it? It's over?
+118. SNOW: Until they put it back.
+119. WHITEHEAD: They will. It was already slowing down. You haven't proved a thing.
+120. SNOW: No. They won't talk to me. They'd talk to you.
+121. WHITEHEAD: I'd be doing it to prove you wrong.
+122. SNOW: Good.
+
+[new scene]
+123. WHITEHEAD: Did he drink from the pump?
+124. WIDOW: Every day.
+125. OLD MAN: That stuff? Can't stand it. It's got bubbles.
+126. WOMAN: She drank it, Reverend. Same as last time you asked.
+127. WHITEHEAD: They say the lad who carried it was lazy. That he filled it at some other pump.
+128. ELEY: I asked him. It was this one.
+129. WHITEHEAD: I'm sorry. I had to be sure.
+130. ELEY: I wish he'd been lazy.
+
+[new scene]
+131. DES: Did we miss much?
+132. WHITEHEAD: It's April.
+133. WHITEHEAD: All winter. Four hundred and ninety-seven people.
+134. SNOW: And?
+135. WHITEHEAD: It's the pump.
+136. SNOW: So how did it get in there?
+137. MATE: Who was first?
+138. WHITEHEAD: Sorry?
+139. MATE: On your list. Somebody has to be first.
+140. WHITEHEAD: Thursday. They all start on the Thursday.
+141. JAYDEN: What about Lizzie's sister?
+142. WHITEHEAD: She's not on it. She was only a ba...
+143. WHITEHEAD: She fell ill on the Monday.
+
+[new scene]
+144. WHITEHEAD: Mrs Lewis. When the baby was ill. Her nappies.
+145. MRS LEWIS: I washed them in a bucket.
+146. WHITEHEAD: And where did you empty the bucket?
+147. MRS LEWIS: In the cesspit. Same as everybody. It's just there, at the front.
+148. MRS LEWIS: Why?
+149. WHITEHEAD: No reason, Mrs Lewis.
+
+[new scene]
+150. JAYDEN: Oh, no. They were drinking the nappies.
+151. WHITEHEAD: Her husband fell ill on the Friday. She emptied his in there too.
+152. JAYDEN: Friday. That's the day Des took the handle off.
+153. WHITEHEAD: If that handle had been on, it could have started all over again.
+154. WHITEHEAD: I told Lizzie it was only water.
+155. SNOW: You drank it too.
+156. SNOW: They'll stop all this one day. You and I may not live to see it. My name may be forgotten when it comes.
+157. MATE: How do you spell it?
+
+[new scene]
+158. MATE (voice): They fixed the leak. Then they voted on the handle. Ten to two, put it back.
+159. WOMAN: Best water in London!
+160. JAYDEN: Are you serious?
+161. JAYDEN: Where's Doctor Snow?
+162. WHITEHEAD: He died. In June.
+163. JAYDEN: Did they believe him?
+164. WHITEHEAD: They're going to build sewers. Take all of it out of the river.
+165. JAYDEN: So they did believe him.
+166. WHITEHEAD: No. It stinks.
+[on screen: 1866.]
+
+[new scene]
+167. MATE: You have so much of it.
+168. DES: What, water? Falls out of the sky.
+169. MATE: Is it clean?
+170. MATE: Desmond. There was a frog in that.
+[on screen: One in four people still can't get safe water at home.]
