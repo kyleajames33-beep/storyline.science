@@ -1,0 +1,8 @@
+// what every person is made of in every frame: node gl_log.js OUT.json sN6 [sN7 ...]. for glitch2.py: drawings swapped for others, parts that jump, feet that slide, people who appear or vanish inside a shot
+const cv=require('./node_modules/@napi-rs/canvas'),P0=Object.getPrototypeOf(cv.createCanvas(4,4).getContext('2d'));
+for(const k of['fill','stroke','fillRect','strokeRect','drawImage','fillText','strokeText','putImageData'])try{P0[k]=function(){};}catch(e){}
+const C=require('./core'),F=C.Fig.prototype,S=require('./stage');let REC=null,ids=new Map(),n=0;
+const old=F.part;F.part=function(nm,W){const d=this.D.parts[nm];if(REC&&d){if(!ids.has(this))ids.set(this,(this.g&&this.g.art||'?')+'#'+(++n));const m=this.c.getTransform(),T=this.T;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,sx=0,sy=0,k=0;for(const q of d.sil){const st=Math.max(1,Math.floor(q.length/14));for(let i=0;i<q.length;i+=st){const v=T(W(q[i][0],q[i][1])),x=m.a*v[0]+m.c*v[1]+m.e,y=m.b*v[0]+m.d*v[1]+m.f;if(!isFinite(x+y))continue;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);sx+=x;sy+=y;k++;}}
+  if(k)REC.push([ids.get(this),nm,Math.round(sx/k*10)/10,Math.round(sy/k*10)/10,Math.round(x0),Math.round(y0),Math.round(x1),Math.round(y1)]);}return old.call(this,nm,W);};
+(async()=>{const out={};for(const k of process.argv.slice(3)){const M=require('./'+k+'.js');if(M.init)await M.init();const c=cv.createCanvas(S.W,S.H).getContext('2d'),N=Math.round(M.END*24),fr=[];for(let i=0;i<N;i++){REC=[];c.setTransform(1,0,0,1,0,0);try{M.frame(c,i/24);}catch(e){console.log(k,i,e.message);}fr.push(REC);}REC=null;out[k]={cut:M.CUT,fr};console.log(k,N);}
+require('fs').writeFileSync(process.argv[2],JSON.stringify(out));})();

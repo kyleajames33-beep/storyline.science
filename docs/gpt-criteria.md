@@ -21,16 +21,23 @@ A reel: one minute of an approved episode and one minute of the new one, as A an
 Every shot longer than 2 seconds in which only mouths and eyes move. Every row of people standing side by side with hanging arms. Every cut to nearly the same picture. Backed by our own count (`still.py`): seconds in which less than half a percent of the picture changes.
 **Fail:** more than 5 such shots, or more than 18% still seconds (Episode 2 has 18%, Episode 1 has 9%).
 
-## Gate 4: are moments missing, is anything broken?
-In pieces of 60 to 90 seconds, each in its own chat. Every action whose result we see but not the action itself (sat down, arrived, holding something, gone). Every fault in bodies, hands, feet, things, sizes, overlaps.
-**Fail:** any missing action that matters for the story; any fault a viewer sees at normal speed.
+## Gate 4: glitches (Kyle, 1 Jan, 7:40 pm: "ani.atio s blunders or glitches ... they are what ets me")
+GPT sees about one picture a second, so it can't be the one who finds a jump that lasts one frame. Three checks together:
+- **4a. Our own, every frame** (code in `moving-cast/`): `node gl_log.js LOG.json sN1 ...` writes down which drawings every person is made of in every frame; `python3 glitch2.py EVENTS.json LOG.json...` lists every moment one drawing is exchanged for another, a part leaps, a foot slides, somebody appears; `python3 glitch_sheet.py VIDEO EVENTS.json DIR` puts two frames before and one after side by side; `glitch.py` does the same from the finished picture alone, for things that aren't people. Claude looks at every row. The old `snap.py` and "0 hand snaps" are not proof of anything: they only see the whole picture.
+- **4b. Every cut:** last frame before and first frame after, side by side: same people, same hands, same things, same places? Who sat down, arrived or put something away while nobody was looking?
+- **4c. GPT in pieces of 50 to 60 seconds,** one fresh chat each, asked to go frame by frame: bodies, hands, feet, shadows without a body, overlaps, sizes, things in the wrong hand.
+**Fail:** any arm, hand or head that changes its drawing in one frame in plain sight; anything in 4b or 4c that a viewer sees at normal speed.
+
+## Gate 6: does every line make sense? (Kyle, same message: "the dialogue confusions")
+Only what a viewer hears, numbered, no stage directions (`gpt/d1.txt` is the pattern), to a fresh chat. For EVERY line: does it follow from the line before? is it clear who or what "it", "he", "that" is? does it lean on something never said? can the joke be got from the words? does something important happen between two lines without anybody saying it? A complete list, not the worst few. **This runs on the script, before any voice is recorded,** and again on the finished film.
+**Fail:** any line that is the only carrier of a turn of the story and can't be understood; more than 1 in 20 of the other lines.
 
 ## Gate 5: would you keep watching?
 Whole film, as a 16-year-old who found it by accident. At which second do you click away, and why? Which jokes made you smile, which fell flat? What was it about, in one line you'd tell a friend?
 **Fail:** gone before the end; fewer than 3 jokes that land; no clear line.
 
 ## Order
-Script: gates 1 and 5 on the text, before any voice. Rough pictures with voices: gates 1 and 5 again. One finished scene: gates 2, 3 and 4, then Kyle. Finished film: all five, then Kyle.
+Script: gates 1, 5 and 6 on the text, before any voice. Rough pictures with voices: gates 1 and 5 again. One finished scene: gates 2, 3 and 4, then Kyle. Finished film: all six, then Kyle.
 
 ## The test of the test, 1 Jan 2027, 7:20 to 7:40 pm: it works
 The same Episode 4 that got 8.6 the old way, same model (6.3 Astra Pro), two fresh chats:
@@ -38,3 +45,6 @@ The same Episode 4 that got 8.6 the old way, same model (6.3 Astra Pro), two fre
 - **Gate 2, 50 seconds of Episode 2 (A) against 50 seconds of Episode 4 (B): FAIL.** "A is better drawn, more alive and more effective at telling its story. B looks substantially cheaper." The garden looks "aimed at primary-school children". 30 of 50 seconds are the same two garden views. The stable is the one place that holds up.
 - **Gate 3, our own count, still seconds:** Episode 1 9%, Episode 2 18%, Episode 3 39%, Episode 4 32%. Mean shot: 4.5, 4.4, 4.2, 3.2 s. Limit set to 18%.
 The tool sees about one picture a second unless asked for single frames: very quick things can look "skipped" that are there. Gate 4 in short pieces is for that.
+- **Gate 4a on Episode 4: FAIL.** 118 events; 60 times an arm or hand is exchanged in one frame, 24 times a head flips: one visible jump about every 7 seconds. Hardly any single mistake: it is how all our people are built (two drawings, changed half way). Counted the same way from the picture alone, Episode 1 has 56 such places, Episode 2 96, Episode 4 67: **the fault is in every episode** and was never looked for. Reel of the 40 worst: `send/Episode 4 glitches in slow motion.mp4`.
+- **Gate 4b on Episode 4: FAIL.** About 50 skipped actions, found by ChatGPT watching the whole film cold (gate 1).
+- **Gate 6 on Episode 4: FAIL.** 107 of 185 lines can't be understood from what is said, 28 lines are missing altogether, among them the boys' yes to their deal and James's yes to the smallpox (`episodes/ep4/chatgpt-dialogue.md`). This would have stopped the script on the morning of 1 January, before a single voice was recorded.
