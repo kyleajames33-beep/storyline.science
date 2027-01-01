@@ -157,3 +157,5 @@ Both halves got 8 and 8.3 although every drawing was good. Nearly every fault wa
 8. **Falls and sitting down** start from a planted pose: weight, knees, hand, then the drop. Nobody comes in from the top of the picture.
 9. **Captions:** the last line of a card stays at least 3 seconds.
 10. In `T(...)`/`E.K(...)` the fourth number of a step is damping: 0 swings for seconds (Jayden slid to and fro in the door), leave it out or use `sm`.
+11. **Look under everybody who sits.** In the night watch three people sat on air for three cuts, and nobody noticed until the last look: seat, contact, legs of the bench.
+12. **A mirrored person swaps his hands.** When somebody turns round on a cut, his hat, knife or paper has to change sides in the picture so that it stays in the same hand of his. Write down "left hand: hat" per scene, not "right of the picture".
