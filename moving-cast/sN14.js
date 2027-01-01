@@ -97,5 +97,7 @@ function s12(c,t){const shake=sm(t,YL,YL+.10)*Math.exp(-Math.max(0,t-YL-.5)*1.5)
  birds(false);cam(c,...CM);OUT.front(c,t,{shake});birds(true);
 }
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,s10,s11,s12];
-function frame(c,t){SH[shot(t)](c,t);}
-module.exports={frame,END,wav:V.wav,CUT};if(require.main===module)S.run(module.exports);
+// time put in (ins in lips/talk.json): his name stands there to be read
+const I1=17/24,I0=24.38;
+function frame(c,u){const t=u<I0?u:u<I0+I1?I0:u-I1;SH[shot(t)](c,t);}
+module.exports={frame,END:END+I1,wav:V.wav,CUT:CUT.map(q=>q>=I0?q+I1:q)};if(require.main===module)S.run(module.exports);

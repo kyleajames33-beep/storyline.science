@@ -3,6 +3,8 @@ const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),
 const Y=require('./places/yard4').yard(),{jayBandaid}=require('./people/jaybandaid'),{craigBandaid,doze}=require('./people/craigbandaid'),{mateStand}=require('./people/matestand'),{wr}=require('./wr'),{mateBranch}=require('./people/matebranch'),{moalaTea,moalaHold}=require('./people/moalatea'),{moalaDesk}=require('./people/moaladesk');
 const jb=jayBandaid(),cb=craigBandaid(),ms=mateStand(),mb=mateBranch(),mt=moalaTea(),mh=moalaHold(),md=moalaDesk();
 require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/patrick-hand-latin-400-normal.ttf','MATEHAND');
+// I1, I2: time put in after the cut of 1 January (ins in lips/talk.json): after 12.45 she gives the branch back and fetches her mug; after 24.52 Mate comes back to the step. the shots and everything in them run on the old times, frame() turns them into the new ones
+const I1=17/24,I2=12/24,A1=12.45,A2=24.52,K1=5/24,K2=4/24;   // K: how much of it still belongs to the picture before the cut
 const END=47.0,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
 //          1 the yard 2 eleven seconds 3 may I have one 4 not one 5 and if you could not 6 the rest of us 7 she goes back to him 8 the notebook 9 one of Craig's eyes 10 card 1 11 card 2
 const CUT=[0,1.62,6.98,12.45,16.60,21.85,24.52,26.60,29.70,31.22,40.0],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
@@ -18,8 +20,15 @@ const over=(M,c,p,T_,s)=>{M.set(c,T_,s);const {e,sw:w}=M.poseAt(p),A=M.arms(M.cu
 function yard(c,t,CM,o){cam(c,...CM);Y.back(c,t,{chair:false});stepSh(c);sh(c,MO.x+10,MO.y-4,120,10,.30);if(o.msh)mateSh(c,o.msh,o.msk||1);const p=o.mp,M=o.who,a=E.at(M,MO);
  lit(c,Y.light,x=>{cam(x,...CM);craig(x,t,o.craig);if(o.jay)jay(x,t,o.jay);if(o.mateB)o.mateB(x);M.draw(x,p,a.T,a.s);});cam(c,...CM);Y.table(c);
  lit(c,Y.light,x=>{cam(x,...CM);if(o.on)o.on(x);if(M===mt)over(mt,x,p,a.T,a.s);else M.over(x,p,a.T,a.s);if(o.mate)o.mate(x);if(o.again)M.over(x,p,a.T,a.s,o.again);});cam(c,...CM);S3.motes(c,t,{n:9,x0:200,x1:1800,y0:420,y1:1000,a:.5,col:'255,226,170'});}
-// her cup standing on the table at cx, cy (in her hands the handle is hidden, so it gets one here, and the tea in it)
-const cupOn=(x,cx,cy)=>{const s=MO.m/mt.mu,a=E.at(mt,MO),dx=(cx-MO.x)/s-(458-mt.g.mid),dy=(cy-MO.y)/s+(mt.g.sole-726),W=(a,b)=>[a+dx,b+dy],H=F4.curve([[408,612],[364,612],[352,650],[374,684],[412,688]],8);mt.set(x,a.T,a.s);mt.line(H,W,27);mt.line(H,W,13,'#efe8dd');mt.part('cup',W);const e=[];for(let i=0;i<24;i++){const q=i/24*2*Math.PI;e.push([459+42*cos(q),602.5+5.5*sin(q)]);}mt.poly(e,W,'#8a4f28');};
+// her mug, always the same one, with its handle and the tea in it. in her hands it goes with p.hold; STAND=[x,y] (units off its drawn place) = it stands on the table and her hands come or go. cupOn: the same mug at cx, cy of the yard, for the drawings without one
+const HANDLE=F4.curve([[408,612],[364,612],[352,650],[374,684],[412,688]],8),TEA=Array.from({length:24},(_,i)=>[459+42*cos(i/12*Math.PI),602.5+5.5*sin(i/12*Math.PI)]);let STAND=null;
+const mpart=mt.part.bind(mt);mt.part=(n,W)=>{if(n!=='cup')return mpart(n,W);const V=STAND?(x,y)=>[x+STAND[0],y+STAND[1]]:W;mt.line(HANDLE,V,27);mt.line(HANDLE,V,13,'#efe8dd');mpart('cup',V);mt.poly(TEA,V,'#8a4f28');};
+const MUG={s:MO.m/mt.mu,at:(cx,cy)=>[(cx-MO.x)/MUG.s-(458-mt.g.mid),(cy-MO.y)/MUG.s+(mt.g.sole-726)]};
+const cupOn=(x,cx,cy)=>{const a=E.at(mt,MO);STAND=MUG.at(cx,cy);mt.set(x,a.T,a.s);mt.part('cup',(u,v)=>[u,v]);STAND=null;};
+// where it stands beside her elbow while she holds the branch, and where she puts it down later
+const MUG1=[1494,634],MUG2=[1410,623];
+// Mate's notebook, shut, in her near hand from the moment she leaves the step: between her hand and her leg, the fingers over it
+let BOOK=true;const npart=mb.part.bind(mb);mb.part=(n,W)=>{if(n==='armN'&&BOOK){const H=mb.hand.N,c=[346,1010],r=q=>S.rot(q,c,-7),B=(x0,y0,x1,y1)=>[[x0,y0],[x1,y0],[x1,y1],[x0,y1]].map(r);const V=(x,y)=>H(x,y);mb.poly(B(276,930,424,1098),V,'#6b4530');mb.poly(B(412,938,424,1090),V,'#f7f1e2');mb.line(B(276,930,424,1098).concat([r([276,930])]),V,9);mb.line([r([296,934]),r([296,1094])],V,5,'#4a2e20');}return npart(n,W);};
 // ------------------------------------------------ 1. the yard
 const SIP=T(0,[[.10,.5,1,.9],[.95,.5,0]]);
 const tea=(t,o={})=>({pose:'tea',...o});
@@ -32,39 +41,48 @@ function s2(c,t){yard(c,t,[646,612,1.76],{who:mt,mp:X.p('moala',t,tea(t,{eyes:[[
  mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,[.6,.95]],[2.05,'jay'],[3.95,[.6,.95]],[5.45,'jay'],[6.1,[.6,.95]],[6.6,'jay']],head:1-3*sm(t,2.05,2.35)+4*sm(t,3.95,4.2)*(1-sm(t,5.4,5.7))+1.5*Math.sin(Math.PI*cl((t-5.95)/.45)),lv:{t,up:.25*sm(t,3.3,3.55)*(1-sm(t,4.1,4.4))+.25*sm(t,5.4,5.7)}}),M1)});}
 // ------------------------------------------------ 3. she holds out a branch. Doctor Moala takes it in both hands, turns it over. it's bark
 // Doctor Moala turns the branch over: hand and forearm go round along their own line, as a wrist does
-let TWIST=0;const part0=mb.part.bind(mb);mb.part=(n,W)=>part0(n,n==='armF'&&TWIST>0?(x,y)=>{const w=sm(x,660,800),q=cos(Math.PI*TWIST),k=mix(1,(q<0?-1:1)*Math.max(.45,Math.abs(q)),w),a=mix(638,643,w);return W(x,a+(y-a)*k);}:W);
-const ARM=T(0,[[7.02,.62,1,.92]]),TK=T(0,[[7.45,.5,1]]),LOOK=T(0,[[9.32,.45,1,.9],[10.55,.7,0]]),TIP=T(0,[[9.55,.4,1],[10.0,.45,-.7],[10.5,.5,0]]);
-function s3(c,t){TWIST=sm(t,9.50,10.02);const u=ARM(t),k=TK(t),l=LOOK(t),a=TIP(t),hold={x:22*(1-k)-6*l,y:28*(1-k)-24*l,a:4*a},z=mb.mu/mh.mu;
- yard(c,t,[1284,574,2.20],{who:mh,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},on:x=>cupOn(x,1546,624),
-  mp:X.p('moala',t,{pose:'hold',hold,eyes:[[0,'mate'],[7.6,[.75,.7]],[8.45,'mate'],[9.3,[.7,.85]],[10.35,'mate'],[11.5,[.75,.7]],[12.0,'mate']],head:-2+5*l-2*sm(t,10.3,10.6),chest:1.2*l,face:{smile:.25+.2*sm(t,10.4,10.8),brow:.3*sm(t,7.2,7.5)*(1-sm(t,8.2,8.5))+.35*sm(t,9.35,9.6)*(1-sm(t,10.1,10.4)),worry:.35*sm(t,10.3,10.7)}}),
-  mate:x=>put(x,mb,X.p('mate',t,{pose:'hang',to:'out',u:u*.999,eyes:[[0,'moala'],[7.15,[.85,.75]],[8.05,'moala'],[9.45,[.85,.8]],[10.5,'moala']],head:-1+2*sm(t,7.1,7.4)*(1-sm(t,7.9,8.2))+2*l,chest:1.4*u,lv:{t,up:.2*sm(t,8.1,8.5)*(1-sm(t,11.2,11.8)),droop:.35*sm(t,11.3,12.0)},arm:{F:{x:hold.x*z*sm(k,.2,1)*1,y:80*sm(u,.35,1)+hold.y*z*sm(k,.3,1)-20*Math.sin(Math.PI*cl((t-7.2)/.7)),h:4*a}}}),M2),again:['N']});}
+let TWIST=0;const part0=mb.part.bind(mb),SEAM=760,AX=x=>646-cl((x-700)/100)*8,half=(a,b)=>[[a,300],[b,300],[b,900],[a,900]];
+// (forearm and hand are drawn apart at the wrist, so that it never gets thin)
+mb.part=(n,W)=>{if(n!=='armF'||!(TWIST>0))return part0(n,W);const q=cos(Math.PI*TWIST),g=Math.max(.45,Math.abs(q)),F=z=>(x,y)=>{const a=AX(x);return W(x,a+(y-a)*z*mix(1,g,sm(x,690,770)));},U=F(1),V=F(q<0?-1:1);mb.within(half(300,SEAM),U,()=>part0(n,U));mb.within(half(SEAM-1.5,1200),U,()=>part0(n,V));};
+const ARM=T(0,[[7.02,.62,1,.92]]),TK=T(0,[[7.45,.5,1]]),GIVE=t=>sm(t,12.20,12.62),LOOK=T(0,[[9.32,.45,1,.9],[10.55,.7,0]]),TIP=T(0,[[9.55,.4,1],[10.0,.45,-.7],[10.5,.5,0]]);
+function s3(c,t){TWIST=sm(t,9.50,10.02);const u=ARM(t),k=TK(t),l=LOOK(t),a=TIP(t),gv=GIVE(t),hold={x:22*(1-k)-6*l+10*gv,y:28*(1-k)-24*l+22*gv-10*Math.sin(Math.PI*cl((t-12.06)/.34)),a:4*a},z=mb.mu/mh.mu;
+ yard(c,t,[1284,574,2.20],{who:mh,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},on:x=>cupOn(x,...MUG1),
+  mp:X.p('moala',t,{pose:'hold',hold,eyes:[[0,'mate'],[7.6,[.75,.7]],[8.45,'mate'],[9.3,[.7,.85]],[10.35,'mate'],[11.5,[.75,.7]],[12.0,'mate'],[12.48,[-.55,.9]]],head:-2+5*l-2*sm(t,10.3,10.6)+2*sm(t,12.5,12.74),chest:1.2*l,face:{smile:.25+.2*sm(t,10.4,10.8),brow:.3*sm(t,7.2,7.5)*(1-sm(t,8.2,8.5))+.35*sm(t,9.35,9.6)*(1-sm(t,10.1,10.4)),worry:.35*sm(t,10.3,10.7)}}),
+  mate:x=>put(x,mb,X.p('mate',t,{pose:'hang',to:'out',u:u*.999,eyes:[[0,'moala'],[7.15,[.85,.75]],[8.05,'moala'],[9.45,[.85,.8]],[10.5,'moala']],head:-1+2*sm(t,7.1,7.4)*(1-sm(t,7.9,8.2))+2*l,chest:1.4*u,lv:{t,up:.2*sm(t,8.1,8.5)*(1-sm(t,11.2,11.8)),droop:.35*sm(t,11.3,12.0)},arm:{F:{x:hold.x*z*sm(k,.2,1)*(1-gv)-78*sm(t,12.16,12.62),y:80*sm(u,.35,1)-64*sm(t,12.14,12.56)+hold.y*z*sm(k,.3,1)*(1-gv)-20*Math.sin(Math.PI*cl((t-7.2)/.7)),h:4*a}}}),M2),again:['N']});}
 // ------------------------------------------------ 4. what happens to somebody who has not had any
-const SP4=T(1,[[13.0,.6,0]]);
+// her near hand goes to the mug beside her elbow, brings it in front of her, the other hand takes the handle. then she looks up. Mate asks
+const REACH=t=>sm(t,11.90,12.30),BRING=T(0,[[12.34,.46,1,.95]]),TAKE=t=>sm(t,12.52,12.80),mouthOff=q=>{q.face.open=0;q.face.wide=0;return q;};
 const mateH=(x,t,o)=>(TWIST=0,put(x,mb,X.p('mate',t,{pose:'hang',foot:{},x:sw(t,2),...o,lv:{t,...(o.lv||{})}}),M2));
-function s4(c,t){const s=SP4(t);yard(c,t,[1306,566,1.60],{who:mt,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},
- mp:X.p('moala',t,tea(t,{hold:{x:-12*s-4*sm(t,14.9,15.4),y:-70*s+14*sm(t,14.9,15.5),a:3*s},eyes:[[0,[.5,.9]],[13.15,'mate'],[15.9,[.75,.35]],[16.2,'mate']],head:6*s-2*sm(t,13.2,13.6)+1.5*sm(t,15.6,16),face:{lid:.45*s,smile:.3-.35*sm(t,14.6,15.2),worry:.35*sm(t,14.7,15.3),brow:.25*sm(t,13.3,13.6)*(1-sm(t,14.6,15))}})),
- mate:x=>mateH(x,t,{eyes:[[0,'moala'],[14.95,[.7,.75]],[15.55,'moala']],head:-1+3*sm(t,14.9,15.15)*(1-sm(t,15.5,15.75)),lv:{droop:.35+.35*sm(t,14.7,15.5)}})});}
+function s4(c,t){const r=REACH(t),b=BRING(t),k=TAKE(t),[x1,y1]=MUG.at(...MUG1),hold={x:mix(x1,-4,b)-4*sm(t,14.9,15.4),y:mix(y1,-20,b)-34*Math.sin(Math.PI*cl(b))+10*sm(t,14.9,15.5),a:3*Math.sin(Math.PI*cl(b))},far=[-64,46];
+ const p=X.p('moala',t,tea(t,{hold,arm:{N:{x:(40-x1)*(1-r)-10*Math.sin(Math.PI*r),y:(36-y1)*(1-r)-46*Math.sin(Math.PI*r)},F:{x:(far[0]-hold.x)*(1-k),y:(far[1]-hold.y)*(1-k)-16*Math.sin(Math.PI*k)}},eyes:[[0,[-.55,.9]],[12.44,[.4,.95]],[12.84,'mate'],[15.9,[.75,.35]],[16.2,'mate']],chest:-1.4*r*(1-b),head:3*(1-sm(t,12.78,13.1))-2*sm(t,12.78,13.1)+1.5*sm(t,15.6,16),face:{smile:.3-.35*sm(t,14.6,15.2),worry:.35*sm(t,14.7,15.3),brow:.25*sm(t,12.85,13.15)*(1-sm(t,14.6,15))}}));if(t<12.6)mouthOff(p);
+ yard(c,t,[1306,566,1.60],{who:mt,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},mp:p,
+ mate:x=>mateH(x,t,{to:'out',u:.24*(1-sm(t,11.90,12.26)),eyes:[[0,'moala'],[14.95,[.7,.75]],[15.55,'moala']],head:-1+3*sm(t,14.9,15.15)*(1-sm(t,15.5,15.75)),lv:{droop:.35+.35*sm(t,14.7,15.5)}})});}
 // ------------------------------------------------ 5. and if you could not? she puts her tea down
-const DN=T(0,[[20.98,.52,1,.95]]);
-function s5(c,t){const d=DN(t),b=sm(t,20.3,20.85);yard(c,t,[1282,560,2.46],{who:mt,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},
- mp:X.p('moala',t,tea(t,{still:.5*b,hold:{x:-4-36*d,y:14+28*d-6*Math.sin(Math.PI*cl((t-16.9)/1.2)),a:0},eyes:[[0,'mate'],[17.9,[.8,.3]],[18.25,'mate'],[20.95,[.55,1]],[21.5,'mate']],head:-1+2.2*Math.sin(Math.PI*cl((t-17.1)/.8))+4*sm(t,20.9,21.15)*(1-sm(t,21.45,21.75)),chest:1.3*d,face:{smile:.2*sm(t,16.9,17.3)*(1-sm(t,19.8,20.3))-.12*b,worry:.15+.45*b,brow:.2*sm(t,16.9,17.2)*(1-sm(t,18.6,19))}})),
- mate:x=>mateH(x,t,{still:.5*b,eyes:[[0,'moala'],[18.75,[.5,.9]],[19.2,'moala'],[21.0,[.85,.6]],[21.5,'moala']],head:2.5*sm(t,18.7,18.95)*(1-sm(t,19.15,19.4)),lv:{droop:.6+.25*sm(t,18.7,19.3)}})});}
+const DN=T(0,[[20.94,.48,1,.95]]),OFF=t=>sm(t,21.50,21.84);
+function s5(c,t){const d=DN(t),b=sm(t,20.3,20.85),f=OFF(t),q=MUG.at(...MUG2),hold={x:mix(-8,q[0],d),y:mix(-10,q[1],d)-6*Math.sin(Math.PI*cl((t-16.9)/1.2)),a:0};STAND=f>0?q:null;
+ yard(c,t,[1282,560,2.46],{who:mt,msh:M2,msk:.84,jay:{eyes:[[0,'moala']],head:-8},
+ mp:X.p('moala',t,tea(t,{still:.5*b,hold,arm:{N:{x:52*f,y:34*f},F:{x:-46*f,y:38*f}},eyes:[[0,'mate'],[17.9,[.8,.3]],[18.25,'mate'],[20.95,[.55,1]],[21.45,'mate']],head:-1+2.2*Math.sin(Math.PI*cl((t-17.1)/.8))+4*sm(t,20.9,21.15)*(1-sm(t,21.4,21.7)),chest:1.3*d,face:{smile:.2*sm(t,16.9,17.3)*(1-sm(t,19.8,20.3))-.12*b,worry:.15+.45*b,brow:.2*sm(t,16.9,17.2)*(1-sm(t,18.6,19))}})),
+ mate:x=>mateH(x,t,{still:.5*b,eyes:[[0,'moala'],[18.75,[.5,.9]],[19.2,'moala'],[21.0,[.85,.6]],[21.5,'moala']],head:2.5*sm(t,18.7,18.95)*(1-sm(t,19.15,19.4)),lv:{droop:.6+.25*sm(t,18.7,19.3)}})});STAND=null;}
 // ------------------------------------------------ 6. then the rest of us make sure we've had ours
-function s6(c,t){yard(c,t,[1012,612,1.33],{who:md,msh:M2,msk:.84,on:x=>cupOn(x,1322,628),craig:{},
+function s6(c,t){yard(c,t,[1012,612,1.33],{who:md,msh:M2,msk:.84,on:x=>cupOn(x,...MUG2),craig:{},
  jay:{eyes:[[0,'moala'],[23.5,[.55,1]],[24.2,'moala']],head:-8+9*sm(t,23.45,23.75)*(1-sm(t,24.15,24.4)),face:{smile:.1,worry:.2}},
  mp:X.p('moala',t,{pose:'desk',eyes:[[0,'mate'],[22.75,[1,.35]],[23.75,'mate']],head:-1+2.2*sm(t,22.7,23.0)*(1-sm(t,23.7,24.0)),chest:1,face:{smile:.2,worry:.25,brow:.12}}),
- mate:x=>mateH(x,t,{eyes:[[0,'moala'],[23.15,[-.9,.35]]],head:-2.5*sm(t,23.2,23.6),lv:{droop:.7-.3*sm(t,23.3,24.2)}})});}
-// ------------------------------------------------ 7. she goes back to the step and stands next to him
-function s7(c,t){yard(c,t,[742,598,1.98],{who:md,msh:M1,on:x=>cupOn(x,1322,628),mp:X.p('moala',t,{pose:'desk',eyes:[[0,'jay']],face:{smile:.15}}),
- jay:{eyes:[[0,'mate'],[25.35,[.5,1]],[26.1,'mate']],head:-9+10*sm(t,25.3,25.65)*(1-sm(t,26.05,26.4)),face:{smile:.2,brow:.15*(1-sm(t,25.2,25.5))}},
- mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,'jay'],[24.95,[-.72,.78]],[25.75,[.6,.95]]],head:-1+2.5*sm(t,25.7,26.0),chest:-1.2*sm(t,24.9,25.3)*(1-sm(t,25.7,26.1)),lv:{t,droop:.45-.3*sm(t,25.0,25.7)}}),M1)});}
+ mate:x=>mateH(x,t,{x:sw(t,2)-26*sm(t,24.18,24.72),y:5*sm(t,24.3,24.7),eyes:[[0,'moala'],[23.15,[-.9,.35]]],head:-2.5*sm(t,23.2,23.6)-1.5*sm(t,24.2,24.6),lv:{droop:.7-.3*sm(t,23.3,24.2)}})});}
+// ------------------------------------------------ 7. she goes back to the step and stands next to him: up from the ground, one foot, the other foot, then she looks at the bandaid on his arm
+// at = how far she still has to go (pixels to the right, pixels down). a foot on the ground stays on its spot, the hips go over it
+const GO=[156,56];
+function arrive(t){const q=M1.m/mb.mu,g=(a,b,h,heel)=>{const u=cl((t-a)/(b-a)),e=u*u*(3-2*u),w=heel*sm(t,a-.24,a)*(1-sm(u,.1,.9));return[mix(GO[0],0,e),mix(GO[1],0,sm(u,0,.62))-h*Math.sin(Math.PI*u)-w,14*w/30-9*Math.sin(Math.PI*u)];},F=g(23.98,24.44,24,0),N=g(24.42,24.90,26,30),h=1-sm(t,23.86,24.98),up=sm(t,24.28,24.80),dip=4*Math.sin(Math.PI*cl((t-24.36)/.3))+5*Math.sin(Math.PI*cl((t-24.84)/.34));
+ return{x:-GO[0]*h/q,y:(GO[1]*(1-up)+dip)/q,foot:{F:[-F[0]/q,F[1]/q,F[2]],N:[-N[0]/q,N[1]/q,N[2]]},chest:2.6*sm(h,0,.35),sw:Math.sin(Math.PI*cl((t-23.9)/1.05))};}
+function s7(c,t){yard(c,t,[742,598,1.98],{who:md,msh:null,on:x=>cupOn(x,...MUG2),mp:X.p('moala',t,{pose:'desk',eyes:[[0,'jay']],face:{smile:.15}}),
+ jay:{eyes:[[0,'moala'],[24.16,'mate'],[25.35,[.5,1]],[26.1,'mate']],head:-9+10*sm(t,25.3,25.65)*(1-sm(t,26.05,26.4)),face:{smile:.2,brow:.15*(1-sm(t,25.2,25.5))}},
+ mateB:x=>{const w=arrive(t);TWIST=0;put(x,mb,X.p('mate',t,{pose:'hang',x:w.x+sw(t,2)*sm(t,24.9,25.4),y:w.y,foot:w.foot,chest:w.chest-1.2*sm(t,25.0,25.4),arm:{N:{u:-7*w.sw,f:-5*w.sw},F:{u:8*w.sw,f:-6*w.sw}},eyes:[[0,[.95,.45]],[25.05,[.72,.9]],[26.15,[.9,.5]]],head:-1+3.5*sm(t,25.1,25.45),lv:{t,droop:.45-.3*sm(t,25.0,25.7)}}),{...M1,dir:-1});}});}
 // ------------------------------------------------ 8. the notebook. she adds a question mark. the box is still empty
 const PENCIL='#3a3a40',Q=[F4.curve([[0,.20],[.16,.02],[.50,-.02],[.74,.16],[.66,.42],[.40,.56],[.36,.76]],9),F4.curve([[.35,.965],[.385,.985],[.36,1.0],[.345,.975]],3)];
 const QX=1172,QY=472,QS=104,qm=Q.map(q=>q.map(([a,b])=>[QX+a*QS*.92,QY-QS+b*QS]));
 const PCOM=T(0,[[26.90,.62,1,.95],[28.55,.5,0]]);
 function s8(c,t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#c98050';c.fillRect(0,0,1920,1080);c.strokeStyle='#3a1a14';c.lineWidth=7;c.beginPath();c.moveTo(0,930);c.lineTo(1920,880);c.stroke();S3.poly(c,[[0,934],[1920,884],[1920,1080],[0,1080]],'#6b4440');
  c.save();c.translate(960,560);c.rotate(-.022);c.lineJoin=c.lineCap='round';const P=(f,w,fn,st='#1a1512')=>{c.beginPath();fn();if(f){c.fillStyle=f;c.fill();}if(w){c.strokeStyle=st;c.lineWidth=w;c.stroke();}};
- P('rgba(60,14,20,.34)',0,()=>c.roundRect(-806,-470,1660,1200,20));P('#4f8a4a',9,()=>c.roundRect(-840,-500,1680,1200,20));P('#f7f1e0',7,()=>c.roundRect(-742,-462,1548,1160,10));for(let i=0;i<12;i++)P(null,3,()=>{c.moveTo(-650,-330+i*84);c.lineTo(770,-330+i*84);},'#cfdcc6');P(null,3,()=>{c.moveTo(-650,-462);c.lineTo(-650,690);},'#e5a79c');
+ P('rgba(60,14,20,.34)',0,()=>c.roundRect(-806,-470,1660,1200,20));P('#6b4530',9,()=>c.roundRect(-840,-500,1680,1200,20));P('#f7f1e0',7,()=>c.roundRect(-742,-462,1548,1160,10));for(let i=0;i<12;i++)P(null,3,()=>{c.moveTo(-650,-330+i*84);c.lineTo(770,-330+i*84);},'#cfdcc6');P(null,3,()=>{c.moveTo(-650,-462);c.lineTo(-650,690);},'#e5a79c');
  for(let i=0;i<12;i++){const y=-420+i*94;P('#3a2f2a',0,()=>c.arc(-706,y,11,0,7));P(null,13,()=>{c.moveTo(-706,y);c.quadraticCurveTo(-770,y-34,-846,y+4);});P(null,6,()=>{c.moveTo(-706,y);c.quadraticCurveTo(-770,y-34,-846,y+4);},'#b9bfc4');}
  const w=(s,x,y,z,col='#33475e',b=.03)=>{c.font=z+'px MATEHAND';c.textBaseline='alphabetic';c.fillStyle=c.strokeStyle=col;c.lineWidth=z*b;c.fillText(s,x,y);c.strokeText(s,x,y);};
  w('WHAT IF YOU ARE NOT PEOPLE?',-600,-254,114);w('THEN YOU\u2019RE FINE',-600,-86,114);w('RECOMMENDATION:',-600,118,92);
@@ -81,5 +99,6 @@ function s9(c,t){yard(c,t,[330,738,3.05],{who:md,mp:X.p('moala',t,{pose:'desk'})
 const C1=31.22,C2=40.0,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was declared gone in 1980.',334,1,0],['A farmer called Benjamin Jesty tried cowpox',520,0,.25],['22 years before Jenner, on his wife and two',622,0,.25],['of his sons, with a stocking needle.',724,0,.25]],L2=[['Jenner wrote, \u201cI selected a healthy boy,',232,0,0],['about eight years old.\u201d',334,0,0],['He never said whether he asked him.',470,0,.2],['All the asking is ours,',656,1,.4],['and so is James saying no.',758,1,.4]];
 const cards=(c,t)=>{const a=t<C2?C1:C2,b=t<C2?C2:END+.2;card(c,t,b,(t<C2?L1:L2).map(([s,y,bold,d])=>[a-.12+d,y+46,78,s,bold,b+.28]));};
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,cards,cards];
-function frame(c,t){SH[shot(t)](c,t);}
-module.exports={frame,END,wav:V.wav,CUT};if(require.main===module)S.run(module.exports);
+const I=I1+I2,N1=A1+K1,N2=A2+I1+K2;
+function frame(c,u){const e=1e-6;if(u<N1-e)return u<A1-e?SH[shot(u)](c,u):s3(c,u);if(u<N2-e){const t=u-I1;return t>=A2-e?s6(c,t):t<CUT[4]-e?s4(c,t):SH[shot(t)](c,t);}const t=u-I;return t<CUT[7]-e?s7(c,t):SH[shot(t)](c,t);}
+module.exports={frame,END:END+I,wav:V.wav,CUT:CUT.map(q=>q===A1?N1:q===A2?N2:q>A2?q+I:q>A1?q+I1:q)};if(require.main===module)S.run(module.exports);

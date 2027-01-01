@@ -13,8 +13,10 @@ def S10b(m):
     whistle(m,18.26)
     m.bed(Q+'night.mp3',-45,s,q)
     for u,v,w,g,hp in((.12,.52,.1,-37,900),(.9,1.2,.62,-39,1300),(.55,1.0,1.02,-38,1000),(1.0,1.36,1.66,-40,1500)):m.add(F1+'chalk.mp3',u,v,s+w,g,.03,.12,hp=hp)
-    m.bed(Q+'garden1.wav',-45,q,48.66);m.add(F1+'dooropen.mp3',0,1.2,38.24,-35,.02,.4)
+    m.bed(Q+'garden1.wav',-45,q,48.66);m.add(F1+'dooropen.mp3',.60,1.8,38.26,-35,.03,.4)
+    for i,g in enumerate((.045,.06,.06,.045,.025)):m.thud(40.254+.392*i,g,88,.09)                 # his feet in the grass
+    for t1,f in((31.74,190),(32.44,175),(32.98,160)):m.thud(t1+.40,.035,f,.09)                   # three eggs, out of the picture
     m.music([('cb',36,42.28,2.2,.4)],-32,(43.86,44.26))
     m.bed(F1+'germs.mp3',-44,48.66,49.62,lp=1600);m.thud(48.97,.085,52,.24)       # it has to sit down
-    m.bed(Q+'garden1.wav',-45,49.62,None,fi=.1);x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(51.06,.10,90,.18)
-run('S10',S10b)
+    m.bed(Q+'garden1.wav',-45,49.62,None,fi=.1);x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(51.06+11/24,.13,84,.2)
+run('S10',S10b,ins=[(50.74,11/24)])

@@ -10,7 +10,7 @@ const SUN=[[[1920,300,'rgba(255,236,170,.16)'],[300,700,'rgba(70,24,40,.13)']]],
 const sh=(c,x,y,rx,ry=rx*.16,a=.34)=>S3.shade(c,x,y,rx,ry,a,'92,40,22');
 const sunny=c=>S3.poly(c,[[1424,866],[1700,866],[1330,1080],[860,1080]],'rgba(255,226,150,.28)');
 const AT={x:500,y:950},JM=px(950);
-const room=(c,t,CM,o,draw,sha)=>{cam(c,...CM);H.back(c,t,o);sunny(c);if(sha)sha(c);ppl(c,CM,draw);cam(c,...CM);H.table(c);if(o.after)o.after(c);H.front(c,t);};
+const room=(c,t,CM,o,draw,sha)=>{cam(c,...CM);H.back(c,t,o);sunny(c);if(o.over){o.over();cam(c,...CM);}if(sha)sha(c);ppl(c,CM,draw);cam(c,...CM);H.table(c);if(o.after)o.after(c);H.front(c,t);};
 const stool=c=>{sh(c,430,950,26,5);sh(c,580,950,26,5);sh(c,520,938,24,4,.26);};
 // ------------------------------------------------ James and his biscuit
 const swing=t=>({N:4.2*sin(t*2.15),F:-3.4*sin(t*2.15+.5)});
@@ -22,17 +22,21 @@ const LIFT=t=>.5+.5*sin(t*1.05-1.2),NOD=t=>Math.exp(-Math.pow((t-4.35)/.16,2))+.
 function arm(c,t){const CM=[752,588,1.27],u=LIFT(t);room(c,t,CM,{rack:true},x=>{
  const d=X.p('jenner',t,{eyes:[[0,'arm'],[3.45,'james'],[5.15,'arm'],[6.55,'james']],head:-2*u+3.2*NOD(t),face:{smile:.35,brow:.25*sm(t,5.6,5.9)*(1-sm(t,6.9,7.2)),lid:.06},sway:.25*sin(t*.8),x:4*sin(t*.55)}),j=X.p('james',t,{eyes:[[0,'arm'],[2.1,'jenner'],[5.3,'arm'],[6.1,'jenner']],leg:swing(t),head:2*sm(t,5.6,5.9)*(1-sm(t,6.3,6.6)),face:{smile:.3+.2*sm(t,5.9,6.4),brow:.15*sm(t,4.5,4.8)}});
  put(x,wr,{james:j,jenner:d,grip:{x:3*sin(t*.9),y:-9*u+2,turn:2.4*sin(t*1.05-.4)}},{...AT,m:JM});},x=>{stool(x);sh(x,690,948,40,7);sh(x,752,954,40,7);});}
-// ------------------------------------------------ 3. the biscuit: his hand has just let go of it
-const GIVE=T(0,[[7.5,.62,1]]);
-function bis(c,t){const CM=[640,632,1.80];room(c,t,CM,{rack:true},x=>{const g=GIVE(t);
- put(x,j2,X.p('jenner',t,{pose:'talk',to:'hang',u:g,foot:{},eyes:[[0,[.75,.75]],[8.0,[.7,.55]]],head:8-4*g,chest:7-6*g,arm:{F:{u:12*(1-g),f:24*(1-g)}},x:22*(1-g),face:{smile:.4,brow:.2}}),{x:742,y:955,m:px(955),dir:-1});
- put(x,js,jamesP(t,{eyes:[[0,[.5,.9]],[8.05,[.9,-.6]]],u:0,head:3*(1-sm(t,8.0,8.3)),face:{smile:.3+.45*sm(t,7.7,8.1),brow:.3*sm(t,7.6,7.8)}}),{...AT,m:JM});},x=>{stool(x);sh(x,716,955,38,7);sh(x,764,960,40,7);});}
+// ------------------------------------------------ 3. the biscuit: on Jenner's palm, and then it isn't. (starts at 6.92: time put in, see frame)
+const TAKE=7.70,GIVE=T(0,[[8.02,.55,1]]),RE=T(0,[[7.22,.46,.93],[7.78,.52,0]]);
+function bis(c,t){const CM=[640,632,1.80];room(c,t,CM,{rack:true},x=>{const g=GIVE(t),come=1-sm(t,6.92,7.22),go=sm(t,8.62,9.05);
+ put(x,j2,X.p('jenner',t,{pose:'talk',to:'hang',u:g,foot:go>0?{N:[60*go,-54*Math.sin(Math.PI*Math.min(1,go*1.1)),0]}:{},eyes:[[0,[.75,.75]],[8.0,[.7,.4]],[8.55,[.95,-.05]]],head:8-5*g-2*go,chest:7-6*g+4*go,arm:{F:{u:12*(1-g)+16*come,f:24*(1-g)+10*come-3*Math.exp(-Math.pow((t-TAKE)/.09,2))}},x:22*(1-g)+44*go,face:{smile:.4,brow:.2+.3*Math.exp(-Math.pow((t-7.35)/.3,2))}}),{x:742,y:955,m:px(955),dir:-1});
+ if(t<TAKE){const q=j2.held.F,p=j2.T(q(848,512));things().biscuit(x,p[0],p[1],px(955)*1.02,{});}
+ put(x,js,jamesP(t,{eyes:[[0,[.85,.15]],[7.8,[.5,.8]],[8.22,[.9,-.6]]],u:RE(t),biscuit:t>=TAKE,chest:2.5*Math.sin(Math.PI*cl((t-7.2)/.95)),head:-2+3*sm(t,7.75,8.0)*(1-sm(t,8.15,8.4)),face:{smile:.3+.5*sm(t,7.1,7.4),brow:.45*sm(t,7.0,7.2)*(1-sm(t,8.3,8.6))}}),{...AT,m:JM});},x=>{stool(x);sh(x,716,955,38,7);sh(x,764,960,40,7);});}
 // ------------------------------------------------ 4. the table, the knife, and a door that does not belong there
 const KU=T(0,[[9.45,.95,1,.95]]),GL=t=>Math.exp(-Math.pow((t-10.75)/.10,2))+.8*Math.exp(-Math.pow((t-22.0)/.1,2));
 const JK={x:300,y:940},jkP=(t,x={})=>{const u=KU(t),tw=t>10.4?1:0;return X.p('jenner',t,{pose:'knife',look:'side',eyes:[[0,[.5,.9]],[9.7,[.6,.2]],[10.2,[.65,-.15]]],arm:{N:{u:25*(1-u)+tw*1.6*sin((t-10.4)*1.1),f:56*(1-u)+tw*4*sin((t-10.4)*.8)}},head:6*(1-u)-2*u,x:3*sin(t*.7),sway:.3*sin(t*.7-.6),...x});};
 const glint=(c,t)=>{const g=GL(t);if(g<.02)return;const q=jk.held.N,p=jk.T(q(768,140));S3.glow(c,p[0],p[1],15*g+4,.8*g,'255,255,255');c.strokeStyle=`rgba(255,255,255,${(.9*g).toFixed(3)})`;c.lineWidth=2.2;c.lineCap='round';c.beginPath();for(const [a,b]of[[0,1],[1,0]]){c.moveTo(p[0]-20*g*a,p[1]-20*g*b);c.lineTo(p[0]+20*g*a,p[1]+20*g*b);}c.stroke();};
-const knifeBoy=(c,t,CM,o,jx)=>room(c,t,CM,o,x=>{put(x,jk,jkP(t),{...JK,m:px(JK.y)});glint(x,t);put(x,js,jamesP(t,jx),{x:AT.x+142,y:AT.y+4,m:px(AT.y+4)});},x=>{x.save();x.translate(142,4);stool(x);x.restore();sh(x,262,938,34,6);sh(x,330,942,36,6);});
-function knife(c,t){knifeBoy(c,t,[668,566,1.62],{door:0},{eyes:[[0,[.5,.9]],[9.6,[-.5,-.75]],[11.7,[.5,.9]],[13.0,[.75,-.05]]],head:-3*sm(t,9.6,9.9)*(1-sm(t,11.5,11.8)),face:{brow:.35*sm(t,9.6,9.9)*(1-sm(t,11.5,11.8))}});}
+const knifeBoy=(c,t,CM,o,jx)=>room(c,t,CM,o,x=>{const k=1-sm(t,9.05,9.42);put(x,jk,jkP(t),{...JK,y:JK.y-5*Math.sin(Math.PI*k),m:px(JK.y)});glint(x,t);put(x,js,jamesP(t,jx),{x:AT.x+142,y:AT.y+4,m:px(AT.y+4)});},x=>{x.save();x.translate(142,4);stool(x);x.restore();sh(x,262,938,34,6);sh(x,330,942,36,6);});
+// the tools hang there until 12.52. then, with a small copper ring, there is a door instead
+const POP=12.52;
+function popDoor(c,t,CM){const u=cl((t-POP)/.34);if(u<=0||u>=1)return;const r=40+520*Math.pow(u,.8);cam(c,...CM);c.save();c.beginPath();c.arc(990,540,r,0,7);c.clip();H.back(c,t,{door:0});sunny(c);c.restore();cam(c,...CM);c.save();for(const [w,a,col]of[[26,.30,'255,170,80'],[9,.9,'255,226,160']]){c.strokeStyle=`rgba(${col},${(a*(1-sm(r,250,410))).toFixed(3)})`;c.lineWidth=w;c.beginPath();c.arc(990,540,r,0,7);c.stroke();}c.restore();}
+function knife(c,t){const rk=t<POP+.34;knifeBoy(c,t,[668,566,1.62],rk?{rack:true,over:()=>popDoor(c,t,[668,566,1.62])}:{door:0},{eyes:[[0,[.5,.9]],[9.6,[-.5,-.75]],[11.7,[.5,.9]],[12.62,[.95,-.25]],[13.35,[.75,-.05]]],head:1.5*Math.exp(-Math.pow((t-12.7)/.1,2))-3*sm(t,9.6,9.9)*(1-sm(t,11.5,11.8)),face:{brow:.35*sm(t,9.6,9.9)*(1-sm(t,11.5,11.8))}});}
 // ------------------------------------------------ 5. he eats. the door is behind him
 function eats(c,t){const CM=[820,640,2.5];room(c,t,CM,{door:0},x=>put(x,js,jamesP(t,{eyes:[[0,[.5,.9]],[14.5,[.8,-.1]]]}),{x:AT.x+142,y:AT.y+4,m:px(AT.y+4)}),x=>{x.save();x.translate(142,4);stool(x);x.restore();});}
 // ------------------------------------------------ 6, 8. one eye
@@ -52,5 +56,7 @@ function title(c,t){cam(c,640,620,2.6);H.back(c,t,{rack:true});H.table(c);c.setT
  w('Des & Mate',352,62,'#f0be6e',sm(t,26.5,26.8));w('THE BOY',520,150,'#f3ead6',sm(t,26.8,27.1));w('NOBODY ASKED',684,150,'#f3ead6',sm(t,27.3,27.6));}
 const black=c=>{c.setTransform(1,0,0,1,0,0);c.fillStyle='#000';c.fillRect(0,0,1920,1080);};
 const SH=[black,arm,bis,knife,eats,peek,all,peek,title];
-function frame(c,t){SH[shot(t)](c,t);if(t<5)words(c,t,.25,3.2,'Berkeley, England. May 1796',{side:'r'});if(t>3.3&&t<7.4){words(c,t,3.45,7.3,'James Phipps, eight',{size:58,y:1000});words(c,t,3.45,7.3,'Edward Jenner, doctor',{size:58,y:1000,side:'r'});}}
-module.exports={frame,END,wav:V.wav,CUT};if(require.main===module)S.run(module.exports);
+// time put in (ins in lips/talk.json): the biscuit changes hands, and that is seen
+const I1=12/24;
+function frame(c,u){const t=u<7.42-1e-6?u:u-I1;if(u>=7.42-1e-6&&t<7.42-1e-6)bis(c,t);else SH[shot(t)](c,t);if(u<5)words(c,u,.25,3.2,'Berkeley, England. May 1796',{side:'r'});if(u>3.3&&u<7.4){words(c,u,3.45,7.3,'James Phipps, eight',{size:58,y:1000});words(c,u,3.45,7.3,'Edward Jenner, doctor',{size:58,y:1000,side:'r'});}}
+module.exports={frame,END:END+I1,wav:V.wav,CUT:CUT.map(q=>q>7.5?q+I1:q)};if(require.main===module)S.run(module.exports);
