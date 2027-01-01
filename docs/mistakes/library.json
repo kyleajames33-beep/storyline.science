@@ -89,6 +89,28 @@
   "sure": "eye"
  },
  {
+  "g": "Hands and things",
+  "t": "Writing that turns backwards",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The signature on the form is mirrored in one shot.",
+  "why": "The boy was flipped to face the other way, and the paper in his hand was flipped with him.",
+  "do": "Anything with writing is flipped back. Badges, pockets and stripes get the same look.",
+  "by": "Claude, every time a drawing is flipped",
+  "sure": "eye"
+ },
+ {
+  "g": "Hands and things",
+  "t": "The thing in his hand flips in one picture",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The biscuit flips at 14.2 and at 18.2 seconds.",
+  "why": "Two drawings of the same biscuit, turned differently, were swapped.",
+  "do": "The thing turns slowly in the hand, and the drawings are swapped where they look the same.",
+  "by": "A program lists every swap of a drawing, and Claude looks at each one",
+  "sure": "program"
+ },
+ {
   "g": "People who move",
   "t": "Walking without steps",
   "p": [
@@ -171,6 +193,17 @@
   "do": "Everybody in the picture is doing something: swinging legs, eating, leaning in, fiddling with the form.",
   "by": "A program: no more than 19% still seconds, as in Episodes 1 and 2",
   "sure": "program"
+ },
+ {
+  "g": "People who move",
+  "t": "Legs that swing like a clock",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "His legs swing like a pendulum.",
+  "why": "Both legs moved the same amount, all the time.",
+  "do": "People kick, stop, and do something else. Nothing on a person repeats like a machine.",
+  "by": "ChatGPT, in the look check",
+  "sure": "chat"
  },
  {
   "g": "Places",
@@ -277,6 +310,28 @@
   "sure": "eye"
  },
  {
+  "g": "Places",
+  "t": "Gone when the camera moves",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
+  "said": "The copper door is missing from the second camera position.",
+  "why": "The door was painted into one drawing of the room and not into the other.",
+  "do": "Before a second camera position is built, list everything in the first one and tick it off.",
+  "by": "ChatGPT, both pictures of a place side by side",
+  "sure": "chat"
+ },
+ {
+  "g": "Places",
+  "t": "A hole at the edge of something that moves",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4 batch 1",
+  "said": "A black bar in the window when the sky moved.",
+  "why": "The sky moved further than it was painted.",
+  "do": "Everything that moves is painted wider than it ever travels.",
+  "by": "Claude, at the first and the last second of every shot",
+  "sure": "eye"
+ },
+ {
   "g": "Camera and cuts",
   "t": "Cuts too fast, one person at a time",
   "p": [],
@@ -332,6 +387,17 @@
   "do": "The camera stands still unless it follows somebody.",
   "by": "Claude, in the camera list of every shot",
   "sure": "eye"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "A black line along the edge",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4 batch 1",
+  "said": "Five black rows under the picture, for six seconds.",
+  "why": "The camera looked a little past the end of the drawing.",
+  "do": "The camera stays inside the picture.",
+  "by": "A program measures the edges of every film",
+  "sure": "program"
  },
  {
   "g": "Story and lines",
