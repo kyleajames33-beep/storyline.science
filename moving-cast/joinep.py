@@ -11,3 +11,5 @@ for i,a in enumerate(sys.argv[2:]):
     subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-map','0:v','-c','copy',f'{d}/{i}.mp4'],check=True);V.write(f'file {d}/{i}.mp4\n')
 V.close();y=np.vstack(A);p=np.abs(y).max(1);g=np.minimum(1,.84/np.maximum(p,1e-9));g=uniform_filter1d(minimum_filter1d(g,481),481);y*=g[:,None];sf.write(d+'/a.wav',y,48000)
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',d+'/v.txt','-i',d+'/a.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True);print('total',round(tot/24,2),'s',round(os.path.getsize(out)/1e6,1),'MB')
+
+import shutil;shutil.rmtree(d)   # its own pieces, 400 MB each time

@@ -6,7 +6,7 @@
 // o.lipk: 1.5 = small sounds close the mouth more, big ones stay big (Episode 4)
 const S=require('./stage');const {cl,mix,sm,sin,cos,blink}=S,T=S.trk;
 const M={marystand:855,maryfork:862,marysit:1085,marybust:1508,marywash:1326,maryhat:855,maryleave:883,maryforkhat:862,marypoint:870,marydress:855,marylaundry:838,moala:1075,moalasit:930,moalacouch:1030,moalacrouch:1055,moalalean:1000,moalafinger:1000,moalaturn:1060,moalahop:1095,desstand:833,destable:833,deskerb:833,desfit:833,descrouch:1000,jaystand:975,jayrest:1175,matestand:1142,matecrouch:1142,bev:1010,bevscone:880,kev:1050,jayboard:1000,jaylick:1030,jaytable:1025,jaycrouch:1280,jaycouch:990,jayphone:1230,james:1280,jamesstool:1280,jaypot:1130,jayclimb:1072,jayfold:1040,jenner:865,maid:832,soper:828};
-const at=(P,o)=>{const mu=o.mu||M[P.g?P.g.art:P.art]||M[P.name]||900,s=o.m/mu*(o.k||1),mid=o.mid??P.g.mid,sole=o.sole??P.g.sole,d=o.dir||1,f=q=>[o.x+(q[0]-mid)*s*d,o.y+(q[1]-sole)*s];return{T:f,s,inv:([x,y])=>[(x-o.x)/s/d+mid,(y-o.y)/s+sole]};};
+const at=(P,o)=>{const mu=o.mu||P.mu||M[P.g?P.g.art:P.art]||M[P.name]||900,s=o.m/mu*(o.k||1),mid=o.mid??P.g.mid,sole=o.sole??P.g.sole,d=o.dir||1,f=q=>[o.x+(q[0]-mid)*s*d,o.y+(q[1]-sole)*s];return{T:f,s,inv:([x,y])=>[(x-o.x)/s/d+mid,(y-o.y)/s+sole]};};
 function put(c,P,p,o){const a=at(P,o);if(global.HIDE&&global.HIDE.includes((P.g||P.cfg||{}).art))return a;P.draw(c,p,a.T,a.s);return a;}
 const add=(a,b)=>{for(const k in b){const v=b[k],w=a[k];if(typeof v==='number'&&typeof w==='number')a[k]=w+v;else if(v&&w&&typeof v==='object'&&!Array.isArray(v)&&!Array.isArray(w))add(w,v);else if(v!==undefined)a[k]=v;}return a;};
 // a row of blinks that never looks counted: n is a number for the person
