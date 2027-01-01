@@ -74,5 +74,5 @@ const PT=T(0,[[32.80,.46,1],[34.62,.5,0]]);
 function s10(c,t){const lk=sm(t,33.45,33.7)*(1-sm(t,34.75,35.0)),end=sm(t,35.9,36.15);shop(c,t,[945,452,2.62],{at:CX2,L:[],jd:-1,pat:33.27,woman:{to:'pat',u:PT(t),eyes:[[0,'jay'],[32.9,[.85,.6]],[33.5,'jay'],[35.6,[.8,-.25]],[36.1,'jay']],head:2.5*Math.exp(-Math.pow((t-31.98)/.16,2))+1.5,chest:2+1.2*PT(t),arm:{F:{x:0,y:22}},face:{smile:.55,brow:.15+.3*sm(t,35.55,35.75),worry:.15}},
  jay:{eyes:[[0,'woman'],[33.38,[.6,.95]],[34.78,[.95,-.05]],[36.0,[.6,.95]]],head:5*lk+2.5*end,chest:-.8*PT(t),x:2.5*Math.exp(-Math.pow((t-33.3)/.12,2)),face:{worry:.5-.2*lk,brow:.12+.12*lk,smile:-.05+.1*end}}});}
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,s10];
-function frame(c,t){SH[shot(t)](c,t);if(t>5.3&&t<8.7)words(c,t,5.4,8.4,'One year later');if(t>14.2&&t<16.92)words(c,t,14.3,16.92,'Jenner tried it on more children, and wrote a book.',{size:64});if(t>=16.92&&t<20)words(c,t,16.97,19.9,'London, 1802',{y:1040});}
+function frame(c,t){SH[shot(t)](c,t);if(t>5.3&&t<8.7)words(c,t,5.4,8.4,'One year later');if(t>13.4&&t<16.92)words(c,t,13.5,16.92,'Jenner tried it on more children, and wrote a book.',{size:64});if(t>=16.92&&t<20)words(c,t,16.97,19.9,'London, 1802',{y:1040});}
 module.exports={frame,END,wav:V.wav,CUT};if(require.main===module)S.run(module.exports);

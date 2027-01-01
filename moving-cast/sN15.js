@@ -3,9 +3,9 @@ const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),
 const Y=require('./places/yard4').yard(),{jayBandaid}=require('./people/jaybandaid'),{craigBandaid,doze}=require('./people/craigbandaid'),{mateStand}=require('./people/matestand'),{wr}=require('./wr'),{mateBranch}=require('./people/matebranch'),{moalaTea,moalaHold}=require('./people/moalatea'),{moalaDesk}=require('./people/moaladesk');
 const jb=jayBandaid(),cb=craigBandaid(),ms=mateStand(),mb=mateBranch(),mt=moalaTea(),mh=moalaHold(),md=moalaDesk();
 require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/patrick-hand-latin-400-normal.ttf','MATEHAND');
-const END=45.22,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
+const END=47.0,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
 //          1 the yard 2 eleven seconds 3 may I have one 4 not one 5 and if you could not 6 the rest of us 7 she goes back to him 8 the notebook 9 one of Craig's eyes 10 card 1 11 card 2
-const CUT=[0,1.62,6.98,12.45,16.60,21.85,24.52,26.60,29.70,31.22,38.22],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
+const CUT=[0,1.62,6.98,12.45,16.60,21.85,24.52,26.60,29.70,31.22,40.0],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 const m=y=>Y.size(y)/1.75,sh=(c,x,y,rx,ry=rx*.16,a=.34)=>S3.shade(c,x,y,rx,ry,a,'74,14,26'),sw=(t,i)=>2.8*sin(t*(.55+.05*i)+i*1.9);
 // who sits and stands where: Craig, Jayden and, on the lower step, Mate. Doctor Moala behind the table, Mate at its left end
 const CR={x:215,y:822,m:m(972)},JB={x:590,y:972,m:m(972)},M1={x:876,y:962,m:m(962)},MO={x:1427,y:866,m:m(866)},M2={x:MO.x-.88*MO.m,y:884,m:MO.m};
@@ -78,7 +78,7 @@ function s8(c,t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#c98050';c.fillRect(0,
 const EYE=T(1,[[30.02,.30,0,.95],[30.96,.13,1]]);
 function s9(c,t){yard(c,t,[330,738,3.05],{who:md,mp:X.p('moala',t,{pose:'desk'}),msh:M1,craig:{...doze(t),face:{lid:EYE(t),gaze:[mix(.1,.8,sm(t,30.34,30.46)),mix(.05,-.12,sm(t,30.34,30.46))],brow:.7*sm(t,30.0,30.25)*(1-sm(t,30.9,31.05))}},jay:{eyes:[[0,'mate']],head:-8},mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,[.6,.95]]],lv:{t}}),M1)});}
 // ------------------------------------------------ 10, 11. two cards
-const C1=31.22,C2=38.22,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was declared gone in 1980.',334,1,0],['A farmer called Benjamin Jesty tried cowpox',520,0,.25],['22 years before Jenner, on his wife and two',622,0,.25],['of his sons, with a stocking needle.',724,0,.25]],L2=[['Jenner wrote, \u201cI selected a healthy boy,',232,0,0],['about eight years old.\u201d',334,0,0],['He never said whether he asked him.',470,0,.2],['All the asking is ours,',656,1,.4],['and so is James saying no.',758,1,.4]];
+const C1=31.22,C2=40.0,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was declared gone in 1980.',334,1,0],['A farmer called Benjamin Jesty tried cowpox',520,0,.25],['22 years before Jenner, on his wife and two',622,0,.25],['of his sons, with a stocking needle.',724,0,.25]],L2=[['Jenner wrote, \u201cI selected a healthy boy,',232,0,0],['about eight years old.\u201d',334,0,0],['He never said whether he asked him.',470,0,.2],['All the asking is ours,',656,1,.4],['and so is James saying no.',758,1,.4]];
 const cards=(c,t)=>{const a=t<C2?C1:C2,b=t<C2?C2:END+.2;card(c,t,b,(t<C2?L1:L2).map(([s,y,bold,d])=>[a-.12+d,y+46,78,s,bold,b+.28]));};
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,cards,cards];
 function frame(c,t){SH[shot(t)](c,t);}
