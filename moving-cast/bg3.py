@@ -2,7 +2,7 @@
 a=Set('des-kitchen');  a.across(P,x0) floor boards go on behind something (colours of column x0);  a.down(P,y0) wall boards go on (colours of row y0);  a.paint(P,'#c');  a.ink(P,w);  a.clone(P,dx,dy)
 m=a.cut(rough outline, holes=[(x,y)]) one thing with its whole outline;  m=a.area(P) everything inside;  a.lay('table',m);  a.save('name',spots={...})"""
 import cv2,numpy as np,json,sys
-SRC='/home/claude/w/masters/ep3/sets/';OUT='/home/claude/w/kit/art/';Z=3840/1672;INK='#1a1512'
+SRC=__import__('os').environ.get('SD','/home/claude/w/masters/ep3/sets/');OUT='/home/claude/w/kit/art/';Z=3840/1672;INK='#1a1512'
 hx=lambda h:[int(h[i:i+2],16) for i in(5,3,1)]
 el=lambda r:cv2.getStructuringElement(2,(2*r+1,2*r+1))
 def spline(P,closed=False,n=12):

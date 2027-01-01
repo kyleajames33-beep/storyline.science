@@ -8,7 +8,7 @@ def pm2(sh,P):
     if isinstance(P,np.ndarray) and P.dtype==bool:return P
     return _pm0(sh,P)
 ft.pm=pm2
-D_='/home/claude/w/masters/ep3/people/'
+D_=(__import__('os').environ.get('MD') or '/home/claude/w/masters/ep3/people/')
 def fields(g,ext,th=56,ridge=26,rv=150):
     v=g.max(2).astype(np.float32);bv=cv2.GaussianBlur(v,(0,0),.7);bh=cv2.morphologyEx(bv,cv2.MORPH_BLACKHAT,el(5));ink=((bv<th)|((bh>ridge)&(bv<rv)))&~ext;rim=cv2.dilate(ext.astype(np.uint8),el(3))>0
     non=(~ink&~ext&~rim).astype(np.uint8);non=cv2.morphologyEx(non,cv2.MORPH_OPEN,np.ones((3,3),np.uint8));n,l,st,_=cv2.connectedComponentsWithStats(non,connectivity=4);return ink,n,l,st
