@@ -2,7 +2,7 @@
 QUESTION: Will James live through what Doctor Jenner puts in his arm, and will anybody ask him first?
 ANSWER: "No fever. No spots. You're well, James."
 
-First script made with `docs/SYSTEM.md`. From version 11: nothing said twice, people who dodge and mishear, a reason to go on at the end of every scene, and the wheelbarrow gone (nobody understood it). Lines with + have to be recorded (credits are back on 5 January). *Proposed, until Kyle says yes:* the London print shop and the ship are out and become Shorts.
+First script made with `docs/SYSTEM.md`. From version 11: nothing said twice, people who dodge and mishear, a reason to go on at the end of every scene, and the wheelbarrow gone (nobody understood it). Lines with + have to be recorded (credits are back on 5 January). The London print shop and the ship are out and become Shorts (Kyle, 2 Jan, "Yep").
 
 ## 1. A healthy boy
 WHERE: the hut | WHEN: May 1796, evening

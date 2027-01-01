@@ -1,6 +1,7 @@
 # reads gl_log's files: python3 glitch2.py OUT.json LOG.json...   every event inside a shot: swap (one drawing exchanged for another), jump (a part leaps), slide (a foot glides over the ground), pop (somebody appears or vanishes)
 import json,sys,numpy as np
 OFF=dict(zip(['sN%d'%k for k in range(1,17)],np.cumsum([0,717,714,889,916,1488,1175,939,854,1098,1323,907,672,1163,743,1193])))
+OFF['sP1']=0
 E=[]
 for f in sys.argv[2:]:
     for sc,d in json.load(open(f)).items():
