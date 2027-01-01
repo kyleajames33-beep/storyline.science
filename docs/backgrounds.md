@@ -1,10 +1,11 @@
 # How every background is drawn (from 1 Jan 2027, evening)
 Kyle, 1 Jan, 8:38 pm, on the garden of Episode 4: "did you see the background hahah it's terrible". The yardstick is Episodes 1 and 2. The old order ("flat colours, large simple shapes, no texture, even black outlines", `ep3/BRIEF-sets.md`, `ep4/BRIEF-places.md`) is out. *The look below is Proposed by Claude until Kyle says yes to the new garden.*
-- **Send with every order as the style:** `w/up/v8/style-street.jpg` and `style-yard.jpg` (Episode 2).
-- **Say:** thin, uneven dark ink lines; painted texture on every surface; stains, cracks, wear and age; many tones in every colour; muted, earthy colours; ONE clear low light with long soft shadows on the ground.
-- **Say what it must not be:** no flat bright green, no thick even outlines, no empty lawn, no round clouds, no lollipop trees.
+- **The first try (painted like the raw Episode 2 paintings) was wrong too:** Kyle, 9:20 pm: "Do these backgrounds fit the characters?" They don't: fine lines and soft texture next to people with bold lines. In Episodes 1 and 2 the paintings were turned into flat shapes with bold ink lines before they went into the film.
+- **Send with every order as the style: frames from the FINISHED Episodes 1 and 2,** never the raw paintings: `w/up/v8/film-a.jpg`, `film-b.jpg`, `film-c.jpg`. Result: `w/masters/ep4/sets2/garden-ink.png`.
+- **Say:** bold, slightly rough black ink outlines, as thick as the outlines of the people; flat areas with two or three tones; muted, dusty, earthy colours; a few big drawn marks of age (broken plaster, bare brick, cracks, stains) instead of fine texture; one clear light; long flat shadows with a crisp edge; "as if the same hand had drawn everything".
+- **Say what it must not be:** no bright green, no fine texture, no soft shading, no airbrush, no empty lawn, no round clouds, no lollipop trees.
 - **Something real and particular in every place** (Berkeley: the church tower and the castle behind the garden), and right for the month (May: blossom, no apples).
 - **Depth:** the camera never straight on like a stage; something dark and close in a front corner, the middle clear for people, something far away in haze.
 - **Two different camera heights for every place at least,** asked for in the same chat ("the SAME garden, the same evening, the same light, from a different camera position"). Check that the small things stay on the same side.
-- **The people get the light of the place:** darker and bluer on the side away from the sun, a thin edge of light on the side towards it, one long shadow each, all in the same direction (`moving-cast/t_v8garden.js`).
+- **The people get the light of the place:** a little toned to the light, no glowing edge, one long shadow each, all in the same direction (`moving-cast/t_v8ink.js`).
 - Then layers, so that people can walk behind things and leaves, smoke and clouds can move. Never one dead picture.
