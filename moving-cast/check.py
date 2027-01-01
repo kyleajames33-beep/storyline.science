@@ -6,9 +6,9 @@ The limits are the worse one of Episodes 1 and 2, with a little room. They are n
 import sys,os,re,json,subprocess,hashlib,numpy as np,cv2
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import look
-LIM=dict(loud=(0,.06),loudsec=(0,.06),empty=(0,.24),emptysec=(0,.06),dark=(.38,.66),chroma=(0,18.5),still=(0,.19),shot=(4.0,9),jump=(0,0))
+LIM=dict(loud=(0,.06),loudsec=(0,.06),empty=(0,.24),emptysec=(0,.06),dark=(.38,.66),chroma=(0,18.5),still=(0,.19),shot=(4.0,9),jump=(0,0),edge=(0,0))
 SAY=dict(loud='loud colour, share of the picture',loudsec='seconds in which a quarter of the picture is loud',empty='bare, undrawn areas',emptysec='seconds in which nearly half the picture is bare',
- dark='dark part of the picture (light and shade)',chroma='strength of colour',still='seconds in which almost nothing moves',shot='average length of a shot, seconds',jump='big one-frame jumps without a written reason')
+ edge='seconds with a black line along an edge of the picture',dark='dark part of the picture (light and shade)',chroma='strength of colour',still='seconds in which almost nothing moves',shot='average length of a shot, seconds',jump='big one-frame jumps without a written reason')
 def motion(f):
     W,H=320,180;p=subprocess.Popen(['ffmpeg','-v','error','-i',f,'-vf',f'fps=12,scale={W}:{H},format=gray','-f','rawvideo','-'],stdout=subprocess.PIPE);prev=None;mv=[];cut=[]
     while True:
@@ -26,6 +26,14 @@ def jumps(f,reasons):
     for p in P:F[p['frame']]=F.get(p['frame'],0)+p['size']/(960*540)
     t=[round(k/24,2) for k,v in sorted(F.items()) if v>.02 and min([abs(k/24-c) for c in C] or [9])>.13]
     return [x for x in t if not any(abs(x-float(r))<.1 for r in reasons)],len(F)
+def edges(f):
+    c=cv2.VideoCapture(f);n=0;i=0
+    while c.grab():
+        if i%24==12:
+            a=c.retrieve()[1].max(2).astype(float);a=np.stack([a[:,:].mean(1)[[0,1,-1,-2]],a.mean(1)[[14,14,-15,-15]],a.mean(0)[[0,1,-1,-2]],a.mean(0)[[14,14,-15,-15]]])
+            n+=bool(((a[0]<5)&(a[1]>25)).any() or ((a[2]<5)&(a[3]>25)).any())
+        i+=1
+    return n
 def verdict(V,extra=''):
     bad=0
     for k,v in V.items():
@@ -34,7 +42,7 @@ def verdict(V,extra=''):
     print('PASS' if not bad else 'FAIL (%d)'%bad,extra);return not bad
 def film(f,reasons=None):
     R=json.load(open(reasons)) if reasons else {};x=look.film(f);m=x.mean(0);st,sh=motion(f);j,n=jumps(f,R)
-    print(os.path.basename(f));V=dict(loud=m[0],loudsec=(x[:,0]>.25).mean(),empty=m[1],emptysec=(x[:,1]>.45).mean(),dark=m[3],chroma=m[4],still=st,shot=sh,jump=len(j))
+    print(os.path.basename(f));V=dict(loud=m[0],loudsec=(x[:,0]>.25).mean(),empty=m[1],emptysec=(x[:,1]>.45).mean(),dark=m[3],chroma=m[4],still=st,shot=sh,jump=len(j),edge=edges(f))
     ok=verdict(V);print('  big jumps at (s):',j,'| all one-frame jumps, to look through by eye:',n);return ok
 ONE=dict(loud=.08,empty=.40,chroma=20.7)      # one picture alone: what 95 of 100 pictures in Episodes 1 and 2 stay under
 def picture(f):

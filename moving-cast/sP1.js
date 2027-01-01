@@ -30,7 +30,7 @@ const {write}=P('matestand');
 // 1. that's yours, isn't it? mine's a needle. is it big?
 const PT=T(0,[[.75,.42,1],[2.55,.5,0]]),hump=(t,a,b,c,d)=>sm(t,a,b)*(1-sm(t,c,d));
 const shift=(t,A)=>{let x=0;for(const [a,v]of A)x=mix(x,v,sm(t,a,a+.7));return x;};
-function s1(c,t){const up=sm(t,5.35,5.9),lk=hump(t,1.7,2.15,3.9,4.35);place(c,t,W,[872,662,1.28,0],[
+function s1(c,t){const up=sm(t,5.35,5.9),lk=hump(t,1.7,2.15,3.9,4.35);place(c,t,W,[872,656,1.28,0],[
  des(t,{eyes:[[0,'jay'],[1.4,'james'],[3.25,'jay']],x:shift(t,[[.4,12],[3.4,-10]]),head:2*sm(t,1.4,1.7)-2*sm(t,3.2,3.5),face:{brow:.2+.2*sm(t,3.3,3.6),smile:.15,worry:.15}}),mate(t,{eyes:[[0,'jay'],[1.6,[-.3,.8]],[3.3,'jay']],head:3*hump(t,1.5,1.8,3.2,3.5),lv:{up:.25*hump(t,3.2,3.4,4.4,5)}}),
  jam(t,{to:'point',u:PT(t)*.999,leg:legs(t),eyes:[[0,'jay'],[.6,[.95,.1]],[1.7,'jay']],chest:2.2*hump(t,.6,1.0,2.5,2.9)+1.6*sm(t,4.5,4.9),head:-1+2*sm(t,4.7,4.9),face:{smile:.15,brow:.3*sm(t,.5,.8)+.2*sm(t,4.6,4.9)}}),
  jay(t,{to:'open',u:.55*up,x:shift(t,[[1.6,-14],[4.2,12]]),eyes:[[0,'james'],[1.75,[-.35,.85]],[2.95,'james'],[3.5,[-.35,.85]],[4.3,'james']],arm:{N:{u:-9*lk,f:-36*lk+5*sin(t*6)*lk,h:14*lk}},head:-1+5*hump(t,1.75,2.0,2.85,3.05)+4*hump(t,3.45,3.7,4.2,4.5),face:{worry:.3+.3*sm(t,3.0,3.3),smile:-.05,brow:.2*sm(t,3,3.2)}})]);}
