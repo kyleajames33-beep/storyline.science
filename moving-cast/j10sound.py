@@ -18,5 +18,5 @@ def S10b(m):
     for t1,f in((31.74,190),(32.44,175),(32.98,160)):m.thud(t1+.40,.035,f,.09)                   # three eggs, out of the picture
     m.music([('cb',36,42.28,2.2,.4)],-32,(43.86,44.26))
     m.bed(F1+'germs.mp3',-44,48.66,49.62,lp=1600);m.thud(48.97,.085,52,.24)       # it has to sit down
-    m.bed(Q+'garden1.wav',-45,49.62,None,fi=.1);x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(51.06+20/24,.13,84,.2)
+    m.bed(Q+'garden1.wav',-45,49.62,None,fi=.1);x,_=m.line('No.');m.music(arp(x+.6,(55,59,62,67,71,74),.36,.38),-30);m.thud(51.06+20/24,.32,78,.24);m.thud(51.07+20/24,.14,150,.09);m.thud(51.29+20/24,.06,230,.05);m.thud(51.48+20/24,.045,240,.05)   # he sits down next to it; the stool rocks twice
 run('S10',S10b,ins=[(50.74,20/24)])

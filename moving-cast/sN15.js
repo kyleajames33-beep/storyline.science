@@ -6,7 +6,7 @@ require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/patrick-
 // I0, I1, I2: time put in after the cut of 1 January (ins in lips/talk.json): after 12.45 she gives the branch back and fetches her mug; after 24.52 Mate comes back to the step. the shots and everything in them run on the old times, frame() turns them into the new ones
 const I0=12/24,A0=6.98,   // she shuts the notebook: all of it belongs to the picture before the cut
  I1=17/24,I2=12/24,A1=12.45,A2=24.52,K1=5/24,K2=4/24;   // K: how much of it still belongs to the picture before the cut
-const END=47.0,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
+const END=48.0,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
 //          1 the yard 2 eleven seconds 3 may I have one 4 not one 5 and if you could not 6 the rest of us 7 she goes back to him 8 the notebook 9 one of Craig's eyes 10 card 1 11 card 2
 const CUT=[0,1.62,6.98,12.45,16.60,21.85,24.52,26.60,29.70,31.22,40.0],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 const m=y=>Y.size(y)/1.75,sh=(c,x,y,rx,ry=rx*.16,a=.34)=>S3.shade(c,x,y,rx,ry,a,'74,14,26'),sw=(t,i)=>2.8*sin(t*(.55+.05*i)+i*1.9);
@@ -118,7 +118,7 @@ function s8(c,t){c.setTransform(1,0,0,1,0,0);c.fillStyle='#c98050';c.fillRect(0,
 const EYE=T(1,[[30.02,.30,0,.95],[30.96,.13,1]]);
 function s9(c,t){yard(c,t,[330,738,3.05],{who:md,mp:X.p('moala',t,{pose:'desk'}),msh:M1,craig:{...doze(t),face:{lid:EYE(t),gaze:[mix(.1,.8,sm(t,30.34,30.46)),mix(.05,-.12,sm(t,30.34,30.46))],brow:.7*sm(t,30.0,30.25)*(1-sm(t,30.9,31.05))}},jay:{eyes:[[0,'mate']],head:-8},mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,[.6,.95]]],lv:{t}}),M1)});}
 // ------------------------------------------------ 10, 11. two cards
-const C1=31.22,C2=40.0,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was declared gone in 1980.',334,1,0],['A farmer called Benjamin Jesty tried cowpox',520,0,.25],['22 years before Jenner, on his wife and two',622,0,.25],['of his sons, with a stocking needle.',724,0,.25]],L2=[['Jenner wrote, \u201cI selected a healthy boy,',232,0,0],['about eight years old.\u201d',334,0,0],['He never said whether he asked him.',470,0,.2],['All the asking is ours,',656,1,.4],['and so is James saying no.',758,1,.4]];
+const C1=31.22,C2=40.0,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was declared gone in 1980.',334,1,0],['A farmer called Benjamin Jesty tried cowpox',520,0,.25],['22 years before Jenner, on his wife and two',622,0,.25],['of his sons, with a stocking needle.',724,0,.25]],L2=[['Jenner wrote, \u201cI selected a healthy boy,',232,0,0],['about eight years old.\u201d',334,0,0],['He never said whether he asked him.',470,0,.2],['We imagined Jenner asking,',656,1,.4],['and James saying no.',758,1,.4]];
 const cards=(c,t)=>{const a=t<C2?C1:C2,b=t<C2?C2:END+.2;card(c,t,b,(t<C2?L1:L2).map(([s,y,bold,d])=>[a-.12+d,y+46,78,s,bold,b+.28]));};
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,cards,cards];
 const I=I1+I2,N1=A1+K1,N2=A2+I1+K2;

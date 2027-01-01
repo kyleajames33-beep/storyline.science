@@ -6,5 +6,5 @@ def S16b(m):
     A(F1+'clank.mp3',0,.10,1.01,-38,.003,.06,hp=1800)               # the switch of the torch
     A(Q+'chew.mp3',6.3,9.7,2.75,-40,.15,.25)                        # she goes on
     A(Q+'chew.mp3',5.0,5.6,7.85,-36,.08,.15)
-    moo(m,8.72,-29,.1)
-run('S16',S16b)
+    m.add(Q+'moo.mp3',.35,1.98,8.72,-29,.04,.25,pan=.1)
+run('S16',S16b,end=10.42)

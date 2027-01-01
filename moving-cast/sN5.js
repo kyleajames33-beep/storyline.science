@@ -3,13 +3,14 @@ const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),
 const H=require('./places/hut').hut(),PF=require('./places/field'),FW=PF.wide('morning'),FC=PF.close(),LA=PF.lane();
 const {jamesStool}=require('./people/jamesstool'),{jayRest}=require('./people/jayrest'),{jayForm}=require('./people/jayform'),{jenner2}=require('./people/jenner2'),{sarah}=require('./people/sarah'),{desJumper}=require('./people/desjumper'),{mateStand}=require('./people/matestand'),{desMilk,milking,fit}=require('./people/milk2'),{blossom}=require('./people/blossom'),{mother,walkTo}=require('./people/mother'),{marketMan,stride}=require('./people/marketman'),{marketBack,walkBack}=require('./people/marketback');
 const js=jamesStool(),jay=jayRest(),jf=jayForm(),je=jenner2(),sa=sarah(),dj=desJumper(),ms=mateStand(),dm=desMilk(),bl=blossom(),mu=mother(),mm=marketMan(),bm=marketBack('man'),bw=marketBack('woman');
+const jp5=require('./people/jaypot').jayPot(),POT5={x:1172,y:928},pot5=c=>{const m=px(906),k=m/1130,a=E.at(jp5,{...POT5,m});jp5.potAlone(c,a.T,a.s);};
 const END=62.01,X=E.cast('J5',{jenner:je,jay,james:js,des:dj,mate:ms,sarah:sa},{lipk:1.45,gz:{
  jenner:{jay:[.95,.15],james:[.95,.5],sarah:[-.9,.2],rest:[.9,.1]},jay:{jenner:[.95,-.2],sarah:[.95,-.05],mate:[.5,.2],james:[-.9,.4],des:[.9,0],rest:[.9,0]},james:{jay:[.9,-.55],jenner:[.95,-.15],mate:[.9,-.2],des:[.95,-.25],sarah:[.95,-.1],rest:[.8,-.1]},
  des:{james:[.95,.35],jay:[.95,.1],mate:[.9,0],rest:[.9,.1]},mate:{james:[-.6,.5],des:[.9,0],jay:[-.4,.1],sarah:[.9,.1],rest:[.9,.1]},sarah:{jenner:[.9,-.1],jay:[.95,.1],des:[.9,.55],mate:[.9,.05],rest:[.8,.1]}}}),V=X.V;
 //          1 in the door 2 he hasn't signed 3 the form 4 that tree 5 she's visiting 6 show them 7 cowpox 8 Blossom 9 sore for a week 10 the lane, and who goes by 11 at the gate 12 my aunt 13 every farm 14 how do you know 15 in seven weeks 16 the milk stops
 const CUT=[0,3.50,7.46,10.16,13.44,16.40,19.60,22.42,27.60,31.58,33.34,34.84,39.42,44.62,50.94,56.42,60.44],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
-// the form hangs from his near hand until he holds it up
-let SHEET=false;{const f0=jay.part;jay.part=function(n,W){if(SHEET&&n==='armN'){const a=(4+3*sin(SHEET*1.7))*Math.PI/180,P=(u,v)=>{const x=u-116,y=v+4*sin(u*.02+SHEET*2.1);return W(322+x*Math.cos(a)-y*Math.sin(a),1172+x*Math.sin(a)+y*Math.cos(a));},I=(x,y)=>[x,y],q=[P(0,8),P(118,-4),P(240,6),P(250,160),P(240,318),P(120,326),P(6,316),P(-6,160)];this.poly(q,I,'#f3ebdc');this.poly([P(82,0),P(160,0),P(164,108),P(84,110)],I,'#e6dac6');this.poly([P(164,110),P(246,106),P(243,214),P(168,216)],I,'#e9decb');for(const L of[[P(82,2),P(84,322)],[P(162,2),P(166,322)],[P(-2,110),P(248,106)],[P(-4,216),P(246,214)]])this.line(L,I,5,'#c9b99f');this.line(q.concat([q[0]]),I,8,'#1a1512');}return f0.call(this,n,W);};}
+// the form hangs from his far hand (the one that holds it in scene 4) until he holds it up, and again after he has drawn his line
+let SHEET=false;{const f0=jay.part;jay.part=function(n,W){if(SHEET&&n==='armF'){const a=(4+3*sin(SHEET*1.7))*Math.PI/180,P=(u,v)=>{const x=u-116,y=v+4*sin(u*.02+SHEET*2.1);return W(800+x*Math.cos(a)-y*Math.sin(a),1170+x*Math.sin(a)+y*Math.cos(a));},I=(x,y)=>[x,y],q=[P(0,8),P(118,-4),P(240,6),P(250,160),P(240,318),P(120,326),P(6,316),P(-6,160)];this.poly(q,I,'#f3ebdc');this.poly([P(82,0),P(160,0),P(164,108),P(84,110)],I,'#e6dac6');this.poly([P(164,110),P(246,106),P(243,214),P(168,216)],I,'#e9decb');for(const L of[[P(82,2),P(84,322)],[P(162,2),P(166,322)],[P(-2,110),P(248,106)],[P(-4,216),P(246,214)]])this.line(L,I,5,'#c9b99f');this.line(q.concat([q[0]]),I,8,'#1a1512');}return f0.call(this,n,W);};}
 // the marks the smallpox left: they have to be seen
 const scars=(Q,r=7)=>(S_,W)=>{for(const [x,y,k=1]of Q){const e=(f,g)=>Array.from({length:12},(_,i)=>{const u=i/12*2*Math.PI;return[x+f*r*k*cos(u),y+g+f*r*k*.86*sin(u)];});S_.poly(e(1,0),W,'#b9714d');S_.poly(e(.66,1.8),W,'#e7a380');}};
 mm.g.heads.front.after=scars([[474,212],[496,226,.8],[472,240,.9],[508,214,.7],[568,214,.9],[561,232,.7],[506,132,.9],[532,124],[552,138,.7],[486,118,.7],[522,292,.9],[498,284,.7],[546,290,.7]]);
@@ -19,7 +20,7 @@ const px=y=>H.size(y)/1.75,SUN=[[[1920,300,'rgba(255,236,170,.16)'],[300,700,'rg
 const JS={x:482,y:950},JY={x:800,y:962},JE={x:1392,y:962},SA={x:1636,y:946},DE={x:1196,y:936};
 function room(c,t,CM,o,draw){cam(c,...CM);H.back(c,t,o);S3.poly(c,[[1424,866],[1700,866],[1330,1080],[860,1080]],'rgba(255,226,150,.28)');
  hsh(c,420,950,26,5);hsh(c,562,950,26,5);hsh(c,500,938,24,4,.26);hsh(c,JX(t)-22,JY.y-1,42,7);hsh(c,JX(t)+34,JY.y-12,38,6);hsh(c,JE.x+16,JE.y-1,42,7);hsh(c,JE.x-36,JE.y-10,40,6);hsh(c,SA.x,SA.y-3,66,10);if(o.des){hsh(c,DE.x-54,DE.y-6,44,7);hsh(c,DE.x+34,DE.y-1,38,7);}
- lit(c,SUN,x=>{cam(x,...CM);draw(x);});cam(c,...CM);H.table(c);H.front(c,t);}
+ hsh(c,POT5.x+58,POT5.y-38,84,9,.42);lit(c,SUN,x=>{cam(x,...CM);pot5(x);draw(x);});cam(c,...CM);H.table(c);H.front(c,t);}
 const sw=(t,i)=>3.2*sin(t*(.55+.05*i)+i*1.9);
 const jamesH=(x,t,o={})=>put(x,js,X.p('james',t,{pose:'lap',look:'up',leg:{N:4*sin(t*2.15),F:-3.4*sin(t*2.15+.5)},...o}),{...JS,m:px(JS.y)});
 const JX=t=>t<10?JY.x:694;
@@ -43,10 +44,10 @@ function desH(x,t,o={}){const l=Math.exp(-Math.max(0,t-10.16)*7)*Math.cos(Math.m
 const mateIn=(t,CM,o={})=>q=>{const k=sm(t,10.3,10.8);lit(q,SUN,x=>{cam(x,...CM);put(x,ms,X.p('mate',t,{pose:'point',lines:3,...o}),{x:mix(880,948,k),y:852,m:px(862)*.97});});};
 function s4(c,t){const CM=[966,560,1.10];room(c,t,CM,{door:DR(t),behind:'shed',des:true,out:mateIn(t,CM,{eyes:[[0,[.9,.1]],[11.0,[-.5,.3]],[12.9,[.5,.6]]],lv:{up:.3*sm(t,10.6,10.9)}})},x=>{sarH(x,t,{eyes:[[0,[.9,0]]],head:-2*sm(t,10.5,10.8),face:{brow:.7,smile:.1}});
  jenH(x,t,{eyes:[[0,[.95,-.1]]],chest:-2.5*sm(t,10.45,10.8),head:-2,face:{brow:.8,smile:-.05}});desH(x,t,{eyes:[[0,'jay'],[11.5,'james']],face:{smile:.35,brow:.2}});
- jayH(x,t,{eyes:[[0,'des'],[12.2,[.9,.1]]],face:{worry:.5,smile:.1*sm(t,10.5,10.8),brow:.3}});
+ SHEET=t+.01;jayH(x,t,{eyes:[[0,'des'],[12.2,[.9,.1]]],face:{worry:.5,smile:.1*sm(t,10.5,10.8),brow:.3}});SHEET=false;
  const q=chewJ(t,10.16,10.95);jamesH(x,t,{...q,eyes:[[0,'jenner'],[10.7,'mate']],head:q.head-2*sm(t,10.7,10.9),face:{...q.face,brow:.8*sm(t,10.75,10.95),smile:.05}});});}
 function s5(c,t){const CM=[806,508,1.56];room(c,t,CM,{door:1,behind:'shed',des:true,out:mateIn(t,CM,{eyes:[[0,[.9,.1]],[14.1,[-.7,.5]],[15.4,[-.7,.45]]],head:-3*Math.sin(cl((t-14.5)/.5)*Math.PI),lv:{bloom:.7*sm(t,14.2,14.7)}})},x=>{jenH(x,t,{eyes:[[0,[.95,-.1]],[14.5,[.9,.1]]],face:{brow:.8,smile:.1}});
- desH(x,t,{eyes:[[0,'james'],[14.5,'mate'],[15.1,'james']],head:1+2*Math.sin(cl((t-13.6)/.5)*Math.PI),face:{smile:.45,brow:.3}});jayH(x,t,{eyes:[[0,'des'],[14.3,[.9,.0]],[15.6,'james']],face:{worry:.3,smile:.15}});
+ desH(x,t,{eyes:[[0,'james'],[14.5,'mate'],[15.1,'james']],head:1+2*Math.sin(cl((t-13.6)/.5)*Math.PI),face:{smile:.45,brow:.3}});SHEET=t+.01;jayH(x,t,{eyes:[[0,'des'],[14.3,[.9,.0]],[15.6,'james']],face:{worry:.3,smile:.15}});SHEET=false;
  const q=chewJ(t,15.55,16.4);jamesH(x,t,{...q,eyes:[[0,'des'],[14.3,'mate'],[15.55,[.7,.5]]],head:q.head-1+3*Math.sin(cl((t-15.2)/.5)*Math.PI),face:{...q.face,brow:.45*(1-sm(t,15.3,15.6)),smile:.35*sm(t,15.2,15.5)}});});}
 const SH_=T(0,[[18.5,.62,1,.85]]);
 function s6(c,t){room(c,t,[1360,486,1.72],{door:1,behind:'shed',des:true,out:mateIn(t,[1360,486,1.72],{eyes:[[0,[.9,0]],[19.0,[.95,-.05]]],lv:{t}})},x=>{sarH(x,t,{to:'hand',u:SH_(t)*.999,eyes:[[0,[.9,.05]],[16.75,'jenner'],[18.5,[.5,.8]],[19.1,'jay']],head:-1+3*sm(t,18.5,18.8)*(1-sm(t,19.05,19.3)),face:{smile:.2}});

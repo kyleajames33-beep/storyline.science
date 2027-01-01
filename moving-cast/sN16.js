@@ -2,7 +2,7 @@
 const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),S3=require('./set3'),{lit}=require('./light');
 const PV=require('./places/yard4').veggie(),{blossomLettuce,alive,chew}=require('./people/blossom'),{desPyjama}=require('./people/despyjama'),{mateBranch}=require('./people/matebranch'),{ears}=require('./people/ears');
 const bl=blossomLettuce(),dp=desPyjama(),mb=mateBranch(),er=ears();
-const END=10.01,X=E.cast('J16',{des:dp,mate:mb},{lipk:1.45,gz:{des:{mate:[-.9,.15],cow:[1,-.15],rest:[1,-.15]},mate:{des:[.95,.2],cow:[1,-.1],rest:[1,-.1]}}}),V=X.V;
+const END=10.42,X=E.cast('J16',{des:dp,mate:mb},{lipk:1.45,gz:{des:{mate:[-.9,.15],cow:[1,-.15],rest:[1,-.15]},mate:{des:[.95,.2],cow:[1,-.1],rest:[1,-.1]}}}),V=X.V;
 //          1 in the dark, and then a torch 2 she followed me 3 she looks at them 4 his hands over her ears
 const CUT=[0,2.00,6.96,8.46],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
 const m=y=>PV.size(y)/1.75,sh=(c,x,y,rx,ry=rx*.16,a=.40)=>S3.shade(c,x,y,rx,ry,a,'6,4,26');

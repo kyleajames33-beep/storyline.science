@@ -1,7 +1,7 @@
 // Episode 4, scene 4: Any allergies? The garden hut, 14 May 1796. James on his stool, the copper door, Jayden and his form
 const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),S3=require('./set3'),{lit}=require('./light');
 const H=require('./places/hut').hut(),{jamesStool}=require('./people/jamesstool'),{jayPot}=require('./people/jaypot'),{jayRest}=require('./people/jayrest'),{jenner:mkJ}=require('./people/jenner');
-const js=jamesStool(),jp=jayPot(),jay=jayRest(),je=mkJ();
+const F4=require('./form4'),js=jamesStool(),jp=jayPot(),jay=jayRest(),je=mkJ();
 const END=38.17,X=E.cast('J4',{james:js,jay:jay,jenner:je},{lipk:1.45,gz:{james:{jay:[.9,-.55],jenner:[.95,-.1],rest:[.7,-.1]},jay:{james:[.75,.55],rest:[.7,.3]},jenner:{rest:[.8,.05]}}}),V=X.V;
 const px=y=>H.size(y)/1.75;
 // Kyle, 1 Jan: "Bit jumpy, also arm problem". So: one drawing of Jayden from behind the door to the flowerpot, no cut to nearly the same picture, and the pot stands there from the start
@@ -94,12 +94,12 @@ const WORD=[['T',0],['U',1.28],['R',2.5],['N',3.66],['I',4.86],['P',5.5],['S',6.
 function strokes(){const o=[];WORD.forEach(([l,x],i)=>LT[l].forEach(q=>o.push(q.map(([a,b])=>[452+(x+a)*146+7*b,486+b*206+(i%2?9:-7)+a*5-x*8]))));return o;}
 const ST_=strokes(),LEN=q=>q.slice(1).reduce((m,p,i)=>m+Math.hypot(p[0]-q[i][0],p[1]-q[i][1]),0),PIC=ST_.length-1;
 function note(c,t,blank){c.setTransform(1,0,0,1,0,0);c.fillStyle='#5f3b2c';c.fillRect(0,0,1920,1080);S3.poly(c,[[0,760],[1920,700],[1920,1080],[0,1080]],'#4d3026');
- c.translate(128,0);
+ c.translate(51,-100);c.scale(1.08,1.08);   // the top edge is out of the picture: his mum's name stands up there (scene 5 shows it)
  S3.poly(c,[[186,70],[1712,24],[1768,1100],[140,1100]],'rgba(40,16,12,.35)');const P=[[200,40],[620,20],[1100,30],[1700,2],[1730,540],[1748,1100],[150,1100],[176,560]];S3.poly(c,P,'#f3ebdc','#1a1512',9);S3.poly(c,[[1100,32],[1694,8],[1722,416],[1106,430]],'#e6dac6');S3.poly(c,[[184,430],[660,428],[664,800],[166,806]],'#e9decb');
  c.lineCap=c.lineJoin='round';const L=(Q,w,col)=>{c.strokeStyle=col;c.lineWidth=w;c.beginPath();Q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.stroke();};
- for(const y of[170,300,430,560,700,830,960])L([[202-(y/24),y+6],[900,y-2],[1704+y/24,y-14]],3,'#a9c4dc');for(const x of[660,1104])L([[x,26],[x+4,540],[x-3,1090]],4,'#c9b99f');for(const y of[428,802])L([[184-(y-400)/18,y+2],[900,y-5],[1722+(y-400)/30,y-10]],4,'#c9b99f');
+ for(const x of[660,1104])L([[x,26],[x+4,540],[x-3,1090]],4,'#c9b99f');for(const y of[428,802])L([[184-(y-400)/18,y+2],[900,y-5],[1722+(y-400)/30,y-10]],4,'#c9b99f');
  c.save();c.translate(330,330);c.rotate(-.018);c.fillStyle='#4a4a52';c.font='bold 74px "DejaVu Sans"';c.fillText('Any allergies?',0,0);c.restore();L([[410,724],[1500,694]],4,'#8b8378');
- const HAND=(x,y,k=2.3)=>{jp.set(c,p=>p,k);const W=(a,b)=>[x+(a-262)*k,y+(b-718)*k];jp.p={};jp.part('armF',W);jp.pencil(W);};
+ const HAND=(x,y)=>F4.hand(c,x,y,{k:2.9});
  if(blank){const tp=Math.max(0,sin((t-21.9)*7.4))*(1-sm(t,23.0,23.2));HAND(1512+5*sin(t*1.7),632-26*tp+3*sin(t*2.3));return;}
  // only the last letter is still to come, then his hand goes and we can read it
  const u=cl((t-27.64)/.36),D=ST_.slice(PIC),tot=D.reduce((m,q)=>m+LEN(q),0),go=u*tot;let left=go,tip=D[0][0],up=0;ST_.slice(0,PIC).forEach(q=>L(q,20,INK2));
