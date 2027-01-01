@@ -1,0 +1,587 @@
+[
+[
+1,
+4.71,
+"wrist | armF armN darmN dfinF"
+],
+[
+2,
+9.71,
+"jennerknife | armF armN"
+],
+[
+3,
+14.96,
+"jamesstool | armE armF"
+],
+[
+4,
+15.79,
+"jamesstool | armF armN"
+],
+[
+5,
+25.62,
+"jayrest | armF armN"
+],
+[
+6,
+31.83,
+"kid4 | armF armN"
+],
+[
+7,
+34.71,
+"kid1 | armF armN"
+],
+[
+8,
+40.79,
+"kid3 | armF armN"
+],
+[
+9,
+45.12,
+"kid2 | armF armN"
+],
+[
+10,
+48.96,
+"moaladesk | armN"
+],
+[
+11,
+49.88,
+"kid6 | armF armN"
+],
+[
+12,
+51.46,
+"jayrest | armN stopF"
+],
+[
+13,
+52.79,
+"tilly | armF armN"
+],
+[
+14,
+53.33,
+"tilly | armN handF"
+],
+[
+15,
+57.83,
+"moaladesk | armF armN"
+],
+[
+16,
+57.88,
+"kid5 | armF armN"
+],
+[
+17,
+60.29,
+"jayrun | armFB armNB foreN"
+],
+[
+18,
+60.42,
+"jayrun | armFB armNB foreF foreN"
+],
+[
+19,
+60.58,
+"jayrun | armFA armNA foreF"
+],
+[
+20,
+64.62,
+"moalapuff | armF armN"
+],
+[
+21,
+76.0,
+"moalaturn | armF armN"
+],
+[
+22,
+77.75,
+"matecan | armF armN foreN"
+],
+[
+23,
+78.08,
+"desoil | armF armN"
+],
+[
+24,
+86.42,
+"moala | armF armN"
+],
+[
+25,
+86.5,
+"moala | armN openF"
+],
+[
+26,
+87.92,
+"moala | openF"
+],
+[
+27,
+97.54,
+"jenner | armF armN"
+],
+[
+28,
+97.58,
+"jenner | armC armN handC"
+],
+[
+29,
+111.21,
+"jamesstool | armN armP"
+],
+[
+30,
+118.12,
+"jayfold | armF armN"
+],
+[
+31,
+129.33,
+"jaypot | armF armN"
+],
+[
+32,
+132.04,
+"jamesstool | armF armT"
+],
+[
+33,
+139.54,
+"jayform | armF armN"
+],
+[
+34,
+143.71,
+"jaypot | armF"
+],
+[
+35,
+151.67,
+"desjumper | armN handF"
+],
+[
+36,
+166.0,
+"sarah | armF armN"
+],
+[
+37,
+168.54,
+"mother | foreF foreN"
+],
+[
+38,
+169.04,
+"marketman | armF armN"
+],
+[
+39,
+169.38,
+"mother | armN2 foreF"
+],
+[
+40,
+169.5,
+"mother | armF2 armN2"
+],
+[
+41,
+189.75,
+"jenner2 | armN armT"
+],
+[
+42,
+196.0,
+"milk2 | armF armN"
+],
+[
+43,
+197.12,
+"jayrun | foreN"
+],
+[
+44,
+197.5,
+"jayrun | foreF"
+],
+[
+45,
+197.67,
+"jayrun | foreF foreN"
+],
+[
+46,
+198.08,
+"jaycarry | jarmF jarmN yarmF yarmN"
+],
+[
+47,
+208.5,
+"jennersleeve | armU handF"
+],
+[
+48,
+219.79,
+"jayrest | armN openF"
+],
+[
+49,
+236.17,
+"desstand | armN palmF"
+],
+[
+50,
+240.33,
+"jennersleeve | armD armX"
+],
+[
+51,
+248.21,
+"jamesbarrow | armN armP"
+],
+[
+52,
+255.58,
+"jaypinch | armF armN"
+],
+[
+53,
+260.67,
+"jamesbarrow | armF armN"
+],
+[
+54,
+270.5,
+"matestand | pointF pointFh pointN"
+],
+[
+55,
+273.83,
+"jamesbarrow | armH armN"
+],
+[
+56,
+274.88,
+"despail | armF armN"
+],
+[
+57,
+276.96,
+"jamesdraw | armN"
+],
+[
+58,
+279.75,
+"deswash | armF armFs armN armNs"
+],
+[
+59,
+293.71,
+"jamesbed | arms"
+],
+[
+60,
+295.25,
+"jaypot | openF openN"
+],
+[
+61,
+346.29,
+"jamestree | armLB armRB"
+],
+[
+62,
+354.62,
+"jennerask | armN"
+],
+[
+63,
+356.5,
+"jamestree | armLA armRA"
+],
+[
+64,
+360.54,
+"james | armF armN"
+],
+[
+65,
+362.38,
+"shake | armF armN darmN dhandF"
+],
+[
+66,
+366.21,
+"cut3 | darmN dhandF dhandN jarmL jarmR yarmF yarmN yfing"
+],
+[
+67,
+370.67,
+"jennerdoor | armF armN handN"
+],
+[
+68,
+379.54,
+"jayslide | armF armN"
+],
+[
+69,
+392.79,
+"jaystepchin | armF armN"
+],
+[
+70,
+400.29,
+"matestepsit | armF armN"
+],
+[
+71,
+401.29,
+"jennerstep | handF handN"
+],
+[
+72,
+407.33,
+"jayrun | armFB armNB foreF"
+],
+[
+73,
+408.58,
+"kneel | armN"
+],
+[
+74,
+413.0,
+"jaybent | armF armN"
+],
+[
+75,
+416.04,
+"kneel | armF armN darmN dhandF dhandN"
+],
+[
+76,
+418.0,
+"jenner2 | armF armN"
+],
+[
+77,
+418.67,
+"jennerfall | armF armN"
+],
+[
+78,
+418.83,
+"jamessitpoint | armF armN"
+],
+[
+79,
+419.75,
+"jaylaugh | armF armN"
+],
+[
+80,
+421.54,
+"desdoor | armF armN"
+],
+[
+81,
+435.21,
+"jennerletter | armN fingF fingN handF"
+],
+[
+82,
+438.92,
+"woman1802 | armN armP armU"
+],
+[
+83,
+441.75,
+"desownhand | armN hangF"
+],
+[
+84,
+441.79,
+"desownhand | armF armN"
+],
+[
+85,
+447.71,
+"desstand | armN hangF"
+],
+[
+86,
+447.75,
+"desstand | armN"
+],
+[
+87,
+451.58,
+"desforehead | armF armN"
+],
+[
+88,
+455.38,
+"woman1802 | armN armR armU"
+],
+[
+89,
+457.17,
+"woman1802 | armN armT armU"
+],
+[
+90,
+460.92,
+"hammock | arm"
+],
+[
+91,
+463.62,
+"isabel | armF armN"
+],
+[
+92,
+464.5,
+"hammock2 | hands"
+],
+[
+93,
+466.67,
+"matestand | armHangF armN"
+],
+[
+94,
+469.92,
+"boys4 | aarmF aarmN barmF barmN carmF carmN darmF darmN"
+],
+[
+95,
+471.54,
+"dochands | handA handB"
+],
+[
+96,
+475.0,
+"twohands | jhand"
+],
+[
+97,
+478.38,
+"jayboy | barmF barmN jarmF jarmN jfing"
+],
+[
+98,
+479.88,
+"twohands | bhand jhand"
+],
+[
+99,
+490.33,
+"james30tie | armF armN"
+],
+[
+100,
+503.08,
+"james30 | armF armO"
+],
+[
+101,
+515.79,
+"james30 | armF armN"
+],
+[
+102,
+523.88,
+"james30tie | armF"
+],
+[
+103,
+524.79,
+"littlegirl | armF armN"
+],
+[
+104,
+530.08,
+"jaywall | armF armN"
+],
+[
+105,
+532.75,
+"james30sit | armF armN"
+],
+[
+106,
+536.62,
+"tilly | armB armF"
+],
+[
+107,
+544.88,
+"jaysleeve | armF armN"
+],
+[
+108,
+550.71,
+"moalastand | armN"
+],
+[
+109,
+557.71,
+"jaysign | armF armN"
+],
+[
+110,
+560.92,
+"jab3 | jarmF jarmN jfing marmF marmN tarmF tarmN"
+],
+[
+111,
+577.38,
+"moalahold | holdF holdN"
+],
+[
+112,
+578.17,
+"matebranch | armF armN"
+],
+[
+113,
+592.79,
+"matebranch | armN hangF"
+],
+[
+114,
+596.17,
+"matestand | pointN"
+],
+[
+115,
+598.17,
+"jaybandaid | armF armN"
+],
+[
+116,
+618.46,
+"despyjama | armN fingU"
+],
+[
+117,
+624.92,
+"ears | foreN handF handN"
+]
+]

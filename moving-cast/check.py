@@ -1,0 +1,47 @@
+"""THE GATE. One command, and it says PASS or FAIL against Episodes 1 and 2.
+  python3 check.py film FILM.mp4 [REASONS.json]     the finished film (or a finished piece of it)
+  python3 check.py picture PICTURE...               one background or still
+  python3 check.py script SCRIPT.md                 how the story is built (needs the scene heads, see docs/SYSTEM.md)
+The limits are the worse one of Episodes 1 and 2, with a little room. They are never moved to let a film through."""
+import sys,os,re,json,subprocess,hashlib,numpy as np,cv2
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import look
+LIM=dict(loud=(0,.06),loudsec=(0,.06),empty=(0,.24),emptysec=(0,.06),dark=(.38,.66),chroma=(0,18.5),still=(0,.19),shot=(4.0,9),jump=(0,0))
+SAY=dict(loud='loud colour, share of the picture',loudsec='seconds in which a quarter of the picture is loud',empty='bare, undrawn areas',emptysec='seconds in which nearly half the picture is bare',
+ dark='dark part of the picture (light and shade)',chroma='strength of colour',still='seconds in which almost nothing moves',shot='average length of a shot, seconds',jump='big one-frame jumps without a written reason')
+def motion(f):
+    W,H=320,180;p=subprocess.Popen(['ffmpeg','-v','error','-i',f,'-vf',f'fps=12,scale={W}:{H},format=gray','-f','rawvideo','-'],stdout=subprocess.PIPE);prev=None;mv=[];cut=[]
+    while True:
+        b=p.stdout.read(W*H)
+        if len(b)<W*H:break
+        a=np.frombuffer(b,np.uint8).astype(np.int16)
+        if prev is not None:c=(np.abs(a-prev)>12).mean();mv.append(c*100);cut.append(c>.30)
+        prev=a
+    mv=np.array(mv);cut=np.array(cut);T=(len(mv)+1)/12;L=np.diff(np.r_[0,np.flatnonzero(cut)/12,T]);L=L[L>.25]
+    sec=np.array([mv[i:i+12][~cut[i:i+12]].mean() if (~cut[i:i+12]).any() else 0 for i in range(0,max(1,len(mv)-11),12)]);return (sec<.5).mean(),L.mean()
+def jumps(f,reasons):
+    out='/tmp/check-'+hashlib.md5(f.encode()).hexdigest()[:8]
+    if not os.path.exists(out+'/pops.json') or os.path.getmtime(out+'/pops.json')<os.path.getmtime(f):subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'glitch.py'),f,out],check=True,stdout=subprocess.DEVNULL)
+    P=json.load(open(out+'/pops.json'));C=json.load(open(out+'/cuts.json'));F={}
+    for p in P:F[p['frame']]=F.get(p['frame'],0)+p['size']/(960*540)
+    t=[round(k/24,2) for k,v in sorted(F.items()) if v>.02 and min([abs(k/24-c) for c in C] or [9])>.13]
+    return [x for x in t if not any(abs(x-float(r))<.1 for r in reasons)],len(F)
+def verdict(V,extra=''):
+    bad=0
+    for k,v in V.items():
+        a,b=LIM[k];ok=a<=v<=b;bad+=not ok;pc=k in('loud','loudsec','empty','emptysec','dark','still')
+        print('  %-4s %-58s %8s   allowed %s to %s'%('ok' if ok else 'FAIL',SAY[k],('%.1f%%'%(v*100)) if pc else '%.1f'%v,*[('%d%%'%(x*100)) if pc else '%g'%x for x in(a,b)]))
+    print('PASS' if not bad else 'FAIL (%d)'%bad,extra);return not bad
+def film(f,reasons=None):
+    R=json.load(open(reasons)) if reasons else {};x=look.film(f);m=x.mean(0);st,sh=motion(f);j,n=jumps(f,R)
+    print(os.path.basename(f));V=dict(loud=m[0],loudsec=(x[:,0]>.25).mean(),empty=m[1],emptysec=(x[:,1]>.45).mean(),dark=m[3],chroma=m[4],still=st,shot=sh,jump=len(j))
+    ok=verdict(V);print('  big jumps at (s):',j,'| all one-frame jumps, to look through by eye:',n);return ok
+ONE=dict(loud=.08,empty=.40,chroma=20.7)      # one picture alone: what 95 of 100 pictures in Episodes 1 and 2 stay under
+def picture(f):
+    a=cv2.resize(cv2.imread(f)[:,:,:3],(look.W,look.H),interpolation=cv2.INTER_AREA);m=look.one(a);V=dict(loud=m[0],empty=m[1],chroma=m[4]);bad=[k for k in V if V[k]>ONE[k]]
+    print('%-5s %-40s'%('FAIL' if bad else 'PASS',os.path.basename(f)),'loud %.1f%% (to 8%%)  bare %.1f%% (to 40%%)  strength of colour %.1f (to 20.7)'%(m[0]*100,m[1]*100,m[4]));return not bad
+if __name__=='__main__':
+    k,*a=sys.argv[1:]
+    if k=='film':sys.exit(0 if film(*a) else 1)
+    if k=='picture':sys.exit(0 if all([picture(f) for f in a]) else 1)
+    if k=='script':import check_script;sys.exit(0 if check_script.go(a[0]) else 1)
