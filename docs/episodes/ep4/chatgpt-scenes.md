@@ -4,3 +4,8 @@
 **Not finished.** Chrome on Kyle's computer dropped off at about 12:04 pm while it was still watching. The chat "Review cartoon scene" should hold the full answer: https://chatgpt.com/c/6b36fa2f-b6c0-83ec-bc07-46d95346ffad . Read it first when Chrome is back.
 What it had said so far: the pause before "Will it hurt?" worked on first watch; the biscuit stays in James's grip; at 14.6 his finger points at Jayden's shirt and the garden is out of frame.
 Changed after that (the copy Kyle has): the garden is in the picture when James points at it, and Jayden leans out of the way and looks; Jayden ducks and swings his leg over the edge instead of appearing outside in one frame; no more wall showing between his arm and his shirt.
+
+## Scene 4, first version: ChatGPT (6.3 Astra Pro), read in full 1 Jan 12:20 pm. 7/10, FIX
+Drawing 8, movement 5.5, acting 7.5, staging 7, sound 8.5. Same two faults Kyle named (12:10 pm: "Bit jumpy, also arm problem"). Must fix: six fingers on the climbing drawing; thigh through the shorts; the climb in one frame and then hanging still; 14 s in one pose; the form appears from nowhere; flowerpot and pencil appear at a cut; James's head changes in one frame; an odd creak at 21.5 s.
+**What was done (version 2, 1 Jan 12:40 pm):** one drawing of Jayden (`jayrest`, both arms really drawn) from behind the door to the pot, he steps over the edge with hips and knees; the climbing drawing is out; the pot stands in the hut from the start; he recoils, leans in, reaches for his pocket; the paper unfolds fold by fold and drops; an empty form is shown while he sits down; James's eyes go first, then his head, in one drawing; TURNIPS stays 1 s longer; 9 cuts, never between two nearly equal pictures; creak out.
+

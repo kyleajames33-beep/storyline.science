@@ -14,7 +14,9 @@ class JayFold extends Plus{constructor(){super({art:'jayfold',mid:440,sole:1615,
  armDraw(a,cur,p,bd,e,sw){if(!a.sheet){super.armDraw(a,cur,p,bd,e,sw);return;}if(!p.paper)return;const S=this,Jn=S.now('N',p,bd,e),Jf=S.now('F',p,bd,e),mv=(J,A,q)=>{const r=rot([q[0]-A.W[0],q[1]-A.W[1]],[0,0],J.h||0);return[J.W[0]+r[0],J.W[1]+r[1]];},k=sm(p.paper.w,44,90),L=mv(Jf,F,[329-13*k,545]),R=mv(Jn,N,[376+8*k,545]);S.sheet(L,R,p.paper);
   // the far finger lies on the paper
   S.within([[282,520],[342,520],[342,564],[282,564]],S.held.F,()=>super.armDraw(F,cur,p,bd,e,sw));}
- sheet(L,R,o){const S=this,W=(x,y)=>[x,y],{h=44,n=0,u=1,c=[]}=o,ux=(R[0]-L[0]),uy=(R[1]-L[1]),l=Math.hypot(ux,uy)||1,nx=-uy/l,ny=ux/l,at=(a,b)=>{const wv=5*Math.sin(a*6.3+1)*Math.min(1,h/150)*b;return[L[0]+ux*a+nx*h*b+wv*.4,L[1]+uy*a+ny*h*b+wv];},edge=[];
+ sheet(L,R,o){const S=this,W=(x,y)=>[x,y],{h=44,flap}=o,ux=(R[0]-L[0]),uy=(R[1]-L[1]),l=Math.hypot(ux,uy)||1,nx=-uy/l,ny=ux/l,at=(a,b)=>{const wv=5*Math.sin(a*6.3+1)*Math.min(1,h/150)*b;// the part that is turning comes towards us: a little bigger, out of line
+   let a1=a,b1=b;if(flap){const q=Math.sin(Math.PI*flap.f);if(flap.side==='L'){const z=cl((flap.at-a)/flap.at);b1=(b-.5)*(1+.30*q*z)+.5;}else{const z=cl((b-flap.at)/(1-flap.at));a1=(a-.5)*(1+.22*q*z)+.5;}}
+   return[L[0]+ux*a1+nx*h*b1+wv*.4,L[1]+uy*a1+ny*h*b1+wv];},edge=[];
   for(let i=0;i<=8;i++)edge.push(at(i/8,0));for(let i=1;i<=6;i++)edge.push(at(1,i/6));for(let i=7;i>=0;i--)edge.push(at(i/8,1));for(let i=5;i>=1;i--)edge.push(at(0,i/6));
   S.poly(edge,W,'#f3ebdc');for(const [a0,b0,a1,b1]of o.shade||[])S.poly([at(a0,b0),at(a1,b0),at(a1,b1),at(a0,b1)],W,'#dccdb8');
   for(const a of o.cx||[])S.line([at(a,0),at(a,.5),at(a,1)],W,2.4,'#b9a88f');for(const b of o.cy||[])S.line([at(0,b),at(.5,b),at(1,b)],W,2.4,'#b9a88f');
@@ -22,6 +24,9 @@ class JayFold extends Plus{constructor(){super({art:'jayfold',mid:440,sole:1615,
   S.line(edge.concat([edge[0]]),W,6.4,'#1a1512');}
 }
 // the unfolding as a function of k = 0..4 (0 the stamp, 1 twice as wide, 2 twice as long, 3 twice as wide again, 4 the whole sheet hanging down)
-const unfold=k=>{const e=i=>{const u=cl(k-i);return u*u*(3-2*u);},w=44+44*e(0)+88*e(2),h=44+44*e(1)+150*e(3);return{w,h,thick:k<.5?3:k<1.5?2:0,cx:k>2.9?[.25,.5,.75]:k>.9?[.5]:[],cy:k>3.9?[.19,.38,.69]:k>1.9?[.5]:[],shade:k>3?[[.5,0,.75,.38],[0,.38,.25,.69],[.75,.69,1,1]]:k>2?[[.5,0,1,.5]]:k>1?[[0,.5,1,1]]:[]};};
+// sideways a flap swings over to the left like a door, downwards the bottom half falls, goes a little too far and springs back
+const unfold=k=>{const e=i=>cl(k-i),E=u=>u*u*(3-2*u),fall=u=>u<=0?0:u>=1?1:u<.62?Math.pow(u/.62,2):1+.13*Math.sin((u-.62)/.38*Math.PI*2)*(1-(u-.62)/.38),w1=44+44*E(e(0)),h1=44+44*fall(e(1)),w=w1+88*E(e(2)),h=h1+150*fall(e(3)),i=k<=0||k>=4?-1:Math.floor(k),f=k-i,mv=i>=0&&f>.02&&f<.98;
+ const flap=!mv?null:i===0?{side:'L',at:1-44/w,f:E(f)}:i===2?{side:'L',at:1-88/w,f:E(f)}:i===1?{side:'B',at:44/h,f:Math.min(1,f/.62)}:{side:'B',at:88/h,f:Math.min(1,f/.62)},sh=flap&&f<.9?[flap.side==='L'?[0,0,flap.at,1]:[0,flap.at,1,1]]:null;
+ return{w,h,flap,thick:k<.5?3:k<1.5?2:0,cx:k>2.95?[.25,.5,.75]:k>.95?[.5]:[],cy:k>3.95?[.19,.38,.69]:k>1.95?[.5]:[],shade:sh||(k>=4?[[.5,0,.75,.38],[0,.38,.25,.69],[.75,.69,1,1]]:k>=3?[[.5,0,1,.5]]:k>=2?[[0,.5,1,1]]:[])};};
 const jayFold=()=>new JayFold();
 module.exports={jayFold,JayFold,unfold};

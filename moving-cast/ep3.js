@@ -3,8 +3,9 @@
 //   X.p('mary',t,{pose:..,face:{..},...})  the usual life of a person plus what you add (numbers are added, the rest replaces). give eyes:[[time,'moala'],[time,'fork',[x,y]],...] to say where the eyes go and when; without it they go to whoever talks, a moment after the line starts
 //   E.put(c,person,p,{x,y,m,dir,k})   x middle of the feet (or seat), y sole line on the screen, m pixels per metre there, dir 1 as drawn, -1 mirrored. k a small correction
 //   E.M: units per metre of every drawing (measured from the heads)
+// o.lipk: 1.5 = small sounds close the mouth more, big ones stay big (Episode 4)
 const S=require('./stage');const {cl,mix,sm,sin,cos,blink}=S,T=S.trk;
-const M={marystand:855,maryfork:862,marysit:1085,marybust:1508,marywash:1326,maryhat:855,maryleave:883,maryforkhat:862,marypoint:870,marydress:855,marylaundry:838,moala:1075,moalasit:930,moalacouch:1030,moalacrouch:1055,moalalean:1000,moalafinger:1000,moalaturn:1060,moalahop:1095,desstand:833,destable:833,deskerb:833,desfit:833,descrouch:1000,jaystand:975,matestand:1142,matecrouch:1142,bev:1010,bevscone:880,kev:1050,jayboard:1000,jaylick:1030,jaytable:1025,jaycrouch:1280,jaycouch:990,jayphone:1230,james:1280,jamesstool:1280,jaypot:1130,jayclimb:1072,jayfold:1040,jenner:865,maid:832,soper:828};
+const M={marystand:855,maryfork:862,marysit:1085,marybust:1508,marywash:1326,maryhat:855,maryleave:883,maryforkhat:862,marypoint:870,marydress:855,marylaundry:838,moala:1075,moalasit:930,moalacouch:1030,moalacrouch:1055,moalalean:1000,moalafinger:1000,moalaturn:1060,moalahop:1095,desstand:833,destable:833,deskerb:833,desfit:833,descrouch:1000,jaystand:975,jayrest:1175,matestand:1142,matecrouch:1142,bev:1010,bevscone:880,kev:1050,jayboard:1000,jaylick:1030,jaytable:1025,jaycrouch:1280,jaycouch:990,jayphone:1230,james:1280,jamesstool:1280,jaypot:1130,jayclimb:1072,jayfold:1040,jenner:865,maid:832,soper:828};
 const at=(P,o)=>{const mu=o.mu||M[P.g?P.g.art:P.art]||M[P.name]||900,s=o.m/mu*(o.k||1),mid=o.mid??P.g.mid,sole=o.sole??P.g.sole,d=o.dir||1,f=q=>[o.x+(q[0]-mid)*s*d,o.y+(q[1]-sole)*s];return{T:f,s,inv:([x,y])=>[(x-o.x)/s/d+mid,(y-o.y)/s+sole]};};
 function put(c,P,p,o){const a=at(P,o);if(global.HIDE&&global.HIDE.includes((P.g||P.cfg||{}).art))return a;P.draw(c,p,a.T,a.s);return a;}
 const add=(a,b)=>{for(const k in b){const v=b[k],w=a[k];if(typeof v==='number'&&typeof w==='number')a[k]=w+v;else if(v&&w&&typeof v==='object'&&!Array.isArray(v)&&!Array.isArray(w))add(w,v);else if(v!==undefined)a[k]=v;}return a;};
@@ -21,7 +22,7 @@ function cast(key,who,o={}){const V=S.talk(key),names=Object.keys(who),B={},N={}
    // the head goes with the words: down on the stressed ones, a little to the side, never the same twice
    const acc=on*(1.5*sin(t*5.1+i)*sin(t*1.7+i*3)+1.1*sin(t*2.3+i*1.3))*energy*nod;
    const p={breath:br,chest:q*(.35*sin(t*.49+i*1.7)+on*energy*(.9*sin(t*1.33+i)+.4)),head:q*(.55*sin(t*.53+i*2.3))+acc,hx:0,hy:on*energy*1.6*Math.abs(l[0]),arm:{N:{u:q*.5*sin(t*.61+i),f:q*.7*sin(t*.73+i*2)},F:{u:q*.5*sin(t*.57+i*4),f:q*.7*sin(t*.69+i*5)}},
-    face:{open:l[0]*.95,wide:cl(l[1]*1.2,-1,1),smile:0,worry:0,brow:on*.16*Math.max(0,sin(t*3.1+i)),lid:blink(t,B[n]),gaze:X.gaze(n,t,eyes)}};
+    face:{open:o.lipk?Math.pow(Math.max(0,l[0]),o.lipk):l[0]*.95,wide:cl(l[1]*1.2,-1,1),smile:0,worry:0,brow:on*.16*Math.max(0,sin(t*3.1+i)),lid:blink(t,B[n]),gaze:X.gaze(n,t,eyes)}};
    return add(p,more);}};return X;}
 // a hand-made move of a number: K(start,[[time, how long, value, springiness],...])
 module.exports={...S,M,at,put,add,cast,blinks,K:T};
