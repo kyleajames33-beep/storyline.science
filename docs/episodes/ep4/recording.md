@@ -1,6 +1,6 @@
 # Episode 4: the recording (1 Jan 2027)
 
-Script v7, 185 lines, one take of everything, then retakes of the lines that weren't clean. Sheet: `lines.py`; which take is used: `picks.py`; timing: `scenes.py`; sound: `mix4.py`; film: `film4.py` (all in `recording/`).
+Script v7, 185 lines, one take of everything, then about 30 lines again (ChatGPT listened three times, `chatgpt-listen.md`). Sheet: `lines.py`; which take is used: `picks.py`; timing: `scenes.py`; sound: `mix4.py`; film: `film4.py` (all in `recording/`).
 
 What changed from the accepted script (Proposed, Claude, all for the ear):
 | Script v7 | Recorded | Why |
