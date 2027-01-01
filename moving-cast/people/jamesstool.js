@@ -14,8 +14,11 @@ class JamesStool extends Plus{constructor(){super({art:'jamesstool',mid:470,sole
  heads:{up:UP,down:DN},turn:{'up>down':[22,34,10]},
  // the near thigh lies over the hem of the shirt
  overBody(S,p){const q=p.leg||{};S.part('legN',(x,y)=>{const r=rot([x,y],[472,1085],(q.N||0)*sm(y,1055,1145));return S.still(r[0],r[1]);});S.part('brN',S.still);},
- poses:{lap:{back:[F],front:near('biscN','armN',NL)},eat:{sw:.3,back:[F],front:near('biscE','armE',NE)},point:{sw:.5,way:{F:-1},back:[{k:'F',part:'armP',S:[560,515],E:[725,505],W:[945,490]}],front:near('biscN','armN',NL)},knee:{sw:.5,back:[F],front:near('biscT','armT',NK)}}});}
- armDraw(a,cur,p,...r){if(a.bis&&p.biscuit===false)return;super.armDraw(a,cur,p,...r);}
+ poses:{lap:{sw:.84,back:[F],front:near('biscN','armN',NL)},eat:{sw:.16,back:[F],front:near('biscE','armE',NE)},point:{sw:.5,way:{F:-1},back:[{k:'F',part:'armP',S:[560,515],E:[725,505],W:[945,490]}],front:near('biscN','armN',NL)},knee:{sw:.5,back:[F],front:near('biscT','armT',NK)}}});}
+ armDraw(a,cur,p,...r){if(a.bis&&p.biscuit===false)return;
+  // on the way between lap and mouth the biscuit turns in his fingers a little at a time (it used to flip in one frame: ChatGPT, 2 Jan)
+  const b={biscN:[[392,872],24,0],biscE:[[528,452],-44,1]}[a.part],L=p.to==='eat'?(p.pose==='lap'||!p.pose?p.u||0:1):p.pose==='eat'?(p.to==='lap'?1-(p.u||0):1):0;
+  const w=b?(b[2]?1-sm(L,.16,.8):sm(L,0,.16)):0;if(!b||w<.002)return super.armDraw(a,cur,p,...r);const f0=this.part,A=b[1]*w;this.part=function(n,W){return f0.call(this,n,n===a.part?(x,y)=>W(...rot([x,y],b[0],A)):W);};try{super.armDraw(a,cur,p,...r);}finally{this.part=f0;}}
 }
 const jamesStool=()=>new JamesStool();
 module.exports={jamesStool,JamesStool};

@@ -1,0 +1,468 @@
+[
+ {
+  "g": "Hands and things",
+  "t": "Both hands are the same hand",
+  "p": [
+   "palms"
+  ],
+  "who": "Kyle, 29 and 30 Dec, Episode 1",
+  "said": "His hands are backwards. His hands are facing the same way.",
+  "why": "One hand was copied or mirrored for the other arm.",
+  "do": "Every hand is drawn on its own arm. Count four fingers and a thumb, and check which side the thumb is on.",
+  "by": "ChatGPT looks at every pose on a sheet before anybody moves",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "The hand goes through the thing",
+  "p": [
+   "phone"
+  ],
+  "who": "Kyle, 30 Dec, Episode 1",
+  "said": "Hand is in the phone.",
+  "why": "The hand and the phone were two separate pictures laid on top of each other.",
+  "do": "Draw the hand and the thing it holds in one drawing, and move them as one piece.",
+  "by": "ChatGPT, every pose",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "Nobody really holds it",
+  "p": [
+   "kettle"
+  ],
+  "who": "Kyle, 27 Dec, Episode 2",
+  "said": "All objects when picked up aren't good enough.",
+  "why": "The kettle was stuck near an open hand.",
+  "do": "Fingers close round the handle. Show the reach, the grip, the lift and the putting down.",
+  "by": "ChatGPT, every pose. Claude, frame by frame at the pick-up",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "Elbows that bend wrong",
+  "p": [
+   "washing"
+  ],
+  "who": "Kyle, 30 Dec, Episode 1",
+  "said": "Elbows look weird in the hand washing.",
+  "why": "An arm drawn hanging was bent into a pose nobody had drawn.",
+  "do": "If the pose was never drawn, get it drawn. A drawn arm only moves a little way from where it was.",
+  "by": "ChatGPT looks at every pose on a sheet before anybody moves",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "Sleeve and arm come apart",
+  "p": [
+   "sleeve"
+  ],
+  "who": "Kyle, 1 Jan, Episode 4 test",
+  "said": "Bit jumpy, also arm problem.",
+  "why": "The far arm had been put together from the near one.",
+  "do": "Each arm is traced from shoulder to fingertips out of one drawing.",
+  "by": "ChatGPT, every pose, and Claude at half bend",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "A mark that slides off its place",
+  "p": [
+   "handprint"
+  ],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "The hand print on his pants is off his pants when he walks.",
+  "why": "The print was not fixed to the cloth it is on.",
+  "do": "Whatever is on a person belongs to that part of the person and moves with it.",
+  "by": "Claude, frame by frame. No program sees this yet",
+  "sure": "eye"
+ },
+ {
+  "g": "Hands and things",
+  "t": "Shaking with the left hand",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4, before it went in",
+  "said": "A new drawing of James had him offering his left hand.",
+  "why": "The order said \"the far arm\" without thinking which hand that is.",
+  "do": "Say \"his right hand\" in every order, and where that arm is in the picture.",
+  "by": "Claude, when the order is written",
+  "sure": "eye"
+ },
+ {
+  "g": "People who move",
+  "t": "Walking without steps",
+  "p": [
+   "stairs"
+  ],
+  "who": "Kyle, 27 Dec, Episode 1",
+  "said": "Semmelweis walks through the ground and doesn't even take steps.",
+  "why": "A finished picture of him was slid along.",
+  "do": "Feet land and stay where they land. Hips, knees and ankles do the walking.",
+  "by": "A program finds sliding feet. ChatGPT watches the film",
+  "sure": "program"
+ },
+ {
+  "g": "People who move",
+  "t": "Only the arms move",
+  "p": [],
+  "who": "Kyle, 28 Dec, both episodes",
+  "said": "I want natural movement, not this zoom in, face pulse stuff. Why are only the arms moving?",
+  "why": "Arms are easy to move, so the rest was left still.",
+  "do": "The whole body takes part: weight from foot to foot, chest, head, then the arm.",
+  "by": "A program counts the seconds in which almost nothing moves",
+  "sure": "program"
+ },
+ {
+  "g": "People who move",
+  "t": "Jumping from drawing to drawing",
+  "p": [],
+  "who": "Kyle, 28 Dec and 1 Jan",
+  "said": "The scenes are so jumpy, like they are just images to images.",
+  "why": "One drawing was exchanged for another in a single frame.",
+  "do": "A new arm comes over several frames, on its way from the old place to the new one.",
+  "by": "A program lists every exchange. Claude looks at the frames on both sides",
+  "sure": "program"
+ },
+ {
+  "g": "People who move",
+  "t": "Running on the same legs",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4, before it went in",
+  "said": "Both drawings of Jayden running have the same leg in front.",
+  "why": "ChatGPT changed the arms and nobody compared the legs.",
+  "do": "Lay the two drawings on top of each other. A run needs the other leg and the moment in between.",
+  "by": "Claude, on the sheet of drawings",
+  "sure": "eye"
+ },
+ {
+  "g": "People who move",
+  "t": "Legs inside the furniture",
+  "p": [
+   "log",
+   "mapleg"
+  ],
+  "who": "Kyle, 30 Dec, Episode 2",
+  "said": "Legs and people in the slab.",
+  "why": "A standing or crouching drawing was used for somebody who sits.",
+  "do": "Sitting people get a sitting drawing, and the seat is in front of or behind them, never through them.",
+  "by": "ChatGPT, every pose and every cut",
+  "sure": "chat"
+ },
+ {
+  "g": "People who move",
+  "t": "Eyes that don't meet",
+  "p": [
+   "eyes"
+  ],
+  "who": "Kyle, 22 and 23 Dec",
+  "said": "Des's other eye looks cross-eyed. Their eyes aren't really following where they should.",
+  "why": "Each eye was placed by itself, and nobody set where the other person is.",
+  "do": "Both eyes go to the same point, and the point is the face of whoever is talking.",
+  "by": "ChatGPT, one picture of each pose. Weak: nobody checks every second",
+  "sure": "eye"
+ },
+ {
+  "g": "People who move",
+  "t": "Standing like dolls",
+  "p": [],
+  "who": "Claude's check, 2 Jan, first small batch",
+  "said": "In three out of four seconds almost nothing moved.",
+  "why": "Everybody waited politely for the next line.",
+  "do": "Everybody in the picture is doing something: swinging legs, eating, leaning in, fiddling with the form.",
+  "by": "A program: no more than 19% still seconds, as in Episodes 1 and 2",
+  "sure": "program"
+ },
+ {
+  "g": "Places",
+  "t": "People like cut-outs on a picture",
+  "p": [
+   "cutout"
+  ],
+  "who": "Kyle, 27 Dec, Episode 1",
+  "said": "They look like cut-outs on a flat background.",
+  "why": "People and place had different lines, different light and no shadow on the floor.",
+  "do": "Same ink, same light across the person, a shadow on the floor, and things standing in front of them.",
+  "by": "ChatGPT, blind, next to Episodes 1 and 2: drawn by the same hand?",
+  "sure": "chat"
+ },
+ {
+  "g": "Places",
+  "t": "Childish backgrounds",
+  "p": [
+   "oldgarden",
+   "newhut"
+  ],
+  "who": "Kyle, 1 Jan, Episode 4",
+  "said": "Did you see the background, haha, it's terrible.",
+  "why": "From Episode 3 on, every order said \"flat colours, large simple shapes, no texture\".",
+  "do": "Order with real frames of Episodes 1 and 2 next to it: thick rough ink, quiet colours, one band of light, signs of wear.",
+  "by": "A program measures loud colour, empty areas and light. ChatGPT compares blind",
+  "sure": "program"
+ },
+ {
+  "g": "Places",
+  "t": "People the wrong size",
+  "p": [
+   "size"
+  ],
+  "who": "Kyle, 28 Dec, Episode 1",
+  "said": "The sizes of the characters to the backgrounds also look off.",
+  "why": "Everybody was sized by eye.",
+  "do": "One rule per place: how tall a grown-up is at that spot on the floor.",
+  "by": "Claude, with the rule of the place. ChatGPT on the stills",
+  "sure": "chat"
+ },
+ {
+  "g": "Places",
+  "t": "Everything on one flat line",
+  "p": [
+   "flat",
+   "newhut2"
+  ],
+  "who": "Kyle, 27 Dec, Episode 2",
+  "said": "There's no layering or new camera angles, all scenes look like they are on a flat surface.",
+  "why": "One background for a whole scene, everybody in a row.",
+  "do": "Two camera positions for each place. Somebody close, somebody far, something in front.",
+  "by": "Claude, on the sheet of all shots",
+  "sure": "eye"
+ },
+ {
+  "g": "Places",
+  "t": "Something behind turns into part of a face",
+  "p": [
+   "beak"
+  ],
+  "who": "Claude, 2 Jan, first small batch",
+  "said": "The hinge of the copper door looked like a beak on Mate.",
+  "why": "Nobody looked at what is right behind each head.",
+  "do": "Plain wall behind faces and hands. Move the person, not the camera.",
+  "by": "Claude, on the stills of every shot",
+  "sure": "eye"
+ },
+ {
+  "g": "Places",
+  "t": "So dark you can't see it",
+  "p": [],
+  "who": "Claude's check, 2 Jan, first small batch",
+  "said": "82% of the picture was dark. Episodes 1 and 2 stay under 66%.",
+  "why": "Moody drawings got darker again under the evening light.",
+  "do": "Moody, but the middle tones stay readable on a phone.",
+  "by": "A program, for every film",
+  "sure": "program"
+ },
+ {
+  "g": "Places",
+  "t": "Things that float or rise",
+  "p": [
+   "mower"
+  ],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "The mower is not on the ground and the sandwich rises to Des's hand.",
+  "why": "A thing was moved by itself instead of by a hand.",
+  "do": "Nothing moves unless a hand, the wind or a foot moves it. Everything heavy has a shadow under it.",
+  "by": "ChatGPT on both sides of every cut. Weak: no program sees it",
+  "sure": "eye"
+ },
+ {
+  "g": "Places",
+  "t": "People standing in each other",
+  "p": [
+   "overlap"
+  ],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "These are overlapping.",
+  "why": "Five people in a picture with room for three.",
+  "do": "Give everybody a place on the floor. If it is full, somebody waits outside.",
+  "by": "Claude, on the stills of every shot",
+  "sure": "eye"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Cuts too fast, one person at a time",
+  "p": [],
+  "who": "Kyle, 23 Dec, Episode 1",
+  "said": "The scenes cut too quickly. When they're talking they should both be in the shot.",
+  "why": "Every line got its own picture.",
+  "do": "Both speakers in the picture. A shot lasts four seconds or more on average.",
+  "by": "A program measures the length. Claude checks who is in the picture",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Something happens during a cut",
+  "p": [],
+  "who": "Kyle, 1 Jan, Episode 4",
+  "said": "We just jump between moments, and the drawings skip moments.",
+  "why": "The handshake, the climbing and the sitting down were left out.",
+  "do": "Nothing happens while the picture changes. If it matters, we see all of it.",
+  "by": "A program compares both sides of every cut. ChatGPT looks at them too",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Somebody is suddenly there",
+  "p": [],
+  "who": "ChatGPT and Claude, 1 Jan, Episode 2 at 5:45",
+  "said": "The policeman appeared out of nowhere.",
+  "why": "He was switched on in the middle of a shot.",
+  "do": "People walk in. Nobody is switched on.",
+  "by": "A program finds anybody who appears in one frame. Repaired on 2 Jan",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Done before you understood it",
+  "p": [
+   "hinge"
+  ],
+  "who": "Kyle, 24 Dec, Episode 1",
+  "said": "The hinge getting fixed is so fast and unexplained.",
+  "why": "We knew what it meant and forgot that you didn't.",
+  "do": "Say what somebody is about to do, show it, then show what changed.",
+  "by": "ChatGPT reads the script cold, without any help from us",
+  "sure": "chat"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "Slow zooms and pulsing faces",
+  "p": [],
+  "who": "Kyle, 28 Dec, both episodes",
+  "said": "Not this zoom in, face pulse stuff.",
+  "why": "A zoom was used to hide that nothing moved.",
+  "do": "The camera stands still unless it follows somebody.",
+  "by": "Claude, in the camera list of every shot",
+  "sure": "eye"
+ },
+ {
+  "g": "Story and lines",
+  "t": "Lines out of nowhere",
+  "p": [],
+  "who": "Kyle, 1 Jan, Episode 4",
+  "said": "It feels like things get skipped, or sentences come out of nowhere.",
+  "why": "Lines were cut until only the clever ones were left.",
+  "do": "Every line answers the last one or reacts to something we can see. More words where they help.",
+  "by": "ChatGPT compares it with Episode 2, in both orders",
+  "sure": "chat"
+ },
+ {
+  "g": "Story and lines",
+  "t": "A line only we understand",
+  "p": [],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "\"It's behind the mower.\" What is?",
+  "why": "It pointed at something from a version that no longer existed.",
+  "do": "Read each line as if you had just come in. Name the thing.",
+  "by": "ChatGPT, script read cold",
+  "sure": "chat"
+ },
+ {
+  "g": "Story and lines",
+  "t": "Jokes that confuse",
+  "p": [],
+  "who": "Kyle, 25 Dec, Episode 1",
+  "said": "I don't get the point, and the jokes don't land, they're just confusing.",
+  "why": "The joke needed something you hadn't been told.",
+  "do": "The joke comes out of who they are and what just happened. If it has to be explained, it goes.",
+  "by": "Nobody can measure this. ChatGPT says which fell flat, you decide",
+  "sure": "eye"
+ },
+ {
+  "g": "Story and lines",
+  "t": "Made for little kids",
+  "p": [],
+  "who": "Kyle, 27 Dec, Episode 2",
+  "said": "It feels like a cartoon for a small child, it's not really for teenagers.",
+  "why": "Everything was nice and nobody wanted anything.",
+  "do": "Real stakes, people who dodge and argue, nothing explained like a lesson.",
+  "by": "ChatGPT, blind: which one looks made for younger children?",
+  "sure": "chat"
+ },
+ {
+  "g": "Story and lines",
+  "t": "Making it simpler when it needed more",
+  "p": [],
+  "who": "Kyle, 1 Jan, Episode 4",
+  "said": "We don't need simpler, we need more words to clarify certain things.",
+  "why": "Hard to follow was taken to mean too much.",
+  "do": "Ask what is missing before cutting anything.",
+  "by": "Claude, before any rewrite",
+  "sure": "eye"
+ },
+ {
+  "g": "Voices and sound",
+  "t": "Echo, or far away",
+  "p": [],
+  "who": "Kyle, 23 to 26 Dec, Episode 1",
+  "said": "Jayden's voice sounds recorded poorly, like it's in an echoey room. The nurse's voice also sounds distant.",
+  "why": "The library voice itself was a poor recording.",
+  "do": "Listen to a voice alone before it gets a part. No sound above 7.5 kHz means no.",
+  "by": "A program measures it. ChatGPT listens, but hears less well than you",
+  "sure": "program"
+ },
+ {
+  "g": "Voices and sound",
+  "t": "Whispering",
+  "p": [],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "I don't like it when they whisper, sounds weird.",
+  "why": "\"Quiet\" in the note to the voice came out as a whisper.",
+  "do": "Write \"hushed but voiced\".",
+  "by": "Claude reads every voice note",
+  "sure": "eye"
+ },
+ {
+  "g": "Voices and sound",
+  "t": "Ticking clocks and loose footsteps",
+  "p": [],
+  "who": "Kyle, 26 Dec, Episode 1",
+  "said": "The ticking clock and the walking sounds sound bad.",
+  "why": "Stock sounds on top of a quiet scene.",
+  "do": "No clocks, no steps. A quiet room tone, and only sounds we can see being made.",
+  "by": "Claude, in the sound list of every scene",
+  "sure": "eye"
+ },
+ {
+  "g": "How we work",
+  "t": "A whole episode before you saw any of it",
+  "p": [],
+  "who": "Kyle, 1 and 2 Jan, Episode 4",
+  "said": "Can we do small batches first so I can see that it's good enough to continue?",
+  "why": "Fifteen scenes were built in one day on one short yes.",
+  "do": "Twenty seconds first, then a minute, then two minutes at a time. Nothing new before your yes.",
+  "by": "A fixed rule since 2 January",
+  "sure": "rule"
+ },
+ {
+  "g": "How we work",
+  "t": "Scores that let everything through",
+  "p": [],
+  "who": "Kyle, 1 Jan, Episode 4",
+  "said": "It needs so much work, how did GPT not spot anything?",
+  "why": "ChatGPT was asked for a score out of ten and gave 8.6.",
+  "do": "No scores. Only questions with a yes or no, next to a film you liked.",
+  "by": "A fixed rule since 1 January",
+  "sure": "rule"
+ },
+ {
+  "g": "How we work",
+  "t": "Forgetting what good looks like",
+  "p": [],
+  "who": "Kyle, 1 Jan",
+  "said": "We made Episodes 1 and 2 and they are good, so why did we stray so far afterwards?",
+  "why": "Each new episode was compared with the one before it.",
+  "do": "Every check compares with Episode 1 or 2, never with the last thing we made.",
+  "by": "A fixed rule since 1 January",
+  "sure": "rule"
+ },
+ {
+  "g": "How we work",
+  "t": "The wrong ChatGPT model",
+  "p": [],
+  "who": "Kyle, 27 Dec",
+  "said": "The GPT has to be 6.3 Astra, not Sol.",
+  "why": "ChatGPT changed the model by itself in an old chat.",
+  "do": "A new chat every time, and look at the model box first.",
+  "by": "Claude, before every request",
+  "sure": "eye"
+ }
+]

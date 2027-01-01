@@ -1,8 +1,10 @@
 # HANDOVER: start here (new chat)
 
-> ## 1 Jan 2027, 10:45 pm: read `docs/SYSTEM.md` first
-> Kyle stopped the work on Episode 4 (circuit breaker) and asked for a system in which Claude and ChatGPT find the mistakes, not he. It is written and tested (`SYSTEM.md`), and he said yes on 2 Jan, 7:09 am.
-> Now: Episode 4 again from `episodes/ep4/script-v11.md` (fix list in `reset-2027-01-01.md`; it beat Episode 2 in the script check, but its talk is less natural), backgrounds like `garden-ink`, voices from 5 January. Then Episode 3 through the same gates; Kyle has not seen it and should not yet. Also repair: Episode 2, 5:45, the policeman appears out of nowhere (`sL8.js`, he is only drawn from t>9.6).
+> ## 2 Jan 2027: read `docs/SYSTEM.md` first, then `docs/mistakes/library.py`
+> Kyle's yes to the system (7:09 am), to the story of Episode 4 in five sentences (8:05 am), and his new rule (8:22 am): **small batches first; nothing new gets made before he has seen the last batch.**
+> Episode 4, script `episodes/ep4/script-v12.md` (passed), 16 new places (passed), results in `episodes/ep4/gates.md`. First batch: `episodes/ep4/batches/batch-1.mp4` = `moving-cast/sP1.js`. Places are pictures cut into layers now (`lay12.py`, `build_v12hut.py`, `places/v12hut.js`), people get the light of the place in `light12.js`.
+> Waiting: his answer on batch 1; then the drawings in `episodes/ep4/poses-v12.md` (brief beside it), a few at a time; voices from 5 January (ElevenLabs credits). Pictures could not be saved out of Chrome any more after 8:25 am: `/tmp/claude-tool-results` is at its limit of about 500 MB.
+> Episode 3 still has to go through the same gates; Kyle has not seen it and should not yet.
 
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
 > - **How things move is settled:** the box at the top of `CLAUDE.md`, worked example in `des-traced/`. Episodes 1 and 2 are being re-animated that way, scene by scene.

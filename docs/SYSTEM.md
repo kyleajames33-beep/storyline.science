@@ -16,6 +16,7 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 | 2 | **Script** | `check.py script`: a form, so that no scene is written without an answer to where, when, who wants what, what changes, why the next one comes | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
 | 3 | **Voices** | no hum, no echo, no dull recordings (`recording.md`) | Which voice sounds like another room, whispers, or doesn't answer the line before? |
 | 4 | **Drawings**: places and people | `check.py picture` for every background, before it is traced | `look-stills`: the places with people on them, blind next to Episodes 1 and 2. `hands` on every pose (`hands_sheet.py`), before anybody moves |
+| 4b | **A small batch: 20 seconds**, finished, two camera positions | `check.py film`, `glitch2.py`; Claude looks at the frames on both sides of every cut | `look` with question 5 (every glitch in A) → **Kyle sees it before anything else is made** (his rule, 2 Jan) |
 | 5 | **One minute**, finished | `check.py film`, `glitch2.py` = no hand, arm or head exchanged in one frame | `look` against a minute of Episode 2 → **Kyle 2** |
 | 6 | **The rest, two minutes at a time** | the same for every piece, and `cut_log.py` = nobody changes pose or side while the picture cuts | `hands` for new poses; `cuts`: both sides of every cut on sheets (`cuts_sheet.py`) |
 | 7 | **The whole film** | `check.py film` | `film`, cold, whole → **Kyle 3** |
@@ -63,6 +64,8 @@ It should like Episodes 1 and 2, which Kyle likes, and stop Episodes 3 and 4. Th
 - "Is the reason for the next scene said aloud?" Filled in blind by a helper: not said in 5 of 11, 7 of 13 and 6 of 15 scene changes for Episodes 1, 2 and 4. It stays as a form, not as a gate.
 
 **What is still weak:** the new Episode 4 script (v11) beat Episode 2 both times, in both orders: easier to follow, and the one Chat would hear to the end. But both times Episode 2 sounded more like real people. And Episode 2 is not clean either: Chat found 28 skipped actions there too. The new rules are stricter than the films they come from.
+
+**All mistakes, with pictures, cause and rule: `mistakes/library.py`** (run it after every change; it makes the page Kyle reads and `mistakes/checker.txt`, which goes into every request to ChatGPT that looks at pictures or film). A mistake goes in on the day it is found, whoever finds it.
 
 ## Every kind of mistake Kyle has had to find, and who finds it now
 | Kyle found | Now found by |

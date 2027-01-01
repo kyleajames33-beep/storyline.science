@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Library of mistakes</title>
+<meta name="claude:search" content="A picture catalogue of every mistake found while making the cartoon series Des and Mate, grouped by hands, movement, places, cuts, story, sound and way of working. Each card shows the faulty picture, what was said about it, why it happened, what to do instead and who checks it now. Filter by how it is checked or search by word. Copper header, dark cards at night.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+/* copper door #b3603c leads, its green leaf #4f6150 supports, hi-vis red ring #e8372b is the accent */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#171412);--card:light-dark(#f3efe9,#241f1c);--ink:light-dark(#1b1613,#f4ece4);--soft:light-dark(#5d524a,#b9aca1);--copper:#a9552f;--green:light-dark(#3f5341,#8fae90);--red:light-dark(#c9271c,#ff7a6b);--line:light-dark(#d9d0c6,#3c342f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--copper);color:#fff}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding-block:28px}
+header h1{font-size:clamp(36px,7vw,60px)}header p{margin:12px 0 0;max-width:36em}
+header img{width:100%;display:block;border:5px solid #1b1613;border-radius:28px}
+@media(max-width:640px){header .w{grid-template-columns:minmax(0,1fr);gap:18px;padding-block:22px}}
+</style>
+<header><div class="w"><div><h1>Library of mistakes</h1><p>%%COUNT%% things that went wrong in Des and Mate, and what we do so they don't come back. %%EYE%% of them are still only caught by eye, so those are the ones to watch for.</p></div><img src="img/stairs.jpg" alt="Semmelweis gliding up the stairs with no legs, ringed in red"></div></header>
+<style>
+nav{border-bottom:1px solid var(--line)}nav .w{padding-block:14px;display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row button{font:600 15px/1 "Nunito Sans",sans-serif;min-height:44px;padding:0 15px;border-radius:22px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.row button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:light-dark(#fff,#14110f)}
+#q{font:16px "Nunito Sans",sans-serif;min-height:44px;width:100%;max-width:420px;padding:0 15px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+:is(button,input,a):focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.links{display:flex;gap:18px;overflow-x:auto;padding-bottom:4px}.links a{flex:none;color:var(--green);font-weight:600;padding-block:6px}
+#none{padding-block:40px;color:var(--soft)}
+</style>
+<nav><div class="w"><div class="links">%%LINKS%%</div><div class="row" role="group" aria-label="How it is checked">%%CHIPS%%</div><input id="q" type="search" placeholder="Search, for example hands" aria-label="Search the library"></div></nav>
+<style>
+section{padding-block:34px 8px}section h2{font-size:clamp(28px,5vw,40px);color:light-dark(#a9552f,#e48a5f);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;align-items:start}
+article{background:var(--card);border-radius:18px;padding:18px;overflow:hidden}
+h3{font-size:20px;line-height:1.2;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.pics{display:grid;gap:8px;margin:0 -18px 14px}figure{margin:0;position:relative}figure img{display:block;width:100%;max-height:420px;object-fit:cover}
+figcaption{position:absolute;left:10px;bottom:10px;background:#1b1613;color:#fff;font-weight:600;font-size:14px;padding:3px 10px;border-radius:8px}
+blockquote{margin:0;font-weight:600}blockquote::before{content:"\201C"}blockquote::after{content:"\201D"}
+.who{margin:4px 0 14px;color:var(--soft);font-size:14px}dl{margin:0}dt{font-size:14px;color:var(--soft)}dd{margin:0 0 10px}.do{font-weight:600}
+.by{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}.by b{color:var(--green);display:block}.eye .by b{color:var(--red)}
+footer{color:var(--soft);font-size:14px;padding-block:30px 40px}[hidden]{display:none!important}
+</style>
+<main class="w">%%BODY%%<p id="none" hidden>Nothing in the library matches that.</p></main>
+<footer class="w">Last added 2 January 2027. Quotes have their typing fixed. New mistakes go in on the day they are found.</footer>
+<script>
+{const $=s=>[...document.querySelectorAll(s)],q=document.getElementById('q'),none=document.getElementById('none');let f='all';
+const show=()=>{const w=q.value.trim().toLowerCase();let n=0;$('article').forEach(a=>{const ok=(f==='all'||a.dataset.s===f)&&(!w||a.textContent.toLowerCase().includes(w));a.hidden=!ok;n+=ok;});$('main section').forEach(s=>s.hidden=!s.querySelector('article:not([hidden])'));none.hidden=n>0;};
+$('.row button').forEach(b=>b.addEventListener('click',()=>{f=b.dataset.f;$('.row button').forEach(x=>x.setAttribute('aria-pressed',x===b));show();}));q.addEventListener('input',show);}
+</script>
+</body>
+</html>

@@ -386,3 +386,8 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 - **Done (Claude), 2 Jan, until 8 am:** 16 new places for Episode 4, blind check passed at the second try. Sent to Kyle: people in the new places, all places, Episode 2 with the policeman walking in.
 - **Decided (Kyle, 2 Jan, 8:05 am: "Yep"):** the story of Episode 4 in five sentences (script version 12), with the London print shop and the ship left out; those two become Shorts.
 
+## 2 Jan 2027, 8:22 am: small batches, and a library of mistakes
+- **Decided (Kyle):** "Can we do small batches first so I can see that it's good enough to continue, I also want to build a library of miracles so we can keep track of what to avoid in the future." Read by Claude as "library of mistakes" and told him so. The order for 53 new drawings was stopped (3 usable, 2 to redo: `masters/ep4/v12p/SAVED-*.md`).
+- **Done (Claude):** first small batch, 19.6 s: the needle talk in the new hut, recorded lines of 1 January (`episodes/ep4/batches/batch-1.mp4`, scene `moving-cast/sP1.js`, sound `p1sound.py`). First render failed our own program (82% dark, almost nothing moved in 74% of the seconds), so the hut got lighter middle tones and everybody something to do; then PASS.
+- **Done (Claude):** the library: `docs/mistakes/library.py` (39 entries, pictures, cause, rule, who checks) makes the page Kyle reads and `checker.txt` for ChatGPT.
+- **Done (Claude):** places are no longer traced into flat shapes (that washed the dark drawings out). They stay pictures, cut into layers that move (`lay12.py`, `seta.js`), people still are traced shapes, and get the light of the place (`light12.js`).
