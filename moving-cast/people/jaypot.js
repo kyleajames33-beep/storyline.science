@@ -12,7 +12,7 @@ const up={part:'headU',neck:[572,428],neckTo:110,neckPart:'neckU',under:[[[480,4
  eyes:{N:{k:'NU',pc:[456,310],pr:[11,15.5],pk:[13,6],lw:6.2,rim:3.6,hi:0,flick:[0,2,0,2]},F:{k:'FU',pc:[372,312],pr:[8.4,14.5],pk:[7,6],lw:5.6,rim:3.2,hi:0,flick:[0,2,0,2]}},
  brows:[['browNU',[456,271],1],['browFU',[366,270],-1]],mouth:{L:[398,406],R:[441,409],h:30,lw:5,bow:13,sag:9,lip:LN},lines:[]};
 class JayPot extends Plus{constructor(){super({art:'jaypot',mid:560,sole:1490,hip:[720,900],top:480,breath:6,waist:[640,830],lowTo:40,body:'torso',
- legs(S,p){const W=S.still;if(p.pot!==false)S.part('pot',W);S.part('shoeF',W);S.part('legF',W);S.part('shorts',S.low);S.part('shoeN',W);S.part('legN',W);},
+ legs(S,p){const W=S.still;/* between his far arm and his shirt one sees shirt, not the wall */if(p.pose==='write')S.poly([[462,660],[520,690],[540,790],[500,806],[430,800],[440,740]],S.body,'#585c6c');if(p.pot!==false)S.part('pot',W);S.part('shoeF',W);S.part('legF',W);S.part('shorts',S.low);S.part('shoeN',W);S.part('legN',W);},
  turn:{'down>up':[26,-22,8]},heads:{down,up},
  poses:{open:{sw:.4,headLate:true,back:[OF],front:[ON]},write:{back:[WF],mid:[{fixed:'paper'}],front:[WN],headLate:true}}});}
  armDraw(a,cur,p,bd,e,sw){if(a.fixed==='paper'){const k=p.paper;if(k===false)return;this.part('paper',(x,y)=>[x+(p.x||0),y+(p.y||0)]);return;}super.armDraw(a,cur,p,bd,e,sw);if(a.part==='armF'&&p.pencil!==false)this.pencil(this.held.F);}

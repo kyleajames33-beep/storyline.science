@@ -38,11 +38,11 @@ const CALL=T(0,[[.75,.4,1]]);
 function wide(c,t){const CM=[mix(1010,1006,t/3),560,1.12];room(c,t,CM,{door:0,garden:x=>{S3.shade(x,1562,779,52,8,.3,'40,70,30');const u=CALL(t);put(x,je,X.p('jenner',t,{pose:'hang',to:'call',u,chest:-2*u,head:-2*u+2*sin(t*6)*X.on('jenner',t),face:{open:0,brow:.2,worry:.2},eyes:[[0,'rest']]}),{x:1562,y:778,m:214,dir:-1});}},
   x=>jm(x,t,{to:'eat',u:BITE(t),eyes:[[0,[.5,.3]],[1.4,[.95,-.1]]],face:{lid:.35*sm(t,.7,.85)*(1-sm(t,1.0,1.15))}}));}
 // ------------------------------------------------ 2. the copper door opens
-const DOOR=T(0,[[3.2,.95,1,.9]]),OUT=T(0,[[3.98,.40,1]]),back=T(0,[[5.0,.5,1]]);
-function door(c,t){const CM=[706,636,1.62],d=DOOR(t),u=OUT(t),out=t>=3.98;
- room(c,t,CM,{door:d,behind:'shed',out:x=>{if(!out){S3.shade(x,958,842,70,9,.3);put(x,jay,X.p('jay',t,{pose:'stop',look:'awake',arm:{F:{u:12-14*d,x:-60*(1-d)}},eyes:[[0,[.7,.2]]],head:2,face:{worry:.5}}),{x:mix(985,948,sm(t,3.3,3.98)),y:848,m:318,dir:-1});}},floor:x=>{if(out)sh(x,706,930,70*u,11*u);}},
+const DOOR=T(0,[[3.14,.86,1,.9]]),OUT=T(0,[[3.92,.44,1]]),back=T(0,[[5.0,.5,1]]);
+function door(c,t){const CM=[706,636,1.62],d=DOOR(t),u=OUT(t),out=t>=3.92,du=sm(t,3.66,3.93);
+ room(c,t,CM,{door:d,behind:'shed',out:x=>{if(!out){S3.shade(x,958,842,70,9,.3);put(x,jay,X.p('jay',t,{pose:'stop',look:'awake',arm:{F:{u:12-14*d,x:-60*(1-d)}},eyes:[[0,[.7,.2]]],head:2+9*du,chest:15*du,face:{worry:.5}}),{x:mix(mix(985,952,sm(t,3.25,3.7)),900,du),y:848+26*du,m:318+14*du,dir:-1});}},floor:x=>{if(out)sh(x,704,925,74*u,11*u);}},
   x=>{jm(x,t,{pose:'lap',to:'eat',u:.0,eyes:[[0,[.9,-.1]],[3.3,[.95,-.35]],[4.0,[.95,-.25]]],head:-3*sm(t,3.25,3.5),face:{brow:.55*sm(t,3.25,3.45),smile:.25}});
-   if(out){const r=back(t);put(x,jc,X.p('jay',t,{pose:'climb',look:'front',leg:{L:26*(1-u),R:-5*(1-u)+2.5*sin(t*2.3)},hy:0,chest:-5*(1-u)+1.2*sin(t*1.4),head:3*(1-u)-4*sm(t,4.9,5.15),y:-34*Math.sin(Math.PI*Math.min(1,u))*(1-u),eyes:[[0,[-.6,.25]],[4.95,[-.5,.75]]],arm:{F:{u:-6*(1-u)+3*sin(t*2.6),f:3*sin(t*2.2+1)}},face:{worry:.5,brow:.25,open:.35*sm(t,4.0,4.2)*(1-sm(t,4.75,5.0)),smile:-.2}}),{x:mix(800,706,u),y:926,m:px(926)});}});}
+   if(out){const r=back(t);put(x,jc,X.p('jay',t,{pose:'climb',look:'front',leg:{L:40*(1-u),R:-6*(1-u)+2.5*sin(t*2.3)},hy:0,chest:10*(1-u)+1.2*sin(t*1.4),head:-4*(1-u)-4*sm(t,4.9,5.15),y:-26*Math.sin(Math.PI*cl(u)),eyes:[[0,[-.6,.25]],[4.95,[-.5,.75]]],arm:{F:{u:-6*(1-u)+3*sin(t*2.6),f:3*sin(t*2.2+1)}},face:{worry:.5,brow:.25,open:.35*sm(t,4.0,4.2)*(1-sm(t,4.75,5.0)),smile:-.2}}),{x:mix(812,706,u),y:mix(908,926,u),m:mix(338,px(926),u)});}});}
 // ------------------------------------------------ 3. both of them
 const two=(c,t,CM,ja,jy,o={})=>room(c,t,CM,{door:1,behind:'shed',floor:x=>{sh(x,ST.x,ST.y+2,78,12);}},x=>{jm(x,t,ja);stand(x,t,jy);},o.after);
 const SHOW=T(0,[[7.3,.35,1],[8.9,.4,0]]),PROUD=T(0,[[10.2,.35,1],[11.0,.5,.35]]);
@@ -54,7 +54,7 @@ function knives(c,t){const CM=[900,596,2.02];cam(c,...CM);H.back(c,t,{door:1,beh
  S3.shade(c,800,930,560,22,.34,'90,40,16');knife(c,780,898,1180,-3,.9);const g=sm(t,11.45,11.75)*(1-sm(t,11.75,12.1));if(g>0){const x=mix(300,690,sm(t,11.45,12.0));S3.glow(c,x,906,70,.9*g,'255,255,255');}S3.motes(c,t,{n:8,x0:100,x1:1800,y0:100,y1:760,a:.3,col:'255,240,200'});}
 // ------------------------------------------------ 5. who said he could? my dad. he does the garden
 const PT=T(0,[[14.35,.45,1],[16.0,.35,0]]);
-function dad(c,t){two(c,t,[672,594,1.74],{to:'point',u:PT(t),eyes:[[0,'jay'],[14.3,[.95,-.05]],[15.3,'jay']],head:-2,face:{smile:.5,brow:.15}},{eyes:[[0,'james'],[14.55,[-.95,.1]],[15.5,'james']],head:2-4*sm(t,14.5,14.75)+4*sm(t,15.45,15.7),face:{worry:.55,brow:.05,smile:-.35}});}
+function dad(c,t){two(c,t,[958,574,1.28],{to:'point',u:PT(t),eyes:[[0,'jay'],[14.3,[.95,-.05]],[15.3,'jay']],head:-2,arm:{F:{u:-9*PT(t),f:-3*PT(t)+2*sin(t*5)*PT(t)*talk('james',t)}},face:{smile:.5,brow:.15}},{eyes:[[0,'james'],[14.62,[-.95,.0]],[15.7,'james']],head:2-5*sm(t,14.56,14.82)+5*sm(t,15.62,15.9),chest:-4.5*sm(t,14.5,14.85)*(1-sm(t,15.65,16.05)),face:{worry:.55,brow:.05,smile:-.35}});}
 function asked(c,t){two(c,t,[640,560,2.3],{eyes:[[0,'jay'],[17.9,[.6,.1]],[18.45,'jay']],head:-2+5*sm(t,18.35,18.6),face:{smile:.05,worry:.25*sm(t,18.2,18.6),brow:.4*sm(t,18.2,18.6)}},{eyes:[[0,'james']],head:4,chest:2,face:{worry:.9,brow:.1,smile:-.2}});}
 // ------------------------------------------------ 7. the form (until the folding drawings are in)
 const {jayFold,unfold}=require('./people/jayfold'),jf=jayFold();

@@ -4,7 +4,7 @@ sys.path.insert(0,'/home/claude/w/ep4d');src=open('/home/claude/w/ep4d/mix4.py')
 def S4(m):
     A=m.add;m.bed(Q+'garden4.wav',-51);cuckoo(m,.1,1,-41)
     A(Q+'chew.mp3',4.8,7.0,1.15,-43,.05,.4)                                   # he bites, he chews
-    A(F1+'dooropen.mp3',0,1.3,3.18,-33,.02,.4);m.thud(4.36,.03,110,.1)          # the copper door, one shoe on the boards
+    A(F1+'dooropen.mp3',0,1.3,3.12,-33,.02,.4);m.thud(4.32,.03,110,.1)          # the copper door, one shoe on the boards
     m.thud(5.5,.018,130,.08)
     m.music([('cb',38,11.4,1.3,.26)],-37)                                      # the knife
     paper(m,19.75,-36,1.9);A(F1+'creak.mp3',.1,.6,21.5,-38,.02,.2)
