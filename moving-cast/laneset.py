@@ -1,0 +1,5 @@
+# The people in the lane (Episode 4): mother, market man, the two from behind. (as drawn, as painted)
+from kidset import *
+M_=dict(SK=[('#fad2aa','#fad2aa'),('#e1a47d','#e5ab82')],SC=[('#c05e46','#ecb489')],      # the mother's scars: drawn strong red, painted in the soft tone of the market man's
+ RD=[('#c25044','#bf5145'),('#76271f','#7e2d25'),('#9c3a31','#983d34')],AP=[('#f6ead0','#f5e9d0'),('#a89680','#b3a48c'),('#cfc3ab','#d8ccb4')],HA=[('#67422a','#65422b'),('#4d301e','#4d3120')],SO=[('#795035','#775036'),('#5b3a25','#5b3b27')],BK=[('#d39d5d','#d39c5b'),('#8b6035','#8f6337'),('#b07f4a','#b5834c')])
+MAN=dict(SK=[('#fcc08f','#fbc092'),('#de9a6b','#dd9c6f')],SC=[('#eda06d','#eea474')],SH=[('#f9e9cc','#f6e7cc'),('#968368','#a59377'),('#cdbb9c','#cdbc9f')],VE=[('#8d572b','#8a562d'),('#623a1b','#623c20')],PA=[('#69563e','#67553f'),('#4b3b29','#4b3c2b')],ST=[('#ac9681','#ab9682'),('#8f7c69','#907d6b')],SO=[('#7b4d29','#794d2c'),('#4a2d16','#4b2f1a')],HA=[('#754727','#744729'),('#4b2c16','#4d2f1a')],BK=[('#e19e4b','#d9994d'),('#99622a','#97632f'),('#b87d3b','#b87e40')])

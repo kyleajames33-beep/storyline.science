@@ -1,0 +1,17 @@
+// Hips, knees and feet for the grown-ups of Episode 4 (1 Jan 2027), shared by jenner2, jennersleeve, jennercarry, jennerask, jennerdoor, jennerknife, woman1802.
+// legs(LEG,o): LEG={N:{S:hip,E:knee,W:ankle},F:{...}} as drawn -> (S,p) => {N:fn,F:fn,th:{N,F} how far each thigh has turned (degrees), dx:{N,F} how far each knee has moved sideways}
+//   p.foot:{N:[dx,dy,turn],F:[...]} where the foot is, off its place. p.x, p.y move the hips, the knees give by themselves, forward (to the right as drawn; o.back:true the other way round)
+// walker(P,start,steps,air): real steps from gait.js. steps [[foot, when it lands, how far from his place (units)],...]. const w=walker(...); w.dress(p,t,{N:true,F:false}) puts hips, feet, lean and (where true) the swing of that arm into p; draw him at a fixed x
+const {rot,sm,cl,mix,limb,ang,len,cos,sin,R}=require('../twinplus');const gait=require('../gait');
+function legs(LEG,o={}){return(S,p)=>{const q=p.foot||{},X=p.x||0,Y=p.y||0,r={th:{},dx:{},E:{}};for(const k of['F','N']){const A=LEG[k],f=q[k];if(!f&&!X&&!Y){r[k]=(x,y)=>[x,y];r.th[k]=0;r.dx[k]=0;r.E[k]=A.E;continue;}
+  const [dx,dy,h]=f||[0,0,0],H=[A.S[0]+X,A.S[1]+Y],T=[A.W[0]+dx,A.W[1]+dy],l1=len(A.S,A.E),l2=len(A.E,A.W),D=len(H,T),z=D>(l1+l2)*.9995?D/(l1+l2)*1.0005:1,L1=l1*z,L2=l2*z,g=o.back?-1:1,a=ang(H,T)*R-g*Math.acos(cl((L1*L1+D*D-L2*L2)/(2*L1*D),-1,1)),E=[H[0]+cos(a)*L1,H[1]+sin(a)*L1];
+  const B={S:H,E,W:T,h:(h||0)-(ang(E,T)-ang(A.E,A.W))};const bd=(x,y)=>[x+X,y+Y];r[k]=limb(A,B,bd,{ew:o.ew||55,sew:o.sew||[-100,10]});r.th[k]=ang(H,E)-ang(A.S,A.E);r.dx[k]=E[0]-A.E[0];r.E[k]=E;}return r;};}
+// joints for gait.js from the same table. toe and heel of each foot as drawn. stand:{N:dx,F:dx}: when he is drawn with his feet apart, how far each foot has to go from its drawn place to stand under him (the steps are counted from there)
+const joints=(LEG,toe,heel,stand={})=>{const o={legs:{},real:{},stand:{N:stand.N||0,F:stand.F||0}};for(const k of['N','F']){const A=LEG[k],d=o.stand[k],m=q=>[q[0]+d,q[1]],T=m(A.W),l1=len(A.S,A.E),l2=len(A.E,A.W),D=len(A.S,T),a=ang(A.S,T)*R-Math.acos(cl((l1*l1+D*D-l2*l2)/(2*l1*D),-1,1));
+ o.legs[k]={hip:A.S,knee:d?[A.S[0]+cos(a)*l1,A.S[1]+sin(a)*l1]:A.E,ank:T,toe:m(toe[k]),heel:m(heel[k])};o.real[k]=A.W;}o.toe=o.legs.F.toe;o.heel=o.legs.F.heel;return o;};
+function walker(P,start,steps,air=.36,back=false){const W=gait.walk({J:P.J},start,steps,air,back),A=P.J.real;
+ W.feet=t=>{const b=W(t),foot={};for(const k of['N','F'])foot[k]=[b.legs[k].x-A[k][0],b.legs[k].y-A[k][1],b.legs[k].a||0];return{x:b.x,y:b.y,foot};};
+ W.dress2=(p,t,o={})=>{const q={};W.dress(q,t,{N:true,F:true});const f=W.feet(t);p.x=(p.x||0)+f.x;p.y=(p.y||0)+f.y;p.foot=f.foot;p.chest=(p.chest||0)+(q.chest||0)*(o.lean??1);p.head=(p.head||0)+(q.head||0)*(o.lean??1);p.sway=(p.sway||0)+(q.coat||0)*.8;p.arm=p.arm||{};for(const k of['N','F'])if(o[k]){const a=q['arm'+k],b=p.arm[k]||{},z=o.k??.8;p.arm[k]={...b,u:(b.u||0)+a.u*z,f:(b.f||0)+a.f*z};}return p;};return W;}
+// a row of steps at an even pace: paces(first foot, from, to, length of a step, time the first foot lands, time between steps) -> [[foot,t,x],...], the last one closes up
+function paces(k,from,to,len_,t,dt){const o=[],d=Math.sign(to-from)||1;let x=from;while((to-x)*d>1){x=d>0?Math.min(to,x+len_):Math.max(to,x-len_);o.push([k,+t.toFixed(3),x]);k=k==='N'?'F':'N';t+=dt;}o.push([k,+t.toFixed(3),to]);return o;}
+module.exports={legs,joints,walker,paces};

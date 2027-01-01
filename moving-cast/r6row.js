@@ -1,0 +1,4 @@
+// several states of one place side by side: node r6row.js "expr" OUT.jpg x0,y0,x1,y1 zoom cols "{..}" "{..}" ...   (each {t:..,...options})
+const S=require('./set3'),{createCanvas,fs}=S;const [,,ex,out,b,z,cols,...O]=process.argv;const A=eval(ex),[x0,y0,x1,y1]=b.split(',').map(Number),k=+z,w=Math.round((x1-x0)*k),h=Math.round((y1-y0)*k),n=+cols,cv=createCanvas(w*n,h*Math.ceil(O.length/n)),x=cv.getContext('2d');
+O.forEach((s,i)=>{const o=eval('('+s+')'),p=createCanvas(w,h),c=p.getContext('2d');c.fillStyle='#ff40ff';c.fillRect(0,0,w,h);const cam=()=>c.setTransform(k,0,0,k,-x0*k,-y0*k);cam();if(o.draw)o.draw(c,A,cam);else{A.back(c,o.t||0,o);cam();A.front(c,o.t||0,o);}x.drawImage(p,(i%n)*w,Math.floor(i/n)*h);});
+fs.writeFileSync(out,/png$/.test(out)?cv.toBuffer('image/png'):cv.toBuffer('image/jpeg',90));
