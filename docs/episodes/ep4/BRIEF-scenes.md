@@ -21,6 +21,14 @@ The standard is scene 4: `/home/claude/w/kit/sN4.js` (code) and `/home/claude/w/
 9. Movements take time: a hand from the side to the chest .35 to .5 s, a step .5 s, sitting down .7 s, with a little settling after. `T(0,[[start,length,value,springiness]])`.
 10. No slow zoom, no pulse, no wobble, no whispering, nothing childish. The jokes are played straight. The sad moments are still: nothing else moves, no music on top.
 
+## Learned from scenes 1 and 2 (`sN1.js`, `sN2.js`: read them too, they are short)
+- One voice can drive several drawings: in `E.cast('J9',{jenner:jk,...})` the key is who talks; then `put(x,otherDrawing,X.p('jenner',t,{...}),...)` for any other drawing of him.
+- One function per shot, a `CUT` list, `shot(t)`. Camera `[x,y,zoom]` stays still inside a shot. Put a time test for a camera safely after the cut, never 0.4 s before it (that made a cut nobody planned).
+- Before you write, draw the empty place and every pose you will use next to each other at the real size (a small test file in your own folder under /tmp), so you know where hands and doors meet.
+- Standing people who have no walking drawing: change place on a cut, or take one real step with `stride()` of `people/standing.js` or `p.foot`. Nobody glides.
+- What a door does is seen: Des's copper door needs an edge, a hinge and a shadow; whoever goes in goes in on the cut.
+- A pose with only one arm position (a fist up, a pointing arm): start the shot with the arm already there, or keep the arm out of the frame. Don't invent an arm.
+
 ## Check before you say it is done
 1. `node sN<k>.js sheet OUT.jpg t1,t2,... cols width [x:y:w:h]` for stills. Look at every movement in steps of 0.08 s, large. Look at hands, feet, necks at scale.
 2. `./rend.sh N<k> FRAMES j<k>sound.py /home/claude/w/ep4v/N<k>.mp4` (FRAMES = seconds x 24, rounded; `M10` in the comment of rend.sh is Episode 3's naming). One render at a time per helper.

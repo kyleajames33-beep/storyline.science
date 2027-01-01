@@ -11,4 +11,6 @@ function tufts(c,t,L,cols=['#4f8f2a','#3f7a22'],lw=0){for(const [x,y,s,n=8]of L)
 const swayUp=(A,c,k,t,o)=>{const {y0,h,k:z=3,ph=0}=o,g=S.gust(t*.8+ph);A.warp(c,k,([x,y])=>{const u=cl((y0-y)/h,0,1.3),a=u*u*z;return[x+a*(g*.8+.7*sin(t*1.4+ph+y*.006)),y+a*.16*sin(t*1.7+x*.02)];});};
 // leaves big enough to see one by one: whole twigs move, no leaf is ever bent. o={x,y: where the twigs come from, r: how far they reach, k: how strong, shake 0..1}
 function leafy(c,A,k,t,o={}){const {x:ox=0,y:oy=0,r=480,k:z=1,ph=0,shake:h=0}=o,g=S.gust(t+ph);A.warp(c,k,([x,y])=>{const a=cl(Math.hypot(x-ox,y-oy)/r,0,1.25);return[x+z*(a*(4.2*g+3.4*sin(t*1.25-x*.006+ph))+(.5+a)*1.3*sin(t*2.3+x*.022+y*.012))+h*5*(.3+a)*sin(t*33+x*.014),y+z*(a*3.4*sin(t*1.1+x*.009+ph)+(.4+a)*1.1*sin(t*2.7+x*.026))+h*4*(.3+a)*sin(t*27+x*.017+1)];});}
-module.exports={leafy,sun,glass,tufts,swayUp};
+// breath in the cold: one soft cloud with every breath out, it goes forward, grows and is gone. x,y the mouth, ph: another number for everybody
+function breath(c,x,y,t,dir=1,ph=0,col='226,236,250',k=1){const T=3.3+.35*sin(ph*7.3),u=((t+ph*1.37)%T)/T;for(let i=0;i<4;i++){const v=cl((u-.05*i)/.62);if(v<=0||v>=1)continue;const X=x+dir*(8+62*Math.sqrt(v)*(1-.13*i))*k,Y=y+(4-22*v*v+5*sin(i*2.1+ph))*k,r=(5+17*v)*(1-.14*i)*k;c.fillStyle=`rgba(${col},${(.44*Math.pow(1-v,1.3)*Math.min(1,v*7)).toFixed(3)})`;c.beginPath();c.ellipse(X,Y,r*1.25,r,0,0,7);c.fill();}}
+module.exports={leafy,breath,sun,glass,tufts,swayUp};

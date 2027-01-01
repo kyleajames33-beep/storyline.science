@@ -1,15 +1,10 @@
-# Jayden runs to the right with James under his near arm (Episode 4, scene 6): jay-carry.png and jay-carry2.png (the same page, the legs the other way round). python3 build_jaycarry.py
+# Jayden runs to the right with James under his near arm (Episode 4, scene 6): jay-carry.png. jay-carry2.png is the same picture with the legs the other way round. python3 build_jaycarry.py
 from r1set import *
 A=lambda **k:Reg('jay-carry',th=40,paper=170,gaps=[(643,659)],**k);B=lambda **k:Reg('jay-carry2',th=40,paper=170,gaps=[(641,659)],**k);P={};E={}
 j=Pal(J,sk='#fcb17c',sks='#e78f5f',ha='#a0663e',has='#6d4028',sh='#fde6c9',shs='#ebc8a3',br='#ad7349',brs='#8a5735',pa='#d69e6e',bt='#d8a374',bw='#71422a')
 y=Pal(Y,sk='#fca96c',sks='#e38a56',sh='#8497ad',shs='#61708a',nv='#2d4260',cr='#fcead3',crs='#e8c39d',br='#86543a',brs='#693f2d',bl='#7e91a8',bls='#65768c',ha='#7d4d37',has='#5f3b2a',hal='#aa6844',bw='#683f2c')
 SK=j('sk','sks');HA=j('ha','has');SH=j('sh','shs');BR=j('br','brs');YS=y('sk','sks');YL=y('br','brs','sk','sks','cr','crs','bl','bls');YC=y('sh','shs','nv','cr','crs')
-# ------------------------------------------------ four legs: near and far, each once behind and once in front; every one goes up to the hip, where James lies over it
-WB=[(40,1010),(190,985),(300,1020),(270,1090),(230,1254),(40,1254)];WF=[(820,845),(945,820),(1100,870),(1100,1010),(820,1020)]
-r=A();r.paint([(386,800),(440,730),(520,690),(620,690),(660,750),(600,810),(560,828),(500,830),(460,800),(430,792)],y['br']);P['nB']=r.piece(YL,[(490,822),(440,860),(330,915),(210,1040)]+r.within(WB,.7),small=25)
-r=A();r.paint([(560,690),(660,690),(740,740),(736,790),(714,812),(660,800),(590,810)],y['br']).paint([(700,780),(760,770),(900,770),(912,800),(880,820),(800,820),(768,804),(716,798)],y['sk']).ink([(712,800),(768,806),(806,822)],9).ink([(760,770),(850,766),(890,766),(905,774)],8).ink([(694,690),(740,742),(738,782)],9);P['fF']=r.piece(YL,[(680,810),(705,812),(860,815),(880,875)]+r.within(WF,.7),small=25)
-r=B();r.paint([(412,805),(450,720),(540,680),(640,680),(720,740),(728,800),(700,810),(560,826),(470,820)],y['br']).ink([(640,680),(716,736),(730,800)],9).paint([(736,790),(790,772),(900,770),(912,800),(870,830),(800,850),(734,856)],y['sk']).paint([(760,848),(820,838),(852,826),(856,880),(847,884),(838,862),(818,846)],y['sk']).ink([(724,858),(780,854),(816,850),(834,860),(841,886)],7).ink([(728,790),(790,770),(850,766),(890,766),(905,774)],8);P['nF']=r.piece(YL,[(660,832),(713,820),(736,842),(870,840),(864,898)]+r.within(WF,.7),small=25)
-r=B();r.paint([(396,800),(440,720),(540,690),(620,720),(600,800),(480,850),(440,880),(400,850)],y['br']);P['fB']=r.piece(YL,[(385,858),(445,870),(320,930),(210,1040)]+r.within(WB,.7),small=25)
+# the legs are those of jay-run.png / jay-run2.png (people/jayrun.js, list R3): the two drawings have them in the same place, the same size, to the unit
 # ------------------------------------------------ Jayden's upper body
 r=A();r.paint([(494,636),(586,650),(600,720),(500,720),(480,660)],y['sh']).ink([(592,650),(600,690),(604,720)],9)
 P['ytorso']=r.piece(YC,[(640,480),(722,390),(770,408),(735,445),(739,427),(732,458),(620,382),(583,396),(580,433),(550,443),(525,458),(478,464),(548,528),(805,418),(824,432),(830,463),(863,454)],small=40)

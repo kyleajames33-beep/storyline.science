@@ -16,8 +16,8 @@ def thinner(g,part=.27,th=62):      # every line loses this part of its width, h
     fat=cv2.dilate(((ds>3.2)).astype(np.uint8),el(8))>0;halo=(d==0)&(cv2.dilate(d,el(4))>0)&fat;m=ring|halo;G[m]=near[m];return cv2.resize(G,(g.shape[1],g.shape[0]),interpolation=cv2.INTER_AREA)
 class Up(Reg):
     """a drawing made small, brought to the size of the others (k times) and its lines to their thickness. all points are given as in the small drawing, the pieces come out k times as big"""
-    def __init__(s,name,k=1.5,thin=.27,**kw):
-        s.k=k;g=cv2.imread(name if '/' in name else D_+name+'.png');g=cv2.resize(g,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);g=thinner(g,thin) if thin else g;gp=[(x*k,y*k) for x,y in kw.pop('gaps',[])];super().__init__(g,gaps=gp,**kw)
+    def __init__(s,name,k=1.5,thin=.27,tth=62,**kw):
+        s.k=k;g=name if isinstance(name,np.ndarray) else cv2.imread(name if '/' in name else D_+name+'.png');g=cv2.resize(g,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC);g=thinner(g,thin,tth) if thin else g;gp=[(x*k,y*k) for x,y in kw.pop('gaps',[])];super().__init__(g,gaps=gp,**kw)
     def q(s,P):return P if isinstance(P,np.ndarray) else [(x*s.k,y*s.k) for x,y in P]
     def at(s,x,y):return super().at(x*s.k,y*s.k)
     def paint(s,P,c,curve=False):return super().paint(s.q(P),c,curve)
@@ -27,3 +27,16 @@ class Up(Reg):
     def core(s,P,c,r=3):return super().core(s.q(P),c,r)
     def mask(s,ids=(),cut={},tiny=260):return super().mask(ids,{i:(s.q(P) if np.isscalar(P[0][0]) else [s.q(p) for p in P]) for i,P in cut.items()},tiny)
     def piece(s,pal,ids=(),cut={},add=(),less=(),**k):return super().piece(pal,ids,cut,[s.q(p) for p in add],[s.q(p) for p in less],**k)
+def autopal(r,ids,tol=26,share=.07,k=.965):      # the flat colours of these fields, biggest first, as (drawn, painted)
+    o=[]
+    for i in sorted(ids,key=lambda i:-r.st0[i][4]):
+        if r.st0[i][4]<40:continue
+        m=cv2.erode((r.l0==i).astype(np.uint8),el(2))>0;q=cv2.cvtColor(cv2.bilateralFilter(r.raw,7,26,4),cv2.COLOR_BGR2LAB)[m].astype(np.float32) if m.sum()>60 else r.raw[r.l0==i][:0]
+        if len(q)<30:
+            z=np.median(r.raw[r.l0==i],0)[::-1];c=[(1,z)]
+        else:
+            q=q[::max(1,len(q)//6000)];_,l,C=cv2.kmeans(q,3,None,(3,30,.4),3,cv2.KMEANS_PP_CENTERS);n=np.bincount(l.ravel(),minlength=3)/len(q);B=cv2.cvtColor(np.clip(C,0,255).astype(np.uint8)[None],cv2.COLOR_LAB2BGR)[0][:,::-1];c=sorted(((n[j],B[j]) for j in range(3)),key=lambda t:-t[0])
+        for s,z in c:
+            if s<share or all(v>243 for v in z):continue
+            if all(np.abs(np.array(z,int)-np.array(y)).sum()>tol for y in o):o.append([int(v) for v in z])
+    h=lambda z,f=1:'#%02x%02x%02x'%tuple(int(round(v*f)) for v in z);return [(h(z),h(z,k)) for z in o]

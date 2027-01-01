@@ -92,3 +92,9 @@ def greens(g):v=g.astype(int);return (v[...,1]-v[...,0]>20)&(v[...,1]>v[...,2]*.
 def browns(g):v=g.astype(int);return (v[...,2]-v[...,1]>18)&(v[...,2]-v[...,0]>18)
 def moved(a,m,name,ok=None,grow=3,**k):a.lay(name,m,**{**dict(mn=40),**k});nearfill(a,dil(m,grow),ok);return m
 circ=lambda x,y,r,r2=None:[(x+r*np.cos(t),y+(r2 or r)*np.sin(t)) for t in np.linspace(0,6.28,40)]
+def holeof(a,at,d=22,P=None,ins=1.2,n=64):      # the outline of a dark flat opening, found from the drawing itself. at: a point in it
+    m=nearc(a,at[0],at[1],d)|a.black()[0]&False
+    if P is not None:m&=a.m(P)
+    m=cls(m,2);k,l,st,_=cv2.connectedComponentsWithStats(m.astype(np.uint8),connectivity=4);m=l==l[int(at[1]*Z),int(at[0]*Z)];m=ero(fillh(m),int(ins*Z));c,_=cv2.findContours(m.astype(np.uint8),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);q=max(c,key=len)[:,0].astype(np.float32);q=cv2.approxPolyDP(q.reshape(-1,1,2),1.0,True)[:,0];return [(float(x)/Z,float(y)/Z) for x,y in q]
+def topline(a,x0,x1,y0,y1,yb,tb=None,sm=0):      # everything from the first dark line between y0 and y1 down to yb, column by column (the top of a hedge)
+    b=a.black(tb=tb)[0];m=np.zeros((a.H,a.W),bool);X=np.arange(max(0,int(x0*Z)),min(a.W,int(x1*Z)+1));s=b[int(y0*Z):int(y1*Z)][:,X];has=s.any(0);t=np.where(has,s.argmax(0),0).astype(float);t=np.interp(np.arange(len(X)),np.where(has)[0],t[has]);t=cv2.medianBlur(t.astype(np.float32).reshape(1,-1),5)[0];yy=np.arange(a.H)[:,None];m[:,X]=(yy>=(t+int(y0*Z))[None])&(yy<yb*Z);return m
