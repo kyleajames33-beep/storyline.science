@@ -1,0 +1,58 @@
+# List D: places and things saved (places here, things in ../props)
+Chats: hut https://chatgpt.com/c/6b36f0ea-8fc0-83ec-b513-64447b6fb9b0 · things https://chatgpt.com/c/6b36f14b-57fc-83ec-be82-7898b8bc99fb
+
+## Places (1672x941)
+- hut: good
+- hut-door: good, same as hut to the pixel outside the door
+- hut-open: good, same as hut-door to the pixel outside the door
+## Things (trimmed, 12 px white round them)
+- biscuit, form, form-small, pencil, pot, stool, knife: good
+- (things) biscuit-half: good, a little lighter than biscuit
+- (place) hut-rake, hut-C, hut-doorC: good
+- (place) garden, garden-C: good (garden chat https://chatgpt.com/c/6b36f615-f490-83ec-adfb-f4e969a9921b)
+- sets/hut-doorC-open: good
+- sets/hut-eve: good
+- sets/hut-eve-C: good
+- sets/hut-morning: good; the open window covers the left end of the small shelf
+- sets/hut-winter: good
+- sets/field: good; the two small flower clumps at the bottom end 14 px above the edge
+- sets/garden-hutdoor: good
+- sets/garden-dusk: good
+- sets/garden-tree: good
+- sets/field-C: good
+- sets/field-morning: good
+- sets/lane: good; gate front left as in the list (the storyboard has it on the right)
+- sets/stable: good; a faint soft edge round the moon
+- sets/hall: good
+- sets/garden-dusk-door: good
+- sets/garden-night-step: good, same layout as garden-dusk-door
+- sets/tunnel: good
+- sets/hall-open: good. Built from hall: only the door (from ChatGPT's 3rd version) and the sunlight patch differ, everything else is hall to the pixel (script up/D-hallopen.py, ChatGPT's own picture in up/D-raw)
+- sets/hall-table: good
+- sets/tunnel-dark: good, same layout as tunnel
+- props/bench: good
+- sets/hall-late: good
+- sets/london: good; a few small cobble bumps lie in the street
+- sets/london-C: good; the window's top bars are just outside the picture
+- sets/hall-late-table: good
+- sets/ship: good
+- sets/roses: good
+- sets/roses-C: good; outlines a touch thicker than in roses
+- sets/ship-C: good
+- sets/hall-outside: good; no birds; the roof has many fine lines
+- sets/veggie-night: good; same tank and gum tree as Episode 3's yard
+- sets/yard-table: good; flat shadows under table, chair and tank stand
+- props/barrow: good
+- props/pox: good (for lining up with pox-awake: drawn at 210,45 on a 1254x1254 page)
+- props/bed: good
+- props/pox-awake: good, fits exactly on pox, greens matched to pox
+- props/candle: good
+- props/jumper: good
+- props/pox-sit: good, greens brought in line with pox
+- props/bucket-water: good
+- props/letter: good; only wavy lines, nothing to read
+- props/cell: good; I closed a gap in the left eye's outline by script (ChatGPT's own picture in up/D-raw)
+- props/cell-run: good; eye outline gap closed by script, as in cell
+- props/print: good; no words
+- props/esky: good
+- props/cell-old: good (2nd try; the 1st had a waist). A lighter blue than cell and cell-run, left as drawn: he is the old one
