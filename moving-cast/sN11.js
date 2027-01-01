@@ -24,7 +24,7 @@ const PK={des:[1182,852,19,ds],jay:[1190,884,26,jay],mate:[1206,1012,31,mate]},I
 function heads(c,t,o={}){for(const k of['des','jay','mate']){const [x,y,a,P]=PK[k],u=o.u===undefined?LEAN[k](t):o.u,m=px(HW,852),X_=x+110*(1-cl(u)),q={des:{pose:'hang',look:'hat'},jay:{pose:'rest',foot:{}},mate:{pose:'hang'}}[k];c.save();c.translate(x,y);c.rotate(-(a*u+(o[k+'A']||0))*Math.PI/180);c.translate(-x,-y);put(c,P,X.p(k,t,{...q,...(o[k]||{})}),{x:X_,y,m,dir:-1});c.restore();}}
 const DOOR=T(0,[[5.5,.55,1,.9]]);
 // Des and Mate look at the letter; Jayden looks up at Des when it comes to the cuckoos
-function s2(c,t){const q=sm(t,9.3,9.5);winter(c,t,[679,565,1.42],{door:DOOR(t),behind:'shed',out:x=>heads(x,t,{desA:2*Math.exp(-Math.pow((t-7.0)/.25,2)),
+function s2(c,t){const q=sm(t,9.3,9.5);winter(c,t,[668,565,1.42],{door:DOOR(t),behind:'shed',out:x=>heads(x,t,{desA:2*Math.exp(-Math.pow((t-7.0)/.25,2)),
   des:{eyes:[[0,[.9,.35]],[7.6,[.95,.15]],[9.5,[.5,.9]]],face:{brow:.15+.2*q,worry:.2}},jay:{eyes:[[0,[.95,.1]],[7.0,[.3,-.9]],[7.5,[.95,.1]],[9.4,[.2,-.95]]],face:{worry:.9,smile:-.2}},mate:{eyes:[[0,[.95,-.2]],[7.1,[.3,-.9]],[7.9,[.95,-.15]]],head:-3*sm(t,8.7,9.0),lv:{droop:.1}}})},
  {eyes:[[0,[.3,.9]],[7.9,[.35,.7]],[8.68,[.95,.05]],[9.5,[.3,.9]]],head:2.5*sin(t*.6)-7*sm(t,8.6,8.9)*(1-sm(t,9.45,9.75)),chest:1.2*sm(t,6.6,7.1),letter:{x:0,y:3*sin(t*.9)-5*sm(t,6.7,7.1),r:.8*sin(t*.7)}});}
 // ------------------------------------------------ 3. he turns it over, in case there's more
