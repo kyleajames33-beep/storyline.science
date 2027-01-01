@@ -112,7 +112,7 @@
 99. MATE: It does not say.
 100. JAYDEN: You're not giving him smallpox. He's eight.
 101. JENNER: I was eight, when they gave it to me.
-102. JENNER: Every doctor does it. A little smallpox, in a small cut. It's safer than catching it off somebody. You get it mildly, and then never again. Nearly all of them get better.
+102. JENNER: Every doctor does it. A little smallpox, in a small cut. It's safer than catching it off somebody. You get it mildly, and then never again. Nearly everybody gets better.
 103. JAYDEN: Nearly?
 104. JENNER: Some die.
 105. JENNER: They starved me for six weeks. Then they gave me the smallpox, and shut me in a stable with the other children.
@@ -239,7 +239,7 @@
 212. JAMES (30): Doctor Jenner lets us live here. Gave us the roses, too.
 213. JAYDEN: What happened to your arm?
 214. JAMES (30): They've tried the smallpox on me twenty times since you left. To make sure. I never got it.
-215. JAYDEN: Did he ask you first?
+215. JAYDEN: Did Doctor Jenner ask you first?
 216. JAMES (30): Every time. I said no once.
 217. JAYDEN: What'd he do?
 218. JAMES (30): Went home.
