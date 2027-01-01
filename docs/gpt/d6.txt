@@ -108,185 +108,186 @@
 92. JAMES: Is there dinner?
 93. JAYDEN: Yeah.
 94. JAMES: All right.
-95. JAYDEN: Where's the shed gone?
+95. JAYDEN: Where's Des's shed gone?
 96. MATE: It stops, sometimes. It always starts again.
 97. JAYDEN: When?
 98. MATE: It does not say.
-99. JAYDEN: You're not giving him smallpox. He's eight.
-100. JENNER: I was eight, when they gave it to me.
-101. JENNER: Every doctor does it. You put a little smallpox in a small cut. You get it mildly, and then never again.
-102. JAYDEN: What if it isn't mild?
-103. MATE: Then you die. I have read about it.
-104. JENNER: They starved me for six weeks, and shut me in a stable with the other children.
-105. JAMES: Like horses?
-106. JENNER: Yes.
-107. JAYDEN: Did anyone ask you?
-108. JENNER: No. I still don't sleep well.
-109. DES: Have you tried warm milk?
-110. JENNER: If the cowpox works, nobody ever goes in that stable again.
-111. JAYDEN: And if it doesn't work?
-112. JENNER: Then James could die.
+99. JENNER: Where are you taking him?
+100. JAYDEN: You're not giving him smallpox. He's eight.
+101. JENNER: I was eight, when they gave it to me.
+102. JENNER: Every doctor does it. You put a little smallpox in a small cut. You get it mildly, and then never again.
+103. JAYDEN: What if it isn't mild?
+104. MATE: Then you die. I have read about it.
+105. JENNER: They starved me for six weeks, and shut me in a stable with the other children.
+106. JAMES: Like horses?
+107. JENNER: Yes.
+108. JAYDEN: Did anyone ask you?
+109. JENNER: No. I still don't sleep well.
+110. DES: Have you tried warm milk?
+111. JENNER: If the cowpox works, nobody ever goes in that stable again.
+112. JAYDEN: And if it doesn't work?
+113. JENNER: Then James could die.
 
 [new scene]
-113. JAMES: Is that form for you?
-114. JAYDEN: Yeah. I'm meant to get a needle today.
-115. JAMES: Is it big?
-116. MATE: It is smaller than that.
-117. JAMES: What's it for?
-118. JAYDEN: So you don't catch whooping cough and stuff.
-119. JAMES: Next door's baby died of that.
-120. JAYDEN: What, of a cough?
-121. JAMES: Are you scared of the needle?
-122. JAYDEN: Nah.
-123. JAYDEN: A bit.
-124. JAMES: I'll have the cowpox, if you have your needle.
-125. JAMES: Shake on it.
-126. JAYDEN: All right. But only the cowpox. Not the smallpox.
-127. JENNER: Only the cowpox. Today.
-128. JAYDEN: Now you sign it. Just for the cowpox.
-129. JAMES: I can't write.
-130. JAYDEN: Draw something, then.
-131. JENNER: Ready, James?
-132. JAMES: You can hold my hand if you want.
-133. JENNER: That's the cowpox in. Now we wait.
+114. JAMES: Is that form for you?
+115. JAYDEN: Yeah. I'm meant to get a needle today.
+116. JAMES: Is it big?
+117. MATE: It is smaller than that.
+118. JAMES: What's it for?
+119. JAYDEN: So you don't catch whooping cough and stuff.
+120. JAMES: Next door's baby died of that.
+121. JAYDEN: What, of a cough?
+122. JAMES: Are you scared of the needle?
+123. JAYDEN: Nah.
+124. JAYDEN: A bit.
+125. JAMES: I'll have the cowpox, if you have your needle.
+126. JAMES: Shake on it.
+127. JAYDEN: All right. But only the cowpox. Not the smallpox.
+128. JENNER: Only the cowpox. Today.
+129. JAYDEN: Now you sign it. Just for the cowpox.
+130. JAMES: I can't write.
+131. JAYDEN: Draw something, then.
+132. JENNER: Ready, James?
+133. JAMES: You can hold my hand if you want.
+134. JENNER: That's the cowpox in. Now we wait.
 
 [new scene]
 [on screen: Day nine]
-134. JAMES: I've got a headache.
-135. JAYDEN: That'd be the cowpox.
-136. JAMES: What's it doing in there?
-137. JAYDEN: Do you play footy?
-138. JAMES: With the pig's bladder?
-139. JAYDEN: ...Yeah. All right. So your team has to play the biggest blokes in town. That's the smallpox. You'd get smashed.
-140. JAYDEN (voice): So first you get a practice game, against their little brothers. That's the cowpox. Same family. Same tricks.
+135. JAMES: I've got a headache.
+136. JAYDEN: That'd be the cowpox.
+137. JAMES: What's it doing in there?
+138. JAYDEN: Do you play footy?
+139. JAMES: With the pig's bladder?
+140. JAYDEN: ...Yeah. All right. Say the biggest blokes in town want a game. That's the smallpox. You'd get smashed.
+141. JAYDEN (voice): So first you get a go at their little brothers. That's the cowpox. Same family. Same tricks.
 [on screen: Antibodies]
-141. JAYDEN (voice): Your body has to work out how to stop them. That takes a while.
-142. JAMES (voice): Then what?
-143. JAYDEN (voice): Then you win. And your body remembers how it did it. So when the big blokes turn up, it's ready.
-144. JAMES: So I'm ready for the smallpox?
-145. JAYDEN: I hope so.
+142. JAYDEN (voice): Your body doesn't know how to stop them. It just tries stuff.
+143. JAMES (voice): Then what?
+144. JAYDEN (voice): Then something works. And it remembers. So when the big blokes turn up, it's ready.
+145. JAMES: So I'm ready for the smallpox?
+146. JAYDEN: I hope so.
 
 [new scene]
 [on screen: Day fourteen]
-146. MATE (voice): On day fourteen James was better, and the door was working again.
-147. DES: Righto. Home?
-148. JAYDEN: You can still come to my place, if you want.
-149. JAMES: Who'd help my dad?
-150. JAYDEN: Then I'm staying too. When Doctor Jenner comes back with the smallpox, he's asking you first.
-151. DES: That's five weeks. I'll tell Blossom.
-152. MATE: At home it is still this afternoon.
+147. MATE (voice): On day fourteen James was better, and the door was working again.
+148. DES: Righto. Home?
+149. JAYDEN: You can still come to my place, if you want.
+150. JAMES: Who'd help my dad?
+151. JAYDEN: Then I'm staying too. When Doctor Jenner comes back with the smallpox, he's asking you first.
+152. DES: That's five weeks. I'll tell Blossom.
+153. MATE: At home it is still this afternoon.
 
 [new scene]
 [on screen: Day forty-eight]
-153. MATE (voice): On day forty-eight, Doctor Jenner came back with the smallpox.
-154. JAYDEN: He's fine. Can't you just leave it there?
-155. JENNER: And if the cowpox hasn't worked? He'll think he's safe, and he isn't.
-156. JAYDEN: He only shook on the cowpox. You have to ask him.
-157. JENNER: Ask him.
-158. JAYDEN: Yeah.
-159. JENNER: James. I'd like to try the smallpox now, to see if the cowpox worked. May I?
-160. JAMES: Will it hurt?
-161. JENNER: Yes.
-162. JAMES: Will I get sick?
-163. JENNER: I don't know.
-164. JAYDEN: You can say no, James.
-165. JAMES: If it works, does nobody have to go in the stable?
-166. JENNER: Nobody. Not ever.
-167. JAMES: All right, then. You can do it.
-168. JENNER: That's the smallpox in.
+154. MATE (voice): On day forty-eight, Doctor Jenner came back with the smallpox.
+155. JAYDEN: He's fine. Can't you just leave it there?
+156. JENNER: And if the cowpox hasn't worked? He'll think he's safe, and he isn't.
+157. JAYDEN: He only shook on the cowpox. You have to ask him.
+158. JENNER: Ask him.
+159. JAYDEN: Yeah.
+160. JENNER: James. I'd like to try the smallpox now, to see if the cowpox worked. May I?
+161. JAMES: Will it hurt?
+162. JENNER: Yes.
+163. JAMES: Will I get sick?
+164. JENNER: I don't know.
+165. JAYDEN: You can say no, James.
+166. JAMES: If it works, does nobody have to go in the stable?
+167. JENNER: Nobody. Not ever.
+168. JAMES: All right, then. You can do it.
+169. JENNER: That's the smallpox in.
 
 [new scene]
-169. JENNER: Have you had the smallpox yourself?
-170. JAYDEN: Nah. Never.
-171. JENNER: Then you can't go in. You'd catch it off him.
-172. DES: I'll sit with him. I've had the cowpox. Off Blossom.
-173. MATE: She did do that to you.
-174. DES: She didn't mean it.
-175. MATE (voice): Inside James, the big blokes had arrived. Now his body had to remember.
-176. DES: Nothing yet.
+170. JENNER: Have you had the smallpox yourself?
+171. JAYDEN: Nah. Never.
+172. JENNER: Then you can't go in. You'd catch it off him.
+173. DES: I'll sit with him. I've had the cowpox. Off Blossom.
+174. MATE: She did do that to you.
+175. DES: She didn't mean it.
+176. MATE (voice): Inside James, the big blokes had arrived. Now his body had to remember.
 177. DES: Nothing yet.
-178. MATE (voice): We waited fourteen nights.
-179. JAYDEN: Des is late.
-180. JENNER: Yes.
-181. JAYDEN: Go and look, then.
-182. JENNER: Do you know much about cuckoos?
-183. JAYDEN: Are you scared to go in?
-184. JENNER: I'm quite well known for cuckoos.
-185. JAYDEN: Go on, then.
-186. JENNER: The day a cuckoo hatches, it pushes all the other chicks out of the nest.
-187. MATE: Does it mean to?
-188. JENNER: No. It's one day old. It doesn't know what it's doing.
-189. JENNER: I'm forty-seven.
-190. JAYDEN: Des. Where's James?
-191. DES: He was in the bed.
-192. JAYDEN: James!
+178. DES: Nothing yet.
+179. MATE (voice): We waited fourteen nights.
+180. JAYDEN: Des is late.
+181. JENNER: Yes.
+182. JAYDEN: Go and look, then.
+183. JENNER: Do you know much about cuckoos?
+184. JAYDEN: Are you scared to go in?
+185. JENNER: I'm quite well known for cuckoos.
+186. JAYDEN: Go on, then.
+187. JENNER: The day a cuckoo hatches, it pushes all the other chicks out of the nest.
+188. MATE: Does it mean to?
+189. JENNER: No. It's one day old. It doesn't know what it's doing.
+190. JENNER: I'm forty-seven.
+191. JAYDEN: Des. Where's James?
+192. DES: He was in the bed.
+193. JAYDEN: James!
 
 [new scene]
-193. JAMES: Am I sick yet?
-194. JENNER: No fever. No spots. You're well, James.
-195. JAYDEN: What are you doing out here?
-196. JAMES: Des snores.
-197. JAYDEN: So it worked?
-198. JENNER: It worked.
-199. JAMES: Your turn, then.
-200. JAYDEN: For what?
-201. JAMES: Your needle. You shook on it.
+194. JAMES: Am I sick yet?
+195. JENNER: No fever. No spots. You're well, James.
+196. JAYDEN: What are you doing out here?
+197. JAMES: Des snores.
+198. JAYDEN: So it worked?
+199. JENNER: It worked.
+200. JAMES: Your turn, then.
+201. JAYDEN: For what?
+202. JAMES: Your needle. You shook on it.
 
 [new scene]
-202. DES: Righto. Home.
-203. JAYDEN: We could stay a bit.
-204. JAMES: You shook on it!
-205. JAYDEN: I know, I know. See you, James.
+203. DES: Righto. Home.
+204. JAYDEN: We could stay a bit.
+205. JAMES: You shook on it!
+206. JAYDEN: I know, I know. See you, James.
 [on screen: Berkeley, years later]
-206. JAYDEN: This isn't the shed.
-207. DES: No. That'll be the hinge.
-208. JAMES (30): Jayden? You haven't grown at all.
-209. JAYDEN: ...James?
-210. JAMES (30): Shh. You'll wake Doctor Jenner. He's only just got the hang of it.
-211. DES: Warm milk?
-212. JAMES (30): Every night.
-213. JAYDEN: What happened to your arm?
-214. JAMES (30): That's smallpox. He's tried it on me twenty times since you left, to make sure. I never caught it.
-215. JAYDEN: Did he ask you first?
-216. JAMES (30): Every time. I said no once.
-217. JAYDEN: What'd he do?
-218. JAMES (30): Went home.
-219. JAMES (30): Do people still get the smallpox, where you're from?
-220. JAYDEN: Nah. It's gone. Nobody anywhere's got it.
-221. JAMES (30): Gone where?
-222. JAYDEN: Enough people got vaccinated. It had nowhere left to go.
-223. JAMES (30): And how was your needle?
-224. JAYDEN: I haven't had it yet. I know. We shook on it.
-225. JAMES (30): Well. It's your arm.
-226. DES: There she is. That's the shed.
+207. JAYDEN: This isn't the shed.
+208. DES: No. That'll be the hinge.
+209. JAMES (30): Jayden? You haven't grown at all.
+210. JAYDEN: ...James?
+211. JAMES (30): Shh. You'll wake Doctor Jenner. He's only just got the hang of it.
+212. DES: Warm milk?
+213. JAMES (30): Every night.
+214. JAYDEN: What happened to your arm?
+215. JAMES (30): That's where he tried the smallpox on me. Twenty times, to make sure. I never caught it.
+216. JAYDEN: Did he ask you first?
+217. JAMES (30): Every time. I said no once.
+218. JAYDEN: What'd he do?
+219. JAMES (30): Went home.
+220. JAMES (30): Do people still get the smallpox, where you're from?
+221. JAYDEN: Nah. It's gone. Nobody anywhere's got it.
+222. JAMES (30): Gone where?
+223. JAYDEN: Enough people got vaccinated. It had nowhere left to go.
+224. JAMES (30): And how was your needle?
+225. JAYDEN: I haven't had it yet. I know. We shook on it.
+226. JAMES (30): Well. It's your arm.
+227. DES: There she is. That's the shed.
 
 [new scene]
-227. DOCTOR MOALA: There you are. You've been gone an hour.
-228. JAYDEN: I've been gone nine weeks.
-229. DOCTOR MOALA: You smell like a cow.
-230. JAYDEN: Have you still got my needle?
-231. DOCTOR MOALA: I kept you one. Where's your form?
-232. DOCTOR MOALA: Since when are you allergic to turnips?
-233. JAYDEN: That's not me. That's James.
-234. DOCTOR MOALA: And the cow?
-235. JAYDEN: That's how he signed it.
-236. DOCTOR MOALA: So who's this line for?
-237. JAYDEN: Me. You signed it, Mum. Nobody asked me.
-238. DOCTOR MOALA: Fair enough. Do you want your needle, Jayden?
-239. JAYDEN: Will it hurt?
-240. DOCTOR MOALA: A bit.
-241. JAYDEN: Yeah. All right.
-242. JAYDEN: Tilly? Can I hold your hand?
+228. DOCTOR MOALA: There you are. You've been gone an hour.
+229. JAYDEN: I've been gone nine weeks.
+230. DOCTOR MOALA: You smell like a cow.
+231. JAYDEN: Have you still got my needle?
+232. DOCTOR MOALA: I kept you one. Where's your form?
+233. DOCTOR MOALA: Since when are you allergic to turnips?
+234. JAYDEN: That's not me. That's James.
+235. DOCTOR MOALA: And the cow?
+236. JAYDEN: That's how he signed it.
+237. DOCTOR MOALA: And this line underneath?
+238. JAYDEN: That's mine. You signed it, Mum. Nobody asked me.
+239. DOCTOR MOALA: Fair enough. Do you want your needle, Jayden?
+240. JAYDEN: Will it hurt?
+241. DOCTOR MOALA: A bit.
+242. JAYDEN: Yeah. All right.
+243. JAYDEN: Tilly? Can I hold your hand?
 
 [new scene]
-243. JAYDEN: That didn't even hurt.
-244. MATE: You screamed for eleven seconds. I wrote it down.
-245. MATE: Doctor Moala. May I have one too?
-246. DOCTOR MOALA: I wouldn't know where to put it, love.
-247. DOCTOR MOALA: Stay close to him. He's had his. You can't catch it off him.
+244. JAYDEN: That didn't even hurt.
+245. MATE: You screamed for eleven seconds. I wrote it down.
+246. MATE: Doctor Moala. May I have one too?
+247. DOCTOR MOALA: I wouldn't know where to put it, love.
+248. DOCTOR MOALA: Stay close to him, then. He's had his. You can't catch whooping cough off him.
 [card on screen: Jenner wrote, "I selected a healthy boy, about eight years old." Nobody knows if anyone asked James. We made that part up.]
 [card on screen: Vaccination wiped out smallpox. It was declared gone in 1980. Jenner wasn't quite the first: a farmer called Benjamin Jesty tried cowpox 22 years earlier, on his wife and two of his sons, with a stocking needle.]
-248. MATE: Desmond. That is Blossom.
-249. DES: She followed me home.
-250. MATE: She has to go back. She is famous. Her hide is on the wall of a library in London.
-251. DES: She didn't mean it, love.
+249. MATE: Desmond. That is Blossom.
+250. DES: She followed me home.
+251. MATE: She has to go back. She is famous. Her hide is on the wall of a library in London.
+252. DES: She didn't mean it, love.

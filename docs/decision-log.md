@@ -382,4 +382,4 @@ the current truth is summarised in `CLAUDE.md`. Full pre-tidy CLAUDE.md: `docs/a
 
 ## 2 Jan 2027, 7:09 am: Kyle's yes to the system
 - **Decided (Kyle: "Yep"):** work this way (`docs/SYSTEM.md`) from now on, and remake Episode 4 with it, starting with the script and the new backgrounds.
-
+- **Done (Claude), 2 Jan, 7:10 to 8:00 am:** script version 12 (passed next to Episode 2, both orders), the policeman in Episode 2 walks in now (5:43) and Episode 2 passes the whole gate, 15 new places drawn. *Proposed, asked:* the story in five sentences, with London and the ship as Shorts.

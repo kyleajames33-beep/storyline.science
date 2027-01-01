@@ -177,12 +177,13 @@ NEXT: now somebody has to ask James | SAID: "Did anyone ask you?"
 JAYDEN: Yeah.
 + JAMES: All right.
 *James holds his arms up, to be carried. Jayden picks him up again, and runs into the hut. He opens the copper door. A rake, and a brick wall. He pushes the wall.*
-+ JAYDEN: Where's the shed gone?
++ JAYDEN: Where's Des's shed gone?
 *Mate has come in behind them.*
 + MATE: It stops, sometimes. It always starts again.
 JAYDEN: When?
 + MATE: It does not say.
-*Jayden sits James down on his stool, and stands in front of him. Jenner's in the doorway, out of breath, with Des behind him.*
+*Jayden sits James down on his stool, and stands in front of him. Jenner comes in at the door, out of breath, with Des behind him.*
++ JENNER: Where are you taking him?
 + JAYDEN: You're not giving him smallpox. He's eight.
 + JENNER: I was eight, when they gave it to me.
 *He takes off the good blue coat. Des holds it for him. He rolls up his sleeve. High on the arm there's an old round scar.*
@@ -247,7 +248,7 @@ JAMES: You can hold my hand if you want.
 ## 9. The little brothers
 WHERE: the hut | WHEN: day nine, evening
 WANTS: James wants to know what is going on in his arm
-TURN: his body has won once, and will remember | SAID: "And your body remembers how it did it."
+TURN: his body has won once, and will remember | SAID: "And it remembers."
 NEXT: will it be enough against the smallpox | SAID: "So I'm ready for the smallpox?"
 *ON SCREEN: Day nine. James in a small bed under the window, shivering, in Des's jumper, that comes down to his knees. Jayden's on the flowerpot.*
 JAMES: I've got a headache.
@@ -255,13 +256,13 @@ JAMES: I've got a headache.
 + JAMES: What's it doing in there?
 + JAYDEN: Do you play footy?
 + JAMES: With the pig's bladder?
-+ JAYDEN: ...Yeah. All right. So your team has to play the biggest blokes in town. That's the smallpox. You'd get smashed.
++ JAYDEN: ...Yeah. All right. Say the biggest blokes in town want a game. That's the smallpox. You'd get smashed.
 *In through the cut. INSIDE THE BODY: dark, warm, wet, like being under a red river at night. Something's coming down it, in a slow crowd. No faces, no eyes. Every one of them has the same odd little knob on it, like a door handle.*
-+ JAYDEN (voice): So first you get a practice game, against their little brothers. That's the cowpox. Same family. Same tricks.
++ JAYDEN (voice): So first you get a go at their little brothers. That's the cowpox. Same family. Same tricks.
 *Out of the dark, hundreds of pale quick ones, each carrying a different shape. They try them on the knob. Wrong. Wrong. Wrong. Click. Then there are two of it. Four. Hundreds. ON SCREEN: Antibodies. They land on the cowpox like burrs on a dog, until it can't move.*
-+ JAYDEN (voice): Your body has to work out how to stop them. That takes a while.
++ JAYDEN (voice): Your body doesn't know how to stop them. It just tries stuff.
 JAMES (voice): Then what?
-+ JAYDEN (voice): Then you win. And your body remembers how it did it. So when the big blokes turn up, it's ready.
++ JAYDEN (voice): Then something works. And it remembers. So when the big blokes turn up, it's ready.
 *The river goes quiet. One pale one stays behind, in a bend, in the dark, with that one shape. It waits.*
 + JAMES: So I'm ready for the smallpox?
 *Jayden doesn't know.*
@@ -397,7 +398,7 @@ JAYDEN: ...James?
 + JAMES (30): Every night.
 *Jayden's looking at his arm. Scars, in a neat row, all the way up.*
 + JAYDEN: What happened to your arm?
-+ JAMES (30): That's smallpox. He's tried it on me twenty times since you left, to make sure. I never caught it.
++ JAMES (30): That's where he tried the smallpox on me. Twenty times, to make sure. I never caught it.
 + JAYDEN: Did he ask you first?
 JAMES (30): Every time. I said no once.
 JAYDEN: What'd he do?
@@ -435,8 +436,8 @@ DOCTOR MOALA: Since when are you allergic to turnips?
 *She turns it over.*
 + DOCTOR MOALA: And the cow?
 + JAYDEN: That's how he signed it.
-+ DOCTOR MOALA: So who's this line for?
-+ JAYDEN: Me. You signed it, Mum. Nobody asked me.
++ DOCTOR MOALA: And this line underneath?
++ JAYDEN: That's mine. You signed it, Mum. Nobody asked me.
 *She looks at him. She puts the needle down. She picks up her chair, and brings it round to his side of the table.*
 + DOCTOR MOALA: Fair enough. Do you want your needle, Jayden?
 JAYDEN: Will it hurt?
@@ -451,7 +452,7 @@ DOCTOR MOALA: A bit.
 ## 16. Home
 WHERE: Des's yard | WHEN: 2026, evening
 WANTS: Mate wants a needle too
-TURN: she can't have one, but he can keep it away from her | SAID: "You can't catch it off him."
+TURN: she can't have one, but he can keep it away from her | SAID: "You can't catch whooping cough off him."
 NEXT: what is chewing in the dark | SAID: "Desmond. That is Blossom."
 *Jayden's on the step with a round bandaid on his arm. CRAIG, a very large wombat, is asleep next to him. Doctor Moala's at the table with a cup of tea.*
 + JAYDEN: That didn't even hurt.
@@ -461,7 +462,7 @@ MATE: You screamed for eleven seconds. I wrote it down.
 *Doctor Moala takes the branch. She turns it over. It's bark.*
 DOCTOR MOALA: I wouldn't know where to put it, love.
 *Mate looks at her branch for a while.*
-+ DOCTOR MOALA: Stay close to him. He's had his. You can't catch it off him.
++ DOCTOR MOALA: Stay close to him, then. He's had his. You can't catch whooping cough off him.
 *Mate goes back to the step, and stands next to Jayden. Then she moves a bit closer. One of Craig's eyes is open.*
 *Black. Card: Jenner wrote, "I selected a healthy boy, about eight years old." Nobody knows if anyone asked James. We made that part up.*
 *Card: Vaccination wiped out smallpox. It was declared gone in 1980. Jenner wasn't quite the first: a farmer called Benjamin Jesty tried cowpox 22 years earlier, on his wife and two of his sons, with a stocking needle.*

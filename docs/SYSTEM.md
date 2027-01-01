@@ -15,7 +15,7 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 | 1 | **Story** in five sentences, one question | | Would you click? What do you want to know? → **Kyle 1** |
 | 2 | **Script** | `check.py script`: a form, so that no scene is written without an answer to where, when, who wants what, what changes, why the next one comes | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
 | 3 | **Voices** | no hum, no echo, no dull recordings (`recording.md`) | Which voice sounds like another room, whispers, or doesn't answer the line before? |
-| 4 | **Drawings**: places and people | `check.py picture` for every background, before it is traced | `hands` on every pose (`hands_sheet.py`), before anybody moves |
+| 4 | **Drawings**: places and people | `check.py picture` for every background, before it is traced | `look-stills`: the places with people on them, blind next to Episodes 1 and 2. `hands` on every pose (`hands_sheet.py`), before anybody moves |
 | 5 | **One minute**, finished | `check.py film`, `glitch2.py` = no hand, arm or head exchanged in one frame | `look` against a minute of Episode 2 → **Kyle 2** |
 | 6 | **The rest, two minutes at a time** | the same for every piece, and `cut_log.py` = nobody changes pose or side while the picture cuts | `hands` for new poses; `cuts`: both sides of every cut on sheets (`cuts_sheet.py`) |
 | 7 | **The whole film** | `check.py film` | `film`, cold, whole → **Kyle 3** |

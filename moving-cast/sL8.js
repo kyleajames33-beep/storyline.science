@@ -90,7 +90,7 @@ function jayP(t){const p=P('jayden',t),n=shot(t);p.head+=T(0,[[7.5,.4,-3],[9.7,.
 const CX=2984,CY=1536,LX=2764,LY=1558;
 // the insides of the hanging hands, in the drawings: his near one and his far one, hers (both only turn as far as a drawn arm may)
 const HD_={copN:[446,1300],copF:[958,1262],lizN:[474,1110],lizF:[906,1086]};
-const inC=stroll(L,'cop',{x0:CX,start:[2432,CY],steps:[['F',10.16,2507],['N',10.57,2650],['F',10.98,2764],['N',11.39,2882],['F',11.80,CX],['N',12.10,CX]].map(q=>[...q,CY]),air:.34});
+const inC=stroll(L,'cop',{x0:CX,start:[2150,CY],steps:[['F',9.34,2276],['N',9.75,2402],['F',10.16,2507],['N',10.57,2650],['F',10.98,2764],['N',11.39,2882],['F',11.80,CX],['N',12.10,CX]].map(q=>[...q,CY]),air:.34});
 const inL=stroll(L,'liz',{x0:LX,start:[2070,1604],steps:[2106,2180,2255,2330,2405,2480,2552,2618,2676,2726,LX,LX].map((x,i)=>[i%2?'N':'F',12.36+.30*i,x,x>2700?LY:1604]),air:.27});
 // (30 Dec) as he is drawn in cop-lean.png: his palm on the wall, his other hand on his stomach
 const CBN=ACT.arm(cop,'N',[[0,'armN'],[12.06,'bellyN',.5],[14.95,'armN',.55]]),CWF=ACT.arm(cop,'F',[[0,'armF'],[12.12,'wallF',.5],[16.20,'armF',.5]]),WPL=[1205,470];let WQ=null;
@@ -162,7 +162,7 @@ function frame(c,t){const n=shot(t),up_=n===4&&t>=ITC,tw_=n===4&&t>=UPC&&!up_;ca
   const pump=()=>ST.pump(c,t,{handle:t<CL});
   if(n===0){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX+34,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();PE(c,'jayden',jayP(t),AT('jayden',3440,PV,-1));desAll(c,t);}
   else if(n===1){crowd(c,t);PE(c,'white',whiteP(t),AT('white',WX+34,PV-14));PE(c,'snow',snowP(t),AT('snow',SX,PV-4,-1));copA(c,t);pump();}
-  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>9.6?pairC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+(n===3?56:0)+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
+  else if(n===2||n===3){if(n===3)PE(c,'white',whiteP(t),AT('white',WX,PV+2));const h=t>8.8?pairC(c,t):null;PE(c,'snow',snowP(t),AT('snow',SX,PV-4,n===3?1:-1));pump();PE(c,'jayden',jayP(t),AT('jayden',3470+(n===3?56:0)+28*T(0,[[11.4,.25,1,.95]])(t),PV-6,-1));if(h)lizC(c,t,h);desAll(c,t);if(t>=LETGO){const q=spanAt(t);spanner(c,q.x,q.y,q.a,.98);}}
   else if(n===4){PE(c,'white',aside(whiteSees(whiteP(t),t),t,16.72,.30,(WX2-WX)/.39),AT('white',WX2,PV+2,-1));PE(c,'snow',aside(snowSees(snowP(t),t),t,16.98,.26,(SX2-SX)/.365),AT('snow',SX2,PV-4,-1));pump();
     // the falter happens clear of the two men, in front of their own step, so nobody's face is behind his hat
     if(tw_)return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));if(!up_)drawPair(c,t);if(up_){doorHand(c,t);return void(ST.air(c,t,{}),c.setTransform(1,0,0,1,0,0));}}

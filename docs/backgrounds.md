@@ -9,3 +9,6 @@ Kyle, 1 Jan, 8:38 pm, on the garden of Episode 4: "did you see the background ha
 - **Two different camera heights for every place at least,** asked for in the same chat ("the SAME garden, the same evening, the same light, from a different camera position"). Check that the small things stay on the same side.
 - **The people get the light of the place:** a little toned to the light, no glowing edge, one long shadow each, all in the same direction (`moving-cast/t_v8ink.js`).
 - Then layers, so that people can walk behind things and leaves, smoke and clouds can move. Never one dead picture.
+- **Not too pretty (2 Jan 2027).** Blind next to Episodes 1 and 2 the new places looked better made, but "a children's storybook" wherever there were roses, curved branches, tidy thatch. The yardstick for every old place is `field.png` (`masters/ep4/v12/`): mud, heavy dark shapes, one band of light, something broken, nothing idyllic.
+- **The program is not enough.** The first wide field passed `check.py picture` and was still wrong. Every set of places is looked at on one sheet, next to the others, and then blind by ChatGPT (`gpt/prompts/look-stills.txt`).
+- **Say the month.** "Bare-trunked elm" came back as a winter tree in July.
