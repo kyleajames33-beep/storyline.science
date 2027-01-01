@@ -11,7 +11,9 @@ const pm=(A,y)=>A.size(y)/1.75,gs=(c,x,y,rx,ry=rx*.17,a=.30)=>S3.shade(c,x,y,rx,
 // people on their own sheet, so the light of the place falls on them
 const ppl=(c,A,CM,f)=>{lit(c,A.light,x=>{cam(x,...CM);f(x);});cam(c,...CM);};
 // ------------------------------------------------ Jenner on his feet, both arms free (jenner2). what he carries lies in his near hand, under the fingers: the small knife, or his hat
-let HAND=null;{const p0=j2.part;j2.part=function(n,W){if(n==='armN'&&HAND)HAND(this,W);return p0.call(this,n,W);};}
+// his hat is under his near arm from the moment he comes in until he takes it into both hands under the tree: it lies on the coat, the arm over it
+let HAND=null,TUCK=true;{const p0=j2.part;j2.part=function(n,W){if(n==='armN'){if(TUCK)tucked(this);if(HAND)HAND(this,W);}return p0.call(this,n,W);};}
+const tucked=S_=>{const w=S_.body(365,620),v=S_.body(465,620),a=Math.atan2(v[1]-w[1],v[0]-w[0])-12*Math.PI/180,k=.95;HAT3(S_.c,([x,y])=>{const p=(x-627)*k,q=(y-603)*k;return S_.T([w[0]+p*cos(a)-q*sin(a),w[1]+p*sin(a)+q*cos(a)]);},S_.s*k);};
 const KN=k=>(S_,W)=>{const o=W(318,905),q=W(326,985),a=Math.atan2(q[1]-o[1],q[0]-o[0]),f=(x,y)=>[o[0]+cos(a)*x-sin(a)*y,o[1]+sin(a)*x+cos(a)*y],P=(L,col)=>{const g=L.map(([x,y])=>f(x+k,y));S_.poly(g,(x,y)=>[x,y],col);S_.line(g.concat([g[0]]),(x,y)=>[x,y],7,'#1a1512');};P([[62,-11],[150,-13],[190,-3],[150,9],[62,11]],'#dfe5ea');P([[-34,-11],[66,-13],[66,13],[-34,11]],'#4a2d20');};
 const WK=walker(j2,0,paces('N',0,3200,190,-.35,.68),.5),JX0=1740,JY=748,JM=pm(GW,JY),jx=t=>JX0-WK.root(t)*JM/865;
 // slowly, the knife held before him, the other arm swings
@@ -50,7 +52,7 @@ const WH=walker(j2,0,[['N',10.38,170],['F',10.98,300],['N',11.5,300]],.5),HATO=[
 const hatAt=(c,x,y,m,a=0)=>{const k=m/865,r=a*Math.PI/180;HAT3(c,([u,v])=>{const X_=(u-627)*k,Y_=(v-703)*k;return[x+X_*cos(r)-Y_*sin(r),y+X_*sin(r)+Y_*cos(r)];},k);};
 const OPN=T(0,[[13.98,.42,1]]);
 function s4(c,t){const X0=JH+36+300*JHM/865,CM=[990,557,1.04],L=[...GH.light,[[BX-10,0,`rgba(12,6,5,${(.72*(1-GO(t))).toFixed(3)})`],[BX+10,0,`rgba(12,6,5,${(.72*(1-GO(t))).toFixed(3)})`]]],sh=sm(t,10.5,10.95),up=sm(t,11.72,12.05),ln=sm(t,12.52,12.84)*(1-sm(t,14.25,14.7)),op=OPN(t),q=sm(t,14.0,14.4);cam(c,...CM);
- GH.back(c,t,{});S3.shade(c,136,436,74,7,.34,'60,26,12');hatAt(c,136,434,pm(GH,933));
+ GH.back(c,t,{});
  if(sh>0)for(const k of['N','F']){const q=a1.T(FW[k]);hsd(c,q[0]+(k==='F'?16:-10),BY+(k==='N'?3:0),50*sh,8*sh,.36);}hsd(c,X0-WH.root(t)*JHM/865-6,JHY-4,74,10,.26);
  // he leans in on "just leave it there". when the hand opens he straightens up again and lets his chin down
  lit(c,L,x=>{cam(x,...CM);jayOut(x,t,{eyes:[[0,[.85,-.1]],[12.56,[.6,.75]],[13.1,[.95,-.05]],[14.3,[.75,.5]],[14.9,[.9,-.1]]],fold:{y:-9*sm(t,11.0,11.2)*(1-sm(t,11.3,11.6))+5*sm(t,15.0,15.4),turn:1.5*ln},chest:-1.5*sm(t,10.9,11.2)+7.5*ln-1.5*q,head:-2*sm(t,11.1,11.4)+4*ln+2*sm(t,15.0,15.4),hx:15*ln,x:5*sin((t-11.2)*1.1)*sm(t,11.2,12)*(1-ln)+30*ln,face:{worry:.25*sm(t,14.9,15.3),smile:-.35}});});cam(c,...CM);
@@ -68,7 +70,7 @@ function s5(c,t){const h=SHOW(t),tn=1-sm(t,15.95,16.3),no=sm(t,17.98,18.3),he=sm
 const PLEA=T(.35,[[18.92,.34,1],[20.66,.45,0]]),WG=walker(j2,0,[['F',20.94,280],['N',21.44,600],['F',21.94,900]],.46);
 function s6a(c,t){const g=PLEA(t),on=X.on('jay',t),k1=sm(t,19.46,19.80),k2=sm(t,19.86,20.06),k3=sm(t,20.16,20.46),lk=sm(t,20.34,20.56);yard(c,t,[652,556,2.5],x=>{gs(x,YE.x+WG.root(t)*pm(GW,YE.y)/865+4,YE.y+1,52,7);},x=>{
   const jp=X.p('jay',t,{pose:'rest',to:'open',u:g,foot:{},eyes:[[0,[.95,-.2]],[19.9,[.8,.35]],[20.25,[.95,-.25]]],chest:3*g,head:2*g-3*sm(t,20.6,20.9),x:14*g+3*sin(t*.9),arm:{F:{u:-5*on*Math.abs(sin((t-19.2)*4)),f:-6*on*sin((t-19.2)*4)}},face:{worry:1,brow:.2*on,smile:-.2}});if(t<19.7)jp.face.lid=0;put(x,jay,jp,{...YJ,x:YJ.x-6,m:pm(GW,YJ.y)*1.02,dir:1});
-  const p=X.p('jenner',t,{pose:'hang',eyes:[[0,[-.95,.1]],[19.7,[.2,.85]],[20.36,[.75,-.6]]],head:3+2*pulse9(t,19.7,20.3)-9*lk,chest:2*(1-lk),arm:{N:{u:9*(1-k1)+2*k3,f:-10*(1-k1)-2*k3,x:26*k1*(1-k3),y:(-112*k1+40*k2)*(1-k3)}},face:{worry:.75,brow:.2*lk}});WG.dress2(p,t,{N:t>20.5,F:true});
+  const p=X.p('jenner',t,{pose:'hang',eyes:[[0,[-.95,.1]],[19.7,[.2,.85]],[20.36,[.75,-.6]]],head:3+2*pulse9(t,19.7,20.3)-9*lk,chest:2*(1-lk),arm:{N:{u:9*(1-k1)+2*k3,f:-10*(1-k1)-2*k3,x:26*k1*(1-k3),y:(-112*k1+40*k2)*(1-k3)}},face:{worry:.75,brow:.2*lk}});WG.dress2(p,t,{F:true});
   // the knife goes into the pocket of his coat with the hand
   HAND=k3>0?null:k1<.55?KN(0):(S_,W)=>S_.within([[0,0],[1000,0],[1000,728],[0,728]],S_.body,()=>KN(0)(S_,W));put(x,j2,p,{x:YE.x,y:YE.y,m:pm(GW,YE.y),dir:1});HAND=null;});}
 const pulse9=(t,a,b,w=.25)=>sm(t,a,a+w)*(1-sm(t,b,b+w));
@@ -112,7 +114,7 @@ function s11a(c,t){const CM=[1030,690,1.42],dy=-118*(1-Math.pow(cl((t-39.80)/.20
  cam(c,...CM);GT.back(c,t,{});gs(c,JTX-62,TY+1,62,9);gs(c,X0-bx*TM/1280,TY+1,46*(1-.35*air),8*(1-.35*air));gs(c,PL.jay[0]+50,PL.jay[1],44,7);fall(c,t);
  ppl(c,GT,CM,x=>{put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:3*sin(t*.8),eyes:[[0,[.95,-.35]],[39.98,[.95,.35]]],head:-3+5*sm(t,39.95,40.2),chest:2*sm(t,40.7,41.1),face:{worry:1,brow:.25*pulse9(t,39.9,40.4),smile:-.25}}),{x:PL.jay[0]+50,y:PL.jay[1],m:pm(GT,PL.jay[1]),dir:1});
   // he has taken the hat into one hand. the other one is free
-  HAND=(S_,W)=>hatIn(S_,W(322,930),1,640,548);put(x,j2,X.p('jenner',t,{pose:'hang',to:'talk',u:.37*meet,eyes:[[0,[.85,-.1]],[39.95,[.8,.6]],[40.86,[.75,.95]],[41.2,[.8,.6]]],head:-3+9*sm(t,39.92,40.2)+3*sm(t,40.84,41.05),chest:2.5*sm(t,40.0,40.3)+3.5*meet,x:16*meet,y:14*meet,foot:{},arm:{N:{u:-3,f:-6}},face:{worry:.55,brow:.3*pulse9(t,40.84,41.3)}}),{x:JTX-70,y:TY,m:TM,dir:1});HAND=null;
+  TUCK=false;HAND=(S_,W)=>hatIn(S_,W(322,930),1,640,548);put(x,j2,X.p('jenner',t,{pose:'hang',to:'talk',u:.37*meet,eyes:[[0,[.85,-.1]],[39.95,[.8,.6]],[40.86,[.75,.95]],[41.2,[.8,.6]]],head:-3+9*sm(t,39.92,40.2)+3*sm(t,40.84,41.05),chest:2.5*sm(t,40.0,40.3)+3.5*meet,x:16*meet,y:14*meet,foot:{},arm:{N:{u:-3,f:-6}},face:{worry:.55,brow:.3*pulse9(t,40.84,41.3)}}),{x:JTX-70,y:TY,m:TM,dir:1});HAND=null;TUCK=true;
   x.save();x.translate(X0,TY);x.scale(1+.055*hit,1-.085*hit);x.translate(-X0,-TY);
   put(x,jst,X.p('james',t,{pose:'hang',eyes:[[0,[.4,1]],[40.18,[.9,-.6]],[40.66,[.9,.1]],[40.95,[.9,-.6]]],x:bx,y:LEGJ*(1-Math.cos(sN*Math.PI/180)),leg:{N:air*9+sN*(1-0)+8*hit,F:-air*7-(g1-g2)*a-7*hit},head:5*hit-5*sm(t,40.16,40.4),hy:9*hit,chest:3.5*hit+2*(g1-g2)+2*out,arm:{N:{u:34*air+4*hit,f:-10*air},F:{u:-36*air-(54+3*sin(t*3))*out,f:-12*air-20*out}},face:{smile:.1+.15*out,worry:-.2,brow:.15*sm(t,40.16,40.4)}}),{x:X0,y:TY+dy,m:TM,dir:-1});x.restore();});GT.front(c,t);}
 // ------------------------------------------------ 12. they shake on it

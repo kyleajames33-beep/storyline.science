@@ -21,10 +21,11 @@ const jy=(x,t,o={})=>put(x,jay,X.p('jay',t,{pose:'rest',foot:{},x:sw(t,1),...o})
 const pin=(x,t,o={})=>put(x,jp,X.p('jay',t,{pose:'pinch',x:sw(t,1)*.6,...o,face:{worry:.4,...o.face,gaze:o.g||[-.85,.45]}}),{...JA,m:gm(JA.y)*1.05});
 const mt=(x,t,o={},at={})=>put(x,ms,X.p('mate',t,{pose:'point',lines:8,...o}),{...MA,m:gm(MA.y),dir:1,...at});
 // ------------------------------------------------ 1. that's yours, isn't it?
-const PT=T(0,[[.55,.42,1],[2.75,.5,0]]);
-function s1(c,t){const up=sm(t,1.35,1.75)*(1-sm(t,3.75,4.15));garden(c,t,[722,514,1.33],x=>{put(x,dz,X.p('des',t,{pose:'hang',look:'hat',foot:{},x:sw(t,4),eyes:[[0,'jay'],[2.0,'james']],face:{brow:.2,smile:.15,worry:.2}}),{x:196,y:846,m:gm(846)});mt(x,t,{eyes:[[0,'jay'],[2.9,[.9,.4]]],lines:8});
- jam(x,t,{to:'point',u:PT(t)*.999,eyes:[[0,[.95,.0]],[.45,[.95,.1]],[1.9,'jay'],[3.2,[.95,.1]],[3.9,'jay']],head:-1+2*sm(t,1.8,2.0),face:{smile:.2,brow:.35*sm(t,.4,.7)}});
- SHEET=t+.01;jy(x,t,{eyes:[[0,'james'],[.95,[.3,.95]],[2.7,'james'],[3.7,[.3,.95]]],arm:{N:{u:-10*up,f:-34*up,h:16*up}},head:-1+4*sm(t,.95,1.2)*(1-sm(t,2.6,2.85)),chest:1.5*up,face:{worry:.9,brow:.1+.2*sm(t,1.0,1.3),smile:-.25}});SHEET=0;},{who:'ba jay',sha:q=>{gsh(q,196-30,844,44,7);gsh(q,196+34,839,44,7);gsh(q,MA.x-34,MA.y-2,38,7);gsh(q,MA.x+34,MA.y-8,38,7);}});}
+const PT=T(0,[[.72,.42,1],[2.75,.5,0]]);
+function s1(c,t){const up=sm(t,1.35,1.75)*(1-sm(t,3.75,4.15)),pk=1-sm(t,.12,.62);   // his hand comes out of the pocket, with the form
+ garden(c,t,[722,514,1.33],x=>{put(x,dz,X.p('des',t,{pose:'hang',look:'hat',foot:{},x:sw(t,4),eyes:[[0,'jay'],[2.0,'james']],face:{brow:.2,smile:.15,worry:.2}}),{x:196,y:846,m:gm(846)});mt(x,t,{eyes:[[0,'jay'],[2.9,[.9,.4]]],lines:8});
+ jam(x,t,{to:'point',u:PT(t)*.999,eyes:[[0,[.95,-.3]],[.38,[.95,.1]],[1.9,'jay'],[3.2,[.95,.1]],[3.9,'jay']],head:-1+2*sm(t,1.8,2.0),face:{smile:.2,brow:.35*sm(t,.4,.7)}});
+ SHEET=pk<.72?t+.01:0;jay.__k=mix(1,.42,sm(pk,0,.6));jy(x,t,{pocket:pk>.72?1:0,eyes:[[0,[.3,.9]],[.55,'james'],[.95,[.3,.95]],[2.7,'james'],[3.7,[.3,.95]]],arm:{N:{u:10*pk-10*up,f:-48*pk-34*up,h:14*pk+16*up}},head:-1+4*sm(t,.95,1.2)*(1-sm(t,2.6,2.85)),chest:1.5*up,face:{worry:.9,brow:.1+.2*sm(t,1.0,1.3),smile:-.25}});SHEET=0;jay.__k=1;},{who:'ba jay',sha:q=>{gsh(q,196-30,844,44,7);gsh(q,196+34,839,44,7);gsh(q,MA.x-34,MA.y-2,38,7);gsh(q,MA.x+34,MA.y-8,38,7);}});}
 // ------------------------------------------------ 2. is it big?
 const GAP=T(1,[[5.45,.4,.35],[6.9,.35,.85],[7.35,.3,.1]]);
 const MIN=t=>sm(t,5.9,6.3);

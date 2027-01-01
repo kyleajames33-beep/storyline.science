@@ -143,3 +143,17 @@ Worked out on "The back step" (`moving-cast/sM9.js`, `people/marysit.js`, `peopl
 - A thing somebody holds before a cut is in their hands or in sight after it.
 - A hand that signs a number shows the number that is said.
 - When a gesture ends, go to a pose with a relaxed hand; lowering the arm alone leaves the wrist bent.
+
+## What ChatGPT found in Episode 4's first two cuts (1 Jan 2027): check these before a scene goes out
+Both halves got 8 and 8.3 although every drawing was good. Nearly every fault was one of these, so go through the list with the finished scene, cut by cut:
+
+1. **Show the action, don't cut to its result.** Somebody has a biscuit, a form, a mug, a hat: we must have seen it given, taken out, picked up, or it must have lain there before. Last frame before a cut and first frame after it side by side: same things in the same hands, same sleeve, same side of the picture.
+2. **Who was in the background stays in the background.** Write down for every shot who stands where; nobody vanishes from a gap, nobody changes sides.
+3. **A talk of more than 8 seconds needs something to happen:** hands come down, somebody turns round, one real close picture, or a picture of what is being told (Mate's notebook cuckoo). Two cuts in a row with the same two people at nearly the same size are one shot too many.
+4. **A pose held for one line must not stay for the next** (raised fist, folded arms, both hands out).
+5. **Contact is contact.** Knife and arm, hand and arm, finger and pencil: look at a crop at 3 times the size. A gap of two pixels reads as "not touched".
+6. **Eyes:** the talked-to person's eyes, at his height. Small person: gaze y .8 and the head 3 to 5 degrees down.
+7. **Sounds start inside the recording.** `dooropen.mp3` has its creak at .85 s, `knock.mp3` one knock at .80 s: measure, then start there. One knock on the picture, one in the sound.
+8. **Falls and sitting down** start from a planted pose: weight, knees, hand, then the drop. Nobody comes in from the top of the picture.
+9. **Captions:** the last line of a card stays at least 3 seconds.
+10. In `T(...)`/`E.K(...)` the fourth number of a step is damping: 0 swings for seconds (Jayden slid to and fro in the door), leave it out or use `sm`.

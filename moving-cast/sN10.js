@@ -150,16 +150,18 @@ function s17(c,t){const cm=[1120,720,1.42],s=48.80,dn=t>=s+.17,w=t-s-.17,sq=w>0?
  bench(c,-jump*.6);oldOne(c,{...OLD,y:OLD.y-jump*1.5,t,seed:2,gaze:[-.62,-.15]},t);cam(c,...cm);TU.front(c,t,{dark:.72});}
 // 19. he goes to sit on the milking stool. he misses
 const stool=(c,x,y,a=0,s=.185)=>{const w=SO.Y.w*s,h=SO.Y.h*s;c.save();c.translate(x-w/2*(a<0?1:-1),y);c.rotate(a*R);c.translate(-w/2+w/2*(a<0?1:-1),-h);c.scale(s,s);SO.put(c,'stool');c.restore();};
-const TIP=T(0,[[50.90,.30,-9],[51.20,.22,3],[51.42,.2,0]]),LAND=51.06,DROP=640,JF={x:640,y:905};
-function fall(x,t,at){const u=cl((t-50.78)/(LAND-50.78)),up=-DROP*(1-u*u),w=t-LAND,b=w>0?-9*Math.exp(-8*w)*Math.abs(sin(15*w)):0,L=sm(t,LAND+.26,LAND+.5);const g=laugh(t-LAND-.28,L);put(x,jf,{pose:'fall',...g,chest:(g.chest||0)*L+(w>0?3*Math.exp(-6*w)*cos(18*w):-3),y:0,head:(g.head||0)+(w<0?-4:3*Math.exp(-6*w)),laugh:w<0?.12:Math.max(.12*(1-L),(g.laugh||0)*L)},{...at,y:at.y+up+b,m:fm(at.y)});return up;}
-function s19(c,t){const up=-DROP*(1-Math.pow(cl((t-50.78)/(LAND-50.78)),2));field(c,t,[700,700,1.55],x=>{fsh(x,402,896,96,11);fsh(x,JF.x-10,JF.y-4,mix(70,230,1+up/DROP),mix(8,18,1+up/DROP),.34*sm(t,50.66,50.9));},x=>{stool(x,402,900,TIP(t));fall(x,t,JF);});}
+const TIP=T(0,[[51.05,.20,-9],[51.27,.22,3],[51.48,.2,0]]),LAND=51.06,OFF0=50.88,DROP=118,jst2=require('./people/jenner2').jenner2(),JF={x:640,y:905};
+function fall(x,t,at){const u=cl((t-OFF0)/(LAND-OFF0)),up=-DROP*(1-u*u),w=t-LAND,b=w>0?-9*Math.exp(-8*w)*Math.abs(sin(15*w)):0,L=sm(t,LAND+.26,LAND+.5);const g=laugh(t-LAND-.28,L);put(x,jf,{pose:'fall',...g,chest:(g.chest||0)*L+(w>0?3*Math.exp(-6*w)*cos(18*w):-3),y:0,head:(g.head||0)+(w<0?-4:3*Math.exp(-6*w)),laugh:w<0?.12:Math.max(.12*(1-L),(g.laugh||0)*L)},{...at,y:at.y+up+b,m:fm(at.y)});return up;}
+// he has got up, the stool is behind him, he looks at the boy and not at the stool: his knees give, his hand feels behind him, there is nothing there
+function s19(c,t){const on=t>=OFF0,up=on?-DROP*(1-Math.pow(cl((t-OFF0)/(LAND-OFF0)),2)):-DROP,b=sm(t,50.36,50.88),q=b*b;field(c,t,[752,562,1.28],x=>{fsh(x,1180,956,230,15);fsh(x,402,896,96,11);if(on)fsh(x,JF.x-40,JF.y-4,mix(120,230,1+up/DROP),mix(11,18,1+up/DROP),.34);else{fsh(x,606,JF.y-3,50,9);fsh(x,670,JF.y-10,48,8);}},x=>{stool(x,402,900,TIP(t));put(x,sp,X.p('james',t,{nod:.6,eyes:[[0,[-.75,-.55]],[50.75,[-.8,-.1]],[51.1,[-.8,.1]]],arm:{F:{u:58,f:22}},leg:{N:2*sin(t*1.7),F:-2*sin(t*1.5+1)},face:{smile:.5+.5*sm(t,51.1,51.3),brow:.3+.4*sm(t,51.05,51.15)}}),{x:1180,y:962,m:fm(962)});if(on)fall(x,t,{x:JF.x-30,y:JF.y});else{
+  const g=laugh(t-49.9,.8);put(x,jst2,X.p('jenner',t,{pose:'hang',foot:{},still:.5,eyes:[[0,[.95,.45]],[50.1,[-.6,.2]],[50.3,[.95,.45]]],x:-64*b,y:150*q,chest:7*b+(g.chest||0)*.5,head:-3*b+(g.head||0)*.4,sway:-.8*b,arm:{N:{u:16*b,f:-22*b},F:{u:-26*b,f:-20*b}},face:{smile:.9,brow:.5,open:.10+.08*Math.abs(sin(t*15)),lid:.15,worry:-.2}}),{x:634,y:JF.y+2,m:fm(JF.y)});}});}
 // 20. your turn. Jayden's laughing. then he isn't
 const ON=t=>1-sm(t,53.02,53.38);
-function s20(c,t){const on=ON(t),q=jayLaughAt(t,on),JS={x:1130,y:962},JL={x:1600,y:972};field(c,t,[1060,640,1.2],x=>{fsh(x,402,896,96,11);fsh(x,JF.x-40,JF.y-4,230,18);fsh(x,JS.x,JS.y-6,230,15);fsh(x,JL.x-62,JL.y-1,58,8);fsh(x,JL.x+50,JL.y+1,56,8);},x=>{stool(x,402,900,0);fall(x,t,{x:JF.x-30,y:JF.y});
+function s20(c,t){const on=ON(t),q=jayLaughAt(t,on),JS={x:1180,y:962},JL={x:1600,y:972};field(c,t,[1060,640,1.2],x=>{fsh(x,402,896,96,11);fsh(x,JF.x-40,JF.y-4,230,18);fsh(x,JS.x,JS.y-6,230,15);fsh(x,JL.x-62,JL.y-1,58,8);fsh(x,JL.x+50,JL.y+1,56,8);},x=>{stool(x,402,900,0);fall(x,t,{x:JF.x-30,y:JF.y});
  put(x,sp,X.p('james',t,{nod:.6,eyes:[[0,[.95,-.35]]],arm:{F:{u:-7+2*sin(t*5)*X.on('james',t),f:-2}},leg:{N:3*sin(t*1.7),F:-3*sin(t*1.5+1)},face:{smile:1,brow:.3}}),{...JS,m:fm(JS.y)});
  put(x,jl,X.p('jay',t,{pose:'belly',...q,still:.7,foot:{},eyes:[[0,[-.9,.5]],[53.5,[-.9,.5]],[53.85,[-.35,.9]]],head:(q.head||0)*on-11*(1-on)-2*sm(t,53.8,54.05),face:{laugh:on,open:on>.02?q.open:0,worry:.95*(1-on),smile:.3*on-.45*(1-on),brow:.3*(1-on)}}),{...JL,m:fm(JL.y)*1.04});});}
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,s10,page,s11,s12,s13,s14,s15,s16,s17,s18,s19,s20];
 // time put in (ins in lips/talk.json): the stool stands there by itself for a moment before he comes down next to it. shots 19 and 20 run on the old times
-const I1=11/24;
+const I1=20/24;
 function frame(c,u){const late=u>=50.74+I1-1e-6,t=u<50.74-1e-6?u:u-I1;if(u>=50.74-1e-6&&t<52.03-1e-6)s19(c,t);else SH[shot(t)](c,t);}
 module.exports={frame,END:END+I1,wav:V.wav,CUT:CUT.map(q=>q>51?q+I1:q)};if(require.main===module)S.run(module.exports);
