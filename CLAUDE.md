@@ -4,6 +4,7 @@
 > This file is the **current truth** in short form. History and reasons: `docs/decision-log.md`
 > (append every new decision of Kyle's there, oldest first; mark Claude ideas as Proposed until Kyle agrees).
 > Full pre-tidy version: `docs/archive/CLAUDE-full-2026-12-01.md`.
+> **How an episode gets made and checked: `docs/SYSTEM.md`** (1 Jan 2027, proposed, waiting for Kyle's yes). Nothing goes to Kyle that hasn't passed its gates.
 
 > ## HOW EVERYTHING MOVES (settled 28 Dec 2026): read before animating anything
 > **Decided (Kyle, 28 Dec 1:35 pm, on `des-traced/`):** "Yes way better, we need to re animate the rest of ep 1 and 2 so the

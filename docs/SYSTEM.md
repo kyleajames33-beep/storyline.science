@@ -13,11 +13,11 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 | | Station | Gate, by program | Gate, by Chat |
 |---|---|---|---|
 | 1 | **Story** in five sentences, one question | | Would you click? What do you want to know? → **Kyle 1** |
-| 2 | **Script** | `check.py script`: every scene says where, when, who wants what, what changes and why the next one comes, and somebody says it aloud | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
+| 2 | **Script** | `check.py script`: a form, so that no scene is written without an answer to where, when, who wants what, what changes, why the next one comes | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
 | 3 | **Voices** | no hum, no echo, no dull recordings (`recording.md`) | Which voice sounds like another room, whispers, or doesn't answer the line before? |
 | 4 | **Drawings**: places and people | `check.py picture` for every background, before it is traced | `hands` on every pose (`hands_sheet.py`), before anybody moves |
 | 5 | **One minute**, finished | `check.py film`, `glitch2.py` = no hand, arm or head exchanged in one frame | `look` against a minute of Episode 2 → **Kyle 2** |
-| 6 | **The rest, two minutes at a time** | the same for every piece | `hands` for new poses; every cut on a sheet (`cuts_sheet.py`) |
+| 6 | **The rest, two minutes at a time** | the same for every piece, and `cut_log.py` = nobody changes pose or side while the picture cuts | `hands` for new poses; `cuts`: both sides of every cut on sheets (`cuts_sheet.py`) |
 | 7 | **The whole film** | `check.py film` | `film`, cold, whole → **Kyle 3** |
 
 ## Do
@@ -26,7 +26,8 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 - **Say every turn out loud:** every yes, every deal, every "we're going there", every "seven weeks later". A line that needs explaining gets more words, not fewer.
 - **Let people talk past each other.** They dodge, mishear, get embarrassed. Nobody asks a question only so that somebody can teach.
 - **Two people who talk are both in the picture.** Shots last four to five seconds on average.
-- **Show the whole action:** reach, take, hold, put down. Hands meet when a thing changes hands.
+- **Nothing happens during a cut.** Who sits still sits in the next picture, who holds something still holds it, on the same side, in the same coat. To sit down, hand over, turn, put away: film it, or look at somebody else for a second or more first. This is where most of "it skips moments" came from.
+- **Show the whole action:** reach, take, hold, put down. Hands meet when a thing changes hands. What the story hangs on (a handshake, a yes) gets its own second.
 - **Everybody in the picture is doing something.**
 - **Places:** bold rough ink lines as thick as the people's, flat muted colours, a few big marks of age, one clear light, something close, something far. Two camera heights for each place. Order them with the finished frames `film-a`, `film-b`, `film-c`.
 - **People:** traced from whole drawings. A turn or a new arm comes over several frames.
@@ -43,16 +44,31 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 - No new rule without a check that tests it. No limit moved to let a film through.
 - No whole episode in one day.
 
-## The test of the system
-It has to pass Episodes 1 and 2, which Kyle likes, and fail Episode 4, which he doesn't. Every check that couldn't tell them apart was thrown out.
+## The test of the system (1 Jan, 10:30 pm)
+It should like Episodes 1 and 2, which Kyle likes, and stop Episodes 3 and 4. The limits for the look were taken FROM Episodes 1 and 2, so those two passing proves nothing; that it stops 3 and 4 does.
 | Check | Episode 1 | Episode 2 | Episode 3 | Episode 4 |
 |---|---|---|---|---|
-@@TABLE@@
+| Look and movement, 8 measures (`check.py film`) | 8 pass | 8 pass | 7 fail | 8 fail |
+| Big one-frame jumps | 3, all meant (`episodes/reasons-ep1.json`) | 1 real one: the policeman appears out of nowhere at 5:45 | 4 | 5 |
+| Backgrounds alone (`check.py picture`) | | | | 36 of 39 fail |
+| Chat, scripts side by side: easier to follow | easier than 4 | easier than 4 | | harder than 1 and 2 |
+| Chat, film cold: childish? | | no | | yes |
+| Chat, every pose once (`hands`) | | | | 33 of 117 flagged, 10 of them "certain" |
+| Chat, both sides of every cut (`cuts`), first half | | | | 32 of 98 certain, 22 likely |
+| People in another pose after a cut (`cut_log.py`) | can't be measured, people built another way | same | | 26 in 175 cuts, and 4 changed sides |
+
+**Thrown out, because they could not tell a liked film from a rejected one:**
+- Any number ChatGPT counts. Film, cold: lost 10 and 8, skipped actions 28 and 28, glitches 12 and 9 (Episode 2 and Episode 4). Its LIST is worth a lot, its count nothing. Same for the words check that said "107 lines", then "3 lines".
+- Every score out of ten (8.5, 8, 8.6).
+- "Is the reason for the next scene said aloud?" Filled in blind by a helper: not said in 5 of 11, 7 of 13 and 6 of 15 scene changes for Episodes 1, 2 and 4. It stays as a form, not as a gate.
+
+**What is still weak:** the new Episode 4 script (v11) beat Episode 2 both times, in both orders: easier to follow, and the one Chat would hear to the end. But both times Episode 2 sounded more like real people. And Episode 2 is not clean either: Chat found 28 skipped actions there too. The new rules are stricter than the films they come from.
 
 ## Every kind of mistake Kyle has had to find, and who finds it now
 | Kyle found | Now found by |
 |---|---|
 | Hands backwards, both hands the same, hand not holding, hand in the phone, elbows, wrong thumbs | `hands_sheet.py` + Chat `hands`, before anything moves |
+| "We just jump between moments", "drawings skip moments" | `cut_log.py`, Chat `cuts`, Chat `film` |
 | Jumpy, drawing to drawing, head or hat flips | `gl_log.js` + `glitch2.py`, every frame |
 | Somebody appears, vanishes, things change between two shots | `glitch.py`, `cuts_sheet.py` |
 | Feet slide, walking through the ground, legs in the slab | `glitch2.py` (slides), `anatomy.js`, Chat `film` |

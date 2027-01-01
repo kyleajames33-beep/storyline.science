@@ -1,5 +1,9 @@
 # HANDOVER: start here (new chat)
 
+> ## 1 Jan 2027, 10:45 pm: read `docs/SYSTEM.md` first
+> Kyle stopped the work on Episode 4 (circuit breaker) and asked for a system in which Claude and ChatGPT find the mistakes, not he. It is written and tested (`SYSTEM.md`), and waits for his yes. Until then nothing is drawn, recorded or built.
+> After his yes: Episode 4 again from `episodes/ep4/script-v11.md` (fix list in `reset-2027-01-01.md`; it beat Episode 2 in the script check, but its talk is less natural), backgrounds like `garden-ink`, voices from 5 January. Then Episode 3 through the same gates; Kyle has not seen it and should not yet. Also repair: Episode 2, 5:45, the policeman appears out of nowhere (`sL8.js`, he is only drawn from t>9.6).
+
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
 > - **How things move is settled:** the box at the top of `CLAUDE.md`, worked example in `des-traced/`. Episodes 1 and 2 are being re-animated that way, scene by scene.
 > - **Rejected by Kyle:** the shot in `characters-in-code/`. Kept for the record only; don't build on it.
