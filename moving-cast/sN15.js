@@ -3,8 +3,9 @@ const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),
 const Y=require('./places/yard4').yard(),{jayBandaid}=require('./people/jaybandaid'),{craigBandaid,doze}=require('./people/craigbandaid'),{mateStand}=require('./people/matestand'),{wr}=require('./wr'),{mateBranch}=require('./people/matebranch'),{moalaTea,moalaHold}=require('./people/moalatea'),{moalaDesk}=require('./people/moaladesk');
 const jb=jayBandaid(),cb=craigBandaid(),ms=mateStand(),mb=mateBranch(),mt=moalaTea(),mh=moalaHold(),md=moalaDesk();
 require('@napi-rs/canvas').GlobalFonts.registerFromPath(__dirname+'/art/patrick-hand-latin-400-normal.ttf','MATEHAND');
-// I1, I2: time put in after the cut of 1 January (ins in lips/talk.json): after 12.45 she gives the branch back and fetches her mug; after 24.52 Mate comes back to the step. the shots and everything in them run on the old times, frame() turns them into the new ones
-const I1=17/24,I2=12/24,A1=12.45,A2=24.52,K1=5/24,K2=4/24;   // K: how much of it still belongs to the picture before the cut
+// I0, I1, I2: time put in after the cut of 1 January (ins in lips/talk.json): after 12.45 she gives the branch back and fetches her mug; after 24.52 Mate comes back to the step. the shots and everything in them run on the old times, frame() turns them into the new ones
+const I0=12/24,A0=6.98,   // she shuts the notebook: all of it belongs to the picture before the cut
+ I1=17/24,I2=12/24,A1=12.45,A2=24.52,K1=5/24,K2=4/24;   // K: how much of it still belongs to the picture before the cut
 const END=47.0,X=E.cast('J15',{jay:jb,mate:ms,moala:mt},{lipk:1.45,gz:{jay:{mate:[1,-.35],moala:[1,-.2],rest:[.9,.5]},mate:{jay:[-.8,.55],moala:[.95,.0],rest:[.6,.6]},moala:{mate:[1,-.1],jay:[1,.15],rest:[.5,.8]}}}),V=X.V;
 //          1 the yard 2 eleven seconds 3 may I have one 4 not one 5 and if you could not 6 the rest of us 7 she goes back to him 8 the notebook 9 one of Craig's eyes 10 card 1 11 card 2
 const CUT=[0,1.62,6.98,12.45,16.60,21.85,24.52,26.60,29.70,31.22,40.0],shot=t=>{let i=0;while(i+1<CUT.length&&t>=CUT[i+1]-1e-6)i++;return i;};
@@ -27,8 +28,26 @@ const MUG={s:MO.m/mt.mu,at:(cx,cy)=>[(cx-MO.x)/MUG.s-(458-mt.g.mid),(cy-MO.y)/MU
 const cupOn=(x,cx,cy)=>{const a=E.at(mt,MO);STAND=MUG.at(cx,cy);mt.set(x,a.T,a.s);mt.part('cup',(u,v)=>[u,v]);STAND=null;};
 // where it stands beside her elbow while she holds the branch, and where she puts it down later
 const MUG1=[1494,634],MUG2=[1410,623];
-// Mate's notebook, shut, in her near hand from the moment she leaves the step: between her hand and her leg, the fingers over it
-let BOOK=true;const npart=mb.part.bind(mb);mb.part=(n,W)=>{if(n==='armN'&&BOOK){const H=mb.hand.N,c=[346,1010],r=q=>S.rot(q,c,-7),B=(x0,y0,x1,y1)=>[[x0,y0],[x1,y0],[x1,y1],[x0,y1]].map(r);const V=(x,y)=>H(x,y);mb.poly(B(276,930,424,1098),V,'#6b4530');mb.poly(B(412,938,424,1090),V,'#f7f1e2');mb.line(B(276,930,424,1098).concat([r([276,930])]),V,9);mb.line([r([296,934]),r([296,1094])],V,5,'#4a2e20');}return npart(n,W);};
+// Mate's notebook. one book everywhere: brown, its spine the way she looks, and the pencil sticks out of it once she has shut it. she holds it in her RIGHT hand: the near one while she looks to the right, the far one (HOLD 'F') when she comes back and looks to the left
+// bookAt(M,V,k,d,pen,lw): k = corners of the cover (top away from the spine, top at the spine, bottom at the spine, bottom away), d = where its back cover peeps out, pen = {x,y,a} the point of the pencil in the book. units of people/matestand.js round the middle of the book, V takes them to M's page
+const BRN='#6b4530',CRM='#f7f1e2',v2=(a,b,u)=>[mix(a[0],b[0],u),mix(a[1],b[1],u)],add2=(a,b)=>[a[0]+b[0],a[1]+b[1]],ring=q=>q.concat([q[0]]);
+const SHUTK=[[-87,-101],[87,-101],[87,101],[-87,101]].map(q=>S.rot(q,[0,0],-7)),SHUTD=[-12,5],SHUTP={x:8,y:66,a:45};
+function bookAt(M,V,k,d,pen,lw=10){M.part('pen',(x,y)=>V(S.rot([x,y],[828,888],pen.a,[pen.x,pen.y])));const lo=k.map(q=>add2(q,d)),w=(x,y)=>V([x,y]);M.poly(lo,w,BRN);M.line(ring(lo),w,lw);const md=k.map((q,i)=>add2(q,[d[0]*.55,d[1]*.55]));M.poly(md,w,CRM);M.poly(k,w,BRN);M.line(ring(k),w,lw);const u=.13;M.line([v2(k[1],k[0],u),v2(k[2],k[3],u)].map((q,i)=>v2(q,i?v2(k[1],k[0],u):v2(k[2],k[3],u),.03)),w,lw*.55,'#4a2e20');}
+let HOLD='N';mb.D.parts.pen=ms.D.parts.pen;const npart=mb.part.bind(mb),BZ=mb.mu/1142;
+mb.part=(n,W)=>{if((n==='armN'&&HOLD==='N')||(n==='hangF'&&HOLD==='F')){const H=mb.hand[HOLD],[x0,y0]=HOLD==='N'?[346,1010]:[590,1022];bookAt(mb,([x,y])=>H(x0+x*BZ,y0+y*BZ),SHUTK,SHUTD,SHUTP,11);}return npart(n,W);};
+// how she shuts it (pose point of matestand): p.shut 0..1 the right half comes over, p.laid = the pencil lies in it, p.pen:false = it is out of her hand, p.to:'hang',u = the near hand takes the book down to her side, the far hand lets go
+const {between}=require('./twin'),TS=[935,796],BS=[846,975],RT=[150,-12],RB=[139,-10],LT=[-122,-14],LB=[-146,-14],HV=[-25,-125],LAY=[729,809,40],MID=[823,878];
+const edge=(th,r,l)=>{const C=cos(th),Z=sin(th);return[(r[0]+l[0])/2+(r[0]-l[0])/2*C+HV[0]*Z,(r[1]+l[1])/2+(r[1]-l[1])/2*C+HV[1]*Z];};
+const edgeMid=th=>v2(add2(TS,edge(th,RT,LT)),add2(BS,edge(th,RB,LB)),.5);
+ms.g.poses.point.mid[2].hide=(n,p)=>n==='pen'&&p.pen===false;
+const mnow=ms.now.bind(ms),mdraw=ms.armDraw.bind(ms),K0=[add2(TS,LT),TS,BS,add2(BS,LB)].map(q=>[q[0]-MID[0],q[1]-MID[1]]),P0={x:860-MID[0],y:945-MID[1],a:LAY[2]};
+ms.now=(k,p,bd,e)=>{if(p.shut===undefined||!p.to)return mnow(k,p,bd,e);const A=mnow(k,{...p,to:undefined},bd,0),B=mnow(k,{...p,pose:'hang',to:undefined,ik:undefined},bd,0);return{...between(A,B,e),h:(A.h||0)*(1-sm(e,0,.5))};};
+function bookNow(p,bd,e){const S_=ms,pt={...p,to:undefined},O=S_.objAt(pt,bd,0),W=(x,y)=>O([x,y]),u=p.shut;
+ if(u>=1||p.to){const g=p.to?e:0,c0=W(...MID),w0=mnow('N',pt,bd,0).W,w=ms.now('N',p,bd,g).W,c=add2(w,v2([c0[0]-w0[0],c0[1]-w0[1]],[26,102],g));bookAt(ms,([x,y])=>[c[0]+x,c[1]+y],K0.map((q,i)=>v2(q,SHUTK[i],g)),v2([2,14],SHUTD,g),{x:mix(P0.x,SHUTP.x,g),y:mix(P0.y,SHUTP.y,g),a:mix(P0.a,SHUTP.a,g)});return;}
+ const th=Math.PI*u;if(u<=0)S_.note(W,p.lines??8);else{S_.within([[560,600],[1043,600],[823,1003],[560,1003]],W,()=>S_.note(W,Math.min(5,p.lines??8)));}
+ if(p.laid)S_.part('pen',(x,y)=>W(...S.rot([x,y],[640,868],LAY[2],[LAY[0],LAY[1]])));
+ if(u>0){const P=(q,z)=>add2(v2(TS,BS,q),[mix(edge(th,RT,LT)[0],edge(th,RB,LB)[0],q)*z,mix(edge(th,RT,LT)[1],edge(th,RB,LB)[1],q)*z]),f=[P(0,1),P(0,0),P(1,0),P(1,1)],r=edge(th,RT,LT),inner=r[0]*(BS[1]-TS[1])-r[1]*(BS[0]-TS[0])>0;S_.poly(f,W,BRN);if(inner){const g=[P(.0,.9),P(0,.02),P(.90,.02),P(.62,.9)];S_.poly(g,W,CRM);S_.line([P(.08,.1),P(.05,.36),P(.05,.62)],W,8,'#8b8984');S_.line(ring(g),W,7);}else S_.line([P(.03,.13),P(.97,.13)],W,5.5,'#4a2e20');S_.line(ring(f),W,10);}}
+ms.armDraw=(a,cur,p,bd,e,sw)=>{if(p.shut!==undefined){if(a.obj){bookNow(p,bd,e);return;}if(a.k==='N'&&cur==='hang'&&p.to)bookNow(p,bd,e);}return mdraw(a,cur,p,bd,e,sw);};
 // ------------------------------------------------ 1. the yard
 const SIP=T(0,[[.10,.5,1,.9],[.95,.5,0]]);
 const tea=(t,o={})=>({pose:'tea',...o});
@@ -36,9 +55,12 @@ function s1(c,t){const s=SIP(t);yard(c,t,[960,540,1],{who:mt,mp:X.p('moala',t,te
  jay:{eyes:[[0,[.55,1]],[1.55,'mate']],head:3-12*sm(t,1.5,1.85),face:{smile:.15+.25*sm(t,1.6,2),brow:.25*sm(t,1.7,1.95)},chest:-1*sm(t,1.6,2)},
  mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,[.6,.95]],[2.1,'jay']],head:-2*sm(t,2.1,2.4),lv:{t}}),M1)});}
 // ------------------------------------------------ 2. eleven seconds
+const PUT=t=>sm(t,6.14,6.42),RCH=t=>sm(t,6.46,6.68),FOLD=t=>{const u=cl((t-6.66)/.32);return u*u*(3-2*u);},TAKE2=t=>cl((t-7.04)/.38);
+function closing(t){const a=PUT(t),r=RCH(t),f=FOLD(t),o={lines:6,shut:f,laid:t>=6.44,pen:t<6.44},q=edgeMid(Math.PI*f),off=v2([125,-50],[72,-52],sm(f,.5,1)),w=[q[0]-off[0],q[1]-off[1]],z=[mix(LAY[0],w[0],r)-640,mix(LAY[1],w[1],r)-868];
+ o.ik={N:{x:r>0?z[0]:89*a,y:(r>0?z[1]:-59*a)-16*Math.sin(Math.PI*r)*(r<1?1:0),a:LAY[2]*a*(1-r)}};const u=TAKE2(t);if(u>0){o.to='hang';o.u=u;}return o;}
 function s2(c,t){yard(c,t,[646,612,1.76],{who:mt,mp:X.p('moala',t,tea(t,{eyes:[[0,'jay'],[6.2,[.5,.9]]],face:{smile:.3}})),msh:M1,
  jay:{eyes:[[0,[.55,1]],[1.74,'mate'],[5.05,[.9,.6]],[5.6,'mate'],[6.35,[.5,1]]],head:3-12*sm(t,1.74,2.06)+6*sm(t,5.0,5.25)*(1-sm(t,5.55,5.85))+11*sm(t,6.3,6.6),chest:-1.2*sm(t,1.74,2.1)+1.6*sm(t,5.0,5.4),hy:3*sm(t,5.0,5.2),face:{smile:.15+.25*sm(t,1.75,2.1)-.75*sm(t,4.95,5.25),brow:.3*sm(t,1.8,2.1)*(1-sm(t,5,5.2))+.2,worry:.5*sm(t,4.95,5.25)}},
- mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',lines:6,eyes:[[0,[.6,.95]],[2.05,'jay'],[3.95,[.6,.95]],[5.45,'jay'],[6.1,[.6,.95]],[6.6,'jay']],head:1-3*sm(t,2.05,2.35)+4*sm(t,3.95,4.2)*(1-sm(t,5.4,5.7))+1.5*Math.sin(Math.PI*cl((t-5.95)/.45)),lv:{t,up:.25*sm(t,3.3,3.55)*(1-sm(t,4.1,4.4))+.25*sm(t,5.4,5.7)}}),M1)});}
+ mateB:x=>put(x,ms,X.p('mate',t,{pose:'point',...closing(t),eyes:[[0,[.6,.95]],[2.05,'jay'],[3.95,[.6,.95]],[5.45,'jay'],[6.06,[.6,.95]],[7.06,'moala']],head:1-3*sm(t,2.05,2.35)+4*sm(t,3.95,4.2)*(1-sm(t,5.4,5.7))+1.5*Math.sin(Math.PI*cl((t-5.95)/.45)),lv:{t,up:.25*sm(t,3.3,3.55)*(1-sm(t,4.1,4.4))+.25*sm(t,5.4,5.7)}}),M1)});}
 // ------------------------------------------------ 3. she holds out a branch. Doctor Moala takes it in both hands, turns it over. it's bark
 // Doctor Moala turns the branch over: hand and forearm go round along their own line, as a wrist does
 let TWIST=0;const part0=mb.part.bind(mb),SEAM=760,AX=x=>646-cl((x-700)/100)*8,half=(a,b)=>[[a,300],[b,300],[b,900],[a,900]];
@@ -75,7 +97,7 @@ function arrive(t){const q=M1.m/mb.mu,g=(a,b,h,heel)=>{const u=cl((t-a)/(b-a)),e
  return{x:-GO[0]*h/q,y:(GO[1]*(1-up)+dip)/q,foot:{F:[-F[0]/q,F[1]/q,F[2]],N:[-N[0]/q,N[1]/q,N[2]]},chest:2.6*sm(h,0,.35),sw:Math.sin(Math.PI*cl((t-23.9)/1.05))};}
 function s7(c,t){yard(c,t,[742,598,1.98],{who:md,msh:null,on:x=>cupOn(x,...MUG2),mp:X.p('moala',t,{pose:'desk',eyes:[[0,'jay']],face:{smile:.15}}),
  jay:{eyes:[[0,'moala'],[24.16,'mate'],[25.35,[.5,1]],[26.1,'mate']],head:-9+10*sm(t,25.3,25.65)*(1-sm(t,26.05,26.4)),face:{smile:.2,brow:.15*(1-sm(t,25.2,25.5))}},
- mateB:x=>{const w=arrive(t);TWIST=0;put(x,mb,X.p('mate',t,{pose:'hang',x:w.x+sw(t,2)*sm(t,24.9,25.4),y:w.y,foot:w.foot,chest:w.chest-1.2*sm(t,25.0,25.4),arm:{N:{u:-7*w.sw,f:-5*w.sw},F:{u:8*w.sw,f:-6*w.sw}},eyes:[[0,[.95,.45]],[25.05,[.72,.9]],[26.15,[.9,.5]]],head:-1+3.5*sm(t,25.1,25.45),lv:{t,droop:.45-.3*sm(t,25.0,25.7)}}),{...M1,dir:-1});}});}
+ mateB:x=>{const w=arrive(t);TWIST=0;HOLD='F';put(x,mb,X.p('mate',t,{pose:'hang',x:w.x+sw(t,2)*sm(t,24.9,25.4),y:w.y,foot:w.foot,chest:w.chest-1.2*sm(t,25.0,25.4),arm:{N:{u:-7*w.sw,f:-5*w.sw},F:{u:8*w.sw,f:-6*w.sw}},eyes:[[0,[.95,.45]],[25.05,[.72,.9]],[26.15,[.9,.5]]],head:-1+3.5*sm(t,25.1,25.45),lv:{t,droop:.45-.3*sm(t,25.0,25.7)}}),{...M1,dir:-1});HOLD='N';}});}
 // ------------------------------------------------ 8. the notebook. she adds a question mark. the box is still empty
 const PENCIL='#3a3a40',Q=[F4.curve([[0,.20],[.16,.02],[.50,-.02],[.74,.16],[.66,.42],[.40,.56],[.36,.76]],9),F4.curve([[.35,.965],[.385,.985],[.36,1.0],[.345,.975]],3)];
 const QX=1172,QY=472,QS=104,qm=Q.map(q=>q.map(([a,b])=>[QX+a*QS*.92,QY-QS+b*QS]));
@@ -100,5 +122,6 @@ const C1=31.22,C2=40.0,L1=[['Vaccination wiped out smallpox.',232,1,0],['It was 
 const cards=(c,t)=>{const a=t<C2?C1:C2,b=t<C2?C2:END+.2;card(c,t,b,(t<C2?L1:L2).map(([s,y,bold,d])=>[a-.12+d,y+46,78,s,bold,b+.28]));};
 const SH=[s1,s2,s3,s4,s5,s6,s7,s8,s9,cards,cards];
 const I=I1+I2,N1=A1+K1,N2=A2+I1+K2;
-function frame(c,u){const e=1e-6;if(u<N1-e)return u<A1-e?SH[shot(u)](c,u):s3(c,u);if(u<N2-e){const t=u-I1;return t>=A2-e?s6(c,t):t<CUT[4]-e?s4(c,t):SH[shot(t)](c,t);}const t=u-I;return t<CUT[7]-e?s7(c,t):SH[shot(t)](c,t);}
-module.exports={frame,END:END+I,wav:V.wav,CUT:CUT.map(q=>q===A1?N1:q===A2?N2:q>A2?q+I:q>A1?q+I1:q)};if(require.main===module)S.run(module.exports);
+function frame1(c,u){const e=1e-6;if(u<N1-e)return u<A1-e?SH[shot(u)](c,u):s3(c,u);if(u<N2-e){const t=u-I1;return t>=A2-e?s6(c,t):t<CUT[4]-e?s4(c,t):SH[shot(t)](c,t);}const t=u-I;return t<CUT[7]-e?s7(c,t):SH[shot(t)](c,t);}
+function frame(c,u){if(u<A0-1e-6)return frame1(c,u);if(u<A0+I0-1e-6)return s2(c,u);return frame1(c,u-I0);}
+module.exports={frame,END:END+I+I0,wav:V.wav,CUT:CUT.map(q=>(q===A1?N1:q===A2?N2:q>A2?q+I:q>A1?q+I1:q)+(q>=A0?I0:0))};if(require.main===module)S.run(module.exports);
