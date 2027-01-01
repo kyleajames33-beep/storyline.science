@@ -19,7 +19,7 @@ A reel: one minute of an approved episode and one minute of the new one, as A an
 
 ## Gate 3: is it alive?
 Every shot longer than 2 seconds in which only mouths and eyes move. Every row of people standing side by side with hanging arms. Every cut to nearly the same picture. Backed by our own count (`still.py`): seconds in which less than half a percent of the picture changes.
-**Fail:** more than 5 such shots, or more than 15% still seconds.
+**Fail:** more than 5 such shots, or more than 18% still seconds (Episode 2 has 18%, Episode 1 has 9%).
 
 ## Gate 4: are moments missing, is anything broken?
 In pieces of 60 to 90 seconds, each in its own chat. Every action whose result we see but not the action itself (sat down, arrived, holding something, gone). Every fault in bodies, hands, feet, things, sizes, overlaps.
@@ -31,3 +31,10 @@ Whole film, as a 16-year-old who found it by accident. At which second do you cl
 
 ## Order
 Script: gates 1 and 5 on the text, before any voice. Rough pictures with voices: gates 1 and 5 again. One finished scene: gates 2, 3 and 4, then Kyle. Finished film: all five, then Kyle.
+
+## The test of the test, 1 Jan 2027, 7:20 to 7:40 pm: it works
+The same Episode 4 that got 8.6 the old way, same model (6.3 Astra Pro), two fresh chats:
+- **Gates 1 and 5, whole film: FAIL.** Lost five times (1:16 why nobody minds he is in 1796; 3:17 the escape and the wheelbarrow; 5:21 seven weeks; 7:02 "home" and then a year later; 9:40 Mate's box). Would have clicked away at 7:07. Most changes of place are told by "picture only". About 50 skipped actions. Jokes: enough worked. Worst: the escape makes no sense; "home" is promised and broken; the shed, the door and the tree arrive unexplained; the deal between the boys can't be seen; the smallpox cut is over in two seconds; cuckoos while a child may be dying; 22 orphans in under 30 seconds. **Keep:** the grown-up James scene, "probably the best scene in the entire video".
+- **Gate 2, 50 seconds of Episode 2 (A) against 50 seconds of Episode 4 (B): FAIL.** "A is better drawn, more alive and more effective at telling its story. B looks substantially cheaper." The garden looks "aimed at primary-school children". 30 of 50 seconds are the same two garden views. The stable is the one place that holds up.
+- **Gate 3, our own count, still seconds:** Episode 1 9%, Episode 2 18%, Episode 3 39%, Episode 4 32%. Mean shot: 4.5, 4.4, 4.2, 3.2 s. Limit set to 18%.
+The tool sees about one picture a second unless asked for single frames: very quick things can look "skipped" that are there. Gate 4 in short pieces is for that.
