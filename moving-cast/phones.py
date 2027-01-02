@@ -31,6 +31,7 @@ def align(x,ws):
         D.set_alignment();D.start_utt();D.process_raw(y,full_utt=True);D.end_utt()
         a=D.get_alignment();return[(p.name,p.start/100,(p.start+p.duration)/100) for p in a.phones()] if hasattr(a,'phones') else [(p.name,p.start/100,(p.start+p.duration)/100) for w in a for p in w]
     except Exception as e:return None
+PS=len(sys.argv)>2 and sys.argv[2].startswith('P')
 SHUT={'M','B','P'};TEETH={'F','V'};ROUND={'UW':-1,'W':-1,'OW':-.8,'UH':-.6,'AO':-.55,'OY':-.6,'R':-.35,'ER':-.35,'SH':-.5,'CH':-.45,'JH':-.4,'ZH':-.5,'AW':-.3};WIDE={'IY':.9,'EY':.6,'IH':.4,'EH':.3,'AE':.45,'S':.4,'Z':.4,'Y':.5,'AY':.25,'T':.15,'D':.1,'N':.1,'L':.1}
 def shape(l,ph):
     L=np.array(l['lip0'],float);n=len(L);t=(np.arange(n)+.5)/48;o=L[:,0].copy();w=L[:,1].copy();g=np.ones(n);cap=np.ones(n)*9;W=np.zeros(n);K=np.zeros(n)
@@ -40,7 +41,9 @@ def shape(l,ph):
         if p in SHUT:
             # the lips are together for the whole of an m, and for b/p up to the pop; never shorter than two film frames
             e=b if p=='M' else a+(b-a)*.72;c=(a+e)/2;h=max(.045,(e-a)/2);g=np.minimum(g,np.clip((np.abs(t-c)-h+.012)/.045,0,1))
-        elif p in TEETH:cap=np.minimum(cap,.16+np.clip((np.abs(t-(a+b)/2)-max(.04,(b-a)/2))/.05,0,9))
+        elif p in TEETH:
+            cap=np.minimum(cap,(.36 if PS else .16)+np.clip((np.abs(t-(a+b)/2)-max(.04,(b-a)/2))/.05,0,9))
+            if PS:k=(t>=a)&(t<b);o[k]=np.maximum(o[k],.35)      # small batches: the teeth show on f and v (a shut mouth looked like no sound: ChatGPT, 2 Jan)
         elif p in('UW','W'):cap=np.minimum(cap,.42+np.clip((np.abs(t-(a+b)/2)-(b-a)/2)/.06,0,9))
         elif p in('S','Z','T','D','SH','CH','N'):cap=np.minimum(cap,.40+np.clip((np.abs(t-(a+b)/2)-(b-a)/2)/.05,0,9))
         elif p in('AA','AE','AH','AW','AY','EH','AO','OW','EY') and b-a>.05:

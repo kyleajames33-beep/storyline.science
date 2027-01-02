@@ -45,7 +45,9 @@ def timing(*K):
     import json
     D=json.load(open('/home/claude/w/kit/lips/talk.json'));g=[];talk=tot=0
     for k in K:
-        L=sorted(D[k]['lines'],key=lambda l:l['t']);tot+=D[k]['END'];talk+=sum(l['d'] for l in L);g+=[(b['t']-a['t']-a['d'],a['text'],b['text']) for a,b in zip(L,L[1:])]
+        L=sorted(D[k]['lines'],key=lambda l:l['t']);tot+=D[k]['END'];talk+=sum(l['d'] for l in L);B=sorted(D[k].get('acts',[]));g+=[(b['t']-a['t']-a['d'],a['text'],b['text'],[q for q in B if a['t']+a['d']<q<b['t']]) for a,b in zip(L,L[1:])]
+        # something that we see AND hear in a pause (a spit, two hands clapping: `acts` of the scene) breaks it: what counts is the longest stretch without word or deed
+        g=[(q if not q[3] else (max(y-x for x,y in zip([0]+[z-(q0['t']+q0['d']) for z in q[3]],[z-(q0['t']+q0['d']) for z in q[3]]+[q[0]])),)+q[1:]) if (q0:=next((l for l in L if l['text']==q[1]),None)) else q for q in g]
     v=np.array([q[0] for q in g]);ok=True
     for n,x,lo,hi in (('pause between two lines, the middle one, seconds',np.median(v),0,.85),('three out of four pauses are shorter than',np.percentile(v,75),0,1.6),('share of the time somebody speaks, %',talk/tot*100,48,75)):
         w=lo<=x<=hi;ok&=w;print(f"  {'ok  ' if w else 'FAIL'} {n:58s}{x:7.2f}   allowed {lo} to {hi}")
@@ -53,6 +55,9 @@ def timing(*K):
 def film(f,reasons=None):
     R=json.load(open(reasons)) if reasons else {};x=look.film(f);m=x.mean(0);st,sh=motion(f);j,n=jumps(f,R)
     print(os.path.basename(f));V=dict(loud=m[0],loudsec=(x[:,0]>.25).mean(),empty=m[1],emptysec=(x[:,1]>.45).mean(),dark=m[3],chroma=m[4],still=st,shot=sh,jump=len(j),edge=edges(f))
+    cap=cv2.VideoCapture(f);T_=cap.get(cv2.CAP_PROP_FRAME_COUNT)/max(1,cap.get(cv2.CAP_PROP_FPS))
+    # a small batch is one moment: Episodes 1 and 2 have up to 5 shots in 14 seconds in one window out of five (17% and 27%), never more than 8. Measured 2 Jan
+    if T_<30:LIM['shot']=(2.6,14)
     ok=verdict(V);print('  big jumps at (s):',j,'| all one-frame jumps, to look through by eye:',n);return ok
 ONE=dict(loud=.08,empty=.40,chroma=20.7)      # one picture alone: what 95 of 100 pictures in Episodes 1 and 2 stay under
 def picture(f):
