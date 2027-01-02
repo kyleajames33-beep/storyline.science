@@ -37,7 +37,7 @@ Known mistakes of this series. Look for each of them by name:
 36. The room turns round and the people don't: The biggest visual mistake: the room turns around a collection of flat drawings. Instead: No new side of a room before the people in the shot are drawn from that side too. Until then the camera only goes closer or further.
 37. A hole at the edge of something that moves: A black bar in the window when the sky moved. Instead: Everything that moves is painted wider than it ever travels.
 38. Cuts too fast, one person at a time: The scenes cut too quickly. When they're talking they should both be in the shot. Instead: Both speakers in the picture. A shot lasts four seconds or more on average.
-39. Something happens during a cut: We just jump between moments, and the drawings skip moments. Instead: Nothing happens while the picture changes. If it matters, we see all of it.
+39. Something happens during a cut: We just jump between moments, and the drawings skip moments. Instead: Nothing happens while the picture changes. If it matters, we see all of it: getting up, lifting the hand, then the thing itself.
 40. Somebody is suddenly there: The policeman appeared out of nowhere. Instead: People walk in. Nobody is switched on.
 41. Done before you understood it: The hinge getting fixed is so fast and unexplained. Instead: Say what somebody is about to do, show it, then show what changed.
 42. Slow zooms and pulsing faces: Not this zoom in, face pulse stuff. Instead: The camera stands still unless it follows somebody.
