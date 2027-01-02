@@ -13,13 +13,13 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 | | Station | Gate, by program | Gate, by Chat |
 |---|---|---|---|
 | 1 | **Story** in five sentences, one question | | Would you click? What do you want to know? → **Kyle 1** |
-| 2 | **Script** | `check.py script`: a form, so that no scene is written without an answer to where, when, who wants what, what changes, why the next one comes | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
+| 2 | **Script** | `check.py lines script:N` for every scene, before anything is recorded. `check.py script`: a form, so that no scene is written without an answer to where, when, who wants what, what changes, why the next one comes | `words-ab`: next to the script of Episode 2, twice, the second time with A and B swapped. Must be the easier one to follow, or as easy, both times |
 | 3 | **Voices** | no hum, no echo, no dull recordings (`recording.md`) | Which voice sounds like another room, whispers, or doesn't answer the line before? |
 | 4 | **Drawings**: places and people | `check.py picture` for every background, before it is traced | `look-stills`: the places with people on them, blind next to Episodes 1 and 2. `hands` on every pose (`hands_sheet.py`), before anybody moves |
-| 4b | **A small batch: 20 seconds**, finished, two camera positions | `check.py film`, `glitch2.py`; Claude looks at the frames on both sides of every cut | `look` with question 5 (every glitch in A) → **Kyle sees it before anything else is made** (his rule, 2 Jan) |
-| 5 | **One minute**, finished | `check.py film`, `glitch2.py` = no hand, arm or head exchanged in one frame | `look` against a minute of Episode 2 → **Kyle 2** |
+| 4b | **A small batch: 20 seconds**, finished, two camera positions | `check.py lines`, `check.py film`, `glitch2.py`; Claude looks at the frames on both sides of every cut | `look` with question 5 (every glitch in A) → **Kyle sees it before anything else is made** (his rule, 2 Jan) |
+| 5 | **One minute**, finished | `check.py lines`, `check.py film`, `glitch2.py` = no hand, arm or head exchanged in one frame | `look` against a minute of Episode 2 → **Kyle 2** |
 | 6 | **The rest, two minutes at a time** | the same for every piece, and `cut_log.py` = nobody changes pose or side while the picture cuts | `hands` for new poses; `cuts`: both sides of every cut on sheets (`cuts_sheet.py`) |
-| 7 | **The whole film** | `check.py film` | `film`, cold, whole → **Kyle 3** |
+| 7 | **The whole film** | `check.py lines`, `check.py film` | `film`, cold, whole → **Kyle 3** |
 
 ## Do
 - **Somebody does something in every twenty seconds** (2 Jan, batch 1): walks in, steps back, sits, hands over, bites, writes. Planned in the scene before the voices. Whoever only listens leans, looks, shifts. Steps: `pace.js`.
@@ -39,7 +39,13 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 - **The mirror test for every new arm** (2 Jan, Kyle: "his arm is weird when he spits and shakes"). Before a drawing is traced: would your own arm go there, and would you hold it like that? If not, order it again. **What ChatGPT says about how a hand or an arm is drawn is never repaired by moving it: the drawing goes back.** It had written "sharp bend at the wrist" and "elbows straight", and both went to Kyle anyway.
 - **ChatGPT has a weekly limit, and it is Kyle's own plan** (2 Jan: used up until 8 January by about ten film checks and a dozen drawings in one day). Two film checks for a batch at most, everything in one request; what Claude can see in the pictures is repaired before asking, not after.
 - **People who touch stand close,** elbows bent at their sides.
-- **Read every line out loud next to its picture** (2 Jan, Kyle: "Is it clean? Shouldn't that be is that clean?"). A recording from another scene is only used if it is what this person would say here.
+- **Five questions for every line** (Kyle, 2 Jan, 9:35 pm, on Mate's "Is it clean?" and Des's "No.": "subtle things aren't quite said right"). Answered in writing, looking at the picture, in the episode's `lines.json`:
+  1. Would this character say it right now, in these words?
+  2. Is it clear what "it", "that" or "this" means? Write down everything else it could be: that list has to be empty.
+  3. Does it answer or push against the line before?
+  4. Does someone react to it?
+  5. Is it in the approved script? If not, it goes through the script check first. An old recording lying ready is no reason.
+  `python3 check.py lines script:8 SCRIPT.md lines.json` for a scene **before it is recorded**, `check.py lines P2 ...` for what is really spoken in a film, **before Kyle gets it**. A line that fails 1 to 4 is written again or goes; changing one word is not a repair.
 
 ## Don't
 - No bright green, no candy colours, no empty lawn or wall, no "simple shapes, no texture". No painted texture behind drawn people either.
@@ -92,9 +98,10 @@ It should like Episodes 1 and 2, which Kyle likes, and stop Episodes 3 and 4. Th
 | Childish | Chat `look` and `film` |
 | An arm folded back, arms stretched stiff | the mirror test, Claude, at full size, before tracing. **Weak spot:** by eye only |
 | Effects that sound made by a computer | the numbered reel, ChatGPT chooses by ear |
-| A line nobody would say | Claude reads every line next to its picture. **Weak spot:** by eye only |
+| Small lines that aren't quite right, "it" that could be three things, a line nobody reacts to | `check.py lines`, the five questions. **Weak spot:** the program knows that they were answered, not that the answers are true; ChatGPT called "Is that clean?" good (2 Jan) |
+| Lines that aren't in the approved script | `check.py lines`, word for word, scene by scene |
 | Echo, distant voices, whispering, clocks and steps | recording check, Chat with the sound. **Weak spot:** Chat hears less well than Kyle |
 | Jokes that don't land | nobody can measure this. Chat says which fell flat; Kyle decides |
 
 ## The commands
-`python3 check.py film FILM.mp4 [REASONS.json]` · `check.py picture PICTURES` · `check.py script SCRIPT.md` · `hands_sheet.py FILM OUT OFFSETS.json LOGS` · `cuts_sheet.py FILM OUT` · `node gl_log.js LOG.json sN1 ...` then `glitch2.py EVENTS.json LOG.json`. All in `moving-cast/`. REASONS.json lists the times of jumps that are meant (a light goes out, a card fades), each looked at by eye.
+`python3 check.py film FILM.mp4 [REASONS.json]` · `check.py picture PICTURES` · `check.py script SCRIPT.md` · `check.py lines PIECE SCRIPT.md LINES.json` · `hands_sheet.py FILM OUT OFFSETS.json LOGS` · `cuts_sheet.py FILM OUT` · `node gl_log.js LOG.json sN1 ...` then `glitch2.py EVENTS.json LOG.json`. All in `moving-cast/`. REASONS.json lists the times of jumps that are meant (a light goes out, a card fades), each looked at by eye.

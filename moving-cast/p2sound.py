@@ -1,10 +1,10 @@
 """Sound and timing of the second small batch (Episode 4, 2 Jan 2027). python3 p2sound.py OUT.wav ; also writes lips/talk.json['P2'] (then phones.py lips/talk.json P2)"""
 import sys,os,json,shutil,subprocess
 sys.path.insert(0,'/home/claude/w/ep4d');src=open('/home/claude/w/ep4d/mix4.py').read();exec(src[:src.index("if __name__")])
-for a,b in (('J2a','Eferal'),('M1a','Eclean')):
+for a,b in (('J2a','Eferal'),):
     if not os.path.exists(D+f'aud/{b}.mp3'):shutil.copy(f'/home/claude/w/ep2d/aud/{a}.mp3',D+f'aud/{b}.mp3')
 TM=json.load(open('/home/claude/w/kit/p2time.json'));T=TM['lines'];END=TM['END']
-SRC={"I'll have the cowpox, if you have your needle.":('james','B9a',.29,3.0),"Oh, that is feral.":('jay','Eferal',.03,2.27),"Is that clean?":('mate','Ethat',0,.82),"No.":('des','D1a',2.53,3.41)}
+SRC={"I'll have the cowpox, if you have your needle.":('james','B9a',.29,3.0),"Oh, that is feral.":('jay','Eferal',.03,2.27)}
 L=[(*SRC[k],T[k],k) for k in T]
 def mouths():
     g={};s=open('/home/claude/w/kit/talk.py').read();exec(s[:s.index("def words(")],g);J=json.load(open('/home/claude/w/kit/lips/talk.json'))
@@ -26,7 +26,6 @@ def effects(m):
     barefeet(m,TM['stand']);spit(m,TM['spit1'],0);spit(m,TM['spit2'],1);clasp(m,TM['clasp'])
     # no squelches during the shake: every kind of them was heard as something else (boot in the mud, chewing, a plop). the wet is in the clap
     m.add(W_('wood'),0,.2,2.93,-43,.002,.06,lp=1500)      # the biscuit is put down on the stool
-    strokes(m,TM['write']+.04)
 if len(sys.argv)>1:
     m=Mix('P2');m.bed(Q+'garden2.wav',-49);effects(m);m.save();raw='/home/claude/w/ep4d/preP2.wav'
     e=subprocess.run(['ffmpeg','-hide_banner','-i',raw,'-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(e[e.rindex('{'):]);print('loudness',q['input_i'])

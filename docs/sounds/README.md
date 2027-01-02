@@ -11,7 +11,7 @@ Two free collections, both CC0 (their own readmes say so, read 2 Jan 2027): `git
 | Jayden spits | A4 | a puff from the lips, then wet drops landing |
 | the clasp | B1, with B4 quietly under it | a fleshy palm slap, a wet bubble |
 | the shake | nothing: every squelch was heard as something else in the film | |
-| Mate writes | D2 | uneven strokes, like somebody forming words |
+| Mate writes (not used at the moment) | D2 | uneven strokes, like somebody forming words |
 | bare feet on stone | nothing was good; B1, B3 and E2 in layers | |
 
-`mk.py` puts a line together from pieces of older recordings of the same voice ("Is that clean?" out of "Is it clean?" and "And that is Desmond").
+`mk.py` puts a line together from pieces of older recordings of the same voice (tried on "Is that clean?"; it sounded right, but the line itself was wrong and is out).

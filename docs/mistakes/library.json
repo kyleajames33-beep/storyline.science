@@ -677,14 +677,27 @@
  },
  {
   "g": "Story and lines",
-  "t": "A line nobody would say",
+  "t": "A small line that isn't quite right",
+  "p": [
+   "notquite"
+  ],
+  "who": "Kyle, 2 Jan, Episode 4 batch 2",
+  "said": "Mate: \"Is it clean?\" Des: \"No.\" That's what I mean by bad dialogue. Subtle things aren't quite said right.",
+  "why": "\"It\" could be the needle, the hands or the spit. The question didn't come out of the line before it. \"No.\" ended the talk and nobody said anything back. At first only one word was changed (\"Is that clean?\"), and the line was just as wrong.",
+  "do": "Five questions for every line. Would they say it right now, in these words? Is it clear what \"it\" or \"that\" means? Does it answer or push against the line before? Does somebody react? Is it in the approved script?",
+  "by": "Claude answers all five for every line, looking at the picture. ChatGPT had called this line good, so don't lean on it here",
+  "sure": "eye"
+ },
+ {
+  "g": "Story and lines",
+  "t": "A line that isn't in the script",
   "p": [],
   "who": "Kyle, 2 Jan, Episode 4 batch 2",
-  "said": "\"Is it clean?\" Shouldn't that be \"Is that clean?\"",
-  "why": "A recording from another scene was used because it was there.",
-  "do": "Read each line out loud while looking at the picture. When people can see a thing, they say \"that\".",
-  "by": "Claude reads every line next to its picture",
-  "sure": "eye"
+  "said": "Both lines were added without going through the script check.",
+  "why": "They went in because old recordings of them were lying ready. So did \"Oh, that is feral.\", and that one wasn't even written down as added.",
+  "do": "No line goes into a film that isn't in the approved script, word for word, in that scene. A new line goes through the script check first, and is shown to you as new.",
+  "by": "A program compares every spoken line with the script",
+  "sure": "program"
  },
  {
   "g": "Story and lines",

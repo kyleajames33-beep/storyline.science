@@ -56,16 +56,17 @@ Known mistakes of this series. Look for each of them by name:
 55. A black line along the edge: Five black rows under the picture, for six seconds. Instead: The camera stays inside the picture.
 56. Lines out of nowhere: It feels like things get skipped, or sentences come out of nowhere. Instead: Every line answers the last one or reacts to something we can see. More words where they help.
 57. A line only we understand: "It's behind the mower." What is? Instead: Read each line as if you had just come in. Name the thing.
-58. A line nobody would say: "Is it clean?" Shouldn't that be "Is that clean?" Instead: Read each line out loud while looking at the picture. When people can see a thing, they say "that".
-59. Jokes that confuse: I don't get the point, and the jokes don't land, they're just confusing. Instead: The joke comes out of who they are and what just happened. If it has to be explained, it goes.
-60. Made for little kids: It feels like a cartoon for a small child, it's not really for teenagers. Instead: Real stakes, people who dodge and argue, nothing explained like a lesson.
-61. Making it simpler when it needed more: We don't need simpler, we need more words to clarify certain things. Instead: Ask what is missing before cutting anything.
-62. Echo, or far away: Jayden's voice sounds recorded poorly, like it's in an echoey room. The nurse's voice also sounds distant. Instead: Listen to a voice alone before it gets a part. No sound above 7.5 kHz means no.
-63. Whispering: I don't like it when they whisper, sounds weird. Instead: Write "hushed but voiced".
-64. Ticking clocks and loose footsteps: The ticking clock and the walking sounds sound bad. Instead: No clocks, no steps. A quiet room tone, and only sounds we can see being made.
-65. The same sound twice: The two spits are the same sound. Instead: Two people never make the same sound. Change the breath, the length and the height.
-66. Sounds made by the computer: The sound effects aren't great. Instead: Only real recordings. Several for each sound, numbered on one reel, and the best one is chosen by ear.
-67. A whole episode before you saw any of it: Can we do small batches first so I can see that it's good enough to continue? Instead: Twenty seconds first, then a minute, then two minutes at a time. Nothing new before your yes.
-68. Scores that let everything through: It needs so much work, how did GPT not spot anything? Instead: No scores. Only questions with a yes or no, next to a film you liked.
-69. Forgetting what good looks like: We made Episodes 1 and 2 and they are good, so why did we stray so far afterwards? Instead: Every check compares with Episode 1 or 2, never with the last thing we made.
-70. The wrong ChatGPT model: The GPT has to be 6.3 Astra, not Sol. Instead: A new chat every time, and look at the model box first.
+58. A small line that isn't quite right: Mate: "Is it clean?" Des: "No." That's what I mean by bad dialogue. Subtle things aren't quite said right. Instead: Five questions for every line. Would they say it right now, in these words? Is it clear what "it" or "that" means? Does it answer or push against the line before? Does somebody react? Is it in the approved script?
+59. A line that isn't in the script: Both lines were added without going through the script check. Instead: No line goes into a film that isn't in the approved script, word for word, in that scene. A new line goes through the script check first, and is shown to you as new.
+60. Jokes that confuse: I don't get the point, and the jokes don't land, they're just confusing. Instead: The joke comes out of who they are and what just happened. If it has to be explained, it goes.
+61. Made for little kids: It feels like a cartoon for a small child, it's not really for teenagers. Instead: Real stakes, people who dodge and argue, nothing explained like a lesson.
+62. Making it simpler when it needed more: We don't need simpler, we need more words to clarify certain things. Instead: Ask what is missing before cutting anything.
+63. Echo, or far away: Jayden's voice sounds recorded poorly, like it's in an echoey room. The nurse's voice also sounds distant. Instead: Listen to a voice alone before it gets a part. No sound above 7.5 kHz means no.
+64. Whispering: I don't like it when they whisper, sounds weird. Instead: Write "hushed but voiced".
+65. Ticking clocks and loose footsteps: The ticking clock and the walking sounds sound bad. Instead: No clocks, no steps. A quiet room tone, and only sounds we can see being made.
+66. The same sound twice: The two spits are the same sound. Instead: Two people never make the same sound. Change the breath, the length and the height.
+67. Sounds made by the computer: The sound effects aren't great. Instead: Only real recordings. Several for each sound, numbered on one reel, and the best one is chosen by ear.
+68. A whole episode before you saw any of it: Can we do small batches first so I can see that it's good enough to continue? Instead: Twenty seconds first, then a minute, then two minutes at a time. Nothing new before your yes.
+69. Scores that let everything through: It needs so much work, how did GPT not spot anything? Instead: No scores. Only questions with a yes or no, next to a film you liked.
+70. Forgetting what good looks like: We made Episodes 1 and 2 and they are good, so why did we stray so far afterwards? Instead: Every check compares with Episode 1 or 2, never with the last thing we made.
+71. The wrong ChatGPT model: The GPT has to be 6.3 Astra, not Sol. Instead: A new chat every time, and look at the model box first.

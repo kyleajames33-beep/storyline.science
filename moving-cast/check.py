@@ -69,3 +69,4 @@ if __name__=='__main__':
     if k=='picture':sys.exit(0 if all([picture(f) for f in a]) else 1)
     if k=='timing':sys.exit(0 if timing(*a) else 1)
     if k=='script':import check_script;sys.exit(0 if check_script.go(a[0]) else 1)
+    if k=='lines':import check_lines;sys.exit(0 if check_lines.go(*a) else 1)

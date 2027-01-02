@@ -1,0 +1,332 @@
+{
+ "note": "Kyle's five questions, answered while looking at the picture. check.py lines PIECE SCRIPT LINES.json. P2-v8 = the version he stopped on 2 Jan 2027, kept as the test of the check",
+ "P2": [
+  {
+   "who": "james",
+   "text": "I'll have the cowpox, if you have your needle.",
+   "now": "Jayden has just admitted he is a bit scared as well. James sees that they are in the same boat, and he makes deals with biscuits all day",
+   "means": "",
+   "also": [],
+   "answers": "JAYDEN: \"A bit.\" (the line before it in the script, end of batch 1)",
+   "reacts": "Jayden takes half a step back; then he spits in his own hand"
+  },
+  {
+   "who": "jay",
+   "text": "Oh, that is feral.",
+   "now": "an eight-year-old has just spat in his hand and is holding it out to him",
+   "means": "the hand with the spit in it, the only thing in the middle of the picture, he is looking at it",
+   "also": [],
+   "answers": "James spitting in his hand",
+   "reacts": "James doesn't put the hand down, he pushes it up a bit further"
+  }
+ ],
+ "P2-v8": [
+  {
+   "who": "james",
+   "text": "I'll have the cowpox, if you have your needle.",
+   "now": "as in P2",
+   "means": "",
+   "also": [],
+   "answers": "JAYDEN: \"A bit.\"",
+   "reacts": "Jayden steps back"
+  },
+  {
+   "who": "jay",
+   "text": "Oh, that is feral.",
+   "now": "as in P2",
+   "means": "the hand with the spit in it",
+   "also": [],
+   "answers": "James spitting in his hand",
+   "reacts": "James pushes the hand up further"
+  },
+  {
+   "who": "mate",
+   "text": "Is that clean?",
+   "now": "",
+   "means": "their hands",
+   "also": [
+    "the spit",
+    "the needle (the last thing that was named)"
+   ],
+   "answers": "",
+   "reacts": "DES: \"No.\""
+  },
+  {
+   "who": "des",
+   "text": "No.",
+   "now": "he is asked",
+   "means": "",
+   "also": [],
+   "answers": "MATE: \"Is that clean?\"",
+   "reacts": ""
+  }
+ ],
+ "scenes": {
+  "P1": 8,
+  "P2": 8,
+  "P2-v8": 8
+ },
+ "script:8": [
+  {
+   "who": "james",
+   "text": "Is that form for you?",
+   "now": "everybody is talking about his arm, he would rather talk about somebody else's",
+   "means": "the form, he names it",
+   "also": [],
+   "answers": "JENNER: \"Then James could die.\" He changes the subject, and points at the paper in Jayden's hand",
+   "reacts": "Jayden answers, and looks at the paper"
+  },
+  {
+   "who": "jay",
+   "text": "Yeah. I'm meant to get a needle today.",
+   "now": "he is asked straight out",
+   "means": "",
+   "also": [],
+   "answers": "James asks",
+   "reacts": "James: \"Is it big?\""
+  },
+  {
+   "who": "james",
+   "text": "Is it big?",
+   "now": "a needle is new to him, a big one would be bad",
+   "means": "the needle",
+   "also": [],
+   "answers": "JAYDEN: \"a needle\"",
+   "reacts": "Jayden shows him with his finger and thumb"
+  },
+  {
+   "who": "mate",
+   "text": "It is smaller than that.",
+   "now": "she can't leave a wrong measurement alone",
+   "means": "it = the needle, that = the gap between his fingers",
+   "also": [],
+   "answers": "Jayden's finger and thumb",
+   "reacts": "Jayden makes the gap smaller"
+  },
+  {
+   "who": "james",
+   "text": "What's it for?",
+   "now": "now he knows how big",
+   "means": "the needle",
+   "also": [],
+   "answers": "the needle they are all looking at the size of",
+   "reacts": "Jayden tells him"
+  },
+  {
+   "who": "jay",
+   "text": "So you don't catch whooping cough and stuff.",
+   "now": "asked",
+   "means": "",
+   "also": [],
+   "answers": "James asks",
+   "reacts": "James: \"Next door's baby died of that.\""
+  },
+  {
+   "who": "james",
+   "text": "Next door's baby died of that.",
+   "now": "he knows the word, and not from a form",
+   "means": "whooping cough",
+   "also": [],
+   "answers": "JAYDEN: \"whooping cough\"",
+   "reacts": "Jayden: \"What, of a cough?\""
+  },
+  {
+   "who": "jay",
+   "text": "What, of a cough?",
+   "now": "he can't believe it",
+   "means": "",
+   "also": [],
+   "answers": "James's line",
+   "reacts": "James nods"
+  },
+  {
+   "who": "james",
+   "text": "Are you scared of the needle?",
+   "now": "Jayden is looking at his form and not saying anything",
+   "means": "",
+   "also": [],
+   "answers": "Jayden looking at the form",
+   "reacts": "everybody looks at Jayden, he says \"Nah.\""
+  },
+  {
+   "who": "jay",
+   "text": "Nah.",
+   "now": "five people are looking at him",
+   "means": "",
+   "also": [],
+   "answers": "the question",
+   "reacts": "James waits"
+  },
+  {
+   "who": "jay",
+   "text": "A bit.",
+   "now": "James doesn't stop looking",
+   "means": "",
+   "also": [],
+   "answers": "James waiting",
+   "reacts": "James offers him the deal"
+  },
+  {
+   "who": "james",
+   "text": "I'll have the cowpox, if you have your needle.",
+   "now": "they are both scared, so it is fair",
+   "means": "",
+   "also": [],
+   "answers": "JAYDEN: \"A bit.\"",
+   "reacts": "Jayden looks at the hand"
+  },
+  {
+   "who": "james",
+   "text": "Shake on it.",
+   "now": "his hand is out already",
+   "means": "the deal he has just said out loud",
+   "also": [],
+   "answers": "his own offer",
+   "reacts": "Jayden looks at the hand and spits in his own"
+  },
+  {
+   "who": "jay",
+   "text": "All right. But only the cowpox. Not the smallpox.",
+   "now": "he has just learned what the smallpox can do",
+   "means": "",
+   "also": [],
+   "answers": "James's offer, and he looks at Jenner",
+   "reacts": "Jenner: \"Only the cowpox. Today.\""
+  },
+  {
+   "who": "jenner",
+   "text": "Only the cowpox. Today.",
+   "now": "Jayden is looking at him",
+   "means": "",
+   "also": [],
+   "answers": "Jayden's line",
+   "reacts": "they shake"
+  },
+  {
+   "who": "jay",
+   "text": "Now you sign it. Just for the cowpox.",
+   "now": "he drew that line for James",
+   "means": "the form",
+   "also": [
+    "the deal they have just shaken on (\"Shake on it\", two lines before, was the deal)"
+   ],
+   "answers": "the handshake",
+   "reacts": "James: \"I can't write.\"",
+   "proposed": "Now you sign the form. Just for the cowpox."
+  },
+  {
+   "who": "james",
+   "text": "I can't write.",
+   "now": "he has the pencil in his hand",
+   "means": "",
+   "also": [],
+   "answers": "Jayden holds out the form",
+   "reacts": "Jayden: \"Draw something, then.\""
+  },
+  {
+   "who": "jay",
+   "text": "Draw something, then.",
+   "now": "the line needs something on it",
+   "means": "",
+   "also": [],
+   "answers": "James's line",
+   "reacts": "James draws a cow"
+  },
+  {
+   "who": "jenner",
+   "text": "Ready, James?",
+   "now": "the knife is washed and has the cowpox on it",
+   "means": "",
+   "also": [],
+   "answers": "James has signed and sat down",
+   "reacts": "James says it to Jayden instead: \"You can hold my hand\""
+  },
+  {
+   "who": "james",
+   "text": "You can hold my hand if you want.",
+   "now": "he isn't ready, and won't say so",
+   "means": "",
+   "also": [],
+   "answers": "JENNER: \"Ready, James?\"",
+   "reacts": "Jayden takes it, with both of his"
+  },
+  {
+   "who": "jenner",
+   "text": "That's the cowpox in. Now we wait.",
+   "now": "the two cuts are done",
+   "means": "what he has just put in the arm",
+   "also": [],
+   "answers": "the two small cuts",
+   "reacts": "",
+   "proposed": "a deed after it: James looks at his arm, then at Jayden, who is still holding on"
+  }
+ ],
+ "P1": [
+  {
+   "who": "james",
+   "text": "That's yours, isn't it?",
+   "now": "he points at the form",
+   "means": "the form",
+   "reacts": "Jayden looks at it and answers",
+   "answers": "the form in his hand",
+   "also": [],
+   "proposed": "an older recording (1 Jan). Gets the words of script v12 when they are recorded"
+  },
+  {
+   "who": "jay",
+   "text": "Mine's a needle.",
+   "now": "asked",
+   "means": "",
+   "reacts": "James: \"Is it big?\"",
+   "answers": "the form in his hand",
+   "also": [],
+   "proposed": "an older recording (1 Jan). Gets the words of script v12 when they are recorded"
+  },
+  {
+   "who": "james",
+   "text": "Is it big?",
+   "now": "a needle is new to him, a big one would be bad",
+   "means": "the needle",
+   "also": [],
+   "answers": "JAYDEN: \"a needle\"",
+   "reacts": "Jayden shows him with his finger and thumb"
+  },
+  {
+   "who": "mate",
+   "text": "It is smaller than that.",
+   "now": "she can't leave a wrong measurement alone",
+   "means": "it = the needle, that = the gap between his fingers",
+   "also": [],
+   "answers": "Jayden's finger and thumb",
+   "reacts": "Jayden makes the gap smaller"
+  },
+  {
+   "who": "james",
+   "text": "Are you scared?",
+   "now": "Jayden has gone quiet",
+   "means": "",
+   "reacts": "Jayden: \"Nah.\"",
+   "answers": "the form in his hand",
+   "also": [],
+   "proposed": "an older recording (1 Jan). Gets the words of script v12 when they are recorded"
+  },
+  {
+   "who": "jay",
+   "text": "Nah.",
+   "now": "five people are looking at him",
+   "means": "",
+   "also": [],
+   "answers": "the question",
+   "reacts": "James waits"
+  },
+  {
+   "who": "jay",
+   "text": "A bit.",
+   "now": "James doesn't stop looking",
+   "means": "",
+   "also": [],
+   "answers": "James waiting",
+   "reacts": "James offers him the deal"
+  }
+ ]
+}
