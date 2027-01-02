@@ -40,6 +40,16 @@ def verdict(V,extra=''):
         a,b=LIM[k];ok=a<=v<=b;bad+=not ok;pc=k in('loud','loudsec','empty','emptysec','dark','still')
         print('  %-4s %-58s %8s   allowed %s to %s'%('ok' if ok else 'FAIL',SAY[k],('%.1f%%'%(v*100)) if pc else '%.1f'%v,*[('%d%%'%(x*100)) if pc else '%g'%x for x in(a,b)]))
     print('PASS' if not bad else 'FAIL (%d)'%bad,extra);return not bad
+def timing(*K):
+    # pauses between the lines, from lips/talk.json. Measured on 2 Jan 2027: Episode 1 median .76, Episode 2 .52, batch 1 as Kyle heard it 1.30 ("the timing is off")
+    import json
+    D=json.load(open('/home/claude/w/kit/lips/talk.json'));g=[];talk=tot=0
+    for k in K:
+        L=sorted(D[k]['lines'],key=lambda l:l['t']);tot+=D[k]['END'];talk+=sum(l['d'] for l in L);g+=[(b['t']-a['t']-a['d'],a['text'],b['text']) for a,b in zip(L,L[1:])]
+    v=np.array([q[0] for q in g]);ok=True
+    for n,x,lo,hi in (('pause between two lines, the middle one, seconds',np.median(v),0,.85),('three out of four pauses are shorter than',np.percentile(v,75),0,1.6),('share of the time somebody speaks, %',talk/tot*100,48,75)):
+        w=lo<=x<=hi;ok&=w;print(f"  {'ok  ' if w else 'FAIL'} {n:58s}{x:7.2f}   allowed {lo} to {hi}")
+    print('PASS' if ok else 'FAIL');[print(f'  long pause {q[0]:.1f} s: "{q[1]}" ... "{q[2]}"') for q in g if q[0]>1.5];return ok
 def film(f,reasons=None):
     R=json.load(open(reasons)) if reasons else {};x=look.film(f);m=x.mean(0);st,sh=motion(f);j,n=jumps(f,R)
     print(os.path.basename(f));V=dict(loud=m[0],loudsec=(x[:,0]>.25).mean(),empty=m[1],emptysec=(x[:,1]>.45).mean(),dark=m[3],chroma=m[4],still=st,shot=sh,jump=len(j),edge=edges(f))
@@ -52,4 +62,5 @@ if __name__=='__main__':
     k,*a=sys.argv[1:]
     if k=='film':sys.exit(0 if film(*a) else 1)
     if k=='picture':sys.exit(0 if all([picture(f) for f in a]) else 1)
+    if k=='timing':sys.exit(0 if timing(*a) else 1)
     if k=='script':import check_script;sys.exit(0 if check_script.go(a[0]) else 1)
