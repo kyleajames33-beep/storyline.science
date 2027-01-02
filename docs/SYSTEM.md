@@ -64,6 +64,7 @@ It should like Episodes 1 and 2, which Kyle likes, and stop Episodes 3 and 4. Th
 **Thrown out, because they could not tell a liked film from a rejected one:**
 - Any number ChatGPT counts. Film, cold: lost 10 and 8, skipped actions 28 and 28, glitches 12 and 9 (Episode 2 and Episode 4). Its LIST is worth a lot, its count nothing. Same for the words check that said "107 lines", then "3 lines".
 - Every score out of ten (8.5, 8, 8.6).
+- The last word of "MOVEMENT = good or off" (2 Jan). Thirteen seconds of Episode 2, which Kyle likes, got TIMING = off and MOVEMENT = off from the same question. Keep the question for its LIST with times (it found a boy who stood up during a cut, a hand that flipped, a body that jumped): repair everything marked "a viewer of 14 would see it", then stop.
 - "Is the reason for the next scene said aloud?" Filled in blind by a helper: not said in 5 of 11, 7 of 13 and 6 of 15 scene changes for Episodes 1, 2 and 4. It stays as a form, not as a gate.
 
 **What is still weak:** the new Episode 4 script (v11) beat Episode 2 both times, in both orders: easier to follow, and the one Chat would hear to the end. But both times Episode 2 sounded more like real people. And Episode 2 is not clean either: Chat found 28 skipped actions there too. The new rules are stricter than the films they come from.

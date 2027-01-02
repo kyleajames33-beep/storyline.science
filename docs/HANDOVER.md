@@ -6,6 +6,7 @@
 > Batch 1 accepted (Kyle, 1:44 pm: "Yeh better"). Batch 2 (`episodes/ep4/batches/batch-2.mp4` = `moving-cast/sP2.js`, `p2sound.py`, one clock `p2time.json`): the deal, two spits, the handshake; second side of the hut (`H.door()`) in use, Jayden from behind. Two lines in it are Claude's proposal and not in script v12 (Mate "Is it clean?", Des "No."). Blind check films need neutral names and no episode number in the link.
 > Order of work when times change: `p2sound.py`, then `phones.py lips/talk.json P2`, then `rend.sh`, then `phones.py` again; then `check.py film`, `check.py timing`, `gl_log.js` + `glitch2.py`, both sides of every cut by eye, then ChatGPT (timing with sound; the look in both orders).
 > Waiting: Kyle's answer on batch 2; then the next batch and its drawings (`episodes/ep4/poses-v12.md`, brief beside it), a few at a time; voices from 5 January (ElevenLabs credits). Saving pictures out of Chrome works again (2 Jan, afternoon); nothing had to be deleted.
+> Found in Episode 2 by the way (not asked for, nothing changed): at 1:46.9 Lizzie is mirrored and the curate's head turns in one picture; she floats down the steps at 1:37; 1.8 s of nothing after "Oh, Lizzie"; Jayden's hand vanishes behind the black sleeve.
 > Episode 3 still has to go through the same gates; Kyle has not seen it and should not yet.
 
 > ## Where things are (28 Dec 2026): read this, most of the page below is from 2 December and out of date
