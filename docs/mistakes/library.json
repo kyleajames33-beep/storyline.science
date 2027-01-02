@@ -123,6 +123,34 @@
  },
  {
   "g": "Hands and things",
+  "t": "An arm folded back like a waiter's tray",
+  "p": [
+   "armtray",
+   "armtray2"
+  ],
+  "who": "Kyle, 2 Jan, Episode 4 batch 2",
+  "said": "His arm is weird when he spits.",
+  "why": "The drawing itself was wrong: the hand bent back under his chin. ChatGPT had even written \"sharp bend at the wrist\", and we moved it instead of having it drawn again.",
+  "do": "Do it yourself in front of a mirror first. If your own arm doesn't go there, the drawing goes back before anybody moves it.",
+  "by": "Claude, every new arm at full size, before it is built",
+  "sure": "eye"
+ },
+ {
+  "g": "Hands and things",
+  "t": "Arms stretched stiff",
+  "p": [
+   "armstiff",
+   "armstiff2"
+  ],
+  "who": "Kyle, 2 Jan, Episode 4 batch 2",
+  "said": "His arm is weird when he shakes.",
+  "why": "The two boys stood too far apart, so both arms had to be pulled straight to meet.",
+  "do": "People who touch stand close. Elbows are bent and near the body, and the forearms do the shaking.",
+  "by": "Claude, every scene where two people touch",
+  "sure": "eye"
+ },
+ {
+  "g": "Hands and things",
   "t": "The thing in his hand flips in one picture",
   "p": [],
   "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
@@ -627,6 +655,17 @@
  },
  {
   "g": "Story and lines",
+  "t": "A line nobody would say",
+  "p": [],
+  "who": "Kyle, 2 Jan, Episode 4 batch 2",
+  "said": "\"Is it clean?\" Shouldn't that be \"Is that clean?\"",
+  "why": "A recording from another scene was used because it was there.",
+  "do": "Read each line out loud while looking at the picture. When people can see a thing, they say \"that\".",
+  "by": "Claude reads every line next to its picture",
+  "sure": "eye"
+ },
+ {
+  "g": "Story and lines",
   "t": "Jokes that confuse",
   "p": [],
   "who": "Kyle, 25 Dec, Episode 1",
@@ -700,6 +739,17 @@
   "why": "One recording was used for both boys.",
   "do": "Two people never make the same sound. Change the breath, the length and the height.",
   "by": "ChatGPT listens to every sound that comes twice",
+  "sure": "chat"
+ },
+ {
+  "g": "Voices and sound",
+  "t": "Sounds made by the computer",
+  "p": [],
+  "who": "Kyle, 2 Jan, Episode 4 batch 2",
+  "said": "The sound effects aren't great.",
+  "why": "Spit, clap and squelch were built out of noise. They sounded like air, paper and footsteps.",
+  "do": "Only real recordings. Several for each sound, numbered on one reel, and the best one is chosen by ear.",
+  "by": "ChatGPT listens to every reel and chooses",
   "sure": "chat"
  },
  {
