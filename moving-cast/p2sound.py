@@ -13,7 +13,7 @@ plan=lambda n:(L,[],END)
 # every effect is a recording (CC0), chosen by ear from a numbered reel of 47 (ChatGPT, 2 Jan, 6:12 pm; sfxlib/take.py cuts them). what was built by the computer before sounded like air, paper and footsteps (Kyle, 5:36 pm: "the sound effects aren't great")
 W_=lambda n:Q+n+'.wav'
 def spit(m,t,k=0):      # 0 James: quick, done it a hundred times. 1 Jayden: pushes, then it lands wet
-    if k==0:m.add(W_('spit-quick'),0,.3,t-.05,-27,.003,.06)
+    if k==0:m.add(W_('spit-small'),0,.34,t-.05,-26.5,.003,.08,lp=7000)      # the quick one squeaked like a spray bottle
     else:m.add(W_('spit-long'),0,.31,t-.05,-26,.003,.11)      # the push and the first wet drop only: the rest was too much for what comes out of him
 def clasp(m,t):m.add(W_('slap'),0,.26,t-.008,-21,.001,.05);m.add(W_('wet-burst'),0,.27,t-.012,-33,.002,.06)
 def squelch(m,t,k,g):n,a=(('squelch1',.06),('squelch2',0),('squelch3',0))[k%3];m.add(W_(n),a,.38,t-.10,g,.01,.07,lp=7000)
@@ -24,7 +24,7 @@ def barefeet(m,t,k=2):      # skin on stone, one foot a little after the other, 
 def strokes(m,t,g=-38.5):m.add(W_('pencil'),0,.9,t,g,.02,.08,hp=300)
 def effects(m):
     barefeet(m,TM['stand']);spit(m,TM['spit1'],0);spit(m,TM['spit2'],1);clasp(m,TM['clasp'])
-    for p,k,g in zip(TM['pumps'],(2,1),(-38,-41)):squelch(m,p,k,g)      # small and sticky, twice: more of it was a boot in the mud, or a loop (ChatGPT, 2 Jan, evening)
+    # no squelches during the shake: every kind of them was heard as something else (boot in the mud, chewing, a plop). the wet is in the clap
     m.add(W_('wood'),0,.2,2.93,-43,.002,.06,lp=1500)      # the biscuit is put down on the stool
     strokes(m,TM['write']+.04)
 if len(sys.argv)>1:

@@ -151,6 +151,28 @@
  },
  {
   "g": "Hands and things",
+  "t": "The elbow is dragged along by the hand",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "His elbow travels towards the joined hands until his forearm looks extremely short.",
+  "why": "The hands went straight up and down, and the elbow had to follow.",
+  "do": "One elbow stays at the side, and the joined hands swing round it. The forearm keeps its length.",
+  "by": "ChatGPT, every shot where hands touch",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
+  "t": "An arm that jumps in front of its own sleeve",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "The forearm passes from behind the sleeve to in front of it in one picture.",
+  "why": "Two drawings had the sleeve and the arm in a different order.",
+  "do": "The order changes at a moment when they only just touch, before the drawing changes.",
+  "by": "A program lists every part that is added or taken away",
+  "sure": "program"
+ },
+ {
+  "g": "Hands and things",
   "t": "The thing in his hand flips in one picture",
   "p": [],
   "who": "ChatGPT, 2 Jan, Episode 4 batch 1",

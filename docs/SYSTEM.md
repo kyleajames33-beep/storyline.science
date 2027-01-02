@@ -37,6 +37,7 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 - **People:** traced from whole drawings. A turn or a new arm comes over several frames.
 - **Sound:** real rooms, real steps, or silence. **Every effect is a recording, never built from noise** (2 Jan, Kyle: "the sound effects aren't great"). Put five to ten recordings for each sound on one numbered reel (`sfxlib/build_reel.py`, all CC0), ChatGPT listens and names the best, `sfxlib/take.py` cuts them out. Claude can't hear: no sound goes in that nobody has listened to.
 - **The mirror test for every new arm** (2 Jan, Kyle: "his arm is weird when he spits and shakes"). Before a drawing is traced: would your own arm go there, and would you hold it like that? If not, order it again. **What ChatGPT says about how a hand or an arm is drawn is never repaired by moving it: the drawing goes back.** It had written "sharp bend at the wrist" and "elbows straight", and both went to Kyle anyway.
+- **ChatGPT has a weekly limit, and it is Kyle's own plan** (2 Jan: used up until 8 January by about ten film checks and a dozen drawings in one day). Two film checks for a batch at most, everything in one request; what Claude can see in the pictures is repaired before asking, not after.
 - **People who touch stand close,** elbows bent at their sides.
 - **Read every line out loud next to its picture** (2 Jan, Kyle: "Is it clean? Shouldn't that be is that clean?"). A recording from another scene is only used if it is what this person would say here.
 

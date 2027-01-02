@@ -7,10 +7,10 @@ Two free collections, both CC0 (their own readmes say so, read 2 Jan 2027): `git
 
 | For | Number | What ChatGPT heard |
 |---|---|---|
-| James spits | A11 | a quick cartoon ptooey |
+| James spits | A5 (A11 squeaked in the film) | a small, slightly sneezy spit |
 | Jayden spits | A4 | a puff from the lips, then wet drops landing |
 | the clasp | B1, with B4 quietly under it | a fleshy palm slap, a wet bubble |
-| the shake | C8, C10, C11, each quieter | sticky squelches |
+| the shake | nothing: every squelch was heard as something else in the film | |
 | Mate writes | D2 | uneven strokes, like somebody forming words |
 | bare feet on stone | nothing was good; B1, B3 and E2 in layers | |
 
