@@ -30,3 +30,4 @@ def door():
     front(a,'bed',[(-4,606),(106,620),(106,576),(120,562),(218,566),(232,580),(238,945),(-4,945)],10,rect(238,690,500,941));a.lay('room',ALL(a)&~B);a.save('v12hutdoor',door=px(D))
 T=dict(wide=wide,door=door)
 for w in sys.argv[1:] or T:T[w]()
+# NOTE 2 Jan 2027: the sky of `door` was painted wider afterwards (art12/v12hutdoor/skyD.webp): mirrored to both sides instead of smeared. Running this file again undoes that
