@@ -40,7 +40,7 @@ class Twin extends C.Fig{constructor(g){super(g.art);this.g=g;this.held={};}
  faceDraw(H,W,f){const S=this,lid=cl(f.lid||0),g=f.gaze||[0,0],w=(f.worry||0),b=f.brow||0;if(H.before)H.before(S,W,f);
   for(const k of['F','N']){const e=(H.eyes||{})[k];if(!e)continue;const E=S.D.eyes[e.k];S.eye(E,W,lid,g,{hi:1,white:'#fffdf8',lw:6.6,rim:4.4,...e});if(e.ring&&lid<.6)S.line(E.concat([E[0]]),W,e.ring);}
   for(const [n,o,d]of H.brows||[])S.part(n,(x,y)=>{const q=rot([x,y],o,d*w*12);return W(q[0],q[1]-b*12);});
-  const m=H.mouth;if(m){const op=f.open||0,s=f.smile??0;if(op>.06)mouth(S,W,m.L,m.R,{open:op,wide:f.wide,smile:s},{h:m.h||32,lw:m.lw||5,sag:m.sag||9,tick:0});else{const {L,R:r}=m,k=(m.bow||18)*s;S.line(sp([L,[mix(L[0],r[0],.3),mix(L[1],r[1],.3)+k],[mix(L[0],r[0],.66),mix(L[1],r[1],.66)+k],r]),W,m.lw||5);if(m.lip)S.line(sp([[mix(L[0],r[0],.25),mix(L[1],r[1],.25)+15+k*.8],[mix(L[0],r[0],.5),mix(L[1],r[1],.5)+17+k],[mix(L[0],r[0],.75),mix(L[1],r[1],.75)+15+k*.8]]),W,3,m.lip);}}
+  const m=H.mouth;if(m){const op=f.open||0,s=f.smile??0;if(op>.06)mouth(S,W,m.L,m.R,{open:op,wide:f.wide,smile:s,fv:f.fv},{h:m.h||32,lw:m.lw||5,sag:m.sag||9,tick:0});else{const {L,R:r}=m,k=(m.bow||18)*s;S.line(sp([L,[mix(L[0],r[0],.3),mix(L[1],r[1],.3)+k],[mix(L[0],r[0],.66),mix(L[1],r[1],.66)+k],r]),W,m.lw||5);if(m.lip)S.line(sp([[mix(L[0],r[0],.25),mix(L[1],r[1],.25)+15+k*.8],[mix(L[0],r[0],.5),mix(L[1],r[1],.5)+17+k],[mix(L[0],r[0],.75),mix(L[1],r[1],.75)+15+k*.8]]),W,3,m.lip);}}
   if(H.after)H.after(S,W,f);}
 }
 module.exports={Twin,limb,between,sp,...C};

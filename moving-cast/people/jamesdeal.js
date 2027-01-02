@@ -10,7 +10,7 @@ class JamesDeal extends Plus{constructor(){super({art:'jamesdeal',mid:440,sole:1
  legs(S,p,lo){S.part('legs',S.still);S.part('breech',lo);},
  heads:{front:faceAt([[1,0,0],[0,1,0]],{...more,eyes:eyes([468,250],[546,245]),brows,mouth:{L:[503,334],R:[549,330],h:34,lw:5.4,bow:12,sag:9,lip:'#d98f5f'}}),
   spit:faceAt([[1,0,0],[0,1,0]],{...more,part:'headS',eyes:eyes([470,250],[548,245]),brows,mouth:null})},
- turn:{'spit>front':[0,0,0]},
+ turn:{'spit>front':[0,0,0],'front>spit':[0,0,0]},
  poses:{spit:{look:'spit',back:[F],front:[NS]},hand:{look:'front',sw:.5,back:[F],front:[NH]}}});
  this.onTop=(S,p)=>{const d=p.drops||0;if(d<=0||d>=1)return;const hd=S.head,h=S.held.N;if(!h)return;const a=hd(536,366),b=h(578,452);for(const [o,k]of[[0,1],[.22,.8]]){const u=(d*1.25-o);if(u<=0||u>=1)continue;const x=mix(a[0],b[0],u),y=mix(a[1],b[1],u*u*.6+u*.4),g=7*k,Q=[[x,y-g*1.9],[x+g*.75,y-g*.2],[x+g*.8,y+g*.5],[x,y+g*1.1],[x-g*.8,y+g*.5],[x-g*.75,y-g*.2]],I=(x,y)=>[x,y];S.poly(sp(Q.concat([Q[0]])),I,'#f4f3ee');S.line(sp(Q.concat([Q[0]])),I,4.5,'#1a1512');}};}}
 const jamesDeal=()=>new JamesDeal();

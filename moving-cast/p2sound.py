@@ -15,19 +15,25 @@ def noise(n,a,b,at,dc):t=np.arange(n)/SR;return sosfilt(butter(2,[a,b],'bp',fs=S
 def breath(n,lo,hi,up,dc,flut=0):      # air pushed out between the lips: swells, breaks off
     t=np.arange(n)/SR;e=np.minimum(1,t/up)**1.6*np.exp(-np.maximum(0,t-up)/dc);y=sosfilt(butter(2,[lo,hi],'bp',fs=SR,output='sos'),RG.standard_normal(n))
     return y*e*(1 if not flut else .55+.45*np.sign(np.sin(2*np.pi*flut*t+1.1*np.sin(2*np.pi*9*t))))
+def wet(n,lo,hi,rate,dc):   # many tiny drops, each a soft tick of its own: wet, where plain noise is air and a square flutter is tearing paper (ChatGPT, 2 Jan, second time)
+    y=np.zeros(n);k=int(rate*n/SR);at=np.sort(RG.integers(0,max(1,n-400),k));d=np.arange(360)/SR
+    for a in at:f=RG.uniform(lo,hi);y[a:a+360]+=RG.uniform(.3,1)*np.sin(2*np.pi*f*d*(1+2.2*d/d[-1]*.25))*np.exp(-d/RG.uniform(.0009,.0026))
+    t=np.arange(n)/SR;return y*np.exp(-t/dc)
 def spit(m,t,k=0,g=-27):
-    # the first is short and sure of itself. the second comes in two goes, longer, with the lips fluttering (ChatGPT, 2 Jan: the same spit twice, a pop and a drop)
-    if k==0:y=breath(int(.15*SR),900,6500,.055,.03);put(m,y,t-.05,g);put(m,noise(int(.09*SR),500,2400,.003,.02),t+.012,g-5)
-    else:y=breath(int(.10*SR),800,4200,.05,.02,38);put(m,y,t-.17,g-7);y=breath(int(.24*SR),700,5600,.07,.06,46);put(m,y,t-.06,g+1);put(m,noise(int(.12*SR),350,1800,.004,.03),t+.03,g-4)
-    put(m,noise(int(.10*SR),220,1500 if k else 1900,.002,.022),t+.2,g-8)
+    # lips open with a soft pop, air and drops together, then it lands. k=0 James: short, high, sure of himself. k=1 Jayden: has to push twice, lower, more of it, lands heavier
+    pop=lambda f,d:np.sin(2*np.pi*f*np.arange(int(.03*SR))/SR*(1-.25*np.arange(int(.03*SR))/SR/.03))*np.exp(-np.arange(int(.03*SR))/SR/d)
+    g-=4
+    if k==0:put(m,pop(330,.006),t-.03,g-3);put(m,breath(int(.11*SR),1500,5200,.02,.025),t-.03,g-3);put(m,wet(int(.13*SR),1700,4300,420,.045),t-.02,g);m.add(F1+'dip.mp3',.11,.24,t+.2,g-9,.003,.07,hp=500,lp=4200)
+    else:put(m,breath(int(.09*SR),600,2600,.045,.02),t-.2,g-10);put(m,pop(210,.009),t-.05,g-1);put(m,breath(int(.19*SR),800,3600,.05,.05),t-.05,g-4);put(m,wet(int(.26*SR),900,3000,520,.1),t-.04,g+1);m.add(F1+'dip.mp3',.5,.68,t+.19,g-4,.003,.1,lp=2300)
 def clasp(m,t,g=-25):
     n=int(.14*SR);put(m,noise(n,260,2600,.001,.022),t,g);m.add(F1+'dip.mp3',.09,.30,t+.004,g-9,.004,.12,lp=2600)
-def squelch(m,t,k=0,g=-36):      # two damp palms that give a little: soft, low, no squeak
-    n=int((.26,.22,.30)[k%3]*SR);tt=np.arange(n)/SR;y=sosfilt(butter(2,[180,(900,760,1050)[k%3]],'bp',fs=SR,output='sos'),RG.standard_normal(n))*np.sin(np.pi*tt/tt[-1])**1.3*(.6+.4*np.sin(2*np.pi*(21+4*k%3)*tt));put(m,y,t-.08,g)
+WS=((.46,.66),(2.58,2.80),(2.13,2.32),(3.0,3.2))
+def squelch(m,t,k=0,g=-34):      # wet palms that give a little: the recording of hands being washed, cut small, dark, with a few drops in it
+    a,b=WS[k%4];m.add(F1+'wash.mp3',a,b,t-.1,g,.05,.09,hp=160,lp=(2100,1700,2400,1900)[k%4]);put(m,wet(int(.12*SR),500,1500,160,.05),t-.03,g-3)
 if len(sys.argv)>1:
     m=Mix('P2');m.bed(Q+'garden2.wav',-49);m.add(F1+'tap.mp3',1.5,1.72,TM['stand']-.03,-36,.004,.1,lp=2600)
     spit(m,TM['spit1'],0);spit(m,TM['spit2'],1);clasp(m,TM['clasp'])
-    for i,p in enumerate(TM['pumps']):p<TM['cuts'][-1] and squelch(m,p,i,-35)
-    pencil(m,TM['write'],-33,.95);m.save();raw='/home/claude/w/ep4d/preP2.wav'
+    for i,p in enumerate(TM['pumps'][:5]):squelch(m,p,i,-33 if p<TM['cuts'][-1] else -39)
+    m.add(Q+'pencil.mp3',1.2,2.15,TM['write'],-36,.08,.25,hp=420);m.save();raw='/home/claude/w/ep4d/preP2.wav'
     e=subprocess.run(['ffmpeg','-hide_banner','-i',raw,'-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(e[e.rindex('{'):]);print('loudness',q['input_i'])
     subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f"volume={min(8,-18-float(q['input_i']))}dB,alimiter=limit=.72:level=false",sys.argv[1]],check=True);mouths()

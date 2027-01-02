@@ -250,6 +250,39 @@
   "sure": "chat"
  },
  {
+  "g": "People who move",
+  "t": "The face does not know what just happened",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "His cheeks are still full after he has spat.",
+  "why": "There was one drawing of his face, from before the spit.",
+  "do": "Before and after are two faces. Ask for both when something happens in the mouth or the eyes.",
+  "by": "ChatGPT, every action",
+  "sure": "chat"
+ },
+ {
+  "g": "People who move",
+  "t": "Shaking hands like a machine",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "The handshake is rigid, and the drops stay pinned to the hands.",
+  "why": "The joined hands moved and nothing else did.",
+  "do": "Arms, shoulders, chests and heads go along, each a little later than the hands. Drops fall off at the first shake.",
+  "by": "Claude, picture by picture",
+  "sure": "eye"
+ },
+ {
+  "g": "People who move",
+  "t": "You can see through a crack in him",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4 batch 2",
+  "said": "White specks along his jaw.",
+  "why": "The face and the line around it were a hair apart, and the window behind shone through.",
+  "do": "Close every gap between a colour and its outline when a person is built.",
+  "by": "Claude, every new face at full size",
+  "sure": "eye"
+ },
+ {
   "g": "Places",
   "t": "People like cut-outs on a picture",
   "p": [
@@ -315,6 +348,32 @@
   "do": "Plain wall behind faces and hands. Move the person, not the camera.",
   "by": "Claude, on the stills of every shot",
   "sure": "eye"
+ },
+ {
+  "g": "Places",
+  "t": "Something behind grows out of his head",
+  "p": [
+   "handle"
+  ],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "The door handle sits on James's hair.",
+  "why": "He was put where he stood best, and nobody looked at what was behind him.",
+  "do": "Move him a step to the side before anything else is done. Look at every head against its wall.",
+  "by": "ChatGPT, one picture of every shot",
+  "sure": "chat"
+ },
+ {
+  "g": "Places",
+  "t": "One light for two people",
+  "p": [
+   "twolight"
+  ],
+  "who": "Claude, 2 Jan, Episode 4 batch 2",
+  "said": "Jayden turns dark the moment they shake hands.",
+  "why": "The two of them are one drawing, so the light went across both as if they were one person.",
+  "do": "Everybody gets his own light and his own shadow, also in a shared drawing.",
+  "by": "Built into the light program",
+  "sure": "program"
  },
  {
   "g": "Places",
@@ -587,6 +646,17 @@
   "do": "No clocks, no steps. A quiet room tone, and only sounds we can see being made.",
   "by": "Claude, in the sound list of every scene",
   "sure": "eye"
+ },
+ {
+  "g": "Voices and sound",
+  "t": "The same sound twice",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "The two spits are the same sound.",
+  "why": "One recording was used for both boys.",
+  "do": "Two people never make the same sound. Change the breath, the length and the height.",
+  "by": "ChatGPT listens to every sound that comes twice",
+  "sure": "chat"
  },
  {
   "g": "How we work",
