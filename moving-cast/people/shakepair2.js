@@ -10,7 +10,7 @@ const bf={part:'bhead',neckPart:'neckB',neck:B([900,290]),nk:B([[905,345],[900,2
  mouth:{L:B([816,277]),R:B([866,257]),h:26,lw:4.4,bow:12,sag:8},brows:[['bbN',B([840,188]),1],['bbF',B([770,184]),-1]]};
 class ShakePair2 extends Group{constructor(){super({art:'shakepair2',mid:600,sole:1232,mu:745,grip:{o:[556,706]},
  who:{james:{hip:[426,800],top:600,breath:3,low:[800,960],heads:{front:jf},headK:1,arms:{N:{part:'jarmN',S:[380,640],E:[390,722],W:[498,706],grip:true,ik:true,ew:26,sew:[-26,24]},F:{part:'jarmF',S:[488,650],E:[496,740],W:[516,840]}}},
-  jay:{hip:[787,670],top:360,breath:5,low:[660,860],heads:{front:bf},headK:1,arms:{F:{part:'barm',S:[690,392],E:[684,642],W:[606,686],grip:true,ik:true,ew:34,sew:[-50,40]},N:{part:'barmL',S:[905,400],E:[923,560],W:[941,680]}}}},
+  jay:{hip:[787,670],top:360,breath:5,low:[660,860],heads:{front:bf},headK:1,arms:{F:{part:'barm',S:[690,392],E:[684,642],W:[606,686],grip:true,ik:true,ew:52,sew:[-50,40]},N:{part:'barmL',S:[905,400],E:[923,560],W:[941,680]}}}},
  order(S,{james:a,jay:b},p){S.part('legL',b.still);S.part('legR',b.still);S.part('shorts',b.low);b.neckOn();S.part('torsoB',b.body);b.arm('N');b.headOn();
   a.arm('F');S.part('legs',a.still);S.part('breech',a.low);a.neckOn();S.part('torso',a.low);for(const [x,y]of[[453.5,658],[454.5,681],[455,709]]){const o=[];for(let i=0;i<15;i++)o.push([x+4*Math.cos(i*.4488),y+4.6*Math.sin(i*.4488)]);S.poly(o,a.low,'#ae8459');S.line(o,a.low,2.4,'#1a1512');}a.headOn();
   b.arm('F');a.arm('N');S.part('bfront',S.gripFn(p));}});}}

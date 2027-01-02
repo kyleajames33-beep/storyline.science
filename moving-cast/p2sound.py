@@ -14,18 +14,18 @@ plan=lambda n:(L,[],END)
 W_=lambda n:Q+n+'.wav'
 def spit(m,t,k=0):      # 0 James: quick, done it a hundred times. 1 Jayden: pushes, then it lands wet
     if k==0:m.add(W_('spit-quick'),0,.3,t-.05,-27,.003,.06)
-    else:m.add(W_('spit-long'),0,.55,t-.05,-24,.003,.08)
+    else:m.add(W_('spit-long'),0,.31,t-.05,-26,.003,.11)      # the push and the first wet drop only: the rest was too much for what comes out of him
 def clasp(m,t):m.add(W_('slap'),0,.26,t-.008,-21,.001,.05);m.add(W_('wet-burst'),0,.27,t-.012,-33,.002,.06)
 def squelch(m,t,k,g):n,a=(('squelch1',.06),('squelch2',0),('squelch3',0))[k%3];m.add(W_(n),a,.38,t-.10,g,.01,.07,lp=7000)
 def barefeet(m,t,k=2):      # skin on stone, one foot a little after the other, the weight under it
     if k==0:m.add(W_('slap'),0,.2,t,-29,.001,.05,lp=2200);m.add(W_('slap'),0,.2,t+.055,-33,.001,.05,lp=1700)
     elif k==1:m.add(W_('feet'),0,.75,t-.01,-28,.003,.1)
-    else:m.add(W_('slap'),0,.2,t,-31,.001,.05,lp=2600);m.add(W_('slap2'),0,.12,t+.06,-35,.001,.05,lp=2000);m.add(W_('feet-soft'),0,.14,t+.004,-29,.001,.04,lp=900)
+    else:m.add(W_('slap'),0,.2,t,-34,.001,.05,lp=1500);m.add(W_('slap2'),0,.12,t+.06,-38,.001,.05,lp=1300);m.add(W_('feet-soft'),0,.14,t+.004,-30,.001,.04,lp=800)
 def strokes(m,t,g=-38.5):m.add(W_('pencil'),0,.9,t,g,.02,.08,hp=300)
 def effects(m):
     barefeet(m,TM['stand']);spit(m,TM['spit1'],0);spit(m,TM['spit2'],1);clasp(m,TM['clasp'])
-    for p,k,g in zip(TM['pumps'],(0,1,2),(-31,-35,-38)):squelch(m,p,k,g)      # three, each quieter: five were heard as a loop (ChatGPT, 2 Jan, 6:40 pm)
-    m.add(W_('wet-burst'),0,.27,TM['again']+.2,-37,.002,.06)      # James's last one
+    for p,k,g in zip(TM['pumps'],(2,1),(-38,-41)):squelch(m,p,k,g)      # small and sticky, twice: more of it was a boot in the mud, or a loop (ChatGPT, 2 Jan, evening)
+    m.add(W_('wood'),0,.2,2.93,-43,.002,.06,lp=1500)      # the biscuit is put down on the stool
     strokes(m,TM['write']+.04)
 if len(sys.argv)>1:
     m=Mix('P2');m.bed(Q+'garden2.wav',-49);effects(m);m.save();raw='/home/claude/w/ep4d/preP2.wav'

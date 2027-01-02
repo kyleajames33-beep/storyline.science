@@ -12,6 +12,7 @@ P['armGf']=r.piece(SK,[(380,785)],small=70)
 P['armMs']=O('jay-half').piece(SL,[(405,530),(405,568),(410,603),(435,650),(440,695)],small=70)
 r=O('jay-half');r.paint([(452,690),(506,690),(514,718),(450,716)],sks)
 P['armMf']=r.piece(SK,[(425,766)],small=70)
+P['armMg']=O('jay-half').piece(SK,[(425,766)],small=70)      # the same without the piece that goes up under the cuff: lies over the sleeve when the forearm comes up
 # cupped
 P['armCf']=O('jay-cup').piece(SK,[(500,677),(308,449)],small=14,cut={})
 if __name__=='__main__':save('jayarm',P,{})
