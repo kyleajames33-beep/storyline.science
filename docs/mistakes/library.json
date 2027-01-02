@@ -273,6 +273,28 @@
  },
  {
   "g": "People who move",
+  "t": "His whole body jumps when one arm moves",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "His shoulders, shirt and paper jump in one picture, and jump back a second later.",
+  "why": "Two whole drawings of him were used for two places of one arm.",
+  "do": "One body for the whole action. Only the arm or the face is changed, in the middle of a fast movement, where both point the same way.",
+  "by": "A program lists everybody who changes as a whole",
+  "sure": "program"
+ },
+ {
+  "g": "People who move",
+  "t": "Straight legs after a jump",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "James sits with bent knees, and one picture later he stands with straight legs.",
+  "why": "His legs were one stiff piece.",
+  "do": "Feet touch, knees give, body comes up. Legs must be able to bend before anybody gets up, lands or kneels.",
+  "by": "Claude, picture by picture. ChatGPT looks at both sides of every cut",
+  "sure": "chat"
+ },
+ {
+  "g": "People who move",
   "t": "You can see through a crack in him",
   "p": [],
   "who": "Claude, 2 Jan, Episode 4 batch 2",
