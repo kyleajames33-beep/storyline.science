@@ -23,6 +23,7 @@ Nothing moves on with a FAIL. **Two fails at the same gate: go back one station 
 
 ## Do
 - **Somebody does something in every twenty seconds** (2 Jan, batch 1): walks in, steps back, sits, hands over, bites, writes. Planned in the scene before the voices. Whoever only listens leans, looks, shifts. Steps: `pace.js`.
+- **Timing is a gate of its own** (2 Jan: Kyle stopped batch 1 with "the timing is off"; the look check had been told to leave the sound alone). `python3 check.py timing KEYS`: the middle pause at most .85 s, three out of four under 1.6 s, somebody speaks at least 48% of the time (Episodes 1 and 2: .76 and .52 s, 51 and 56%). Then ChatGPT with `gpt/prompts/timing.txt`, which measures every pause, movement and sound. A longer pause needs something to look at. Words, movements and sounds read one file of times (`p1time.json`).
 - **The look check is always asked twice, in both orders, in two fresh chats,** with neutral file names (`docs/look/`). ChatGPT called the first film cheaper three times out of three, whichever it was.
 - **Story:** one question, asked in the first minute. Told in order. One main place. Ten places at most, four new ones at most after the answer.
 - **Every scene ends by sending us to the next one:** "You won't find either." Next scene: they look for it. This is what Episode 2 does best.

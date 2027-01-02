@@ -1,4 +1,4 @@
-// First small batch of Episode 4 (Kyle, 2 Jan: "small batches first"): the new hut, James asks Jayden if he is scared. 3 shots, 14.2 s (the pauses were two and a half times as long as in Episode 2: Kyle, 2 Jan, "the timing is off"). Recorded lines of 1 January (p1sound.py)
+// First small batch of Episode 4 (Kyle, 2 Jan: "small batches first"): the new hut, James asks Jayden if he is scared. 3 shots, 13.6 s (the pauses were two and a half times as long as in Episode 2: Kyle, 2 Jan, "the timing is off"). Recorded lines of 1 January (p1sound.py)
 const E=require('./ep3'),{cam,cl,mix,sm,sin,cos,K:T,put}=E,S=require('./stage'),H=require('./places/v12hut'),{crowd}=require('./light12');
 const P=n=>require('./people/'+n),js=P('jamesstool').jamesStool(),jr=P('jayrest').jayRest(),jp=P('jaypinch').jayPinch(),ms=P('matestand').mateStand(),dz=P('desjumper').desJumper?P('desjumper').desJumper():new (Object.values(P('desjumper')).find(v=>/^class/.test(String(v))))(),F=require('./form4');
 const W=H.wide(),D=H.door(),TM=require('./p1time.json'),END=TM.END,CUT=TM.cuts,BITE=TM.bite,WT=TM.write;
@@ -18,7 +18,7 @@ const body=(t,i)=>({y:5+5*sin(t*1.1+i*2.3),chest:1.1*sin(t*.83+i*1.7)+.5*sin(t*2
 const mW=y=>320+(y-838)*.377,mD=y=>275+(y-765)*.965;
 const {pace}=require('./pace');
 // Jayden comes over from the bed while he reads the form; Des comes in with the jumper; Jayden takes a step back right after "nah" and comes forward again into "a bit"
-const PJ=pace(1386,[['F',.02,.40,1252],['N',.40,.82,1118],['F',.82,1.2,1118],['N',9.3,9.66,1176],['F',9.66,10.0,1176],['F',10.72,11.04,1118],['N',11.04,11.36,1118]]);
+const PJ=pace(1386,[['F',.02,.40,1252],['N',.40,.82,1118],['F',.82,1.2,1118],['N',9.1,9.46,1176],['F',9.46,9.8,1176],['F',10.52,10.84,1118],['N',10.84,11.16,1118]]);
 const PD=pace(-90,[['F',.0,.42,20],['N',.42,.9,130],['F',.9,1.36,236],['N',1.36,1.75,236]]);
 const JA={x:716,y:948},JY={x:1118,y:968},MA={x:500,y:842},DE={x:258,y:940};
 const jam=(t,o={},at=JA,m=mW(JA.y))=>[at.x,at.y,1.15*m,x=>put(x,js,X.p('james',t,{bit:t>BITE+.05,pose:'lap',look:'up',energy:1.7,leg:{N:3*sin(t*1.1),F:-2.5*sin(t*1.3+1)},...o}),{...at,m})];
@@ -36,25 +36,25 @@ const legs=t=>{const r=[0,0];for(const [a,k,v]of LG){const u=t-a;if(u>0&&u<3)r[k
 function place(c,t,A,CM,L){cam(c,...CM);A.back(c,t);crowd(c,A.light,L,x=>cam(x,...CM));cam(c,...CM);A.front(c,t,CM[3]||0);}
 const {write}=P('matestand');
 // 1. that's yours, isn't it? mine's a needle. is it big?
-const PT=T(0,[[.42,.40,1],[2.2,.45,0]]),hump=(t,a,b,c,d)=>sm(t,a,b)*(1-sm(t,c,d));
+const PT=T(0,[[.62,.38,1],[2.2,.45,0]]),hump=(t,a,b,c,d)=>sm(t,a,b)*(1-sm(t,c,d));
 const shift=(t,A)=>{let x=0;for(const [a,v]of A)x=mix(x,v,sm(t,a,a+.6));return x;};
 function s1(c,t){const up=sm(t,4.62,5.1),lk=hump(t,1.55,1.95,3.35,3.75);place(c,t,W,[872,656,1.28,0],[
  des(t,{eyes:[[0,'jay'],[1.15,'james'],[2.75,'jay']],x:shift(t,[[.4,12],[2.9,-10]]),head:2*sm(t,1.1,1.4)-2*sm(t,2.7,3.0),face:{brow:.2+.2*sm(t,2.9,3.2),smile:.15,worry:.15}}),mate(t,{eyes:[[0,'jay'],[.6,[-.9,.1]],[1.3,'james'],[2.1,[-.3,.8]],[2.75,'jay']],chest:2.5*hump(t,.5,.9,1.2,1.6)+4*hump(t,3.9,4.4,8,9),head:-3*hump(t,.5,.8,1.2,1.5)+3*hump(t,2.0,2.3,2.7,3.0),lv:{up:.25*hump(t,2.85,3.05,3.9,4.4)}}),
  jam(t,{to:'point',u:PT(t)*.999,leg:legs(t),eyes:[[0,'jay'],[.45,[.95,.1]],[1.5,'jay']],chest:5*hump(t,.3,.75,2.1,2.6)+2.5*hump(t,.95,1.12,1.2,1.45)-2*hump(t,1.45,1.65,1.8,2.1)+4*sm(t,3.8,4.3),head:-1+2*sm(t,4.0,4.2),face:{smile:.15,brow:.3*sm(t,.3,.6)+.2*sm(t,3.9,4.2)}}),
  jay(t,{to:'open',u:.55*up,x:shift(t,[[1.5,-14],[3.6,12]]),eyes:[[0,[-.35,.85]],[.9,'james'],[1.55,[-.35,.85]],[2.55,'james'],[3.0,[-.35,.85]],[3.75,'james']],arm:{N:{u:-9*lk,f:-36*lk+5*sin(t*6)*lk,h:14*lk}},head:-1+5*hump(t,-1,-.9,.75,1.0)+5*hump(t,1.55,1.8,2.45,2.65)+4*hump(t,2.95,3.2,3.6,3.85),face:{worry:.3+.3*sm(t,2.6,2.9),smile:-.05,brow:.2*sm(t,2.6,2.8)}})]);}
 // 2. he shows how big, straight after the question. it is smaller than that: and the gap closes
-const GAP=T(1,[[5.0,.3,.7],[5.45,.2,1],[7.0,.28,-.95]]);
-function s2(c,t){const ar=sm(t,4.72,5.3)*(1-sm(t,7.35,7.95));place(c,t,W,[852,592,2.05,0],[
- mate(t,{eyes:[[0,'jay'],[5.2,[.9,-.05]]],chest:4+8*hump(t,5.0,5.6,7.0,7.5),head:5*hump(t,5.05,5.6,7.0,7.5)-3*hump(t,5.75,5.95,6.3,6.6),lv:{up:.2*hump(t,5.75,5.95,7.0,7.4)}}),
- jam(t,{leg:legs(t),eyes:[[0,'jay'],[5.1,[.95,-.3]],[5.95,'mate'],[6.9,[.95,-.3]]],chest:4+5*hump(t,5.0,5.5,6.7,7.0)-4*hump(t,6.8,7.1,7.5,8.1),head:-1+4*hump(t,5.0,5.5,6.7,7.0),face:{smile:.05,brow:.3+.35*sm(t,5.1,5.4),open:.12*hump(t,5.2,5.45,5.9,6.2)}}),
- pin(t,{gap:GAP(t),arm:{F:{u:-30*(1-ar)+4*sin(t*2.1),f:-24*(1-ar)+5*sin(t*2.7+.6)}},x:shift(t,[[-9,12],[5.1,20],[7.0,2]]),eyes:[[0,[-.95,.05]],[5.55,[-.85,.45]],[6.0,[-.85,-.05]],[6.95,[-.95,.05]]],head:-1+3*sm(t,5.95,6.2),chest:-5*hump(t,4.9,5.4,6.6,7.0)+3*hump(t,6.8,7.1,7.5,8.0),face:{worry:.5,brow:.5*sm(t,5.95,6.2)}})]);}
+const GAP=T(1,[[5.0,.3,.7],[5.35,.2,1],[6.58,.26,-.95]]);
+function s2(c,t){const ar=sm(t,4.84,5.3)*(1-sm(t,7.08,7.52));place(c,t,W,[852,592,2.05,0],[
+ mate(t,{eyes:[[0,'jay'],[5.2,[.9,-.05]]],chest:4+8*hump(t,5.0,5.6,7.0,7.5),head:5*hump(t,5.05,5.6,7.0,7.5)-3*hump(t,5.55,5.75,6.1,6.4),lv:{up:.2*hump(t,5.55,5.75,6.8,7.2)}}),
+ jam(t,{leg:legs(t),eyes:[[0,'jay'],[5.1,[.95,-.3]],[5.75,'mate'],[6.6,[.95,-.3]]],chest:4+5*hump(t,5.0,5.5,6.7,7.0)-4*hump(t,6.8,7.1,7.5,8.1),head:-1+4*hump(t,5.0,5.5,6.7,7.0),face:{smile:.05,brow:.3+.35*sm(t,5.1,5.4),open:.12*hump(t,5.2,5.45,5.9,6.2)}}),
+ pin(t,{gap:GAP(t),arm:{F:{u:-30*(1-ar)+4*sin(t*2.1),f:-24*(1-ar)+5*sin(t*2.7+.6)}},x:shift(t,[[-9,12],[5.1,20],[7.0,2]]),eyes:[[0,[-.95,.05]],[5.55,[-.85,.45]],[5.8,[-.85,-.05]],[6.65,[-.95,.05]]],head:-1+3*sm(t,5.75,6.0),chest:-5*hump(t,4.9,5.4,6.4,6.75)+3*hump(t,6.55,6.85,7.3,7.8),face:{worry:.5,brow:.5*sm(t,5.75,6.0)}})]);}
 const WR=t=>{const f=q=>write(cl(q-WT,0,1.0),2.2,2.2),o=f(t),k={x:0,y:0,a:0};for(let i=-3;i<=3;i++)for(const n in k)k[n]+=f(t+i*.035).ik.N[n]/7;o.ik={N:k};return o;}; // the pencil travels to the next line, it used to jump there
 // 3. are you scared? Everybody looks at him, and nobody helps. nah: at once, and a step back. James waits and bites his biscuit. a bit. Mate writes it down. One shot: a cut would hurry it
-function s3(c,t){const ea=(sm(t,BITE-.5,BITE)-.45*sm(t,BITE+.2,BITE+.7))*(1-sm(t,12.6,13.1)),bite=hump(t,BITE-.28,BITE-.04,BITE,BITE+.1),ch=t>BITE+.35?(.5+.5*sin((t-BITE-.35)*9.5-1.5))*(1-sm(t,11.5,11.8)):0,fl=hump(t,9.2,9.5,10.5,10.9),lo=.55*(1-sm(t,7.35,7.95)),dn=hump(t,10.6,10.95,12.2,12.8);place(c,t,W,[728,628,1.5,0],[
- des(t,{eyes:[[0,'jay'],[8.1,'james'],[8.85,'jay'],[BITE+.05,'james'],[BITE+.65,'jay'],[12.5,[.75,.95]],[13.3,'jay']],hold:{x:2*sin(t*.8)+6*hump(t,12.3,12.6,12.75,13.2),y:-3+5*sin(t*.55+1)-20*hump(t,12.3,12.6,12.68,13.05),a:1.5*sin(t*.7)-3*hump(t,12.3,12.6,12.75,13.2)},x:shift(t,[[-9,-10],[8.4,10],[11.7,-8]]),chest:b4(t)+2.5*hump(t,8.5,9.0,11.3,11.9),head:-2*hump(t,8.1,8.4,8.8,9.1)+3*hump(t,11.7,12.0,13.0,13.4),face:{brow:.25+.35*hump(t,8.9,9.2,11.3,11.7),smile:.1+.45*sm(t,11.7,12.2),worry:.25-.2*sm(t,11.7,12.2)}}),
- mate(t,{eyes:[[0,'jay'],[BITE+.08,'james'],[BITE+.75,'jay'],[WT-.15,[.55,.9]],[WT+1.05,'jay']],chest:5*hump(t,7.9,8.5,9.6,10.1)+3*hump(t,WT-.4,WT,WT+.95,WT+1.3),head:2*hump(t,BITE+.05,BITE+.3,BITE+.7,BITE+.95)+6*hump(t,WT-.3,WT,WT+.95,WT+1.2),lv:{up:.2*hump(t,8.9,9.1,9.6,10.1)-.1-.2*sm(t,11.6,12.2)}}),
- jam(t,{to:'eat',u:ea*.999,chew:ch,leg:legs(t),eyes:[[0,'jay'],[BITE-.3,[.4,.9]],[BITE+.25,'jay']],chest:3*sm(t,7.6,8.0)-3*sm(t,9.4,9.9)+2*sm(t,11.6,12.1),head:-1+3*Math.sin(cl((t-7.85)/.9)*Math.PI)+4*bite+3*Math.sin(cl((t-12.15)/.7)*Math.PI),face:{smile:.1+.4*sm(t,11.7,12.3),brow:.3+.3*sm(t,9.3,9.6)-.3*sm(t,11.6,12),open:.75*bite}}),
- jay(t,{lag:-9*fl*sin(t*9-.9),to:'open',u:lo,eyes:[[0,'james'],[8.5,[.9,-.1]],[8.9,[.5,-.5]],[9.75,'james'],[10.35,[.4,.9]],[11.2,'james'],[13.1,[.4,.7]]],arm:{N:{u:3*fl*sin(t*9)-5*dn,f:-8*fl-9*fl*sin(t*9)-16*dn},F:{f:6*sin(t*1.3)}},head:-1-4*hump(t,8.75,8.95,9.45,9.7)+5*hump(t,10.3,10.6,11.1,11.3)+3*sm(t,13.1,13.4),chest:-2*sm(t,8.7,9.1)+4*sm(t,10.4,11.0)-2*sm(t,12.2,12.8),x:shift(t,[[-9,2],[8.4,14],[9.2,-10],[10.5,-4],[12.3,8]]),face:{worry:.65+.25*sm(t,10.4,10.8)-.5*sm(t,12.2,12.8),brow:.2,smile:.3*hump(t,8.9,9.1,9.5,9.8)-.2+.4*sm(t,12.3,13.0)}})]);}
+function s3(c,t){const ea=(sm(t,BITE-.5,BITE)-.45*sm(t,BITE+.2,BITE+.7))*(1-sm(t,12.4,12.9)),bite=hump(t,BITE-.28,BITE-.04,BITE,BITE+.1),ch=t>BITE+.35?(.5+.5*sin((t-BITE-.35)*9.5-1.5))*(1-sm(t,11.3,11.6)):0,fl=hump(t,9,9.3,10.3,10.7),lo=.7*(1-sm(t,7.42,8.0)),dn=hump(t,10.4,10.75,12,12.6);place(c,t,W,[728,628,1.5,0],[
+ des(t,{eyes:[[0,'jay'],[7.9,'james'],[8.65,'jay'],[BITE+.05,'james'],[BITE+.65,'jay'],[12.3,[.75,.95]],[13.1,'jay']],hold:{x:2*sin(t*.8),y:-3+5*sin(t*.55+1),a:1.5*sin(t*.7)},x:shift(t,[[-9,-10],[8.2,10],[11.5,-8]]),chest:b4(t)+2.5*hump(t,8.3,8.8,11.1,11.7),head:-2*hump(t,7.9,8.2,8.6,8.9)+3*hump(t,11.5,11.8,12.8,13.2),face:{brow:.25+.35*hump(t,8.7,9,11.1,11.5),smile:.1+.45*sm(t,11.5,12),worry:.25-.2*sm(t,11.5,12)}}),
+ mate(t,{eyes:[[0,'jay'],[BITE+.08,'james'],[BITE+.75,'jay'],[WT-.15,[.55,.9]],[WT+1.05,'jay']],chest:5*hump(t,7.7,8.3,9.4,9.9)+3*hump(t,WT-.4,WT,WT+.95,WT+1.3),head:2*hump(t,BITE+.05,BITE+.3,BITE+.7,BITE+.95)+6*hump(t,WT-.3,WT,WT+.95,WT+1.2),lv:{up:.2*hump(t,8.7,8.9,9.4,9.9)-.1-.2*sm(t,11.4,12)}}),
+ jam(t,{to:'eat',u:ea*.999,chew:ch,leg:legs(t),eyes:[[0,'jay'],[BITE-.3,[.4,.9]],[BITE+.25,'jay']],chest:3*sm(t,7.4,7.8)-3*sm(t,9.2,9.7)+2*sm(t,11.4,11.9),head:-1+3*Math.sin(cl((t-7.65)/.9)*Math.PI)+4*bite+3*Math.sin(cl((t-11.95)/.7)*Math.PI),face:{smile:.1+.4*sm(t,11.5,12.1),brow:.3+.3*sm(t,9.1,9.4)-.3*sm(t,11.4,11.8),open:.75*bite}}),
+ jay(t,{lag:-9*fl*sin(t*9-.9),to:'open',u:lo,eyes:[[0,'james'],[8.3,[.9,-.1]],[8.7,[.5,-.5]],[9.55,'james'],[10.15,[.4,.9]],[11,'james'],[12.9,[.4,.7]]],arm:{N:{u:3*fl*sin(t*9)-5*dn,f:-8*fl-9*fl*sin(t*9)-16*dn},F:{f:6*sin(t*1.3)}},head:-1-4*hump(t,8.55,8.75,9.25,9.5)+5*hump(t,10.1,10.4,10.9,11.1)+3*sm(t,12.9,13.2),chest:-2*sm(t,8.5,8.9)+4*sm(t,10.2,10.8)-2*sm(t,12,12.6),x:shift(t,[[-9,2],[8.2,14],[9,-10],[10.3,-4],[12.1,8]]),face:{worry:.65+.25*sm(t,10.2,10.6)-.5*sm(t,12,12.6),brow:.2,smile:.3*hump(t,8.7,8.9,9.3,9.6)-.2+.4*sm(t,12.1,12.8)}})]);}
 const b4=t=>body(t,4).chest;
 const SH=[s1,s2,s3];
 function frame(c,t){SH[shot(t)](c,t);}

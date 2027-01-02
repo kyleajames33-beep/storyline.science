@@ -458,6 +458,28 @@
  },
  {
   "g": "Camera and cuts",
+  "t": "Long empty pauses between the lines",
+  "p": [],
+  "who": "Kyle, 2 Jan, Episode 4 batch 1",
+  "said": "The timing is off.",
+  "why": "The pauses were two and a half times as long as in Episode 2. The words, the movements and the sounds each had their own list of times, so they drifted apart.",
+  "do": "One clock for all three. An answer comes within half a second, and a longer pause needs a reason you can see.",
+  "by": "A program measures every pause against Episodes 1 and 2, and ChatGPT is asked about timing by itself",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "A sound that comes at the wrong moment, or not at all",
+  "p": [],
+  "who": "Claude, 2 Jan, Episode 4 batch 1",
+  "said": "He bit his biscuit and there was no crunch.",
+  "why": "The bite was moved and the sound was not.",
+  "do": "The sound reads its time from the movement it belongs to.",
+  "by": "Built into the sound program",
+  "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
   "t": "A thing becomes another thing while we look away",
   "p": [],
   "who": "ChatGPT, 2 Jan, Episode 4 batch 1",

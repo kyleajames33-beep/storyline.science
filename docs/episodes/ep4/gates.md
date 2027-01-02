@@ -15,4 +15,8 @@
 | 4b version 4 (Jayden and Des walk in, Mate and James lean in, a step back after "nah", a bite with a piece gone, Mate writes, one pair of legs for Jayden through the cuts, no blink on a cut) | `check.py` PASS. `look` in both orders, two fresh chats, neutral names: cheaper = **Episode 2 both times** ("quite clearly in motion"), same hand: ours yes, Episode 2 no, both times. **PASS.** Younger = ours both times: big eyes, James's round freckled face, warm colours, the chunky door. Put to Kyle. |
 | 4b version 5, the one Kyle gets | after that check, by Claude only: one notebook all the way, the gap between finger and thumb really closes, Des looks at the boys. `check.py` PASS |
 | 4b still open | Des with the jumper and the two boys at 10 to 13 s hold still too long; paper lies flat in Jayden's hand; James's upper arm gets thicker when he lifts the biscuit; list S |
+| Kyle on version 5 (1:21 pm) | **"Na the timing is off,"** |
+| what was wrong, measured | the middle pause 1.30 s (Episode 2: .52), somebody spoke 40% of the time (Episode 2: 56%), 3.4 s of nothing before "A bit", no crunch with the bite |
+| 4b version 6 | every pause redone, three shots, one clock. `check.py film` and `timing` PASS. ChatGPT, timing only: "TIMING = good"; worst moment the hand at the second cut; eight small changes in tenths of a second |
+| 4b version 7, sent to Kyle 2 Jan, afternoon | all eight changes made (Mate .2 earlier, pointing .2 later, the gap closes on "that", the hand carries on through the cut, .4 s off the end). `check.py film` and `timing` PASS. 13.6 s long. These last changes looked at by Claude, not by ChatGPT again |
 
