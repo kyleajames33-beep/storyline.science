@@ -37,7 +37,7 @@ class Plus extends Twin{constructor(g){super(g);const [a,b]=g.waist||[g.hip[1]-1
   if(b&&a)J=between(a,b,e,(S.g.poses[p.to].way||{})[k]);else J={S:J.S,E:J.E,W:J.W};
   const l0=S.lb(...J.S),r0=[l0[0]-J.S[0]+(p.x||0),l0[1]-J.S[1]+(p.y||0)],home=[J.W[0]+r0[0],J.W[1]+r0[1]];
   if(m.u||m.f){const E=rot(J.E,J.S,m.u||0),W=rot(J.W,J.S,m.u||0);J={S:J.S,E,W:rot(W,E,m.f||0)};}
-  const o=bd(...J.S),d=[o[0]-J.S[0],o[1]-J.S[1]],mv=q=>[q[0]+d[0],q[1]+d[1]],r={S:mv(J.S),E:mv(J.E),W:mv(J.W),h:(m.h||0)};
+  const o=bd(...J.S),d=[o[0]-J.S[0],o[1]-J.S[1]],mv=q=>[q[0]+d[0],q[1]+d[1]],r={S:mv(J.S),E:mv(J.E),W:mv(J.W),h:(m.h||0),hw:m.hw,hl:m.hl};
   const x=m.x||0,y=m.y||0,ik=m.ik!==false&&(m.ik||pl>0||x||y);
   if(ik){const t=[mix(r.W[0],home[0],pl)+x,mix(r.W[1],home[1],pl)+y],l1=len(r.S,r.E),l2=len(r.E,r.W),D=len(r.S,t),sg=((r.E[0]-r.S[0])*(r.W[1]-r.E[1])-(r.E[1]-r.S[1])*(r.W[0]-r.E[0]))>=0?1:-1,z=D>(l1+l2)*.999?D/(l1+l2)*1.001:1,L1=l1*z,L2=l2*z,c1=cl((L1*L1+D*D-L2*L2)/(2*L1*D),-1,1),th=ang(r.S,t)*R-sg*Math.acos(c1);r.E=[r.S[0]+cos(th)*L1,r.S[1]+sin(th)*L1];r.W=t;}
   else if(x||y){r.W=[r.W[0]+x,r.W[1]+y];r.E=[r.E[0]+x*.5,r.E[1]+y*.5];}

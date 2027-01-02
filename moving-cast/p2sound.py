@@ -23,18 +23,19 @@ def spit(m,t,k=0,g=-27):
     # lips open with a soft pop, air and drops together, then it lands. k=0 James: short, high, sure of himself. k=1 Jayden: has to push twice, lower, more of it, lands heavier
     pop=lambda f,d:np.sin(2*np.pi*f*np.arange(int(.03*SR))/SR*(1-.25*np.arange(int(.03*SR))/SR/.03))*np.exp(-np.arange(int(.03*SR))/SR/d)
     g-=4
-    if k==0:put(m,pop(330,.006),t-.03,g-3);put(m,breath(int(.11*SR),1500,5200,.02,.025),t-.03,g-3);put(m,wet(int(.13*SR),1700,4300,420,.045),t-.02,g);m.add(F1+'dip.mp3',.11,.24,t+.16,g-11,.003,.07,hp=500,lp=4200)
-    else:put(m,breath(int(.09*SR),600,2600,.045,.02),t-.2,g-10);put(m,pop(210,.009),t-.05,g-1);put(m,breath(int(.19*SR),800,3600,.05,.05),t-.05,g-4);put(m,wet(int(.19*SR),900,3000,460,.07),t-.04,g);m.add(F1+'dip.mp3',.5,.68,t+.19,g-4,.003,.1,lp=2300)
+    if k==0:put(m,pop(300,.009),t-.03,g-9);put(m,breath(int(.13*SR),1300,4400,.035,.03),t-.04,g-4);put(m,wet(int(.13*SR),1700,4300,420,.045),t-.02,g);m.add(F1+'dip.mp3',.11,.24,t+.16,g-11,.003,.07,hp=500,lp=4200)
+    else:t+=.05;put(m,breath(int(.09*SR),600,2600,.045,.02),t-.2,g-12);put(m,pop(210,.009),t-.05,g-1);put(m,breath(int(.19*SR),800,3600,.05,.05),t-.05,g-4);put(m,wet(int(.19*SR),900,3000,460,.07),t-.04,g);m.add(F1+'dip.mp3',.5,.68,t+.19,g-4,.003,.1,lp=2300)
 def clasp(m,t,g=-25):
     n=int(.14*SR);put(m,noise(n,260,2600,.001,.022),t,g);m.add(F1+'dip.mp3',.09,.30,t+.004,g-9,.004,.12,lp=2600)
-def squelch(m,t,k=0,g=-34):      # every push of the hands is a small, soft, dark clap: the same flesh, no squeak, no cloth
-    n=int(.12*SR);put(m,noise(n,200,(1500,1200,1700)[k%3],.012,.03),t-.01,g);m.add(F1+'dip.mp3',*((.1,.26),(.5,.66),(.12,.25))[k%3],t,g-4,.012,.09,hp=150,lp=(1500,1200,1700)[k%3])
+def squelch(m,t,k=0,g=-38):      # wet palms give a little: only the soft dark end of a dip in water (ChatGPT, 2 Jan: this one works, the small claps sounded like footsteps)
+    a,b=((.5,.66),(.52,.7),(.49,.63))[k%3];m.add(F1+'dip.mp3',a,b,t-.02,g,.03,.09,hp=150,lp=(1200,950,1400)[k%3])
+def barefeet(m,t,g=-33):put(m,noise(int(.14*SR),70,420,.006,.035),t,g);put(m,noise(int(.05*SR),600,2200,.003,.012),t,g-14)
 def strokes(m,t,g=-36):          # she writes: three short strokes with a gap between them
-    for a,d,o in((1.22,.15,0),(1.5,.11,.27),(1.74,.2,.5)):m.add(Q+'pencil.mp3',a,a+d,t+o,g,.02,.05,hp=700,lp=6000)
+    for a,d,o in((1.22,.15,0),(1.5,.11,.27),(1.74,.2,.5)):m.add(Q+'pencil.mp3',a,a+d,t+o,g-2,.02,.05,hp=1500,lp=9000);put(m,wet(int(d*SR),2600,6000,260,9),t+o,g-7)
 if len(sys.argv)>1:
-    m=Mix('P2');m.bed(Q+'garden2.wav',-49);m.add(F1+'tap.mp3',1.5,1.72,TM['stand']-.03,-36,.004,.1,lp=2600)
+    m=Mix('P2');m.bed(Q+'garden2.wav',-49);barefeet(m,TM['stand'])
     spit(m,TM['spit1'],0);spit(m,TM['spit2'],1);clasp(m,TM['clasp'])
-    for i,p in enumerate(TM['pumps'][:5]):squelch(m,p,i,-35 if p<TM['cuts'][-1] else -40)
+    for i,p in enumerate(TM['pumps'][:5]):squelch(m,p,i,-37 if p<TM['cuts'][-1] else -40)
     strokes(m,TM['write']+.06);m.save();raw='/home/claude/w/ep4d/preP2.wav'
     e=subprocess.run(['ffmpeg','-hide_banner','-i',raw,'-af','loudnorm=I=-16.5:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;q=json.loads(e[e.rindex('{'):]);print('loudness',q['input_i'])
     subprocess.run(['ffmpeg','-v','error','-y','-i',raw,'-af',f"volume={min(8,-18-float(q['input_i']))}dB,alimiter=limit=.72:level=false",sys.argv[1]],check=True);mouths()
