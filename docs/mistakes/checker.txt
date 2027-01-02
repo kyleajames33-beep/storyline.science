@@ -8,56 +8,58 @@ Known mistakes of this series. Look for each of them by name:
 7. Shaking with the left hand: A new drawing of James had him offering his left hand. Instead: Say "his right hand" in every order, and where that arm is in the picture.
 8. A bite that leaves no mark: The biscuit comes away with the same notch. Instead: Mouth opens, bites, a piece is gone and stays gone. The same for drinking and cutting.
 9. Writing that turns backwards: The signature on the form is mirrored in one shot. Instead: Anything with writing is flipped back. Badges, pockets and stripes get the same look.
-10. The thing in his hand flips in one picture: The biscuit flips at 14.2 and at 18.2 seconds. Instead: The thing turns slowly in the hand, and the drawings are swapped where they look the same.
-11. Walking without steps: Semmelweis walks through the ground and doesn't even take steps. Instead: Feet land and stay where they land. Hips, knees and ankles do the walking.
-12. Only the arms move: I want natural movement, not this zoom in, face pulse stuff. Why are only the arms moving? Instead: The whole body takes part: weight from foot to foot, chest, head, then the arm.
-13. Jumping from drawing to drawing: The scenes are so jumpy, like they are just images to images. Instead: A new arm comes over several frames, on its way from the old place to the new one.
-14. Running on the same legs: Both drawings of Jayden running have the same leg in front. Instead: Lay the two drawings on top of each other. A run needs the other leg and the moment in between.
-15. Legs inside the furniture: Legs and people in the slab. Instead: Sitting people get a sitting drawing, and the seat is in front of or behind them, never through them.
-16. Eyes that don't meet: Des's other eye looks cross-eyed. Their eyes aren't really following where they should. Instead: Both eyes go to the same point, and the point is the face of whoever is talking.
-17. Standing like dolls: In three out of four seconds almost nothing moved. Instead: Everybody in the picture is doing something: swinging legs, eating, leaning in, fiddling with the form.
-18. Legs that swing like a clock: His legs swing like a pendulum. Instead: People kick, stop, and do something else. Nothing on a person repeats like a machine.
-19. Everybody stays where they are: Almost everyone remains in their original position. It looks like a group photograph. Instead: In every twenty seconds somebody walks, sits, steps back, hands something over or writes. It is in the plan before the voices.
-20. His feet jump when the camera comes closer: His stance suddenly widens at the cut. Instead: He keeps the legs he stands on. Only the upper body changes to the other drawing.
-21. Holding a thing like a shelf: The jumper, hands and forearms are one locked shape. Instead: Who listens has something to do: lift it, shift it, look at it, change feet.
-22. The face does not know what just happened: His cheeks are still full after he has spat. Instead: Before and after are two faces. Ask for both when something happens in the mouth or the eyes.
-23. Shaking hands like a machine: The handshake is rigid, and the drops stay pinned to the hands. Instead: Arms, shoulders, chests and heads go along, each a little later than the hands. Drops fall off at the first shake.
-24. His whole body jumps when one arm moves: His shoulders, shirt and paper jump in one picture, and jump back a second later. Instead: One body for the whole action. Only the arm or the face is changed, in the middle of a fast movement, where both point the same way.
-25. Straight legs after a jump: James sits with bent knees, and one picture later he stands with straight legs. Instead: Feet touch, knees give, body comes up. Legs must be able to bend before anybody gets up, lands or kneels.
-26. You can see through a crack in him: White specks along his jaw. Instead: Close every gap between a colour and its outline when a person is built.
-27. People like cut-outs on a picture: They look like cut-outs on a flat background. Instead: Same ink, same light across the person, a shadow on the floor, and things standing in front of them.
-28. Childish backgrounds: Did you see the background, haha, it's terrible. Instead: Order with real frames of Episodes 1 and 2 next to it: thick rough ink, quiet colours, one band of light, signs of wear.
-29. People the wrong size: The sizes of the characters to the backgrounds also look off. Instead: One rule per place: how tall a grown-up is at that spot on the floor.
-30. Everything on one flat line: There's no layering or new camera angles, all scenes look like they are on a flat surface. Instead: Two camera positions for each place. Somebody close, somebody far, something in front.
-31. Something behind turns into part of a face: The hinge of the copper door looked like a beak on Mate. Instead: Plain wall behind faces and hands. Move the person, not the camera.
-32. Something behind grows out of his head: The door handle sits on James's hair. Instead: Move him a step to the side before anything else is done. Look at every head against its wall.
-33. One light for two people: Jayden turns dark the moment they shake hands. Instead: Everybody gets his own light and his own shadow, also in a shared drawing.
-34. So dark you can't see it: 82% of the picture was dark. Episodes 1 and 2 stay under 66%. Instead: Moody, but the middle tones stay readable on a phone.
-35. Things that float or rise: The lawnmower is sitting weird. The sandwich rises to Des's hand. Instead: Nothing moves unless a hand, the wind or a foot moves it. Everything heavy has a shadow under it.
-36. People standing in each other: These are overlapping. Instead: Give everybody a place on the floor. If it is full, somebody waits outside.
-37. Gone when the camera moves: The copper door is missing from the second camera position. Instead: Before a second camera position is built, list everything in the first one and tick it off.
-38. The room turns round and the people don't: The biggest visual mistake: the room turns around a collection of flat drawings. Instead: No new side of a room before the people in the shot are drawn from that side too. Until then the camera only goes closer or further.
-39. A hole at the edge of something that moves: A black bar in the window when the sky moved. Instead: Everything that moves is painted wider than it ever travels.
-40. Cuts too fast, one person at a time: The scenes cut too quickly. When they're talking they should both be in the shot. Instead: Both speakers in the picture. A shot lasts four seconds or more on average.
-41. Something happens during a cut: We just jump between moments, and the drawings skip moments. Instead: Nothing happens while the picture changes. If it matters, we see all of it: getting up, lifting the hand, then the thing itself.
-42. Somebody is suddenly there: The policeman appeared out of nowhere. Instead: People walk in. Nobody is switched on.
-43. Done before you understood it: The hinge getting fixed is so fast and unexplained. Instead: Say what somebody is about to do, show it, then show what changed.
-44. Slow zooms and pulsing faces: Not this zoom in, face pulse stuff. Instead: The camera stands still unless it follows somebody.
-45. Eyes shut exactly at the cut: Her eyes come back as blank orange circles. Instead: Nobody blinks just before or after a cut.
-46. Long empty pauses between the lines: The timing is off. Instead: One clock for all three. An answer comes within half a second, and a longer pause needs a reason you can see.
-47. A sound that comes at the wrong moment, or not at all: He bit his biscuit and there was no crunch. Instead: The sound reads its time from the movement it belongs to.
-48. A thing becomes another thing while we look away: Her small spiral pad has become a bound book. Instead: One thing, one drawing, for the whole scene.
-49. A black line along the edge: Five black rows under the picture, for six seconds. Instead: The camera stays inside the picture.
-50. Lines out of nowhere: It feels like things get skipped, or sentences come out of nowhere. Instead: Every line answers the last one or reacts to something we can see. More words where they help.
-51. A line only we understand: "It's behind the mower." What is? Instead: Read each line as if you had just come in. Name the thing.
-52. Jokes that confuse: I don't get the point, and the jokes don't land, they're just confusing. Instead: The joke comes out of who they are and what just happened. If it has to be explained, it goes.
-53. Made for little kids: It feels like a cartoon for a small child, it's not really for teenagers. Instead: Real stakes, people who dodge and argue, nothing explained like a lesson.
-54. Making it simpler when it needed more: We don't need simpler, we need more words to clarify certain things. Instead: Ask what is missing before cutting anything.
-55. Echo, or far away: Jayden's voice sounds recorded poorly, like it's in an echoey room. The nurse's voice also sounds distant. Instead: Listen to a voice alone before it gets a part. No sound above 7.5 kHz means no.
-56. Whispering: I don't like it when they whisper, sounds weird. Instead: Write "hushed but voiced".
-57. Ticking clocks and loose footsteps: The ticking clock and the walking sounds sound bad. Instead: No clocks, no steps. A quiet room tone, and only sounds we can see being made.
-58. The same sound twice: The two spits are the same sound. Instead: Two people never make the same sound. Change the breath, the length and the height.
-59. A whole episode before you saw any of it: Can we do small batches first so I can see that it's good enough to continue? Instead: Twenty seconds first, then a minute, then two minutes at a time. Nothing new before your yes.
-60. Scores that let everything through: It needs so much work, how did GPT not spot anything? Instead: No scores. Only questions with a yes or no, next to a film you liked.
-61. Forgetting what good looks like: We made Episodes 1 and 2 and they are good, so why did we stray so far afterwards? Instead: Every check compares with Episode 1 or 2, never with the last thing we made.
-62. The wrong ChatGPT model: The GPT has to be 6.3 Astra, not Sol. Instead: A new chat every time, and look at the model box first.
+10. A hand that flips in one picture: Jayden's fingers point left, and one picture later they point right. Instead: The hand turns its narrow edge to us and bends at the wrist, and the drawing changes when it is narrowest.
+11. The thing in his hand flips in one picture: The biscuit flips at 14.2 and at 18.2 seconds. Instead: The thing turns slowly in the hand, and the drawings are swapped where they look the same.
+12. Walking without steps: Semmelweis walks through the ground and doesn't even take steps. Instead: Feet land and stay where they land. Hips, knees and ankles do the walking.
+13. Only the arms move: I want natural movement, not this zoom in, face pulse stuff. Why are only the arms moving? Instead: The whole body takes part: weight from foot to foot, chest, head, then the arm.
+14. Jumping from drawing to drawing: The scenes are so jumpy, like they are just images to images. Instead: A new arm comes over several frames, on its way from the old place to the new one.
+15. Running on the same legs: Both drawings of Jayden running have the same leg in front. Instead: Lay the two drawings on top of each other. A run needs the other leg and the moment in between.
+16. Legs inside the furniture: Legs and people in the slab. Instead: Sitting people get a sitting drawing, and the seat is in front of or behind them, never through them.
+17. Eyes that don't meet: Des's other eye looks cross-eyed. Their eyes aren't really following where they should. Instead: Both eyes go to the same point, and the point is the face of whoever is talking.
+18. Standing like dolls: In three out of four seconds almost nothing moved. Instead: Everybody in the picture is doing something: swinging legs, eating, leaning in, fiddling with the form.
+19. Legs that swing like a clock: His legs swing like a pendulum. Instead: People kick, stop, and do something else. Nothing on a person repeats like a machine.
+20. Everybody stays where they are: Almost everyone remains in their original position. It looks like a group photograph. Instead: In every twenty seconds somebody walks, sits, steps back, hands something over or writes. It is in the plan before the voices.
+21. His feet jump when the camera comes closer: His stance suddenly widens at the cut. Instead: He keeps the legs he stands on. Only the upper body changes to the other drawing.
+22. Holding a thing like a shelf: The jumper, hands and forearms are one locked shape. Instead: Who listens has something to do: lift it, shift it, look at it, change feet.
+23. The face does not know what just happened: His cheeks are still full after he has spat. Instead: Before and after are two faces. Ask for both when something happens in the mouth or the eyes.
+24. Shaking hands like a machine: The handshake is rigid, and the drops stay pinned to the hands. Instead: Arms, shoulders, chests and heads go along, each a little later than the hands. Drops fall off at the first shake.
+25. His whole body jumps when one arm moves: His shoulders, shirt and paper jump in one picture, and jump back a second later. Instead: One body for the whole action. Only the arm or the face is changed, in the middle of a fast movement, where both point the same way.
+26. Straight legs after a jump: James sits with bent knees, and one picture later he stands with straight legs. Instead: Feet touch, knees give, body comes up. Legs must be able to bend before anybody gets up, lands or kneels.
+27. You can see through a crack in him: White specks along his jaw. Instead: Close every gap between a colour and its outline when a person is built.
+28. People like cut-outs on a picture: They look like cut-outs on a flat background. Instead: Same ink, same light across the person, a shadow on the floor, and things standing in front of them.
+29. Childish backgrounds: Did you see the background, haha, it's terrible. Instead: Order with real frames of Episodes 1 and 2 next to it: thick rough ink, quiet colours, one band of light, signs of wear.
+30. People the wrong size: The sizes of the characters to the backgrounds also look off. Instead: One rule per place: how tall a grown-up is at that spot on the floor.
+31. Everything on one flat line: There's no layering or new camera angles, all scenes look like they are on a flat surface. Instead: Two camera positions for each place. Somebody close, somebody far, something in front.
+32. Something behind turns into part of a face: The hinge of the copper door looked like a beak on Mate. Instead: Plain wall behind faces and hands. Move the person, not the camera.
+33. Something behind grows out of his head: The door handle sits on James's hair. Instead: Move him a step to the side before anything else is done. Look at every head against its wall.
+34. One light for two people: Jayden turns dark the moment they shake hands. Instead: Everybody gets his own light and his own shadow, also in a shared drawing.
+35. So dark you can't see it: 82% of the picture was dark. Episodes 1 and 2 stay under 66%. Instead: Moody, but the middle tones stay readable on a phone.
+36. Things that float or rise: The lawnmower is sitting weird. The sandwich rises to Des's hand. Instead: Nothing moves unless a hand, the wind or a foot moves it. Everything heavy has a shadow under it.
+37. People standing in each other: These are overlapping. Instead: Give everybody a place on the floor. If it is full, somebody waits outside.
+38. Gone when the camera moves: The copper door is missing from the second camera position. Instead: Before a second camera position is built, list everything in the first one and tick it off.
+39. The room turns round and the people don't: The biggest visual mistake: the room turns around a collection of flat drawings. Instead: No new side of a room before the people in the shot are drawn from that side too. Until then the camera only goes closer or further.
+40. A hole at the edge of something that moves: A black bar in the window when the sky moved. Instead: Everything that moves is painted wider than it ever travels.
+41. Cuts too fast, one person at a time: The scenes cut too quickly. When they're talking they should both be in the shot. Instead: Both speakers in the picture. A shot lasts four seconds or more on average.
+42. Something happens during a cut: We just jump between moments, and the drawings skip moments. Instead: Nothing happens while the picture changes. If it matters, we see all of it: getting up, lifting the hand, then the thing itself.
+43. The hands are already closed: Open hands, and after the cut every finger is wrapped round. Instead: A close-up starts with the last bit of the doing, two or three pictures of it.
+44. Somebody is suddenly there: The policeman appeared out of nowhere. Instead: People walk in. Nobody is switched on.
+45. Done before you understood it: The hinge getting fixed is so fast and unexplained. Instead: Say what somebody is about to do, show it, then show what changed.
+46. Slow zooms and pulsing faces: Not this zoom in, face pulse stuff. Instead: The camera stands still unless it follows somebody.
+47. Eyes shut exactly at the cut: Her eyes come back as blank orange circles. Instead: Nobody blinks just before or after a cut.
+48. Long empty pauses between the lines: The timing is off. Instead: One clock for all three. An answer comes within half a second, and a longer pause needs a reason you can see.
+49. A sound that comes at the wrong moment, or not at all: He bit his biscuit and there was no crunch. Instead: The sound reads its time from the movement it belongs to.
+50. A thing becomes another thing while we look away: Her small spiral pad has become a bound book. Instead: One thing, one drawing, for the whole scene.
+51. A black line along the edge: Five black rows under the picture, for six seconds. Instead: The camera stays inside the picture.
+52. Lines out of nowhere: It feels like things get skipped, or sentences come out of nowhere. Instead: Every line answers the last one or reacts to something we can see. More words where they help.
+53. A line only we understand: "It's behind the mower." What is? Instead: Read each line as if you had just come in. Name the thing.
+54. Jokes that confuse: I don't get the point, and the jokes don't land, they're just confusing. Instead: The joke comes out of who they are and what just happened. If it has to be explained, it goes.
+55. Made for little kids: It feels like a cartoon for a small child, it's not really for teenagers. Instead: Real stakes, people who dodge and argue, nothing explained like a lesson.
+56. Making it simpler when it needed more: We don't need simpler, we need more words to clarify certain things. Instead: Ask what is missing before cutting anything.
+57. Echo, or far away: Jayden's voice sounds recorded poorly, like it's in an echoey room. The nurse's voice also sounds distant. Instead: Listen to a voice alone before it gets a part. No sound above 7.5 kHz means no.
+58. Whispering: I don't like it when they whisper, sounds weird. Instead: Write "hushed but voiced".
+59. Ticking clocks and loose footsteps: The ticking clock and the walking sounds sound bad. Instead: No clocks, no steps. A quiet room tone, and only sounds we can see being made.
+60. The same sound twice: The two spits are the same sound. Instead: Two people never make the same sound. Change the breath, the length and the height.
+61. A whole episode before you saw any of it: Can we do small batches first so I can see that it's good enough to continue? Instead: Twenty seconds first, then a minute, then two minutes at a time. Nothing new before your yes.
+62. Scores that let everything through: It needs so much work, how did GPT not spot anything? Instead: No scores. Only questions with a yes or no, next to a film you liked.
+63. Forgetting what good looks like: We made Episodes 1 and 2 and they are good, so why did we stray so far afterwards? Instead: Every check compares with Episode 1 or 2, never with the last thing we made.
+64. The wrong ChatGPT model: The GPT has to be 6.3 Astra, not Sol. Instead: A new chat every time, and look at the model box first.

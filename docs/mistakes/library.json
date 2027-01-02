@@ -112,6 +112,17 @@
  },
  {
   "g": "Hands and things",
+  "t": "A hand that flips in one picture",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "Jayden's fingers point left, and one picture later they point right.",
+  "why": "Two drawings of his hand, with nothing in between.",
+  "do": "The hand turns its narrow edge to us and bends at the wrist, and the drawing changes when it is narrowest.",
+  "by": "ChatGPT, every action with a hand in it",
+  "sure": "chat"
+ },
+ {
+  "g": "Hands and things",
   "t": "The thing in his hand flips in one picture",
   "p": [],
   "who": "ChatGPT, 2 Jan, Episode 4 batch 1",
@@ -490,6 +501,17 @@
   "do": "Nothing happens while the picture changes. If it matters, we see all of it: getting up, lifting the hand, then the thing itself.",
   "by": "A program compares both sides of every cut. ChatGPT looks at them too",
   "sure": "program"
+ },
+ {
+  "g": "Camera and cuts",
+  "t": "The hands are already closed",
+  "p": [],
+  "who": "ChatGPT, 2 Jan, Episode 4 batch 2",
+  "said": "Open hands, and after the cut every finger is wrapped round.",
+  "why": "The close-up began with the finished grip.",
+  "do": "A close-up starts with the last bit of the doing, two or three pictures of it.",
+  "by": "ChatGPT, both sides of every cut",
+  "sure": "chat"
  },
  {
   "g": "Camera and cuts",
